@@ -9,8 +9,8 @@ ORIGIN = 'https://progearnote.com'
 ROOT = '/'
 BASE = ORIGIN + ROOT
 TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
-GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'overwatch': '오버워치 2'}
-GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'overwatch': 'ow'}
+GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈'}
+GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6'}
 SLOTS = [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드'), ('headset', '헤드셋'), ('monitor', '모니터')]
 COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '일본', 'China': '중국', 'Taiwan': '대만', 'United States': '미국',
   'Canada': '캐나다', 'Brazil': '브라질', 'France': '프랑스', 'Germany': '독일', 'United Kingdom': '영국', 'Russia': '러시아', 'Ukraine': '우크라이나',
@@ -24,6 +24,7 @@ COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '
 
 esc = lambda s: html.escape(str(s or ''), quote=True)
 LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang.json')
+NAVER_VERIFY = ''  # 네이버 서치어드바이저 HTML 태그 content 값
 DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
 
 def norm(full):
@@ -127,7 +128,8 @@ ICON = {
  'headset': '<svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4.5" height="7" rx="2"/><rect x="16.5" y="13" width="4.5" height="7" rx="2"/></svg>',
  'monitor': '<svg viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M9 20.5h6M12 16.5v4"/></svg>',
 }
-GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'overwatch': 'g-ow'}
+NAV_NAME = {'pubg': '배그', 'apexlegends': '에이펙스', 'rainbowsix': '레식', 'overwatch': '오버워치'}
+GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'pubg': 'g-pubg', 'overwatch': 'g-ow', 'apexlegends': 'g-apex', 'rainbowsix': 'g-r6'}
 
 def age_note(p):
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
@@ -185,7 +187,7 @@ h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:-.03em;margin:0;font-weight:7
 .gt:after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:var(--gc);opacity:.13;filter:blur(10px)}
 .gt b{font-size:19px;letter-spacing:-.02em}.gt span{display:block;color:var(--mut);font-size:14px;margin-top:4px}
 .gt i{display:block;width:28px;height:3px;border-radius:3px;background:var(--gc);margin-bottom:16px}
-.g-val{--gc:var(--val)}.g-cs{--gc:var(--cs)}.g-ow{--gc:var(--ow)}
+.g-val{--gc:var(--val)}.g-cs{--gc:var(--cs)}.g-ow{--gc:var(--ow)}.g-pubg{--gc:#f2c230}.g-apex{--gc:#da292a}.g-r6{--gc:#4f8bff}
 .rank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .panel{background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:18px 18px 8px}
 .panel h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:15px;font-weight:650;color:var(--mut)}
@@ -258,12 +260,12 @@ def shell(title, desc, path, body, extra_head='', ld=None):
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#0a0b0e">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}">
-<link rel="icon" href="{ROOT}favicon.svg"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
+<link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=2">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m"><a href="{ROOT}val/"{on(ROOT+'val/')}>발로란트</a><a href="{ROOT}cs/"{on(ROOT+'cs/')}>CS2</a><a href="{ROOT}ow/"{on(ROOT+'ow/')}>오버워치 2</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
@@ -321,7 +323,11 @@ def player_page(p, by_mouse, teammates):
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {same_html}{tm_html}
 <section class="sec"><a class="btn" href="{ROOT}sens/">이 선수처럼 감도 맞추기 · 감도 변환기 →</a></section></main>"""
-    ld = {"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": TODAY, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in [p['ko'], p['name'], p['rom']] if x]}}
+    ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": TODAY, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in [p['ko'], p['name'], p['rom']] if x]}},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
+            {"@type": "ListItem", "position": 2, "name": g + " 프로 장비", "item": f"{ORIGIN}{ROOT}{GAME_SHORT[p['game']]}/"},
+            {"@type": "ListItem", "position": 3, "name": p['id'] + " 장비", "item": ORIGIN + url(p)}]}]
     write(url(p), shell(title, desc, url(p), body, ld=ld))
 
 def rank_panels(ps, slots):
@@ -354,11 +360,11 @@ def home(all_ps, pages):
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
     body = f"""<section class="hero"><div class="wrap"><span class="eyebrow"><b></b>매일 새벽 자동 갱신 · {TODAY[5:7].lstrip('0')}월 {TODAY[8:].lstrip('0')}일 기준</span>
 <h1>프로게이머는<br><em>뭘로 할까?</em></h1>
-<p class="lead">발로란트·CS2·오버워치 2 프로 선수 {tot:,}명의 마우스·키보드·모니터를 한국어로. 선수마다 정보 확인 날짜와 출처를 함께 적습니다.</p>
+<p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명의 마우스·키보드·모니터를 한국어로. 선수마다 정보 확인 날짜와 출처를 함께 적습니다.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수 닉네임 또는 본명 (예: MaKo, 김명관, s1mple)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap"><section class="sec"><div class="games">{tiles}</div></section>
-<section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>세 게임 {tot:,}명 기준</p></div></div><div class="rank">{rank_panels(all_ps, SLOTS[:3])}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{len(GAMES)}개 게임 {tot:,}명 기준</p></div></div><div class="rank">{rank_panels(all_ps, SLOTS[:3])}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>한국 선수 장비</h2><p>최근 정보 순</p></div><a class="more" href="{ROOT}val/#kr">더 보기 →</a></div><div class="grid">{''.join(pcard(p) for p in picks)}</div>
 <p class="note" style="margin-top:16px">리그 오브 레전드 선수 장비는 공식 자료로 확인하는 대로 추가합니다.</p></section></main>
 <script>
@@ -369,7 +375,7 @@ q.addEventListener('input',async()=>{{const v=q.value.trim().toLowerCase();if(!v
 const m=d.filter(x=>(x[1]+' '+x[2]+' '+x[3]).toLowerCase().includes(v)).slice(0,10);
 out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b>${{x[3]?' <span style=color:#8d93a0>'+e(x[3])+'</span>':''}}<span class="sub" style="color:#8d93a0">${{e(x[4])}}${{x[5]?' · '+e(x[5]):''}}</span></a>`).join(''):'<a><span style="color:#8d93a0">아직 없는 선수예요</span></a>';}});}}
 </script>"""
-    write(ROOT, shell(f"{SITE} — 프로게이머 마우스·키보드·모니터 장비 모음 (발로란트·CS2·오버워치)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 한국어로 정리. 한국 선수 장비, 가장 많이 쓰는 장비 순위, 감도 변환기.", ROOT, body,
+    write(ROOT, shell(f"{SITE} — 프로게이머 마우스·키보드·모니터 장비 모음 (발로란트·CS2·배그·오버워치·에이펙스·레식)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 한국어로 정리. 한국 선수 장비, 가장 많이 쓰는 장비 순위, 감도 변환기.", ROOT, body,
         ld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "ko"}))
 
 def sens_page():
@@ -445,6 +451,12 @@ def main():
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{s}/' for s in GAME_SHORT.values()] + [url(p) for p in pages] + [f'{ROOT}{k}/' for k in ('about', 'privacy', 'terms', 'contact')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
+    shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
+    items = [(f'{ROOT}{GAME_SHORT[g]}/', f'{GAMES[g]} 프로 선수 장비 모음', f'{GAMES[g]} 프로게이머가 쓰는 마우스·키보드·모니터와 많이 쓰는 장비 순위') for g in GAMES]
+    recent = sorted([p for p in pages if p['date'][:4].isdigit()], key=lambda p: p['date'], reverse=True)[:60]
+    items += [(url(p), f"{p['id']} 장비 — {GAMES[p['game']]}", ', '.join(p['gear'][k]['full'] for k, _ in SLOTS if k in p['gear'])) for p in recent]
+    rss = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>' + SITE + '</title><link>' + BASE + '</link><description>프로게이머 마우스·키보드·모니터 장비 모음</description><language>ko</language>\n' + ''.join(f'<item><title>{esc(t)}</title><link>{ORIGIN}{u}</link><description>{esc(d)}</description></item>\n' for u, t, d in items) + '</channel></rss>\n'
+    open(os.path.join(OUT, 'rss.xml'), 'w', encoding='utf-8').write(rss)
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
     nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>')
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(nf)

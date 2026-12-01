@@ -4,7 +4,7 @@
 import json, os, re, sys, time, gzip, urllib.request, urllib.parse
 
 UA = 'ProGearNote/1.0 (https://progearnote.com/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
-WIKIS = ['valorant', 'counterstrike', 'overwatch']
+WIKIS = ['valorant', 'counterstrike', 'overwatch', 'pubg', 'apexlegends', 'rainbowsix']
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
 KEEP = ('mouse-', 'keyboard-', 'pad-', 'headset-', 'monitor-')
 _last = [0.0]
@@ -79,6 +79,8 @@ def main():
                 break
             cont = {'eicontinue': j['continue']['eicontinue']}
         print(wiki, len(titles), 'pages', file=sys.stderr)
+        if not titles:
+            continue
         rows = []
         for i in range(0, len(titles), 50):
             j = api(wiki, {'action': 'query', 'prop': 'revisions', 'rvprop': 'content', 'rvslots': 'main', 'titles': '|'.join(titles[i:i + 50])})
