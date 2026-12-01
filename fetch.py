@@ -3,7 +3,7 @@
 글 내용은 CC BY-SA 3.0 → 사이트에 출처 표시."""
 import json, os, re, sys, time, gzip, urllib.request, urllib.parse
 
-UA = 'ProGearNote/1.0 (https://rnrwndgur124-a11y.github.io/progearnote/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
+UA = 'ProGearNote/1.0 (https://progearnote.com/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
 WIKIS = ['valorant', 'counterstrike', 'overwatch']
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
 KEEP = ('mouse-', 'keyboard-', 'pad-', 'headset-', 'monitor-')

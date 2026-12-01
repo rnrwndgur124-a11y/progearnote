@@ -5,8 +5,8 @@ import json, os, re, sys, html, datetime, collections, shutil
 OUT = sys.argv[1] if len(sys.argv) > 1 else '_site'
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
 SITE = '프로장비노트'
-ORIGIN = 'https://rnrwndgur124-a11y.github.io'
-ROOT = '/progearnote/'           # 자체 도메인 연결하면 '/' 로 바꾼다
+ORIGIN = 'https://progearnote.com'
+ROOT = '/'
 BASE = ORIGIN + ROOT
 TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
 GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'overwatch': '오버워치 2'}
@@ -309,6 +309,7 @@ def main():
         shutil.rmtree(fp) if os.path.isdir(fp) else os.remove(fp)
     open(os.path.join(OUT, 'style.css'), 'w').write(CSS)
     open(os.path.join(OUT, '.nojekyll'), 'w').write('')
+    open(os.path.join(OUT, 'CNAME'), 'w').write('progearnote.com\n')
     open(os.path.join(OUT, 'favicon.svg'), 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#15171b"/><rect x="22" y="12" width="20" height="34" rx="10" fill="#fff"/><line x1="32" y1="14" x2="32" y2="26" stroke="#e5322d" stroke-width="3"/></svg>')
     by_mouse, by_team = collections.defaultdict(list), collections.defaultdict(list)
     for p in pages:
