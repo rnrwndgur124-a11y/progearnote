@@ -23,6 +23,26 @@ COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '
   'Austria': '오스트리아', 'Ireland': '아일랜드', 'New Zealand': '뉴질랜드', 'Saudi Arabia': '사우디아라비아', 'Morocco': '모로코', 'Uzbekistan': '우즈베키스탄'}
 
 esc = lambda s: html.escape(str(s or ''), quote=True)
+LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang.json')
+DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
+
+def norm(full):
+    s = (full or '').lower()
+    s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', s)
+    s = s.replace('logitech g pro superlight', 'logitech g pro x superlight').replace('logitech pro x superlight', 'logitech g pro x superlight')
+    s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
+    return re.sub(r'[^a-z0-9+]', '', s)
+
+try:
+    LINKS = {norm(k): v for k, v in json.load(open(LINKS_FILE, encoding='utf-8')).items()}
+except FileNotFoundError:
+    LINKS = {}
+
+def buy(full, small=False):
+    u = LINKS.get(norm(full))
+    if not u:
+        return ''
+    return f' <a class="buy{" sm" if small else ""}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기</a>'
 
 def clean(v):
     v = re.sub(r'<!--.*?-->', '', v or '', flags=re.S)
@@ -140,6 +160,9 @@ footer a{color:#fff}
 .out{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .out>div{background:var(--soft);border-radius:12px;padding:12px 14px}
 .out .v{font-size:clamp(24px,3.2vw,34px);font-weight:900;white-space:nowrap}
+a.buy{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;margin-top:6px;border-radius:8px;background:var(--red);color:#fff;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+a.buy.sm{min-height:28px;padding:2px 9px;font-size:13px;margin:0}
+.disc{font-size:13px;color:var(--sub);background:var(--soft);border-bottom:1px solid var(--line);padding:8px 0}
 .crumb{font-size:14px;color:#9aa0aa;margin-bottom:8px}.crumb a{color:#c4c8d0}
 @media(max-width:700px){.calc{grid-template-columns:minmax(0,1fr)}nav.m{margin-left:0;width:100%}th{width:6em}}
 """
@@ -156,6 +179,7 @@ def shell(title, desc, path, body, extra_head='', ld=None):
 <link rel="stylesheet" href="{ROOT}style.css">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}">프로장비<b>노트</b></a>
 <nav class="m"><a href="{ROOT}val/">발로란트</a><a href="{ROOT}cs/">CS2</a><a href="{ROOT}ow/">오버워치 2</a><a href="{ROOT}sens/">감도 변환기</a></nav></div></header>
+{('<div class="disc"><div class="wrap">' + DISCLOSURE + '</div></div>') if 'class="buy' in body else ''}
 {body}
 <footer><div class="wrap">프로장비노트는 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보 출처: <a href="https://liquipedia.net/">Liquipedia</a> (CC BY-SA 3.0), 확인 날짜를 선수마다 표시합니다.<br>
 <a href="{ROOT}about/">사이트 소개</a> · <a href="{ROOT}privacy/">개인정보처리방침</a> · <a href="{ROOT}terms/">이용약관</a> · <a href="{ROOT}contact/">문의</a></div></footer>
@@ -170,13 +194,18 @@ def write(path, content):
     open(full, 'w', encoding='utf-8').write(content)
 
 def gear_counts(ps, slot):
-    c = collections.Counter(p['gear'][slot]['full'] for p in ps if slot in p['gear'] and p['gear'][slot]['full'])
-    return c
+    c, nm = collections.Counter(), {}
+    for p in ps:
+        g = p['gear'].get(slot)
+        if g and g['full']:
+            k = norm(g['full']); c[k] += 1
+            nm.setdefault(k, collections.Counter())[g['full']] += 1
+    return collections.Counter({nm[k].most_common(1)[0][0]: v for k, v in c.items()})
 
 def bars(c, total, n=5):
     out = []
     for name, v in c.most_common(n):
-        out.append(f'<div class="bar"><span>{esc(name)}</span><span class="c">{v}명</span><span class="tr"><i style="width:{round(v/total*100) if total else 0}%"></i></span></div>')
+        out.append(f'<div class="bar"><span>{esc(name)}{buy(name, True)}</span><span class="c">{v}명</span><span class="tr"><i style="width:{round(v/total*100) if total else 0}%"></i></span></div>')
     return ''.join(out)
 
 def player_page(p, by_mouse, teammates):
@@ -192,13 +221,13 @@ def player_page(p, by_mouse, teammates):
             extra = f" <span class='sub'>{esc(x['desc'])}</span>" if x['desc'] else ''
             if k == 'monitor' and (p['refresh'] or p['res']):
                 extra += f"<br><span class='sub'>{esc(p['res'])} {esc(p['refresh'] + 'Hz' if p['refresh'] else '')}</span>"
-            rows.append(f"<tr><th>{l}</th><td><span class='m'>{esc(x['full'])}</span>{extra}</td></tr>")
+            rows.append(f"<tr><th>{l}</th><td><span class='m'>{esc(x['full'])}</span>{extra}<br>{buy(x['full'])}</td></tr>")
         else:
             rows.append(f"<tr><th>{l}</th><td class='sub'>확인 중</td></tr>")
-    same = [q for q in by_mouse.get(mouse, []) if q is not p][:12] if mouse else []
+    same = [q for q in by_mouse.get(norm(mouse), []) if q is not p][:12] if mouse else []
     same_html = ''
     if same:
-        same_html = f"<h2>{esc(mouse)} 쓰는 다른 선수</h2><p class='sub'>이 사이트에 정리된 선수 중 같은 마우스를 쓰는 선수 {len(by_mouse[mouse]) - 1}명 가운데 일부입니다.</p><div class='grid'>" + ''.join(
+        same_html = f"<h2>{esc(mouse)} 쓰는 다른 선수</h2><p class='sub'>이 사이트에 정리된 선수 중 같은 마우스를 쓰는 선수 {len(by_mouse[norm(mouse)]) - 1}명 가운데 일부입니다.</p><div class='grid'>" + ''.join(
             f"<a class='pc' href='{url(q)}'><b>{esc(disp(q))}</b><span>{esc(GAMES[q['game']])} · {esc(q['team'] or '팀 정보 없음')}</span></a>" for q in same) + "</div>"
     tm = [q for q in teammates if q is not p][:8]
     tm_html = ''
@@ -314,7 +343,7 @@ def main():
     by_mouse, by_team = collections.defaultdict(list), collections.defaultdict(list)
     for p in pages:
         m = p['gear'].get('mouse', {}).get('full')
-        if m: by_mouse[m].append(p)
+        if m: by_mouse[norm(m)].append(p)
         if p['team']: by_team[(p['game'], p['team'])].append(p)
     for p in pages:
         player_page(p, by_mouse, by_team.get((p['game'], p['team']), []))
