@@ -1,0 +1,99 @@
+"""리퀴피디아 공식 MediaWiki API로 선수 장비(Hardware table)를 받아 data/players.json에 저장한다.
+이용 규칙: 웹 화면 긁기 금지, API만 사용, 요청 사이 2초 이상, 식별 가능한 User-Agent, gzip.
+글 내용은 CC BY-SA 3.0 → 사이트에 출처 표시."""
+import json, os, re, sys, time, gzip, urllib.request, urllib.parse
+
+UA = 'ProGearNote/1.0 (https://rnrwndgur124-a11y.github.io/progearnote/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
+WIKIS = ['valorant', 'counterstrike', 'overwatch']
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
+KEEP = ('mouse-', 'keyboard-', 'pad-', 'headset-', 'monitor-')
+_last = [0.0]
+
+def api(wiki, params):
+    wait = 2.2 - (time.time() - _last[0])
+    if wait > 0:
+        time.sleep(wait)
+    q = urllib.parse.urlencode({**params, 'format': 'json'})
+    req = urllib.request.Request(f'https://liquipedia.net/{wiki}/api.php?{q}', headers={'User-Agent': UA, 'Accept-Encoding': 'gzip'})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+                if r.headers.get('Content-Encoding') == 'gzip':
+                    data = gzip.decompress(data)
+                _last[0] = time.time()
+                return json.loads(data)
+        except Exception as e:
+            _last[0] = time.time()
+            print(f'  retry {attempt + 1}: {e}', file=sys.stderr)
+            time.sleep(10 * (attempt + 1))
+    raise RuntimeError('API failed')
+
+def tpl(w, name):
+    m = re.search(r'\{\{\s*' + name, w, re.I)
+    if not m:
+        return None
+    i, d, j = m.start(), 0, m.start()
+    while j < len(w):
+        if w.startswith('{{', j):
+            d += 1; j += 2; continue
+        if w.startswith('}}', j):
+            d -= 1; j += 2
+            if d == 0:
+                break
+            continue
+        j += 1
+    return w[i:j]
+
+def params(t):
+    o = {}
+    if not t:
+        return o
+    body = re.sub(r'<ref[^>]*/>', '', t)
+    body = re.sub(r'<ref[\s\S]*?</ref>', '', body)
+    d, cur, parts, i = 0, '', [], 2
+    while i < len(body) - 2:
+        c2 = body[i:i + 2]
+        if c2 in ('{{', '[['):
+            d += 1; cur += c2; i += 2; continue
+        if c2 in ('}}', ']]'):
+            d -= 1; cur += c2; i += 2; continue
+        if body[i] == '|' and d == 0:
+            parts.append(cur); cur = ''; i += 1; continue
+        cur += body[i]; i += 1
+    parts.append(cur)
+    for p in parts[1:]:
+        k = p.find('=')
+        if k > 0:
+            o[p[:k].strip()] = p[k + 1:].strip()
+    return o
+
+def main():
+    out = {}
+    for wiki in WIKIS:
+        titles, cont = [], {}
+        while True:
+            j = api(wiki, {'action': 'query', 'list': 'embeddedin', 'eititle': 'Template:Hardware_table', 'einamespace': 0, 'eilimit': 500, **cont})
+            titles += [x['title'] for x in j['query']['embeddedin']]
+            if 'continue' not in j:
+                break
+            cont = {'eicontinue': j['continue']['eicontinue']}
+        print(wiki, len(titles), 'pages', file=sys.stderr)
+        rows = []
+        for i in range(0, len(titles), 50):
+            j = api(wiki, {'action': 'query', 'prop': 'revisions', 'rvprop': 'content', 'rvslots': 'main', 'titles': '|'.join(titles[i:i + 50])})
+            for p in j['query']['pages'].values():
+                wt = (p.get('revisions') or [{}])[0].get('slots', {}).get('main', {}).get('*', '')
+                inf = params(tpl(wt, 'Infobox player'))
+                hw = {k: v[:120] for k, v in params(tpl(wt, 'Hardware table')).items() if k.startswith(KEEP) or k in ('date', 'refresh-rate', 'w', 'h')}
+                rows.append({'t': p['title'], 'id': inf.get('id', p['title']), 'name': inf.get('name', ''), 'rom': inf.get('romanized_name', ''),
+                             'lid': inf.get('localid', ''), 'country': inf.get('country', ''), 'status': inf.get('status', ''), 'team': inf.get('team', ''), 'hw': hw})
+        out[wiki] = rows
+    if sum(len(v) for v in out.values()) < 500:
+        sys.exit('too few players, keeping old data')
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('saved', {k: len(v) for k, v in out.items()}, file=sys.stderr)
+
+if __name__ == '__main__':
+    main()
