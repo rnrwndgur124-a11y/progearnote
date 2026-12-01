@@ -240,7 +240,7 @@ def home(all_ps, pages):
     card = lambda p: f"<a class='pc' href='{url(p)}'><b>{esc(disp(p))}</b><span>{esc(GAMES[p['game']])} · {esc(p['team'] or '팀 정보 없음')}</span><span>{esc(p['gear'].get('mouse', {}).get('full', ''))}</span></a>"
     body = f"""<section class="hero"><div class="wrap"><h1>프로게이머는 뭘로 할까?</h1>
 <p class="lead">발로란트·CS2·오버워치 2 프로 선수 {tot}명의 마우스·키보드·모니터를 한국어로. 선수마다 정보 확인 날짜와 출처를 같이 적습니다.</p>
-<div class="search"><input id="q" type="search" placeholder="선수 이름 (예: 메테오, MaKo, s1mple)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
+<div class="search"><input id="q" type="search" placeholder="선수 닉네임 또는 본명 (예: MaKo, 김명관, s1mple)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
 <div class="chips"><a class="chip" href="{ROOT}val/">발로란트</a><a class="chip" href="{ROOT}cs/">CS2</a><a class="chip" href="{ROOT}ow/">오버워치 2</a><a class="chip" href="{ROOT}sens/">감도 변환기</a></div></div></section>
 <main class="wrap"><h2>프로들이 제일 많이 쓰는 장비</h2><p class="sub">세 게임 {tot}명 기준.</p><div class="rows">{ranks}</div>
 <h2>한국 선수 장비</h2><div class="grid">{''.join(card(p) for p in picks)}</div>
@@ -251,7 +251,7 @@ const e=s=>String(s||'').replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&g
 async function load(){{if(D)return D;try{{D=await (await fetch(R+'search.json')).json();}}catch(x){{D=[];}}return D;}}
 q.addEventListener('input',async()=>{{const v=q.value.trim().toLowerCase();if(!v){{out.innerHTML='';return;}}const d=await load();
 const m=d.filter(x=>(x[1]+' '+x[2]+' '+x[3]).toLowerCase().includes(v)).slice(0,12);
-out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b> ${{x[2]?'('+e(x[2])+')':''}} <span style="color:#9aa0aa">· ${{e(x[4])}} · ${{e(x[5])}}</span></a>`).join(''):'<p class="sub" style="color:#9aa0aa">아직 없는 선수예요.</p>';}});}}
+out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b> ${{x[2]?'('+e(x[2])+')':''}} <span style="color:#9aa0aa">· ${{e(x[4])}}${{x[5]?' · '+e(x[5]):''}}</span></a>`).join(''):'<p class="sub" style="color:#9aa0aa">아직 없는 선수예요.</p>';}});}}
 </script>"""
     write(ROOT, shell(f"{SITE} — 프로게이머 마우스·키보드·모니터 장비 모음 (발로란트·CS2·오버워치)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 한국어로 정리. 한국 선수 장비, 가장 많이 쓰는 장비 순위, 감도 변환기.", ROOT, body,
         ld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "ko"}))
