@@ -44,3 +44,22 @@ jobs:
     steps:
       - id: d
         uses: actions/deploy-pages@v4
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: 검색엔진에 새 주소 알리기(IndexNow — 빙·네이버)
+        run: |
+          sleep 60
+          python3 - <<'PY'
+          import json, urllib.request
+          key = '7f3c9a1e5b2d4f8a9c6e0b1d2a3f4e5c'
+          urls = urllib.request.urlopen('https://progearnote.com/indexnow-urls.txt').read().decode().split()[:10000]
+          body = json.dumps({'host': 'progearnote.com', 'key': key, 'keyLocation': f'https://progearnote.com/{key}.txt', 'urlList': urls}).encode()
+          for ep in ('https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow'):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(ep, data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), timeout=60)
+                  print(ep, r.status)
+              except Exception as e:
+                  print(ep, 'error', e)
+          PY

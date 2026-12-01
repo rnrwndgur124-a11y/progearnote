@@ -1,0 +1,51 @@
+"""검색 키워드용 한국어 표기. 사람들이 실제로 치는 말."""
+BRAND_KO = {'logitech': '로지텍', 'razer': '레이저', 'zowie': '조위', 'benq': '벤큐', 'steelseries': '스틸시리즈', 'hyperx': '하이퍼엑스',
+ 'wooting': '우팅', 'corsair': '커세어', 'ducky': '덕키', 'vaxee': '박시', 'pulsar': '펄사', 'lamzu': '람주', 'finalmouse': '파이널마우스',
+ 'asus': '에이수스', 'alienware': '에일리언웨어', 'sennheiser': '젠하이저', 'bose': '보스', 'artisan': '아티산', 'endgame gear': '엔드게임기어',
+ 'glorious': '글로리어스', 'xtrfy': '엑스트파이', 'ninjutso': '닌주츠', 'lethal gaming gear': 'LGG', 'cooler master': '쿨러마스터', 'roccat': '로캣',
+ 'msi': 'MSI', 'samsung': '삼성', 'lg': 'LG', 'viewsonic': '뷰소닉', 'aoc': '알파스캔 AOC', 'keychron': '키크론', 'varmilo': '바밀로',
+ 'leopold': '레오폴드', 'audio-technica': '오디오테크니카', 'beyerdynamic': '베이어다이나믹', 'sony': '소니', 'apple': '애플', 'shure': '슈어',
+ 'moondrop': '문드롭', 'truthear': '트루이어', 'g-wolves': '지울브스', 'zaopin': '자오핀', 'mchose': '엠초즈', 'wlmouse': 'WL마우스',
+ 'sharkoon': '샤콘', 'hp': 'HP', 'acer': '에이서', 'gigabyte': '기가바이트', 'philips': '필립스', 'cherry': '체리', 'filco': '필코',
+ 'mionix': '미오닉스', 'fnatic': '프나틱', 'turtle beach': '터틀비치', 'jbl': 'JBL', 'astro': '아스트로', 'xiaomi': '샤오미'}
+# norm() 키 기준 제품 별명
+PRODUCT_KO = {
+ 'logitechgproxsuperlight': '지슈라, 지프로 슈퍼라이트, 로지텍 슈퍼라이트',
+ 'logitechgproxsuperlight2': '지슈라2, 슈퍼라이트2, 로지텍 지슈라 2',
+ 'logitechgproxsuperlight2dex': '지슈라2 덱스, 슈퍼라이트2 DEX',
+ 'logitechgprowireless': '지프로 무선, 지프로 와이어리스, 로지텍 G PRO 무선',
+ 'logitechgpro': '로지텍 지프로',
+ 'logitechg703': '로지텍 G703',
+ 'zowieec2a': '조위 EC2-A, EC2', 'zowieec2b': '조위 EC2-B, EC2', 'zowieec2c': '조위 EC2-C, EC2', 'zowieec2cw': '조위 EC2-CW 무선',
+ 'zowieec1a': '조위 EC1-A, EC1', 'zowiefk2': '조위 FK2', 'zowies2': '조위 S2', 'zowieza13': '조위 ZA13',
+ 'razerdeathadderv3pro': '데스애더 V3 프로, 데브삼프, 레이저 데스애더', 'razerviperv3pro': '바이퍼 V3 프로, 바브삼프, 레이저 바이퍼',
+ 'razerviperultimate': '바이퍼 얼티밋, 바얼', 'razerviperv2pro': '바이퍼 V2 프로, 바브이프',
+ 'wooting60he': '우팅 60HE, 우팅 래피드 트리거', 'wooting60he+': '우팅 60HE+', 'wooting80he': '우팅 80HE',
+ 'steelseriesapexprotkl': '에이펙스 프로 TKL, 스틸시리즈 래피드 트리거',
+ 'logitechg640': '로지텍 G640 마우스패드', 'steelseriesqckheavy': 'QcK 헤비, 큐케이 헤비', 'steelseriesqck+': 'QcK+, 큐케이 플러스',
+ 'zowiegsr': '조위 G-SR 패드', 'zowiegsrse': '조위 G-SR-SE, 지에스알 SE', 'artisanzero': '아티산 제로, 아티잔 제로',
+ 'artisanhayate': '아티산 하야테', 'vaxeepa': '박시 PA 패드', 'razergigantusv2': '기간투스 V2',
+ 'hyperxcloudii': '하이퍼엑스 클라우드2, 클라우드 투', 'hyperxcloudalpha': '클라우드 알파', 'hyperxcloudiii': '클라우드3',
+ 'logitechgprox': '로지텍 G PRO X', 'sennheisergamezero': '젠하이저 게임제로',
+ 'zowiexl2546': '조위 2546, 240Hz 모니터', 'zowiexl2546k': '조위 2546K, 240Hz 모니터', 'zowiexl2566k': '조위 2566K, 360Hz 모니터',
+ 'zowiexl2540': '조위 2540, 240Hz', 'zowiexl2540k': '조위 2540K', 'zowiexl2411p': '조위 2411P, 144Hz', 'zowiexl2586x': '조위 2586X, 540Hz 모니터',
+}
+# '게임:아이디소문자' → 한국어로 부르는 이름
+NICK_KO = {
+ 'valorant:tenz': '텐지', 'valorant:aspas': '아스파스', 'valorant:demon1': '데몬원', 'valorant:yay': '예이', 'valorant:mako': '마코',
+ 'valorant:stax': '스택스', 'valorant:rb': '알비', 'valorant:zest': '제스트', 'valorant:buzz': '버즈', 'valorant:t3xture': '텍스처',
+ 'valorant:lakia': '라키아', 'valorant:munchkin': '먼치킨', 'valorant:sayaplayer': '사야플레이어', 'valorant:chronicle': '크로니클',
+ 'valorant:derke': '더크', 'valorant:jinggg': '징', 'valorant:sacy': '새시', 'valorant:less': '레스', 'valorant:cned': '씨네드',
+ 'valorant:boaster': '부스터', 'valorant:zekken': '제켄', 'valorant:cryocells': '크라이오셀스', 'valorant:alfajer': '알파제르',
+ 'valorant:kaajak': '카작', 'valorant:primmie': '프리미', 'valorant:f0rsaken': '포세이큰', 'valorant:suygetsu': '수이게츠',
+ 'counterstrike:s1mple': '심플', 'counterstrike:zywoo': '자이우', 'counterstrike:niko': '니코', 'counterstrike:m0nesy': '모네시',
+ 'counterstrike:ropz': '롭즈', 'counterstrike:sh1ro': '시로', 'counterstrike:twistzz': '트위스츠', 'counterstrike:broky': '브로키',
+ 'counterstrike:karrigan': '카리건', 'counterstrike:electronic': '일렉트로닉', 'counterstrike:b1t': '빗', 'counterstrike:jame': '제임',
+ 'counterstrike:glow': '글로우', 'counterstrike:stewie2k': '스튜이2K', 'counterstrike:tarik': '타릭', 'counterstrike:elige': '엘리지',
+ 'overwatch:carpe': '카르페', 'overwatch:profit': '프로핏', 'overwatch:lip': '립', 'overwatch:jjonak': '쪼낙', 'overwatch:gesture': '제스처',
+ 'overwatch:saebyeolbe': '새별비', 'overwatch:shu': '슈', 'overwatch:viol2t': '바이올렛', 'overwatch:mano': '마노',
+ 'overwatch:sinatraa': '시나트라', 'overwatch:leaf': '리프', 'overwatch:kevster': '케브스터',
+ 'pubg:shroud': '슈라우드', 'pubg:heaven': '헤븐', 'apexlegends:imperialhal': '임페리얼할',
+}
+GAME_ALIAS = {'valorant': '발로, 발로란트', 'counterstrike': 'CS2, 카스, 카운터스트라이크', 'pubg': '배그, 배틀그라운드',
+ 'overwatch': '옵치, 오버워치', 'apexlegends': '에펙, 에이펙스', 'rainbowsix': '레식, 레인보우식스'}
