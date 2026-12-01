@@ -27,7 +27,7 @@ COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '
 esc = lambda s: html.escape(str(s or ''), quote=True)
 LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang.json')
 INDEXNOW_KEY = '7f3c9a1e5b2d4f8a9c6e0b1d2a3f4e5c'
-NAVER_VERIFY = ''  # 네이버 서치어드바이저 HTML 태그 content 값
+NAVER_VERIFY = 'd3eff838f9d792223588342958e185a3323a6171'  # 네이버 서치어드바이저 HTML 태그 content 값
 DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
 
 def norm(full):
