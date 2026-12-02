@@ -878,10 +878,11 @@ def home_extra(all_ps, pages):
 def main():
     os.makedirs(OUT, exist_ok=True)
     ps = load()
-    have = {p['game'] for p in ps}
+    have = collections.Counter(p['game'] for p in ps if page_worthy(p))
     for g in list(GAMES):
-        if g not in have:
+        if have[g] < 10:
             del GAMES[g]
+    ps = [p for p in ps if p['game'] in GAMES]
     pages = [p for p in ps if page_worthy(p)]
     # 출력 폴더 정리(.git 보존)
     for n in os.listdir(OUT):
