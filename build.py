@@ -163,6 +163,23 @@ def img_for(full, slot, cls='pimg'):
         return f"<img class='{cls} real' src='{esc(u)}' alt='{esc(full)}' loading='lazy' referrerpolicy='no-referrer'>"
     return f"<img class='{cls}' src='{ROOT}img/{slot}.svg' alt='' loading='lazy'>"
 
+try:
+    FURN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'furniture.json'), encoding='utf-8'))
+except Exception:
+    FURN = {'products': {}, 'teams': [], 'events': []}
+TEAM_CHAIR = {a: t for t in FURN['teams'] for a in t['alias']}
+
+def fimg(key, cls='pimg'):
+    u = IMGS.get(key)
+    slot = 'desk' if FURN['products'].get(key, {}).get('kind') == 'desk' else 'chair'
+    if u:
+        return f"<img class='{cls} real' src='{esc(u)}' alt='{esc(FURN['products'][key]['name'])}' loading='lazy' referrerpolicy='no-referrer'>"
+    return f"<img class='{cls}' src='{ROOT}img/{slot}.svg' alt='' loading='lazy'>"
+
+def fbuy(key, small=False):
+    pr = FURN['products'][key]
+    return buy(pr['name'], small)
+
 def gear_url(full):
     x = PRODUCTS.get(norm(full))
     return f"{ROOT}gear/{x['slug']}/" if x else ''
@@ -340,6 +357,7 @@ a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2
 .ri a.buy,.ri a.buy.sm{background:none;box-shadow:none;color:var(--ac2);animation:buyPulse 1.6s ease-in-out infinite}
 @keyframes buyPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.09);box-shadow:0 6px 22px rgba(255,77,90,.7)}}
 @media(prefers-reduced-motion:reduce){a.buy{animation:none}}
+.chairbox{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:center;padding:18px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln)}.chairbox h3{margin:6px 0}.chairbox .gimg{margin:0}.tagx{font-size:12px;padding:3px 9px;border-radius:99px;background:var(--s2);border:1px solid var(--ln2);color:var(--mut)}@media(max-width:700px){.chairbox{grid-template-columns:1fr}}
 .mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
@@ -362,7 +380,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=6">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
@@ -429,6 +447,12 @@ def player_page(p, by_mouse, teammates):
     i_ = same_game.index(p)
     pv_, nx_ = same_game[i_ - 1], same_game[(i_ + 1) % len(same_game)]
     nav_html = f"<div class='pn'><a href='{url(pv_)}'>← {esc(pv_['id'])}</a><a href='{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}'>⚔ 다른 선수와 장비 비교</a><a href='{url(nx_)}'>{esc(nx_['id'])} →</a></div>"
+    tc = TEAM_CHAIR.get((p['team'] or '').lower())
+    chair_html = ''
+    if tc:
+        pr = FURN['products'][tc['p']]
+        chair_html = (f"<section class='sec'><div class='chairbox'>{fimg(tc['p'], 'gimg')}<div><div class='mut'>🪑 {esc(tc['team'])} 공식 의자 파트너{(' · ' + esc(tc['year'])) if tc['year'] else ''}</div>"
+                      f"<h3>{esc(pr['ko'])}</h3><p class='mut'>{esc(pr['name'])} — 팀이 선수들에게 제공하는 의자 브랜드입니다. 선수 개인 선택과 다를 수 있어요.</p>{fbuy(tc['p'])} <a class='more' href='{ROOT}chair/'>프로 의자·책상 전체 보기 →</a></div></div></section>")
     tm = [q for q in teammates if q is not p][:8]
     tm_html = ''
     if tm:
@@ -440,7 +464,7 @@ def player_page(p, by_mouse, teammates):
 <p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
@@ -880,6 +904,35 @@ def home_extra(all_ps, pages):
     today_html = f"<div class='today'>{avatar(tp)}<div><div class='mut'>오늘의 프로 · {TODAY[5:].replace('-', '/')}</div><h3><a href='{url(tp)}'>{esc(disp(tp))}</a></h3><div class='mut'>{esc(GAMES[tp['game']])}{(' · ' + esc(tp['team'])) if tp['team'] else ''}</div><ul>" + ''.join(f"<li>{ICON[k].replace('<svg', '<svg width=14 height=14')} {glink(tp['gear'][k]['full'])}</li>" for k, _ in SLOTS if k in tp['gear']) + "</ul></div></div>"
     return stars_html, tops_html, today_html, feed_html(recent_people(pages, 8))
 
+def chair_page(pages):
+    path = f"{ROOT}chair/"
+    P = FURN['products']
+    ev = ''.join(f"<div class='top1'>{fimg(e['p'], 'timg')}<div class='k'>🏆 대회 무대 의자</div><div class='n'>{esc(e['name'])}</div><div class='mut'>{esc(P[e['p']]['ko'])}</div><a class='mut' href='{esc(e['src'])}' rel='nofollow noopener' target='_blank'>공식 발표 보기 ↗</a>{fbuy(e['p'], True)}</div>" for e in FURN['events'])
+    cards = []
+    for k, pr in P.items():
+        teams = [t for t in FURN['teams'] if t['p'] == k]
+        cards.append(f"<div class='gc'>{fimg(k, 'gimg')}<div class='gc-ic'>{'🖥 책상' if pr['kind'] == 'desk' else '🪑 의자'}</div><div class='m'>{esc(pr['ko'])}</div><div class='d'>{esc(pr['name'])}</div><p class='mut' style='margin:8px 0'>{esc(pr['note'])}</p>"
+                     + (f"<div class='chips' style='margin:6px 0 8px'>{''.join(f'<span class=tagx>{esc(t[chr(116)+chr(101)+chr(97)+chr(109)])}</span>' for t in teams)}</div>" if teams else '') + f"{fbuy(k)}</div>")
+    byteam = {}
+    for p in pages:
+        t = TEAM_CHAIR.get((p['team'] or '').lower())
+        if t: byteam.setdefault(t['team'], []).append(p)
+    rows = ''.join(f"<tr><td><b>{esc(t['team'])}</b></td><td>{esc(P[t['p']]['ko'])}</td><td class='c'>{esc(t['year'] or '-')}</td><td><a href='{esc(t['src'])}' rel='nofollow noopener' target='_blank'>출처 ↗</a></td><td>{''.join(f'<a href={url(q)}>{esc(q[chr(105)+chr(100)])}</a> ' for q in byteam.get(t['team'], [])[:6])}</td></tr>" for t in FURN['teams'])
+    qas = [("프로게이머들은 어떤 의자를 쓰나요?", "LoL 월즈·MSI·LCK와 발로란트 VCT, e스포츠 월드컵 무대에는 시크릿랩 타이탄 에보가 공식 의자로 놓입니다. 팀별로는 T1·Vitality는 시크릿랩, G2는 허먼밀러, Fnatic·NAVI·디플러스 기아는 앤다시트, 젠지·KT는 시디즈 GC PRO를 공식 의자로 씁니다."),
+           ("T1(페이커) 의자는 뭔가요?", "T1은 2019년부터 시크릿랩과 공식 의자 파트너이고, 시크릿랩 T1 에디션 의자가 따로 나와 있습니다."),
+           ("한국 e스포츠 국가대표 의자는?", "시디즈 GC PRO입니다. 항저우 아시안게임 국가대표 연습실에 들어갔고, 2026 나고야 아시안게임용으로 GC PRO 리뉴얼이 나왔습니다."),
+           ("프로들이 가장 많이 쓰는 의자 1위는?", "레이저는 2026년 3월 ProSettings 집계에서 레이저 이스커 V2가 프로 사용 1위라고 발표했습니다. 대회 무대 공식 의자로는 시크릿랩 타이탄 에보가 가장 많이 쓰입니다.")]
+    fh, fld = faq(qas)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 의자·책상</div><h1>프로게이머 <em>의자·책상</em></h1>
+<p class="lead">프로팀과 세계 대회가 공식으로 쓰는 게이밍 의자와 책상입니다. 팀·대회의 공식 발표로 확인한 것만 적고, 출처를 함께 달았습니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>선수들이 실제 경기에서 앉는 의자</p></div></div><div class="tops">{ev}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>프로팀이 쓰는 의자·책상</h2><p>브랜드별로 어떤 팀이 쓰는지</p></div></div><div class="gear">{''.join(cards)}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>팀별 공식 의자 파트너</h2><p>발표 연도 기준. 후원은 해마다 바뀔 수 있어요.</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>의자</th><th>발표</th><th>출처</th><th>우리 사이트 선수</th></tr></thead><tbody>{rows}</tbody></table></div></section>
+{fh}<p class="note">팀 공식 의자는 팀이 후원사에게서 받아 쓰는 의자로, 선수 개인이 집에서 쓰는 의자와 다를 수 있습니다.</p></main>"""
+    write(path, shell(f"프로게이머 의자·책상 — 페이커(T1)·젠지·대회 공식 게이밍 의자 총정리 ({SITE})", "프로게이머가 쓰는 게이밍 의자와 책상. 월즈·MSI·LCK·VCT 공식 의자 시크릿랩 타이탄 에보, T1·G2·Fnatic·젠지·KT 팀별 공식 의자(허먼밀러·앤다시트·시디즈 GC PRO)와 출처.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 의자·책상", path)])], keywords="프로게이머 의자, 게이밍 의자 추천, 페이커 의자, T1 의자, 시크릿랩 타이탄 에보, 허먼밀러 엠바디 게이밍, 시디즈 GC PRO, 앤다시트, 레이저 이스커 V2, 프로게이머 책상, 모션 데스크, 롤드컵 의자"))
+    return path
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     ps = load()
@@ -923,7 +976,7 @@ def main():
     extra_urls = [product_page(x, pages_set, ps) for x in PRODUCTS.values()]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages)]
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)]
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
     for p in ps:
         for k in p['gear']:

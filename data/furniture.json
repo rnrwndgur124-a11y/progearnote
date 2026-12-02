@@ -1,0 +1,39 @@
+{
+ "products": {
+  "secretlabtitanevo": {"name": "Secretlab TITAN Evo", "ko": "시크릿랩 타이탄 에보", "kind": "chair", "note": "LoL·발로란트 세계 대회와 EWC 공식 의자, T1·Vitality 등 팀 공식 의자"},
+  "razeriskurv2": {"name": "Razer Iskur V2", "ko": "레이저 이스커 V2", "kind": "chair", "note": "레이저 발표: 2026년 3월 ProSettings 집계 프로 사용 1위 의자"},
+  "andaseatkaiser4": {"name": "AndaSeat Kaiser 4", "ko": "앤다시트 카이저 4", "kind": "chair", "note": "Fnatic·NAVI·NRG·FlyQuest·JDG·디플러스 기아 공식 의자 브랜드 (NRG 에디션이 카이저 4)"},
+  "hermanmillerembodygaming": {"name": "Herman Miller x Logitech G Embody Gaming", "ko": "허먼밀러 엠바디 게이밍", "kind": "chair", "note": "G2·Complexity 공식 의자, 2022 ALGS(에이펙스 세계 대회) 공식 의자"},
+  "hermanmillervantum": {"name": "Herman Miller Vantum Gaming", "ko": "허먼밀러 반텀", "kind": "chair", "note": "허먼밀러 게이밍 의자(엠바디보다 낮은 가격대)"},
+  "sidizgcpro": {"name": "SIDIZ GC PRO", "ko": "시디즈 GC PRO", "kind": "chair", "note": "e스포츠 국가대표(항저우·나고야 아시안게임)·젠지·KT 롤스터·광동 프릭스 공식 의자"},
+  "secretlabmagnuspro": {"name": "Secretlab MAGNUS Pro", "ko": "시크릿랩 매그너스 프로 (모션 데스크)", "kind": "desk", "note": "시크릿랩 대회 무대 표준 세팅의 높이 조절 책상"}
+ },
+ "teams": [
+  {"team": "T1", "alias": ["t1"], "p": "secretlabtitanevo", "year": "2019", "src": "https://blog.secretlab.co/stories/secretlab-t1/"},
+  {"team": "Team Vitality", "alias": ["team vitality", "vitality"], "p": "secretlabtitanevo", "year": "", "src": "https://vitality.gg/en/partnership/team-vitality-names-secretlab-as-official-gaming-chair-partner/"},
+  {"team": "Cloud9", "alias": ["cloud9", "c9"], "p": "secretlabtitanevo", "year": "2018", "src": "https://blog.secretlab.co/stories/secretlab-the-chair-of-c9ampions/"},
+  {"team": "Team Secret", "alias": ["team secret"], "p": "secretlabtitanevo", "year": "2018", "src": "https://blog.secretlab.co/stories/team-secret-secretlab-announce-partnership/"},
+  {"team": "Astralis", "alias": ["astralis"], "p": "secretlabtitanevo", "year": "2020 이전", "src": "https://blog.secretlab.co/stories/secretlab-g2/"},
+  {"team": "Team Liquid", "alias": ["team liquid"], "p": "secretlabtitanevo", "year": "2022 보도", "src": "https://chairsfx.com/gaming-chair-news/team-spirit-secretlab/"},
+  {"team": "Team Spirit", "alias": ["team spirit"], "p": "secretlabtitanevo", "year": "2022 보도", "src": "https://chairsfx.com/gaming-chair-news/team-spirit-secretlab/"},
+  {"team": "G2 Esports", "alias": ["g2 esports", "g2 ares", "g2"], "p": "hermanmillerembodygaming", "year": "2022", "src": "https://news.millerknoll.com/2022-07-20-G2-Esports-Partners-With-Herman-Miller-to-Deliver-the-Ultimate-Gaming-Experience"},
+  {"team": "Complexity", "alias": ["complexity", "complexity gaming"], "p": "hermanmillerembodygaming", "year": "2019", "src": "https://www.oneesports.gg/gaming-accessories/herman-miller-partners-up-with-complexity-gaming/"},
+  {"team": "Fnatic", "alias": ["fnatic"], "p": "andaseatkaiser4", "year": "2020", "src": "https://fnatic.com/news/andaseat-join"},
+  {"team": "Natus Vincere", "alias": ["natus vincere", "navi"], "p": "andaseatkaiser4", "year": "", "src": "https://www.andaseat.com/blogs/news/andaseat-and-fnatic-esport-team-renew-strategic-partnership"},
+  {"team": "NRG", "alias": ["nrg", "nrg esports"], "p": "andaseatkaiser4", "year": "2025", "src": "https://www.andaseat.com/blogs/news/andaseat-and-nrg-esports-unveil-their-official-co-branded-gaming-chair"},
+  {"team": "FlyQuest", "alias": ["flyquest", "flyquest red"], "p": "andaseatkaiser4", "year": "2023 (의자+책상)", "src": "https://www.andaseat.com/blogs/news/andaseat-and-flyquest-announce-groundbreaking-partnership"},
+  {"team": "JD Gaming", "alias": ["jd gaming", "jdg"], "p": "andaseatkaiser4", "year": "2023", "src": "https://www.andaseat.com/blogs/news/andaseat-partners-with-jd-gaming"},
+  {"team": "Excel Esports", "alias": ["excel esports", "excel"], "p": "andaseatkaiser4", "year": "2021", "src": "https://europeangaming.eu/portal/latest-news/2021/06/02/93529/andaseat-becomes-excel-esports-official-gaming-chair-supplier/"},
+  {"team": "Dplus KIA", "alias": ["dplus kia", "dplus"], "p": "andaseatkaiser4", "year": "2026", "src": "https://www.andaseat.com/blogs/news/andaseat-announces-official-partnership-with-dplus-kia-advancing-player-centric-esports-environments"},
+  {"team": "Gen.G", "alias": ["gen.g", "geng"], "p": "sidizgcpro", "year": "2023", "src": "https://www.newswire.co.kr/newsRead.php?no=976524"},
+  {"team": "KT Rolster", "alias": ["kt rolster"], "p": "sidizgcpro", "year": "2023", "src": "https://www.newswire.co.kr/newsRead.php?no=976524"},
+  {"team": "광동 프릭스", "alias": ["kwangdong freecs"], "p": "sidizgcpro", "year": "2023", "src": "https://www.newswire.co.kr/newsRead.php?no=976524"}
+ ],
+ "events": [
+  {"name": "LoL 세계 대회·리그 (월즈·MSI·LCK·LEC 등)", "p": "secretlabtitanevo", "src": "https://secretlab.eu/pages/lolesports"},
+  {"name": "발로란트 e스포츠 세계 대회(VCT)", "p": "secretlabtitanevo", "src": "https://Secretlab.co/pages/valorantesports"},
+  {"name": "e스포츠 월드컵(EWC) 2025·2026", "p": "secretlabtitanevo", "src": "https://www.esportsworldcup.com/en/news/ewcf-renews-partnership-with-secretlab"},
+  {"name": "에이펙스 세계 대회 ALGS (2022)", "p": "hermanmillerembodygaming", "src": "https://news.millerknoll.com/2022-07-07-Herman-Miller-Named-Official-Partner-Of-EAs-APEX-Legends-Global-Series-Championship"},
+  {"name": "한국 e스포츠 국가대표 (항저우·나고야 아시안게임)", "p": "sidizgcpro", "src": "https://www.inven.co.kr/webzine/news/?news=320570&site=it"}
+ ]
+}
