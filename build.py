@@ -12,8 +12,8 @@ ROOT = '/'
 BASE = ORIGIN + ROOT
 NOW_ISO = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).replace(microsecond=0).isoformat().replace('+00:00', '+09:00')
 TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
-GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈'}
-GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6'}
+GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈', 'starcraft2': '스타크래프트 2', 'starcraft': '스타크래프트', 'warcraft': '워크래프트 3', 'ageofempires': '에이지 오브 엠파이어', 'stormgate': '스톰게이트'}
+GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6', 'starcraft2': 'sc2', 'starcraft': 'sc', 'warcraft': 'wc3', 'ageofempires': 'aoe', 'stormgate': 'sg'}
 SLOTS = [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드'), ('headset', '헤드셋'), ('monitor', '모니터')]
 COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '일본', 'China': '중국', 'Taiwan': '대만', 'United States': '미국',
   'Canada': '캐나다', 'Brazil': '브라질', 'France': '프랑스', 'Germany': '독일', 'United Kingdom': '영국', 'Russia': '러시아', 'Ukraine': '우크라이나',
@@ -152,6 +152,17 @@ def prod_ko(full):
             return (b + ' ' + full[len(key):].strip()).strip()
     return full
 
+try:
+    IMGS = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang_img.json'), encoding='utf-8')).items()}
+except Exception:
+    IMGS = {}
+
+def img_for(full, slot, cls='pimg'):
+    u = IMGS.get(norm(full))
+    if u:
+        return f"<img class='{cls} real' src='{esc(u)}' alt='{esc(full)}' loading='lazy' referrerpolicy='no-referrer'>"
+    return f"<img class='{cls}' src='{ROOT}img/{slot}.svg' alt='' loading='lazy'>"
+
 def gear_url(full):
     x = PRODUCTS.get(norm(full))
     return f"{ROOT}gear/{x['slug']}/" if x else ''
@@ -182,8 +193,8 @@ ICON = {
  'headset': '<svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4.5" height="7" rx="2"/><rect x="16.5" y="13" width="4.5" height="7" rx="2"/></svg>',
  'monitor': '<svg viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M9 20.5h6M12 16.5v4"/></svg>',
 }
-NAV_NAME = {'pubg': '배그', 'apexlegends': '에이펙스', 'rainbowsix': '레식', 'overwatch': '오버워치'}
-GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'pubg': 'g-pubg', 'overwatch': 'g-ow', 'apexlegends': 'g-apex', 'rainbowsix': 'g-r6'}
+NAV_NAME = {'starcraft2': '스타2', 'starcraft': '스타', 'warcraft': '워3', 'ageofempires': 'AoE', 'stormgate': '스톰게이트', 'pubg': '배그', 'apexlegends': '에이펙스', 'rainbowsix': '레식', 'overwatch': '오버워치'}
+GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'pubg': 'g-pubg', 'overwatch': 'g-ow', 'apexlegends': 'g-apex', 'rainbowsix': 'g-r6', 'starcraft2': 'g-sc2', 'starcraft': 'g-sc', 'warcraft': 'g-wc3', 'ageofempires': 'g-aoe', 'stormgate': 'g-sg'}
 
 def age_note(p):
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
@@ -241,7 +252,7 @@ h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:-.03em;margin:0;font-weight:7
 .gt:after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:var(--gc);opacity:.13;filter:blur(10px)}
 .gt b{font-size:19px;letter-spacing:-.02em}.gt span{display:block;color:var(--mut);font-size:14px;margin-top:4px}
 .gt i{display:block;width:28px;height:3px;border-radius:3px;background:var(--gc);margin-bottom:16px}
-.g-val{--gc:var(--val)}.g-cs{--gc:var(--cs)}.g-ow{--gc:var(--ow)}.g-pubg{--gc:#f2c230}.g-apex{--gc:#da292a}.g-r6{--gc:#4f8bff}
+.g-val{--gc:var(--val)}.g-cs{--gc:var(--cs)}.g-ow{--gc:var(--ow)}.g-pubg{--gc:#f2c230}.g-apex{--gc:#da292a}.g-r6{--gc:#4f8bff}.g-sc2{--gc:#3fb6ff}.g-sc{--gc:#7c9cff}.g-wc3{--gc:#e0a83a}.g-aoe{--gc:#c98a4b}.g-sg{--gc:#9b6bff}
 .rank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .panel{background:var(--s1);border:1px solid var(--ln);border-radius:var(--r);padding:18px 18px 8px}
 .panel h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:15px;font-weight:650;color:var(--mut)}
@@ -318,6 +329,12 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}footer a{color:v
 .tool{padding:20px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln)}.tool label{display:block;font-size:13px;color:var(--mut);margin:12px 0 6px}.tool input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--ln2);background:var(--bg);color:var(--tx);font:inherit;font-size:15px}
 .dl{position:relative}.dl .opts{position:absolute;left:0;right:0;top:100%;z-index:5;background:var(--s2);border:1px solid var(--ln2);border-radius:10px;max-height:260px;overflow:auto}.dl .opts div{padding:10px 14px;cursor:pointer;font-size:14px}.dl .opts div:hover{background:var(--s1)}.dl .opts small{color:var(--mut);margin-left:6px}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.vsrow{display:grid;grid-template-columns:110px 1fr 1fr;gap:10px;padding:12px 14px;border-top:1px solid var(--ln);font-size:14px;align-items:center}.vsrow:first-child{border-top:0}.vsrow .k{color:var(--mut);font-size:13px}.vsrow .same{color:#7de0a8;font-weight:700}
+.gimg{width:100%;aspect-ratio:16/9;max-height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px;background:#111318}.gimg.real,.timg.real,.rimg.real,.himg.real{object-fit:contain;background:#fff}
+.timg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:6px;background:#111318}
+.rt{display:flex;gap:12px;align-items:center}.rimg{width:56px;height:42px;flex:none;border-radius:8px;object-fit:cover;background:#111318}
+.phero{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:center}.himg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:1px solid var(--ln);background:#111318}
+@media(max-width:600px){.rimg{width:40px;height:30px}.rt{gap:8px}.tbl .sub{display:none}.tbl th:nth-child(4),.tbl td:last-child{padding-left:0}}
+@media(max-width:860px){.phero{grid-template-columns:1fr}.himg{max-width:420px;order:-1}}
 .mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
@@ -338,13 +355,13 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=4">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=5">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
 <nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=2" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=3" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -386,7 +403,7 @@ def player_page(p, by_mouse, teammates):
             nk_ = norm(x['full']); n_ = cnt.get(nk_, 0)
             rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1 if n_ else 0
             share = f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
-            cards.append(f"<div class='gc'>{ic}<div class='m'>{glink(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{buy(x['full'])}</div>")
+            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{buy(x['full'])}</div>")
         else:
             cards.append(f"<div class='gc empty'>{ic}<div class='m'>확인 중</div></div>")
     same = [q for q in by_mouse.get(norm(mouse), []) if q is not p][:12] if mouse else []
@@ -533,6 +550,7 @@ def static_pages():
         write(f"{ROOT}{k}/", shell(f"{t} | {SITE}", f"{SITE} {t}", f"{ROOT}{k}/", body))
 
 SLOT_KO = dict(SLOTS)
+SLOT_OF = {}
 SLOT_KW = {'mouse': '게이밍 마우스 추천, 프로게이머 마우스, 프로들이 쓰는 마우스, 무선 마우스', 'keyboard': '게이밍 키보드 추천, 프로게이머 키보드, 래피드 트리거 키보드, 텐키리스',
   'pad': '마우스패드 추천, 프로게이머 마우스패드, 게이밍 패드', 'headset': '게이밍 헤드셋 추천, 프로게이머 헤드셋, FPS 헤드셋', 'monitor': '게이밍 모니터 추천, 프로게이머 모니터, 240Hz 모니터, 360Hz 모니터'}
 
@@ -548,7 +566,7 @@ def rank_table(c, n=30, show_ko=True):
     rows = []
     for i, (name, v) in enumerate(c.most_common(n), 1):
         ko = prod_ko(name)
-        rows.append(f"<tr><td class='n'>{i}</td><td>{glink(name)}{f'<div class=sub style=color:var(--mut);font-size:12.5px>{esc(ko)}</div>' if show_ko and ko != name else ''}</td><td class='c'>{v}명</td><td>{buy(name, True)}</td></tr>")
+        rows.append(f"<tr><td class='n'>{i}</td><td><div class='rt'>{img_for(name, SLOT_OF.get(norm(name), 'mouse'), 'rimg')}<div>{glink(name)}{f'<div class=sub style=color:var(--mut);font-size:12.5px>{esc(ko)}</div>' if show_ko and ko != name else ''}</div></div></td><td class='c'>{v}명</td><td>{buy(name, True)}</td></tr>")
     return "<div class='tw'><table class='tbl'><thead><tr><th>순위</th><th>제품</th><th>쓰는 선수</th><th></th></tr></thead><tbody>" + ''.join(rows) + "</tbody></table></div>"
 
 def slot_chips(prefix, cur):
@@ -572,6 +590,8 @@ def build_products(all_ps):
         while sl in used: sl += '-' + k
         used.add(sl)
         PRODUCTS[nk] = {'name': nm, 'slug': sl, 'slot': k, 'users': users}
+    for (k, nk) in groups:
+        SLOT_OF.setdefault(nk, k)
 
 def product_page(x, pages_set, all_ps):
     nm, k, users = x['name'], x['slot'], x['users']
@@ -599,9 +619,9 @@ def product_page(x, pages_set, all_ps):
            (f"{ko}와 같이 많이 쓰는 장비는?", ' / '.join(f"{l2}: {pair[l2][0][0]}" for l2 in pair) + '.' if pair else '자료가 부족합니다.')]
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
-<span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>
+<div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>
 <p class="lead">{lead}</p>{buy(nm)}
-<div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div></section>
+<div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common())}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
@@ -847,7 +867,7 @@ def home_extra(all_ps, pages):
     for k, l in SLOTS:
         c = gear_counts(all_ps, k); tot = sum(c.values()); top = c.most_common(4)
         n0, v0 = top[0]
-        tops.append(f"<div class='top1'><div class='k'>{ICON[k]}프로 {l} 1위</div><div class='n'>{glink(n0)}</div><div class='p'>{round(v0 / tot * 100)}%<small>{v0}명 사용</small></div><ol start='2'>" + ''.join(f"<li>{glink(n)} <span style='color:var(--mut2)'>{v}</span></li>" for n, v in top[1:]) + f"</ol>{buy(n0)}</div>")
+        tops.append(f"<div class='top1'>{img_for(n0, k, 'timg')}<div class='k'>{ICON[k]}프로 {l} 1위</div><div class='n'>{glink(n0)}</div><div class='p'>{round(v0 / tot * 100)}%<small>{v0}명 사용</small></div><ol start='2'>" + ''.join(f"<li>{glink(n)} <span style='color:var(--mut2)'>{v}</span></li>" for n, v in top[1:]) + f"</ol>{buy(n0)}</div>")
     tops_html = "<div class='tops'>" + ''.join(tops) + "</div>"
     day_i = int(datetime.date.fromisoformat(TODAY).toordinal())
     pool = [p for p in pages if len(p['gear']) >= 4 and p['status'].lower() == 'active']
@@ -858,6 +878,10 @@ def home_extra(all_ps, pages):
 def main():
     os.makedirs(OUT, exist_ok=True)
     ps = load()
+    have = {p['game'] for p in ps}
+    for g in list(GAMES):
+        if g not in have:
+            del GAMES[g]
     pages = [p for p in ps if page_worthy(p)]
     # 출력 폴더 정리(.git 보존)
     for n in os.listdir(OUT):
@@ -915,6 +939,7 @@ def main():
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'stat.js'), os.path.join(OUT, 'stat.js'))
+    shutil.copytree(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'img'), os.path.join(OUT, 'img'), dirs_exist_ok=True)
     items = [(f'{ROOT}{GAME_SHORT[g]}/', f'{GAMES[g]} 프로 선수 장비 모음', f'{GAMES[g]} 프로게이머가 쓰는 마우스·키보드·모니터와 많이 쓰는 장비 순위') for g in GAMES]
     recent = sorted([p for p in pages if p['date'][:4].isdigit()], key=lambda p: p['date'], reverse=True)[:60]
     items += [(url(p), f"{p['id']} 장비 — {GAMES[p['game']]}", ', '.join(p['gear'][k]['full'] for k, _ in SLOTS if k in p['gear'])) for p in recent]

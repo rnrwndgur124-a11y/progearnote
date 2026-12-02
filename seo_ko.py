@@ -45,7 +45,12 @@ NICK_KO = {
  'overwatch:carpe': '카르페', 'overwatch:profit': '프로핏', 'overwatch:lip': '립', 'overwatch:jjonak': '쪼낙', 'overwatch:gesture': '제스처',
  'overwatch:saebyeolbe': '새별비', 'overwatch:shu': '슈', 'overwatch:viol2t': '바이올렛', 'overwatch:mano': '마노',
  'overwatch:sinatraa': '시나트라', 'overwatch:leaf': '리프', 'overwatch:kevster': '케브스터',
- 'pubg:shroud': '슈라우드', 'pubg:heaven': '헤븐', 'apexlegends:imperialhal': '임페리얼할',
+ 'pubg:shroud': '슈라우드',
+ 'starcraft:flash': '플래시', 'starcraft:bisu': '비수', 'starcraft:jaedong': '제동', 'starcraft:light': '라이트', 'starcraft:rush': '러쉬', 'starcraft:soulkey': '소울키',
+ 'starcraft:larva': '라바', 'starcraft:mini': '미니', 'starcraft:snow': '스노우', 'starcraft:sharp': '샤프',
+ 'starcraft2:maru': '마루', 'starcraft2:serral': '세랄', 'starcraft2:rogue': '로그', 'starcraft2:dark': '다크', 'starcraft2:clem': '클렘', 'starcraft2:reynor': '레이너',
+ 'starcraft2:hero': '히어로', 'starcraft2:byun': '변', 'starcraft2:trap': '트랩', 'starcraft2:solar': '솔라', 'starcraft2:cure': '큐어',
+ 'warcraft:moon': '문', 'warcraft:lyn': '린', 'warcraft:happy': '해피', 'warcraft:infi': '인피', 'warcraft:grubby': '그러비', 'pubg:heaven': '헤븐', 'apexlegends:imperialhal': '임페리얼할',
 }
-GAME_ALIAS = {'valorant': '발로, 발로란트', 'counterstrike': 'CS2, 카스, 카운터스트라이크', 'pubg': '배그, 배틀그라운드',
+GAME_ALIAS = {'starcraft2': '스타2, 스타크래프트2, 스투', 'starcraft': '스타, 스타1, 브루드워, 스타크래프트 리마스터', 'warcraft': '워크3, 워3, 워크래프트3', 'ageofempires': 'AoE, 에이지 오브 엠파이어, 에오엠', 'stormgate': '스톰게이트', 'valorant': '발로, 발로란트', 'counterstrike': 'CS2, 카스, 카운터스트라이크', 'pubg': '배그, 배틀그라운드',
  'overwatch': '옵치, 오버워치', 'apexlegends': '에펙, 에이펙스', 'rainbowsix': '레식, 레인보우식스'}
