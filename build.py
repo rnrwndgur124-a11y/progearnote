@@ -125,7 +125,7 @@ def buy(full, small=False):
     if not u:
         return ''
     cls = 'buy sm' if small else 'buy'
-    return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">쿠팡 최저가<span aria-hidden="true">↗</span></a>'
+    return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡 최저가 보기<span aria-hidden="true">↗</span></a>'
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
@@ -335,6 +335,11 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}footer a{color:v
 .phero{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:center}.himg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:1px solid var(--ln);background:#111318}
 @media(max-width:600px){.rimg{width:40px;height:30px}.rt{gap:8px}.tbl .sub{display:none}.tbl th:nth-child(4),.tbl td:last-child{padding-left:0}}
 @media(max-width:860px){.phero{grid-template-columns:1fr}.himg{max-width:420px;order:-1}}
+a.buy{background:linear-gradient(135deg,#ff4d5a,#e0242f);border:0;color:#fff;font-weight:800;box-shadow:0 4px 14px rgba(255,77,90,.45);animation:buyPulse 1.6s ease-in-out infinite;transform-origin:left center}
+a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2a37);color:#fff;animation-play-state:paused;transform:scale(1.08)}
+.ri a.buy,.ri a.buy.sm{background:none;box-shadow:none;color:var(--ac2);animation:buyPulse 1.6s ease-in-out infinite}
+@keyframes buyPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.09);box-shadow:0 6px 22px rgba(255,77,90,.7)}}
+@media(prefers-reduced-motion:reduce){a.buy{animation:none}}
 .mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
@@ -355,7 +360,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=5">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=6">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
 <nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
