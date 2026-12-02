@@ -55,7 +55,8 @@
     }catch(e){el.innerHTML='<div style="font-size:11px;color:#ff7a84">운영자만 보임</div>집계 서버 응답 없음 · 눌러서 다시'}
   }
   unlock().then(function(){if(owner()){draw();setInterval(draw,60000);return}
-    count();ref();pqAdd(pkey());beat();setInterval(beat,120000);
+    count();ref();pqAdd(pkey());beat();
+    try{var hk='p_'+location.pathname.replace(/^\/+|\/+$/g,'').replace(/[^a-z0-9]/gi,'_');if(hk.length>2&&hk.length<120)commit([{transform:{document:DOC+'/pg_hot/'+kday(),fieldTransforms:[{fieldPath:hk,increment:{integerValue:'1'}}]}}])}catch(e){}setInterval(beat,120000);
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.buy');if(a){pqAdd('buy');pqFlush()}},true);
     document.addEventListener('visibilitychange',function(){if(!document.hidden){beat();vSince=Date.now()}else{dwFlush();pqFlush()}});
     addEventListener('pagehide',function(){dwFlush();pqFlush()})});
