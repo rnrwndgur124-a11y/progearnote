@@ -1,7 +1,7 @@
 """리퀴피디아 공식 MediaWiki API로 선수 장비(Hardware table)를 받아 data/players.json에 저장한다.
 이용 규칙: 웹 화면 긁기 금지, API만 사용, 요청 사이 2초 이상, 식별 가능한 User-Agent, gzip.
 글 내용은 CC BY-SA 3.0 → 사이트에 출처 표시."""
-import json, os, re, sys, time, gzip, urllib.request, urllib.parse
+import datetime, json, os, re, sys, time, gzip, urllib.request, urllib.parse
 
 UA = 'ProGearNote/1.0 (https://progearnote.com/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
 WIKIS = ['valorant', 'counterstrike', 'overwatch', 'pubg', 'apexlegends', 'rainbowsix']
@@ -68,6 +68,32 @@ def params(t):
             o[p[:k].strip()] = p[k + 1:].strip()
     return o
 
+SLOTS = ('mouse', 'keyboard', 'pad', 'headset', 'monitor')
+CHANGES = os.path.join(os.path.dirname(OUT), 'changes.json')
+
+def _full(hw, k):
+    return ' '.join(x for x in [hw.get(k + '-brand', '').strip(), hw.get(k + '-model', '').strip()] if x)
+
+def record_changes(old, new, day):
+    # 장비가 바뀐 선수를 data/changes.json 에 쌓는다 (최근 1000건)
+    try:
+        ch = json.load(open(CHANGES, encoding='utf-8'))
+    except Exception:
+        ch = []
+    seen = {(c['g'], c['t'], c['s'], c['to']) for c in ch}
+    for wiki, rows in new.items():
+        prev = {r['t']: r for r in old.get(wiki, [])}
+        for r in rows:
+            o = prev.get(r['t'])
+            if not o:
+                continue
+            for k in SLOTS:
+                a, b = _full(o.get('hw', {}), k), _full(r.get('hw', {}), k)
+                if a and b and a.lower() != b.lower() and (wiki, r['t'], k, b) not in seen:
+                    ch.append({'d': day, 'g': wiki, 't': r['t'], 's': k, 'from': a, 'to': b})
+    ch.sort(key=lambda c: c['d'], reverse=True)
+    json.dump(ch[:1000], open(CHANGES, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
 def main():
     out = {}
     for wiki in WIKIS:
@@ -94,6 +120,11 @@ def main():
     if sum(len(v) for v in out.values()) < 500:
         sys.exit('too few players, keeping old data')
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    try:
+        old = json.load(open(OUT, encoding='utf-8'))
+        record_changes(old, out, datetime.datetime.utcnow().strftime('%Y-%m-%d'))
+    except FileNotFoundError:
+        pass
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('saved', {k: len(v) for k, v in out.items()}, file=sys.stderr)
 
