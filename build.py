@@ -326,7 +326,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=1" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -469,6 +469,7 @@ def static_pages():
 <h2>라이선스</h2><p>선수 장비 정보 정리본은 원 출처와 같은 CC BY-SA 3.0 조건을 따릅니다.</p>"""),
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
 <h2>브라우저에 저장되는 정보</h2><p>감도 변환기에 넣은 값은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
+<h2>방문 통계</h2><p>몇 명이 왔는지, 어느 검색엔진에서 왔는지, 어떤 종류의 페이지를 봤는지를 개인을 알 수 없는 숫자로만 셉니다. 이름·IP 주소·기기 정보는 저장하지 않습니다.</p>
 <h2>광고와 쿠키</h2><p>이 사이트는 앞으로 Google 애드센스 등 제3자 광고와 제휴 링크를 사용할 수 있습니다. 이 경우 광고 회사가 쿠키를 사용해 관심 기반 광고를 보여 줄 수 있으며, 이용자는 Google 광고 설정에서 맞춤 광고를 끌 수 있습니다. 제휴 링크가 들어가는 경우 해당 페이지에 따로 표시합니다.</p>
 <h2>문의</h2><p>개인정보 관련 문의는 <a href="CONTACT">문의 페이지</a>를 이용해 주세요.</p>"""),
      'terms': ('이용약관', """<p>프로장비노트는 게임사, 대회 주최사, 팀, 선수, 장비 제조사와 관계없는 비공식 팬 사이트입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
@@ -724,6 +725,7 @@ def main():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
+    shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'stat.js'), os.path.join(OUT, 'stat.js'))
     items = [(f'{ROOT}{GAME_SHORT[g]}/', f'{GAMES[g]} 프로 선수 장비 모음', f'{GAMES[g]} 프로게이머가 쓰는 마우스·키보드·모니터와 많이 쓰는 장비 순위') for g in GAMES]
     recent = sorted([p for p in pages if p['date'][:4].isdigit()], key=lambda p: p['date'], reverse=True)[:60]
     items += [(url(p), f"{p['id']} 장비 — {GAMES[p['game']]}", ', '.join(p['gear'][k]['full'] for k, _ in SLOTS if k in p['gear'])) for p in recent]
