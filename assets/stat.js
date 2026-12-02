@@ -14,7 +14,7 @@
   var GS={val:1,cs:1,pubg:1,ow:1,apex:1,r6:1},SL={mouse:1,keyboard:1,pad:1,headset:1,monitor:1};
   function pkey(){var p=location.pathname.replace(/^\/+|\/+$/g,'').split('/');var a=p[0]||'',b=p[1]||'';
     if(!a)return 'home';if(GS[a])return !b?'g'+a:SL[b]?'s'+a:'p'+a;
-    return {gear:'gear',best:'best',kr:'kr',setup:'setup',brand:'brand',sens:'sens'}[a]||'other'}
+    return {gear:'gear',best:'best',kr:'kr',setup:'setup',brand:'brand',sens:'sens',match:'match',vs:'vs','new':'news'}[a]||'other'}
   function commit(w){return fetch(FS+':commit?key='+KEY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:w}),keepalive:true}).catch(function(){})}
   var PQ={},pqT=0;function pqAdd(k){PQ[k]=(PQ[k]||0)+1;if(!pqT)pqT=setTimeout(pqFlush,30000)}
   function pqFlush(){if(pqT){clearTimeout(pqT);pqT=0}var ks=Object.keys(PQ);if(!ks.length)return;var FT=ks.map(function(k){return {fieldPath:k,increment:{integerValue:String(PQ[k])}}});PQ={};commit([{transform:{document:DOC+'/pg_pv/'+kday(),fieldTransforms:FT}}])}
@@ -33,7 +33,7 @@
   function dwGet(o){return fetch(FS+'/pg_dw/'+kday(o)+'/h?pageSize=30&key='+KEY).then(function(r){return r.ok?r.json():{}}).then(function(j){var T=0,S=0;(j.documents||[]).forEach(function(d){var f=d.fields||{};T+=+((f.t||{}).integerValue||0);S+=+((f.s||{}).integerValue||0)});return S?{avg:T/S,n:S}:null}).catch(function(){return null})}
   function mmss(x){x=Math.round(x);return Math.floor(x/60)+'분 '+(x%60)+'초'}
   window.__pg={pvGet:pvGet,dwGet:dwGet,nowCount:nowCount};
-  var PN={home:'첫 화면',gear:'장비',best:'장비 순위',kr:'한국 선수',setup:'해상도',brand:'브랜드',sens:'감도 변환기',other:'기타'},GN={val:'발로',cs:'CS2',pubg:'배그',ow:'옵치',apex:'에펙',r6:'레식'};
+  var PN={home:'첫 화면',match:'내 장비 찾기',vs:'비교',news:'장비 소식',gear:'장비',best:'장비 순위',kr:'한국 선수',setup:'해상도',brand:'브랜드',sens:'감도 변환기',other:'기타'},GN={val:'발로',cs:'CS2',pubg:'배그',ow:'옵치',apex:'에펙',r6:'레식'};
   function pname(k){if(PN[k])return PN[k];var t=k[0],gk=k.slice(1);if(GN[gk])return GN[gk]+(t==='p'?' 선수':t==='s'?' 순위':' 메인');return k}
   async function draw(){
     var el=document.getElementById('ownerStat');
