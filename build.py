@@ -10,6 +10,7 @@ SITE = '프로장비노트'
 ORIGIN = 'https://progearnote.com'
 ROOT = '/'
 BASE = ORIGIN + ROOT
+NOW_ISO = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).replace(microsecond=0).isoformat().replace('+00:00', '+09:00')
 TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
 GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈'}
 GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6'}
@@ -384,7 +385,7 @@ def player_page(p, by_mouse, teammates):
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {same_html}{tm_html}
 <section class="sec"><a class="btn" href="{ROOT}sens/">이 선수처럼 감도 맞추기 · 감도 변환기 →</a></section></main>"""
-    ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": TODAY, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in [p['ko'], p['name'], p['rom']] if x]}},
+    ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in [p['ko'], p['name'], p['rom']] if x]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
             {"@type": "ListItem", "position": 2, "name": g + " 프로 장비", "item": f"{ORIGIN}{ROOT}{GAME_SHORT[p['game']]}/"},
