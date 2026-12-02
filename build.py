@@ -318,7 +318,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}footer a{color:v
 .tool{padding:20px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln)}.tool label{display:block;font-size:13px;color:var(--mut);margin:12px 0 6px}.tool input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--ln2);background:var(--bg);color:var(--tx);font:inherit;font-size:15px}
 .dl{position:relative}.dl .opts{position:absolute;left:0;right:0;top:100%;z-index:5;background:var(--s2);border:1px solid var(--ln2);border-radius:10px;max-height:260px;overflow:auto}.dl .opts div{padding:10px 14px;cursor:pointer;font-size:14px}.dl .opts div:hover{background:var(--s1)}.dl .opts small{color:var(--mut);margin-left:6px}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.vsrow{display:grid;grid-template-columns:110px 1fr 1fr;gap:10px;padding:12px 14px;border-top:1px solid var(--ln);font-size:14px;align-items:center}.vsrow:first-child{border-top:0}.vsrow .k{color:var(--mut);font-size:13px}.vsrow .same{color:#7de0a8;font-weight:700}
-.mut{font-size:13px;color:var(--mut)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
+.mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.tbl th,.tbl td{padding:9px 8px}.tbl{font-size:13.5px}.top .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px;gap:6px}nav.m{margin-left:-12px;width:calc(100% + 12px)}.hero{padding:40px 0 34px}.ph .av{width:56px;height:56px;font-size:22px}.out{grid-template-columns:minmax(0,1fr)}}
@@ -457,10 +457,13 @@ def home(all_ps, pages):
     picks = sorted(kr, key=lambda p: (p['status'].lower() != 'active', -(int(p['date'][:4]) if p['date'][:4].isdigit() else 0), -len(p['gear'])))[:12]
     gcount = collections.Counter(p['game'] for p in all_ps)
     H_STARS, H_TOPS, H_TODAY, H_FEED = home_extra(all_ps, pages)
+    _mc = gear_counts(all_ps, 'mouse'); HM_NAME, HM_V = _mc.most_common(1)[0]; HM_N = max(1, round(HM_V / sum(_mc.values()) * 10))
+    HM_KO = (PRODUCT_KO.get(norm(HM_NAME), '').split(',')[0].strip() + ' (' + HM_NAME + ')') if PRODUCT_KO.get(norm(HM_NAME)) else HM_NAME
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
     body = f"""<section class="hero"><div class="wrap"><span class="eyebrow"><b></b>매일 새벽 자동 갱신 · {TODAY[5:7].lstrip('0')}월 {TODAY[8:].lstrip('0')}일 기준</span>
-<h1>프로게이머는<br><em>뭘로 할까?</em></h1>
-<p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명의 마우스·키보드·모니터를 한국어로. 선수마다 정보 확인 날짜와 출처를 함께 적습니다.</p>
+<h1>프로게이머들이 쓰는<br><em>최고의 장비</em></h1>
+<a class="reveal" href="{gear_url(HM_NAME) or ROOT + 'best/mouse/'}">🏆 프로 마우스 1위 <b>{esc(HM_KO)}</b> · 10명 중 {HM_N}명이 씀 <span>보러 가기 →</span></a>
+<p class="lead">텐지·마코·심플·카르페… 프로 {tot:,}명이 실제로 쓰는 마우스·키보드·모니터 전부 공개. 내 장비랑 똑같은 프로도 찾아 드려요.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수·장비 검색 (예: 마코, 텐지, 지슈라, 바이퍼)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap">
