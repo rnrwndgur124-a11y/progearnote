@@ -192,5 +192,58 @@
   "size": "M(중형)",
   "src": "https://zowie.benq.com/mice/fk2",
   "gnote": "FK2-B는 80g"
+ },
+ {
+  "name": "Razer DeathAdder V4 Pro",
+  "alias": [],
+  "g": 56,
+  "l": 128,
+  "w": 68,
+  "h": 44,
+  "sensor": "Focus Pro 45K Gen-2",
+  "conn": "무선",
+  "shape": "오른손 인체공학",
+  "year": 2025,
+  "src": "https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy"
+ },
+ {
+  "name": "Logitech PRO X SUPERLIGHT 2 DEX",
+  "alias": [
+   "Logitech G PRO X SUPERLIGHT 2 DEX"
+  ],
+  "g": 60,
+  "l": 125.8,
+  "w": 67.7,
+  "h": 43.9,
+  "sensor": "HERO 2",
+  "conn": "무선",
+  "shape": "오른손 인체공학",
+  "src": "https://www.logitechg.com/en-za/shop/p/pro-x-superlight-2-dex"
+ },
+ {
+  "name": "Logitech PRO X SUPERLIGHT 2c",
+  "alias": [
+   "Logitech G PRO X SUPERLIGHT 2c"
+  ],
+  "g": 51,
+  "sensor": "HERO 2",
+  "conn": "무선",
+  "shape": "좌우 대칭(컴팩트)",
+  "size": "지슈라2보다 약 5% 작음",
+  "src": "https://www.logitech.com/ko-kr/shop/p/pro-x-superlight-2c"
+ },
+ {
+  "name": "Lamzu Maya X",
+  "alias": [
+   "LAMZU Maya X"
+  ],
+  "g": 47,
+  "l": 124,
+  "w": 64,
+  "h": 40,
+  "sensor": "PAW3950",
+  "conn": "무선",
+  "shape": "좌우 대칭(오른손)",
+  "src": "https://www.kitguru.net/?p=729550"
  }
 ]

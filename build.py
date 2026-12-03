@@ -108,6 +108,21 @@ try:
             MSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
 except Exception:
     pass
+MONSPEC = {}
+try:
+    for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'monitor_specs.json'), encoding='utf-8')):
+        for _n in [_x['name']] + _x.get('alias', []):
+            MONSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+except Exception:
+    pass
+
+def mon_spec_html(nm):
+    x = MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    if not x: return ''
+    rows = [('화면 크기', x.get('size')), ('최대 주사율', f"{x['hz']}Hz"), ('해상도', x.get('res')), ('패널', x.get('panel')), ('특징', x.get('extra'))]
+    tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
+    return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 주사율 고르는 법은 <a href='{ROOT}guide/240hz-vs-360hz/'>240Hz vs 360Hz 가이드</a></p></section>")
 
 def spec_html(nm):
     x = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
@@ -740,7 +755,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else ''}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else '')}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>

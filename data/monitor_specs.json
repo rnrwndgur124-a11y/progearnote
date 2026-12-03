@@ -1,0 +1,11 @@
+[
+ {"name":"ZOWIE XL2566K","alias":["ZOWIE by BenQ XL2566K","BenQ ZOWIE XL2566K"],"size":"24.5인치","hz":360,"res":"1920×1080","panel":"Fast TN","extra":"DyAc⁺ 잔상 감소","src":"https://zowie.benq.eu/en-uk/monitor/xl2566k.html"},
+ {"name":"ZOWIE XL2546K","alias":["ZOWIE by BenQ XL2546K","BenQ ZOWIE XL2546K"],"size":"24.5인치","hz":240,"res":"1920×1080","panel":"TN","extra":"DyAc⁺ 잔상 감소","src":"https://zowie.benq.eu/en-eu/monitor/xl2546k.html"},
+ {"name":"ZOWIE XL2540K","alias":["ZOWIE by BenQ XL2540K","BenQ ZOWIE XL2540K"],"size":"24.5인치","hz":240,"res":"1920×1080","panel":"TN","extra":"DyAc 없음","src":"https://zowie.benq.eu/en-eu/monitor/xl2540k.html"},
+ {"name":"ZOWIE XL2546","alias":["ZOWIE by BenQ XL2546","BenQ ZOWIE XL2546","BenQ XL2546","ZOWIE XL2546S"],"size":"24.5인치","hz":240,"res":"1920×1080","panel":"TN","extra":"DyAc 잔상 감소","src":"https://zowie.benq.com/en-au/monitor/xl2546k.html"},
+ {"name":"ZOWIE XL2540","alias":["ZOWIE by BenQ XL2540","BenQ ZOWIE XL2540","BenQ XL2540"],"size":"24.5인치","hz":240,"res":"1920×1080","panel":"TN","src":"https://zowie.benq.eu/en-eu/monitor/xl2540k.html"},
+ {"name":"ZOWIE XL2411P","alias":["ZOWIE by BenQ XL2411P","Zowie by BenQ XL2411P","BenQ ZOWIE XL2411P"],"size":"24인치","hz":144,"res":"1920×1080","panel":"TN","src":"https://zowie.benq.com/en-me/monitor/xl2411k.html"},
+ {"name":"ZOWIE XL2566X+","alias":["ZOWIE XL2566X Plus","Zowie XL2566X+"],"size":"24.1인치","hz":400,"res":"1920×1080","panel":"Fast TN","extra":"DyAc 2","src":"https://zowie.benq.eu/en-uk/about.html"},
+ {"name":"ZOWIE XL2586X+","alias":["Zowie XL2586X+"],"size":"24.1인치","hz":600,"res":"1920×1080","panel":"Fast TN","extra":"DyAc 2","src":"https://zowie.benq.eu/en-uk/about.html"},
+ {"name":"ZOWIE XL2546X+","alias":["Zowie XL2546X+"],"size":"24.1인치","hz":280,"res":"1920×1080","panel":"Fast TN","extra":"DyAc 2","src":"https://zowie.benq.eu/en-uk/about.html"}
+]
