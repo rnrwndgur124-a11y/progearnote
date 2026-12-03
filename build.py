@@ -36,7 +36,7 @@ def norm(full):
     s = (full or '').lower()
     s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', s)
     s = re.sub(r'^benq (xl\d)', r'zowie \1', s)
-    s = re.sub(r'^dell alienware', 'alienware', s); s = re.sub(r'^kingston hyperx', 'hyperx', s)
+    s = re.sub(r'^dell alienware', 'alienware', s); s = re.sub(r'^kingston hyperx', 'hyperx', s); s = re.sub(r'^hyper x ', 'hyperx ', s)
     s = re.sub(r'^logitech pro\b', 'logitech g pro', s); s = re.sub(r'^logitech g mx518', 'logitech mx518', s)
     s = re.sub(r'^asus rog (pg25\d)', r'asus \1', s)
     s = re.sub(r'hyperx cloud 2\b', 'hyperx cloud ii', s); s = re.sub(r'hyperx cloud 3\b', 'hyperx cloud iii', s)
