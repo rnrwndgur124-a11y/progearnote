@@ -664,7 +664,7 @@ const H=top.filter(x=>N[x[0]]).map((x,i)=>{{const n=N[x[0]];return `<a href="{RO
 if(H){{document.getElementById('hot').innerHTML=H;document.getElementById('hotSub').textContent=lbl+' 방문자들이 많이 본 선수·장비 (실제 조회 기준)';document.getElementById('hotWrap').hidden=false}}}}catch(e){{}}}})();
 try{{const FV=JSON.parse(localStorage.getItem('pgn_fav')||'{{}}'),FK=Object.keys(FV);if(FK.length){{document.getElementById('favWrap').hidden=false;const e_=t=>String(t).replace(/[<>&"]/g,'');
 const draw_=ch=>{{document.getElementById('fav').innerHTML=FK.map(k=>'<a href="'+k+'"'+(ch[k]?' style="border-color:#ff4d5a;background:rgba(255,77,90,.15)"':'')+'>'+(ch[k]?'🔔 ':'⭐ ')+e_(FV[k].n)+' <span style=color:#8d93a0>'+e_(FV[k].g||'')+(ch[k]?' · 장비 바뀜!':'')+'</span></a>').join('');const n=Object.keys(ch).length;document.getElementById('favSub').textContent=n?('즐겨찾기한 선수 '+n+'명이 장비를 바꿨어요. 눌러서 확인하세요'):'장비가 바뀌면 여기에 표시돼요'}};draw_({{}});
-fetch('{ROOT}pdata.json').then(r=>r.json()).then(D=>{{const ch={{}};const pr=D.pr||D.g||D.products||[];D.p.forEach(r=>{{const k='{ROOT}'+r[0]+'/';if(FV[k]){{const s=r[6].filter(i=>i>=0).map(i=>(pr[i]||[])[5]||'').join('|');if(s&&FV[k].s&&s!==FV[k].s)ch[k]=1}}}});draw_(ch)}}).catch(()=>{{}})}}}}catch(e){{}}
+fetch('{ROOT}pdata.json').then(r=>r.json()).then(D=>{{const ch={{}};const pr=D.pr||D.g||D.products||[];D.p.forEach(r=>{{const k='{ROOT}'+r[0]+'/';if(FV[k]){{const s=r[6].filter(i=>i>=0).map(i=>(pr[i]||[])[6]||'').join('|');if(s&&FV[k].s&&s!==FV[k].s)ch[k]=1}}}});draw_(ch)}}).catch(()=>{{}})}}}}catch(e){{}}
 try{{const RC=JSON.parse(localStorage.getItem('pg_recent')||'[]');if(RC.length){{document.getElementById('recentWrap').hidden=false;document.getElementById('recent').innerHTML=RC.slice(0,10).map(x=>'<a href="'+x[0]+'">'+String(x[1]).replace(/[<>&"]/g,'')+' <span style=color:#8d93a0>'+String(x[2]).replace(/[<>&"]/g,'')+'</span></a>').join('')}}}}catch(e){{}}
 {{const R='{ROOT}';let D=null;const q=document.getElementById('q'),out=document.getElementById('res');
 const e=s=>String(s||'').replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
@@ -949,14 +949,14 @@ def write_pdata(pages):
                 if nk not in pidx:
                     pidx[nk] = len(prods)
                     pr = PRODUCTS.get(nk)
-                    prods.append([x['full'], pr['slug'] if pr else '', k, prod_ko(x['full']) if prod_ko(x['full']) != x['full'] else '', PRODUCT_KO.get(nk, ''), nk])
+                    prods.append([x['full'], pr['slug'] if pr else '', k, prod_ko(x['full']) if prod_ko(x['full']) != x['full'] else '', PRODUCT_KO.get(nk, '')])
                 g.append(pidx[nk])
             else:
                 g.append(-1)
         rows.append([url(p)[len(ROOT):-1], p['id'], ' '.join(x for x in [nick(p), ko_name(p)] if x), GAME_SHORT[p['game']], p['team'], 1 if p['kr'] else 0, g, p['date']])
     # 쓰는 선수 수
     cnt = collections.Counter(i for r in rows for i in r[6] if i >= 0)
-    for i, pr in enumerate(prods): pr.append(cnt[i])
+    for i, pr in enumerate(prods): pr.append(cnt[i]); pr.append(norm(pr[0]))
     json.dump({'p': rows, 'g': prods, 'gn': {GAME_SHORT[k]: v for k, v in GAMES.items()}}, open(os.path.join(OUT, 'pdata.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
 PICKER_JS = r"""
@@ -975,7 +975,7 @@ def match_page():
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 내 장비 = 어떤 프로?</div><h1>내 장비랑 <em>같은 프로</em> 찾기</h1>
 <p class="lead">지금 쓰는 마우스·키보드·패드·헤드셋·모니터를 골라 보세요. 프로 선수 {len(PAGES_LIST):,}명 중 나랑 장비가 가장 많이 겹치는 선수를 찾아 드립니다. 하나만 골라도 됩니다.</p></div></section>
 <main class="wrap"><section class="sec"><div class="tool">{fields}<p class="mut" style="margin-top:14px">고른 장비는 이 기기에만 저장돼서 다음에 와도 그대로 있어요.</p></div></section>
-<section class="sec"><div class="sec-h"><div><h2 id="mh">결과</h2><p id="ms">장비를 하나 이상 고르면 바로 나와요</p></div><button class="btn" id="share" hidden>결과 공유하기</button></div><div class="grid" id="mr"></div></section></main>
+<section class="sec"><div class="sec-h"><div><h2 id="mh">결과</h2><p id="ms">장비를 하나 이상 고르면 바로 나와요</p></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="card" hidden>🖼 내 세팅 카드 만들기</button><button class="btn" id="share" hidden>결과 공유하기</button></div></div><div id="cardOut" style="margin:12px 0"></div><div class="grid" id="mr"></div></section></main>
 <script>{PICKER_JS}
 (async()=>{{const D=await pd();const G=D.g.map((x,i)=>({{i,_t:x[0],_sub:(x[3]&&x[3]!==x[0]?x[3]+' · ':'')+'프로 '+x[5]+'명',_s:(x[0]+' '+x[3]+' '+x[4]).toLowerCase(),slot:x[2],n:x[5]}})).sort((a,b)=>b.n-a.n);
 let MY={{}};try{{MY=JSON.parse(localStorage.getItem('pg_mine')||'{{}}')}}catch(e){{}}
@@ -989,7 +989,24 @@ function run(){{const ks=Object.keys(MY).filter(k=>MY[k]!=null);const out=docume
  document.getElementById('ms').textContent=r.length?`최대 ${{best}}개까지 겹쳐요 (고른 ${{ks.length}}개 중)`:'다른 장비도 골라 보세요';
  out.innerHTML=r.slice(0,60).map(x=>`<a class="pc" href="${{R+x.p[0]}}/">${{av(x.p[1],x.p[3])}}<div><b>${{E(x.p[1])}}${{x.p[2]?' <small style=color:#8d93a0>'+E(x.p[2])+'</small>':''}}</b><span>${{x.m.length}}개 같음 · ${{x.m.map(k=>SLK[k]).join('·')}} · ${{E(D.gn[x.p[3]])}}</span></div></a>`).join('');
  const sh=document.getElementById('share');sh.hidden=!r.length;sh.onclick=()=>{{const t=`내 장비랑 똑같은 프로: ${{r.slice(0,3).map(x=>x.p[1]).join(', ')}} 외 ${{Math.max(0,r.length-3)}}명 🎯 너도 찾아봐`;const u=location.origin+'/match/';if(navigator.share)navigator.share({{title:'내 장비 = 어떤 프로?',text:t,url:u}}).catch(()=>{{}});else{{navigator.clipboard&&navigator.clipboard.writeText(t+' '+u);sh.textContent='복사했어요!'}}}}}}
-run()}})();</script>"""
+run()}})();
+(function(){{const cb=document.getElementById('card');const obs=new MutationObserver(()=>{{cb.hidden=document.getElementById('share').hidden}});obs.observe(document.getElementById('share'),{{attributes:true}});
+cb.onclick=async()=>{{const D=await pd();let MY={{}};try{{MY=JSON.parse(localStorage.getItem('pg_mine')||'{{}}')}}catch(e){{}}
+const SLN={{mouse:'마우스',keyboard:'키보드',pad:'마우스패드',headset:'헤드셋',monitor:'모니터'}};const ks=['mouse','keyboard','pad','headset','monitor'].filter(k=>MY[k]!=null&&D.g[MY[k]]);
+const si={{mouse:0,keyboard:1,pad:2,headset:3,monitor:4}};const r=D.p.map(p=>({{p,m:ks.filter(k=>p[6][si[k]]===MY[k])}})).filter(x=>x.m.length).sort((a,b)=>b.m.length-a.m.length||b.p[5]-a.p[5]);
+const tot={{}};D.p.forEach(p=>ks.forEach(k=>{{if(p[6][si[k]]>=0)tot[k]=(tot[k]||0)+1}}));
+const sc=ks.length?Math.round(ks.reduce((a,k)=>a+Math.min(1,D.g[MY[k]][5]/Math.max(1,tot[k])*4),0)/ks.length*100):0;
+const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d');const gr=x.createLinearGradient(0,0,1080,1350);gr.addColorStop(0,'#16181f');gr.addColorStop(1,'#0a0b0e');x.fillStyle=gr;x.fillRect(0,0,1080,1350);
+x.fillStyle='#ff4d5a';x.fillRect(80,90,12,70);x.fillStyle='#eceef2';x.font='bold 64px sans-serif';x.fillText('내 게이밍 세팅',120,150);
+x.font='30px sans-serif';x.fillStyle='#8d93a0';x.fillText('프로 '+D.p.length.toLocaleString()+'명 장비 데이터로 분석',120,205);
+let y=300;ks.forEach(k=>{{const g=D.g[MY[k]];x.fillStyle='#1d2029';x.fillRect(80,y-60,920,130);x.fillStyle='#8d93a0';x.font='28px sans-serif';x.fillText(SLN[k],120,y-15);
+x.fillStyle='#eceef2';x.font='bold 40px sans-serif';let t=g[0];while(x.measureText(t).width>620&&t.length>4)t=t.slice(0,-2);x.fillText(t===g[0]?t:t+'…',120,y+38);
+x.fillStyle='#7de0a8';x.font='bold 30px sans-serif';x.textAlign='right';x.fillText('프로 '+g[5]+'명 사용',970,y+38);x.textAlign='left';y+=150}});
+x.fillStyle='#ff4d5a';x.font='bold 120px sans-serif';x.fillText(sc+'점',80,y+90);x.fillStyle='#eceef2';x.font='34px sans-serif';x.fillText('프로 인기 장비 점수',80,y+145);
+if(r.length){{x.fillStyle='#eceef2';x.font='bold 38px sans-serif';x.fillText('가장 비슷한 프로: '+r[0].p[1]+' ('+r[0].m.length+'개 같음)',80,y+225);x.fillStyle='#8d93a0';x.font='30px sans-serif';x.fillText('나랑 장비 겹치는 프로 '+r.length.toLocaleString()+'명',80,y+275)}}
+x.fillStyle='#8d93a0';x.font='30px sans-serif';x.fillText('progearnote.com/match — 너도 찾아봐',80,1290);
+c.toBlob(b=>{{const u=URL.createObjectURL(b);document.getElementById('cardOut').innerHTML='<img src="'+u+'" alt="내 세팅 카드" style="max-width:100%;width:420px;border-radius:14px;display:block"><a class="btn" style="display:inline-block;margin-top:10px" download="my-setup.png" href="'+u+'">이미지 저장</a> <button class="btn" id="cardShare">공유</button>';
+document.getElementById('cardShare').onclick=()=>{{const f=new File([b],'my-setup.png',{{type:'image/png'}});if(navigator.canShare&&navigator.canShare({{files:[f]}}))navigator.share({{files:[f],text:'내 게이밍 세팅 '+sc+'점 🎯 progearnote.com/match'}}).catch(()=>{{}});else{{navigator.clipboard&&navigator.clipboard.writeText('내 게이밍 세팅 '+sc+'점 🎯 https://progearnote.com/match/');document.getElementById('cardShare').textContent='링크 복사됨'}}}}}},'image/png')}}}})();</script>"""
     write(path, shell(f"내 장비랑 같은 프로게이머 찾기 — 내 마우스 쓰는 프로는? ({SITE})", "내가 쓰는 마우스·키보드·마우스패드·헤드셋·모니터를 고르면 똑같은 장비를 쓰는 프로게이머를 찾아 줍니다. 발로란트·CS2·오버워치·배그 프로 2,000명 이상.", path, body,
         ld=crumbs_ld([(SITE, ROOT), ("내 장비 = 어떤 프로?", path)]), keywords="내 마우스 쓰는 프로, 같은 장비 프로게이머, 프로게이머 장비 찾기, 지슈라 쓰는 프로, 바이퍼 쓰는 프로"))
     return path
