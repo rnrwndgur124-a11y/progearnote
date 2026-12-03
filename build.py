@@ -1178,6 +1178,7 @@ def guide_stats(ps):
         x = p['gear'].get('mouse')
         if x and x['brand']: b[re.sub(r'(?i)zowie by benq|benq zowie', 'zowie', x['brand']).lower()] += 1
     t = sum(b.values()); S['mouse_brand'] = [(k, round(v / t * 100, 1)) for k, v in b.most_common(6)]
+    S['edpi_meds'] = [(GAMES[g], GAME_SHORT[g], len(L), L[len(L) // 2], L[len(L) // 4], L[len(L) * 3 // 4]) for g, L in GEDPI.items() if len(L) >= 50]
     S['brand'] = {}
     for k, _ in SLOTS:
         bb = collections.Counter()
@@ -1607,7 +1608,7 @@ def game_sens_page(gk, ps):
     mx = max(bins) or 1
     hist = ''.join(f"<div style='flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center'><div style='width:80%;height:{max(2, round(b / mx * 150))}px;background:#ff4d5a;border-radius:4px 4px 0 0'></div><div style='font-size:10px;color:#8d93a0;margin-top:4px'>{round(lo + w * i):g}</div></div>" for i, b in enumerate(bins))
     hist_html = f"<div class='panel'><div style='display:flex;align-items:flex-end;gap:2px;height:180px'>{hist}</div><p class='mut' style='font-size:12px;margin-top:8px'>가로: eDPI · 세로: 프로 수 (양 끝 3%는 제외)</p></div>"
-    famous = [p for p in sp if (f"{p['game']}:{p['slug'].lower()}" in FAMOUS) or p['kr']]
+    famous = [p for p in sp if ((f"{p['game']}:{p['slug'].lower()}" in FAMOUS) or p['kr']) and page_worthy(p)]
     rest = sorted([p for p in sp if p not in famous and page_worthy(p)], key=lambda p: (-(int(p['date'][:4]) if p['date'][:4].isdigit() else 0)))
     show = (famous + rest)[:80]
     trs = ''.join(f"<tr><td><a href='{url(p)}'>{esc(p['id'])}</a>{' 🇰🇷' if p['kr'] else ''}<div class='mut' style='font-size:12px'>{esc(p['team'] or '')}</div></td><td class='c'>{p['set'].get('dpi', '-')}</td><td class='c'>{p['set'].get('sens', '-'):g}</td><td class='c'><b>{p['set']['edpi']:g}</b></td><td class='c'>{esc(str(p['set'].get('zoom', '-')))}</td></tr>" if isinstance(p['set'].get('sens'), (int, float)) else '' for p in show)
