@@ -32,7 +32,8 @@ PRODUCT_KO = {'hyperxalloyfpspro': '알로이 FPS 프로, 하이퍼엑스 키보
  'zowiexl2540': '조위 2540, 240Hz', 'zowiexl2540k': '조위 2540K', 'zowiexl2411p': '조위 2411P, 144Hz', 'zowiexl2586x': '조위 2586X, 540Hz 모니터',
 }
 # '게임:아이디소문자' → 한국어로 부르는 이름
-NICK_KO = {
+NICK_KO = {'counterstrike:donk': '돈크', 'counterstrike:frozen': '프로즌', 'counterstrike:hunter': '헌터', 'counterstrike:jimpphat': '짐팻', 'counterstrike:jl': '제이엘', 'counterstrike:magixx': '매직스', 'counterstrike:w0nderful': '원더풀', 'counterstrike:xantares': '잔타레스', 'counterstrike:zont1x': '존틱스', 'valorant:something': '썸띵', 'valorant:trent': '트렌트', 'valorant:johnqt': '존큐티', 'valorant:keznit': '케즈닛', 'valorant:crashies': '크래시스', 'valorant:mistic': '미스틱', 
+ 
  'valorant:tenz': '텐지', 'valorant:aspas': '아스파스', 'valorant:demon1': '데몬원', 'valorant:yay': '예이', 'valorant:mako': '마코',
  'valorant:stax': '스택스', 'valorant:rb': '알비', 'valorant:zest': '제스트', 'valorant:buzz': '버즈', 'valorant:t3xture': '텍스처',
  'valorant:lakia': '라키아', 'valorant:munchkin': '먼치킨', 'valorant:sayaplayer': '사야플레이어', 'valorant:chronicle': '크로니클',
