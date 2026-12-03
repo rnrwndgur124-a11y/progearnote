@@ -98,7 +98,7 @@ def load():
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
-                'date': clean(hw.get('date')),
+                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')),
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
     return players
@@ -113,6 +113,7 @@ def prod_index_worthy(x):
 
 MSPEC = {}
 GW = {}
+GEDPI = {}
 try:
     for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mouse_specs.json'), encoding='utf-8')):
         for _n in [_x['name']] + _x.get('alias', []):
@@ -172,6 +173,47 @@ def spec_html(nm):
     tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
     return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2><p>무게는 케이블·수신기 제외 기준</p></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 다른 마우스와 크기 비교는 <a href='{ROOT}mouse-size/'>프로 마우스 크기·무게 비교</a>에서</p></section>")
+
+def _num(v):
+    m = re.search(r'-?\d+(?:\.\d+)?', (v or '').replace(',', '.'))
+    return float(m.group()) if m else None
+
+def edpi_pct(g, e):
+    L = GEDPI.get(g) or []
+    if len(L) < 20 or not e: return None
+    import bisect
+    return round(bisect.bisect_left(L, e) / len(L) * 100)
+
+def edpi_med(g):
+    L = GEDPI.get(g) or []
+    return L[len(L) // 2] if len(L) >= 20 else None
+
+def norm_set(raw):
+    """리퀴피디아 설정 틀 값들을 dpi/sens/edpi/zoom/hz/win 으로 정리"""
+    o = {}
+    for tname, d in (raw or {}).items():
+        if 'mouse' not in tname.lower() and 'sens' not in ' '.join(d.keys()).lower() and 'dpi' not in ' '.join(d.keys()).lower():
+            continue
+        for k, v in d.items():
+            kl = k.lower().replace(' ', '').replace('_', '').replace('-', '')
+            if kl in ('dpi', 'mousedpi', 'cpi'): o.setdefault('dpi', v)
+            elif kl == 'edpi': o.setdefault('edpi', v)
+            elif 'zoom' in kl or 'scope' in kl or kl.startswith('ads'): o.setdefault('zoom', v)
+            elif 'polling' in kl or kl in ('hz', 'pollrate'): o.setdefault('hz', v)
+            elif 'windows' in kl or 'ptr' in kl or 'pointer' in kl or kl == 'winsens': o.setdefault('win', v)
+            elif kl in ('sens', 'sensitivity', 'ingamesens', 'ingamesensitivity', 'gamesens') or (('sens' in kl) and 'x' not in kl[-1:]): o.setdefault('sens', v)
+            elif kl in ('date', 'lastupdated', 'updated'): o.setdefault('date', v)
+    dpi, sens = _num(o.get('dpi')), _num(o.get('sens'))
+    if dpi and (dpi < 50 or dpi > 30000): dpi = None
+    out = {}
+    if dpi: out['dpi'] = int(dpi)
+    if sens is not None and sens > 0: out['sens'] = sens
+    e = _num(o.get('edpi'))
+    if not e and dpi and sens: e = dpi * sens
+    if e and e > 0: out['edpi'] = round(e, 1)
+    for k in ('zoom', 'hz', 'win', 'date'):
+        if o.get(k): out[k] = o[k][:20]
+    return out if ('dpi' in out or 'edpi' in out) else {}
 
 def page_worthy(p):
     # 얇은 페이지를 만들지 않는다: 한국 선수, 또는 활동 중이면서 장비 3칸 이상
@@ -479,7 +521,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=9">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
@@ -511,10 +553,10 @@ def player_page(p, by_mouse, teammates):
     nk, kn = nick(p), ko_name(p)
     alt = '·'.join(x for x in [nk, kn] if x)
     dup_ = sum(1 for q in PAGES_LIST if q['game'] == p['game'] and q['id'] == p['id']) > 1
-    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} 마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
+    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ''}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
     desc = f"{g} 선수 {nm}" + (f"({p['team']})" if p['team'] else '') + " 장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:150] + f". 확인 날짜 {p['date'] or '미상'}."
     if alt: desc = f"{alt} " + desc
-    keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
+    keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅', '감도')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
     cards = []
     for k, l in SLOTS:
         x = p['gear'].get(k)
@@ -569,6 +611,20 @@ def player_page(p, by_mouse, teammates):
         parts.append(f"화면은 {esc(p['res'] or '')}{' · ' if p['res'] and p['refresh'] else ''}{esc(p['refresh'] + 'Hz') if p['refresh'] else ''}(으)로 설정해 씁니다.")
     if sim:
         parts.append(f"장비가 2개 이상 똑같은 프로는 {len(sim)}명이며, 가장 비슷한 선수는 {esc(sim[0][2]['id'])}입니다.")
+    st_ = p.get('set') or {}
+    set_html = ''
+    if st_:
+        pc_ = edpi_pct(p['game'], st_.get('edpi')); md_ = edpi_med(p['game'])
+        rows_ = [('DPI', st_.get('dpi')), ('게임 감도', st_.get('sens')), ('eDPI (DPI×감도)', f"{st_['edpi']:g}" if st_.get('edpi') else None), ('줌·스코프 감도', st_.get('zoom')), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
+        tr_ = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows_ if b not in (None, ''))
+        cmp_ = ''
+        if pc_ is not None and md_:
+            cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}로, {esc(p['id'])}은(는) " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
+            parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}로 eDPI {st_['edpi']:g}이며, {esc(g)} 프로 중 감도가 낮은 쪽에서 {pc_}% 위치입니다.")
+        elif st_.get('edpi'):
+            parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}(eDPI {st_['edpi']:g})입니다.")
+        set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
+                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a></div></section>")
     summary = ' '.join(parts)
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
     chair_html = ''
@@ -587,7 +643,7 @@ def player_page(p, by_mouse, teammates):
 <p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:#eceef2;font-size:15px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{set_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
@@ -613,7 +669,7 @@ def game_page(gk, ps):
     tot = len(ps)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
-<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}</p></div></section>
+<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}edpi/'>내 감도와 비교</a>)." if edpi_med(gk) else ''}</p></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{tot}명 기준 · 정보가 있는 선수만 집계</p></div></div><div class="rank">{rank_panels(ps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(ps, SLOTS[3:])}</div></section>
 <section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
@@ -646,7 +702,8 @@ def home(all_ps, pages):
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
 <section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
-<div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>인기 장비 공식 스펙·프로 사용 수 1:1 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div></section>
+<div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>인기 장비 공식 스펙·프로 사용 수 1:1 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div>
+<div class="cta2" style="margin-top:12px"><a href="{ROOT}edpi/"><b>🎯 내 감도는 프로 중 몇 %?</b><span>DPI·감도 넣으면 프로 {sum(len(v) for v in GEDPI.values()):,}명과 비교 · 감도 비슷한 프로 찾기</span></a><a href="{ROOT}sens/"><b>🔁 감도 변환기</b><span>발로란트↔CS2↔오버워치 감도 그대로 옮기기</span></a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
 <section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>장비 가이드</h2><p>프로 데이터로 쓴 장비 고르는 법</p></div><a class="more" href="{ROOT}guide/">전체 →</a></div><div class="gposts">{H_GUIDES}</div></section>
@@ -1495,6 +1552,42 @@ draw()}})()</script>"""
         ld=[crumbs_ld([(SITE, ROOT), ("오늘의 퀴즈", path)])], keywords="프로게이머 퀴즈, 게이밍 장비 퀴즈, 발로란트 퀴즈, CS2 퀴즈, 프로 장비 맞히기"))
     return path
 
+def edpi_page(ps):
+    path = f"{ROOT}edpi/"
+    games = [(g, GEDPI[g]) for g in GAMES if len(GEDPI.get(g) or []) >= 20]
+    if not games: return None
+    D = {}
+    for g, L in games:
+        pl = sorted([[p['set']['edpi'], p['id'], url(p)] for p in ps if p['game'] == g and p['set'].get('edpi') and page_worthy(p)], key=lambda x: x[0])
+        D[GAME_SHORT[g]] = {'n': GAMES[g], 'L': L, 'p': pl}
+    opts = ''.join(f"<option value='{GAME_SHORT[g]}'>{esc(GAMES[g])} (프로 {len(L):,}명)</option>" for g, L in games)
+    rows = ''.join(f"<tr><td>{esc(GAMES[g])}</td><td class='c'>{len(L):,}명</td><td class='c'><b>{L[len(L)//2]:g}</b></td><td class='c'>{L[len(L)//4]:g} ~ {L[len(L)*3//4]:g}</td></tr>" for g, L in games)
+    qas = [("eDPI는 어떻게 계산하나요?", "마우스 DPI에 게임 안 감도를 곱하면 됩니다. 예를 들어 800 DPI에 감도 0.4면 eDPI는 320입니다. 같은 게임 안에서는 eDPI가 같으면 체감 감도도 같습니다."),
+           ("다른 게임끼리 eDPI를 비교해도 되나요?", "아니요. 게임마다 감도 단위가 달라서 eDPI 숫자를 게임끼리 직접 비교할 수 없습니다. 다른 게임 감도로 옮기려면 감도 변환기를 쓰세요."),
+           ("프로 감도 자료는 어디서 왔나요?", "공개 e스포츠 위키 리퀴피디아의 선수 문서에 기록된 마우스 설정을 매일 새벽 받아 계산합니다. 선수가 설정을 바꾸면 반영까지 시간이 걸릴 수 있습니다.")]
+    fh, fld = faq(qas)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 내 감도는 프로 중 몇 %?</div><h1>내 감도는 <em>프로 중 몇 %?</em></h1>
+<p class="lead">게임을 고르고 DPI와 감도를 넣으면, 같은 게임 프로들 사이에서 내 감도가 어디쯤인지와 나랑 감도가 가장 비슷한 프로를 알려 드립니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="panel"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end">
+<label>게임<br><select id="eg" style="font-size:16px;padding:9px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2">{opts}</select></label>
+<label>DPI<br><input id="ed" type="number" value="800" style="width:110px;font-size:18px;padding:8px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></label>
+<label>게임 감도<br><input id="es" type="number" step="0.01" value="0.4" style="width:110px;font-size:18px;padding:8px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></label></div>
+<div id="eo" style="margin-top:16px"></div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>게임별 프로 eDPI</h2><p>가운데 50% 범위와 중앙값</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>게임</th><th>프로</th><th>중앙값</th><th>가운데 50%</th></tr></thead><tbody>{rows}</tbody></table></div></section>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}sens/">감도 변환기</a><a href="{ROOT}guide/edpi-sensitivity-guide/">eDPI 가이드</a><a href="{ROOT}guide/windows-mouse-settings/">윈도우 마우스 설정</a></div></section></main>
+<script>(function(){{var D={json.dumps(D, ensure_ascii=False, separators=(',', ':'))};var $=function(i){{return document.getElementById(i)}};
+function E(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
+function run(){{var g=D[$('eg').value],d=parseFloat($('ed').value),s=parseFloat($('es').value);if(!(d>0&&s>0)){{$('eo').innerHTML='DPI와 감도를 넣어 주세요';return}}
+var e=Math.round(d*s*100)/100,L=g.L,i=0;while(i<L.length&&L[i]<e)i++;var pc=Math.round(i/L.length*100);
+var near=g.p.slice().sort(function(a,b){{return Math.abs(a[0]-e)-Math.abs(b[0]-e)}}).slice(0,6);
+$('eo').innerHTML='<div style="font-size:15px">내 eDPI <b style="font-size:26px;color:#ff4d5a">'+e+'</b></div><p>'+E(g.n)+' 프로 '+L.length+'명 중 감도가 낮은 쪽에서 <b>'+pc+'%</b>입니다. '+(pc<35?'프로들보다 느린(낮은) 감도예요.':pc>65?'프로들보다 빠른(높은) 감도예요.':'프로들과 비슷한 감도예요.')+' 중앙값은 '+L[Math.floor(L.length/2)]+'입니다.</p><div style="margin-top:8px;color:#8d93a0;font-size:13px">나랑 감도가 가장 비슷한 프로</div><div class="chips" style="margin-top:6px">'+near.map(function(x){{return '<a href="'+x[2]+'">'+E(x[1])+' · eDPI '+x[0]+'</a>'}}).join('')+'</div>';
+try{{localStorage.setItem('pgn_edpi',JSON.stringify([$('eg').value,d,s]))}}catch(e){{}}}}
+try{{var v=JSON.parse(localStorage.getItem('pgn_edpi')||'null');if(v&&D[v[0]]){{$('eg').value=v[0];$('ed').value=v[1];$('es').value=v[2]}}}}catch(e){{}}
+['eg','ed','es'].forEach(function(i){{$(i).addEventListener('input',run)}});run()}})()</script>"""
+    write(path, shell(f"내 감도는 프로 중 몇 %? — 발로란트·CS2 프로 eDPI 비교 ({SITE})", "게임과 DPI·감도를 넣으면 같은 게임 프로들 중 내 감도 위치(%)와 감도가 가장 비슷한 프로를 알려 줍니다. 게임별 프로 eDPI 중앙값 포함.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("내 감도는 프로 중 몇 %?", path)])], keywords="프로 감도, 발로란트 프로 감도, CS2 프로 감도, eDPI 계산, 감도 비교, 프로게이머 감도 평균, 오버워치 프로 감도"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1567,6 +1660,9 @@ def main():
     for k, _ in SLOTS:
         for i, (n, v) in enumerate(gear_counts(ps, k).most_common(10), 1):
             RANK[norm(n)] = (i, v)
+    for p in ps:
+        if p['set'].get('edpi') and p['game'] not in ('osu', 'rocketleague', 'trackmania', 'simracing'): GEDPI.setdefault(p['game'], []).append(p['set']['edpi'])
+    for g_ in GEDPI: GEDPI[g_].sort()
     write_pdata(pages)
     for p in pages:
         player_page(p, by_mouse, by_team.get((p['game'], p['team']), []))
@@ -1582,7 +1678,7 @@ def main():
                 write(f"{ROOT}gear/{sa}/", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{esc(x["name"])}</title><meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(x["name"])} 페이지로 이동</a></body></html>')
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages)] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
