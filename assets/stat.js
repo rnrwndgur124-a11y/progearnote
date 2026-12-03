@@ -47,7 +47,7 @@
       var RN={rgoogle:'구글',rnaver:'네이버',rdaum:'다음',rbing:'빙',ryoutube:'유튜브',rdc:'디시',rarca:'아카',rcomm:'커뮤니티',rours:'우리 사이트',rdirect:'직접',rother:'기타'},rs=Object.keys(RN).filter(function(k){return P[k]}).sort(function(x,y){return P[y]-P[x]});
       el.innerHTML='<div style="font-size:11px;color:#ff7a84;letter-spacing:.06em">운영자만 보임 · '+d.slice(5).replace('-','/')+'</div>'
         +(nw!=null?'지금 <b style="font-size:18px;color:#7de0a8">'+nw+'</b>명 보는 중<br>':'')
-        +(today!=null?'오늘 <b style="font-size:18px">'+today.toLocaleString()+'</b>명 · 누적 <b style="font-size:18px">'+(all!=null?all.toLocaleString():'-')+'</b>명':'오늘 방문 <b style="font-size:18px">'+((P.xnew||0)+(P.xret||0))+'</b>명')
+        +'오늘 방문 <b style="font-size:18px">'+((P.xnew||0)+(P.xret||0))+'</b>명'+(all!=null?' · 누적 <b style="font-size:18px">'+all.toLocaleString()+'</b>명':'')
         +((P.xret||P.xnew)?'<br><span style="font-size:12px">다시 온 사람 <b style="color:#7de0a8">'+(P.xret||0)+'</b> · 처음 '+(P.xnew||0)+(Y.xret||Y.xnew?' <span style="color:#8d93a0">(어제 '+(Y.xret||0)+' · '+(Y.xnew||0)+')</span>':'')+'</span>':'')
         +'<div style="margin-top:6px;font-size:12px;color:#c9ccd3">오늘 유입 '+(rs.length?rs.map(function(k){return RN[k]+' <b>'+P[k]+'</b>'}).join(' · '):'아직 없음')+'</div>'
         +'<div style="margin-top:6px;font-size:12px;color:#c9ccd3">평균 체류 '+(A?'<b style="font-size:15px;color:#7de0a8">'+mmss(A.avg)+'</b> ('+A.n+'명)':'집계 시작')+(B?' · 어제 '+mmss(B.avg):'')+'</div>'
