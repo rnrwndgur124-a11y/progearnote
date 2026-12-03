@@ -102,6 +102,7 @@ def prod_index_worthy(x):
     return (not AD_SAFE) or len(x['users']) >= 6
 
 MSPEC = {}
+GW = {}
 try:
     for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mouse_specs.json'), encoding='utf-8')):
         for _n in [_x['name']] + _x.get('alias', []):
@@ -596,7 +597,7 @@ def game_page(gk, ps):
     tot = len(ps)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
-<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.</p></div></section>
+<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}</p></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{tot}명 기준 · 정보가 있는 선수만 집계</p></div></div><div class="rank">{rank_panels(ps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(ps, SLOTS[3:])}</div></section>
 <section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
@@ -1108,6 +1109,8 @@ def guide_stats(ps):
         wl[p['game']][0] += wi; wl[p['game']][1] += 1
         if 2018 <= y <= int(TODAY[:4]): wly[y][0] += wi; wly[y][1] += 1
     S['mw_cov'] = round(cov[0] / max(1, cov[1]) * 100)
+    for _g, _v in wg.items():
+        if len(_v) >= 30: GW[_g] = (round(sum(_v) / len(_v), 1), round(wl[_g][0] / wl[_g][1] * 100), len(_v))
     S['mw_game'] = sorted([(GAMES[g], round(sum(v) / len(v), 1), len(v), round(wl[g][0] / wl[g][1] * 100)) for g, v in wg.items() if len(v) >= 30], key=lambda x: x[1])
     S['mw_year'] = [(y, round(sum(wy[y]) / len(wy[y]), 1), len(wy[y]), round(wly[y][0] / max(1, wly[y][1]) * 100)) for y in sorted(wy) if len(wy[y]) >= 30]
     yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
