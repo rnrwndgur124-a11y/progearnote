@@ -118,9 +118,10 @@ except Exception:
 
 KBSPEC = {}
 try:
-    for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'keyboard_specs.json'), encoding='utf-8')):
-        for _n in [_x['name']] + _x.get('alias', []):
-            KBSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+    for _f in ('keyboard_specs.json', 'other_specs.json'):
+        for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', _f), encoding='utf-8')):
+            for _n in [_x['name']] + _x.get('alias', []):
+                KBSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
 except Exception:
     pass
 
@@ -129,7 +130,7 @@ def kb_spec_html(nm):
     if not x: return ''
     tr = ''.join(f"<tr><td class='mut'>{esc(a)}</td><td><b>{esc(b)}</b></td></tr>" for a, b in x['rows'])
     return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
-            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{'PC Gamer 리뷰' if x.get('srcname') else '제조사 페이지'} ↗</a> · 래피드 트리거가 뭔지는 <a href='{ROOT}guide/rapid-trigger-keyboard/'>래피드 트리거 키보드 가이드</a></p></section>")
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{(x['srcname'] if x.get('srcname') != '리뷰' else 'PC Gamer 리뷰') if x.get('srcname') else '제조사 페이지'} ↗</a> · 용어가 어렵다면 <a href='{ROOT}glossary/'>장비 용어 사전</a></p></section>")
 
 def mon_spec_html(nm):
     x = MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
@@ -787,7 +788,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k == 'keyboard' else ''))}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>

@@ -1,0 +1,7 @@
+[
+ {"name":"SteelSeries QcK Heavy","alias":["SteelSeries QcK Heavy Large","SteelSeries Qck Heavy L"],"rows":[["크기 (라지)","450 × 400 mm"],["두께","6 mm"],["표면","마이크로 직조 천"],["바닥","미끄럼 방지 고무"]],"src":"https://steelseries.com/gaming-mousepads/qck-heavy-series"},
+ {"name":"Logitech G640","alias":["Logitech G640 Large","Logitech G640 Cloth"],"rows":[["크기","460 × 400 mm"],["두께","3 mm"],["표면","천"],["바닥","고무"]],"src":"https://www.tomshardware.com/peripherals/mice/steelseries-qck-performance-series-mousepad-hands-on","srcname":"Tom's Hardware"},
+ {"name":"ZOWIE G-SR","alias":["ZOWIE by BenQ G-SR","BenQ ZOWIE G-SR"],"rows":[["크기","470 × 390 mm (±10mm)"],["두께","3.5 mm"],["표면","천 (컨트롤 성향)"],["테두리","스티치 마감"]],"src":"https://zowie.benq.eu/en-uk/mouse-pad/g-sr.html"},
+ {"name":"HyperX Cloud II","alias":["Kingston HyperX Cloud II","HyperX Cloud 2","HyperX Cloud II Pro"],"rows":[["드라이버","53mm 네오디뮴"],["방식","밀폐형"],["임피던스","60Ω"],["주파수 응답","15Hz~25kHz"],["연결","유선 (3.5mm + USB 사운드 박스, 가상 7.1)"],["무게","320g (마이크·케이블 제외)"]],"src":"https://www.kingston.com/datasheets/KHX-HSCP_us.pdf"},
+ {"name":"HyperX Cloud II Wireless","alias":[],"rows":[["드라이버","53mm 네오디뮴"],["임피던스","60Ω"],["주파수 응답","15Hz~20kHz"],["연결","2.4GHz 무선 (USB 동글)"],["무게","약 301g"]],"src":"https://www.tomshardware.com/reviews/hyperx-cloud-ii-wireless","srcname":"Tom's Hardware"}
+]
