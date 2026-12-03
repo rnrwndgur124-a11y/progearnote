@@ -510,7 +510,7 @@ def player_page(p, by_mouse, teammates):
     # 선수마다 데이터로 쓰는 요약 문단
     gnm = GAMES[p['game']]; parts = []
     who = f"{p['id']}{f'({alt})' if alt else ''}"
-    parts.append(f"{esc(who)}은(는) {esc(gnm)}{(' ' + esc(p['team']) + ' 소속') if p['team'] else ''} {'한국 ' if p['kr'] else ''}프로게이머입니다.")
+    if p['team']: parts.append(f"소속팀은 {esc(p['team'])}입니다.")
     for k, ko in (('mouse', '마우스'), ('keyboard', '키보드'), ('monitor', '모니터')):
         x = p['gear'].get(k)
         if not (x and x['full']): continue
@@ -520,6 +520,11 @@ def player_page(p, by_mouse, teammates):
         tail = '가장 많이 쓰이는 ' if rk_ == 1 else (f'{rk_}번째로 많이 쓰이는 ' if rk_ <= 10 else ('흔치 않은 ' if n_ <= 2 else ''))
         ro = '으로' if x['full'][-1] in '036' else '로'
         parts.append(f"{ko}는 {esc(x['full'])}{ro}, {esc(gnm)} 프로 {tot:,}명 중 {n_}명이 쓰는 {tail}{ko}입니다.")
+        _sp = (MSPEC if k == 'mouse' else MONSPEC if k == 'monitor' else {}).get(re.sub(r'[^a-z0-9]', '', x['full'].lower()))
+        if _sp and k == 'mouse':
+            parts.append(f"제조사 기준 무게 {_sp['g']}g" + (f", 길이 {_sp['l']}mm" if _sp.get('l') else '') + f"의 {esc(_sp.get('conn', ''))} {esc(_sp.get('shape', ''))} 마우스입니다.")
+        elif _sp and k == 'monitor':
+            parts.append(f"이 모니터는 {esc(_sp.get('size', ''))} {_sp['hz']}Hz {esc(_sp.get('panel', ''))} 패널 제품입니다.")
     if p['refresh'].isdigit() or p['res']:
         parts.append(f"화면은 {esc(p['res'] or '')}{' · ' if p['res'] and p['refresh'] else ''}{esc(p['refresh'] + 'Hz') if p['refresh'] else ''}(으)로 설정해 씁니다.")
     if sim:
