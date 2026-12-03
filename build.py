@@ -154,7 +154,7 @@ def mon_spec_html(nm):
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
     for k, a, b in globals().get('CMP_PAIRS', []):
-        S_ = MSPEC if k == 'mouse' else MONSPEC
+        S_ = MSPEC if k == 'mouse' else (MONSPEC if k == 'monitor' else KBSPEC)
         def keys(x):
             sp = S_.get(re.sub(r'[^a-z0-9]', '', x.lower()))
             return {re.sub(r'[^a-z0-9]', '', y.lower()) for y in ([sp['name']] + sp.get('alias', []))} if sp else {re.sub(r'[^a-z0-9]', '', x.lower())}
@@ -1310,12 +1310,13 @@ CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), (
              ('mouse', 'Razer Viper V3 Pro', 'Razer DeathAdder V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer DeathAdder V4 Pro'),
              ('mouse', 'ZOWIE EC2-A', 'ZOWIE FK2'), ('mouse', 'Logitech G PRO Wireless', 'Razer Viper Ultimate'),
              ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Logitech PRO X SUPERLIGHT 2 DEX'), ('mouse', 'Razer Viper V3 Pro', 'Lamzu Maya X'),
-             ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+')]
+             ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+'),
+             ('keyboard', 'Wooting 60HE', 'Logitech PRO X TKL RAPID'), ('keyboard', 'Wooting 60HE', 'Razer Huntsman V3 Pro TKL')]
 
 def compare_pages(ps):
     out = []
     def users_of(name, k):
-        n = re.sub(r'[^a-z0-9]', '', name.lower()); S_ = MSPEC if k == 'mouse' else MONSPEC
+        n = re.sub(r'[^a-z0-9]', '', name.lower()); S_ = MSPEC if k == 'mouse' else (MONSPEC if k == 'monitor' else KBSPEC)
         sp = S_.get(n); keys = {re.sub(r'[^a-z0-9]', '', a.lower()) for a in ([sp['name']] + sp.get('alias', []))} if sp else {n}
         us = [p for p in ps if k in p['gear'] and re.sub(r'[^a-z0-9]', '', p['gear'][k]['full'].lower()) in keys]
         return sp, us
@@ -1333,8 +1334,12 @@ def compare_pages(ps):
             spec_rows = [('무게', f"{sa['g']}g", f"{sb['g']}g"), ('길이', f"{sa.get('l', '-')}mm", f"{sb.get('l', '-')}mm"), ('너비', f"{sa.get('w', '-')}mm", f"{sb.get('w', '-')}mm"),
                          ('높이', f"{sa.get('h', '-')}mm", f"{sb.get('h', '-')}mm"), ('센서', sa.get('sensor', '-'), sb.get('sensor', '-')), ('연결', sa.get('conn', '-'), sb.get('conn', '-')),
                          ('모양', sa.get('shape', '-'), sb.get('shape', '-')), ('출시', f"{sa['year']}년" if sa.get('year') else '-', f"{sb['year']}년" if sb.get('year') else '-')]
-        else:
+        elif k == 'monitor':
             spec_rows = [('크기', sa.get('size', '-'), sb.get('size', '-')), ('최대 주사율', f"{sa['hz']}Hz", f"{sb['hz']}Hz"), ('패널', sa.get('panel', '-'), sb.get('panel', '-')), ('특징', sa.get('extra', '-'), sb.get('extra', '-'))]
+        else:
+            da, db = dict(sa['rows']), dict(sb['rows'])
+            labs = list(dict.fromkeys([r[0] for r in sa['rows']] + [r[0] for r in sb['rows']]))
+            spec_rows = [(x, da.get(x, '-'), db.get(x, '-')) for x in labs]
         spec_rows += [('프로 사용자', f"{len(ua):,}명", f"{len(ub):,}명"), (f"최근 2년 기록", f"{ra:,}명", f"{rb:,}명"),
                       ('많이 쓰는 게임', ', '.join(f'{g} {v}' for g, v in ga.most_common(3)) or '-', ', '.join(f'{g} {v}' for g, v in gb.most_common(3)) or '-')]
         tr = ''.join(f"<tr><td class='mut'>{x}</td><td>{esc(str(y))}</td><td>{esc(str(z))}</td></tr>" for x, y, z in spec_rows)
@@ -1346,10 +1351,12 @@ def compare_pages(ps):
                 dl = round(sa['l'] - sb['l'], 1); dw = round(sa['w'] - sb['w'], 1); dh = round(sa['h'] - sb['h'], 1)
                 pts.append(f"크기는 길이 {abs(dl)}mm, 너비 {abs(dw)}mm, 높이 {abs(dh)}mm 차이로, " + ("손에 쥐었을 때 거의 같은 크기로 느껴질 만한 차이입니다." if max(abs(dl), abs(dw), abs(dh)) < 3 else f"{esc(ka if sa['l'] * sa['w'] > sb['l'] * sb['w'] else kb)} 쪽이 더 큰 편입니다."))
             if sa.get('shape', '').split('(')[0].strip() != sb.get('shape', '').split('(')[0].strip(): pts.append(f"모양이 다릅니다: {esc(ka)}는 {esc(sa.get('shape', ''))}, {esc(kb)}는 {esc(sb.get('shape', ''))}입니다. 대칭형은 손끝·클로 그립에, 인체공학형은 손바닥을 얹는 팜 그립에 많이 쓰입니다.")
-        else:
+        elif k == 'monitor':
             if sa['hz'] != sb['hz']: pts.append(f"주사율이 더 높은 쪽은 {esc(ka if sa['hz'] > sb['hz'] else kb)}입니다({abs(sa['hz'] - sb['hz'])}Hz 차이). 높은 주사율을 제대로 쓰려면 게임에서 그만큼 프레임이 나와야 합니다.")
+        if k == 'keyboard':
+            pts.append(f"두 키보드 모두 래피드 트리거를 지원합니다. 가장 큰 차이는 배열(크기)과 스위치 방식입니다. 작은 배열일수록 마우스를 움직일 공간이 넓어집니다.")
         pts.append(f"프로 사용자는 {esc(ka)} {len(ua):,}명, {esc(kb)} {len(ub):,}명이고, 최근 2년 기록만 보면 {esc(ka)} {ra:,}명, {esc(kb)} {rb:,}명입니다." + (f" 요즘 프로들 사이에서는 {esc(ka if ra > rb else kb)} 쪽이 더 많이 보입니다." if ra != rb else ''))
-        qas = [(f"{ka}, {kb} 중 뭘 사야 하나요?", "손 크기와 잡는 방식이 가장 중요합니다. 무게와 크기 차이를 위 표로 비교하고, 지금 쓰는 마우스와 비슷한 크기를 고르면 실패가 적습니다. 프로 사용자 수는 검증된 정도를 보여줄 뿐 정답은 아닙니다." if k == 'mouse' else "내 컴퓨터가 게임에서 낼 수 있는 프레임을 먼저 확인하세요. 프레임이 높은 주사율만큼 나오지 않으면 비싼 모니터의 장점을 다 쓰지 못합니다."),
+        qas = [(f"{ka}, {kb} 중 뭘 사야 하나요?", "손 크기와 잡는 방식이 가장 중요합니다. 무게와 크기 차이를 위 표로 비교하고, 지금 쓰는 마우스와 비슷한 크기를 고르면 실패가 적습니다. 프로 사용자 수는 검증된 정도를 보여줄 뿐 정답은 아닙니다." if k == 'mouse' else ("내 컴퓨터가 게임에서 낼 수 있는 프레임을 먼저 확인하세요. 프레임이 높은 주사율만큼 나오지 않으면 비싼 모니터의 장점을 다 쓰지 못합니다." if k == 'monitor' else "책상 공간과 쓰는 키를 먼저 생각하세요. 숫자키·방향키를 자주 쓰면 텐키리스, 마우스 공간이 가장 중요하면 60%가 맞습니다. 래피드 트리거 감도는 두 제품 모두 프로그램에서 조절할 수 있습니다.")),
                ("스펙은 어디서 가져왔나요?", "제조사 공식 제품·고객지원 페이지의 수치입니다. 각 장비 페이지에서 출처 링크를 볼 수 있습니다."),
                ("프로 사용자 수는 어떻게 셌나요?", "공개 위키의 프로 선수 장비 기록 중 해당 제품을 쓰는 선수를 셌습니다. 같은 제품의 다른 표기(대소문자 등)는 하나로 묶었습니다.")]
         fh, fld = faq(qas)
@@ -1360,7 +1367,7 @@ def compare_pages(ps):
 <section class="sec"><div class="sec-h"><div><h2>한눈에 비교</h2></div></div><div class="tw"><table class="tbl"><thead><tr><th></th><th>{esc(ka)}</th><th>{esc(kb)}</th></tr></thead><tbody>{tr}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>차이 정리</h2></div></div><div class="panel">{''.join(f'<p>{x}</p>' for x in pts)}</div></section>
 {fh}<section class="sec"><div class="chips"><a href="{ROOT}compare/">다른 장비 비교</a><a href="{ROOT}mouse-size/">마우스 크기·무게 비교</a><a href="{ROOT}best/{k}/">프로 {SLOT_KO[k]} 순위</a></div></section></main>"""
-        write(path, shell(f"{ka} vs {kb} 비교 — " + ("무게·크기·스펙" if k == 'mouse' else "주사율·패널·스펙") + f"·프로 사용자 수 ({SITE})", f"{a}, {b} 비교. 제조사 공식 스펙(" + ("무게·크기·센서" if k == 'mouse' else "주사율·패널") + f")과 프로 사용자 {len(ua):,}명 vs {len(ub):,}명 기록으로 차이를 정리했습니다.", path, body,
+        write(path, shell(f"{ka} vs {kb} 비교 — " + ("무게·크기·스펙" if k == 'mouse' else ("주사율·패널·스펙" if k == 'monitor' else "배열·스위치·래피드 트리거")) + f"·프로 사용자 수 ({SITE})", f"{a}, {b} 비교. 공식 스펙(" + ("무게·크기·센서" if k == 'mouse' else ("주사율·패널" if k == 'monitor' else "배열·스위치·래피드 트리거")) + f")과 프로 사용자 {len(ua):,}명 vs {len(ub):,}명 기록으로 차이를 정리했습니다.", path, body,
             ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 비교", f"{ROOT}compare/"), (f"{ka} vs {kb}", path)])], keywords=f"{ka} vs {kb}, {ka} {kb} 비교, {a} vs {b}, {ka} 차이, {kb} 차이"))
         out.append(path); links.append((path, ka, kb, k))
     if links:
