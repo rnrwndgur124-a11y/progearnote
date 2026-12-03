@@ -35,6 +35,7 @@ DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이�
 def norm(full):
     s = (full or '').lower()
     s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', s)
+    s = re.sub(r'^benq (xl\d)', r'zowie \1', s)
     s = s.replace('logitech g pro superlight', 'logitech g pro x superlight').replace('logitech pro x superlight', 'logitech g pro x superlight')
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
@@ -757,7 +758,7 @@ def build_products(all_ps):
         sl = slug(nm)
         while sl in used: sl += '-' + k
         used.add(sl)
-        PRODUCTS[nk] = {'name': nm, 'slug': sl, 'slot': k, 'users': users}
+        PRODUCTS[nk] = {'name': nm, 'slug': sl, 'slot': k, 'users': users, 'alts': [n for n in names[(k, nk)] if n != nm]}
     for (k, nk) in groups:
         SLOT_OF.setdefault(nk, k)
 
@@ -1529,6 +1530,14 @@ def main():
         player_page(p, by_mouse, by_team.get((p['game'], p['team']), []))
     pages_set = {id(p) for p in pages}
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
+    used_sl = {x['slug'] for x in PRODUCTS.values()}
+    for x in PRODUCTS.values():
+        for a in x.get('alts', []):
+            sa = slug(a)
+            if sa and sa not in used_sl:
+                used_sl.add(sa)
+                to = f"{ROOT}gear/{x['slug']}/"
+                write(f"{ROOT}gear/{sa}/", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{esc(x["name"])}</title><meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(x["name"])} 페이지로 이동</a></body></html>')
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages)] if u] + compare_pages(ps)
