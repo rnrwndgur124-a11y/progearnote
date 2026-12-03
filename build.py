@@ -471,7 +471,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=5" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=5" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -1157,7 +1157,7 @@ def guide_pages(ps):
     path = f"{ROOT}guide/"
     cards = ''.join(f"<a class='gpost' href='{ROOT}guide/{g['slug']}/'><span class='tagx'>{esc(g['cat'])}</span><b>{esc(g['title'])}</b><span class='mut'>{esc(g['desc'])}</span></a>" for g in gs)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 가이드</div><h1>장비 <em>가이드</em></h1>
-<p class="lead">프로 {S['mouse_total']:,}명의 실제 장비 데이터로 쓴 장비 고르는 법. 마우스·키보드·모니터·패드·헤드셋·의자까지.</p></div></section><main class="wrap"><section class="sec"><div class="gposts">{cards}</div></section></main>"""
+<p class="lead">프로 {S['mouse_total']:,}명의 실제 장비 데이터로 쓴 장비 고르는 법. 마우스·키보드·모니터·패드·헤드셋·의자까지.</p><div class="chips" style="margin-top:14px"><a href="{ROOT}glossary/">📖 장비 용어 사전</a><a href="{ROOT}mouse-size/">📏 마우스 크기 비교</a><a href="{ROOT}compare/">🆚 인기 장비 1:1 비교</a><a href="{ROOT}trend/">📈 장비 트렌드</a></div></div></section><main class="wrap"><section class="sec"><div class="gposts">{cards}</div></section></main>"""
     write(path, shell(f"게이밍 장비 가이드 — 마우스·키보드·모니터 고르는 법 ({SITE})", "프로게이머 장비 데이터로 쓴 게이밍 마우스·키보드·모니터·마우스패드·헤드셋·의자 고르는 법.", path, body, ld=crumbs_ld([(SITE, ROOT), ("가이드", path)]), keywords="게이밍 장비 추천, 게이밍 마우스 고르는 법, 게이밍 키보드 추천, 게이밍 모니터 추천, 프로게이머 장비"))
     return urls + [path], gs
 
@@ -1335,6 +1335,57 @@ def compare_pages(ps):
         out.append(path)
     return out
 
+GLOSSARY = [
+ ('마우스', [
+  ('DPI (CPI)', 'dpi', '마우스를 1인치(2.54cm) 움직일 때 커서가 몇 화소 움직이는지를 나타내는 값입니다. 높다고 조준이 좋아지는 것은 아니며, 프로들은 대부분 400~1600 사이를 씁니다.', 'guide/gaming-mouse-guide/'),
+  ('eDPI', 'edpi', 'DPI에 게임 안 감도를 곱한 값으로, 실제로 얼마나 민감한지를 게임끼리·사람끼리 비교할 때 씁니다. 예를 들어 800 DPI에 감도 0.4면 eDPI는 320입니다.', 'guide/edpi-sensitivity-guide/'),
+  ('폴링 레이트', 'polling', '마우스가 1초에 컴퓨터로 위치를 몇 번 보내는지입니다. 1000Hz는 1ms마다 한 번입니다. 최근에는 4000Hz·8000Hz를 지원하는 무선 마우스도 많지만, 높을수록 배터리와 컴퓨터 부담이 커집니다.', None),
+  ('센서', 'sensor', '마우스 바닥에서 움직임을 읽는 부품입니다. 요즘 게이밍 마우스 센서는 대부분 프로 수준으로 충분히 정확해서, 센서보다 모양과 무게가 선택에 더 중요합니다.', 'mouse-size/'),
+  ('리프트 오프 거리 (LOD)', 'lod', '마우스를 패드에서 들어 올렸을 때 센서가 움직임을 더 이상 읽지 않는 높이입니다. 낮을수록 마우스를 들어 옮길 때 커서가 덜 튑니다. 저감도로 마우스를 자주 드는 FPS 유저에게 중요합니다.', None),
+  ('그립 (팜·클로·핑거팁)', 'grip', '마우스를 잡는 방식입니다. 팜은 손바닥 전체를 얹고, 클로는 손가락을 세워 손바닥 뒤쪽만 닿게 하며, 핑거팁은 손끝만 닿게 잡습니다. 같은 손이라도 그립에 따라 맞는 마우스 크기가 달라집니다.', 'mouse-size/'),
+  ('대칭형 / 인체공학형', 'shape', '대칭형은 좌우가 같은 모양이라 다양한 그립에 무난하고, 인체공학형은 오른손 모양에 맞춰 오른쪽으로 기울어져 손바닥을 얹는 팜 그립에 편합니다.', 'compare/'),
+  ('PTFE 피트', 'ptfe', '마우스 바닥에 붙은 미끄럼 패드 재질입니다. 순수 PTFE일수록 부드럽게 미끄러지며, 닳으면 교체할 수 있습니다.', 'guide/gear-cleaning-care/'),
+ ]),
+ ('키보드', [
+  ('래피드 트리거', 'rapid-trigger', '키를 아주 조금만 떼도 곧바로 입력이 끊기고, 다시 조금만 눌러도 곧바로 입력되게 하는 기능입니다. 멈췄다 움직이는 동작이 빨라져 발로란트·CS2 같은 FPS에서 인기입니다.', 'guide/rapid-trigger-keyboard/'),
+  ('자석축 (홀 이펙트)', 'hall-effect', '키 안의 자석과 센서로 키가 얼마나 눌렸는지를 연속적으로 읽는 스위치입니다. 입력 지점을 바꿀 수 있고 래피드 트리거를 쓸 수 있습니다.', 'guide/rapid-trigger-keyboard/'),
+  ('입력 지점 (액추에이션 포인트)', 'actuation', '키를 얼마나 깊이 눌러야 입력되는지입니다. 짧을수록 빨리 입력되지만 실수로 눌리기도 쉬워집니다. 자석축 키보드는 이 값을 키마다 바꿀 수 있습니다.', None),
+  ('텐키리스 (TKL) / 60%', 'layout', '텐키리스는 오른쪽 숫자 키패드를 뺀 배열, 60%는 숫자 키패드·방향키·기능키 줄까지 뺀 작은 배열입니다. 키보드가 작을수록 마우스를 움직일 공간이 넓어져 프로들이 선호합니다.', 'best/keyboard/'),
+  ('SOCD', 'socd', '반대 방향 키(예: A와 D)를 동시에 눌렀을 때 어느 쪽을 입력으로 칠지 정하는 기능입니다. 게임에 따라 대회 규정으로 금지되기도 하니 공지를 확인하세요.', None),
+ ]),
+ ('모니터', [
+  ('주사율 (Hz)', 'hz', '화면이 1초에 몇 번 새 그림으로 바뀌는지입니다. 240Hz는 1초에 240번입니다. 높을수록 움직임이 부드럽지만, 게임 프레임이 그만큼 나와야 효과를 봅니다.', 'guide/240hz-vs-360hz/'),
+  ('응답 속도', 'response', '화소가 한 색에서 다른 색으로 바뀌는 데 걸리는 시간입니다. 느리면 빠르게 움직이는 물체 뒤에 잔상이 남습니다.', None),
+  ('TN / IPS / OLED 패널', 'panel', 'TN은 빠르지만 색이 덜 선명하고, IPS는 색이 좋고 충분히 빠르며, OLED는 화소가 스스로 빛나 응답이 매우 빠르고 명암비가 뛰어납니다. 대회용 모니터는 오랫동안 빠른 TN이 주류였습니다.', 'best/monitor/'),
+  ('DyAc (잔상 감소)', 'dyac', '조위 모니터의 백라이트를 짧게 깜빡여 움직임 잔상을 줄이는 기술입니다. 총을 쏠 때 화면 흔들림이 또렷하게 보이는 효과가 있습니다. 화면이 조금 어두워질 수 있습니다.', 'compare/'),
+  ('4:3 늘리기 해상도', 'stretched', '4:3 비율 해상도(예: 1280x960)를 와이드 모니터에 가로로 늘려 쓰는 방식입니다. CS2에서 캐릭터가 넓게 보여 프로들이 많이 씁니다.', 'guide/cs2-stretched-4-3/'),
+ ]),
+ ('헤드셋·마우스패드', [
+  ('오픈형 / 밀폐형', 'open-closed', '오픈형은 이어컵 뒤가 뚫려 있어 소리가 넓게 퍼지고 방향을 잡기 쉽지만 소리가 밖으로 샙니다. 밀폐형은 외부 소음을 막아 대회장이나 시끄러운 곳에 맞습니다.', 'guide/headphones-vs-gaming-headset/'),
+  ('가상 7.1 서라운드', 'surround', '스테레오 헤드셋으로 여러 방향 스피커가 있는 것처럼 들리게 하는 소프트웨어 효과입니다. 게임에 따라 오히려 방향이 흐려진다는 사람도 많아, 프로들은 꺼 두는 경우가 많습니다.', 'guide/fps-headset-guide/'),
+  ('컨트롤 / 스피드 패드', 'pad-speed', '컨트롤 패드는 마찰이 커서 마우스를 멈추기 쉽고, 스피드 패드는 잘 미끄러져 빠르게 움직이기 좋습니다. 프로들은 천 재질의 컨트롤 성향 패드를 많이 씁니다.', 'guide/mousepad-guide/'),
+ ]),
+]
+
+def glossary_page():
+    path = f"{ROOT}glossary/"
+    secs = ''
+    terms = []
+    for cat, items in GLOSSARY:
+        secs += f"<section class='sec'><div class='sec-h'><div><h2>{esc(cat)}</h2></div></div><div class='panel'>"
+        for t, aid, d, link in items:
+            terms.append({"@type": "DefinedTerm", "name": t, "description": d})
+            secs += f"<div id='{aid}' style='padding:12px 0;border-bottom:1px solid #22262e'><h3 style='margin:0 0 6px;font-size:18px'>{esc(t)}</h3><p style='margin:0'>{esc(d)}</p>" + (f"<p style='margin:6px 0 0'><a href='{ROOT}{link}'>더 알아보기 →</a></p>" if link else '') + "</div>"
+        secs += "</div></section>"
+    toc = ''.join(f"<a href='#{aid}'>{esc(t.split(' (')[0])}</a>" for _, items in GLOSSARY for t, aid, _, _ in items)
+    ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": "게이밍 장비 용어 사전", "hasDefinedTerm": terms}
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/">가이드</a> / 용어 사전</div><h1>게이밍 장비 <em>용어 사전</em></h1>
+<p class="lead">DPI, eDPI, 래피드 트리거, 주사율, DyAc… 장비를 고를 때 자주 보는 말 {len(terms)}개를 쉬운 말로 풀었습니다.</p><div class="chips" style="margin-top:14px">{toc}</div></div></section>
+<main class="wrap">{secs}</main>"""
+    write(path, shell(f"게이밍 장비 용어 사전 — DPI·eDPI·폴링레이트·래피드 트리거·주사율 뜻 ({SITE})", "게이밍 마우스·키보드·모니터·헤드셋 용어를 쉽게 정리. DPI, eDPI, 폴링 레이트, 리프트 오프 거리, 래피드 트리거, 자석축, 주사율, DyAc, 4:3 늘리기 뜻.", path, body,
+        ld=[ld, crumbs_ld([(SITE, ROOT), ("가이드", f"{ROOT}guide/"), ("용어 사전", path)])], keywords="DPI 뜻, eDPI 뜻, 폴링레이트 뜻, 래피드 트리거 뜻, 홀 이펙트 키보드, 주사율 뜻, DyAc 뜻, LOD 뜻, 게이밍 용어"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1411,7 +1462,7 @@ def main():
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps)] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page()] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
