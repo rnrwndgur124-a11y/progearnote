@@ -1,6 +1,7 @@
 /* 프로장비노트 방문자 집계 + 운영자 전용 패널. 개인 정보 없이 숫자만 센다.
    운영자는 대장간노트와 같은 코드로 ?k=코드 를 한 번 열면 이 브라우저에서만 패널이 보이고, 본인 방문은 세지 않는다. */
 (function(){
+  if(!/(^|\.)progearnote\.com$/.test(location.hostname))return;
   var H='f4c7e457288081b49b546c3494dd03f9d876743bb83ac57dd3ad7e9b90a143c0',LS='pg_owner',API='https://hitscounter.dev/api/hit?url=',BASE='https://progearnote.com/__stat/';
   var FS='https://firestore.googleapis.com/v1/projects/tempalnote/databases/(default)/documents',DOC='projects/tempalnote/databases/(default)/documents',KEY='AIzaSyCDIjNyGscJBDEGk2r6dCKgC8d2xFibeiA';
   function kst(){return new Date(Date.now()+9*3600e3).toISOString().slice(0,10)}

@@ -472,7 +472,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=5" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=6" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -627,7 +627,7 @@ def home(all_ps, pages):
 <section class="sec" id="hotWrap" hidden><div class="sec-h"><div><h2>🔥 오늘 많이 보는 페이지</h2><p id="hotSub">방문자들이 지금 많이 보는 선수·장비</p></div></div><div class="hotl" id="hot"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
-<section class="sec"><div class="cta2"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a></div>
+<section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
 <div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>인기 장비 공식 스펙·프로 사용 수 1:1 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
 <section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
@@ -1408,6 +1408,46 @@ def glossary_page():
         ld=[ld, crumbs_ld([(SITE, ROOT), ("가이드", f"{ROOT}guide/"), ("용어 사전", path)])], keywords="DPI 뜻, eDPI 뜻, 폴링레이트 뜻, 래피드 트리거 뜻, 홀 이펙트 키보드, 주사율 뜻, DyAc 뜻, LOD 뜻, 게이밍 용어"))
     return path
 
+def quiz_page(pages):
+    path = f"{ROOT}quiz/"
+    byk = {f"{p['game']}:{p['slug'].lower()}": p for p in pages}
+    pool = [byk[k] for k in FAMOUS if k in byk] + sorted([p for p in pages if p['kr'] and len(p['gear']) >= 4], key=lambda p: -(int(p['date'][:4]) if p['date'][:4].isdigit() else 0))[:40]
+    seen, Q = set(), []
+    for p in pool:
+        if id(p) in seen or len(p['gear']) < 3: continue
+        seen.add(id(p))
+        Q.append([p['id'], nick(p) or ko_name(p) or '', GAMES[p['game']], p['team'] or '', [[SLOT_KO[k], p['gear'][k]['full']] for k, _ in SLOTS if k in p['gear']], url(p)])
+    if len(Q) < 12: return None
+    data = json.dumps(Q, ensure_ascii=False)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 오늘의 퀴즈</div><h1>장비만 보고 <em>프로 맞히기</em></h1>
+<p class="lead">매일 5문제. 마우스·키보드·모니터 세팅만 보고 누구의 장비인지 맞혀 보세요. 날마다 문제가 바뀌고, 연속 기록이 쌓입니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="panel" id="qz" style="min-height:320px"></div></section>
+<section class="sec"><div class="chips"><a href="{ROOT}match/">내 장비랑 같은 프로 찾기</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}kr/">한국 선수 장비</a></div></section></main>
+<script>(function(){{var Q={data};var $=function(i){{return document.getElementById(i)}};
+var d=Math.floor((Date.now()+9*3600e3)/864e5),seed=d*9301+49297;function rnd(){{seed=(seed*9301+49297)%233280;return seed/233280}}
+var idx=Q.map(function(_,i){{return i}});for(var i=idx.length-1;i>0;i--){{var j=Math.floor(rnd()*(i+1));var t=idx[i];idx[i]=idx[j];idx[j]=t}}
+var qs=idx.slice(0,5).map(function(a){{var o=[a],tr=0;while(o.length<4){{var b=Math.floor(rnd()*Q.length);tr++;if(o.indexOf(b)<0&&(Q[b][2]===Q[a][2]||tr>60))o.push(b)}}for(var i=3;i>0;i--){{var j=Math.floor(rnd()*(i+1));var t=o[i];o[i]=o[j];o[j]=t}}return {{a:a,o:o}}}});
+var K='pgn_quiz',S={{}};try{{S=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
+var cur=0,res=[];if(S.day===d&&S.res){{res=S.res;cur=5}}
+function esc(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
+function nm(q){{return esc(q[0])+(q[1]?' <span style="color:#8d93a0">('+esc(q[1])+')</span>':'')}}
+function draw(){{if(cur>=5)return done();var q=qs[cur],p=Q[q.a];
+$('qz').innerHTML='<div style="color:#8d93a0;font-size:13px">문제 '+(cur+1)+' / 5 · '+esc(p[2])+' 프로</div><h2 style="margin:6px 0 14px">이 장비를 쓰는 선수는?</h2>'+p[4].map(function(g){{return '<div style="padding:8px 12px;margin:6px 0;border:1px solid #2a2e37;border-radius:10px"><span style="color:#8d93a0;font-size:13px">'+esc(g[0])+'</span><br><b>'+esc(g[1])+'</b></div>'}}).join('')+'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">'+q.o.map(function(o){{return '<button data-o="'+o+'" style="padding:14px;font-size:16px;border-radius:12px;border:1px solid #2a2e37;background:#15181f;color:#eceef2;cursor:pointer">'+nm(Q[o])+'</button>'}}).join('')+'</div>';
+[].forEach.call($('qz').querySelectorAll('button'),function(b){{b.onclick=function(){{var ok=+b.dataset.o===q.a;res.push(ok?1:0);b.style.background=ok?'#1f6f4a':'#7a2530';
+[].forEach.call($('qz').querySelectorAll('button'),function(x){{x.disabled=true;if(+x.dataset.o===q.a)x.style.background='#1f6f4a'}});
+var nx=document.createElement('div');nx.style.marginTop='12px';nx.innerHTML=(ok?'<b style="color:#7de0a8">정답!</b> ':'<b style="color:#ff7a84">아쉬워요.</b> 정답은 '+nm(p)+' ')+' · <a href="'+p[5]+'" target="_blank">장비 전체 보기</a><br><button style="margin-top:10px;padding:12px 18px;border-radius:12px;border:0;background:#ff4d5a;color:#fff;font-size:16px;cursor:pointer">'+(cur<4?'다음 문제 →':'결과 보기')+'</button>';
+$('qz').appendChild(nx);nx.querySelector('button').onclick=function(){{cur++;draw()}};
+if(res.length===5)save()}}}})}}
+function save(){{var st=S.last===d-1?(S.streak||0)+1:(S.last===d?(S.streak||1):1);S={{day:d,res:res,last:d,streak:st,best:Math.max(S.best||0,st)}};try{{localStorage.setItem(K,JSON.stringify(S))}}catch(e){{}}}}
+function done(){{var sc=res.reduce(function(a,b){{return a+b}},0),em=res.map(function(x){{return x?'🟩':'🟥'}}).join('');
+var txt='프로장비노트 오늘의 퀴즈 '+sc+'/5\\n'+em+'\\nhttps://progearnote.com/quiz/';
+$('qz').innerHTML='<h2 style="margin-top:0">오늘의 결과 <span style="color:#ff4d5a">'+sc+' / 5</span></h2><div style="font-size:32px;letter-spacing:4px">'+em+'</div><p>연속 참여 <b>'+(S.streak||1)+'일</b> · 최고 '+(S.best||1)+'일</p><p style="color:#8d93a0">내일 새 문제가 나옵니다.</p><button id="qs" style="padding:12px 18px;border-radius:12px;border:0;background:#ff4d5a;color:#fff;font-size:16px;cursor:pointer">결과 공유하기</button> <a href="{ROOT}match/" style="margin-left:10px">내 장비랑 같은 프로 찾기 →</a>';
+$('qs').onclick=function(){{if(navigator.share){{navigator.share({{text:txt}}).catch(function(){{}})}}else if(navigator.clipboard){{navigator.clipboard.writeText(txt);$('qs').textContent='복사됐어요!'}}}}}}
+draw()}})()</script>"""
+    write(path, shell(f"오늘의 퀴즈 — 장비만 보고 프로게이머 맞히기 ({SITE})", "매일 바뀌는 5문제. 마우스·키보드·모니터 세팅만 보고 텐지·심플·카르페 같은 프로게이머를 맞혀 보세요. 결과 공유와 연속 기록 지원.", path, body,
+        ld=[crumbs_ld([(SITE, ROOT), ("오늘의 퀴즈", path)])], keywords="프로게이머 퀴즈, 게이밍 장비 퀴즈, 발로란트 퀴즈, CS2 퀴즈, 프로 장비 맞히기"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1487,7 +1527,7 @@ def main():
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page()] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
