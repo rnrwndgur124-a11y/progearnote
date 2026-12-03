@@ -1303,6 +1303,21 @@ def guide_pages(ps):
     write(path, shell(f"게이밍 장비 가이드 — 마우스·키보드·모니터 고르는 법 ({SITE})", "프로게이머 장비 데이터로 쓴 게이밍 마우스·키보드·모니터·마우스패드·헤드셋·의자 고르는 법.", path, body, ld=crumbs_ld([(SITE, ROOT), ("가이드", path)]), keywords="게이밍 장비 추천, 게이밍 마우스 고르는 법, 게이밍 키보드 추천, 게이밍 모니터 추천, 프로게이머 장비"))
     return urls + [path], gs
 
+def dpi_trend_html(ps):
+    by = collections.defaultdict(collections.Counter)
+    for p in ps:
+        st = p.get('set') or {}
+        y = (st.get('date') or '')[:4]
+        if st.get('dpi') and y.isdigit() and 2018 <= int(y) <= int(TODAY[:4]):
+            d = st['dpi']; by[int(y)]['400' if d <= 450 else '800' if d <= 900 else '1600' if 1400 <= d <= 1700 else 'etc'] += 1
+    yrs = [y for y in sorted(by) if sum(by[y].values()) >= 80]
+    if len(yrs) < 3: return ''
+    tr = ''.join(f"<tr><td><b>{y}</b></td><td class='c'>{sum(by[y].values()):,}</td>" + ''.join(f"<td class='c'>{round(by[y][k] / sum(by[y].values()) * 100)}%</td>" for k in ('400', '800', '1600')) + "</tr>" for y in yrs)
+    f, l = by[yrs[0]], by[yrs[-1]]; ft, lt = sum(f.values()), sum(l.values())
+    return (f"<section class='sec'><div class='sec-h'><div><h2>프로 DPI는 어떻게 바뀌었나</h2><p>감도 설정이 확인된 연도 기준 · 1600 DPI {round(f['1600'] / ft * 100)}% → {round(l['1600'] / lt * 100)}%</p></div></div>"
+            f"<div class='tw'><table class='tbl'><thead><tr><th>연도</th><th>선수</th><th>400</th><th>800</th><th>1600</th></tr></thead><tbody>{tr}</tbody></table></div>"
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>게임별 감도는 <a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %?</a>에서 비교할 수 있습니다.</p></section>")
+
 def trend_page(ps):
     path = f"{ROOT}trend/"
     by = collections.defaultdict(list)
@@ -1360,7 +1375,7 @@ def trend_page(ps):
 <div class="gc"><div class="mut">자석·아날로그축 키보드</div><div class="m" style="font-size:28px">{f[5]}% → {l[5]}%</div><p class="mut"><a href="{ROOT}guide/rapid-trigger-keyboard/">래피드 트리거가 뭐예요?</a></p></div>
 <div class="gc"><div class="mut">로지텍 마우스 비율</div><div class="m" style="font-size:28px">{f[6]}% → {l[6]}%</div><p class="mut">마우스 1위 브랜드의 흐름</p></div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>연도별 표</h2><p>최근 3년 사이 가장 크게 오른 마우스는 {glink(rise[0])}입니다</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>연도</th><th>선수</th><th>마우스 TOP 3</th><th>240Hz+</th><th>360Hz+</th><th>자석축 키보드</th><th>로지텍</th></tr></thead><tbody>{tr}</tbody></table></div></section>
-{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
+{dpi_trend_html(ps)}{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
     write(path, shell(f"프로게이머 장비 트렌드 {yrs[0]}–{yrs[-1]} — 연도별 마우스 1위·360Hz·래피드 트리거 변화 ({SITE})",
         f"프로 선수 장비 기록을 연도별로 나눈 트렌드. 해마다 1위 마우스, 240Hz·360Hz 모니터 비율, 래피드 트리거 키보드 비율 변화를 {yrs[-1]}년까지 정리.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 트렌드", path)])], keywords="프로게이머 장비 트렌드, 게이밍 마우스 트렌드, 360Hz 모니터 비율, 래피드 트리거 유행, 지슈라 점유율, 프로 마우스 변화"))
