@@ -1,4 +1,5 @@
 """프로장비노트 가이드 글. 우리 데이터(S)로 숫자를 채워 직접 쓴 글."""
+import collections
 
 def J(w, a, b):
     c = w[-1]
@@ -317,3 +318,43 @@ def audio_guides(L):
         '<h2>나에게 맞는 선택</h2>' + P(
         '혼자 쓰는 조용한 방에서 FPS를 주로 한다면 오픈형 음향용 헤드폰과 따로 둔 마이크 조합을 고려할 만합니다. 가족과 같이 지내거나 음성 채팅이 잦고 간편함이 중요하다면 게이밍 헤드셋이 낫습니다. 여름에 덥거나 안경을 써서 귀가 아프다면 이어폰도 좋은 대안입니다.',
         f'헤드셋 전반을 고르는 기준은 <a href="{L["root"]}guide/fps-headset-guide/">FPS 헤드셋 고르는 법</a>에, 프로 사용 순위는 <a href="{L["root"]}best/headset/">프로 헤드셋 순위</a>에 정리해 두었습니다.'))]
+
+
+def compare_guide(GS, L):
+    g = L['g']; root = L['root']
+    rows = [(k, v) for k, v in GS.items() if v.get('mouse') and v['mouse_total'] >= 20]
+    rows.sort(key=lambda x: -x[1]['mouse_total'])
+    if len(rows) < 5:
+        return []
+    def top(v, k):
+        xs = [x for x in v.get(k) or [] if ' ' in x[0].strip()]
+        return xs[0] if xs else None
+    nz = lambda x: ''.join(ch for ch in x.lower() if ch.isalnum())
+    tr = ''.join(
+        f"<tr><td><a href='{root}{v['short']}/'>{v['name']}</a></td><td class='c'>{v['mouse_total']:,}</td>"
+        f"<td>{g(top(v,'mouse')[0])} <span class='mut'>{top(v,'mouse')[2]}%</span></td>"
+        f"<td>{(g(top(v,'keyboard')[0]) + ' <span class=mut>' + str(top(v,'keyboard')[2]) + '%</span>') if top(v,'keyboard') else '-'}</td>"
+        f"<td>{(g(top(v,'monitor')[0]) + ' <span class=mut>' + str(top(v,'monitor')[2]) + '%</span>') if top(v,'monitor') else '-'}</td></tr>"
+        for k, v in rows)
+    firsts = collections.Counter(nz(top(v, 'mouse')[0]) for _, v in rows); canon = {nz(top(v, 'mouse')[0]): top(v, 'mouse')[0] for _, v in rows}
+    kk, kn = firsts.most_common(1)[0]; king = canon[kk]
+    shares = sorted(rows, key=lambda x: -top(x[1], 'mouse')[2])
+    hi, lo = shares[0][1], shares[-1][1]
+    diff = [v for _, v in rows if nz(top(v, 'mouse')[0]) != kk]
+    dtxt = ', '.join(f"{v['name']}({g(top(v, 'mouse')[0])})" for v in diff[:6])
+    return [dict(slug='pro-gear-by-game-comparison', cat='게임별 정리', date='2026-12-03',
+        title=f'게임별 프로 장비 1위 비교 — {len(rows)}개 게임 마우스·키보드·모니터 한눈에',
+        desc=f'{len(rows)}개 게임 프로 선수들이 가장 많이 쓰는 마우스·키보드·모니터를 한 표로 비교. 게임마다 장비 취향이 어떻게 다른지 매일 새 자료로 갱신.',
+        kw='게임별 프로 마우스, 프로게이머 마우스 1위, 발로란트 마우스 1위, 배그 프로 마우스, 오버워치 프로 마우스, 게임별 장비 비교, 프로게이머 키보드 순위, 프로게이머 모니터 순위',
+        products=list(dict.fromkeys([king] + [top(v, 'mouse')[0] for v in diff[:3]]))[:3],
+        faq=[('게임마다 프로 마우스가 다른 이유는?', '게임마다 손을 쓰는 방식이 다르기 때문입니다. 한 번에 정확히 조준해야 하는 택티컬 FPS는 가볍고 대칭인 마우스가, 클릭과 키 입력이 많은 전략 게임은 손에 익은 모양이 오래 유지되는 마우스가 많이 쓰입니다. 지역 스폰서 계약도 영향을 줍니다.'),
+             ('이 표는 언제 기준인가요?', '프로장비노트는 매일 새벽 공개 위키의 프로 장비 자료를 새로 받아 표를 다시 계산합니다. 페이지를 열 때마다 가장 최근 자료 기준입니다.'),
+             ('선수가 적은 게임은 왜 빠졌나요?', '마우스 자료가 20명 미만인 게임은 1위가 한두 명 차이로 바뀌어 의미 있는 비교가 어렵기 때문에 표에서 뺐습니다. 해당 게임 선수들은 게임별 페이지에서 볼 수 있습니다.')],
+        body=P(f'같은 프로게이머라도 어떤 게임을 하느냐에 따라 쓰는 장비가 꽤 다릅니다. 프로장비노트가 모은 자료 중 마우스 기록이 20명 이상인 {len(rows)}개 게임을 골라, 게임마다 가장 많이 쓰는 마우스·키보드·모니터를 한 표에 모았습니다. 퍼센트는 그 게임 안에서 해당 장비를 쓰는 선수 비율입니다.') +
+        f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>마우스 자료</th><th>마우스 1위</th><th>키보드 1위</th><th>모니터 1위</th></tr></thead><tbody>{tr}</tbody></table></div>" +
+        '<h2>표에서 보이는 것</h2>' + P(
+        f'{len(rows)}개 게임 가운데 마우스 1위가 {g(king)}인 게임이 {kn}개로 가장 많습니다. 장르를 가리지 않고 가장 넓게 쓰이는 마우스라는 뜻입니다.',
+        f'한 모델에 쏠림이 가장 심한 게임은 {hi["name"]}로, 1위 마우스를 쓰는 선수가 {top(hi, "mouse")[2]}%입니다. 반대로 {lo["name"]}는 1위 비율이 {top(lo, "mouse")[2]}%에 그쳐 선수마다 고르는 마우스가 다양합니다.',
+        (f'1위가 다른 게임도 있습니다: {dtxt}. 이런 게임은 장르 특성이나 지역 스폰서 영향이 크게 나타나는 경우가 많아, 해당 게임을 주로 한다면 게임별 페이지의 순위를 함께 보는 것이 좋습니다.' if diff else '')) +
+        '<h2>내 장비를 고를 때</h2>' + P(
+        f'내가 주로 하는 게임의 1위 장비가 좋은 출발점이지만, 결국 중요한 것은 내 손과 자리에 맞는지입니다. 마우스 고르는 기준은 <a href="{root}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a>에, 손 크기와 쓰는 방식으로 장비를 추천받고 싶다면 <a href="{root}match/">내 장비 찾기</a>를 써 보세요.'))]

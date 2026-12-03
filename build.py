@@ -1029,7 +1029,7 @@ def guide_pages(ps):
     GS = {}
     for g in GAMES:
         gp = [p for p in ps if p['game'] == g]
-        st = {'n': len(gp), 'short': GAME_SHORT[g]}
+        st = {'n': len(gp), 'short': GAME_SHORT[g], 'name': NAV_NAME.get(g, GAMES[g])}
         for k, _ in SLOTS:
             c = gear_counts(gp, k); t = sum(c.values())
             st[k] = [(n, v, round(v / t * 100, 1)) for n, v in c.most_common(5)] if t else []
@@ -1045,7 +1045,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
