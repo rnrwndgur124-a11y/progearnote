@@ -663,8 +663,14 @@ def rank_table(c, n=30, show_ko=True):
         rows.append(f"<tr><td class='n'>{i}</td><td><div class='rt'>{img_for(name, SLOT_OF.get(norm(name), 'mouse'), 'rimg')}<div>{glink(name)} {badge(name)}{f'<div class=sub style=color:var(--mut);font-size:12.5px>{esc(ko)}</div>' if show_ko and ko != name else ''}</div></div></td><td class='c'>{v}명</td><td>{buy(name, True)}</td></tr>")
     return "<div class='tw'><table class='tbl'><thead><tr><th>순위</th><th>제품</th><th>쓰는 선수</th><th></th></tr></thead><tbody>" + ''.join(rows) + "</tbody></table></div>"
 
+GSP_OK = set()
+def gsp_ok(g, k):
+    return (GAME_SHORT[g], k) in GSP_OK
+
 def slot_chips(prefix, cur):
-    return "<div class='chips'>" + ''.join(f"<a href='{prefix}{k}/'{' class=on' if k == cur else ''}>{l}</a>" for k, l in SLOTS) + "</div>"
+    sh = prefix.strip('/').split('/')[-1]
+    ok = lambda k: sh == 'best' or (sh, k) in GSP_OK
+    return "<div class='chips'>" + ''.join(f"<a href='{prefix}{k}/'{' class=on' if k == cur else ''}>{l}</a>" for k, l in SLOTS if ok(k)) + "</div>"
 
 def build_products(all_ps):
     groups = collections.defaultdict(list)
@@ -717,7 +723,7 @@ def product_page(x, pages_set, all_ps):
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
-<div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common())}</div></section>
+<div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
@@ -732,7 +738,7 @@ def best_page(k, all_ps):
     l = SLOT_KO[k]; path = f"{ROOT}best/{k}/"
     c = gear_counts(all_ps, k); tot = sum(1 for p in all_ps if k in p['gear'])
     top = c.most_common(3)
-    per = ''.join(f"<div class='panel'><h3><a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} →</a></h3>{bars(gear_counts([p for p in all_ps if p['game'] == g], k), 0, k, 5)}</div>" for g in GAMES)
+    per = ''.join(f"<div class='panel'><h3><a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} →</a></h3>{bars(gear_counts([p for p in all_ps if p['game'] == g], k), 0, k, 5)}</div>" for g in GAMES if gsp_ok(g, k))
     brands = collections.Counter()
     for p in all_ps:
         x = p['gear'].get(k)
@@ -1151,6 +1157,7 @@ def main():
         for k, _ in SLOTS:
             c = collections.Counter(norm(p['gear'][k]['full']) for p in gp if k in p['gear'] and p['gear'][k]['full'])
             GSTAT[(gk, k)] = (c, sum(c.values()))
+            if sum(1 for p in gp if k in p['gear']) >= 10: GSP_OK.add((GAME_SHORT[gk], k))
     try:
         CHANGES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'changes.json'), encoding='utf-8'))
     except Exception:
