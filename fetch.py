@@ -117,7 +117,17 @@ def main():
                 _hp = params(tpl(wt, 'Hardware table'))
                 for _k in _hp: HWKEYS[_k] = HWKEYS.get(_k, 0) + 1
                 hw = {k: v[:120] for k, v in _hp.items() if k.startswith(KEEP) or k in ('date', 'refresh-rate', 'w', 'h') or re.fullmatch(r'(mouse-)?(dpi|sens|sensitivity|edpi|hz|polling|zoom|zoom-sens|windows-sens|crosshair)', k)}
-                rows.append({'t': p['title'], 'id': inf.get('id', p['title']), 'name': inf.get('name', ''), 'rom': inf.get('romanized_name', ''),
+                st = {}
+                for _m in re.finditer(r'\{\{\s*([A-Za-z][A-Za-z _]*?[Ss]ettings[A-Za-z _]*?)\s*[|\n}]', wt):
+                    _nm = _m.group(1).strip()
+                    if 'hardware' in _nm.lower() or _nm in st or len(st) >= 4:
+                        continue
+                    HWKEYS['T:' + _nm] = HWKEYS.get('T:' + _nm, 0) + 1
+                    _sp = params(tpl(wt, re.escape(_nm)))
+                    _d = {k: v[:40] for k, v in list(_sp.items())[:30] if v and not k.startswith('ref')}
+                    if _d:
+                        st[_nm] = _d
+                rows.append({'t': p['title'], 'id': inf.get('id', p['title']), 'set': st, 'name': inf.get('name', ''), 'rom': inf.get('romanized_name', ''),
                              'lid': inf.get('localid', ''), 'country': inf.get('country', ''), 'status': inf.get('status', ''), 'team': inf.get('team', ''), 'hw': hw})
         out[wiki] = rows
     if sum(len(v) for v in out.values()) < 500:
