@@ -874,7 +874,8 @@ def product_page(x, pages_set, all_ps):
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
-    title = f"{nm} 쓰는 프로게이머 {len(users)}명{f' — {alias.split(chr(44))[0]}' if alias else (f' — {ko}' if ko != nm else '')} ({SITE})"
+    _hasspec = bool(MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or KBSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())))
+    title = f"{nm} 쓰는 프로게이머 {len(users)}명{f' — {alias.split(chr(44))[0]}' if alias else (f' — {ko}' if ko != nm else '')}{' · 스펙' if _hasspec else ''} ({SITE})"
     desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
@@ -898,7 +899,7 @@ def best_page(k, all_ps):
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{fh}</main>"""
-    title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 프로들이 가장 많이 쓰는 {l} ({SITE})"
+    title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머가 가장 많이 쓰는 {l} ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
@@ -924,7 +925,7 @@ def game_slot_page(gk, k, ps):
 <p class="lead">{esc(g)} 프로 선수 {tot}명이 쓰는 {l}를 많이 쓰는 순서로 정리했습니다. 1위는 {esc(top[0][0])}입니다.</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
 <main class="wrap"><section class="sec">{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{fh}</main>"""
-    title = f"{g} 프로 {l} 순위 — 프로게이머가 쓰는 {l} TOP 25 ({SITE})"
+    title = f"{g} {l} 추천 — 프로 {l} 순위 TOP 25 ({SITE})"
     desc = f"{g} 프로게이머 {tot}명이 쓰는 {l} 순위. 1위 {top[0][0]}" + (f", 2위 {top[1][0]}" if len(top) > 1 else '') + f". 한국 {g} 선수 {l}도 함께."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
     return path
