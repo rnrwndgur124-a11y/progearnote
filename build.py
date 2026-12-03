@@ -132,6 +132,7 @@ PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
 ALLP = []
 PAGES_LIST = []
+GLIST_HOME = []
 RANK = {}  # norm -> (slot rank, users)
 CHANGES = []
 
@@ -375,6 +376,7 @@ a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2
 .glist{display:grid;gap:8px}.glist a{padding:12px 14px;border-radius:10px;background:var(--s1);border:1px solid var(--ln);font-size:15px;border-bottom:1px solid var(--ln)}
 .gposts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.gpost{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln)}.gpost:hover{border-color:var(--ac)}.gpost b{font-size:18px;line-height:1.4}.gpost .tagx{align-self:flex-start}
 @media(max-width:700px){.gposts{grid-template-columns:1fr}.post{font-size:16px}}
+.psum{font-size:16px;line-height:1.8;color:#d2d5db;max-width:860px;margin:0}
 .mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
@@ -401,7 +403,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=4" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=4" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -464,6 +466,24 @@ def player_page(p, by_mouse, teammates):
     i_ = same_game.index(p)
     pv_, nx_ = same_game[i_ - 1], same_game[(i_ + 1) % len(same_game)]
     nav_html = f"<div class='pn'><a href='{url(pv_)}'>← {esc(pv_['id'])}</a><a href='{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}'>⚔ 다른 선수와 장비 비교</a><a href='{url(nx_)}'>{esc(nx_['id'])} →</a></div>"
+    # 선수마다 데이터로 쓰는 요약 문단
+    gnm = GAMES[p['game']]; parts = []
+    who = f"{p['id']}{f'({alt})' if alt else ''}"
+    parts.append(f"{esc(who)}은(는) {esc(gnm)}{(' ' + esc(p['team']) + ' 소속') if p['team'] else ''} {'한국 ' if p['kr'] else ''}프로게이머입니다.")
+    for k, ko in (('mouse', '마우스'), ('keyboard', '키보드'), ('monitor', '모니터')):
+        x = p['gear'].get(k)
+        if not (x and x['full']): continue
+        cnt, tot = GSTAT.get((p['game'], k), (collections.Counter(), 0)); n_ = cnt.get(norm(x['full']), 0)
+        if not tot or not n_: continue
+        rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1
+        tail = '가장 많이 쓰이는 ' if rk_ == 1 else (f'{rk_}번째로 많이 쓰이는 ' if rk_ <= 10 else ('흔치 않은 ' if n_ <= 2 else ''))
+        ro = '으로' if x['full'][-1] in '036' else '로'
+        parts.append(f"{ko}는 {esc(x['full'])}{ro}, {esc(gnm)} 프로 {tot:,}명 중 {n_}명이 쓰는 {tail}{ko}입니다.")
+    if p['refresh'].isdigit() or p['res']:
+        parts.append(f"화면은 {esc(p['res'] or '')}{' · ' if p['res'] and p['refresh'] else ''}{esc(p['refresh'] + 'Hz') if p['refresh'] else ''}(으)로 설정해 씁니다.")
+    if sim:
+        parts.append(f"장비가 2개 이상 똑같은 프로는 {len(sim)}명이며, 가장 비슷한 선수는 {esc(sim[0][2]['id'])}입니다.")
+    summary = ' '.join(parts)
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
     chair_html = ''
     if tc:
@@ -479,7 +499,7 @@ def player_page(p, by_mouse, teammates):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{esc(p['id'])}{f' <small class=ak>{esc(alt)}</small>' if alt else ''}</h1></div></div>
 <p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
+<main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}
@@ -520,6 +540,7 @@ def home(all_ps, pages):
     picks = sorted(kr, key=lambda p: (p['status'].lower() != 'active', -(int(p['date'][:4]) if p['date'][:4].isdigit() else 0), -len(p['gear'])))[:12]
     gcount = collections.Counter(p['game'] for p in all_ps)
     H_STARS, H_TOPS, H_TODAY, H_FEED = home_extra(all_ps, pages)
+    H_GUIDES = ''.join(f"<a class='gpost' href='{ROOT}guide/{g['slug']}/'><span class='tagx'>{esc(g['cat'])}</span><b>{esc(g['title'])}</b></a>" for g in GLIST_HOME[:6])
     _mc = gear_counts(all_ps, 'mouse'); HM_NAME, HM_V = _mc.most_common(1)[0]; HM_N = max(1, round(HM_V / sum(_mc.values()) * 10))
     HM_KO = (PRODUCT_KO.get(norm(HM_NAME), '').split(',')[0].strip() + ' (' + HM_NAME + ')') if PRODUCT_KO.get(norm(HM_NAME)) else HM_NAME
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
@@ -536,6 +557,7 @@ def home(all_ps, pages):
 <section class="sec"><div class="cta2"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
 <section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>장비 가이드</h2><p>프로 데이터로 쓴 장비 고르는 법</p></div><a class="more" href="{ROOT}guide/">전체 →</a></div><div class="gposts">{H_GUIDES}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 장비</h2></div></div><div class="games">{tiles}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>많이 찾는 장비</h2><p>제품을 누르면 그 장비 쓰는 프로 선수를 볼 수 있어요</p></div></div><div class="chips">{''.join(f"<a href='{ROOT}gear/{x['slug']}/'>{esc(PRODUCT_KO.get(norm(x['name']), '').split(',')[0] or prod_ko(x['name']))} · {len(x['users'])}명</a>" for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))[:16])}</div>
 <div class="chips" style="margin-top:10px">{''.join(f"<a href='{ROOT}best/{k}/'>프로 {l} 순위 →</a>" for k, l in SLOTS)}<a href='{ROOT}setup/'>프로 해상도 →</a><a href='{ROOT}kr/'>한국 선수 →</a></div></section>
@@ -581,15 +603,26 @@ try{{const s=JSON.parse(localStorage.getItem('pgn_sens')||'null');if(s){{$('g').
 
 def static_pages():
     P = {
-     'about': ('사이트 소개', """<p>프로장비노트는 프로게이머들이 실제로 쓰는 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 한국어로 찾아보기 쉽게 정리한 비공식 팬 사이트입니다.</p>
-<h2>정보는 어디서 오나요</h2><p>선수 장비 정보는 e스포츠 위키 <a href="https://liquipedia.net/">Liquipedia</a>의 공개 자료(CC BY-SA 3.0)를 바탕으로 하며, 선수마다 원래 문서 링크와 정보 확인 날짜를 표시합니다. 선수 사진, 팀 로고, 공식 이미지는 쓰지 않습니다.</p>
-<h2>업데이트</h2><p>자료는 주기적으로 다시 받아 갱신합니다. 선수는 장비를 자주 바꾸기 때문에 날짜가 오래된 정보는 현재와 다를 수 있습니다.</p>
-<h2>라이선스</h2><p>선수 장비 정보 정리본은 원 출처와 같은 CC BY-SA 3.0 조건을 따릅니다.</p>"""),
+     'about': ('사이트 소개', """<p><b>프로장비노트</b>는 프로게이머들이 실제로 쓰는 마우스, 키보드, 마우스패드, 헤드셋, 모니터와 화면 설정을 한국어로 찾아보기 쉽게 정리한 장비 정보 사이트입니다. 게임사, 대회 주최사, 팀, 선수, 장비 제조사와 관계없이 개인이 운영합니다.</p>
+<h2>왜 만들었나요</h2><p>좋아하는 선수가 어떤 장비를 쓰는지 궁금해도, 관련 자료는 대부분 영어로 흩어져 있고 선수 이름도 한국에서 부르는 이름과 달라 찾기 어렵습니다. 프로장비노트는 "텐지 마우스", "마코 장비"처럼 한국 게이머가 실제로 검색하는 말로 바로 찾을 수 있게, 그리고 "그래서 나는 뭘 사야 하지?"라는 질문에 데이터로 답할 수 있게 만들었습니다.</p>
+<h2>정보는 어디서 오나요</h2><p>선수 장비 정보는 e스포츠 위키 <a href="https://liquipedia.net/">Liquipedia</a>의 공개 자료(CC BY-SA 3.0)를 매일 새벽 3시에 다시 받아 정리합니다. 선수마다 원래 문서 링크와 정보 확인 날짜를 함께 표시합니다. 프로팀·대회 공식 의자처럼 Liquipedia에 없는 정보는 팀·제조사·대회의 공식 발표만 쓰고 출처를 답니다.</p>
+<h2>프로장비노트가 직접 만드는 것</h2><p>장비 순위, 게임별·부위별 사용 비율, 한국 선수 모음, 해상도·주사율 통계, 비슷한 세팅 선수 찾기, 내 장비와 같은 프로 찾기, 선수 1:1 비교, 감도 변환기, 그리고 이 데이터를 바탕으로 직접 쓰는 <a href="GUIDE">장비 가이드</a>는 프로장비노트가 직접 계산하고 작성합니다.</p>
+<h2>편집 원칙</h2><p>확인된 사실만 싣고, 확인되지 않은 정보는 추측해서 채우지 않습니다. 자세한 기준은 <a href="EDITORIAL">편집 원칙</a>에 적어 두었습니다.</p>
+<h2>수익과 광고</h2><p>운영비는 쿠팡 파트너스 제휴 링크와 광고로 마련합니다. 제휴 링크가 있는 페이지에는 그 사실을 표시하며, 제휴 여부는 순위와 내용에 영향을 주지 않습니다. 순위는 오직 프로들이 실제로 쓰는 인원으로 정해집니다.</p>
+<h2>라이선스</h2><p>선수 장비 정보 정리본은 원 출처와 같은 CC BY-SA 3.0 조건을 따릅니다. 가이드 글은 프로장비노트가 직접 썼습니다.</p>"""),
+     'editorial': ('편집 원칙', """<p>프로장비노트가 정보를 싣고 고치는 기준입니다.</p>
+<h2>1. 확인된 사실만</h2><p>선수 장비는 공개 자료에 기록된 것만 싣습니다. 선수 방송이나 소문으로 떠도는 정보, 확인되지 않은 정보는 추측해서 넣지 않습니다. 그래서 자료가 없는 게임(예: 리그 오브 레전드 대부분 선수)은 일부러 비워 둡니다.</p>
+<h2>2. 출처와 날짜 표시</h2><p>선수 페이지마다 원 자료 링크와 확인 날짜를, 팀·대회 공식 의자처럼 따로 조사한 정보에는 공식 발표 링크를 답니다. 선수는 장비를 자주 바꾸므로 날짜가 오래된 정보는 현재와 다를 수 있다는 점도 함께 알립니다.</p>
+<h2>3. 순위는 숫자로만</h2><p>장비 순위와 HOT·인기 표시는 실제 프로 사용 인원으로만 정합니다. 제휴나 광고 때문에 순위나 표시를 바꾸지 않습니다. "오늘 많이 보는 페이지"도 실제 조회 기록만 씁니다. 꾸며낸 조회수나 후기는 싣지 않습니다.</p>
+<h2>4. 정정</h2><p>틀린 정보는 <a href="CONTACT">문의 페이지</a>로 알려 주시면 근거를 확인해 고칩니다. 원 자료(Liquipedia)가 틀린 경우에는 원 자료에도 수정이 반영되도록 안내합니다.</p>
+<h2>5. 이미지</h2><p>선수 사진, 팀 로고, 게임 공식 이미지는 쓰지 않습니다. 제품 사진은 판매처(쿠팡)가 제휴 파트너에게 제공하는 상품 이미지를 쓰고, 없는 경우 프로장비노트가 직접 그린 그림을 씁니다.</p>"""),
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
-<h2>브라우저에 저장되는 정보</h2><p>감도 변환기에 넣은 값은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
-<h2>방문 통계</h2><p>몇 명이 왔는지, 어느 검색엔진에서 왔는지, 어떤 종류의 페이지를 봤는지를 개인을 알 수 없는 숫자로만 셉니다. 이름·IP 주소·기기 정보는 저장하지 않습니다.</p>
-<h2>광고와 쿠키</h2><p>이 사이트는 앞으로 Google 애드센스 등 제3자 광고와 제휴 링크를 사용할 수 있습니다. 이 경우 광고 회사가 쿠키를 사용해 관심 기반 광고를 보여 줄 수 있으며, 이용자는 Google 광고 설정에서 맞춤 광고를 끌 수 있습니다. 제휴 링크가 들어가는 경우 해당 페이지에 따로 표시합니다.</p>
-<h2>문의</h2><p>개인정보 관련 문의는 <a href="CONTACT">문의 페이지</a>를 이용해 주세요.</p>"""),
+<h2>브라우저에 저장되는 정보</h2><p>감도 변환기 값, 내 장비 찾기에서 고른 장비, 최근 본 선수 목록은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
+<h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 Google Firebase(Firestore)에 저장되며, 이름·IP 주소·기기 식별 정보는 저장하지 않습니다.</p>
+<h2>광고와 쿠키</h2><p>이 사이트는 Google 애드센스 등 제3자 광고를 게재할 수 있습니다. Google을 포함한 제3자 공급업체는 쿠키를 사용해 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 게재할 수 있습니다. Google은 광고 쿠키를 사용해 이용자에게 맞춤 광고를 보여 줄 수 있으며, 이용자는 <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 제3자 공급업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>에서도 끌 수 있습니다.</p>
+<h2>제휴 링크</h2><p>"쿠팡 최저가 보기" 버튼은 쿠팡 파트너스 제휴 링크입니다. 이 링크를 통해 구매가 이루어지면 프로장비노트가 일정액의 수수료를 받으며, 구매자에게 추가 비용은 없습니다. 링크를 누르면 쿠팡의 개인정보처리방침이 적용됩니다.</p>
+<h2>문의</h2><p>개인정보 관련 문의는 <a href="CONTACT">문의 페이지</a>를 이용해 주세요.</p>
+<p class="sub">시행일: 2026년 12월 3일</p>"""),
      'terms': ('이용약관', """<p>프로장비노트는 게임사, 대회 주최사, 팀, 선수, 장비 제조사와 관계없는 비공식 팬 사이트입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
 <h2>정보의 정확성</h2><p>선수 장비 정보는 공개 자료를 정리한 것으로, 선수가 장비를 바꿨거나 원 자료가 틀렸을 수 있습니다. 구매 결정 전 제조사 정보를 함께 확인해 주세요.</p>
 <h2>책임의 한계</h2><p>이 사이트의 정보를 이용해 생긴 손해에 대해 운영자는 법이 허용하는 범위에서 책임지지 않습니다.</p>"""),
@@ -598,7 +631,7 @@ def static_pages():
 <p class="sub">장비 제보 때는 선수 이름과 근거(방송 화면, 선수 SNS, 공식 발표 링크)를 같이 적어 주시면 빨리 반영됩니다.</p>"""),
     }
     for k, (t, b) in P.items():
-        b = b.replace('CONTACT', f'{ROOT}contact/')
+        b = b.replace('CONTACT', f'{ROOT}contact/').replace('EDITORIAL', f'{ROOT}editorial/').replace('GUIDE', f'{ROOT}guide/')
         body = f'<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {t}</div><h1>{t}</h1></div></section><main class="wrap"><section class="sec prose">{b}</section></main>'
         write(f"{ROOT}{k}/", shell(f"{t} | {SITE}", f"{SITE} {t}", f"{ROOT}{k}/", body))
 
@@ -987,21 +1020,47 @@ def guide_stats(ps):
 def guide_pages(ps):
     S = guide_stats(ps)
     L = {'g': lambda n: glink(n), 'root': ROOT}
-    gs = GUIDES.guides(S, L)
+    kr = [p for p in ps if p['kr']]
+    S['kr_n'] = len([p for p in kr if page_worthy(p)])
+    km = gear_counts(kr, 'mouse').most_common(1)
+    S['kr_mouse'] = km[0] if km else None
+    S['kr_top_game'] = GAMES[collections.Counter(p['game'] for p in kr).most_common(1)[0][0]]
+    allm = gear_counts(ps, 'mouse'); allt = sum(allm.values())
+    GS = {}
+    for g in GAMES:
+        gp = [p for p in ps if p['game'] == g]
+        st = {'n': len(gp), 'short': GAME_SHORT[g]}
+        for k, _ in SLOTS:
+            c = gear_counts(gp, k); t = sum(c.values())
+            st[k] = [(n, v, round(v / t * 100, 1)) for n, v in c.most_common(5)] if t else []
+            st[k + '_total'] = t
+        if st['mouse']:
+            n0 = st['mouse'][0][0]; st['mouse_vs'] = (n0, round(st['mouse'][0][2] - allm[n0] / allt * 100, 1))
+        rr = collections.Counter(p['refresh'] for p in gp if p['refresh'].isdigit()); rt = sum(rr.values())
+        rs = collections.Counter(p['res'] for p in gp if p['res']); st_ = sum(rs.values())
+        st['refresh'] = [(h, round(v / rt * 100)) for h, v in rr.most_common(3)] if rt else []
+        st['res'] = [(r, round(v / st_ * 100)) for r, v in rs.most_common(3)] if st_ else []
+        gk = [p for p in gp if p['kr']]
+        st['kr'] = len([p for p in gk if page_worthy(p)])
+        kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
+        if not st['kr_mouse']: st['kr'] = 0
+        GS[g] = st
+    gs = GUIDES.guides(S, L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
+        fq_html, fq_ld = faq(g['faq']) if g.get('faq') else ('', None)
         prods = ''.join(f"<div class='gc'>{img_for(n, SLOT_OF.get(norm(n), 'mouse'), 'gimg')}<div class='m'>{glink(n)} {badge(n)}</div>{buy(n)}</div>" for n in g['products'])
         others = ''.join(f"<a href='{ROOT}guide/{o['slug']}/'>{esc(o['title'])}</a>" for o in gs if o is not g)
         body = f"""<section class="hero"><div class="wrap" style="max-width:820px"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/">가이드</a> / {esc(g['cat'])}</div>
 <h1 style="font-size:clamp(28px,4.4vw,44px)">{esc(g['title'])}</h1><p class="mut">프로장비노트 편집부 · {g['date'].replace('-', '.')} · 프로 {S['mouse_total']:,}명 장비 데이터 기준</p></div></section>
-<main class="wrap"><article class="post">{g['body']}</article>
+<main class="wrap"><article class="post">{g['body']}</article><div class="post">{fq_html}</div>
 {f"<section class='sec'><div class='sec-h'><div><h2>글에 나온 장비</h2></div></div><div class='gear'>{prods}</div></section>" if prods else ''}
 <section class="sec post"><h2>다른 가이드</h2><div class="glist">{others}</div></section>
 <p class="note">숫자는 Liquipedia(CC BY-SA 3.0)에 기록된 프로 장비를 프로장비노트가 집계한 것으로, 매일 갱신되어 글을 쓴 시점과 조금 다를 수 있습니다.</p></main>"""
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00", "dateModified": NOW_ISO,
                "author": {"@type": "Organization", "name": "프로장비노트 편집부", "url": ORIGIN + ROOT + "about/"}, "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": ORIGIN + "/favicon.svg"}},
-               "mainEntityOfPage": ORIGIN + path, "image": ORIGIN + "/og.png"}, crumbs_ld([(SITE, ROOT), ("가이드", f"{ROOT}guide/"), (g['title'], path)])]
+               "mainEntityOfPage": ORIGIN + path, "image": ORIGIN + "/og.png"}] + ([fq_ld] if fq_ld else []) + [crumbs_ld([(SITE, ROOT), ("가이드", f"{ROOT}guide/"), (g['title'], path)])]
         write(path, shell(f"{g['title']} ({SITE})", g['desc'], path, body, ld=ld, keywords=g['kw']))
         urls.append(path)
     path = f"{ROOT}guide/"
@@ -1059,6 +1118,7 @@ def main():
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)]
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
+    GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
     for p in ps:
         for k in p['gear']:
@@ -1075,7 +1135,7 @@ def main():
     search = [[url(p)[len(ROOT):], p['id'], ' '.join(x for x in [p['ko'], nick(p)] if x), p['name'], GAMES[p['game']], p['team']] for p in pages]
     search += [[f"gear/{x['slug']}/", x['name'], ' '.join(t for t in [prod_ko(x['name']), PRODUCT_KO.get(norm(x['name']), '')] if t != x['name']), '', f"{SLOT_KO[x['slot']]} · 프로 {len(x['users'])}명", ''] for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))]
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{s}/' for s in GAME_SHORT.values()] + extra_urls + [url(p) for p in pages] + [f'{ROOT}{k}/' for k in ('about', 'privacy', 'terms', 'contact')]
+    urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
