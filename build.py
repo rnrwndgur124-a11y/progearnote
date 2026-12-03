@@ -1291,7 +1291,11 @@ CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), (
              ('mouse', 'Razer DeathAdder V3 Pro', 'Razer DeathAdder V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer DeathAdder V3 Pro'),
              ('mouse', 'Razer Viper V2 Pro', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO Wireless', 'Logitech G PRO X SUPERLIGHT'),
              ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Lamzu Maya X'), ('mouse', 'ZOWIE EC2-A', 'Razer DeathAdder V3 Pro'),
-             ('monitor', 'ZOWIE XL2546K', 'ZOWIE XL2566K'), ('monitor', 'ZOWIE XL2540K', 'ZOWIE XL2546K')]
+             ('monitor', 'ZOWIE XL2546K', 'ZOWIE XL2566K'), ('monitor', 'ZOWIE XL2540K', 'ZOWIE XL2546K'),
+             ('mouse', 'Razer Viper V3 Pro', 'Razer DeathAdder V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer DeathAdder V4 Pro'),
+             ('mouse', 'ZOWIE EC2-A', 'ZOWIE FK2'), ('mouse', 'Logitech G PRO Wireless', 'Razer Viper Ultimate'),
+             ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Logitech PRO X SUPERLIGHT 2 DEX'), ('mouse', 'Razer Viper V3 Pro', 'Lamzu Maya X'),
+             ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+')]
 
 def compare_pages(ps):
     out = []

@@ -27,7 +27,7 @@ PRODUCT_KO = {
  'artisanhayate': '아티산 하야테', 'vaxeepa': '박시 PA 패드', 'razergigantusv2': '기간투스 V2',
  'hyperxcloudii': '하이퍼엑스 클라우드2, 클라우드 투', 'hyperxcloudalpha': '클라우드 알파', 'hyperxcloudiii': '클라우드3',
  'logitechgprox': '로지텍 G PRO X', 'sennheisergamezero': '젠하이저 게임제로',
- 'zowiexl2546': '조위 2546, 240Hz 모니터', 'zowiexl2546k': '조위 2546K, 240Hz 모니터', 'zowiexl2566k': '조위 2566K, 360Hz 모니터',
+ 'zowiexl2546': '조위 2546, 240Hz 모니터', 'zowiexl2546k': '조위 2546K, 240Hz 모니터', 'zowiexl2566k': '조위 2566K, 360Hz 모니터', 'zowiexl2566x': '조위 2566X+, 400Hz 모니터', 'zowiexl2586x': '조위 2586X+, 600Hz 모니터',
  'zowiexl2540': '조위 2540, 240Hz', 'zowiexl2540k': '조위 2540K', 'zowiexl2411p': '조위 2411P, 144Hz', 'zowiexl2586x': '조위 2586X, 540Hz 모니터',
 }
 # '게임:아이디소문자' → 한국어로 부르는 이름
