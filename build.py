@@ -3,6 +3,7 @@ data/players.json (리퀴피디아 Hardware table 수집본) -> OUT 폴더에 in
 import json, os, re, sys, html, datetime, collections, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
+import guides as GUIDES
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else '_site'
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
@@ -370,6 +371,10 @@ a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2
 @keyframes hotGlow{0%,100%{box-shadow:0 0 0 rgba(255,77,90,0)}50%{box-shadow:0 0 12px rgba(255,77,90,.7)}}
 .hotl{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.hotl a{display:flex;align-items:center;gap:8px;padding:12px 14px;border-radius:12px;background:var(--s1);border:1px solid var(--ln)}.hotl a:hover{border-color:var(--ac)}.hotl .hr{width:22px;font-weight:800;color:var(--ac2)}.hotl .mut{margin-left:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45%}
 @media(max-width:700px){.hotl{grid-template-columns:1fr}.tbl a.buy{font-size:0;padding:6px 9px;min-height:30px}.tbl a.buy::before{content:'🛒 쿠팡';font-size:12px}.tbl a.buy span{display:none}}
+.post{max-width:780px;margin:0 auto;font-size:17px;line-height:1.85;color:#d9dce2}.post h2{font-size:23px;margin:36px 0 12px;color:var(--tx)}.post p{margin:0 0 16px}.post a{color:var(--ac2);border-bottom:1px solid rgba(255,77,90,.35)}.post b{color:var(--tx)}
+.glist{display:grid;gap:8px}.glist a{padding:12px 14px;border-radius:10px;background:var(--s1);border:1px solid var(--ln);font-size:15px;border-bottom:1px solid var(--ln)}
+.gposts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.gpost{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln)}.gpost:hover{border-color:var(--ac)}.gpost b{font-size:18px;line-height:1.4}.gpost .tagx{align-self:flex-start}
+@media(max-width:700px){.gposts{grid-template-columns:1fr}.post{font-size:16px}}
 .mut{font-size:13px;color:var(--mut)}.reveal{display:inline-flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:4px 0 18px;padding:12px 18px;border-radius:14px;background:rgba(255,77,90,.12);border:1px solid rgba(255,77,90,.45);font-size:17px}.reveal b{color:#fff}.reveal span{font-size:13.5px;color:#ff9aa2}.reveal:hover{border-color:var(--ac)}[hidden]{display:none!important}.feed .av{display:grid;place-items:center}.top1 .k svg,.today svg,.tool label svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;vertical-align:-3px;margin-right:4px}
 @media(max-width:860px){.tops{grid-template-columns:1fr 1fr}.cta2{grid-template-columns:1fr}.vsrow{grid-template-columns:76px 1fr 1fr;font-size:13px}}
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
@@ -386,13 +391,13 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
     disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if 'class="buy' in body else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#0a0b0e">
+<title>{esc(title)}</title><meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#0a0b0e">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=7">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=8">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
@@ -952,6 +957,60 @@ def chair_page(pages):
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 의자·책상", path)])], keywords="프로게이머 의자, 게이밍 의자 추천, 페이커 의자, T1 의자, 시크릿랩 타이탄 에보, 허먼밀러 엠바디 게이밍, 시디즈 GC PRO, 앤다시트, 레이저 이스커 V2, 프로게이머 책상, 모션 데스크, 롤드컵 의자"))
     return path
 
+ADSENSE_PUB = 'ca-pub-7676256918707971'
+
+def guide_stats(ps):
+    S = {}
+    for k, _ in SLOTS:
+        c = gear_counts(ps, k); t = sum(c.values())
+        S[k] = [(n, v, round(v / t * 100, 1)) for n, v in c.most_common(10)]
+        S[k + '_total'] = t
+    b = collections.Counter()
+    for p in ps:
+        x = p['gear'].get('mouse')
+        if x and x['brand']: b[re.sub(r'(?i)zowie by benq|benq zowie', 'zowie', x['brand']).lower()] += 1
+    t = sum(b.values()); S['mouse_brand'] = [(k, round(v / t * 100, 1)) for k, v in b.most_common(6)]
+    kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]
+    S['rt_share'] = round(sum(1 for x in kb if re.search(r'wooting|\bhe\b|apex pro|huntsman v3|analog|rapid|magnetic|60he|80he|mchose', x)) / len(kb) * 100)
+    S['wooting_rank'] = next((i for i, (n, _, _) in enumerate(S['keyboard'], 1) if 'wooting' in n.lower()), 0)
+    def res(g, r):
+        c = collections.Counter(p['res'] for p in ps if p['game'] == g and p['res']); t = sum(c.values()) or 1
+        return round(sum(v for k, v in c.items() if k in r) / t * 100)
+    def hz(g, h):
+        c = collections.Counter(p['refresh'] for p in ps if p['game'] == g and p['refresh'].isdigit()); t = sum(c.values()) or 1
+        return round(sum(v for k, v in c.items() if (int(k) >= 360 if h == '360+' else k == h)) / t * 100)
+    S.update(cs_43=res('counterstrike', {'1280x960', '1024x768', '1440x1080', '1600x1200', '800x600'}), cs_1280=res('counterstrike', {'1280x960'}), cs_1080=res('counterstrike', {'1920x1080'}),
+             val_1080=res('valorant', {'1920x1080'}), ow_1080=res('overwatch', {'1920x1080'}), val_240=hz('valorant', '240'), cs_240=hz('counterstrike', '240'),
+             val_360=hz('valorant', '360+'), cs_360=hz('counterstrike', '360+'), pubg_144=hz('pubg', '144'))
+    return S
+
+def guide_pages(ps):
+    S = guide_stats(ps)
+    L = {'g': lambda n: glink(n), 'root': ROOT}
+    gs = GUIDES.guides(S, L)
+    urls = []
+    for g in gs:
+        path = f"{ROOT}guide/{g['slug']}/"
+        prods = ''.join(f"<div class='gc'>{img_for(n, SLOT_OF.get(norm(n), 'mouse'), 'gimg')}<div class='m'>{glink(n)} {badge(n)}</div>{buy(n)}</div>" for n in g['products'])
+        others = ''.join(f"<a href='{ROOT}guide/{o['slug']}/'>{esc(o['title'])}</a>" for o in gs if o is not g)
+        body = f"""<section class="hero"><div class="wrap" style="max-width:820px"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/">가이드</a> / {esc(g['cat'])}</div>
+<h1 style="font-size:clamp(28px,4.4vw,44px)">{esc(g['title'])}</h1><p class="mut">프로장비노트 편집부 · {g['date'].replace('-', '.')} · 프로 {S['mouse_total']:,}명 장비 데이터 기준</p></div></section>
+<main class="wrap"><article class="post">{g['body']}</article>
+{f"<section class='sec'><div class='sec-h'><div><h2>글에 나온 장비</h2></div></div><div class='gear'>{prods}</div></section>" if prods else ''}
+<section class="sec post"><h2>다른 가이드</h2><div class="glist">{others}</div></section>
+<p class="note">숫자는 Liquipedia(CC BY-SA 3.0)에 기록된 프로 장비를 프로장비노트가 집계한 것으로, 매일 갱신되어 글을 쓴 시점과 조금 다를 수 있습니다.</p></main>"""
+        ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00", "dateModified": NOW_ISO,
+               "author": {"@type": "Organization", "name": "프로장비노트 편집부", "url": ORIGIN + ROOT + "about/"}, "publisher": {"@type": "Organization", "name": SITE, "logo": {"@type": "ImageObject", "url": ORIGIN + "/favicon.svg"}},
+               "mainEntityOfPage": ORIGIN + path, "image": ORIGIN + "/og.png"}, crumbs_ld([(SITE, ROOT), ("가이드", f"{ROOT}guide/"), (g['title'], path)])]
+        write(path, shell(f"{g['title']} ({SITE})", g['desc'], path, body, ld=ld, keywords=g['kw']))
+        urls.append(path)
+    path = f"{ROOT}guide/"
+    cards = ''.join(f"<a class='gpost' href='{ROOT}guide/{g['slug']}/'><span class='tagx'>{esc(g['cat'])}</span><b>{esc(g['title'])}</b><span class='mut'>{esc(g['desc'])}</span></a>" for g in gs)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 가이드</div><h1>장비 <em>가이드</em></h1>
+<p class="lead">프로 {S['mouse_total']:,}명의 실제 장비 데이터로 쓴 장비 고르는 법. 마우스·키보드·모니터·패드·헤드셋·의자까지.</p></div></section><main class="wrap"><section class="sec"><div class="gposts">{cards}</div></section></main>"""
+    write(path, shell(f"게이밍 장비 가이드 — 마우스·키보드·모니터 고르는 법 ({SITE})", "프로게이머 장비 데이터로 쓴 게이밍 마우스·키보드·모니터·마우스패드·헤드셋·의자 고르는 법.", path, body, ld=crumbs_ld([(SITE, ROOT), ("가이드", path)]), keywords="게이밍 장비 추천, 게이밍 마우스 고르는 법, 게이밍 키보드 추천, 게이밍 모니터 추천, 프로게이머 장비"))
+    return urls + [path], gs
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     ps = load()
@@ -999,6 +1058,7 @@ def main():
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)]
+    _gu, GLIST = guide_pages(ps); extra_urls += _gu
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
     for p in ps:
         for k in p['gear']:
@@ -1027,6 +1087,7 @@ def main():
     rss = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>' + SITE + '</title><link>' + BASE + '</link><description>프로게이머 마우스·키보드·모니터 장비 모음</description><language>ko</language>\n' + ''.join(f'<item><title>{esc(t)}</title><link>{ORIGIN}{u}</link><description>{esc(d)}</description></item>\n' for u, t, d in items) + '</channel></rss>\n'
     open(os.path.join(OUT, 'rss.xml'), 'w', encoding='utf-8').write(rss)
     open(os.path.join(OUT, INDEXNOW_KEY + '.txt'), 'w').write(INDEXNOW_KEY)
+    open(os.path.join(OUT, 'ads.txt'), 'w').write('google.com, ' + ADSENSE_PUB.replace('ca-', '') + ', DIRECT, f08c47fec0942fa0\n')
     open(os.path.join(OUT, 'indexnow-urls.txt'), 'w').write('\n'.join(ORIGIN + u for u in urls) + '\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
     nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>')
