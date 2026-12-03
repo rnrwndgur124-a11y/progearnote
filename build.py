@@ -704,6 +704,7 @@ def home(all_ps, pages):
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
 <section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
+<div class="cta2" style="margin-top:12px"><a href="{ROOT}vote/"><b>🗳 이번 주 게이머 투표</b><span>내 마우스·주사율 투표하고 프로 자료와 비교</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>지슈라2 vs 바이퍼 V3 프로 등 20개</span></a></div>
 <div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>인기 장비 공식 스펙·프로 사용 수 1:1 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div>
 <div class="cta2" style="margin-top:12px"><a href="{ROOT}edpi/"><b>🎯 내 감도는 프로 중 몇 %?</b><span>DPI·감도 넣으면 프로 {sum(len(v) for v in GEDPI.values()):,}명과 비교 · 감도 비슷한 프로 찾기</span></a><a href="{ROOT}sens/"><b>🔁 감도 변환기</b><span>발로란트↔CS2↔오버워치 감도 그대로 옮기기</span></a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
@@ -1639,6 +1640,52 @@ def game_sens_page(gk, ps):
         ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), ("프로 감도", path)])], keywords=f"{g} 프로 감도, {g} 감도 추천, {g} 프로 DPI, {g} eDPI, " + ', '.join(f"{a} 감도" for a in GAME_ALIAS[gk].split(', ')[:3])))
     return path
 
+VOTE_QS = [
+ ('지금 쓰는 마우스 브랜드는?', [('logi', '로지텍'), ('razer', '레이저'), ('zowie', '조위'), ('steel', '스틸시리즈'), ('pulsar', '펄사·람주 등'), ('etc', '기타')], 'brand'),
+ ('마우스 무게는?', [('w50', '50g 이하'), ('w60', '50~60g'), ('w70', '60~70g'), ('w80', '70~80g'), ('w90', '80g 이상'), ('wno', '잘 몰라요')], None),
+ ('주로 하는 게임은?', [('val', '발로란트'), ('cs', 'CS2'), ('ow', '오버워치'), ('pubg', '배그'), ('lol', '롤'), ('mmo', 'MMORPG'), ('etc', '기타')], None),
+ ('모니터 주사율은?', [('h60', '60~75Hz'), ('h144', '144~165Hz'), ('h240', '240Hz'), ('h360', '360Hz 이상'), ('hno', '잘 몰라요')], 'hz'),
+ ('키보드 크기는?', [('full', '풀배열'), ('tkl', '텐키리스'), ('k75', '75%'), ('k65', '65%·60% 이하')], None),
+ ('마우스 연결은?', [('wl', '무선'), ('wd', '유선')], None),
+]
+
+def vote_page(ps):
+    path = f"{ROOT}vote/"
+    bc = collections.Counter()
+    for p in ps:
+        g = p['gear'].get('mouse')
+        if g and g['brand']:
+            b = g['brand'].lower()
+            bc['logi' if 'logitech' in b else 'razer' if 'razer' in b else 'zowie' if ('zowie' in b or 'benq' in b) else 'steel' if 'steelseries' in b else 'pulsar' if any(x in b for x in ('pulsar', 'lamzu', 'vaxee', 'finalmouse')) else 'etc'] += 1
+    bt = sum(bc.values()) or 1
+    hz = collections.Counter()
+    for p in ps:
+        if p['refresh'].isdigit():
+            h = int(p['refresh']); hz['h60' if h < 100 else 'h144' if h < 200 else 'h240' if h < 300 else 'h360'] += 1
+    ht = sum(hz.values()) or 1
+    PRO = {'brand': {k: round(v / bt * 100) for k, v in bc.items()}, 'hz': {k: round(v / ht * 100) for k, v in hz.items()}}
+    Q = [[q, o, PRO.get(pk) if pk else None] for q, o, pk in VOTE_QS]
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 이번 주 투표</div><h1>이번 주 <em>게이머 투표</em></h1>
+<p class="lead">매주 질문이 바뀝니다. 투표하면 다른 방문자들 결과와, 가능한 질문은 실제 프로 {len(ps):,}명 자료와 나란히 보여 드려요. 이름·로그인 없이 숫자만 셉니다.</p></div></section>
+<main class="wrap"><section class="sec"><div id="vq"></div></section>
+<section class="sec"><div class="chips"><a href="{ROOT}quiz/">오늘의 퀴즈</a><a href="{ROOT}edpi/">내 감도는 프로 중 몇 %?</a><a href="{ROOT}match/">내 장비랑 같은 프로</a></div></section></main>
+<script>(function(){{var Q={json.dumps(Q, ensure_ascii=False)};var K='AIzaSyCDIjNyGscJBDEGk2r6dCKgC8d2xFibeiA',P='projects/tempalnote/databases/(default)/documents';
+var wn=Math.floor((Date.now()+32400000+259200000)/604800000),wk='w'+wn;var pick=[wn%Q.length,(wn+3)%Q.length];var LS='pgn_vote_'+wk,V={{}};try{{V=JSON.parse(localStorage.getItem(LS)||'{{}}')}}catch(e){{}}
+function E(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
+function get(qi){{return Promise.all(Q[qi][1].map(function(o){{return fetch('https://firestore.googleapis.com/v1/'+P+'/pg_vote/'+wk+'/o/q'+qi+'_'+o[0]+'?key='+K).then(function(r){{return r.ok?r.json():null}}).then(function(j){{return j&&j.fields&&j.fields.n?+j.fields.n.integerValue:0}}).catch(function(){{return 0}})}}))}}
+function vote(qi,oid){{V[qi]=oid;try{{localStorage.setItem(LS,JSON.stringify(V))}}catch(e){{}};return fetch('https://firestore.googleapis.com/v1/'+P.split('/documents')[0]+'/documents:commit?key='+K,{{method:'POST',headers:{{'Content-Type':'application/json'}},body:JSON.stringify({{writes:[{{transform:{{document:P+'/pg_vote/'+wk+'/o/q'+qi+'_'+oid,fieldTransforms:[{{fieldPath:'n',increment:{{integerValue:'1'}}}}]}}}}]}})}}).catch(function(){{}})}}
+function card(qi){{var q=Q[qi],el=document.createElement('div');el.className='panel';el.style.marginBottom='14px';document.getElementById('vq').appendChild(el);
+function show(){{get(qi).then(function(n){{var tot=n.reduce(function(a,b){{return a+b}},0),t=tot||1,pro=q[2];
+el.innerHTML='<h2 style="margin-top:0">'+E(q[0])+'</h2><p class="mut" style="margin-top:-6px">이번 주 '+(t===1&&!n[0]?0:t)+'명 참여'+(pro?' · <span style="color:#7de0a8">초록 막대 = 실제 프로 비율</span>':'')+'</p>'+q[1].map(function(o,i){{var p=Math.round(n[i]/t*100),pp=pro&&pro[o[0]]!=null?pro[o[0]]:null,me=V[qi]===o[0];
+return '<div style="margin:10px 0"><div style="display:flex;justify-content:space-between"><b>'+(me?'✔ ':'')+E(o[1])+'</b><span>'+p+'%'+(pp!=null?' <span style="color:#7de0a8">· 프로 '+pp+'%</span>':'')+'</span></div><div style="height:10px;background:#1d2029;border-radius:6px;margin-top:4px"><div style="height:10px;width:'+p+'%;background:#ff4d5a;border-radius:6px"></div></div>'+(pp!=null?'<div style="height:6px;background:#1d2029;border-radius:6px;margin-top:3px"><div style="height:6px;width:'+pp+'%;background:#7de0a8;border-radius:6px"></div></div>':'')+'</div>'}}).join('')+'<p class="mut" style="font-size:12px">다음 주 월요일에 새 질문이 나와요.</p>'}})}}
+if(V[qi]){{show();return}}
+el.innerHTML='<h2 style="margin-top:0">'+E(q[0])+'</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">'+q[1].map(function(o){{return '<button data-o="'+o[0]+'" style="padding:14px;font-size:16px;border-radius:12px;border:1px solid #2a2e37;background:#15181f;color:#eceef2;cursor:pointer">'+E(o[1])+'</button>'}}).join('')+'</div>';
+[].forEach.call(el.querySelectorAll('button'),function(b){{b.onclick=function(){{vote(qi,b.dataset.o).then(show)}}}})}}
+pick.forEach(card)}})()</script>"""
+    write(path, shell(f"이번 주 게이머 투표 — 마우스 브랜드·주사율, 나 vs 프로 ({SITE})", "매주 바뀌는 게이밍 장비 투표. 다른 게이머들과 실제 프로게이머 자료를 나란히 비교해 보세요. 로그인 없이 익명 숫자만 집계합니다.", path, body,
+        ld=[crumbs_ld([(SITE, ROOT), ("이번 주 투표", path)])], keywords="게이밍 마우스 투표, 게이머 설문, 마우스 브랜드 순위, 모니터 주사율 투표"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1735,7 +1782,7 @@ def main():
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [u for gk in GAMES for u in [game_sens_page(gk, ps)] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps)] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), vote_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
