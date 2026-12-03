@@ -152,6 +152,20 @@ def mon_spec_html(nm):
     return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{esc(x.get('srcname') or '제조사 제품 페이지')} ↗</a> · 주사율 고르는 법은 <a href='{ROOT}guide/240hz-vs-360hz/'>240Hz vs 360Hz 가이드</a></p></section>")
 
+def user_sens_html(nm, users):
+    by = collections.defaultdict(list); dp = collections.Counter()
+    for p in users:
+        st = p.get('set') or {}
+        if st.get('edpi') and p['game'] in GEDPI: by[p['game']].append(st['edpi'])
+        if st.get('dpi'): dp[st['dpi']] += 1
+    rows = [(g, sorted(v)) for g, v in by.items() if len(v) >= 5]
+    if not rows: return ''
+    rows.sort(key=lambda x: -len(x[1]))
+    tr = ''.join(f"<tr><td><a href='{ROOT}{GAME_SHORT[g]}/sens/'>{esc(GAMES[g])}</a></td><td class='c'>{len(v)}명</td><td class='c'><b>{v[len(v)//2]:g}</b></td><td class='c'>{edpi_med(g):g}</td></tr>" for g, v in rows[:5] if edpi_med(g))
+    d0 = dp.most_common(1)[0] if dp else None
+    return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들의 감도</h2><p>{('가장 많이 쓰는 DPI ' + str(d0[0]) + ' (' + str(round(d0[1] / sum(dp.values()) * 100)) + '%)') if d0 else ''}</p></div></div>"
+            f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>사용 프로</th><th>이 마우스 사용자 eDPI 중앙값</th><th>게임 전체 중앙값</th></tr></thead><tbody>{tr}</tbody></table></div></section>") if tr else ''
+
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
     for k, a, b in globals().get('CMP_PAIRS', []):
@@ -869,7 +883,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
@@ -1806,6 +1820,9 @@ def main():
     static_pages()
     search = [[url(p)[len(ROOT):], p['id'], ' '.join(x for x in [p['ko'], nick(p)] if x), p['name'], GAMES[p['game']], p['team']] for p in pages]
     search += [[f"gear/{x['slug']}/", x['name'], ' '.join(t for t in [prod_ko(x['name']), PRODUCT_KO.get(norm(x['name']), '')] if t != x['name']), '', f"{SLOT_KO[x['slot']]} · 프로 {len(x['users'])}명", ''] for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))]
+    search += [[f"{GAME_SHORT[g]}/sens/", f"{GAMES[g]} 프로 감도", f"{GAMES[g]} 감도 DPI eDPI 세팅 " + GAME_ALIAS[g], '', '감도 표', ''] for g in GAMES if len(GEDPI.get(g) or []) >= 50]
+    search += [['edpi/', '내 감도는 프로 중 몇 %?', '감도 eDPI DPI 비교 계산', '', '도구', ''], ['sens/', '감도 변환기', '감도 변환 계산기', '', '도구', ''], ['mouse-size/', '마우스 크기·무게 비교', '손 크기 마우스 추천 무게', '', '도구', ''],
+               ['compare/', '인기 장비 1:1 비교', 'vs 비교', '', '비교', ''], ['quiz/', '오늘의 퀴즈', '퀴즈', '', '퀴즈', ''], ['vote/', '이번 주 투표', '투표', '', '투표', ''], ['trend/', '장비 트렌드', '트렌드 연도별', '', '데이터', ''], ['lol/', '롤 프로 장비', '롤 페이커 LCK T1 젠지', '', '롤', '']]
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
