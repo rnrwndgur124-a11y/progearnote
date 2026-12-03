@@ -1415,22 +1415,25 @@ def lol_page():
                 f"<div class='mut'>{esc(sub)}</div><div class='m'>{esc(head)}</div><p class='mut' style='margin:8px 0'>{esc(x['note'])}</p>"
                 f"<a class='mut' href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>공식 발표·기사 보기 ↗</a><div style='margin-top:10px'>{buy(x['p'])}</div></div>")
     league = ''.join(card(x, x['brand'], x['what']) for x in D['league'])
+    fk = D.get('faker')
+    faker_html = (f"<section class='sec'><div class='sec-h'><div><h2>페이커 마우스? 페이커 에디션</h2><p>검색이 가장 많은 질문</p></div></div><div class='chairbox'>{img_for(fk['p'], 'mouse', 'gimg')}<div><h3>레이저 데스애더 V3 프로 · 바이퍼 V3 프로 페이커 에디션</h3><p class='mut'>{esc(fk['note'])}</p>"
+                  f"<p><a href='{esc(fk['src'])}' rel='nofollow noopener' target='_blank'>데스애더 V3 프로 공식 스펙 ↗</a> · <a href='{esc(fk['src2'])}' rel='nofollow noopener' target='_blank'>바이퍼 V3 프로 공식 스펙 ↗</a></p>{buy(fk['p'])} {buy('Razer Viper V3 Pro')}</div></div></section>") if fk else ''
     teams = ''.join(card(t, t['team'], f"{t['brand']} · {t['since']}") for t in D['teams'])
     rows = ''.join(f"<tr><td><b>{esc(t['team'])}</b></td><td>{esc(t['brand'])}</td><td class='c'>{esc(t['since'])}</td><td><a href='{esc(t['src'])}' rel='nofollow noopener' target='_blank'>출처 ↗</a></td></tr>" for t in D['teams'])
-    qas = [("페이커가 쓰는 마우스는 뭔가요?", "페이커 선수 개인이 쓰는 마우스 모델은 공개 자료로 확인되지 않아 싣지 않습니다. 소속팀 T1은 2021년부터 스틸시리즈와 공식 파트너십을 맺고 헤드셋을 비롯한 게이밍 기어를 지원받고 있습니다."),
+    qas = [("페이커가 쓰는 마우스는 뭔가요?", "대회에서 페이커가 실제로 쓰는 마우스 모델은 공개 자료로 확인되지 않아 싣지 않습니다. 레이저는 데스애더 V3 프로·바이퍼 V3 프로에 페이커 에디션 색상을 공식 출시했고, 소속팀 T1은 2021년부터 스틸시리즈와 헤드셋 등 게이밍 기어 공식 파트너십을 맺고 있습니다."),
            ("LCK 경기에서 쓰는 장비는?", "로지텍이 2018년 서머부터 LCK 공식 파트너이고, 게이밍 의자는 시크릿랩이 공식 파트너입니다. 다만 선수들은 팀 후원사 장비를 쓰는 경우가 많아 팀마다 마우스·키보드 브랜드가 다릅니다."),
            ("롤 프로들은 왜 선수별 장비 정보가 적나요?", "FPS 게임과 달리 롤 프로 선수의 개인 장비는 공개 위키에 거의 기록되지 않습니다. 프로장비노트는 확인되지 않은 정보를 지어 넣지 않기 위해 팀·리그의 공식 발표만 정리합니다."),
            ("롤에 맞는 마우스는 어떻게 고르나요?", "롤은 클릭이 많고 오래 하는 게임이라 가벼움보다 손에 편한 모양과 정확한 클릭감이 중요합니다. 자세한 기준은 게이밍 마우스 고르는 법 가이드를 참고하세요.")]
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 리그 오브 레전드</div><h1>롤 프로게이머 <em>장비</em></h1>
 <p class="lead">LCK 리그와 팀들이 공식으로 쓰는 게이밍 기어입니다. 선수 개인 장비는 공개 자료가 거의 없어서, 팀·리그·제조사의 공식 발표로 확인한 것만 출처와 함께 정리했습니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>LCK 리그 공식 장비</h2></div></div><div class="gear">{league}</div></section>
+<main class="wrap">{faker_html}<section class="sec"><div class="sec-h"><div><h2>LCK 리그 공식 장비</h2></div></div><div class="gear">{league}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>LCK 팀별 공식 게이밍 기어</h2><p>후원 계약은 해마다 바뀔 수 있어요</p></div></div><div class="gear">{teams}</div></section>
 <section class="sec"><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>공식 기어 브랜드</th><th>기간</th><th>출처</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 {fh}<section class="sec"><div class="chips"><a href="{ROOT}chair/">프로 의자·책상</a><a href="{ROOT}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a></div></section>
 <p class="note">팀 공식 기어는 후원 계약에 따른 것으로, 선수 개인이 고른 장비와 다를 수 있습니다.</p></main>"""
-    write(path, shell(f"롤 프로게이머 장비 — LCK 팀별 공식 마우스·키보드·헤드셋 (T1·젠지·한화생명) ({SITE})", "리그 오브 레전드 LCK 리그와 T1·젠지·한화생명·디플러스 기아·DN SOOPers 등 팀별 공식 게이밍 기어 브랜드와 출처. 로지텍·스틸시리즈·레이저·시크릿랩.", path, body,
-        ld=[fld, crumbs_ld([(SITE, ROOT), ("리그 오브 레전드", path)])], keywords="롤 프로게이머 마우스, 페이커 마우스, T1 장비, 젠지 장비, LCK 장비, 한화생명 레이저, 롤 프로 장비, LCK 로지텍, 롤 마우스 추천"))
+    write(path, shell(f"롤 프로게이머 장비·페이커 마우스 — LCK 팀별 공식 마우스·키보드·헤드셋 ({SITE})", "리그 오브 레전드 LCK 리그와 T1·젠지·한화생명·디플러스 기아·DN SOOPers 등 팀별 공식 게이밍 기어 브랜드와 출처. 로지텍·스틸시리즈·레이저·시크릿랩.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("리그 오브 레전드", path)])], keywords="롤 프로게이머 마우스, 페이커 마우스, 페이커 에디션, 데스애더 V3 프로 페이커, T1 장비, 젠지 장비, LCK 장비, 한화생명 레이저, 롤 프로 장비, LCK 로지텍, 롤 마우스 추천"))
     return path
 
 def main():

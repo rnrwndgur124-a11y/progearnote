@@ -72,5 +72,12 @@
    "note": "게이밍 의자는 시디즈 GC PRO를 공식으로 씁니다. 마우스·키보드 후원사는 확인되는 공식 발표가 없어 비워 둡니다.",
    "src": "https://www.newswire.co.kr/newsRead.php?no=976524"
   }
- ]
+ ],
+ "faker": {
+  "title": "페이커 에디션 마우스",
+  "p": "Razer DeathAdder V3 Pro",
+  "note": "레이저는 데스애더 V3 프로와 바이퍼 V3 프로에 '페이커 에디션' 색상을 공식 출시했고, 데스애더 V3 프로 공식 페이지에서 페이커(이상혁)를 소개하고 있습니다. 다만 대회에서 페이커가 실제로 어떤 마우스를 쓰는지는 공식 확인 자료가 없어 따로 적지 않습니다.",
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/6130",
+  "src2": "https://mysupport.razer.com/app/answers/detail/a_id/14045"
+ }
 }
