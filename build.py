@@ -16,7 +16,7 @@ TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours
 GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈', 'starcraft2': '스타크래프트 2', 'starcraft': '스타크래프트', 'warcraft': '워크래프트 3', 'ageofempires': '에이지 오브 엠파이어', 'stormgate': '스톰게이트', 'dota2': '도타 2', 'rocketleague': '로켓 리그', 'fortnite': '포트나이트', 'callofduty': '콜 오브 듀티', 'marvelrivals': '마블 라이벌즈', 'deadlock': '데드락', 'worldofwarcraft': '월드 오브 워크래프트', 'osu': 'osu!', 'fighters': '격투 게임', 'smash': '대난투', 'trackmania': '트랙매니아', 'hearthstone': '하스스톤', 'halo': '헤일로', 'leagueoflegends': '리그 오브 레전드', 'quake': '퀘이크', 'thefinals': '더 파이널스', 'naraka': '나라카', 'crossfire': '크로스파이어', 'teamfortress': '팀 포트리스 2', 'paladins': '팔라딘스', 'smite': '스마이트', 'pubgmobile': '배그 모바일', 'mobilelegends': '모바일 레전드', 'freefire': '프리 파이어', 'wildrift': '와일드 리프트', 'easportsfc': 'EA FC', 'simracing': '심레이싱', 'splitgate': '스플릿게이트', 'heroes': '히어로즈', 'artifact': '아티팩트', 'arenaofvalor': '펜타스톰', 'brawlstars': '브롤스타즈', 'clashroyale': '클래시 로얄', 'chess': '체스'}
 GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6', 'starcraft2': 'sc2', 'starcraft': 'sc', 'warcraft': 'wc3', 'ageofempires': 'aoe', 'stormgate': 'sg', 'dota2': 'dota', 'rocketleague': 'rl', 'fortnite': 'fn', 'callofduty': 'cod', 'marvelrivals': 'mr', 'deadlock': 'dl', 'worldofwarcraft': 'wow', 'osu': 'osu', 'fighters': 'fgc', 'smash': 'smash', 'trackmania': 'tm', 'hearthstone': 'hs', 'halo': 'halo', 'leagueoflegends': 'lol', 'quake': 'qk', 'thefinals': 'tf', 'naraka': 'nk', 'crossfire': 'cf', 'teamfortress': 'tf2', 'paladins': 'pal', 'smite': 'smite', 'pubgmobile': 'pubgm', 'mobilelegends': 'mlbb', 'freefire': 'ff', 'wildrift': 'wr', 'easportsfc': 'fc', 'simracing': 'sim', 'splitgate': 'spg', 'heroes': 'hots', 'artifact': 'art', 'arenaofvalor': 'aov', 'brawlstars': 'bs', 'clashroyale': 'cr', 'chess': 'chess'}
 SLOTS = [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드'), ('headset', '헤드셋'), ('monitor', '모니터')]
-COUNTRY_KO = {'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '일본', 'China': '중국', 'Taiwan': '대만', 'United States': '미국',
+COUNTRY_KO = {'India': '인도', 'South Africa': '남아프리카공화국', 'England': '잉글랜드', 'Belarus': '벨라루스', 'Colombia': '콜롬비아', 'Peru': '페루', 'Uruguay': '우루과이', 'Kosovo': '코소보', 'Egypt': '이집트', 'Scotland': '스코틀랜드', 'Iceland': '아이슬란드', 'United Arab Emirates': '아랍에미리트', 'cn': '중국', 'Slovenia': '슬로베니아', 'Pakistan': '파키스탄', 'Algeria': '알제리', 'North Macedonia': '북마케도니아', 'Greece': '그리스', 'Guatemala': '과테말라', 'Wales': '웨일스', 'Puerto Rico': '푸에르토리코', 'Venezuela': '베네수엘라', 'Réunion': '레위니옹', 'Iraq': '이라크', 'Syria': '시리아', 'Lebanon': '레바논', 'Czechia': '체코', 'vn': '베트남', 'Sri Lanka': '스리랑카', 'Tunisia': '튀니지', 'Costa Rica': '코스타리카', 'UK': '영국', 'uk': '영국', 'Northern Ireland': '북아일랜드', 'us': '미국', 'USA': '미국', 'Albania': '알바니아', 'Dominican Republic': '도미니카공화국', 'Paraguay': '파라과이', 'Jordan': '요르단', 'Kyrgyzstan': '키르기스스탄', 'Montenegro': '몬테네그로', 'Iran': '이란', 'Moldova': '몰도바', 'ca': '캐나다', 'Cuba': '쿠바', 'Qatar': '카타르', 'Bahrain': '바레인', 'Palestine': '팔레스타인', 'Brunei': '브루나이', 'Honduras': '온두라스', 'Azerbaijan': '아제르바이잔', 'Luxembourg': '룩셈부르크', 'Yemen': '예멘', 'kr': '대한민국', 'Panama': '파나마', 'Bolivia': '볼리비아', 'Bangladesh': '방글라데시', 'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '일본', 'China': '중국', 'Taiwan': '대만', 'United States': '미국',
   'Canada': '캐나다', 'Brazil': '브라질', 'France': '프랑스', 'Germany': '독일', 'United Kingdom': '영국', 'Russia': '러시아', 'Ukraine': '우크라이나',
   'Denmark': '덴마크', 'Sweden': '스웨덴', 'Finland': '핀란드', 'Norway': '노르웨이', 'Poland': '폴란드', 'Spain': '스페인', 'Turkey': '튀르키예',
   'Philippines': '필리핀', 'Indonesia': '인도네시아', 'Thailand': '태국', 'Vietnam': '베트남', 'Singapore': '싱가포르', 'Australia': '호주',
@@ -85,7 +85,7 @@ def load():
             players.append({
                 'game': game, 'slug': s, 'title': r['t'], 'id': pid,
                 'ko': clean(r.get('lid')), 'name': clean(r.get('name')), 'rom': clean(r.get('rom')),
-                'country': country, 'kr': country in ('South Korea', 'Korea'),
+                'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
                 'date': clean(hw.get('date')),
@@ -123,6 +123,18 @@ def mon_spec_html(nm):
     tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
     return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 주사율 고르는 법은 <a href='{ROOT}guide/240hz-vs-360hz/'>240Hz vs 360Hz 가이드</a></p></section>")
+
+def cmp_links(nm):
+    n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
+    for k, a, b in globals().get('CMP_PAIRS', []):
+        S_ = MSPEC if k == 'mouse' else MONSPEC
+        def keys(x):
+            sp = S_.get(re.sub(r'[^a-z0-9]', '', x.lower()))
+            return {re.sub(r'[^a-z0-9]', '', y.lower()) for y in ([sp['name']] + sp.get('alias', []))} if sp else {re.sub(r'[^a-z0-9]', '', x.lower())}
+        if n in keys(a) or n in keys(b):
+            other = b if n in keys(a) else a
+            out.append(f"<a href='{ROOT}compare/{slug(a)}-vs-{slug(b)}/'>vs {esc(prod_ko(other))} 비교</a>")
+    return f"<section class='sec'><div class='sec-h'><div><h2>많이 비교하는 장비</h2></div></div><div class='chips'>{''.join(out)}</div></section>" if out else ''
 
 def spec_html(nm):
     x = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
@@ -440,7 +452,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=8">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
@@ -510,7 +522,6 @@ def player_page(p, by_mouse, teammates):
     # 선수마다 데이터로 쓰는 요약 문단
     gnm = GAMES[p['game']]; parts = []
     who = f"{p['id']}{f'({alt})' if alt else ''}"
-    if p['team']: parts.append(f"소속팀은 {esc(p['team'])}입니다.")
     for k, ko in (('mouse', '마우스'), ('keyboard', '키보드'), ('monitor', '모니터')):
         x = p['gear'].get(k)
         if not (x and x['full']): continue
@@ -540,7 +551,7 @@ def player_page(p, by_mouse, teammates):
     tm_html = ''
     if tm:
         tm_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['team'])} 팀원 장비</h2></div></div><div class='grid'>" + ''.join(pcard(q) for q in tm) + "</div></section>"
-    intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
+    intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(p['status'])}</span>" if p['status'].lower() != 'active' else '')
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{esc(p['id'])}{f' <small class=ak>{esc(alt)}</small>' if alt else ''}</h1></div></div>
@@ -760,7 +771,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else '')}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else '')}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
@@ -1242,6 +1253,72 @@ $('hl').addEventListener('input',run);$('gp').addEventListener('change',run);run
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 마우스 순위", f"{ROOT}best/mouse/"), ("크기·무게 비교", path)])], keywords="마우스 크기 비교, 마우스 무게 비교, 손 크기 마우스 추천, 지슈라2 무게, 바이퍼 V3 프로 무게, 데스애더 V3 프로 크기, 게이밍 마우스 사이즈, 손 작은 마우스"))
     return path
 
+CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT', 'Logitech G PRO X SUPERLIGHT 2'),
+             ('mouse', 'Razer DeathAdder V3 Pro', 'Razer DeathAdder V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer DeathAdder V3 Pro'),
+             ('mouse', 'Razer Viper V2 Pro', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO Wireless', 'Logitech G PRO X SUPERLIGHT'),
+             ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Lamzu Maya X'), ('mouse', 'ZOWIE EC2-A', 'Razer DeathAdder V3 Pro'),
+             ('monitor', 'ZOWIE XL2546K', 'ZOWIE XL2566K'), ('monitor', 'ZOWIE XL2540K', 'ZOWIE XL2546K')]
+
+def compare_pages(ps):
+    out = []
+    def users_of(name, k):
+        n = re.sub(r'[^a-z0-9]', '', name.lower()); S_ = MSPEC if k == 'mouse' else MONSPEC
+        sp = S_.get(n); keys = {re.sub(r'[^a-z0-9]', '', a.lower()) for a in ([sp['name']] + sp.get('alias', []))} if sp else {n}
+        us = [p for p in ps if k in p['gear'] and re.sub(r'[^a-z0-9]', '', p['gear'][k]['full'].lower()) in keys]
+        return sp, us
+    links = []
+    for k, a, b in CMP_PAIRS:
+        sa, ua = users_of(a, k); sb, ub = users_of(b, k)
+        if not (sa and sb): continue
+        nick_ = lambda n: (PRODUCT_KO.get(norm(n), '') or '').split(',')[0].strip() or prod_ko(n)
+        ka, kb = nick_(a), nick_(b)
+        sl = f"{slug(a)}-vs-{slug(b)}"; path = f"{ROOT}compare/{sl}/"
+        ga = collections.Counter(GAMES[p['game']] for p in ua); gb = collections.Counter(GAMES[p['game']] for p in ub)
+        ya = [int(p['date'][:4]) for p in ua if p['date'][:4].isdigit()]; yb = [int(p['date'][:4]) for p in ub if p['date'][:4].isdigit()]
+        ra = sum(1 for y in ya if y >= int(TODAY[:4]) - 1); rb = sum(1 for y in yb if y >= int(TODAY[:4]) - 1)
+        if k == 'mouse':
+            spec_rows = [('무게', f"{sa['g']}g", f"{sb['g']}g"), ('길이', f"{sa.get('l', '-')}mm", f"{sb.get('l', '-')}mm"), ('너비', f"{sa.get('w', '-')}mm", f"{sb.get('w', '-')}mm"),
+                         ('높이', f"{sa.get('h', '-')}mm", f"{sb.get('h', '-')}mm"), ('센서', sa.get('sensor', '-'), sb.get('sensor', '-')), ('연결', sa.get('conn', '-'), sb.get('conn', '-')),
+                         ('모양', sa.get('shape', '-'), sb.get('shape', '-')), ('출시', f"{sa['year']}년" if sa.get('year') else '-', f"{sb['year']}년" if sb.get('year') else '-')]
+        else:
+            spec_rows = [('크기', sa.get('size', '-'), sb.get('size', '-')), ('최대 주사율', f"{sa['hz']}Hz", f"{sb['hz']}Hz"), ('패널', sa.get('panel', '-'), sb.get('panel', '-')), ('특징', sa.get('extra', '-'), sb.get('extra', '-'))]
+        spec_rows += [('프로 사용자', f"{len(ua):,}명", f"{len(ub):,}명"), (f"최근 2년 기록", f"{ra:,}명", f"{rb:,}명"),
+                      ('많이 쓰는 게임', ', '.join(f'{g} {v}' for g, v in ga.most_common(3)) or '-', ', '.join(f'{g} {v}' for g, v in gb.most_common(3)) or '-')]
+        tr = ''.join(f"<tr><td class='mut'>{x}</td><td>{esc(str(y))}</td><td>{esc(str(z))}</td></tr>" for x, y, z in spec_rows)
+        pts = []
+        if k == 'mouse':
+            dg = sa['g'] - sb['g']
+            if dg: pts.append(f"더 가벼운 쪽은 {esc(ka if dg < 0 else kb)}입니다({abs(dg)}g 차이).")
+            if sa.get('l') and sb.get('l'):
+                dl = round(sa['l'] - sb['l'], 1); dw = round(sa['w'] - sb['w'], 1); dh = round(sa['h'] - sb['h'], 1)
+                pts.append(f"크기는 길이 {abs(dl)}mm, 너비 {abs(dw)}mm, 높이 {abs(dh)}mm 차이로, " + ("손에 쥐었을 때 거의 같은 크기로 느껴질 만한 차이입니다." if max(abs(dl), abs(dw), abs(dh)) < 3 else f"{esc(ka if sa['l'] * sa['w'] > sb['l'] * sb['w'] else kb)} 쪽이 더 큰 편입니다."))
+            if sa.get('shape', '').split('(')[0].strip() != sb.get('shape', '').split('(')[0].strip(): pts.append(f"모양이 다릅니다: {esc(ka)}는 {esc(sa.get('shape', ''))}, {esc(kb)}는 {esc(sb.get('shape', ''))}입니다. 대칭형은 손끝·클로 그립에, 인체공학형은 손바닥을 얹는 팜 그립에 많이 쓰입니다.")
+        else:
+            if sa['hz'] != sb['hz']: pts.append(f"주사율이 더 높은 쪽은 {esc(ka if sa['hz'] > sb['hz'] else kb)}입니다({abs(sa['hz'] - sb['hz'])}Hz 차이). 높은 주사율을 제대로 쓰려면 게임에서 그만큼 프레임이 나와야 합니다.")
+        pts.append(f"프로 사용자는 {esc(ka)} {len(ua):,}명, {esc(kb)} {len(ub):,}명이고, 최근 2년 기록만 보면 {esc(ka)} {ra:,}명, {esc(kb)} {rb:,}명입니다." + (f" 요즘 프로들 사이에서는 {esc(ka if ra > rb else kb)} 쪽이 더 많이 보입니다." if ra != rb else ''))
+        qas = [(f"{ka}, {kb} 중 뭘 사야 하나요?", "손 크기와 잡는 방식이 가장 중요합니다. 무게와 크기 차이를 위 표로 비교하고, 지금 쓰는 마우스와 비슷한 크기를 고르면 실패가 적습니다. 프로 사용자 수는 검증된 정도를 보여줄 뿐 정답은 아닙니다." if k == 'mouse' else "내 컴퓨터가 게임에서 낼 수 있는 프레임을 먼저 확인하세요. 프레임이 높은 주사율만큼 나오지 않으면 비싼 모니터의 장점을 다 쓰지 못합니다."),
+               ("스펙은 어디서 가져왔나요?", "제조사 공식 제품·고객지원 페이지의 수치입니다. 각 장비 페이지에서 출처 링크를 볼 수 있습니다."),
+               ("프로 사용자 수는 어떻게 셌나요?", "공개 위키의 프로 선수 장비 기록 중 해당 제품을 쓰는 선수를 셌습니다. 같은 제품의 다른 표기(대소문자 등)는 하나로 묶었습니다.")]
+        fh, fld = faq(qas)
+        card = lambda n, sp: f"<div class='gc'>{img_for(n, k, 'gimg')}<div class='m'>{glink(n)}</div>{buy(n)}</div>"
+        body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}compare/">장비 비교</a> / {esc(ka)} vs {esc(kb)}</div><h1>{esc(ka)} <em>vs</em> {esc(kb)}</h1>
+<p class="lead">{esc(a)}와(과) {esc(b)}를 제조사 공식 스펙과 실제 프로 사용 기록으로 비교했습니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="gear">{card(a, sa)}{card(b, sb)}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>한눈에 비교</h2></div></div><div class="tw"><table class="tbl"><thead><tr><th></th><th>{esc(ka)}</th><th>{esc(kb)}</th></tr></thead><tbody>{tr}</tbody></table></div></section>
+<section class="sec"><div class="sec-h"><div><h2>차이 정리</h2></div></div><div class="panel">{''.join(f'<p>{x}</p>' for x in pts)}</div></section>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}compare/">다른 장비 비교</a><a href="{ROOT}mouse-size/">마우스 크기·무게 비교</a><a href="{ROOT}best/{k}/">프로 {SLOT_KO[k]} 순위</a></div></section></main>"""
+        write(path, shell(f"{ka} vs {kb} 비교 — " + ("무게·크기·스펙" if k == 'mouse' else "주사율·패널·스펙") + f"·프로 사용자 수 ({SITE})", f"{a}, {b} 비교. 제조사 공식 스펙(" + ("무게·크기·센서" if k == 'mouse' else "주사율·패널") + f")과 프로 사용자 {len(ua):,}명 vs {len(ub):,}명 기록으로 차이를 정리했습니다.", path, body,
+            ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 비교", f"{ROOT}compare/"), (f"{ka} vs {kb}", path)])], keywords=f"{ka} vs {kb}, {ka} {kb} 비교, {a} vs {b}, {ka} 차이, {kb} 차이"))
+        out.append(path); links.append((path, ka, kb, k))
+    if links:
+        path = f"{ROOT}compare/"
+        lis = ''.join(f"<a class='gc' href='{u}' style='display:block'><div class='mut'>{SLOT_KO[k]}</div><div class='m'>{esc(x)} <span style='color:#ff4d5a'>vs</span> {esc(y)}</div></a>" for u, x, y, k in links)
+        body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 장비 비교</div><h1>인기 장비 <em>1:1 비교</em></h1><p class="lead">많이 고민하는 장비 두 개를 공식 스펙과 프로 사용 기록으로 나란히 비교했습니다. 원하는 두 제품을 직접 고르려면 <a href="{ROOT}vs/">장비 비교 도구</a>를 쓰세요.</p></div></section>
+<main class="wrap"><section class="sec"><div class="gear">{lis}</div></section></main>"""
+        write(path, shell(f"인기 게이밍 장비 1:1 비교 — 지슈라2 vs 바이퍼 V3 프로 등 ({SITE})", "지슈라2 vs 바이퍼 V3 프로, 데스애더 V3 프로 vs V4 프로, XL2546K vs XL2566K 등 인기 게이밍 장비를 공식 스펙과 프로 사용자 수로 비교.", path, body, ld=[crumbs_ld([(SITE, ROOT), ("장비 비교", path)])], keywords="게이밍 마우스 비교, 지슈라2 바이퍼 비교, 데스애더 비교, 조위 모니터 비교"))
+        out.append(path)
+    return out
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1318,7 +1395,7 @@ def main():
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps)] if u]
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)

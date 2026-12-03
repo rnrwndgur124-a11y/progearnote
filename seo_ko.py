@@ -18,7 +18,7 @@ PRODUCT_KO = {
  'logitechg703': '로지텍 G703',
  'zowieec2a': '조위 EC2-A, EC2', 'zowieec2b': '조위 EC2-B, EC2', 'zowieec2c': '조위 EC2-C, EC2', 'zowieec2cw': '조위 EC2-CW 무선',
  'zowieec1a': '조위 EC1-A, EC1', 'zowiefk2': '조위 FK2', 'zowies2': '조위 S2', 'zowieza13': '조위 ZA13',
- 'razerdeathadderv3pro': '데스애더 V3 프로, 데브삼프, 레이저 데스애더', 'razerviperv3pro': '바이퍼 V3 프로, 바브삼프, 레이저 바이퍼',
+ 'razerdeathadderv3pro': '데스애더 V3 프로, 데브삼프, 레이저 데스애더', 'razerviperv3pro': '바이퍼 V3 프로, 바브삼프, 레이저 바이퍼', 'razerdeathadderv4pro': '데스애더 V4 프로, 데브사프', 'lamzumayax': '람주 마야 X, 마야X',
  'razerviperultimate': '바이퍼 얼티밋, 바얼', 'razerviperv2pro': '바이퍼 V2 프로, 바브이프',
  'wooting60he': '우팅 60HE, 우팅 래피드 트리거', 'wooting60he+': '우팅 60HE+', 'wooting80he': '우팅 80HE',
  'steelseriesapexprotkl': '에이펙스 프로 TKL, 스틸시리즈 래피드 트리거',
