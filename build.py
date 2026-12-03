@@ -1093,6 +1093,23 @@ def guide_stats(ps):
                 bb['zowie' if ('zowie' in bn_ or bn_ == 'benq') else bn_] += 1
         tt = sum(bb.values()); S['brand'][k] = [('조위(벤큐)' if n == 'zowie' else BRAND_KO.get(n, n.title()), round(v / tt * 100, 1)) for n, v in bb.most_common(5)] if tt else []
     import datetime as _dt
+    wg = collections.defaultdict(list); wy = collections.defaultdict(list); wl = collections.defaultdict(lambda: [0, 0]); wly = collections.defaultdict(lambda: [0, 0]); cov = [0, 0]
+    for p in ps:
+        g = p['gear'].get('mouse')
+        if not (g and g['full']): continue
+        cov[1] += 1
+        x = MSPEC.get(re.sub(r'[^a-z0-9]', '', g['full'].lower()))
+        if not x: continue
+        cov[0] += 1
+        y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
+        wg[p['game']].append(x['g'])
+        if 2018 <= y <= int(TODAY[:4]): wy[y].append(x['g'])
+        wi = 1 if x.get('conn', '').startswith('무선') else 0
+        wl[p['game']][0] += wi; wl[p['game']][1] += 1
+        if 2018 <= y <= int(TODAY[:4]): wly[y][0] += wi; wly[y][1] += 1
+    S['mw_cov'] = round(cov[0] / max(1, cov[1]) * 100)
+    S['mw_game'] = sorted([(GAMES[g], round(sum(v) / len(v), 1), len(v), round(wl[g][0] / wl[g][1] * 100)) for g, v in wg.items() if len(v) >= 30], key=lambda x: x[1])
+    S['mw_year'] = [(y, round(sum(wy[y]) / len(wy[y]), 1), len(wy[y]), round(wly[y][0] / max(1, wly[y][1]) * 100)) for y in sorted(wy) if len(wy[y]) >= 30]
     yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
     S['recent_share'] = round(sum(v for y, v in yrs.items() if y >= 2024) / max(1, sum(yrs.values())) * 100)
     kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]
@@ -1137,7 +1154,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L) + GUIDES.weight_guide(S, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
