@@ -138,8 +138,8 @@ def mon_spec_html(nm):
     if not x: return ''
     rows = [('화면 크기', x.get('size')), ('최대 주사율', f"{x['hz']}Hz"), ('해상도', x.get('res')), ('패널', x.get('panel')), ('특징', x.get('extra'))]
     tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
-    return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
-            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 주사율 고르는 법은 <a href='{ROOT}guide/240hz-vs-360hz/'>240Hz vs 360Hz 가이드</a></p></section>")
+    return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{esc(x.get('srcname') or '제조사 제품 페이지')} ↗</a> · 주사율 고르는 법은 <a href='{ROOT}guide/240hz-vs-360hz/'>240Hz vs 360Hz 가이드</a></p></section>")
 
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
