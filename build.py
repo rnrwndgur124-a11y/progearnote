@@ -101,6 +101,24 @@ def index_worthy(p):
 def prod_index_worthy(x):
     return (not AD_SAFE) or len(x['users']) >= 6
 
+MSPEC = {}
+try:
+    for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mouse_specs.json'), encoding='utf-8')):
+        for _n in [_x['name']] + _x.get('alias', []):
+            MSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+except Exception:
+    pass
+
+def spec_html(nm):
+    x = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    if not x: return ''
+    rows = [('무게', f"{x['g']}g" + (f" ({x['gnote']})" if x.get('gnote') else '')),
+            ('크기 (길이×너비×높이)', f"{x['l']} × {x['w']} × {x['h']} mm" if x.get('l') else x.get('size', '')),
+            ('센서', x.get('sensor', '')), ('연결', x.get('conn', '')), ('모양', x.get('shape', '')), ('출시', f"{x['year']}년" if x.get('year') else '')]
+    tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
+    return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2><p>무게는 케이블·수신기 제외 기준</p></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 다른 마우스와 크기 비교는 <a href='{ROOT}mouse-size/'>프로 마우스 크기·무게 비교</a>에서</p></section>")
+
 def page_worthy(p):
     # 얇은 페이지를 만들지 않는다: 한국 선수, 또는 활동 중이면서 장비 3칸 이상
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
@@ -722,7 +740,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else ''}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
@@ -749,7 +767,7 @@ def best_page(k, all_ps):
            (f"게임마다 프로 {l} 순위가 다른가요?", "네. 게임별 순위는 위의 게임별 상자나 게임 페이지에서 볼 수 있습니다.")]
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
-<h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}</div></section>
+<h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{fh}</main>"""
     title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 프로들이 가장 많이 쓰는 {l} ({SITE})"
@@ -1159,6 +1177,51 @@ def trend_page(ps):
         ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 트렌드", path)])], keywords="프로게이머 장비 트렌드, 게이밍 마우스 트렌드, 360Hz 모니터 비율, 래피드 트리거 유행, 지슈라 점유율, 프로 마우스 변화"))
     return path
 
+def mouse_size_page(ps):
+    if not MSPEC: return None
+    path = f"{ROOT}mouse-size/"
+    seen, items = set(), []
+    mc = collections.Counter()
+    for p in ps:
+        g = p['gear'].get('mouse')
+        if g and g['full']:
+            x = MSPEC.get(re.sub(r'[^a-z0-9]', '', g['full'].lower()))
+            if x: mc[x['name']] += 1
+    for x in MSPEC.values():
+        if x['name'] in seen: continue
+        seen.add(x['name']); items.append(dict(x, users=mc.get(x['name'], 0)))
+    items.sort(key=lambda x: -x['users'])
+    rows = ''.join(f"<tr data-l='{x.get('l', 0)}' data-w='{x.get('w', 0)}' data-g='{x['g']}'><td>{glink(x['name'])}<div class='mut' style='font-size:12px'>{esc(x.get('shape', ''))} · {esc(x.get('conn', ''))}</div></td><td class='c'>{x['users']:,}명</td><td class='c'><b>{x['g']}g</b></td><td class='c'>{x.get('l') or '-'}</td><td class='c'>{x.get('w') or '-'}</td><td class='c'>{x.get('h') or '-'}</td><td>{buy(x['name'], True)}</td></tr>" for x in items)
+    sized = [x for x in items if x.get('l')]
+    data = json.dumps([[x['name'], x['l'], x['w'], x['g'], x.get('shape', ''), f"{ROOT}gear/{PRODUCTS[norm(x['name'])]['slug']}/" if norm(x['name']) in PRODUCTS else ''] for x in sized], ensure_ascii=False)
+    lightest = min(items, key=lambda x: x['g']); heaviest = max(items, key=lambda x: x['g'])
+    qas = [("손 크기는 어떻게 재나요?", "손바닥을 펴고 손목의 가장 아래 주름에서 가운뎃손가락 끝까지 잰 길이가 손 길이, 엄지를 뺀 네 손가락이 시작되는 손바닥 가장 넓은 곳을 가로로 잰 길이가 손 너비입니다. 자 하나면 1분이면 잴 수 있습니다."),
+           ("추천 마우스 길이 계산은 정확한가요?", "손 길이에 잡는 방식별 비율(팜 약 0.7, 클로 약 0.66, 핑거팁 약 0.62)을 곱한 대략적인 기준입니다. 같은 손이라도 취향 차이가 크므로 출발점으로만 쓰고, 가능하면 매장에서 직접 잡아 보세요."),
+           ("무게가 가벼울수록 좋은가요?", "가벼우면 빠르게 움직이고 멈추기 쉬워 FPS에서 유리하다고 느끼는 사람이 많습니다. 다만 너무 가벼우면 미세 조준이 불안하다는 사람도 있습니다. 프로들 사이에서는 50~65g대 무선 마우스가 대세입니다."),
+           ("스펙은 어디서 가져왔나요?", "각 제조사 공식 제품 페이지와 고객지원 페이지의 수치입니다. 무게는 케이블·수신기를 뺀 값이며, 색상에 따라 1g 정도 차이가 나기도 합니다.")]
+    fh, fld = faq(qas)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/mouse/">프로 마우스 순위</a> / 크기·무게 비교</div><h1>프로 마우스 <em>크기·무게</em> 비교</h1>
+<p class="lead">프로들이 많이 쓰는 마우스 {len(items)}종의 무게와 크기를 제조사 공식 스펙으로 모았습니다. 내 손 크기를 넣으면 맞을 만한 마우스를 골라 드립니다. 가장 가벼운 건 {esc(lightest['name'])}({lightest['g']}g), 가장 무거운 건 {esc(heaviest['name'])}({heaviest['g']}g)입니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="panel"><h2 style="margin-top:0">내 손에 맞는 마우스 찾기</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end">
+<label>손 길이(cm)<br><input id="hl" type="number" step="0.1" min="12" max="25" value="18.5" style="width:110px;font-size:18px;padding:8px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></label>
+<label>잡는 방식<br><select id="gp" style="font-size:16px;padding:9px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"><option value="0.7">팜 (손바닥 전체)</option><option value="0.66" selected>클로 (손가락 세움)</option><option value="0.62">핑거팁 (손끝만)</option></select></label></div>
+<div id="ms_out" style="margin-top:14px"></div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>스펙 비교표</h2><p>프로 사용자 수 순 · 크기는 mm</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>마우스</th><th>프로 사용</th><th>무게</th><th>길이</th><th>너비</th><th>높이</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="mut" style="font-size:13px">각 마우스 이름을 누르면 쓰는 프로 선수와 제조사 출처를 볼 수 있습니다. ZOWIE는 제조사가 크기를 도면 이미지로만 공개해 숫자를 비워 두었습니다.</p></section>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a><a href="{ROOT}match/">내 장비 찾기</a><a href="{ROOT}trend/">장비 트렌드</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a></div></section></main>
+<script>(function(){{var D={data};function $(i){{return document.getElementById(i)}}
+function run(){{var hl=parseFloat($('hl').value),r=parseFloat($('gp').value);if(!(hl>10&&hl<30)){{$('ms_out').innerHTML='손 길이를 cm로 넣어 주세요';return}}
+var t=hl*10*r,lo=t-6,hi=t+6;var m=D.filter(function(x){{return x[1]>=lo&&x[1]<=hi}}).sort(function(a,b){{return Math.abs(a[1]-t)-Math.abs(b[1]-t)}});
+$('ms_out').innerHTML='<div style="font-size:15px">추천 마우스 길이 <b style="font-size:22px;color:#ff4d5a">약 '+Math.round(t)+'mm</b> <span style="color:#8d93a0">('+Math.round(lo)+'~'+Math.round(hi)+'mm)</span></div>'+(m.length?'<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px">'+m.map(function(x){{return '<a class="chip" style="padding:8px 12px;border:1px solid #2a2e37;border-radius:999px" href="'+(x[5]||'#')+'">'+x[0]+' · '+x[1]+'mm · '+x[3]+'g</a>'}}).join('')+'</div>':'<div style="margin-top:8px;color:#8d93a0">목록 안에는 딱 맞는 길이가 없어요. 범위를 조금 넓혀 표에서 골라 보세요.</div>');
+try{{localStorage.setItem('pgn_hand',JSON.stringify([hl,r]))}}catch(e){{}}}}
+try{{var s=JSON.parse(localStorage.getItem('pgn_hand')||'null');if(s){{$('hl').value=s[0];$('gp').value=String(s[1])}}}}catch(e){{}}
+$('hl').addEventListener('input',run);$('gp').addEventListener('change',run);run()}})()</script>"""
+    write(path, shell(f"프로 마우스 크기·무게 비교 — 지슈라2·바이퍼 V3 프로·데스애더 V3 프로 스펙, 손 크기 추천 ({SITE})",
+        f"프로게이머가 많이 쓰는 마우스 {len(items)}종의 무게·길이·너비·높이를 제조사 공식 스펙으로 비교. 손 길이를 넣으면 맞는 마우스 크기를 추천합니다.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 마우스 순위", f"{ROOT}best/mouse/"), ("크기·무게 비교", path)])], keywords="마우스 크기 비교, 마우스 무게 비교, 손 크기 마우스 추천, 지슈라2 무게, 바이퍼 V3 프로 무게, 데스애더 V3 프로 크기, 게이밍 마우스 사이즈, 손 작은 마우스"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1235,7 +1298,7 @@ def main():
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps)] if u]
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps)] if u]
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)

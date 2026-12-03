@@ -1,0 +1,196 @@
+[
+ {
+  "name": "Logitech G PRO X SUPERLIGHT 2",
+  "alias": [
+   "Logitech PRO X SUPERLIGHT 2",
+   "Logitech G Pro X Superlight 2"
+  ],
+  "g": 60,
+  "l": 125,
+  "w": 63.5,
+  "h": 40,
+  "sensor": "HERO 2",
+  "conn": "무선",
+  "shape": "좌우 대칭",
+  "year": 2023,
+  "src": "https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html"
+ },
+ {
+  "name": "Logitech G PRO X SUPERLIGHT",
+  "alias": [
+   "Logitech G Pro Superlight",
+   "Logitech Pro X Superlight",
+   "Logitech G Pro X Superlight Wireless",
+   "Logitech PRO X SUPERLIGHT"
+  ],
+  "g": 63,
+  "l": 125,
+  "w": 63.5,
+  "h": 40,
+  "sensor": "HERO 25K",
+  "conn": "무선",
+  "shape": "좌우 대칭",
+  "year": 2020,
+  "src": "https://www.logitech.com/en-ch/shop/p/pro-x-superlight-wireless-mouse",
+  "gnote": "63g 미만"
+ },
+ {
+  "name": "Logitech G PRO X2 SUPERSTRIKE",
+  "alias": [
+   "Logitech PRO X2 SUPERSTRIKE"
+  ],
+  "g": 61,
+  "l": 125,
+  "w": 63.5,
+  "h": 40,
+  "sensor": "HERO 2",
+  "conn": "무선",
+  "shape": "좌우 대칭",
+  "year": 2026,
+  "src": "https://www.logitechg.com/en-my/products/gaming-mice/pro-x2-superstrike-mouse.html"
+ },
+ {
+  "name": "Logitech G PRO Wireless",
+  "alias": [
+   "Logitech G Pro Wireless",
+   "Logitech PRO Wireless"
+  ],
+  "g": 80,
+  "l": 125,
+  "w": 63.5,
+  "h": 40,
+  "sensor": "HERO 25K",
+  "conn": "무선",
+  "shape": "양손 대칭",
+  "year": 2018,
+  "src": "https://secure.logitech.com/en-my/shop/p/pro-wireless-mouse"
+ },
+ {
+  "name": "Logitech G703",
+  "alias": [
+   "Logitech G703 Lightspeed",
+   "Logitech G703 LIGHTSPEED",
+   "Logitech G703 HERO"
+  ],
+  "g": 95,
+  "l": 124,
+  "w": 68,
+  "h": 43,
+  "sensor": "HERO 25K",
+  "conn": "무선",
+  "shape": "오른손 인체공학",
+  "year": 2017,
+  "src": "https://secure.logitech.com/en-ae/shop/p/g703-hero-wireless-gaming-mouse"
+ },
+ {
+  "name": "Logitech G305",
+  "alias": [
+   "Logitech G305 Lightspeed",
+   "Logitech G305 LIGHTSPEED"
+  ],
+  "g": 99,
+  "l": 116.6,
+  "w": 62.15,
+  "h": 38.2,
+  "sensor": "HERO",
+  "conn": "무선(AA 건전지)",
+  "shape": "좌우 대칭",
+  "year": 2018,
+  "src": "https://www.logitechg.com/en-us/products/gaming-mice/g305-lightspeed-wireless-gaming-mouse.html",
+  "gnote": "건전지 포함"
+ },
+ {
+  "name": "Razer DeathAdder V3 Pro",
+  "alias": [],
+  "g": 63,
+  "l": 128,
+  "w": 68,
+  "h": 44,
+  "sensor": "Focus Pro 30K",
+  "conn": "무선",
+  "shape": "오른손 인체공학",
+  "year": 2022,
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/6130"
+ },
+ {
+  "name": "Razer Viper V3 Pro",
+  "alias": [],
+  "g": 54,
+  "l": 127.1,
+  "w": 63.9,
+  "h": 39.9,
+  "sensor": "Focus Pro 35K Gen-2",
+  "conn": "무선",
+  "shape": "좌우 대칭(오른손)",
+  "year": 2024,
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/14045"
+ },
+ {
+  "name": "Razer Viper V2 Pro",
+  "alias": [],
+  "g": 58,
+  "l": 126.7,
+  "w": 57.6,
+  "h": 37.8,
+  "sensor": "Focus Pro 30K",
+  "conn": "무선",
+  "shape": "좌우 대칭(오른손)",
+  "year": 2022,
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/6047"
+ },
+ {
+  "name": "Razer Viper Ultimate",
+  "alias": [
+   "Razer Viper Ultimate Wireless"
+  ],
+  "g": 74,
+  "l": 126.7,
+  "w": 66.2,
+  "h": 37.8,
+  "sensor": "Focus+ 20K",
+  "conn": "무선",
+  "shape": "양손 대칭",
+  "year": 2019,
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/1068"
+ },
+ {
+  "name": "Razer Viper Mini",
+  "alias": [],
+  "g": 61,
+  "l": 118.3,
+  "w": 53.5,
+  "h": 38.3,
+  "conn": "유선",
+  "shape": "양손 대칭",
+  "year": 2020,
+  "src": "https://www.razer.com/eu-en/gaming-mice/razer-viper"
+ },
+ {
+  "name": "ZOWIE EC2-A",
+  "alias": [
+   "ZOWIE EC2",
+   "ZOWIE EC2-B",
+   "ZOWIE EC2-C"
+  ],
+  "g": 90,
+  "sensor": "3310 / 3360",
+  "conn": "유선",
+  "shape": "오른손 인체공학",
+  "size": "M(중형)",
+  "src": "https://zowie.benq.eu/en-eu/mouse/ec2.html",
+  "gnote": "EC2 계열 기본형 기준, C 버전은 더 가벼움"
+ },
+ {
+  "name": "ZOWIE FK2",
+  "alias": [
+   "ZOWIE FK2-B"
+  ],
+  "g": 81,
+  "sensor": "3310 / 3360",
+  "conn": "유선",
+  "shape": "양손 대칭, 낮은 높이",
+  "size": "M(중형)",
+  "src": "https://zowie.benq.com/mice/fk2",
+  "gnote": "FK2-B는 80g"
+ }
+]
