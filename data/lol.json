@@ -1,0 +1,76 @@
+{
+ "league": [
+  {
+   "what": "LCK 리그 공식 파트너 (2018 서머부터 9년 연속, 2026 시즌 포함)",
+   "brand": "로지텍 G",
+   "p": "Logitech PRO X SUPERLIGHT 2c",
+   "note": "로지텍은 PRO X SUPERLIGHT 2c 마우스와 PRO X 2 LIGHTSPEED 헤드셋 등을 e스포츠 현장에 공급한다고 밝혔습니다.",
+   "src": "https://www.thisisgame.com/articles/412037?newsId=225"
+  },
+  {
+   "what": "LCK 공식 게이밍 의자",
+   "brand": "시크릿랩",
+   "p": "Secretlab TITAN Evo",
+   "note": "월즈·MSI·LCK 등 LoL 대회 공식 의자 파트너입니다.",
+   "src": "https://secretlab.eu/pages/lolesports"
+  }
+ ],
+ "teams": [
+  {
+   "team": "T1",
+   "brand": "스틸시리즈 (헤드셋 등)",
+   "since": "2021~, 다년 연장",
+   "p": "SteelSeries Arctis Nova Pro",
+   "note": "T1의 롤·발로란트 등 주요 팀 선수들에게 공식 헤드셋을 비롯한 게이밍 기어를 제공하고, 선수들이 제품 테스트·개발에 참여합니다. 의자는 시크릿랩입니다.",
+   "src": "https://steelseries.com/ko-kr/blog/t1-joins-steelseries-family-585"
+  },
+  {
+   "team": "젠지 (Gen.G)",
+   "brand": "로지텍 G",
+   "since": "2025 (2020에 이어 재협력)",
+   "p": "Logitech PRO X SUPERLIGHT 2c",
+   "note": "젠지 LCK 팀을 포함한 조직 전체와 공식 파트너십. 의자는 시디즈 GC PRO입니다.",
+   "src": "https://prnewswire.com/news-releases/logitech-g-establishes-official-partnership-with-geng-to-develop-an-optimal-gaming-environment-for-professional-play-302352586.html"
+  },
+  {
+   "team": "한화생명e스포츠",
+   "brand": "레이저",
+   "since": "2021~, 2025년 5년 연속",
+   "p": "Razer 게이밍 기어",
+   "note": "선수들이 연습과 경기에서 쓰는 키보드, 마우스, 마우스패드, 헤드셋, 가방을 지원받습니다.",
+   "src": "https://www.kukinews.com/article/view/kuk202502250065"
+  },
+  {
+   "team": "DN SOOPers (전 DN 프릭스·광동 프릭스)",
+   "brand": "로지텍 G",
+   "since": "2022~, 2026년 5년 연속",
+   "p": "Logitech PRO X 2 LIGHTSPEED",
+   "note": "로지텍 G 게이밍 키보드, 마우스, 헤드셋, 마우스패드 등 전 제품을 지원합니다.",
+   "src": "https://www.thisisgame.com/articles/412229?newsId=225"
+  },
+  {
+   "team": "디플러스 기아",
+   "brand": "로지텍 G",
+   "since": "2025~",
+   "p": "Logitech PRO X SUPERLIGHT 2c",
+   "note": "로지텍 G 파트너 팀입니다. 의자는 앤다시트(2026년 3월 발표)입니다.",
+   "src": "https://news.white.market/latest/endemic-brands-esports-hardware-deals/"
+  },
+  {
+   "team": "DRX",
+   "brand": "로지텍 G",
+   "since": "2025 기준",
+   "p": "Logitech PRO X SUPERLIGHT 2c",
+   "note": "로지텍 G의 e스포츠 파트너 팀으로 소개됩니다.",
+   "src": "https://twogpedia.com/News/G2_Esports_Partners_with_Logitech"
+  },
+  {
+   "team": "KT 롤스터",
+   "brand": "(의자) 시디즈",
+   "since": "2023",
+   "p": "SIDIZ GC PRO",
+   "note": "게이밍 의자는 시디즈 GC PRO를 공식으로 씁니다. 마우스·키보드 후원사는 확인되는 공식 발표가 없어 비워 둡니다.",
+   "src": "https://www.newswire.co.kr/newsRead.php?no=976524"
+  }
+ ]
+}
