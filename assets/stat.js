@@ -39,14 +39,14 @@
     var el=document.getElementById('ownerStat');
     if(!el){el=document.createElement('div');el.id='ownerStat';el.style.cssText='position:fixed;left:12px;bottom:12px;z-index:9999;background:rgba(14,16,21,.96);border:1px solid #ff4d5a;border-radius:12px;padding:10px 14px;font:600 13px/1.55 system-ui,sans-serif;color:#eceef2;box-shadow:0 6px 20px rgba(0,0,0,.5);cursor:pointer;max-width:270px';el.title='누르면 새로고침';el.onclick=draw;document.body.appendChild(el)}
     var d=kst(),rd=JSON.parse(g('pg_or')||'{}');
-    try{var t=await hit('day-'+d),a=await hit('total');rd[d]=(rd[d]||0)+1;rd.all=(rd.all||0)+1;s('pg_or',JSON.stringify(rd));
-      var today=Math.max(0,t-rd[d]),all=Math.max(0,a-rd.all);
-      var nw=await nowCount().catch(function(){return null}),P=await pvGet(0),Y=await pvGet(1),A=await dwGet(0),B=await dwGet(1);
+    try{var t=await hit('day-'+d).catch(function(){return null}),a=await hit('total').catch(function(){return null});rd[d]=(rd[d]||0)+1;rd.all=(rd.all||0)+1;s('pg_or',JSON.stringify(rd));
+      var today=t==null?null:Math.max(0,t-rd[d]),all=a==null?null:Math.max(0,a-rd.all);
+      var nw=await nowCount().catch(function(){return null}),P=await pvGet(0).catch(function(){return {}}),Y=await pvGet(1).catch(function(){return {}}),A=await dwGet(0).catch(function(){return null}),B=await dwGet(1).catch(function(){return null});
       var pages=Object.keys(P).filter(function(k){return !/^(r|x|buy)/.test(k)}).sort(function(x,y){return P[y]-P[x]}),tot=0;pages.forEach(function(k){tot+=P[k]});
       var RN={rgoogle:'구글',rnaver:'네이버',rdaum:'다음',rbing:'빙',ryoutube:'유튜브',rdc:'디시',rarca:'아카',rcomm:'커뮤니티',rours:'우리 사이트',rdirect:'직접',rother:'기타'},rs=Object.keys(RN).filter(function(k){return P[k]}).sort(function(x,y){return P[y]-P[x]});
       el.innerHTML='<div style="font-size:11px;color:#ff7a84;letter-spacing:.06em">운영자만 보임 · '+d.slice(5).replace('-','/')+'</div>'
         +(nw!=null?'지금 <b style="font-size:18px;color:#7de0a8">'+nw+'</b>명 보는 중<br>':'')
-        +'오늘 <b style="font-size:18px">'+today.toLocaleString()+'</b>명 · 누적 <b style="font-size:18px">'+all.toLocaleString()+'</b>명'
+        +(today!=null?'오늘 <b style="font-size:18px">'+today.toLocaleString()+'</b>명 · 누적 <b style="font-size:18px">'+(all!=null?all.toLocaleString():'-')+'</b>명':'오늘 방문 <b style="font-size:18px">'+((P.xnew||0)+(P.xret||0))+'</b>명')
         +((P.xret||P.xnew)?'<br><span style="font-size:12px">다시 온 사람 <b style="color:#7de0a8">'+(P.xret||0)+'</b> · 처음 '+(P.xnew||0)+(Y.xret||Y.xnew?' <span style="color:#8d93a0">(어제 '+(Y.xret||0)+' · '+(Y.xnew||0)+')</span>':'')+'</span>':'')
         +'<div style="margin-top:6px;font-size:12px;color:#c9ccd3">오늘 유입 '+(rs.length?rs.map(function(k){return RN[k]+' <b>'+P[k]+'</b>'}).join(' · '):'아직 없음')+'</div>'
         +'<div style="margin-top:6px;font-size:12px;color:#c9ccd3">평균 체류 '+(A?'<b style="font-size:15px;color:#7de0a8">'+mmss(A.avg)+'</b> ('+A.n+'명)':'집계 시작')+(B?' · 어제 '+mmss(B.avg):'')+'</div>'

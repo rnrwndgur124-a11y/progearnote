@@ -407,11 +407,11 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=8">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=4" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=5" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -1030,7 +1030,7 @@ def guide_stats(ps):
     yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
     S['recent_share'] = round(sum(v for y, v in yrs.items() if y >= 2024) / max(1, sum(yrs.values())) * 100)
     kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]
-    S['rt_share'] = round(sum(1 for x in kb if re.search(r'wooting|\bhe\b|apex pro|huntsman v3|analog|rapid|magnetic|60he|80he|mchose', x)) / len(kb) * 100)
+    S['rt_share'] = round(sum(1 for x in kb if re.search(r'wooting|\bhe\b|apex pro|huntsman v3|analog|tkl rapid|magnetic|60he|80he|mchose', x)) / len(kb) * 100)
     S['wooting_rank'] = next((i for i, (n, _, _) in enumerate(S['keyboard'], 1) if 'wooting' in n.lower()), 0)
     def res(g, r):
         c = collections.Counter(p['res'] for p in ps if p['game'] == g and p['res']); t = sum(c.values()) or 1
@@ -1095,6 +1095,69 @@ def guide_pages(ps):
 <p class="lead">프로 {S['mouse_total']:,}명의 실제 장비 데이터로 쓴 장비 고르는 법. 마우스·키보드·모니터·패드·헤드셋·의자까지.</p></div></section><main class="wrap"><section class="sec"><div class="gposts">{cards}</div></section></main>"""
     write(path, shell(f"게이밍 장비 가이드 — 마우스·키보드·모니터 고르는 법 ({SITE})", "프로게이머 장비 데이터로 쓴 게이밍 마우스·키보드·모니터·마우스패드·헤드셋·의자 고르는 법.", path, body, ld=crumbs_ld([(SITE, ROOT), ("가이드", path)]), keywords="게이밍 장비 추천, 게이밍 마우스 고르는 법, 게이밍 키보드 추천, 게이밍 모니터 추천, 프로게이머 장비"))
     return urls + [path], gs
+
+def trend_page(ps):
+    path = f"{ROOT}trend/"
+    by = collections.defaultdict(list)
+    for p in ps:
+        y = p['date'][:4]
+        if y.isdigit() and 2018 <= int(y) <= int(TODAY[:4]): by[int(y)].append(p)
+    yrs = [y for y in sorted(by) if len(by[y]) >= 100]
+    if len(yrs) < 4: return None
+    RT = re.compile(r'wooting|\bhe\b|apex pro|huntsman v3|analog|tkl rapid|magnetic|60he|80he|mchose|\bhe\d', re.I)
+    rows = []; series = {}
+    best = {}
+    for y in yrs:
+        mc_ = gear_counts(by[y], 'mouse'); mt_ = sum(mc_.values()) or 1
+        for n, v in mc_.most_common(5):
+            if ' ' in n: best[norm(n)] = max(best.get(norm(n), (0, n))[0], v / mt_), n
+    fams = [n for _, (sc, n) in sorted(best.items(), key=lambda kv: -kv[1][0])[:5]]
+    for y in yrs:
+        gp = by[y]
+        mc = gear_counts(gp, 'mouse'); mt = sum(mc.values())
+        top = [(n, round(v / mt * 100, 1)) for n, v in mc.most_common(6) if ' ' in n][:3]
+        hz = [int(p['refresh']) for p in gp if p['refresh'].isdigit()]
+        h240 = round(sum(1 for h in hz if h >= 240) / len(hz) * 100) if hz else 0
+        h360 = round(sum(1 for h in hz if h >= 360) / len(hz) * 100) if hz else 0
+        kb = [p['gear']['keyboard']['full'] for p in gp if 'keyboard' in p['gear']]
+        rt = round(sum(1 for x in kb if RT.search(x)) / len(kb) * 100) if kb else 0
+        lg = round(sum(1 for p in gp if 'mouse' in p['gear'] and p['gear']['mouse']['full'].lower().startswith('logitech')) / max(1, mt) * 100)
+        for f in fams:
+            series.setdefault(f, []).append(round(sum(v for n, v in mc.items() if norm(n) == norm(f)) / mt * 100, 1) if mt else 0)
+        rows.append((y, len(gp), top, h240, h360, rt, lg))
+    tr = ''.join(f"<tr><td><b>{y}</b></td><td class='c'>{n:,}</td><td>{'<br>'.join(f'{glink(a)} <span class=mut>{b}%</span>' for a, b in top)}</td><td class='c'>{h240}%</td><td class='c'>{h360}%</td><td class='c'>{rt}%</td><td class='c'>{lg}%</td></tr>" for y, n, top, h240, h360, rt, lg in rows)
+    # 간단한 선 그래프(SVG)
+    W, H, P_ = 760, 260, 36
+    mx = max([v for vs in series.values() for v in vs] + [1])
+    xs = lambda i: P_ + i * (W - 2 * P_) / max(1, len(yrs) - 1)
+    ys = lambda v: H - P_ - v / mx * (H - 2 * P_)
+    cols = ['#ff4d5a', '#7de0a8', '#6aa8ff', '#f5c451', '#c38bff']
+    lines = ''.join(f"<polyline fill='none' stroke='{cols[i]}' stroke-width='3' points='{' '.join(f'{xs(j):.0f},{ys(v):.0f}' for j, v in enumerate(vs))}'/>" for i, (f, vs) in enumerate(series.items()))
+    axis = ''.join(f"<text x='{xs(j):.0f}' y='{H - 10}' fill='#8d93a0' font-size='12' text-anchor='middle'>{y}</text>" for j, y in enumerate(yrs))
+    grid = ''.join(f"<line x1='{P_}' x2='{W - P_}' y1='{ys(v):.0f}' y2='{ys(v):.0f}' stroke='#2a2e37'/><text x='4' y='{ys(v) + 4:.0f}' fill='#8d93a0' font-size='11'>{v:.0f}%</text>" for v in [0, mx / 2, mx])
+    legend = ''.join(f"<span style='display:inline-flex;align-items:center;gap:6px;margin:0 14px 6px 0'><i style='width:14px;height:4px;background:{cols[i]};display:inline-block;border-radius:2px'></i>{esc(f)}</span>" for i, f in enumerate(series))
+    svg = f"<div class='panel' style='overflow-x:auto'><svg viewBox='0 0 {W} {H}' style='width:100%;min-width:520px' role='img' aria-label='연도별 프로 마우스 점유율'>{grid}{lines}{axis}</svg><div class='mut' style='font-size:13px;margin-top:8px'>{legend}</div></div>"
+    f, l = rows[0], rows[-1]
+    ref_ = -2 if len(yrs) > 2 else -1
+    rise = max(series.items(), key=lambda kv: kv[1][ref_] - kv[1][max(0, len(yrs) + ref_ - 3)])
+    qas = [("연도는 무엇을 기준으로 나눴나요?", "선수 장비 정보가 마지막으로 확인된 날짜의 연도입니다. 그해에 그 장비를 쓰고 있었다는 기록이라, 연도별로 묶으면 프로 장비 흐름을 볼 수 있습니다."),
+           ("최근 연도 선수 수가 적은 이유는?", "올해 자료는 아직 확인이 진행 중이라 지난해보다 기록 수가 적습니다. 매일 새벽 새 자료를 받아 다시 계산하므로 연말로 갈수록 늘어납니다."),
+           ("자석축 키보드 비율은 어떻게 셌나요?", "키보드 이름에 자석축(HE)·아날로그축 계열 모델명(우팅, 스틸시리즈 에이펙스 프로, 레이저 헌츠맨 V3 등)이 들어간 경우를 셌습니다. 이런 키보드는 대부분 래피드 트리거 기능을 지원합니다. 모델명만으로 판단하므로 실제와 조금 다를 수 있습니다.")]
+    fh, fld = faq(qas)
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 장비 트렌드</div><h1>프로 장비 <em>트렌드</em> {yrs[0]}–{yrs[-1]}</h1>
+<p class="lead">프로 선수 장비 기록을 확인된 연도별로 나눠, 해마다 무엇이 1위였고 무엇이 뜨고 졌는지 정리했습니다. {yrs[0]}년 기록 {f[1]:,}명부터 {yrs[-1]}년 {l[1]:,}명까지, 매일 새 자료로 다시 계산합니다.</p></div></section>
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>인기 마우스 점유율 변화</h2><p>그해 마우스 기록 중 해당 모델 비율</p></div></div>{svg}</section>
+<section class="sec"><div class="sec-h"><div><h2>한눈에 보는 변화</h2></div></div><div class="gear">
+<div class="gc"><div class="mut">240Hz 이상 모니터</div><div class="m" style="font-size:28px">{f[3]}% → {l[3]}%</div><p class="mut">{yrs[0]}년 → {yrs[-1]}년</p></div>
+<div class="gc"><div class="mut">360Hz 이상 모니터</div><div class="m" style="font-size:28px">{f[4]}% → {l[4]}%</div><p class="mut">고주사율 경쟁이 빨라졌습니다</p></div>
+<div class="gc"><div class="mut">자석·아날로그축 키보드</div><div class="m" style="font-size:28px">{f[5]}% → {l[5]}%</div><p class="mut"><a href="{ROOT}guide/rapid-trigger-keyboard/">래피드 트리거가 뭐예요?</a></p></div>
+<div class="gc"><div class="mut">로지텍 마우스 비율</div><div class="m" style="font-size:28px">{f[6]}% → {l[6]}%</div><p class="mut">마우스 1위 브랜드의 흐름</p></div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>연도별 표</h2><p>최근 3년 사이 가장 크게 오른 마우스는 {glink(rise[0])}입니다</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>연도</th><th>선수</th><th>마우스 TOP 3</th><th>240Hz+</th><th>360Hz+</th><th>자석축 키보드</th><th>로지텍</th></tr></thead><tbody>{tr}</tbody></table></div></section>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
+    write(path, shell(f"프로게이머 장비 트렌드 {yrs[0]}–{yrs[-1]} — 연도별 마우스 1위·360Hz·래피드 트리거 변화 ({SITE})",
+        f"프로 선수 장비 기록을 연도별로 나눈 트렌드. 해마다 1위 마우스, 240Hz·360Hz 모니터 비율, 래피드 트리거 키보드 비율 변화를 {yrs[-1]}년까지 정리.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 트렌드", path)])], keywords="프로게이머 장비 트렌드, 게이밍 마우스 트렌드, 360Hz 모니터 비율, 래피드 트리거 유행, 지슈라 점유율, 프로 마우스 변화"))
+    return path
 
 def lol_page():
     try:
@@ -1172,7 +1235,7 @@ def main():
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page()] if u]
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps)] if u]
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
