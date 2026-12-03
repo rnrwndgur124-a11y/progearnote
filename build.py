@@ -98,7 +98,7 @@ def load():
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
-                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')),
+                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
     return players
@@ -685,7 +685,7 @@ def game_page(gk, ps):
     tot = len(ps)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
-<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
+<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{tot}명 기준 · 정보가 있는 선수만 집계</p></div></div><div class="rank">{rank_panels(ps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(ps, SLOTS[3:])}</div></section>
 <section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
@@ -1706,6 +1706,38 @@ pick.forEach(card)}})()</script>"""
         ld=[crumbs_ld([(SITE, ROOT), ("이번 주 투표", path)])], keywords="게이밍 마우스 투표, 게이머 설문, 마우스 브랜드 순위, 모니터 주사율 투표"))
     return path
 
+def rl_camera_page(ps):
+    rl = [p for p in ps if p['game'] == 'rocketleague' and p.get('cam')]
+    if len(rl) < 100 or 'rocketleague' not in GAMES: return None
+    path = f"{ROOT}{GAME_SHORT['rocketleague']}/camera/"
+    F = [('fov', '시야각(FOV)'), ('height', '높이'), ('angle', '각도'), ('distance', '거리'), ('stiffness', '강성'), ('swivelspeed', '회전 속도'), ('transitionspeed', '전환 속도')]
+    def num(v):
+        try: return float(str(v).replace(',', '.'))
+        except Exception: return None
+    rows = ''
+    for k, ko in F:
+        vs = collections.Counter(num(p['cam'].get(k)) for p in rl if num(p['cam'].get(k)) is not None)
+        if not vs: continue
+        tot = sum(vs.values()); top = vs.most_common(3)
+        L = sorted(v for v, c in vs.items() for _ in range(c)); med = L[len(L) // 2]
+        rows += f"<tr><td><b>{ko}</b></td><td class='c'><b>{med:g}</b></td><td>{', '.join(f'{v:g} ({round(c / tot * 100)}%)' for v, c in top)}</td></tr>"
+    shake = collections.Counter(p['cam'].get('camerashake', '').lower() for p in rl if p['cam'].get('camerashake'))
+    bc = collections.Counter(p['cam'].get('ballcam', '').lower() for p in rl if p['cam'].get('ballcam'))
+    ctl = collections.Counter(p['ctl'].get('controller', '').lower() for p in rl if p.get('ctl') and p['ctl'].get('controller'))
+    ct = sum(ctl.values()) or 1
+    CK = {'playstation': '플레이스테이션 패드', 'xbox': '엑스박스 패드', 'keyboard': '키보드·마우스', 'kbm': '키보드·마우스'}
+    ctl_txt = ', '.join(f"{CK.get(k, k)} {round(v / ct * 100)}%" for k, v in ctl.most_common(3))
+    ws = [p for p in rl if page_worthy(p)]
+    pl = ''.join(f"<tr><td><a href='{url(p)}'>{esc(p['id'])}</a></td>" + ''.join(f"<td class='c'>{esc(str(p['cam'].get(k, '-')))}</td>" for k, _ in F[:4]) + "</tr>" for p in ws[:40])
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT['rocketleague']}/">로켓 리그</a> / 프로 카메라 설정</div><h1>로켓 리그 프로 <em>카메라 설정</em></h1>
+<p class="lead">로켓 리그 프로 {len(rl):,}명의 카메라 설정을 모았습니다. 항목마다 가장 많이 쓰는 값과 중앙값을 보면 그대로 따라 하기 좋습니다. 카메라 흔들림은 {round(shake.get('no', 0) / max(1, sum(shake.values())) * 100)}%가 끄고 씁니다.{(' 조작 장치는 ' + ctl_txt + '입니다.') if ctl_txt else ''}</p></div></section>
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>항목별 프로 카메라 값</h2><p>중앙값과 가장 많이 쓰는 값 TOP 3</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>항목</th><th>중앙값</th><th>많이 쓰는 값</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="note">볼 카메라 방식: {', '.join(f"{'토글' if k == 'toggle' else '누르고 있기' if k == 'hold' else k} {round(v / max(1, sum(bc.values())) * 100)}%" for k, v in bc.most_common(2))}. 출처: Liquipedia 선수 문서(CC BY-SA 3.0).</p></section>
+{(f"<section class='sec'><div class='sec-h'><div><h2>선수별 카메라</h2></div></div><div class='tw'><table class='tbl'><thead><tr><th>선수</th>" + ''.join(f'<th>{ko}</th>' for _, ko in F[:4]) + f"</tr></thead><tbody>{pl}</tbody></table></div></section>") if pl else ''}</main>"""
+    write(path, shell(f"로켓 리그 프로 카메라 설정 — FOV·높이·거리·강성 추천값 ({SITE})", f"로켓 리그 프로 {len(rl):,}명의 카메라 설정 분석. FOV·높이·각도·거리·강성·회전 속도의 중앙값과 가장 많이 쓰는 값.", path, body,
+        ld=[crumbs_ld([(SITE, ROOT), ("로켓 리그", f"{ROOT}{GAME_SHORT['rocketleague']}/"), ("프로 카메라 설정", path)])], keywords="로켓리그 카메라 설정, 로켓리그 프로 세팅, 로켓리그 FOV, rocket league camera settings 한국어"))
+    return path
+
 def lol_page():
     try:
         D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'lol.json'), encoding='utf-8'))
@@ -1802,7 +1834,7 @@ def main():
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [u for gk in GAMES for u in [game_sens_page(gk, ps)] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), vote_page(ps)] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), vote_page(ps), rl_camera_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
@@ -1822,7 +1854,7 @@ def main():
     search += [[f"gear/{x['slug']}/", x['name'], ' '.join(t for t in [prod_ko(x['name']), PRODUCT_KO.get(norm(x['name']), '')] if t != x['name']), '', f"{SLOT_KO[x['slot']]} · 프로 {len(x['users'])}명", ''] for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))]
     search += [[f"{GAME_SHORT[g]}/sens/", f"{GAMES[g]} 프로 감도", f"{GAMES[g]} 감도 DPI eDPI 세팅 " + GAME_ALIAS[g], '', '감도 표', ''] for g in GAMES if len(GEDPI.get(g) or []) >= 50]
     search += [['edpi/', '내 감도는 프로 중 몇 %?', '감도 eDPI DPI 비교 계산', '', '도구', ''], ['sens/', '감도 변환기', '감도 변환 계산기', '', '도구', ''], ['mouse-size/', '마우스 크기·무게 비교', '손 크기 마우스 추천 무게', '', '도구', ''],
-               ['compare/', '인기 장비 1:1 비교', 'vs 비교', '', '비교', ''], ['quiz/', '오늘의 퀴즈', '퀴즈', '', '퀴즈', ''], ['vote/', '이번 주 투표', '투표', '', '투표', ''], ['trend/', '장비 트렌드', '트렌드 연도별', '', '데이터', ''], ['lol/', '롤 프로 장비', '롤 페이커 LCK T1 젠지', '', '롤', '']]
+               ['compare/', '인기 장비 1:1 비교', 'vs 비교', '', '비교', ''], ['quiz/', '오늘의 퀴즈', '퀴즈', '', '퀴즈', ''], ['vote/', '이번 주 투표', '투표', '', '투표', ''], ['trend/', '장비 트렌드', '트렌드 연도별', '', '데이터', ''], ['lol/', '롤 프로 장비', '롤 페이커 LCK T1 젠지', '', '롤', ''], ['rl/camera/', '로켓 리그 프로 카메라 설정', '로켓리그 카메라 세팅 fov', '', '로켓 리그', '']]
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
