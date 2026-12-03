@@ -245,5 +245,50 @@
   "conn": "무선",
   "shape": "좌우 대칭(오른손)",
   "src": "https://www.kitguru.net/?p=729550"
+ },
+ {
+  "name": "Logitech G PRO",
+  "alias": [
+   "Logitech G Pro Hero",
+   "Logitech G PRO HERO",
+   "Logitech G Pro Gaming Mouse",
+   "Logitech G PRO Wired"
+  ],
+  "g": 83,
+  "l": 116.6,
+  "w": 62.15,
+  "h": 38.2,
+  "sensor": "HERO (초기형 PMW3366)",
+  "conn": "유선",
+  "shape": "좌우 대칭",
+  "gnote": "초기형 84.7g",
+  "src": "https://www.logicool.co.jp/en-sg/shop/p/pro-gaming-mouse"
+ },
+ {
+  "name": "ZOWIE EC1-A",
+  "alias": [
+   "ZOWIE EC1",
+   "ZOWIE EC1-B",
+   "ZOWIE EC1-C"
+  ],
+  "g": 97,
+  "sensor": "3310 / 3360",
+  "conn": "유선",
+  "shape": "오른손 인체공학",
+  "size": "L(대형)",
+  "src": "https://zowie.benq.com/en-ap/mouse/ec2.html",
+  "gnote": "EC1 계열 기본형 기준"
+ },
+ {
+  "name": "ZOWIE FK1",
+  "alias": [
+   "ZOWIE FK1-B"
+  ],
+  "g": 86,
+  "sensor": "3310 / 3360",
+  "conn": "유선",
+  "shape": "양손 대칭, 낮은 높이",
+  "size": "L(대형)",
+  "src": "https://zowie.benq.com/mice/fk2"
  }
 ]
