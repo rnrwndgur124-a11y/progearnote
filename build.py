@@ -399,7 +399,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords=''):
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=8">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}vs/"{on(ROOT+'vs/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
 {disc}
 {body}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
@@ -1045,7 +1045,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
