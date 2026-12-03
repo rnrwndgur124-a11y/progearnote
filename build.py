@@ -510,7 +510,8 @@ def player_page(p, by_mouse, teammates):
     mouse = p['gear'].get('mouse', {}).get('full', '')
     nk, kn = nick(p), ko_name(p)
     alt = '·'.join(x for x in [nk, kn] if x)
-    title = f"{p['id']}{f'({alt})' if alt else ''} 마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
+    dup_ = sum(1 for q in PAGES_LIST if q['game'] == p['game'] and q['id'] == p['id']) > 1
+    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} 마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
     desc = f"{g} 선수 {nm}" + (f"({p['team']})" if p['team'] else '') + " 장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:150] + f". 확인 날짜 {p['date'] or '미상'}."
     if alt: desc = f"{alt} " + desc
     keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
