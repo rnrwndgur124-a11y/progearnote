@@ -1205,6 +1205,14 @@ def guide_stats(ps):
         if x and x['brand']: b[re.sub(r'(?i)zowie by benq|benq zowie', 'zowie', x['brand']).lower()] += 1
     t = sum(b.values()); S['mouse_brand'] = [(k, round(v / t * 100, 1)) for k, v in b.most_common(6)]
     S['edpi_meds'] = [(GAMES[g], GAME_SHORT[g], len(L), L[len(L) // 2], L[len(L) // 4], L[len(L) * 3 // 4]) for g, L in GEDPI.items() if len(L) >= 50]
+    _by = collections.defaultdict(collections.Counter); _hz = collections.defaultdict(collections.Counter)
+    for p in ps:
+        st = p.get('set') or {}; y = (st.get('date') or '')[:4]
+        if st.get('dpi') and y.isdigit() and 2018 <= int(y) <= int(TODAY[:4]):
+            d = st['dpi']; _by[int(y)]['400' if d <= 450 else '800' if d <= 900 else '1600' if 1400 <= d <= 1700 else 'etc'] += 1
+            h = re.sub(r'\D', '', st.get('hz', ''))
+            if h: _hz[int(y)]['1000' if h == '1000' else 'hi' if h.isdigit() and int(h) > 1000 else 'lo'] += 1
+    S['dpi_years'] = [(y, sum(_by[y].values()), {k: round(v / sum(_by[y].values()) * 100) for k, v in _by[y].items()}, round(_hz[y]['hi'] / max(1, sum(_hz[y].values())) * 100)) for y in sorted(_by) if sum(_by[y].values()) >= 80]
     S['brand'] = {}
     for k, _ in SLOTS:
         bb = collections.Counter()
@@ -1278,7 +1286,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L) + GUIDES.weight_guide(S, L) + GUIDES.howto_guides(S, L) + GUIDES.copy_pro_guide(S, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L) + GUIDES.weight_guide(S, L) + GUIDES.howto_guides(S, L) + GUIDES.copy_pro_guide(S, L) + GUIDES.dpi_guide(S, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
