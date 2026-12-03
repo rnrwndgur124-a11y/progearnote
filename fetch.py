@@ -8,6 +8,7 @@ WIKIS = ['valorant', 'counterstrike', 'overwatch', 'pubg', 'apexlegends', 'rainb
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
 KEEP = ('mouse-', 'keyboard-', 'pad-', 'headset-', 'monitor-')
 _last = [0.0]
+HWKEYS = {}
 
 def api(wiki, params):
     wait = 2.2 - (time.time() - _last[0])
@@ -113,7 +114,9 @@ def main():
             for p in j['query']['pages'].values():
                 wt = (p.get('revisions') or [{}])[0].get('slots', {}).get('main', {}).get('*', '')
                 inf = params(tpl(wt, 'Infobox player'))
-                hw = {k: v[:120] for k, v in params(tpl(wt, 'Hardware table')).items() if k.startswith(KEEP) or k in ('date', 'refresh-rate', 'w', 'h')}
+                _hp = params(tpl(wt, 'Hardware table'))
+                for _k in _hp: HWKEYS[_k] = HWKEYS.get(_k, 0) + 1
+                hw = {k: v[:120] for k, v in _hp.items() if k.startswith(KEEP) or k in ('date', 'refresh-rate', 'w', 'h') or re.fullmatch(r'(mouse-)?(dpi|sens|sensitivity|edpi|hz|polling|zoom|zoom-sens|windows-sens|crosshair)', k)}
                 rows.append({'t': p['title'], 'id': inf.get('id', p['title']), 'name': inf.get('name', ''), 'rom': inf.get('romanized_name', ''),
                              'lid': inf.get('localid', ''), 'country': inf.get('country', ''), 'status': inf.get('status', ''), 'team': inf.get('team', ''), 'hw': hw})
         out[wiki] = rows
@@ -126,6 +129,7 @@ def main():
     except FileNotFoundError:
         pass
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(dict(sorted(HWKEYS.items(), key=lambda x: -x[1])[:80]), open(os.path.join(os.path.dirname(OUT), 'hw_keys.json'), 'w'), indent=0)
     print('saved', {k: len(v) for k, v in out.items()}, file=sys.stderr)
 
 if __name__ == '__main__':
