@@ -732,7 +732,7 @@ q.addEventListener('input',async()=>{{const v=q.value.trim().toLowerCase();if(!v
 const m=d.filter(x=>(x[1]+' '+x[2]+' '+x[3]).toLowerCase().includes(v)).slice(0,10);
 out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b>${{x[3]?' <span style=color:#8d93a0>'+e(x[3])+'</span>':''}}<span class="sub" style="color:#8d93a0">${{e(x[4])}}${{x[5]?' · '+e(x[5]):''}}</span></a>`).join(''):'<a><span style="color:#8d93a0">아직 없는 선수예요</span></a>';}});}}
 </script>"""
-    write(ROOT, shell(f"{SITE} — 프로게이머 마우스·키보드·모니터 장비 모음 (발로란트·CS2·배그·오버워치·에이펙스·레식)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 한국어로 정리. 한국 선수 장비, 가장 많이 쓰는 장비 순위, 감도 변환기.", ROOT, body,
+    write(ROOT, shell(f"{SITE} — 프로게이머 장비·감도 모음 (발로란트·CS2·배그·오버워치·에이펙스·레식)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터와 감도(DPI·eDPI)를 한국어로 정리. 한국 선수 장비, 장비 순위, 내 감도 프로 비교.", ROOT, body,
         ld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "ko"}))
 
 def sens_page():
@@ -960,6 +960,13 @@ def setup_page(all_ps):
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 해상도·주사율", path)])], keywords="CS2 프로 해상도, 카스 4:3, CS2 4:3 해상도, 1280x960, 발로란트 프로 해상도, 배그 프로 해상도, 오버워치 프로 해상도, 프로게이머 해상도, 프로게이머 주사율, 240Hz, 360Hz, 늘린 해상도"))
     return path
 
+def kr_sens_html(kr):
+    ks = sorted([p for p in kr if (p.get('set') or {}).get('edpi') and isinstance(p['set'].get('sens'), (int, float))], key=lambda p: (p['game'], p['set']['edpi']))
+    if len(ks) < 10: return ''
+    tr = ''.join(f"<tr><td><a href='{url(p)}'>{esc(p['id'])}</a>{(' <span class=mut>' + esc(ko_name(p)) + '</span>') if ko_name(p) else ''}</td><td>{esc(GAMES[p['game']])}</td><td class='c'>{p['set'].get('dpi', '-')}</td><td class='c'>{p['set']['sens']:g}</td><td class='c'><b>{p['set']['edpi']:g}</b></td></tr>" for p in ks[:120])
+    links = ''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/sens/'>{esc(GAMES[g])} 프로 감도</a>" for g in GAMES if len(GEDPI.get(g) or []) >= 50)
+    return f"<section class='sec'><div class='sec-h'><div><h2>한국 프로 감도</h2><p>{len(ks)}명 · 게임별로 eDPI 낮은 순</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>게임</th><th>DPI</th><th>감도</th><th>eDPI</th></tr></thead><tbody>{tr}</tbody></table></div><div class='chips' style='margin-top:10px'>{links}</div></section>"
+
 def kr_page(pages):
     path = f"{ROOT}kr/"
     kr = [p for p in pages if p['kr']]
@@ -972,8 +979,8 @@ def kr_page(pages):
     mc = gear_counts(kr, 'mouse').most_common(10)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 한국 선수</div><h1>한국 프로게이머 <em>장비 모음</em></h1>
 <p class="lead">한국 프로 선수 {len(kr)}명의 마우스·키보드·모니터. 닉네임이나 본명으로 찾을 수 있습니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>한국 프로가 많이 쓰는 마우스</h2></div></div>{rank_table(collections.Counter(dict(mc)), 10)}</section>{''.join(secs)}</main>"""
-    write(path, shell(f"한국 프로게이머 장비 모음 — 발로란트·오버워치·CS2 한국 선수 마우스·키보드 ({SITE})", f"한국 프로게이머 {len(kr)}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터. 한국 발로란트·오버워치·CS2·배그·에이펙스·레식 선수 장비.", path, body,
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>한국 프로가 많이 쓰는 마우스</h2></div></div>{rank_table(collections.Counter(dict(mc)), 10)}</section>{kr_sens_html(kr)}{''.join(secs)}</main>"""
+    write(path, shell(f"한국 프로게이머 장비·감도 모음 — 발로란트·오버워치·CS2 한국 선수 마우스·감도 ({SITE})", f"한국 프로게이머 {len(kr)}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터. 한국 발로란트·오버워치·CS2·배그·에이펙스·레식 선수 장비.", path, body,
         ld=crumbs_ld([(SITE, ROOT), ("한국 선수", path)]), keywords=kw("한국 프로게이머 장비, 한국 프로게이머 마우스, 발로란트 한국 선수 장비, 오버워치 한국 선수 마우스, 프로게이머 세팅", [f"{ko_name(p)} 마우스" for p in kr if ko_name(p)][:12])))
     return path
 
