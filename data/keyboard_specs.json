@@ -1,0 +1,5 @@
+[
+ {"name":"Wooting 60HE","alias":["Wooting 60HE+","Wooting 60 HE","Wooting 60HE v2"],"rows":[["배열","60% (텐키·방향키 없음)"],["스위치","Lekker 자석축(홀 이펙트)"],["입력 지점","0.1~4.0mm, 키마다 0.1mm 단위"],["래피드 트리거","지원 (키별 설정)"],["연결","유선 USB-C"],["무게","605g"]],"src":"https://wooting.io/product/wooting-60he"},
+ {"name":"Logitech PRO X TKL RAPID","alias":["Logitech G PRO X TKL RAPID","Logitech G Pro X TKL Rapid"],"rows":[["배열","텐키리스(TKL)"],["스위치","자석식 아날로그 리니어"],["입력 지점","조절 가능"],["래피드 트리거","지원"],["연결","유선"]],"src":"https://www.logitechg.com/en-ae/discover/learn/pro-x2-rapid-vs-pro-x-tkl-rapid"},
+ {"name":"Razer Huntsman V3 Pro TKL","alias":[],"rows":[["배열","텐키리스(TKL)"],["스위치","아날로그 광축"],["입력 지점","조절 가능"],["래피드 트리거","지원"]],"src":"https://pcgamer.com/hardware/gaming-keyboards/razer-huntsman-v3-pro-tkl-review","srcname":"리뷰"}
+]
