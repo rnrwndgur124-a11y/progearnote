@@ -4,7 +4,7 @@
 import datetime, json, os, re, sys, time, gzip, urllib.request, urllib.parse
 
 UA = 'ProGearNote/1.0 (https://progearnote.com/; https://github.com/rnrwndgur124-a11y/progearnote/issues)'
-WIKIS = ['valorant', 'counterstrike', 'overwatch', 'pubg', 'apexlegends', 'rainbowsix', 'starcraft2', 'starcraft', 'warcraft', 'ageofempires', 'stormgate']
+WIKIS = ['valorant', 'counterstrike', 'overwatch', 'pubg', 'apexlegends', 'rainbowsix', 'starcraft2', 'starcraft', 'warcraft', 'ageofempires', 'stormgate', 'dota2', 'rocketleague', 'fortnite', 'callofduty', 'marvelrivals', 'deadlock', 'worldofwarcraft', 'osu', 'fighters', 'smash', 'trackmania', 'hearthstone', 'halo', 'leagueoflegends']
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
 KEEP = ('mouse-', 'keyboard-', 'pad-', 'headset-', 'monitor-')
 _last = [0.0]
