@@ -623,8 +623,10 @@ def player_page(p, by_mouse, teammates):
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}로 eDPI {st_['edpi']:g}이며, {esc(g)} 프로 중 감도가 낮은 쪽에서 {pc_}% 위치입니다.")
         elif st_.get('edpi'):
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}(eDPI {st_['edpi']:g})입니다.")
+        near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
+        near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · eDPI {q['set']['edpi']:g}</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
-                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a></div></section>")
+                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a></div>{near_html}</section>")
     summary = ' '.join(parts)
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
     chair_html = ''
@@ -1521,7 +1523,7 @@ def quiz_page(pages):
     for p in pool:
         if id(p) in seen or len(p['gear']) < 3: continue
         seen.add(id(p))
-        Q.append([p['id'], nick(p) or ko_name(p) or '', GAMES[p['game']], p['team'] or '', [[SLOT_KO[k], p['gear'][k]['full']] for k, _ in SLOTS if k in p['gear']], url(p)])
+        Q.append([p['id'], nick(p) or ko_name(p) or '', GAMES[p['game']], p['team'] or '', [[SLOT_KO[k], p['gear'][k]['full']] for k, _ in SLOTS if k in p['gear']] + ([['감도', f"DPI {p['set'].get('dpi', '-')} · 감도 {p['set'].get('sens', '-')} (eDPI {p['set']['edpi']:g})"]] if (p.get('set') or {}).get('edpi') else []), url(p)])
     if len(Q) < 12: return None
     data = json.dumps(Q, ensure_ascii=False)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 오늘의 퀴즈</div><h1>장비만 보고 <em>프로 맞히기</em></h1>
