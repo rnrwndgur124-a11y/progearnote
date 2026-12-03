@@ -1045,7 +1045,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
