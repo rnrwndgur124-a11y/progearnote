@@ -39,7 +39,7 @@ def norm(full):
     s = re.sub(r'^dell alienware', 'alienware', s); s = re.sub(r'^kingston hyperx', 'hyperx', s); s = re.sub(r'^hyper x ', 'hyperx ', s)
     s = re.sub(r'^logitech pro\b', 'logitech g pro', s); s = re.sub(r'^logitech g mx518', 'logitech mx518', s)
     s = re.sub(r'^asus rog (pg25\d)', r'asus \1', s)
-    s = re.sub(r'hyperx cloud 2\b', 'hyperx cloud ii', s); s = re.sub(r'hyperx cloud 3\b', 'hyperx cloud iii', s)
+    s = re.sub(r'hyperx cloud ?2\b', 'hyperx cloud ii', s); s = re.sub(r'hyperx cloud 3\b', 'hyperx cloud iii', s)
     s = s.replace('g4me zero', 'game zero').replace('aqua control 2', 'aqua control ii')
     s = re.sub(r'^(logitech g pro x superlight|razer viper ultimate|logitech g715|astro a50) wireless$', r'\1', s)
     s = re.sub(r'^(logitech g703|logitech g305|logitech g733) lightspeed$', r'\1', s)
@@ -1622,8 +1622,10 @@ def game_sens_page(gk, ps):
     hist_html = f"<div class='panel'><div style='display:flex;align-items:flex-end;gap:2px;height:180px'>{hist}</div><p class='mut' style='font-size:12px;margin-top:8px'>가로: eDPI · 세로: 프로 수 (양 끝 3%는 제외)</p></div>"
     famous = [p for p in sp if ((f"{p['game']}:{p['slug'].lower()}" in FAMOUS) or p['kr']) and page_worthy(p)]
     rest = sorted([p for p in sp if p not in famous and page_worthy(p)], key=lambda p: (-(int(p['date'][:4]) if p['date'][:4].isdigit() else 0)))
-    show = (famous + rest)[:80]
-    trs = ''.join(f"<tr><td><a href='{url(p)}'>{esc(p['id'])}</a>{' 🇰🇷' if p['kr'] else ''}<div class='mut' style='font-size:12px'>{esc(p['team'] or '')}</div></td><td class='c'>{p['set'].get('dpi', '-')}</td><td class='c'>{p['set'].get('sens', '-'):g}</td><td class='c'><b>{p['set']['edpi']:g}</b></td><td class='c'>{esc(str(p['set'].get('zoom', '-')))}</td></tr>" if isinstance(p['set'].get('sens'), (int, float)) else '' for p in show)
+    show = [p for p in (famous + rest) if isinstance(p['set'].get('sens'), (int, float))]
+    def gm(p, k):
+        x = p['gear'].get(k); return x['full'] if x and x['full'] else ''
+    trs = ''.join(f"<tr data-e='{p['set']['edpi']:g}' data-d='{p['set'].get('dpi', 0)}'><td><a href='{url(p)}'>{esc(p['id'])}</a>{' 🇰🇷' if p['kr'] else ''}<div class='mut' style='font-size:12px'>{esc(p['team'] or '')}</div></td><td class='c'>{p['set'].get('dpi', '-')}</td><td class='c'>{p['set']['sens']:g}</td><td class='c'><b>{p['set']['edpi']:g}</b></td><td style='font-size:13px'>{esc(gm(p, 'mouse'))}</td><td style='font-size:13px'>{esc(gm(p, 'monitor'))}</td></tr>" for p in show)
     qas = [(f"{g} 프로 평균 감도는 얼마인가요?", f"프로장비노트가 모은 {g} 프로 {len(L):,}명의 eDPI(DPI×감도) 중앙값은 {med:g}이고, 가운데 50%는 {q1:g}~{q3:g} 사이입니다. 평균은 극단값에 흔들리기 쉬워 중앙값을 기준으로 봅니다."),
            (f"{g} 프로들은 DPI를 몇으로 쓰나요?", f"가장 많이 쓰는 DPI는 {dc.most_common(1)[0][0]}으로 {round(dc.most_common(1)[0][1] / dt * 100)}%입니다. DPI 자체보다 DPI×감도인 eDPI가 실제 감도를 결정합니다."),
            ("프로 감도를 그대로 따라 해도 되나요?", "출발점으로는 좋지만, 마우스패드 크기와 팔 움직임 습관에 따라 맞는 감도가 다릅니다. 프로 중앙값 근처에서 시작해 며칠씩 써 보며 조금씩 조절하세요.")]
@@ -1633,10 +1635,14 @@ def game_sens_page(gk, ps):
 <div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a></div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
 <section class="sec"><div class="sec-h"><div><h2>DPI 순위</h2></div></div><div class="tw"><table class="tbl"><tbody>{dpi_rows}</tbody></table></div></section>
-<section class="sec"><div class="sec-h"><div><h2>유명·한국 선수 감도</h2><p>이름을 누르면 장비 전체를 볼 수 있어요</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>선수</th><th>DPI</th><th>감도</th><th>eDPI</th><th>줌</th></tr></thead><tbody>{trs}</tbody></table></div>
+<section class="sec"><div class="sec-h"><div><h2>{esc(g)} 프로 감도·장비 전체 표</h2><p>{len(show):,}명 · 유명·한국 선수 먼저 · 머리글을 누르면 정렬</p></div></div>
+<input id="sq" type="search" placeholder="선수·팀·마우스 검색" style="width:100%;max-width:420px;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2;margin-bottom:10px">
+<div class="tw"><table class="tbl" id="st"><thead><tr><th>선수</th><th data-s="d" style="cursor:pointer">DPI ↕</th><th>감도</th><th data-s="e" style="cursor:pointer">eDPI ↕</th><th>마우스</th><th>모니터</th></tr></thead><tbody>{trs}</tbody></table></div>
+<script>(function(){{var tb=document.querySelector('#st tbody'),rows=[].slice.call(tb.rows),dir={{}};document.getElementById('sq').addEventListener('input',function(){{var q=this.value.toLowerCase();rows.forEach(function(r){{r.style.display=r.textContent.toLowerCase().indexOf(q)>=0?'':'none'}})}});
+[].forEach.call(document.querySelectorAll('#st th[data-s]'),function(th){{th.onclick=function(){{var k=th.dataset.s;dir[k]=!dir[k];rows.sort(function(a,b){{return (parseFloat(a.dataset[k])-parseFloat(b.dataset[k]))*(dir[k]?1:-1)}});rows.forEach(function(r){{tb.appendChild(r)}})}}}})}})()</script>
 <p class="note">출처: Liquipedia 선수 문서의 마우스 설정(CC BY-SA 3.0). 선수마다 확인 날짜가 다르며 지금 설정과 다를 수 있습니다.</p></section>
 {fh}</main>"""
-    write(path, shell(f"{g} 프로 감도 — DPI·eDPI 중앙값 {med:g}, 유명 선수 감도 모음 ({SITE})", f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}. 텐지·한국 선수 등 유명 프로 DPI·감도·줌 감도 표.", path, body,
+    write(path, shell(f"{g} 프로 감도·세팅 전체 — DPI·eDPI 중앙값 {med:g}, 선수별 감도·마우스 표 ({SITE})", f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}. 텐지·한국 선수 등 유명 프로 DPI·감도·줌 감도 표.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), ("프로 감도", path)])], keywords=f"{g} 프로 감도, {g} 감도 추천, {g} 프로 DPI, {g} eDPI, " + ', '.join(f"{a} 감도" for a in GAME_ALIAS[gk].split(', ')[:3])))
     return path
 
