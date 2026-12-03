@@ -584,12 +584,16 @@ def player_page(p, by_mouse, teammates):
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(p['status'])}</span>" if p['status'].lower() != 'active' else '')
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{esc(p['id'])}{f' <small class=ak>{esc(alt)}</small>' if alt else ''}</h1></div></div>
-<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div></div></section>
+<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:#eceef2;font-size:15px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
+<script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
+var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textContent=on?'★ 즐겨찾기 중 · 장비 바뀌면 첫 화면에 알려 드려요':'☆ 즐겨찾기 · 장비 바뀌면 알려 줘요';b.style.background=on?'rgba(255,77,90,.18)':'transparent'}}
+if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
+b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -638,6 +642,7 @@ def home(all_ps, pages):
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap">
 <section class="sec" id="hotWrap" hidden><div class="sec-h"><div><h2>🔥 오늘 많이 보는 페이지</h2><p id="hotSub">방문자들이 지금 많이 보는 선수·장비</p></div></div><div class="hotl" id="hot"></div></section>
+<section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>⭐ 즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
 <section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
@@ -657,6 +662,9 @@ let M=await get(d),lbl='오늘';if(Object.keys(M).length<4){{M=await get(d-1);lb
 const S=await (await fetch('{ROOT}search.json')).json();const N={{}};S.forEach(x=>N['p_'+x[0].replace(/[/]$/,'').replace(/[^a-z0-9]/gi,'_')]=[x[0],x[1],x[4]]);
 const H=top.filter(x=>N[x[0]]).map((x,i)=>{{const n=N[x[0]];return `<a href="{ROOT}${{n[0]}}"><span class="hr">${{i+1}}</span><b>${{String(n[1]).replace(/[<>&]/g,'')}}</b>${{i<3?'<span class="bdg hot">🔥 HOT</span>':''}}<span class="mut">${{String(n[2]||'').replace(/[<>&]/g,'')}}</span></a>`}}).join('');
 if(H){{document.getElementById('hot').innerHTML=H;document.getElementById('hotSub').textContent=lbl+' 방문자들이 많이 본 선수·장비 (실제 조회 기준)';document.getElementById('hotWrap').hidden=false}}}}catch(e){{}}}})();
+try{{const FV=JSON.parse(localStorage.getItem('pgn_fav')||'{{}}'),FK=Object.keys(FV);if(FK.length){{document.getElementById('favWrap').hidden=false;const e_=t=>String(t).replace(/[<>&"]/g,'');
+const draw_=ch=>{{document.getElementById('fav').innerHTML=FK.map(k=>'<a href="'+k+'"'+(ch[k]?' style="border-color:#ff4d5a;background:rgba(255,77,90,.15)"':'')+'>'+(ch[k]?'🔔 ':'⭐ ')+e_(FV[k].n)+' <span style=color:#8d93a0>'+e_(FV[k].g||'')+(ch[k]?' · 장비 바뀜!':'')+'</span></a>').join('');const n=Object.keys(ch).length;document.getElementById('favSub').textContent=n?('즐겨찾기한 선수 '+n+'명이 장비를 바꿨어요. 눌러서 확인하세요'):'장비가 바뀌면 여기에 표시돼요'}};draw_({{}});
+fetch('{ROOT}pdata.json').then(r=>r.json()).then(D=>{{const ch={{}};const pr=D.pr||D.g||D.products||[];D.p.forEach(r=>{{const k='{ROOT}'+r[0]+'/';if(FV[k]){{const s=r[6].filter(i=>i>=0).map(i=>(pr[i]||[])[5]||'').join('|');if(s&&FV[k].s&&s!==FV[k].s)ch[k]=1}}}});draw_(ch)}}).catch(()=>{{}})}}}}catch(e){{}}
 try{{const RC=JSON.parse(localStorage.getItem('pg_recent')||'[]');if(RC.length){{document.getElementById('recentWrap').hidden=false;document.getElementById('recent').innerHTML=RC.slice(0,10).map(x=>'<a href="'+x[0]+'">'+String(x[1]).replace(/[<>&"]/g,'')+' <span style=color:#8d93a0>'+String(x[2]).replace(/[<>&"]/g,'')+'</span></a>').join('')}}}}catch(e){{}}
 {{const R='{ROOT}';let D=null;const q=document.getElementById('q'),out=document.getElementById('res');
 const e=s=>String(s||'').replace(/[&<>"']/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
@@ -941,7 +949,7 @@ def write_pdata(pages):
                 if nk not in pidx:
                     pidx[nk] = len(prods)
                     pr = PRODUCTS.get(nk)
-                    prods.append([x['full'], pr['slug'] if pr else '', k, prod_ko(x['full']) if prod_ko(x['full']) != x['full'] else '', PRODUCT_KO.get(nk, '')])
+                    prods.append([x['full'], pr['slug'] if pr else '', k, prod_ko(x['full']) if prod_ko(x['full']) != x['full'] else '', PRODUCT_KO.get(nk, ''), nk])
                 g.append(pidx[nk])
             else:
                 g.append(-1)
