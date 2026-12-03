@@ -1020,7 +1020,8 @@ def write_pdata(pages):
                 g.append(pidx[nk])
             else:
                 g.append(-1)
-        rows.append([url(p)[len(ROOT):-1], p['id'], ' '.join(x for x in [nick(p), ko_name(p)] if x), GAME_SHORT[p['game']], p['team'], 1 if p['kr'] else 0, g, p['date']])
+        st_ = p.get('set') or {}
+        rows.append([url(p)[len(ROOT):-1], p['id'], ' '.join(x for x in [nick(p), ko_name(p)] if x), GAME_SHORT[p['game']], p['team'], 1 if p['kr'] else 0, g, p['date'], [st_.get('dpi', ''), st_.get('sens', ''), st_.get('edpi', '')] if st_.get('edpi') else 0])
     # 쓰는 선수 수
     cnt = collections.Counter(i for r in rows for i in r[6] if i >= 0)
     for i, pr in enumerate(prods): pr.append(cnt[i]); pr.append(norm(pr[0]))
@@ -1095,8 +1096,8 @@ const POP=[['val/tenz','val/aspas'],['val/mako','val/stax'],['cs/s1mple','cs/zyw
 document.getElementById('pop').innerHTML=POP.map(x=>`<a href="?a=${{x[0]}}&b=${{x[1]}}">${{E(D.p[by[x[0]]][1])}} vs ${{E(D.p[by[x[1]]][1])}}</a>`).join('');
 function gl(i){{if(i<0)return '<span style=color:#5c616c>정보 없음</span>';const g=D.g[i];return g[1]?`<a href="${{R}}gear/${{g[1]}}/">${{E(g[0])}}</a>`:E(g[0])}}
 function run(){{if(A!=null)ia.value=D.p[A][1];if(B!=null)ib.value=D.p[B][1];const o=document.getElementById('vr');if(A==null||B==null){{o.innerHTML='<p class=mut>두 선수를 고르면 바로 비교해 드려요.</p>';return}}
- const a=D.p[A],b=D.p[B];let same=0;const rows=SL.map((k,j)=>{{const s=a[6][j]>=0&&a[6][j]===b[6][j];if(s)same++;return `<div class="vsrow"><div class="k">${{SLK[k]}}</div><div class="${{s?'same':''}}">${{gl(a[6][j])}}</div><div class="${{s?'same':''}}">${{gl(b[6][j])}}</div></div>`}}).join('');
- o.innerHTML=`<div class="panel" style="padding:0"><div class="vsrow" style="background:var(--s2)"><div class="k">선수</div><div><a href="${{R+a[0]}}/"><b>${{E(a[1])}}</b></a><div class=mut>${{E(D.gn[a[3]])}}${{a[4]?' · '+E(a[4]):''}}</div></div><div><a href="${{R+b[0]}}/"><b>${{E(b[1])}}</b></a><div class=mut>${{E(D.gn[b[3]])}}${{b[4]?' · '+E(b[4]):''}}</div></div></div>${{rows}}</div><p class="mut" style="margin-top:12px">초록색은 두 선수가 똑같이 쓰는 장비예요. 5개 중 <b>${{same}}개</b> 같아요.</p>`;
+ const a=D.p[A],b=D.p[B];let same=0;const rows=SL.map((k,j)=>{{const s=a[6][j]>=0&&a[6][j]===b[6][j];if(s)same++;return `<div class="vsrow"><div class="k">${{SLK[k]}}</div><div class="${{s?'same':''}}">${{gl(a[6][j])}}</div><div class="${{s?'same':''}}">${{gl(b[6][j])}}</div></div>`}}).join('');const sv=x=>x[8]?('DPI '+x[8][0]+' · '+x[8][1]+'<div class=mut>eDPI '+x[8][2]+'</div>'):'<span class=mut>정보 없음</span>';const srow=(a[8]||b[8])?`<div class="vsrow"><div class="k">감도</div><div>${{sv(a)}}</div><div>${{sv(b)}}</div></div>`:'';
+ o.innerHTML=`<div class="panel" style="padding:0"><div class="vsrow" style="background:var(--s2)"><div class="k">선수</div><div><a href="${{R+a[0]}}/"><b>${{E(a[1])}}</b></a><div class=mut>${{E(D.gn[a[3]])}}${{a[4]?' · '+E(a[4]):''}}</div></div><div><a href="${{R+b[0]}}/"><b>${{E(b[1])}}</b></a><div class=mut>${{E(D.gn[b[3]])}}${{b[4]?' · '+E(b[4]):''}}</div></div></div>${{rows}}${{srow}}</div><p class="mut" style="margin-top:12px">초록색은 두 선수가 똑같이 쓰는 장비예요. 5개 중 <b>${{same}}개</b> 같아요.</p>`;
  history.replaceState(null,'','?a='+a[0]+'&b='+b[0]);document.title=a[1]+' vs '+b[1]+' 장비 비교 ({SITE})'}}
 run()}})();</script>"""
     write(path, shell(f"프로게이머 장비 비교 — 두 선수 마우스·키보드·모니터 1:1 비교 ({SITE})", "프로 선수 두 명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 나란히 비교. 텐지 vs 아스파스, 심플 vs 자이우 등.", path, body,
