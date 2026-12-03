@@ -1656,8 +1656,8 @@ def game_sens_page(gk, ps):
 [].forEach.call(document.querySelectorAll('#st th[data-s]'),function(th){{th.onclick=function(){{var k=th.dataset.s;dir[k]=!dir[k];rows.sort(function(a,b){{return (parseFloat(a.dataset[k])-parseFloat(b.dataset[k]))*(dir[k]?1:-1)}});rows.forEach(function(r){{tb.appendChild(r)}})}}}})}})()</script>
 <p class="note">출처: Liquipedia 선수 문서의 마우스 설정(CC BY-SA 3.0). 선수마다 확인 날짜가 다르며 지금 설정과 다를 수 있습니다.</p></section>
 {fh}</main>"""
-    write(path, shell(f"{g} 프로 감도·세팅 전체 — DPI·eDPI 중앙값 {med:g}, 선수별 감도·마우스 표 ({SITE})", f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}. 텐지·한국 선수 등 유명 프로 DPI·감도·줌 감도 표.", path, body,
-        ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), ("프로 감도", path)])], keywords=f"{g} 프로 감도, {g} 감도 추천, {g} 프로 DPI, {g} eDPI, " + ', '.join(f"{a} 감도" for a in GAME_ALIAS[gk].split(', ')[:3])))
+    write(path, shell(f"{g} 감도 추천 — 프로 eDPI 중앙값 {med:g}, 프로 {len(L):,}명 감도·세팅 표 ({SITE})", f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}. 텐지·한국 선수 등 유명 프로 DPI·감도·줌 감도 표.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), ("프로 감도", path)])], keywords=f"{g} 감도 추천, {g} 프로 감도, {g} 감도 설정, {g} 프로 DPI, {g} eDPI, {g} 세팅, " + ', '.join(f"{a} 감도" for a in GAME_ALIAS[gk].split(', ')[:3])))
     return path
 
 VOTE_QS = [
