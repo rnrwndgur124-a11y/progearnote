@@ -1011,6 +1011,18 @@ def guide_stats(ps):
         x = p['gear'].get('mouse')
         if x and x['brand']: b[re.sub(r'(?i)zowie by benq|benq zowie', 'zowie', x['brand']).lower()] += 1
     t = sum(b.values()); S['mouse_brand'] = [(k, round(v / t * 100, 1)) for k, v in b.most_common(6)]
+    S['brand'] = {}
+    for k, _ in SLOTS:
+        bb = collections.Counter()
+        for p in ps:
+            x = p['gear'].get(k)
+            if x and x['brand']:
+                bn_ = x['brand'].strip().lower()
+                bb['zowie' if ('zowie' in bn_ or bn_ == 'benq') else bn_] += 1
+        tt = sum(bb.values()); S['brand'][k] = [('조위(벤큐)' if n == 'zowie' else BRAND_KO.get(n, n.title()), round(v / tt * 100, 1)) for n, v in bb.most_common(5)] if tt else []
+    import datetime as _dt
+    yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
+    S['recent_share'] = round(sum(v for y, v in yrs.items() if y >= 2024) / max(1, sum(yrs.values())) * 100)
     kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]
     S['rt_share'] = round(sum(1 for x in kb if re.search(r'wooting|\bhe\b|apex pro|huntsman v3|analog|rapid|magnetic|60he|80he|mchose', x)) / len(kb) * 100)
     S['wooting_rank'] = next((i for i, (n, _, _) in enumerate(S['keyboard'], 1) if 'wooting' in n.lower()), 0)
@@ -1053,7 +1065,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
