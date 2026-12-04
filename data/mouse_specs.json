@@ -290,5 +290,77 @@
   "shape": "양손 대칭, 낮은 높이",
   "size": "L(대형)",
   "src": "https://zowie.benq.com/mice/fk2"
+ },
+ {
+  "name": "Logitech G403 HERO",
+  "alias": [
+   "Logitech G403",
+   "Logitech G403 Hero",
+   "Logitech G403 Prodigy"
+  ],
+  "g": 87.3,
+  "l": 124,
+  "w": 68,
+  "h": 43,
+  "sensor": "HERO 25K",
+  "conn": "유선",
+  "shape": "오른손 인체공학",
+  "src": "https://secure.logitech.com/en-ae/shop/p/g403-hero-gaming-mouse",
+  "gnote": "추가 무게추 10g 별도"
+ },
+ {
+  "name": "Logitech G502 HERO",
+  "alias": [
+   "Logitech G502",
+   "Logitech G502 Hero"
+  ],
+  "g": 121,
+  "l": 132,
+  "w": 75,
+  "h": 40,
+  "sensor": "HERO 25K",
+  "conn": "유선",
+  "shape": "오른손 인체공학",
+  "src": "https://support.logi.com/hc/en-gb/articles/360023303534-Specification-G502-HERO-Gaming-Mouse",
+  "gnote": "추가 무게추 최대 18g 별도"
+ },
+ {
+  "name": "Razer DeathAdder V2",
+  "alias": [
+   "Razer Deathadder V2"
+  ],
+  "g": 82,
+  "l": 127,
+  "w": 61.7,
+  "h": 42.7,
+  "sensor": "Focus+ 20K",
+  "conn": "유선",
+  "shape": "오른손 인체공학",
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/2061/kw/deathadder%20v2"
+ },
+ {
+  "name": "ZOWIE S2",
+  "alias": [
+   "ZOWIE S2-B",
+   "ZOWIE S2 V2",
+   "BenQ ZOWIE S2"
+  ],
+  "g": 82,
+  "sensor": "3360",
+  "conn": "유선",
+  "shape": "좌우 대칭(오른손용, 짧은 디자인)",
+  "src": "https://zowie.benq.eu/en-uk/mouse/s2.html"
+ },
+ {
+  "name": "ZOWIE EC2-CW",
+  "alias": [
+   "ZOWIE EC2 CW",
+   "BenQ ZOWIE EC2-CW"
+  ],
+  "g": 77,
+  "sensor": "3370",
+  "conn": "무선",
+  "shape": "오른손 인체공학",
+  "src": "https://zowie.benq.eu/en-eu/mouse/ec2-cw.html"
  }
 ]

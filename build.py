@@ -1241,6 +1241,17 @@ def guide_stats(ps):
             h = re.sub(r'\D', '', st.get('hz', ''))
             if h: _hz[int(y)]['1000' if h == '1000' else 'hi' if h.isdigit() and int(h) > 1000 else 'lo'] += 1
     S['dpi_years'] = [(y, sum(_by[y].values()), {k: round(v / sum(_by[y].values()) * 100) for k, v in _by[y].items()}, round(_hz[y]['hi'] / max(1, sum(_hz[y].values())) * 100)) for y in sorted(_by) if sum(_by[y].values()) >= 80]
+    S['zoom'] = {}
+    for _g in ('valorant', 'counterstrike', 'overwatch'):
+        _zc = collections.Counter()
+        for p in ps:
+            if p['game'] != _g: continue
+            _z = _num((p.get('set') or {}).get('zoom'))
+            if _z is not None and 0 < _z < 200: _zc[round(_z, 2)] += 1
+        _n = sum(_zc.values())
+        if _n >= 50:
+            _L = sorted(v for v, c in _zc.items() for _ in range(c))
+            S['zoom'][_g] = dict(name=GAMES[_g], short=GAME_SHORT[_g], n=_n, med=_L[_n // 2], q1=_L[_n // 4], q3=_L[_n * 3 // 4], top=[(v, round(c / _n * 100)) for v, c in _zc.most_common(5)])
     S['brand'] = {}
     for k, _ in SLOTS:
         bb = collections.Counter()
@@ -1314,7 +1325,7 @@ def guide_pages(ps):
         kmm = gear_counts(gk, 'mouse').most_common(1); st['kr_mouse'] = kmm[0] if kmm else None
         if not st['kr_mouse']: st['kr'] = 0
         GS[g] = st
-    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L) + GUIDES.weight_guide(S, L) + GUIDES.howto_guides(S, L) + GUIDES.copy_pro_guide(S, L) + GUIDES.dpi_guide(S, L)
+    gs = GUIDES.guides(S, L) + GUIDES.mmo_guides(L) + GUIDES.audio_guides(L) + GUIDES.extra_guides(S, L) + GUIDES.game_guides(GS, L) + GUIDES.compare_guide(GS, L) + GUIDES.more_guides(S, GS, L) + GUIDES.weight_guide(S, L) + GUIDES.howto_guides(S, L) + GUIDES.copy_pro_guide(S, L) + GUIDES.dpi_guide(S, L) + GUIDES.zoom_guide(S, L)
     urls = []
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"

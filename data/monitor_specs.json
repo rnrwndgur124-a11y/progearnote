@@ -157,5 +157,31 @@
   "panel": "Fast IPS",
   "extra": "280Hz는 오버클럭",
   "src": "https://asus.com/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm/techspec"
+ },
+ {
+  "name": "ASUS VG248QE",
+  "alias": [
+   "Asus VG248QE"
+  ],
+  "size": "24인치",
+  "hz": 144,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "1ms(GTG)",
+  "src": "https://asus.com/uk/displays-desktops/monitors/gaming/vg248qe/techspec"
+ },
+ {
+  "name": "ASUS ROG SWIFT PG258Q",
+  "alias": [
+   "ASUS PG258Q",
+   "ASUS ROG Swift PG258Q",
+   "Asus ROG Swift PG258Q"
+  ],
+  "size": "24.5인치",
+  "hz": 240,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "G-SYNC",
+  "src": "https://rog.asus.com/articles/gaming-monitors/rog-pg258q-240hz-gaming-monitor-raises-bar-speed-seamless-motion/"
  }
 ]
