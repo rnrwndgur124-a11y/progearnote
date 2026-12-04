@@ -98,7 +98,7 @@ def load():
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
-                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {},
+                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
     return players
@@ -567,7 +567,7 @@ def player_page(p, by_mouse, teammates):
     nk, kn = nick(p), ko_name(p)
     alt = '·'.join(x for x in [nk, kn] if x)
     dup_ = sum(1 for q in PAGES_LIST if q['game'] == p['game'] and q['id'] == p['id']) > 1
-    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ''}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
+    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
     desc = f"{g} 선수 {nm}" + (f"({p['team']})" if p['team'] else '') + " 장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:150] + f". 확인 날짜 {p['date'] or '미상'}."
     if alt: desc = f"{alt} " + desc
     keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅', '감도')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
@@ -641,6 +641,16 @@ def player_page(p, by_mouse, teammates):
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · eDPI {q['set']['edpi']:g}</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
                     f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a></div>{near_html}</section>")
+    if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
+        cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
+        RF = [('fov', '시야각(FOV)', cam_), ('height', '카메라 높이', cam_), ('angle', '카메라 각도', cam_), ('distance', '카메라 거리', cam_), ('stiffness', '강성', cam_), ('swivelspeed', '회전 속도', cam_), ('transitionspeed', '전환 속도', cam_),
+              ('camerashake', '카메라 흔들림', cam_), ('ballcam', '볼 카메라', cam_), ('deadzone', '데드존', dz_), ('dodge_deadzone', '닷지 데드존', dz_), ('aerial_sens', '공중 감도', dz_), ('steering_sens', '조향 감도', dz_), ('shape', '데드존 모양', dz_), ('controller', '조작 장치', ctl_)]
+        VK = {'no': '끔', 'yes': '켬', 'toggle': '토글', 'hold': '누르고 있기', 'playstation': '플레이스테이션 패드', 'xbox': '엑스박스 패드', 'cross': '크로스', 'circle': '원형', 'square': '사각형', 'kbm': '키보드·마우스', 'keyboard': '키보드·마우스'}
+        tr_ = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(VK.get(str(d.get(k)).strip().lower(), str(d.get(k)).strip()))}</b></td></tr>" for k, a, d in RF if str(d.get(k) or '').strip())
+        if tr_:
+            parts.append(f"카메라는 FOV {esc(str(cam_.get('fov', '-')))} · 높이 {esc(str(cam_.get('height', '-')))} · 각도 {esc(str(cam_.get('angle', '-')))} · 거리 {esc(str(cam_.get('distance', '-')))}로 설정해 씁니다.")
+            set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 카메라·컨트롤러 설정</h2><p>{('확인 날짜 ' + esc(cam_.get('date', ''))) if cam_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>"
+                        f"<div class='chips' style='margin-top:10px'><a href='{ROOT}{GAME_SHORT['rocketleague']}/camera/'>로켓 리그 프로 카메라 평균값 보기 →</a></div></section>")
     summary = ' '.join(parts)
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
     chair_html = ''
@@ -750,19 +760,33 @@ out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b>${{x[3
     write(ROOT, shell(f"{SITE} — 프로게이머 장비·감도 모음 (발로란트·CS2·배그·오버워치·에이펙스·레식)", f"프로게이머 {tot}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터와 감도(DPI·eDPI)를 한국어로 정리. 한국 선수 장비, 장비 순위, 내 감도 프로 비교.", ROOT, body,
         ld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "ko"}))
 
-def sens_page():
+def sens_page(ps=()):
+    YG = {'valorant': 'val', 'counterstrike': 'cs', 'overwatch': 'ow', 'apexlegends': 'apex', 'quake': 'qk', 'teamfortress': 'tf2'}
+    pro = {}
+    for p in ps:
+        st = p.get('set') or {}
+        gs = YG.get(p['game'])
+        if gs and page_worthy(p) and st.get('edpi') and st.get('dpi') and st.get('sens') and p['game'] in GEDPI and GEDPI[p['game']] and GEDPI[p['game']][0] <= st['edpi'] <= GEDPI[p['game']][-1]:
+            pro.setdefault(gs, []).append([url(p)[len(ROOT):], disp(p), p['team'] or '', st['dpi'], st['sens'], st['edpi']])
+    os.makedirs(f"{OUT}/sens", exist_ok=True)
+    json.dump({'p': pro, 'e': {YG[g]: [round(x) for x in GEDPI[g]] for g in YG if len(GEDPI.get(g) or []) >= 20}, 'm': {YG[g]: [len(GEDPI[g]), edpi_med(g)] for g in YG if edpi_med(g)}}, open(f"{OUT}/sens/pros.json", 'w'), ensure_ascii=False, separators=(',', ':'))
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 감도 변환기</div><h1>FPS 감도 변환기</h1>
 <p class="lead">발로란트·CS2·오버워치 2 감도를 서로 바꾸고, 마우스를 몇 cm 움직여야 한 바퀴 도는지(cm/360) 바로 계산합니다.</p></div></section>
 <main class="wrap"><section class="sec"><div class="calc"><div class="panel" style="padding:20px">
-<label for="g">지금 하는 게임</label><select id="g"><option value="val">발로란트</option><option value="cs">CS2</option><option value="ow">오버워치 2</option></select>
+<label for="g">지금 하는 게임</label><select id="g"><option value="val">발로란트</option><option value="cs">CS2</option><option value="ow">오버워치 2</option><option value="apex">에이펙스 레전드</option><option value="qk">퀘이크</option><option value="tf2">팀 포트리스 2</option></select>
 <label for="dpi">마우스 DPI</label><input id="dpi" type="number" inputmode="decimal" value="800" min="50" step="50">
 <label for="sv">게임 감도</label><input id="sv" type="number" inputmode="decimal" value="0.4" min="0.001" step="0.01"></div>
-<div><div class="out" id="out"></div><p class="note" style="margin-top:12px">게임별 회전 값(발로란트 0.07, CS2 0.022, 오버워치 2 0.0066)으로 계산합니다.</p></div></div></section>
+<div><div class="out" id="out"></div><p class="note" style="margin-top:12px">게임별 회전 값(발로란트 0.07, CS2·에이펙스·퀘이크·TF2 0.022, 오버워치 2 0.0066)으로 계산합니다.</p></div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>내 감도, 프로와 비교하면</h2><p class="sub">같은 게임 프로들의 실제 eDPI 기록과 비교합니다.</p></div></div><div id="pcmp" class="panel" style="padding:18px">불러오는 중…</div></section>
 <section class="sec prose"><h2>읽는 법</h2><p>cm/360은 마우스를 몇 cm 움직였을 때 캐릭터가 한 바퀴(360도) 도는지입니다. 숫자가 클수록 저감도입니다. eDPI는 DPI × 게임 감도로, 같은 게임 안에서 선수끼리 감도를 비교할 때 씁니다.</p></section></main>
 <script>
-{{const Y={{val:.07,cs:.022,ow:.0066}},N={{val:'발로란트',cs:'CS2',ow:'오버워치 2'}};const $=i=>document.getElementById(i);
+{{const Y={{val:.07,cs:.022,ow:.0066,apex:.022,qk:.022,tf2:.022}},N={{val:'발로란트',cs:'CS2',ow:'오버워치 2',apex:'에이펙스',qk:'퀘이크',tf2:'TF2'}};let PR=null;fetch('{ROOT}sens/pros.json').then(r=>r.json()).then(j=>{{PR=j;c()}}).catch(()=>{{}});
+const H=s=>String(s).replace(/[&<>"]/g,m=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}})[m]);
+function pc(g,d,v){{const el=$('pcmp');if(!PR){{return}}const L=(PR.p[g]||[]);if(L.length<5||!PR.e[g]){{el.innerHTML='이 게임은 감도 기록이 있는 프로가 적어서 비교하지 않습니다.';return}}const e=d*v,E=PR.e[g],lo=E.filter(x=>x<e).length,pct=Math.round(lo/E.length*100),med=E[E.length>>1];
+const near=L.map(x=>[Math.abs(Math.log(x[5]/e)),x]).sort((a,b)=>a[0]-b[0]).slice(0,6).map(a=>a[1]);
+el.innerHTML=`<p>${{N[g]}} 프로 <b>${{E.length.toLocaleString()}}명</b> 중 내 감도보다 낮은 프로가 <b>${{pct}}%</b>입니다. 프로 중앙값은 eDPI <b>${{med}}</b>이고, 나는 `+(e<med*0.9?'<b>더 낮은(느린)</b> 감도':e>med*1.1?'<b>더 높은(빠른)</b> 감도':'<b>프로 평균과 비슷한</b> 감도')+`입니다.</p><div style="height:10px;background:#252a33;border-radius:6px;position:relative;margin:12px 0 18px"><div style="position:absolute;left:${{Math.min(98,pct)}}%;top:-5px;width:4px;height:20px;background:#ffd34d;border-radius:2px"></div></div><b>감도가 가장 비슷한 프로</b><div class="feed" style="margin-top:8px">`+near.map(x=>`<a href="{ROOT}${{x[0]}}"><div><b>${{H(x[1])}}</b> <span>${{x[2]?H(x[2])+' · ':''}}DPI ${{x[3]}} · 감도 ${{x[4]}} · eDPI ${{x[5]}}</span></div></a>`).join('')+`</div>`+(g!=='tf2'?`<p class="note" style="margin-top:10px"><a href="{ROOT}${{g}}/sens/">${{N[g]}} 프로 감도 전체 보기 →</a></p>`:'')}}const $=i=>document.getElementById(i);
 function c(){{const g=$('g').value,d=parseFloat($('dpi').value),v=parseFloat($('sv').value);if(!(d>0&&v>0)){{$('out').innerHTML='<div><div class="k">입력 확인</div><div class="v" style="font-size:20px">DPI와 감도를 넣어 주세요</div></div>';return}}
-const deg=d*v*Y[g],cm=2.54*360/deg;$('out').innerHTML=`<div><div class="k">한 바퀴 거리 (cm/360)</div><div class="v">${{cm.toFixed(1)}} cm</div></div>`+Object.keys(Y).filter(k=>k!==g).map(k=>`<div><div class="k">${{N[k]}} 감도</div><div class="v">${{(deg/(d*Y[k])).toFixed(k==='val'?3:2)}}</div></div>`).join('')+`<div><div class="k">eDPI</div><div class="v">${{Math.round(d*v)}}</div></div>`;
+const deg=d*v*Y[g],cm=2.54*360/deg;$('out').innerHTML=`<div><div class="k">한 바퀴 거리 (cm/360)</div><div class="v">${{cm.toFixed(1)}} cm</div></div>`+Object.keys(Y).filter(k=>k!==g).map(k=>`<div><div class="k">${{N[k]}} 감도</div><div class="v">${{(deg/(d*Y[k])).toFixed(k==='val'?3:2)}}</div></div>`).join('')+`<div><div class="k">eDPI</div><div class="v">${{Math.round(d*v)}}</div></div>`;pc(g,d,v);
 try{{localStorage.setItem('pgn_sens',JSON.stringify({{g,d,v}}))}}catch(e){{}}}}
 try{{const s=JSON.parse(localStorage.getItem('pgn_sens')||'null');if(s){{$('g').value=s.g;$('dpi').value=s.d;$('sv').value=s.v}}}}catch(e){{}}
 ['g','dpi','sv'].forEach(i=>$(i).addEventListener('input',c));c();}}
@@ -1130,7 +1154,11 @@ def recent_people(pages, n=40):
     for p in dated:
         if len(out) >= n: break
         if id(p) in seen: continue
-        seen.add(id(p)); out.append((p['date'], p, '장비 정보 확인 · 마우스 ' + p['gear'].get('mouse', {}).get('full', '정보 없음')))
+        gk = next((k for k in ('mouse', 'keyboard', 'monitor', 'headset', 'pad') if p['gear'].get(k, {}).get('full')), None)
+        if not gk: continue
+        st = p.get('set') or {}
+        extra = f" · eDPI {st['edpi']:g}" if st.get('edpi') and edpi_med(p['game']) else ''
+        seen.add(id(p)); out.append((p['date'], p, f"장비 정보 확인 · {SLOT_KO[gk]} {p['gear'][gk]['full']}{extra}"))
     return out
 
 def feed_html(items):
@@ -1750,14 +1778,26 @@ def rl_camera_page(ps):
     ct = sum(ctl.values()) or 1
     CK = {'playstation': '플레이스테이션 패드', 'xbox': '엑스박스 패드', 'keyboard': '키보드·마우스', 'kbm': '키보드·마우스'}
     ctl_txt = ', '.join(f"{CK.get(k, k)} {round(v / ct * 100)}%" for k, v in ctl.most_common(3))
+    DZ = [('deadzone', '데드존'), ('dodge_deadzone', '닷지 데드존'), ('aerial_sens', '공중 감도'), ('steering_sens', '조향 감도')]
+    dzr = ''
+    for k, ko in DZ:
+        vs = collections.Counter(num(p['dz'].get(k)) for p in rl if p.get('dz') and num(p['dz'].get(k)) is not None)
+        if not vs: continue
+        tot = sum(vs.values()); top = vs.most_common(3)
+        L = sorted(v for v, c in vs.items() for _ in range(c)); med = L[len(L) // 2]
+        dzr += f"<tr><td><b>{ko}</b></td><td class='c'><b>{med:g}</b></td><td>{', '.join(f'{v:g} ({round(c / tot * 100)}%)' for v, c in top)}</td></tr>"
+    shp = collections.Counter(p['dz'].get('shape', '').strip().lower() for p in rl if p.get('dz') and p['dz'].get('shape'))
+    SK = {'cross': '크로스', 'circle': '원형', 'square': '사각형'}
+    dz_sec = (f"<section class='sec'><div class='sec-h'><div><h2>프로 데드존·감도</h2><p>패드 조작 설정의 중앙값과 많이 쓰는 값</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>항목</th><th>중앙값</th><th>많이 쓰는 값</th></tr></thead><tbody>{dzr}</tbody></table></div>"
+              f"<p class='note'>데드존 모양: {', '.join(f'{SK.get(k, k)} {round(v / max(1, sum(shp.values())) * 100)}%' for k, v in shp.most_common(3))}.</p></section>") if dzr else ''
     ws = [p for p in rl if page_worthy(p)]
     pl = ''.join(f"<tr><td><a href='{url(p)}'>{esc(p['id'])}</a></td>" + ''.join(f"<td class='c'>{esc(str(p['cam'].get(k, '-')))}</td>" for k, _ in F[:4]) + "</tr>" for p in ws[:40])
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT['rocketleague']}/">로켓 리그</a> / 프로 카메라 설정</div><h1>로켓 리그 프로 <em>카메라 설정</em></h1>
 <p class="lead">로켓 리그 프로 {len(rl):,}명의 카메라 설정을 모았습니다. 항목마다 가장 많이 쓰는 값과 중앙값을 보면 그대로 따라 하기 좋습니다. 카메라 흔들림은 {round(shake.get('no', 0) / max(1, sum(shake.values())) * 100)}%가 끄고 씁니다.{(' 조작 장치는 ' + ctl_txt + '입니다.') if ctl_txt else ''}</p></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>항목별 프로 카메라 값</h2><p>중앙값과 가장 많이 쓰는 값 TOP 3</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>항목</th><th>중앙값</th><th>많이 쓰는 값</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="note">볼 카메라 방식: {', '.join(f"{'토글' if k == 'toggle' else '누르고 있기' if k == 'hold' else k} {round(v / max(1, sum(bc.values())) * 100)}%" for k, v in bc.most_common(2))}. 출처: Liquipedia 선수 문서(CC BY-SA 3.0).</p></section>
-{(f"<section class='sec'><div class='sec-h'><div><h2>선수별 카메라</h2></div></div><div class='tw'><table class='tbl'><thead><tr><th>선수</th>" + ''.join(f'<th>{ko}</th>' for _, ko in F[:4]) + f"</tr></thead><tbody>{pl}</tbody></table></div></section>") if pl else ''}</main>"""
-    write(path, shell(f"로켓 리그 프로 카메라 설정 — FOV·높이·거리·강성 추천값 ({SITE})", f"로켓 리그 프로 {len(rl):,}명의 카메라 설정 분석. FOV·높이·각도·거리·강성·회전 속도의 중앙값과 가장 많이 쓰는 값.", path, body,
+{dz_sec}{(f"<section class='sec'><div class='sec-h'><div><h2>선수별 카메라</h2></div></div><div class='tw'><table class='tbl'><thead><tr><th>선수</th>" + ''.join(f'<th>{ko}</th>' for _, ko in F[:4]) + f"</tr></thead><tbody>{pl}</tbody></table></div></section>") if pl else ''}</main>"""
+    write(path, shell(f"로켓 리그 프로 카메라·데드존 설정 — FOV·높이·거리·강성 추천값 ({SITE})", f"로켓 리그 프로 {len(rl):,}명의 카메라·데드존 설정 분석. FOV·높이·각도·거리·강성·회전 속도·데드존의 중앙값과 가장 많이 쓰는 값.", path, body,
         ld=[crumbs_ld([(SITE, ROOT), ("로켓 리그", f"{ROOT}{GAME_SHORT['rocketleague']}/"), ("프로 카메라 설정", path)])], keywords="로켓리그 카메라 설정, 로켓리그 프로 세팅, 로켓리그 FOV, rocket league camera settings 한국어"))
     return path
 
@@ -1871,7 +1911,7 @@ def main():
     for gk in GAMES:
         game_page(gk, [p for p in pages if p['game'] == gk])
     home(pages, pages)
-    sens_page()
+    sens_page(ps)
     static_pages()
     search = [[url(p)[len(ROOT):], p['id'], ' '.join(x for x in [p['ko'], nick(p)] if x), p['name'], GAMES[p['game']], p['team']] for p in pages]
     search += [[f"gear/{x['slug']}/", x['name'], ' '.join(t for t in [prod_ko(x['name']), PRODUCT_KO.get(norm(x['name']), '')] if t != x['name']), '', f"{SLOT_KO[x['slot']]} · 프로 {len(x['users'])}명", ''] for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))]
