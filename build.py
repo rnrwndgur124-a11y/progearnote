@@ -316,8 +316,13 @@ try:
 except Exception:
     IMGS = {}
 
+def _simple_key(full):
+    s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', (full or '').lower())
+    s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
+    return re.sub(r'[^a-z0-9+]', '', s)
+
 def img_for(full, slot, cls='pimg'):
-    u = IMGS.get(norm(full))
+    u = IMGS.get(norm(full)) or IMGS.get(_simple_key(full))
     if u:
         return f"<img class='{cls} real' src='{esc(u)}' alt='{esc(full)}' loading='lazy' referrerpolicy='no-referrer'>"
     return f"<img class='{cls}' src='{ROOT}img/{slot}.svg' alt='' loading='lazy'>"
@@ -585,9 +590,11 @@ def player_page(p, by_mouse, teammates):
     nm = disp(p)
     mouse = p['gear'].get('mouse', {}).get('full', '')
     nk, kn = nick(p), ko_name(p)
-    alt = '·'.join(x for x in [nk, kn] if x)
+    _kl = p['ko'] if p['ko'] and re.search('[가-힣]', p['ko']) and p['ko'] != kn else ''
+    alt = '·'.join(dict.fromkeys(x for x in [nk, _kl, kn] if x))
     dup_ = sum(1 for q in PAGES_LIST if q['game'] == p['game'] and q['id'] == p['id']) > 1
-    title = f"{p['id']}{f'({alt})' if alt else ''}{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
+    _lead = nk or _kl
+    title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
     desc = f"{g} 선수 {nm}" + (f"({p['team']})" if p['team'] else '') + " 장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:150] + f". 확인 날짜 {p['date'] or '미상'}."
     if alt: desc = f"{alt} " + desc
     keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅', '감도')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
