@@ -163,8 +163,28 @@ def user_sens_html(nm, users):
     rows.sort(key=lambda x: -len(x[1]))
     tr = ''.join(f"<tr><td><a href='{ROOT}{GAME_SHORT[g]}/sens/'>{esc(GAMES[g])}</a></td><td class='c'>{len(v)}명</td><td class='c'><b>{v[len(v)//2]:g}</b></td><td class='c'>{edpi_med(g):g}</td></tr>" for g, v in rows[:5] if edpi_med(g))
     d0 = dp.most_common(1)[0] if dp else None
+    YG = {'valorant': 'val', 'counterstrike': 'cs', 'overwatch': 'ow', 'apexlegends': 'apex', 'quake': 'qk'}
+    mine = {}
+    for p in users:
+        st = p.get('set') or {}; gs = YG.get(p['game'])
+        if gs and page_worthy(p) and st.get('edpi') and st.get('dpi') and st.get('sens'):
+            mine.setdefault(gs, []).append([url(p)[len(ROOT):], disp(p), p['team'] or '', st['dpi'], st['sens'], st['edpi']])
+    mine = {g: v[:300] for g, v in mine.items() if len(v) >= 3}
+    box = ''
+    if mine:
+        GN = {'val': '발로란트', 'cs': 'CS2', 'ow': '오버워치 2', 'apex': '에이펙스', 'qk': '퀘이크'}
+        opts = ''.join(f"<option value='{g}'>{GN[g]} ({len(v)}명)</option>" for g, v in sorted(mine.items(), key=lambda x: -len(x[1])))
+        box = (f"<div class='panel' style='padding:16px;margin-top:14px'><b>내 감도와 비슷한 {esc(nm)} 사용 프로 찾기</b>"
+               f"<div style='display:flex;gap:8px;flex-wrap:wrap;margin:10px 0'><select id='ms_g' style='padding:10px;border-radius:8px;background:#1b1f27;color:#eceef2;border:1px solid #333a46;font-size:16px'>{opts}</select>"
+               f"<input id='ms_d' type='number' inputmode='numeric' placeholder='DPI' style='width:90px;padding:10px;border-radius:8px;background:#1b1f27;color:#eceef2;border:1px solid #333a46;font-size:16px'>"
+               f"<input id='ms_v' type='number' inputmode='decimal' step='any' placeholder='게임 감도' style='width:110px;padding:10px;border-radius:8px;background:#1b1f27;color:#eceef2;border:1px solid #333a46;font-size:16px'></div><div id='ms_o' class='feed'></div></div>"
+               f"<script>(function(){{const M={json.dumps(mine, ensure_ascii=False, separators=(',', ':'))},$=i=>document.getElementById(i),H=s=>String(s).replace(/[&<>\"]/g,m=>({{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}})[m]);"
+               f"function c(){{const g=$('ms_g').value,d=+$('ms_d').value,v=+$('ms_v').value,o=$('ms_o');if(!(d>0&&v>0)){{o.innerHTML='<p class=\"note\">DPI와 게임 감도를 넣으면 이 마우스를 쓰는 프로 중 감도가 가장 비슷한 선수를 보여 줍니다.</p>';return}}const e=d*v;"
+               f"o.innerHTML=M[g].map(x=>[Math.abs(Math.log(x[5]/e)),x]).sort((a,b)=>a[0]-b[0]).slice(0,5).map(a=>{{const x=a[1];return `<a href=\"{ROOT}${{x[0]}}\"><div><b>${{H(x[1])}}</b> <span>${{x[2]?H(x[2])+' · ':''}}DPI ${{x[3]}} · 감도 ${{x[4]}} · eDPI ${{x[5]}}</span></div></a>`}}).join('')}}"
+               f"try{{const s=JSON.parse(localStorage.getItem('pgn_sens')||'null');if(s&&M[s.g]){{$('ms_g').value=s.g;$('ms_d').value=s.d;$('ms_v').value=s.v}}}}catch(e){{}}"
+               f"['ms_g','ms_d','ms_v'].forEach(i=>$(i).addEventListener('input',()=>{{c();try{{localStorage.setItem('pgn_sens',JSON.stringify({{g:$('ms_g').value,d:$('ms_d').value,v:$('ms_v').value}}))}}catch(e){{}}}}));c()}})()</script>")
     return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들의 감도</h2><p>{('가장 많이 쓰는 DPI ' + str(d0[0]) + ' (' + str(round(d0[1] / sum(dp.values()) * 100)) + '%)') if d0 else ''}</p></div></div>"
-            f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>사용 프로</th><th>이 마우스 사용자 eDPI 중앙값</th><th>게임 전체 중앙값</th></tr></thead><tbody>{tr}</tbody></table></div></section>") if tr else ''
+            f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>사용 프로</th><th>이 마우스 사용자 eDPI 중앙값</th><th>게임 전체 중앙값</th></tr></thead><tbody>{tr}</tbody></table></div>{box}</section>") if tr else ''
 
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
@@ -662,6 +682,14 @@ def player_page(p, by_mouse, teammates):
     tm_html = ''
     if tm:
         tm_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['team'])} 팀원 장비</h2></div></div><div class='grid'>" + ''.join(pcard(q) for q in tm) + "</div></section>"
+    qas_ = []
+    _ms = p['gear'].get('mouse', {}).get('full')
+    if _ms: qas_.append((f"{p['id']} 마우스는 뭔가요?", f"{esc(p['id'])}은(는) " + (f"<a href='{gear_url(_ms)}'>{esc(prod_ko(_ms))}</a>" if gear_url(_ms) else esc(prod_ko(_ms))) + f"을(를) 씁니다" + (f" ({esc(p['date'])} 확인)." if p['date'] else '.')))
+    if st_ and st_.get('edpi'):
+        qas_.append((f"{p['id']} 감도는 얼마인가요?", f"DPI {esc(str(st_.get('dpi')))}, 게임 감도 {esc(str(st_.get('sens')))}로 eDPI는 {st_['edpi']:g}입니다." + (f" 줌 감도는 {esc(str(st_['zoom']))}입니다." if st_.get('zoom') else '') + (f" 폴링 레이트는 {esc(str(st_['hz']))}{'Hz' if str(st_['hz']).strip().isdigit() else ''}입니다." if st_.get('hz') else '')))
+    _o = [f"{SLOT_KO[k]} {prod_ko(p['gear'][k]['full'])}" for k in ('keyboard', 'monitor', 'headset', 'pad') if p['gear'].get(k, {}).get('full')]
+    if _o: qas_.append((f"{p['id']} 키보드·모니터 등 다른 장비는?", esc(' · '.join(_o)) + '.'))
+    faq_html, faq_ld = faq(qas_) if len(qas_) >= 2 else ('', None)
     intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(p['status'])}</span>" if p['status'].lower() != 'active' else '')
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
@@ -670,7 +698,7 @@ def player_page(p, by_mouse, teammates):
 <main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {set_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
-{sim_html}{same_html}{tm_html}
+{sim_html}{same_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
 var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textContent=on?'★ 즐겨찾기 중 · 장비 바뀌면 첫 화면에 알려 드려요':'☆ 즐겨찾기 · 장비 바뀌면 알려 줘요';b.style.background=on?'rgba(255,77,90,.18)':'transparent'}}
@@ -682,6 +710,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
             {"@type": "ListItem", "position": 2, "name": g + " 프로 장비", "item": f"{ORIGIN}{ROOT}{GAME_SHORT[p['game']]}/"},
             {"@type": "ListItem", "position": 3, "name": p['id'] + " 장비", "item": ORIGIN + url(p)}]}]
+    if faq_ld: ld.append(faq_ld)
     write(url(p), shell(title, desc, url(p), body, ld=ld, keywords=keys, noindex=not index_worthy(p)))
 
 def rank_panels(ps, slots):
