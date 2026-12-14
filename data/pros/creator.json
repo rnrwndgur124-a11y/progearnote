@@ -1,0 +1,48 @@
+{
+ "field": "creator",
+ "name": "유튜버·인플루언서",
+ "title": "유명 유튜버·인플루언서가 쓰는 장비",
+ "intro": "구독자 수백만 명 유튜버가 자기 영상에서 직접 소개한 책상·카메라·오디오 장비입니다. 출처는 본인 영상이며, 협찬·광고 표시가 있는 영상은 쓰지 않습니다.",
+ "people": [
+  {
+   "slug": "mkbhd",
+   "name": "마르케스 브라운리 (MKBHD)",
+   "en": "Marques Brownlee",
+   "role": "미국 · 테크 유튜버 · 구독자 약 2천만 명",
+   "summary": "2026년 본인 영상 「Reviewing Everything on my Desk!」에서 10년 가까이 쓴 책상과 의자, 작업용 컴퓨터·스피커를 하나씩 소개했습니다.",
+   "src": {
+    "type": "본인 유튜브",
+    "outlet": "MKBHD 「Reviewing Everything on my Desk! (2026)」",
+    "url": "https://rosetta.to/u/mkbhd/reviewing-everything-on-my-desk-2026",
+    "date": "2026"
+   },
+   "items": [
+    [
+     "의자",
+     "허먼밀러 엠바디",
+     "오래 써서 자세에 맞춰졌다고 소개",
+     "허먼밀러 엠바디"
+    ],
+    [
+     "스피커",
+     "야마하 HS8 모니터 스피커",
+     "40Hz까지 내려가는 소리, 10점 만점에 9점",
+     "야마하 HS8"
+    ],
+    [
+     "컴퓨터",
+     "애플 맥 프로 (M2 Ultra)",
+     "영상 편집용 · 본인 말로 1,200만~1,300만 원대",
+     "맥프로 M2 Ultra"
+    ],
+    [
+     "책상",
+     "NextDesk Air Pro",
+     "10년 가까이 쓴 모션 데스크 · 한국 판매가 드물어 비슷한 모션데스크 검색",
+     "모션데스크"
+    ]
+   ],
+   "region": "global"
+  }
+ ]
+}

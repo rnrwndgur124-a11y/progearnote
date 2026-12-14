@@ -291,6 +291,7 @@ PAGES_LIST = []
 GLIST_HOME = []
 RANK = {}  # norm -> (slot rank, users)
 CHANGES = []
+PRO_HOME = ''
 
 
 def brand_ko(full):
@@ -392,6 +393,49 @@ def age_note(p):
         return f"<p class='note warn'>{yr}년에 확인된 정보입니다. 지금은 다른 장비를 쓸 수 있어요.</p>"
     return ''
 
+import pros as _pros0
+PROS_CSS = _pros0.CSS
+LIGHT_CSS = r'''
+.hero{padding:26px 0 22px}.hero h1{font-size:clamp(26px,3.6vw,38px);margin-bottom:8px}.hero .lead{font-size:15px;margin-bottom:16px}.hero .eyebrow{margin-bottom:12px}
+.stats{margin-top:16px;gap:22px}.stats b{font-size:19px}.reveal{font-size:15px;padding:9px 14px;margin:2px 0 12px}
+.sec{padding:34px 0 6px}.sec-h h2{font-size:21px}
+.fcard{align-items:center;text-align:center;border:0;background:none;padding:6px 2px}.fcard i{width:58px;height:58px;font-size:20px;margin:0 auto 6px}.fcards{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px}
+.pgrid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px 12px}.pcard{border:0;border-radius:0;background:none}.pi{border-radius:10px;background:#f4f4f4}.pb{padding:8px 2px 0}
+@media(max-width:600px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .lead{display:none}}
+
+/* === 2026-12 무신사 스타일 밝은 테마 === */
+:root{color-scheme:light;--bg:#fff;--bg2:#f6f6f6;--s1:#fff;--s2:#f3f3f3;--ln:#ebebeb;--ln2:#d9d9d9;--tx:#000;--mut:#666;--mut2:#999;--ac:#ff2d3d;--ac2:#e0242f}
+body{background:#fff;color:#000}
+.top{position:sticky;top:0;background:#000;color:#fff;border:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top .wrap{height:auto;min-height:56px;padding-top:6px;padding-bottom:0}
+.top .wrap+.wrap{min-height:0}
+.logo{font-size:20px;color:#fff}.logo b{color:#fff;font-weight:900}.logo i{background:#fff}.logo i svg{stroke:#000}
+.tsearch{margin-left:auto;font-size:13.5px;color:#bbb;border:1px solid #333;border-radius:99px;padding:7px 14px;white-space:nowrap}.tsearch:hover{color:#fff;border-color:#777}
+nav.ft{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;width:100%}
+nav.ft a{flex:none;padding:10px 0 12px;font-size:15px;font-weight:800;color:#9a9a9a;border-bottom:3px solid transparent;white-space:nowrap}
+nav.ft a:hover,nav.ft a.on{color:#fff;border-bottom-color:#fff}
+.subnav{background:#fff;border-bottom:1px solid var(--ln)}
+.subnav nav.m{margin-left:0;padding:6px 0}
+nav.m a{color:#555;font-size:13px;padding:6px 10px}nav.m a:hover,nav.m a.on{color:#000;background:#f1f1f1}
+.disc{background:#fafafa;color:#888}
+.hero{border-bottom:1px solid var(--ln);background:#fff}.hero:before{display:none}
+h1 em{background:none;color:var(--ac);-webkit-text-fill-color:currentColor}
+.eyebrow{background:#f5f5f5;border-color:#e5e5e5;color:#555}
+.av{background:#111;border:0;color:#fff}
+.gimg,.timg,.rimg,.himg{background:#f5f5f5}
+.prose,.faq p,.today ul,.psum{color:#333}.post{color:#222}.post b,.reveal b{color:#000}
+.reveal{background:#fff2f3;border-color:#ffc9ce}.reveal span{color:var(--ac)}
+.note.warn{color:#8a5a00;background:#fff8e8;border-color:#f3d79b}
+.out>div:first-child,.cta2 a{background:#fff;border-color:var(--ln2)}
+.cta2 a:hover,.gt:hover,.pc:hover{border-color:#000}
+.gt:after{opacity:.08}
+.vsrow .same{color:#0a8f4a}
+.share em{color:#d97800}
+.bdg.pop{background:#fff3e0;color:#c66a00;border-color:#ffd59a}
+footer{background:#f7f7f7;border-top:0;color:#777}
+.top .wrap{flex-wrap:nowrap}
+@media(max-width:600px){.top .wrap{flex-wrap:nowrap;padding-top:8px}.tsearch{font-size:12.5px;padding:6px 11px}nav.ft{gap:16px}nav.ft a{font-size:14px}nav.m{margin-left:0;width:100%}}
+'''
 CSS = """
 :root{color-scheme:dark;--bg:#0a0b0e;--bg2:#0f1115;--s1:#14161b;--s2:#1a1d23;--ln:#23262e;--ln2:#2e323b;--tx:#eceef2;--mut:#8d93a0;--mut2:#5f6572;--ac:#ff4d5a;--ac2:#ff7a84;--val:#ff4655;--cs:#f0a73a;--ow:#f99e1a;--r:14px}
 *{box-sizing:border-box;min-width:0}
@@ -543,7 +587,7 @@ a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2
 @media(max-width:860px){.rank,.games{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.tbl th,.tbl td{padding:9px 8px}.tbl{font-size:13.5px}.top .wrap{height:auto;flex-wrap:wrap;padding-top:10px;padding-bottom:6px;gap:6px}nav.m{margin-left:-12px;width:calc(100% + 12px)}.hero{padding:40px 0 34px}.ph .av{width:56px;height:56px;font-size:22px}.out{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-"""
+"""+PROS_CSS+LIGHT_CSS
 
 LOGO_SVG = '<svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 3v6"/></svg>'
 
@@ -554,13 +598,13 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
     disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if 'class="buy' in body else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#0a0b0e">
+<title>{esc(title)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=9">{extra_head}{ldj}</head><body>
-<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a>
-<nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></header>
+<link rel="stylesheet" href="{ROOT}style.css?v=11">{extra_head}{ldj}</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}pro/"{' class="on"' if path == ROOT + "pro/" else ''}>프로가 쓰는 것</a><a href="{ROOT}pro/golf/"{on(ROOT+"pro/golf/")}>골프</a><a href="{ROOT}pro/books/"{on(ROOT+"pro/books/")}>대가의 책</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
+<div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
 {body}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
@@ -753,12 +797,13 @@ def home(all_ps, pages):
     HM_KO = (PRODUCT_KO.get(norm(HM_NAME), '').split(',')[0].strip() + ' (' + HM_NAME + ')') if PRODUCT_KO.get(norm(HM_NAME)) else HM_NAME
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
     body = f"""<section class="hero"><div class="wrap"><span class="eyebrow"><b></b>매일 새벽 자동 갱신 · {TODAY[5:7].lstrip('0')}월 {TODAY[8:].lstrip('0')}일 기준</span>
-<h1>프로게이머들이 쓰는<br><em>최고의 장비</em></h1>
+<h1>프로가 실제로 쓰는 것<br><em>출처까지 전부</em></h1>
 <a class="reveal" href="{gear_url(HM_NAME) or ROOT + 'best/mouse/'}">🏆 프로 마우스 1위 <b>{esc(HM_KO)}</b> · 10명 중 {HM_N}명이 씀 <span>보러 가기 →</span></a>
-<p class="lead">텐지·마코·심플·카르페… 프로 {tot:,}명이 실제로 쓰는 마우스·키보드·모니터와 감도(DPI·eDPI) 전부 공개. 내 장비·감도랑 똑같은 프로도 찾아 드려요.</p>
-<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수·장비 검색 (예: 마코, 텐지, 지슈라, 바이퍼)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
+<p class="lead">프로게이머 {tot:,}명의 마우스·키보드부터 PGA 우승자의 골프 클럽, 손흥민 축구화, 빌 게이츠 추천 책까지. 누가 언제 어디서 썼는지 출처를 달고, 같은 모델을 바로 찾아볼 수 있게 정리했어요.</p>
+<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="사람·물건 검색 (예: 페이커, 김주형, 빌 게이츠, 프로V1)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap">
+{PRO_HOME}
 <section class="sec" id="hotWrap" hidden><div class="sec-h"><div><h2>🔥 오늘 많이 보는 페이지</h2><p id="hotSub">방문자들이 지금 많이 보는 선수·장비</p></div></div><div class="hotl" id="hot"></div></section>
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>⭐ 즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
@@ -770,7 +815,7 @@ def home(all_ps, pages):
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
 <section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>장비 가이드</h2><p>프로 데이터로 쓴 장비 고르는 법</p></div><a class="more" href="{ROOT}guide/">전체 →</a></div><div class="gposts">{H_GUIDES}</div></section>
-<section class="sec"><div class="sec-h"><div><h2>게임별 프로 장비</h2></div></div><div class="games">{tiles}</div></section>
+<section class="sec" id="games"><div class="sec-h"><div><h2>게임별 프로 장비</h2></div></div><div class="games">{tiles}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>많이 찾는 장비</h2><p>제품을 누르면 그 장비 쓰는 프로 선수를 볼 수 있어요</p></div></div><div class="chips">{''.join(f"<a href='{ROOT}gear/{x['slug']}/'>{esc(PRODUCT_KO.get(norm(x['name']), '').split(',')[0] or prod_ko(x['name']))} · {len(x['users'])}명</a>" for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))[:16])}</div>
 <div class="chips" style="margin-top:10px">{''.join(f"<a href='{ROOT}best/{k}/'>프로 {l} 순위 →</a>" for k, l in SLOTS)}<a href='{ROOT}setup/'>프로 해상도 →</a><a href='{ROOT}kr/'>한국 선수 →</a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>한국 선수 장비</h2><p>최근 정보 순</p></div><a class="more" href="{ROOT}val/#kr">더 보기 →</a></div><div class="grid">{''.join(pcard(p) for p in picks)}</div>
@@ -1957,6 +2002,10 @@ def main():
     extra_urls += [brand_page(bn[b].most_common(1)[0][0], ps, pages_set) for b, v in bc.most_common() if v >= 30]
     for gk in GAMES:
         game_page(gk, [p for p in pages if p['game'] == gk])
+    import pros as _pros
+    global PRO_HOME
+    _pu, _prow, PRO_HOME = _pros.pages(shell, write, ROOT, ORIGIN)
+    extra_urls += _pu
     home(pages, pages)
     sens_page(ps)
     static_pages()
@@ -1965,6 +2014,7 @@ def main():
     search += [[f"{GAME_SHORT[g]}/sens/", f"{GAMES[g]} 프로 감도", f"{GAMES[g]} 감도 DPI eDPI 세팅 " + GAME_ALIAS[g], '', '감도 표', ''] for g in GAMES if len(GEDPI.get(g) or []) >= 50]
     search += [['edpi/', '내 감도는 프로 중 몇 %?', '감도 eDPI DPI 비교 계산', '', '도구', ''], ['sens/', '감도 변환기', '감도 변환 계산기', '', '도구', ''], ['mouse-size/', '마우스 크기·무게 비교', '손 크기 마우스 추천 무게', '', '도구', ''],
                ['compare/', '인기 장비 1:1 비교', 'vs 비교', '', '비교', ''], ['quiz/', '오늘의 퀴즈', '퀴즈', '', '퀴즈', ''], ['vote/', '이번 주 투표', '투표', '', '투표', ''], ['trend/', '장비 트렌드', '트렌드 연도별', '', '데이터', ''], ['lol/', '롤 프로 장비', '롤 페이커 LCK T1 젠지', '', '롤', ''], ['rl/camera/', '로켓 리그 프로 카메라 설정', '로켓리그 카메라 세팅 fov', '', '로켓 리그', '']]
+    search = _prow + search
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'

@@ -1,0 +1,64 @@
+{
+ "field": "sports",
+ "name": "운동선수",
+ "title": "운동선수가 실제로 쓰는 장비",
+ "intro": "축구화·러닝화처럼 선수가 경기와 훈련에서 실제로 신고 쓰는 장비입니다. 브랜드 공식 발표와 경기 장비를 다루는 전문 매체만 출처로 씁니다. 선수 전용 색상(시그니처)은 일반 모델과 기술은 같고 디자인만 다른 경우가 많아요.",
+ "people": [
+  {
+   "slug": "son-heung-min",
+   "name": "손흥민",
+   "en": "Son Heung-min",
+   "role": "대한민국 축구 국가대표 · LAFC",
+   "summary": "2008년부터 아디다스 후원을 받아 왔고, X 시리즈를 거쳐 지금은 아디다스 F50을 신습니다. 2025년에는 태극기에서 따온 두 번째 시그니처 축구화 'TAEGEUK7'이 나왔습니다.",
+   "src": {
+    "type": "브랜드 발표 + 전문 매체",
+    "outlet": "SoccerBible (아디다스 F50 TAEGEUK7 출시) · Footballboots.co.uk",
+    "url": "https://www.soccerbible.com/performance/football-boots/2025/04/adidas-launch-second-signature-f50-for-son-heung-min/",
+    "date": "2025-04"
+   },
+   "items": [
+    [
+     "축구화",
+     "아디다스 F50 엘리트 레이스리스",
+     "손흥민 시그니처 'TAEGEUK7'와 같은 F50 라인 · 끈 없는 버전",
+     "아디다스 F50 축구화"
+    ],
+    [
+     "축구화(보급형)",
+     "아디다스 F50 리그",
+     "같은 F50 디자인의 입문용",
+     "아디다스 F50 리그 축구화"
+    ]
+   ],
+   "region": "kr"
+  },
+  {
+   "slug": "eliud-kipchoge",
+   "name": "엘리우드 킵초게",
+   "en": "Eliud Kipchoge",
+   "role": "케냐 · 마라톤 올림픽 2연패",
+   "summary": "킵초게는 2023년 베를린 마라톤을 나이키 알파플라이 3를 신고 우승했습니다. 나이키에 따르면 평소 빠른 훈련에는 줌 플라이 6을 씁니다.",
+   "src": {
+    "type": "브랜드 공식 발표",
+    "outlet": "Nike 뉴스룸 (알파플라이 3 발표) · Nike 매거진 (줌 플라이 6)",
+    "url": "https://about.nike.com/ko/newsroom/releases/the-nike-alphafly-3-marathon-speed-for-all-runners",
+    "date": "2023-2025"
+   },
+   "items": [
+    [
+     "레이스 신발",
+     "나이키 알파플라이 3",
+     "2023 베를린 마라톤 우승 때 신은 모델",
+     "나이키 알파플라이 3"
+    ],
+    [
+     "훈련 신발",
+     "나이키 줌 플라이 6",
+     "속도 올리는 훈련용",
+     "나이키 줌플라이 6"
+    ]
+   ],
+   "region": "global"
+  }
+ ]
+}

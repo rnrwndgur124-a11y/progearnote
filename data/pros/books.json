@@ -1,0 +1,156 @@
+{
+ "field": "books",
+ "name": "대가의 책",
+ "title": "세계적 대가가 추천한 책",
+ "intro": "빌 게이츠처럼 세상을 바꾼 사람들이 직접 \"읽어 보라\"고 공개한 책만 모았습니다. 출처는 본인 블로그·공식 발표와 이를 보도한 기사입니다. 한국어판이 확인된 책은 한국어 제목을 함께 적었습니다.",
+ "people": [
+  {
+   "slug": "bill-gates-2025-holiday",
+   "name": "빌 게이츠",
+   "en": "Bill Gates",
+   "role": "마이크로소프트 창업자 · 2025년 겨울 추천 도서",
+   "summary": "빌 게이츠는 15년 넘게 매년 여름과 연말에 자기 블로그 GatesNotes에 추천 책을 올립니다. 2025년 겨울 목록은 '중요한 것이 실제로 어떻게 돌아가는지 보여 주는 책' 5권입니다.",
+   "src": {
+    "type": "본인 블로그 + 기사",
+    "outlet": "GatesNotes 추천 목록 (Forbes 보도)",
+    "url": "https://www.forbes.com/sites/maryroeloffs/2025/11/25/heres-what-bill-gates-recommends-you-read-this-holiday-season/",
+    "date": "2025-11-25"
+   },
+   "items": [
+    [
+     "소설",
+     "아쿠아리움이 문을 닫으면",
+     "셸비 반 펠트 · 원제 Remarkably Bright Creatures · 문어와 친구가 된 할머니 이야기, 게이츠는 나이 들어 가는 법을 생각하게 해 줬다고 소개",
+     "아쿠아리움이 문을 닫으면"
+    ],
+    [
+     "기후",
+     "Clearing the Air",
+     "해나 리치 · 기후변화 질문 50가지에 답하는 책",
+     "Clearing the Air Hannah Ritchie"
+    ],
+    [
+     "회고록",
+     "Who Knew",
+     "배리 딜러 · 미디어 거물의 솔직한 회고록",
+     "Who Knew Barry Diller"
+    ],
+    [
+     "심리·사회",
+     "When Everyone Knows That Everyone Knows",
+     "스티븐 핑커 · '모두가 안다는 걸 모두가 아는' 공통 지식이 사람 사이를 움직이는 원리",
+     "When Everyone Knows That Everyone Knows"
+    ],
+    [
+     "경제·정책",
+     "어번던스",
+     "에즈라 클라인·데릭 톰슨 · 미국이 다시 짓고 만들려면 규제와 제도를 어떻게 바꿔야 하나",
+     "어번던스 결핍을 넘어 풍요로운 사회를 위한 해법"
+    ]
+   ],
+   "region": "global"
+  },
+  {
+   "slug": "bill-gates-2024-holiday",
+   "name": "빌 게이츠",
+   "en": "Bill Gates",
+   "role": "마이크로소프트 창업자 · 2024년 겨울 추천 도서",
+   "summary": "2024년 겨울 목록입니다. 게이츠는 이 중 AI 책을 'AI 관련해 다른 어떤 책보다 많이 추천하는 책'이라고 했습니다.",
+   "src": {
+    "type": "본인 블로그 + 기사",
+    "outlet": "GatesNotes 추천 목록 (Entrepreneur·NBC 보도)",
+    "url": "https://entrepreneur.com/business-news/bill-gates-suggests-these-four-books-during-the-holidays/483847",
+    "date": "2024-12"
+   },
+   "items": [
+    [
+     "AI",
+     "The Coming Wave",
+     "무스타파 술레이만 · AI와 기술의 다음 물결",
+     "더 커밍 웨이브 무스타파 술레이만"
+    ],
+    [
+     "사회",
+     "불안 세대",
+     "조너선 하이트 · 스마트폰과 SNS가 아이들에게 미치는 영향 (웅진지식하우스)",
+     "불안 세대 조너선 하이트"
+    ],
+    [
+     "공학",
+     "Engineering in Plain Sight",
+     "그레이디 힐하우스 · 길에서 보는 시설물이 어떻게 작동하는지, 게이츠가 '연말에 딱 맞는 책'이라 함",
+     "Engineering in Plain Sight"
+    ],
+    [
+     "에세이",
+     "An Unfinished Love Story",
+     "도리스 컨스 굿윈 · 역사가 부부의 기록",
+     "An Unfinished Love Story"
+    ]
+   ],
+   "region": "global"
+  },
+  {
+   "slug": "elon-musk",
+   "name": "일론 머스크",
+   "en": "Elon Musk",
+   "role": "테슬라·스페이스X CEO · 인터뷰와 트윗에서 추천한 책",
+   "region": "global",
+   "summary": "머스크는 로켓을 어떻게 배웠냐는 질문에 '책을 읽었다'고 답해 왔습니다. 공학 입문서와 AI 책을 인터뷰와 트윗에서 직접 추천했습니다.",
+   "src": {
+    "type": "인터뷰·트윗 + 기사",
+    "outlet": "TIME (2013 D11 콘퍼런스 추천) · Money (2017.8.29 트윗)",
+    "url": "https://time.com/4122837/elon-musk-book-recommendations/",
+    "date": "2013-2017"
+   },
+   "items": [
+    [
+     "공학",
+     "Structures: Or Why Things Don't Fall Down",
+     "J.E. 고든 · 머스크가 '구조 설계 입문서로 정말 좋다'고 한 책",
+     "Structures Or Why Things Don't Fall Down"
+    ],
+    [
+     "로켓",
+     "Ignition!",
+     "존 클라크 · 머스크가 '로켓 관련해 재밌는 책'이라 소개",
+     "Ignition John Clark"
+    ],
+    [
+     "AI",
+     "Life 3.0",
+     "맥스 테그마크 · 2017년 트윗으로 '읽어 볼 만하다'고 추천",
+     "라이프 3.0 맥스 테그마크"
+    ],
+    [
+     "AI",
+     "슈퍼인텔리전스",
+     "닉 보스트롬 · AI 위험을 다룬 책, 머스크 추천 목록에 꾸준히 오름",
+     "슈퍼인텔리전스 닉 보스트롬"
+    ]
+   ]
+  },
+  {
+   "slug": "warren-buffett",
+   "name": "워런 버핏",
+   "en": "Warren Buffett",
+   "role": "버크셔 해서웨이 회장 · 평생 추천한 투자서",
+   "region": "global",
+   "summary": "버핏은 스무 살에 벤저민 그레이엄의 『현명한 투자자』를 읽고 가치투자를 시작했습니다. 그는 이 책을 '지금까지 나온 투자서 중 단연 최고'라고 했고, 특히 8장과 20장을 시장이 크게 오르거나 내릴 때마다 다시 읽으라고 권했습니다.",
+   "src": {
+    "type": "본인 발언 + 기사",
+    "outlet": "Fortune (버핏과 『현명한 투자자』) · Farnam Street",
+    "url": "https://www.fortune.com/2021/04/05/warren-buffett-bible-of-investing/",
+    "date": "2021-04-05"
+   },
+   "items": [
+    [
+     "투자",
+     "현명한 투자자",
+     "벤저민 그레이엄 · 버핏이 '단연 최고의 투자서'라고 한 책, 8장·20장을 꼭 읽으라고 권함",
+     "현명한 투자자 벤저민 그레이엄"
+    ]
+   ]
+  }
+ ]
+}

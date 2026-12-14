@@ -1,0 +1,178 @@
+{
+ "field": "golf",
+ "name": "골프",
+ "title": "프로 골퍼 클럽·볼",
+ "intro": "PGA 투어 우승자들이 대회에서 실제로 쓴 드라이버·우드·아이언·웨지·퍼터·볼. 대회 현장에서 공개된 장비 목록(WITB, What's In The Bag)만 출처로 씁니다. 샤프트·로프트는 선수 맞춤이라 같은 모델이라도 일반 판매 제품과 사양이 다를 수 있어요.",
+ "people": [
+  {
+   "slug": "scottie-scheffler",
+   "name": "스코티 셰플러",
+   "en": "Scottie Scheffler",
+   "role": "미국 · PGA 투어 20승 · 세계 랭킹 1위",
+   "summary": "2026년 마지막 대회인 히어로 월드 챌린지 우승 때 쓴 장비입니다. 드라이버와 우드·아이언·퍼터는 테일러메이드, 웨지와 볼은 타이틀리스트를 섞어 씁니다.",
+   "src": {
+    "type": "대회 장비 공개",
+    "outlet": "Golf Discount (2026 히어로 월드 챌린지 WITB)",
+    "url": "https://www.golfdiscount.com/blogs/blog/witb-2026-hero-world-challenge-scottie-scheffler",
+    "date": "2026-12-06"
+   },
+   "items": [
+    [
+     "드라이버",
+     "TaylorMade Qi4D 드라이버",
+     "8° · 후지쿠라 벤투스 블랙 7X",
+     "테일러메이드 Qi4D 드라이버"
+    ],
+    [
+     "3번 우드",
+     "TaylorMade Qi10 페어웨이 우드",
+     "15°",
+     "테일러메이드 Qi10 페어웨이우드"
+    ],
+    [
+     "아이언",
+     "TaylorMade P7TW 아이언",
+     "5번~PW",
+     "테일러메이드 P7TW 아이언"
+    ],
+    [
+     "유틸리티 아이언",
+     "Srixon ZU85",
+     "3·4번",
+     "스릭슨 ZU85"
+    ],
+    [
+     "웨지",
+     "Titleist Vokey SM 웨지",
+     "50°·56° (SM8), 60° (WedgeWorks)",
+     "타이틀리스트 보키 웨지"
+    ],
+    [
+     "퍼터",
+     "TaylorMade Spider Tour X",
+     "L-넥",
+     "테일러메이드 스파이더 투어 X 퍼터"
+    ],
+    [
+     "볼",
+     "Titleist Pro V1",
+     "",
+     "타이틀리스트 프로V1",
+     "투어용 우레탄 볼 · 스윙 스피드가 빠른 중상급 골퍼에게 맞고, 입문자에겐 비싼 편"
+    ]
+   ],
+   "region": "global"
+  },
+  {
+   "slug": "rory-mcilroy",
+   "name": "로리 매킬로이",
+   "en": "Rory McIlroy",
+   "role": "북아일랜드 · 2026 마스터스 우승(2년 연속)",
+   "summary": "2026년 마스터스를 2년 연속 우승할 때 쓴 장비입니다. 14개 전부 테일러메이드 클럽이고, 볼도 테일러메이드 TP5입니다.",
+   "src": {
+    "type": "대회 장비 공개",
+    "outlet": "GolfWRX (2026 마스터스 우승 WITB)",
+    "url": "https://golfwrx.com/776282/rory-mcilroy-winning-witb-2026-masters/",
+    "date": "2026-04-12"
+   },
+   "items": [
+    [
+     "드라이버",
+     "TaylorMade Qi4D 드라이버",
+     "9° (8°로 조정) · 벤투스 블랙 6X",
+     "테일러메이드 Qi4D 드라이버"
+    ],
+    [
+     "3번 우드",
+     "TaylorMade Qi10 페어웨이 우드",
+     "15°",
+     "테일러메이드 Qi10 페어웨이우드"
+    ],
+    [
+     "5번 우드",
+     "TaylorMade Qi4D 페어웨이 우드",
+     "18°",
+     "테일러메이드 Qi4D 페어웨이우드"
+    ],
+    [
+     "아이언",
+     "TaylorMade P760 + Rors Proto",
+     "4번 P760, 5~9번 프로토타입",
+     "테일러메이드 P760 아이언"
+    ],
+    [
+     "웨지",
+     "TaylorMade MG5 웨지",
+     "46°·50°·54°·60°",
+     "테일러메이드 MG5 웨지"
+    ],
+    [
+     "퍼터",
+     "TaylorMade Spider Tour X",
+     "그립 슈퍼스트로크 Zenergy Pistol Tour",
+     "테일러메이드 스파이더 투어 X 퍼터"
+    ],
+    [
+     "그립",
+     "Golf Pride MCC",
+     "",
+     "골프프라이드 MCC 그립"
+    ],
+    [
+     "볼",
+     "TaylorMade TP5",
+     "",
+     "테일러메이드 TP5 골프공"
+    ]
+   ],
+   "region": "global"
+  },
+  {
+   "slug": "tom-kim",
+   "name": "김주형",
+   "en": "Tom Kim",
+   "role": "대한민국 · 2026 제네시스 스코티시 오픈 우승",
+   "summary": "2026년 7월 제네시스 스코티시 오픈 우승 때 쓴 장비입니다. 클럽과 볼 모두 타이틀리스트 계열이며, 퍼터는 스카티 카메론 투어 프로토타입을 씁니다.",
+   "src": {
+    "type": "대회 장비 공개",
+    "outlet": "GolfWRX (2026 제네시스 스코티시 오픈 우승 WITB)",
+    "url": "https://golfwrx.com/781859/tom-kims-winning-witb-2026-genesis-scottish-open/",
+    "date": "2026-07-12"
+   },
+   "items": [
+    [
+     "드라이버",
+     "Titleist GTS3 드라이버",
+     "9° · 후지쿠라 아트모스 블랙 6X",
+     "타이틀리스트 GTS3 드라이버"
+    ],
+    [
+     "아이언",
+     "Titleist T100 아이언",
+     "4~9번 (2번은 T200)",
+     "타이틀리스트 T100 아이언"
+    ],
+    [
+     "웨지",
+     "Titleist Vokey SM10 웨지",
+     "46°·50°·54° + 60° WedgeWorks",
+     "타이틀리스트 보키 SM10 웨지"
+    ],
+    [
+     "퍼터",
+     "Scotty Cameron 투어 프로토타입",
+     "일반 판매 모델 아님 · 비슷한 라인은 스카티 카메론 퍼터",
+     "스카티카메론 퍼터"
+    ],
+    [
+     "볼",
+     "Titleist Pro V1x",
+     "",
+     "타이틀리스트 프로V1x",
+     "타이틀리스트 설명상 Pro V1보다 높게 뜨고 스핀이 많은 쪽"
+    ]
+   ],
+   "region": "kr"
+  }
+ ]
+}
