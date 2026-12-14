@@ -282,7 +282,7 @@ def buy(full, small=False):
     if not u:
         return ''
     cls = 'buy sm' if small else 'buy'
-    return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡 최저가 보기<span aria-hidden="true">↗</span></a>'
+    return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡 가격 보기<span aria-hidden="true">↗</span></a>'
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
@@ -785,6 +785,22 @@ def game_page(gk, ps):
 
 SEARCH_SVG = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
+
+def game_top_grid(all_ps):
+    """무신사식 상품 격자: 부위별 프로 사용 1~3위 (사진·쿠팡 링크 있는 것만)"""
+    cards = []
+    for k, l in SLOTS:
+        n = 0
+        for name, v in gear_counts(all_ps, k).most_common(15):
+            if not LINKS.get(norm(name)) or not (IMGS.get(norm(name)) or IMGS.get(_simple_key(name))):
+                continue
+            n += 1
+            g = gear_url(name)
+            cards.append(f"<div class='pcard'>{img_for(name, k, 'pi')}<div class='pb'><span class='pw'>{l} {n}위</span><b>{f'<a href={chr(39)}{g}{chr(39)}>' if g else ''}{esc(prod_ko(name))}{'</a>' if g else ''}</b><span class='pn2'>프로 {v:,}명 사용{" <span class=\'bdg hot\'>프로 100명+</span>" if v >= 100 else ""}</span>{buy(name, True)}</div></div>")
+            if n == 2:
+                break
+    return ''.join(cards)
+
 def home(all_ps, pages):
     tot = len(all_ps)
     kr = [p for p in pages if p['kr']]
@@ -804,6 +820,7 @@ def home(all_ps, pages):
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap">
 {PRO_HOME}
+<section class="sec"><div class="sec-h"><div><h2>프로게이머가 가장 많이 쓰는 장비</h2><p>7천여 명 실제 장비 기준 부위별 1·2위</p></div><a class="more" href="{ROOT}best/mouse/">랭킹 전체 →</a></div><div class="pgrid">{game_top_grid(all_ps)}</div></section>
 <section class="sec" id="hotWrap" hidden><div class="sec-h"><div><h2>🔥 오늘 많이 보는 페이지</h2><p id="hotSub">방문자들이 지금 많이 보는 선수·장비</p></div></div><div class="hotl" id="hot"></div></section>
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>⭐ 즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
