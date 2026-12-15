@@ -67,6 +67,13 @@ def slug(s):
     s = re.sub(r'[^0-9A-Za-z]+', '-', s).strip('-').lower()
     return s or 'player'
 
+def norm_date(v):
+    """21-04-2018 · 8/11/2017 처럼 거꾸로 적힌 날짜를 연도가 앞에 오게(정렬·연도별 집계가 틀어지지 않게)"""
+    m = re.match(r'^(\d{1,2})[-/.](\d{1,2})[-/.](20\d\d)$', v)
+    if not m: return v
+    a, b, y = m.groups()
+    return f'{y}-{int(b):02d}-{int(a):02d}' if int(a) > 12 else y   # 일·월 순서를 알 수 없으면 연도만
+
 def load():
     raw = json.load(open(DATA, encoding='utf-8'))
     players, seen = [], set()
@@ -100,7 +107,7 @@ def load():
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
-                'date': clean(hw.get('date')), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
+                'date': norm_date(clean(hw.get('date'))), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
     return players

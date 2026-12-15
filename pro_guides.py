@@ -1264,7 +1264,7 @@ GUIDES += [
 <p><b>Q. 60HE+를 쓰는데 V2로 바꿀까요?</b> 급하지 않습니다. 우팅 스스로도 대부분에게는 큰 변화가 아닌 <b>조금씩 나아진 정도</b>라고 설명하고, 60HE+의 스위치만 바꿔도 꽤 가까워진다고 안내합니다.</p>
 <p><b>Q. 더 싼 래피드 트리거 키보드는 없나요?</b> 있습니다. 같은 날 쿠팡에서 스틸시리즈 Apex Pro Mini 영문판이 122,180원이었습니다. 원리와 가격대별 선택은 <a href="/guide/rapid-trigger-keyboard/">래피드 트리거 키보드란?</a>에 정리했습니다.</p>
 <p><b>Q. 이 키보드를 사면 실력이 오르나요?</b> 멈추는 동작이 빨라지는 데는 도움이 됩니다. 하지만 2025년 이후 확인된 프로의 절반 이상은 우팅도 헌츠맨 V3 프로도 아닌 다른 키보드를 씁니다. 마우스 감도와 책상 공간이 정리되지 않았다면 그쪽이 먼저입니다.</p>
-<p><b>Q. 텐키리스로 비교하고 싶어요.</b> <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-tkl/">우팅 60HE vs 헌츠맨 V3 프로 TKL</a>과 <a href="/best/keyboard/">프로 키보드 순위</a>를 보세요.</p>
+<p><b>Q. 텐키리스로 비교하고 싶어요.</b> <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-tkl/">우팅 60HE vs 헌츠맨 V3 프로 TKL</a>과 <a href="/best/keyboard/">프로 키보드 순위</a>를 보세요. CS2만 따로 본 숫자는 <a href="/report/cs2-pro-keyboard-brand-share/">CS2 프로 키보드 브랜드 순위</a>에 있습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 제품: <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/product/wooting-60he" rel="noopener nofollow" target="_blank">우팅 60HE</a>, <a href="https://www.razer.com/eu-en/gaming-keyboards/razer-huntsman-v3-pro-mini" rel="noopener nofollow" target="_blank">레이저 헌츠맨 V3 프로 미니</a>, <a href="https://www.razer.com/newsroom/product-news/huntsman-v3-pro-mini-8khz" rel="noopener nofollow" target="_blank">8KHz 모델 발표(2026-10-01)</a>. 리뷰: <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-v2-vs-razer-huntsman-v3-pro-mini-tkl/101012/44990" rel="noopener nofollow" target="_blank">RTINGS V2 비교</a>, <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini-tkl/34571/44990" rel="noopener nofollow" target="_blank">RTINGS 60HE 비교</a>, <a href="https://pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>. 게임 규칙: <a href="https://www.pcgamer.com/games/fps/valve-says-weve-decided-to-draw-a-clear-line-and-bans-snap-tap-keyboard-automation-from-counter-strike-2" rel="noopener nofollow" target="_blank">PC게이머 밸브 발표(2024-08-20)</a>, <a href="https://dexerto.com/tech/counter-strike-2-players-report-being-wrongly-kicked-for-input-automation-after-socd-update-2868830" rel="noopener nofollow" target="_blank">덱서토 시험(2024-08-20)</a>, <a href="https://wooting.io/post/rappy-snappy-tappy" rel="noopener nofollow" target="_blank">우팅 기능 설명(2024-08-28)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
     dict(slug='zowie-xl2566k-vs-zowie-xl2546x', field='game', kind='compare', date='2026-12-16', ko=('XL2566K', 'XL2546X'), slot='monitor',
@@ -1938,4 +1938,82 @@ GUIDES += [
 <p><b>Q. 손이 작으면요?</b> 무게보다 길이와 폭을 먼저 보세요. <a href="/mouse-size/">손 크기로 마우스 찾기</a>에 손 길이를 넣으면 크기가 맞는 모델을 추려 줍니다.</p>
 <h2>집계 방법과 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-03~2026-12-14 확인분). "G Pro X Superlight"와 "G PRO SUPERLIGHT"처럼 표기만 다른 이름은 합쳤고, 수신기만 다른 4K·8K 표기도 합쳤고, 지슈라2 DEX처럼 모양이 다른 모델은 따로 셌습니다. 프로나 하이퍼스피드 표시 없이 "Viper V3"로만 적힌 2명은 어느 모델인지 알 수 없어 1위에 넣지 않았습니다. 이름이 PRO X3 SUPERSTRIKE로 적힌 2명은 제품을 확인하지 못해 슈퍼스트라이크에 넣지 않았습니다. 은퇴·휴식 중인 선수 8명 안팎이 섞여 있습니다. 무게는 제조사 표기이며 V4 프로는 인벤·퀘이사존 확인값입니다. 제품 자료: <a href="https://www.techradar.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 슈퍼스트라이크(2026-05-30)</a>, <a href="https://www.tomsguide.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">톰스가이드 슈퍼스트라이크(2026-02-10)</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">슈퍼스트라이크 국내 출시가(2026-02-12)</a>, <a href="https://www.inven.co.kr/webzine/news/?news=314723" rel="noopener nofollow" target="_blank">인벤 바이퍼 V4 프로(2026-03-25)</a>, <a href="https://quasarzone.com/bbs/qc_qsz/views/2097957" rel="noopener nofollow" target="_blank">퀘이사존 바이퍼 V4 프로</a>, <a href="https://www.autodaily.co.kr/news/articleView.html?idxno=545564" rel="noopener nofollow" target="_blank">엠투데이(2026-07-08)</a>. 프로장비노트가 마우스를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='cs2-pro-keyboard-brand-share', field='game', kind='report', games=['counterstrike'], slot='keyboard', date='2026-12-16',
+         title='CS2 프로 키보드 브랜드 순위 — 195명 중 1위 로지텍, 유럽은 우팅과 한 명 차이',
+         desc='CS2 프로 195명의 키보드를 직접 집계했습니다. 로지텍 66명(33.8%), 우팅 32명(16.4%), 레이저 22명(11.3%). 2023년 9%였던 자석축·아날로그 키보드는 2026년 확인 선수의 62%까지 늘었습니다.',
+         kw='CS2 프로 키보드, 카스2 키보드 추천, CS2 키보드 순위, 우팅 80HE, 로지텍 PRO X TKL RAPID, 래피드 트리거 CS2',
+         links=[('cs/keyboard/', 'CS2 프로 키보드 전체 순위'), ('compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'), ('guide/rapid-trigger-keyboard/', '래피드 트리거 키보드란?'), ('report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'), ('cs/sens/', 'CS2 프로 감도'), ('pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크')],
+         buys=[['키보드', '로지텍 PRO X TKL RAPID', '자석축 · 방향키 있음 · 2026-12-16 쿠팡 199,500원(화이트)', '로지텍 PRO X TKL RAPID', '쓰던 텐키리스 크기 그대로 자석축으로 가고 싶은 사람'],
+               ['키보드', '한성 TFG Magnetox 2XL', '래피드 트리거 · 한글 자판 · 2026-12-16 한성 공식몰 74,000원', '한성 TFG Magnetox 2XL', '기능부터 싸게 써 보고 싶은 사람'],
+               ['키보드', '레이저 헌츠맨 V3 프로 TKL 8KHz', '한글 자판(KR) · 2026-12-16 확인 쿠팡 281,290원', '레이저 헌츠맨 V3 프로 TKL', '한글 자판과 빠른 배송이 필요한 사람'],
+               ['키보드', '우팅 80HE', '방향키 있음 · 8,000Hz · 새 모델 80HE+는 공식몰 199.99달러(배송·세금 별도)', '우팅 80HE', '키마다 세밀하게 맞추며 오래 쓸 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>CS2 프로가 가장 많이 쓰는 키보드 브랜드는 로지텍입니다. 195명 중 66명(33.8%)이고, 2위 우팅은 32명(16.4%)입니다.</b> 발로란트·오버워치 2·에이펙스·레인보우 식스는 모두 우팅이 1위인데 CS2만 다릅니다. 그런데 브랜드보다 더 크게 움직인 것이 있습니다. <b>키가 얼마나 눌렸는지 재는 자석축·아날로그 키보드는 2023년에 확인된 선수 중 9.2%였는데, 2026년에는 62.1%입니다.</b> 그러니 브랜드만 보지 말고 이 방식인지도 함께 확인하세요.</p>
+<table class="gtab"><tr><th>순위</th><th>브랜드</th><th>인원</th><th>비율</th><th>가장 많은 모델</th></tr>
+<tr><td><b>1</b></td><td><b>로지텍</b></td><td><b>66명</b></td><td>33.8%</td><td>PRO X TKL RAPID 18명</td></tr>
+<tr><td><b>2</b></td><td><b>우팅</b></td><td>32명</td><td>16.4%</td><td>60HE 계열 17명, 80HE 14명</td></tr>
+<tr><td><b>3</b></td><td>레이저</td><td>22명</td><td>11.3%</td><td>헌츠맨 V3 프로 TKL 6명</td></tr>
+<tr><td><b>공동 4</b></td><td>하이퍼엑스</td><td>12명</td><td>6.2%</td><td>얼로이 FPS·오리진 각 5명</td></tr>
+<tr><td><b>공동 4</b></td><td>스틸시리즈</td><td>12명</td><td>6.2%</td><td>Apex Pro TKL 5명</td></tr>
+<tr><td><b>6</b></td><td>레드스퀘어</td><td>5명</td><td>2.6%</td><td>5명 모두 러시아 선수</td></tr></table>
+<p class="mut">2025년 1월 1일 이후에 장비가 확인됐고 키보드 모델까지 적힌 CS2 선수 195명 기준입니다. 2026년 12월 16일에 집계했습니다. 한 선수는 가장 최근 기록으로 한 번만 셌습니다. 나머지 46명은 24개 브랜드로 흩어져 있습니다.</p>
+<h2>4년 사이에 무엇이 바뀌었나</h2>
+<table class="gtab"><tr><th></th><th>2023년<br>(337명)</th><th>2024년<br>(334명)</th><th>2025년<br>(129명)</th><th>2026년<br>(66명)</th></tr>
+<tr><td><b>자석축·<br>아날로그</b></td><td>31명<br>9.2%</td><td>82명<br>24.6%</td><td>55명<br>42.6%</td><td><b>41명<br>62.1%</b></td></tr>
+<tr><td>로지텍</td><td>121명<br>35.9%</td><td>121명<br>36.2%</td><td>44명<br>34.1%</td><td>22명<br>33.3%</td></tr>
+<tr><td>우팅</td><td>15명<br>4.5%</td><td>34명<br>10.2%</td><td>20명<br>15.5%</td><td><b>12명<br>18.2%</b></td></tr>
+<tr><td>레이저</td><td>36명<br>10.7%</td><td>38명<br>11.4%</td><td>17명<br>13.2%</td><td>5명<br>7.6%</td></tr>
+<tr><td>하이퍼<br>엑스</td><td>54명<br>16.0%</td><td>41명<br>12.3%</td><td>9명<br>7.0%</td><td>3명<br>4.5%</td></tr></table>
+<p><b>로지텍은 비율이 그대로인데 속이 바뀌었습니다.</b> 자석축 모델인 PRO X TKL RAPID는 2024년 기록에 한 명도 없었습니다. 2025년에는 로지텍 44명 중 7명, 2026년에는 22명 중 <b>11명</b>입니다. 로지텍을 쓰는 선수 절반이 자석축인 셈입니다.</p>
+<p><b>하이퍼엑스는 가장 많이 줄었습니다.</b> 2017~2020년 기록에서는 507명 중 116명(22.9%)으로 1위였습니다. 2025년 이후 확인된 하이퍼엑스 12명 가운데 자석축·아날로그 모델을 쓰는 선수는 없습니다.</p>
+<p class="mut">조심할 점: 같은 선수들을 해마다 따라간 것이 아니라 그해에 확인된 선수들의 비율입니다. 장비를 바꿨을 때 기록이 고쳐지는 일이 많아 새 제품이 실제보다 많아 보일 수 있습니다. 2026년은 66명뿐이라 세 명만 바뀌어도 4.5%p가 움직입니다.</p>
+<h2>왜 CS2만 로지텍이 1위일까: 지역을 나눠 봤다</h2>
+<table class="gtab"><tr><th>게임 (2025년 이후)</th><th>1위</th><th>우팅 비율</th></tr>
+<tr><td>발로란트 (214명)</td><td>우팅 102명</td><td>47.7%</td></tr>
+<tr><td>에이펙스 (59명)</td><td>우팅 26명</td><td>44.1%</td></tr>
+<tr><td>오버워치 2 (67명)</td><td>우팅 29명</td><td>43.3%</td></tr>
+<tr><td>레인보우 식스 (88명)</td><td>우팅 27명</td><td>30.7%</td></tr>
+<tr><td><b>CS2 (195명)</b></td><td><b>로지텍 66명</b></td><td><b>16.4%</b></td></tr></table>
+<p>CS2 기록은 러시아(45명)와 브라질(34명) 선수가 40.5%를 차지합니다. 나라를 묶어 다시 세면 차이가 보입니다.</p>
+<table class="gtab"><tr><th>지역</th><th>로지텍</th><th>우팅</th></tr>
+<tr><td><b>유럽</b> (52명)</td><td>16명 · 30.8%</td><td><b>15명 · 28.8%</b></td></tr>
+<tr><td><b>러시아·브라질</b> (79명)</td><td><b>27명 · 34.2%</b></td><td>6명 · 7.6%</td></tr>
+<tr><td><b>그 밖</b> (64명)</td><td>23명 · 35.9%</td><td>11명 · 17.2%</td></tr></table>
+<p><b>유럽 선수만 보면 로지텍과 우팅이 한 명 차이입니다.</b> 로지텍은 어디서나 세 명 중 한 명쯤이고, 우팅은 지역에 따라 네 배 가까이 벌어집니다. 값이나 배송 때문일 수 있지만 기록에 이유는 적혀 있지 않아 여기까지만 말할 수 있습니다. 자석축·아날로그 비율은 유럽 51.9%, 러시아·브라질 51.9%로 같습니다. <b>방식은 비슷하게 퍼졌는데 많이 쓰는 브랜드가 달랐습니다.</b> 선수들이 그 기능 때문에 골랐는지는 확인하지 못했습니다.</p>
+<p class="mut">유럽은 EU 회원국과 영국·노르웨이·스위스·아이슬란드입니다.</p>
+<h2>다른 통계에서는 우팅이 1위다</h2>
+<p>해외 장비 사이트 프로세팅스는 CS2 선수 966명을 기준으로 <b>우팅 38.6%, 레이저 22.8%, 로지텍 18.1%</b>라고 적고 있습니다(2026-12-15 표). 우리 숫자와 순서가 다릅니다.</p>
+<p><b>센 사람이 다르기 때문입니다.</b> 확인한 시점이나 모델을 나누는 기준도 다를 수 있습니다. 우리 자료는 누구나 고치는 공개 위키에서 2025년 이후 확인된 기록만 쓰고, 러시아·브라질 선수가 40%를 넘습니다. 프로세팅스는 사이트가 따로 관리하는 선수 명단입니다. 어느 쪽이 전체 프로에 더 가까운지는 판단하기 어렵습니다. 두 통계에서 함께 확인되는 것은 <b>로지텍·우팅·레이저가 상위 세 브랜드</b>라는 점입니다. "CS2 프로는 다 우팅을 쓴다"도, "로지텍이 정답이다"도 이 숫자로는 말할 수 없습니다.</p>
+<h2>자석축이 CS2에서 하는 일</h2>
+<p>일반 키보드는 정해진 깊이를 지나야 눌림과 뗌이 바뀝니다. 자석축과 아날로그 광축은 깊이를 계속 재기 때문에, 손가락을 조금만 들어도 바로 뗀 것으로 처리하는 <b>래피드 트리거</b>를 쓸 수 있습니다. CS2는 멈춰야 총알이 똑바로 나가는 게임이라 A·D 키에서 손을 떼는 순간이 중요합니다.</p>
+<p><b>켜도 되는 것과 안 되는 것이 나뉩니다.</b> 밸브는 2024년 8월, A와 D를 같이 눌렀을 때 키보드가 알아서 한쪽을 떼어 주는 자동 입력을 공식 서버에서 감지해 <b>경기에서 내보낸다</b>고 발표했습니다.</p>
+<table class="gtab"><tr><th>기능</th><th>밸브 공식 서버</th></tr>
+<tr><td>래피드 트리거, 입력 깊이 조절</td><td><b>써도 됨</b></td></tr>
+<tr><td>레이저 스냅 탭, 우팅 스내피 태피·래피 스내피, 로지텍 키 우선순위 같은 동시 입력 처리(SOCD)</td><td><b>끄기</b> (켜면 쫓겨날 수 있음)</td></tr></table>
+<p><b>처음 값은 이렇게.</b> 우팅의 CS2 안내(2026년 4월)는 WASD 입력 깊이 0.7mm, 나머지 키 1.5mm, 래피드 트리거 감도 0.5mm에서 시작하라고 합니다. 래피드 트리거는 WASD에만 켜라고 합니다. 0.1mm로 시작하면 손을 얹기만 해도 눌려 오히려 불편합니다.</p>
+<h2>내 키보드, 바꿔야 할까</h2>
+<div class="armchk"><label>지금 쓰는 키보드 <select id="kb"><option value="0">로지텍 G PRO·G713·G715·G915</option><option value="1">로지텍 PRO X TKL RAPID</option><option value="2">우팅 60HE·80HE</option><option value="3">레이저 헌츠맨 V3 프로</option><option value="4">레이저 헌츠맨 V2·헌츠맨 미니</option><option value="5">하이퍼엑스 얼로이</option><option value="6">스틸시리즈 Apex Pro</option><option value="7">사무용·일반 키보드</option></select></label><div id="kr" aria-live="polite"></div></div>
+<script>(function(){var D=[['로지텍 일반 모델','48명','아니요','2025년 이후에도 로지텍 선수 66명 중 48명이 자석축이 아닌 모델을 씁니다. 고장 나지 않았다면 급하지 않습니다. 멈춰 쏘기가 늦다고 느낄 때 자석축을 보세요.'],['PRO X TKL RAPID','18명','예','이미 이 표에서 가장 많은 모델입니다. 새로 나온 PRO X2 RAPID로 바꿀 이유는 아직 기록에서 보이지 않습니다.'],['우팅 60HE·80HE','31명','예','우팅도 80HE를 쓰는 사람은 80HE+로 꼭 바꿀 필요가 없다고 안내합니다. WASD 설정부터 맞추세요.'],['헌츠맨 V3 프로','11명','예','공장 기본 프로필은 래피드 트리거가 꺼져 있습니다. 프로필에서 켰는지, 스냅 탭은 껐는지 확인하세요.'],['헌츠맨 V2·미니','7명','아니요','광축이지만 깊이를 재는 방식이 아니라 래피드 트리거가 안 됩니다. 이름이 비슷하니 V3인지 꼭 확인하세요. (헌츠맨 V2 아날로그는 깊이를 재는 다른 제품입니다.)'],['하이퍼엑스 얼로이','11명','아니요','한때 CS 프로 1위 브랜드였습니다. 지금 새로 산다면 같은 돈으로 자석축을 살 수 있는지 먼저 비교하세요.'],['Apex Pro','9명','예','깊이 조절이 됩니다. 나온 해에 따라 래피드 트리거 지원이 다를 수 있으니 설정 프로그램에서 메뉴가 있는지 보세요.'],['일반 키보드','집계 밖','아니요','마우스와 모니터가 이미 게임용이라면 다음 차례입니다. 처음이면 7만 원대 자석축으로 기능부터 써 보세요.']],s=document.getElementById('kb'),r=document.getElementById('kr');function k(){var d=D[+s.value];r.innerHTML='<p><b>'+d[0]+'</b> · 2025년 이후 CS2 프로 '+d[1]+' · 깊이 측정(자석축·아날로그): <b>'+d[2]+'</b></p><p>'+d[3]+'</p>'}s.addEventListener('change',k);k()})();</script>
+<h2>그래서 무엇을 살까</h2>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>값</th></tr>
+<tr><td>기능부터 싸게 써 본다</td><td><b>한성 TFG Magnetox 2XL</b></td><td>74,000원</td></tr>
+<tr><td>방향키가 있는 무난한 크기</td><td><b>로지텍 PRO X TKL RAPID</b></td><td>199,500원</td></tr>
+<tr><td>한글 자판과 빠른 배송</td><td>헌츠맨 V3 프로 TKL 8KHz</td><td>281,290원</td></tr>
+<tr><td>키마다 세밀하게 맞춘다</td><td>우팅 80HE·80HE+</td><td>공식몰 199.99달러부터(80HE+)</td></tr></table>
+<p class="mut">한성은 공식몰, 로지텍(화이트)과 레이저는 쿠팡 가격을 모아 보여 주는 사이트에서 2026년 12월 16일에 확인한 값입니다. 우팅은 배송비와 세금이 따로 붙습니다.</p>
+<p><b>로지텍 PRO X TKL RAPID.</b> PC게이머는 86점을 주며 래피드 트리거에 들어서기 좋은 값이라고 했고, 소리가 꽤 크다는 점을 단점으로 꼽았습니다. 스위치를 바꿔 끼울 수 없고, 래피드 트리거와 한 키에 두 동작을 넣는 기능을 함께 쓸 수 없습니다. 테크레이더는 5점에 3.5점을 주면서 키가 지나치게 민감하고 손목 받침 없이는 글쓰기가 불편했다고 적었습니다. 쿠팡 60일 평균이 204,188원, 최저가 179,550원이라 <b>18만 원대가 보이면 싼 편입니다.</b></p>
+<p><b>새 모델 PRO X2 RAPID는 기다려 봐도 됩니다.</b> 2026년 10월 리뷰가 나온 229달러짜리 유선 키보드입니다. 톰스가이드는 비싸고 더 싼 경쟁 제품이 기능이 많다며 선뜻 추천하지 못했고, 테크레이더는 5점에 4점을 줬지만 플라스틱 유선 제품치고 비싸다고 봤습니다. 우리 CS2 기록에는 아직 쓰는 선수가 없습니다.</p>
+<p><b>우팅 80HE는 세대가 바뀌는 중입니다.</b> 2026년 9월에 80HE+가 나왔고 기존 80HE는 값을 내렸지만 일부 모델은 재고가 없습니다. 우팅은 성능과 설정 기능은 같고 소리·타건감·부품이 달라졌다고 설명합니다. 한글이 적힌 자판은 없습니다.</p>
+<h2>이름을 아는 선수는 무엇을 쓰나</h2>
+<p><a href="/cs/zywoo/">ZywOo</a>는 ASUS ROG Falchion Ace HFX(2025-12-17 확인), <a href="/cs/niko/">NiKo</a>는 레이저 헌츠맨 V3 프로 TKL(2025-04-03), <a href="/cs/broky/">broky</a>는 우팅 60HE+(2026-03-07), <a href="/cs/matys/">matys</a>는 우팅 80HE(2025-12-04)입니다. 반대로 <a href="/cs/molodoy/">molodoy</a>는 자석축이 아닌 로지텍 G PRO X로 확인됐습니다(2025-11-07). <b>다섯 명이 쓰는 키보드가 모두 다릅니다.</b> 확인한 날이 지나 바뀌었을 수 있습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 60% 크기가 유리한가요?</b> CS2에서는 꼭 그렇지 않습니다. 우팅을 쓰는 선수만 봐도 발로란트는 60HE 계열 85명, 80HE 15명으로 작은 쪽이 압도적인데, CS2는 17명과 14명으로 비슷합니다. 낮은 감도로 마우스를 크게 움직인다면 작은 쪽이, 방향키와 F키를 쓴다면 80%나 텐키리스가 편합니다.</p>
+<p><b>Q. 자석축으로 바꾸면 실력이 오르나요?</b> 그렇게 말할 근거는 이 기록에 없습니다. 2026년에 확인된 66명 중에도 24명은 일반 키보드를 씁니다(1명은 방식 미확인). 키보드가 바꿔 주는 것은 손을 뗀 순간이 입력되는 시점이고, 조준과 판단은 그대로입니다.</p>
+<p><b>Q. 스냅 탭을 켰다가 쫓겨나면 계정이 정지되나요?</b> 밸브 발표문에는 경기에서 내보낸다고만 적혀 있습니다. 대회와 다른 서버는 규칙이 다르니 따로 확인하세요.</p>
+<p><b>Q. 한국 CS2 선수는요?</b> 2025년 이후 키보드까지 확인된 한국 선수가 없어 말할 수 없습니다.</p>
+<h2>집계 방법과 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/counterstrike/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) CS2 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-17~2026-12-15 확인분). "로지텍 Falchion Ace 75 HE"로 적힌 1명은 제품이 ASUS 것이라 ASUS로 옮겼습니다. 자석축·아날로그 여부는 모델 이름으로 나눴고, 확인하지 못한 3명(2025년 2명, 2026년 1명)은 어느 쪽에도 넣지 않았습니다. 후원 여부는 기록에 없습니다. 은퇴 선수 9명이 섞여 있습니다. 다른 통계: <a href="https://prosettings.net/guides/cs2-keyboard" rel="noopener nofollow" target="_blank">프로세팅스 CS2 키보드(966명)</a>. 게임 규칙·설정: <a href="https://www.dust2.us/news/51933/cs2-8-19-update-null-binds-snap-tap-and-jump-binds-banned-in-latest-update" rel="noopener nofollow" target="_blank">Dust2.us 밸브 발표(2024-08-19)</a>, <a href="https://wooting.io/post/wooting-cs2-guide-in-game-benefits-rapid-trigger-settings-and-pro-profiles" rel="noopener nofollow" target="_blank">우팅 CS2 안내(2026-04-09)</a>. 제품: <a href="https://pcgamer.com/hardware/gaming-keyboards/logitech-g-pro-x-tkl-rapid-review" rel="noopener nofollow" target="_blank">PC게이머 TKL RAPID</a>, <a href="https://www.techradar.com/nz/computing/keyboards/logitech-pro-x-tkl-rapid-gaming-keyboard-review" rel="noopener nofollow" target="_blank">테크레이더 TKL RAPID(2025-03-28)</a>, <a href="https://www.tomsguide.com/computing/keyboards/logitech-g-pro-x2-rapid-review" rel="noopener nofollow" target="_blank">톰스가이드 PRO X2 RAPID(2026-10-15)</a>, <a href="https://www.techradar.com/uk/computing/logitech-g-pro-x2-rapid-review" rel="noopener nofollow" target="_blank">테크레이더 PRO X2 RAPID(2026-10-19)</a>, <a href="https://wooting.io/post/wooting-80he-vs-80he-and-what-actually-changed" rel="noopener nofollow" target="_blank">우팅 80HE와 80HE+ 차이(2026-09-30)</a>. 가격: <a href="https://fallcent.com/product/?product_id=8497541045&amp;item_id=24595503549" rel="noopener nofollow" target="_blank">폴센트 로지텍(2026-12-16)</a>, 폴센트 레이저 TKL 검색 결과(2026-12-16 확인), <a href="https://wooting.io/products" rel="noopener nofollow" target="_blank">우팅 공식몰</a>. 프로장비노트가 키보드를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
