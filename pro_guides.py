@@ -160,7 +160,7 @@ dict(slug='vr-headset-guide', field='tech',
 <tr><td>링크 케이블 또는 빠른 공유기</td><td>PC VR을 같이 할 사람</td></tr>
 <tr><td>휴대용 케이스</td><td>들고 다니는 사람</td></tr></table>
 <h2>PC VR을 생각한다면</h2>
-<p>PC VR의 화질은 그래픽카드 성능이 가장 크게 좌우하고, 렌더링 해상도·렌즈·연결 방식(케이블 또는 무선)도 영향을 줍니다. 게임마다 요구 사양이 다르니, 하고 싶은 게임의 스팀 상점 페이지에서 'VR 요구 사항'을 먼저 확인하세요. 밸브가 내놓은 스팀 프레임처럼 스팀VR과 바로 이어지는 새 기기도 나오고 있지만, 국내 정식 판매 여부와 가격은 구매 시점에 꼭 확인해야 합니다.</p>
+<p>PC VR의 화질은 그래픽카드 성능이 가장 크게 좌우하고, 렌더링 해상도·렌즈·연결 방식(케이블 또는 무선)도 영향을 줍니다. 게임마다 요구 사양이 다르니, 하고 싶은 게임의 스팀 상점 페이지에서 'VR 요구 사항'을 먼저 확인하세요. 연결 방법 4가지와 게임 12개의 사양 집계는 <a href='/pro/tech/pc-vr-connection-gpu-guide/'>PC VR 연결 방법과 그래픽카드 사양</a>에 따로 정리했습니다. 밸브가 내놓은 스팀 프레임처럼 스팀VR과 바로 이어지는 새 기기도 나오고 있지만, 국내 정식 판매 여부와 가격은 구매 시점에 꼭 확인해야 합니다.</p>
 <h2>멀미를 줄이는 법</h2>
 <p>처음에는 10~15분씩 짧게 쓰고, 화면이 미끄러지듯 움직이는 게임보다 순간 이동 방식 게임으로 시작하세요. 눈 사이 거리를 정확히 맞추고, 기기를 얼굴에 단단히 고정하면 어지러움이 줄어듭니다. 어지러움을 느끼면 즉시 기기를 벗고, 증상이 완전히 사라질 때까지 사용을 멈추세요.</p>
 <h2>자주 묻는 질문</h2>
@@ -649,4 +649,89 @@ dict(slug='capture-card-guide', field='creator', date='2026-12-15',
 <p><b>Q. 화면이 검게 나와요.</b> PS5라면 HDCP부터 확인하고, 그다음 IN과 OUT을 바꿔 꽂지 않았는지, USB 단자가 3.0 이상인지 순서대로 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">가격: 쿠팡 검색 결과(2026-12-15 확인). 사양: <a href="https://www.avermedia.com/kr/product-detail/capture-card-GC311G2" rel="noopener" target="_blank">에버미디어 GC311G2</a>, <a href="https://www.avermedia.com/ko/product-detail/GC553G2" rel="noopener" target="_blank">에버미디어 GC553G2</a>, <a href="https://help.elgato.com/hc/en-us/articles/26022609172749" rel="noopener" target="_blank">엘가토 네오</a>, <a href="https://help.elgato.com/hc/en-us/articles/37196014096017-Elgato-Game-Capture-4K-S-Technical-Specifications" rel="noopener" target="_blank">엘가토 4K S</a>, <a href="https://help.elgato.com/hc/en-us/articles/23658118721421" rel="noopener" target="_blank">엘가토 4K X</a>, <a href="https://help.elgato.com/hc/en-us/articles/5293216945805-Elgato-Game-Capture-HD60-X-Technical-Specifications" rel="noopener" target="_blank">엘가토 HD60 X</a>, <a href="https://www.elgato.com/ca/en/explorer/products/capture/whats-the-difference-between-4k-s-and-game-capture-neo/" rel="noopener" target="_blank">엘가토 4K S와 네오 비교</a>, <a href="https://www.elgato.com/us/en/explorer/products/capture/what-is-the-difference-between-elgato-game-capture-4k-x-and-4k-pro/" rel="noopener" target="_blank">엘가토 4K X와 4K 프로 비교</a>, <a href="https://help.elgato.com/hc/en-us/articles/360041842611-Elgato-Capture-Devices-Device-comparison" rel="noopener" target="_blank">엘가토 전 제품 비교표</a>. 게임기: <a href="https://www.nintendo.com/kr/hardware/switch2/specs/" rel="noopener" target="_blank">닌텐도 스위치 2 사양</a>, <a href="https://nintendowire.com/news/2026/09/10/switch-2-finally-receives-vrr-in-docked-mode-in-console-update-23-0-0/" rel="noopener" target="_blank">닌텐도와이어 23.0.0 업데이트</a>, <a href="https://hothardware.com/news/nintendo-switch-2-update-finally-brings-vrr-tv-mode" rel="noopener" target="_blank">핫하드웨어 TV 모드 VRR 보도</a>, <a href="https://www.elgato.com/kr/ko/explorer/products/capture/whats-the-best-capture-card-for-nintendo-switch-2/" rel="noopener" target="_blank">엘가토 스위치 2 안내</a>, <a href="https://help.elgato.com/hc/ko/articles/360040482032-HDCP-%EB%B0%8F-Elgato-Game-Capture-%EA%B8%B0%EA%B8%B0" rel="noopener" target="_blank">엘가토 HDCP 안내</a>. 필요 여부·지연: <a href="https://obsproject.com/kb/game-capture-source" rel="noopener" target="_blank">OBS 게임 캡처 안내</a>, <a href="https://www.elgato.com/kr/ko/explorer/products/capture/do-you-need-a-capture-card-to-stream/" rel="noopener" target="_blank">엘가토 '캡처카드가 필요한가'</a>, <a href="https://pcgamer.com/hardware/capture-cards/elgato-game-capture-neo-review" rel="noopener" target="_blank">PC게이머 네오 리뷰</a>, <a href="https://wesbos.com/uses" rel="noopener" target="_blank">웨스 보스 장비 목록</a>. 데이터 양과 파일 크기는 프로장비노트가 직접 계산했습니다.</p>'''),
+]
+
+GUIDES += [
+dict(slug='pc-vr-connection-gpu-guide', field='tech', date='2026-12-15',
+ title='PC VR 연결 방법과 그래픽카드 사양 — 링크 케이블·에어링크·스팀링크 비교',
+ desc='퀘스트를 PC에 연결하는 4가지 방법과 필요한 그래픽카드를 정리했습니다. VR 게임 12개의 스팀 공식 사양 집계, 화소 부담 계산, 내 그래픽카드 확인 도구, 2026년 12월 쿠팡 판매가 포함.',
+ refs=[],
+ buys=[['케이블', '유그린 US551 VR 케이블 5m (C to C)', 'USB 5Gbps · 2026-12-15 쿠팡 24,900원', '유그린 US551 VR 케이블 5m', 'PC에 USB-C 단자가 있고 선으로 안정적으로 쓸 사람'], ['공유기', '티피링크 Archer AXE75 (Wi-Fi 6E)', '6GHz 지원 · 2026-12-15 쿠팡 168,560원', '티피링크 Archer AXE75', '아파트처럼 주변 와이파이가 많은 곳에서 무선으로 쓸 사람'], ['그래픽카드', 'ASUS DUAL RTX 5060 EVO OC 8GB', '그래픽 메모리 8GB · 2026-12-15 쿠팡 690,000원', 'ASUS DUAL RTX 5060 EVO', '비트 세이버·알릭스처럼 사양이 낮은 게임 위주'], ['그래픽카드', 'XFX 라데온 RX 9060 XT SWIFT 16GB', '그래픽 메모리 16GB · 2026-12-15 쿠팡 792,950원', 'XFX RX 9060 XT SWIFT 16GB', 'VRChat처럼 그래픽 메모리를 많이 쓰고 스팀링크로 연결할 사람'], ['그래픽카드', 'MSI RTX 5070 벤투스 2X OC 12GB', '그래픽 메모리 12GB · 2026-12-15 쿠팡 1,379,000원', 'MSI RTX 5070 벤투스 2X OC', '최신 VR 게임을 높은 해상도로 하려는 사람'], ['단독형 VR', '메타 퀘스트 3S', 'PC 없이도 쓰고, 케이블·무선으로 PC에도 연결', '메타 퀘스트 3S', '헤드셋부터 사야 하는 사람']],
+ body='''<h2>핵심 결론</h2>
+<p><b>집에 5GHz 공유기가 이미 있다면 연결에는 큰돈이 들지 않습니다. 돈은 그래픽카드에 듭니다.</b> 퀘스트 시리즈는 2만 원대 USB 케이블 하나로 PC에 연결되고, PC를 공유기에 랜선으로 꽂을 수 있다면 무료 앱 스팀링크로 무선 연결도 됩니다. 처음이라면 <b>스팀링크 무선 → 끊기면 케이블</b> 순서로 시험해 보세요. 그래픽카드는 게임의 최소 사양만 보고 고르면 안 됩니다. VR은 화면 두 개를 초당 90번씩 그려야 해서, 같은 카드라도 모니터로 할 때보다 부담이 훨씬 큽니다.</p>
+<h2>연결 방법 4가지 비교</h2>
+<table class="gtab"><tr><th>방법</th><th>선</th><th>필요한 것</th><th>잘 맞는 사람</th></tr>
+<tr><td><b>링크 케이블</b><br>(메타 호라이즌 링크)</td><td>유선</td><td>USB 5Gbps 데이터 케이블(3m 이상 권장), 메타가 지원하는 그래픽카드</td><td>앉아서 하는 게임, 공유기가 먼 집</td></tr>
+<tr><td><b>에어링크</b><br>(메타 호라이즌 링크)</td><td>무선</td><td>PC는 랜선, 헤드셋은 5GHz 이상 와이파이, 메타가 지원하는 그래픽카드</td><td>메타 PC 앱에서 산 게임이 있는 사람</td></tr>
+<tr><td><b>스팀링크</b><br>(밸브 무료 앱)</td><td>무선<br>(유선 추가됨)</td><td>스팀·스팀VR, 5GHz 와이파이</td><td>스팀 게임만 하는 대부분의 사람</td></tr>
+<tr><td><b>버추얼 데스크톱</b><br>(유료 앱)</td><td>무선</td><td>PC는 랜선, 5GHz 공유기, GTX 970 이상</td><td>화질 단계와 압축 방식을 직접 조절하고 싶은 사람</td></tr></table>
+<p><b>2026년 가을에 바뀐 점이 있습니다.</b> 스팀링크는 원래 무선 전용이었지만, 밸브는 10월 21일 공개한 스팀VR 2.18 정식판 공지에 퀘스트의 USB 유선 연결을 추가했다고 적었습니다. 헤드셋의 스팀링크 앱도 최신 버전이어야 합니다. 선을 꽂아도 헤드셋이 인터넷에 연결돼 있어야 한다는 사용자 보고가 있으니, 와이파이는 켜 두세요. '스팀링크는 무선만 된다'고 적힌 글은 이 업데이트 전에 쓴 것입니다.</p>
+<p><b>버추얼 데스크톱은 사는 곳을 조심하세요.</b> 스팀에서 파는 '버추얼 데스크톱 클래식'(26,500원)은 리프트·바이브·인덱스 같은 PC 연결형 헤드셋용입니다. 퀘스트에서 쓰려면 헤드셋 안의 메타 스토어에서 사야 합니다.</p>
+<h2>내 그래픽카드로 되는지 확인하기</h2>
+<div class="armchk"><p>그래픽카드와 하고 싶은 게임을 고르면, 쓸 수 있는 연결 방법과 화질 단계, 게임 사양 충족 여부를 보여 줍니다. (데스크톱용 카드 기준)</p>
+<label>그래픽카드 <select id="vg"></select></label>
+<label>하고 싶은 게임 <select id="vm"></select></label>
+<label>PC와 공유기 <select id="vn"><option value="1">랜선으로 연결돼 있음</option><option value="0">PC도 와이파이로 씀</option></select></label>
+<div id="vres" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},G=[['GTX 1060 3GB · GTX 1650',0,2,-1,0,1],['GTX 970 (4GB)',1,1,0,1],['GTX 1060 6GB',1,1,0,2],['GTX 1070 · GTX 1660 Ti',1,1,1,3],['RTX 2060',1,1,1,4],['RTX 2070',1,1,2,5],['RTX 3070 · RTX 5060',1,1,3,7],['RTX 3080',1,1,3,8],['RTX 3090 · RTX 5070',1,1,4,9],['RTX 4090',1,1,5,10],['라데온 RX 9060 XT',3,1,-1,-1],['인텔 아크',0,3,-1,-1]],T=[['포테이토','1440×1536',0.8],['로우','1728×1824',1.1],['미디엄','2016×2112',1.5],['하이','2496×2592',2.3],['울트라','2688×2784',2.7],['갓라이크','3072×3216',3.6]],M=[['비트 세이버',0,2],['VRChat',1,-1],['본웍스',2,4.5],['스카이림 VR',1,3],['하프라이프: 알릭스',2,-1],['워킹 데드: 세인츠 & 시너스',2,3],['블레이드 앤 소서리',3,5],['본랩',3,5],['파블로프',3,6],['인투 더 라디우스 2',4,8],['애리조나 선샤인 2',5,-1],['메트로 어웨이크닝',5,-1]];G.forEach(function(x,i){g('vg').add(new Option(x[0],i))});M.forEach(function(x,i){g('vm').add(new Option(x[0],i))});g('vg').value=6;g('vm').value=4;function k(){var c=G[g('vg').value],m=M[g('vm').value],w=g('vn').value==='1',h='';h+='<p><b>메타 링크·에어링크:</b> '+['메타가 지원하지 않는 카드입니다.','지원 목록에 있습니다.','','메타 공식 목록에 이 이름이 없습니다(9000번대는 RX 9070·9070 XT만 적혀 있음).'][c[1]]+'</p>';h+='<p><b>스팀링크:</b> '+['','최소 사양을 넘습니다.','최소 사양(GTX 970)에 못 미치거나 비슷해 권하지 않습니다.','스팀VR 2.19부터 지원합니다. 다만 사용 사례가 아직 적습니다.'][c[2]]+'</p>';if(c[3]>=0){var t=T[c[3]];h+='<p><b>버추얼 데스크톱 권장 단계:</b> '+t[0]+' (한쪽 눈 '+t[1]+'). 90Hz로 그리면 4K 60프레임의 약 '+t[2]+'배 화소입니다.</p>'}else h+='<p><b>화질 단계:</b> 권장표에 없는 카드라 낮은 단계부터 올려 보세요.</p>';if(c[4]<0)h+='<p><b>'+m[0]+':</b> 스팀 사양표가 엔비디아 카드 위주라 자동 판정하지 않았습니다. 상점 페이지를 확인하세요.</p>';else h+='<p><b>'+m[0]+':</b> '+(c[4]<m[1]?'스팀 최소 사양에 못 미칩니다.':m[2]<0?'최소 사양을 넘습니다. 권장 사양은 스팀에 적혀 있지 않습니다.':c[4]>=m[2]?'권장 사양까지 넘습니다.':'최소는 넘지만 권장에는 못 미칩니다. 해상도를 낮춰 시작하세요.')+'</p>';if(!w)h+='<p><b>먼저 할 일:</b> PC까지 와이파이면 무선 화면이 끊기기 쉽습니다. 랜선을 연결할 수 없다면 케이블 방식을 쓰세요.</p>';g('vres').innerHTML=h}['vg','vm','vn'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">화질 단계는 VR 디스코드 커뮤니티의 버추얼 데스크톱 안내서에 적힌 카드(GTX 970·1070, RTX 2070·3070·3090·4090)를 기준으로, 표에 없는 카드는 바로 아래 단계에 넣었습니다. RTX 5060은 RTX 3070과, RTX 5070은 RTX 3090과 성능이 비슷하다는 비교 자료에 따라 같은 칸에 두었습니다. 모니터 게임에서 잰 값이라 VR에서는 차이가 날 수 있습니다.</p>
+<h2>VR이 그래픽카드를 더 힘들게 하는 이유 (직접 계산)</h2>
+<p>카드가 1초에 그려야 하는 화소 수는 가로 × 세로 × 2(양쪽 눈) × 초당 횟수입니다. 버추얼 데스크톱의 퀘스트 3 해상도 단계로 계산해 4K 60프레임 게임과 비교했습니다.</p>
+<table class="gtab"><tr><th>단계</th><th>안내서 권장 카드</th><th>양쪽 눈 화소</th><th>90Hz일 때<br>4K 60프레임 대비</th></tr>
+<tr><td>로우</td><td>GTX 1070 / RX 5500 XT</td><td>630만</td><td>1.1배</td></tr>
+<tr><td>미디엄</td><td>RTX 2070 / RX 5700 XT</td><td>852만</td><td>1.5배</td></tr>
+<tr><td>하이</td><td>RTX 3070 / RX 6800 XT</td><td>1,294만</td><td><b>2.3배</b></td></tr>
+<tr><td>울트라</td><td>RTX 3090 / RX 6950 XT</td><td>1,497만</td><td>2.7배</td></tr>
+<tr><td>갓라이크</td><td>RTX 4090</td><td>1,976만</td><td>3.6배</td></tr></table>
+<p>화소 수가 곧 게임 속도는 아닙니다. VR 게임은 그래픽을 단순하게 만든 경우가 많아 실제로는 이보다 가볍게 돌아가기도 합니다. 그래도 방향은 분명합니다. 끊길 때 가장 먼저 낮출 것은 그림자 옵션이 아니라 <b>렌더링 해상도</b>입니다. '하이'에서 '미디엄'으로 한 단계만 내려도 그릴 화소가 34% 줄어듭니다.</p>
+<h2>VR 게임 12개의 스팀 공식 사양을 모아 보니</h2>
+<p>2026년 12월 15일 스팀 상점에 적힌 사양을 그대로 옮겼습니다.</p>
+<table class="gtab"><tr><th>게임</th><th>최소 그래픽카드</th><th>권장 그래픽카드</th><th>최소 램</th></tr>
+<tr><td>비트 세이버</td><td>GTX 960</td><td>GTX 1060</td><td>4GB</td></tr>
+<tr><td>VRChat</td><td>GTX 970 / R9 290</td><td>표기 없음</td><td>4GB</td></tr>
+<tr><td>스카이림 VR</td><td>GTX 970 / RX 480 8GB</td><td>GTX 1070 / 베가 56</td><td>8GB</td></tr>
+<tr><td>하프라이프: 알릭스</td><td>GTX 1060 / RX 580 (6GB)</td><td>표기 없음</td><td>12GB</td></tr>
+<tr><td>본웍스</td><td>GTX 1060 / 970</td><td>GTX 1080 / RTX 2060 슈퍼</td><td>8GB</td></tr>
+<tr><td>워킹 데드: 세인츠 & 시너스</td><td>GTX 1060 / RX 480</td><td>GTX 1070 / 베가 56</td><td>8GB</td></tr>
+<tr><td>본랩</td><td>GTX 1070 / 1660 Ti (6GB)</td><td>RTX 2070 / 2060 슈퍼</td><td>8GB</td></tr>
+<tr><td>블레이드 앤 소서리</td><td>GTX 1070</td><td>RTX 2070</td><td>8GB</td></tr>
+<tr><td>파블로프</td><td>GTX 1070</td><td>RTX 2080</td><td>8GB</td></tr>
+<tr><td>인투 더 라디우스 2</td><td>RTX 2060</td><td><b>RTX 3080</b></td><td>16GB</td></tr>
+<tr><td>애리조나 선샤인 2</td><td><b>RTX 2070</b> (8GB 이상)</td><td>표기 없음</td><td>16GB</td></tr>
+<tr><td>메트로 어웨이크닝</td><td><b>RTX 2070</b> (8GB)</td><td>표기 없음</td><td>16GB</td></tr></table>
+<p><b>첫째, 12개 중 9개는 GTX 1070이면 그래픽카드 최소 사양을 채웁니다.</b> CPU와 램도 맞아야 하고 쾌적하다는 뜻은 아니지만, 오래된 카드가 있다면 새로 사기 전에 케이블만 사서 시험해 볼 만합니다.</p>
+<p><b>둘째, RTX 20번대를 최소로 요구하는 3개는 램도 모두 16GB부터입니다.</b> 최신 게임을 할 계획이라면 그래픽카드만 바꿔서는 부족할 수 있습니다.</p>
+<p><b>셋째, 오래된 게임의 최소 사양은 옛날 헤드셋 기준입니다.</b> 본웍스는 사양란에 리프트 CV1·초기 바이브 기준이라고 직접 적어 두었습니다. 그 헤드셋의 화면은 양쪽 합쳐 약 259만 화소인데 퀘스트 3S는 약 703만 화소로 2.7배입니다. 최소 사양에 딱 맞는 카드라면 해상도를 낮춰야 한다고 보세요.</p>
+<h2>구매 기준 4가지</h2>
+<p><b>1. 메타 지원 목록부터 봅니다.</b> 메타는 RTX 20번대(2050 제외)부터 50번대까지와 GTX 970·1060 6GB·1070·1080·1650 슈퍼·1660·1660 Ti를 지원한다고 안내합니다. GTX 1060 3GB, GTX 1650, 인텔 아크는 지원하지 않고, 노트북용 RTX 3050과 3050 Ti는 권하지 않습니다. 라데온 9000번대는 RX 9070과 9070 XT만 이름이 적혀 있습니다. 목록에 없는 카드는 스팀링크나 버추얼 데스크톱으로 쓸 생각을 하고 사야 합니다.</p>
+<p><b>2. 그래픽 메모리는 하는 게임에 맞춥니다.</b> 일본의 한 VRChat 이용자가 같은 RX 9060 XT의 8GB와 16GB판을 퀘스트 3로 비교한 글을 보면, 사람이 적은 가벼운 월드에서는 차이가 거의 없었습니다. 하지만 약 30명이 모인 월드를 최고 화질로 돌리자 16GB판은 약 14GB까지 썼고, 8GB판은 넘친 만큼 PC 램을 끌어다 썼습니다. VRChat 모임이 목적이면 16GB, 비트 세이버나 알릭스 위주라면 8GB로 시작해도 됩니다.</p>
+<p><b>3. 케이블은 속도와 단자 모양을 확인합니다.</b> 메타는 전원과 데이터를 함께 보내는 케이블을 쓰라고 안내하고, 길이는 움직이기 편하게 3m 이상을 권합니다. 충전 전용 케이블은 연결되지 않습니다. 상품명에서 'USB 3.2 Gen1'이나 '5Gbps'를 찾고, 내 PC 단자가 넓적한 A형인지 작은 C형인지 보고 고르세요.</p>
+<p><b>4. 무선은 공유기보다 랜선이 먼저입니다.</b> 버추얼 데스크톱은 PC를 5GHz 공유기에 유선으로 연결하라고 요구하고, 스팀링크도 PC 유선 연결을 권장합니다. 비싼 공유기를 사기 전에 랜선(3m 3천 원대)부터 꽂아 보세요.</p>
+<h2>케이블로 연결하면 원본 화질일까 (직접 계산)</h2>
+<p>아닙니다. 퀘스트 3S 화면(한쪽 1832×1920)을 90Hz로 압축 없이 보내려면 초당 약 7.6Gb가 필요합니다(한 점 12비트 기준). USB 5Gbps 선이 실제로 나르는 양은 많아야 4Gb라서, <b>케이블도 영상을 압축해 보냅니다.</b> 무선은 더 많이 압축합니다. 안내서가 제시한 퀘스트 3의 HEVC 최대치 200Mbps로 보내면 약 38분의 1로 줄이는 셈입니다. 그래서 케이블의 장점은 '무압축'이 아니라 <b>끊김이 적고 충전이 같이 된다</b>는 점입니다.</p>
+<p>무선으로 200Mbps를 한 시간 쓰면 90GB가 오가지만, 집 안 공유기와 헤드셋 사이를 오가는 양이라 인터넷 요금제 데이터와는 관계가 없습니다.</p>
+<h2>그래픽카드 가격과 선택 (쿠팡 2026-12-15)</h2>
+<table class="gtab"><tr><th>그래픽카드</th><th>메모리</th><th>새 제품 최저가</th><th>메타 공식 목록</th></tr>
+<tr><td>RTX 5050</td><td>8GB</td><td>619,000원</td><td>있음</td></tr>
+<tr><td>RTX 5060</td><td>8GB</td><td>670,000원</td><td>있음</td></tr>
+<tr><td>RX 9060 XT</td><td>16GB</td><td>792,950원</td><td><b>이름 없음</b></td></tr>
+<tr><td>RTX 5060 Ti</td><td>16GB</td><td>1,279,000원</td><td>있음</td></tr>
+<tr><td>RTX 5070</td><td>12GB</td><td>1,379,000원</td><td>있음</td></tr></table>
+<p class="mut">국내 배송 새 제품 중 검색 결과 최저가이며, 중고와 해외 배송 상품은 뺐습니다. 배송비와 쿠폰은 넣지 않았습니다.</p>
+<p><b>RTX 5050은 고를 이유가 약합니다.</b> 5만 1,000원만 더하면 RTX 5060입니다. <b>RTX 5060 Ti 16GB는 애매합니다.</b> 10만 원을 더하면 한 등급 위인 RTX 5070이고, 메모리 16GB만 필요하면 RX 9060 XT가 48만 6,050원 쌉니다. <b>RTX 5070은 RTX 5060의 2.1배 값</b>인데, 테크스팟의 세대별 비교를 이어 계산하면 1440p 모니터 게임 성능은 약 1.5배입니다(5070은 4070보다 20%, 4070은 3070보다 27% 빠르고, 5060은 3070과 비슷하다는 결과를 곱한 값이며 VR에서 잰 값은 아닙니다). 하고 싶은 게임이 위 표의 아래쪽 3개가 아니라면 RTX 5060부터 시작하는 편이 돈값을 합니다.</p>
+<h2>연결 순서</h2>
+<p><b>스팀링크(무선):</b> PC를 공유기에 랜선으로 연결 → PC에 스팀과 스팀VR 설치 → 헤드셋 메타 스토어에서 스팀링크 설치 → 같은 공유기의 5GHz 와이파이에 헤드셋 연결 → 앱에서 PC를 고르고 화면의 코드로 짝짓기.</p>
+<p><b>링크 케이블:</b> PC에 메타 호라이즌 링크 설치 → USB 3.0 단자에 케이블 연결 → 헤드셋 빠른 설정에서 '링크' 선택 → 내 PC를 고르고 실행. 스팀 게임은 이 상태에서 스팀VR을 켜면 됩니다.</p>
+<p><b>에어링크:</b> 같은 '링크' 메뉴에서 에어링크 사용을 켜고 PC와 코드를 맞춥니다. 로드투VR은 공유기를 헤드셋과 같은 방에 두고, 중계기를 쓰는 메시 와이파이는 피하라고 권합니다.</p>
+<h2>끊기거나 흐릴 때 확인 순서</h2>
+<p><b>1)</b> PC가 랜선으로 연결됐는지 봅니다. <b>2)</b> 헤드셋이 2.4GHz가 아니라 5GHz나 6GHz에 붙었는지 봅니다. <b>3)</b> 렌더링 해상도를 한 단계 내립니다. 좋아지면 그래픽카드가 벅찼을 가능성이 큽니다. <b>4)</b> 해상도를 내려도 그대로면 전송 속도(비트레이트)를 낮춥니다. 좋아지면 와이파이나 영상 압축 쪽이 원인일 가능성이 큽니다. <b>5)</b> 그래도 안 되면 케이블로 바꿔 비교합니다. 이 순서대로 하면 공유기를 살지 그래픽카드를 살지 가릴 수 있습니다.</p>
+<h2>상황별 추천</h2>
+<p><b>GTX 1070 이상 카드가 이미 있음:</b> 스팀링크부터 무료로 시험하고, 끊기면 2만 원대 케이블. <b>비트 세이버·알릭스 위주로 새로 맞춤:</b> RTX 5060. <b>VRChat 모임이 목적:</b> RX 9060 XT 16GB와 스팀링크 또는 버추얼 데스크톱. <b>메트로·인투 더 라디우스 2 같은 최신 게임:</b> RTX 5070과 램 16GB 이상. <b>아직 헤드셋이 없음:</b> <a href="/pro/tech/vr-headset-guide/">VR 기기 고르는 법</a>부터 보세요.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 노트북으로도 되나요?</b> 됩니다. 다만 같은 이름이라도 노트북용 그래픽카드는 전력 제한 때문에 더 느립니다. 메타는 노트북용 RTX 3050을 권하지 않습니다. 새로 살 계획이면 <a href="/pro/tech/ai-laptop-guide/">노트북 그래픽카드 전력 표</a>도 함께 보세요.</p>
+<p><b>Q. 인텔 아크로 PC VR이 되나요?</b> 메타 링크는 지원하지 않습니다. 스팀링크는 2026년 12월 1일 나온 스팀VR 2.19부터 인텔 아크를 지원합니다. 다만 인텔 안내 페이지는 11월 말까지 아크의 VR을 지원하지 않는다고 적고 있었고 사용 후기도 적어서, VR 때문에 새로 살 카드로는 권하지 않습니다.</p>
+<p><b>Q. 스팀 프레임을 기다려야 하나요?</b> 밸브의 스팀 프레임은 2026년 9월 14일 미국 등에 먼저 나왔고 256GB가 1,059달러입니다. PC에 꽂는 6GHz 무선 어댑터가 함께 들어 있어 공유기 걱정이 줄어드는 것이 장점입니다. 하지만 12월 6일 확인된 자료까지 한국 출시일과 원화 가격은 나오지 않았습니다.</p>
+<p><b>Q. 윈도우 10이어도 되나요?</b> 메타 호라이즌 링크와 스팀링크 모두 윈도우 10을 지원한다고 안내합니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">연결·지원 카드: <a href="https://www.meta.com/help/quest/140991407990979/" rel="noopener" target="_blank">메타 호라이즌 링크 PC 요구 사양</a>, <a href="https://www.meta.com/experiences/steam-link/5841245619310585/" rel="noopener" target="_blank">메타 스토어 스팀링크</a>, <a href="https://steamcommunity.com/app/250820/allnews/" rel="noopener" target="_blank">스팀VR 2.18 공지</a>, <a href="https://store.steampowered.com/news/app/250820/view/683019904491719692" rel="noopener" target="_blank">스팀VR 2.19 공지</a>, <a href="https://www.vrdesktop.net/" rel="noopener" target="_blank">버추얼 데스크톱 공식</a>, <a href="https://roadtovr.com/oculus-quest-pc-requirements-oculus-link-minimum-specs/" rel="noopener" target="_blank">로드투VR 링크 안내(2026-07-30)</a>, <a href="https://www.owl3d.com/guides/connect-meta-quest-to-pc" rel="noopener" target="_blank">Owl3D 연결 순서</a>, <a href="https://tech-insider.org/steam-link-vr-quest-setup-2026/" rel="noopener" target="_blank">테크인사이더 유선 스팀링크</a>. 화질 단계: <a href="https://vrdiscord.com/guides/quest-wireless/virtualdesktop.html" rel="noopener" target="_blank">VR 디스코드 버추얼 데스크톱 안내서</a>. 카드 성능: <a href="https://www.techspot.com/review/2992-nvidia-geforce-rtx-5060/" rel="noopener" target="_blank">테크스팟 RTX 5060</a>, <a href="https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/" rel="noopener" target="_blank">테크스팟 RTX 70번대 비교</a>, <a href="https://technical.city/en/video/GeForce-RTX-3090-vs-GeForce-RTX-5070" rel="noopener" target="_blank">테크니컬시티 3090·5070</a>, <a href="https://note.com/jackvrclove/n/ne0bbdcde5fdd?hl=en" rel="noopener" target="_blank">VRChat 8GB·16GB 비교(2025-08-10)</a>. 인텔·스팀 프레임: <a href="https://vr.org/articles/steam-link-intel-arc-support-steamvr-2-19-5-beta-b580-owner-test-2026" rel="noopener" target="_blank">VR.org 인텔 아크</a>, <a href="https://vr.org/steam-frame" rel="noopener" target="_blank">VR.org 스팀 프레임(2026-12-06)</a>. 게임 사양은 스팀 상점 각 게임 페이지, 가격은 쿠팡 검색 결과(모두 2026-12-15 확인)입니다. 화소·전송량·가격 비교는 프로장비노트가 직접 계산했습니다.</p>'''),
 ]
