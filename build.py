@@ -2097,6 +2097,11 @@ def main():
     shutil.copytree(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'img'), os.path.join(OUT, 'img'), dirs_exist_ok=True)
     items = [(f'{ROOT}{GAME_SHORT[g]}/', f'{GAMES[g]} 프로 선수 장비 모음', f'{GAMES[g]} 프로게이머가 쓰는 마우스·키보드·모니터와 많이 쓰는 장비 순위') for g in GAMES]
     recent = sorted([p for p in pages if p['date'][:4].isdigit()], key=lambda p: p['date'], reverse=True)[:60]
+    try:
+        import pro_guides as _pg
+        items = [(f"{ROOT}pro/{g['field']}/{g['slug']}/", g['title'], g['desc']) for g in reversed(_pg.GUIDES)] + items
+    except Exception as e:
+        print('rss guides skip', e)
     items += [(url(p), f"{p['id']} 장비 — {GAMES[p['game']]}", ', '.join(p['gear'][k]['full'] for k, _ in SLOTS if k in p['gear'])) for p in recent]
     rss = '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>' + SITE + '</title><link>' + BASE + '</link><description>프로게이머 마우스·키보드·모니터 장비 모음</description><language>ko</language>\n' + ''.join(f'<item><title>{esc(t)}</title><link>{ORIGIN}{u}</link><description>{esc(d)}</description></item>\n' for u, t, d in items) + '</channel></rss>\n'
     open(os.path.join(OUT, 'rss.xml'), 'w', encoding='utf-8').write(rss)
