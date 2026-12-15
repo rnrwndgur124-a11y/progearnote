@@ -303,4 +303,122 @@ dict(slug='wireless-mic-guide', field='creator', date='2026-12-15',
 <p><b>Q. 윈드스크린이 있으면 바람 소리가 완전히 없어지나요?</b> 아닙니다. 톰스 가이드의 DJI 마이크 3 시험에서는 강한 맞바람에 털 윈드스크린과 노이즈 캔슬링을 함께 써도 막지 못했습니다. 바람을 등지거나 옷깃 안쪽에 다는 것도 함께 써 보세요.</p>
 <p><b>Q. 블루투스 이어폰 마이크로 대신하면 안 되나요?</b> 시험 삼아 찍는 데는 괜찮지만, 통화용으로 소리를 압축하는 경우가 많아 목소리가 얇게 들리기 쉽습니다.</p>
 <p><b>Q. 해외 직구 제품을 사도 되나요?</b> 무선 기기라 국내 인증(KC) 표시와 국내 사후 지원을 먼저 확인하세요. 나라마다 쓸 수 있는 주파수가 다릅니다.</p>'''),
+
+dict(slug='ai-laptop-guide', field='tech', date='2026-12-15',
+ title='AI 작업용 노트북 고르는 법 — GPU·NPU·RAM 중 무엇이 먼저일까',
+ desc='AI 노트북은 NPU 숫자보다 하려는 작업과 메모리 용량이 먼저입니다. RTX 50 노트북 GPU 메모리 비교표, AI 모델 크기별 필요 메모리 계산기로 정리했습니다.',
+ refs=[('kent-c-dodds', '맥북'), ('dhh', '프레임워크'), ('charlie-puth', '맥북')],
+ buys=[['노트북', 'RTX 5060 노트북', '쿠팡 검색 결과 · 그래픽 메모리 8GB, RAM 32GB 구성인지 확인', 'RTX 5060 노트북', '8B급 모델과 그림 생성을 가볍게 시작하는 사람'], ['노트북', 'RTX 5070 Ti 노트북', '쿠팡 검색 결과 · 그래픽 메모리 12GB, GPU 전력(W) 확인', 'RTX 5070 Ti 노트북', '14B급 모델·그림 생성을 자주 하는 사람'], ['노트북', '맥북 에어 M5', '쿠팡 검색 결과 · 통합 메모리 24GB 이상 구성 확인', '맥북 에어 M5 24GB', '가볍게 들고 다니며 문서·코딩에 AI를 쓰는 사람'], ['노트북', '맥북 프로 14 M6', '쿠팡 검색 결과 · 기본 16GB, 최대 32GB', '맥북 프로 14 M6', '맥에서 편집과 로컬 AI를 함께 하는 사람'], ['노트북', '코파일럿+ PC (RAM 32GB)', '쿠팡 검색 결과 · NPU 40TOPS 이상인지 확인', '코파일럿 플러스 PC 노트북 32GB', '윈도우 AI 기능과 긴 배터리가 중요한 사람']],
+ body='''<h2>핵심 결론</h2>
+<p><b>챗GPT·클로드·제미나이를 웹에서 쓰는 게 전부라면 비싼 'AI 노트북'은 필요 없습니다.</b> 계산은 회사 서버가 하니 RAM 16GB 이상인 보통 노트북이면 충분합니다. 비싼 부품이 필요한 때는 인터넷 없이 내 노트북에서 AI 모델을 직접 돌릴 때(로컬 AI)이고, 이때 순서는 <b>① 그래픽 메모리(VRAM) 또는 맥의 통합 메모리 → ② RAM → ③ NPU</b>입니다. 광고에 가장 크게 적힌 NPU가 실제로는 가장 뒤입니다.</p>
+<h2>먼저 내 작업부터 고르세요</h2>
+<table class="gtab"><tr><th>하려는 일</th><th>중요한 부품</th><th>권하는 최소 구성</th></tr>
+<tr><td>챗GPT·클로드 웹 사용, 문서 작업</td><td>배터리·화면·무게</td><td>RAM 16GB</td></tr>
+<tr><td>윈도우 AI 기능(리콜 등)</td><td>NPU 40TOPS 이상</td><td>코파일럿+ PC, RAM 16GB</td></tr>
+<tr><td>AI 코딩 도구(클라우드 방식) + 개발</td><td>RAM·CPU</td><td>RAM 32GB</td></tr>
+<tr><td>내 노트북에서 대화 AI 돌리기(8B급)</td><td>그래픽 메모리</td><td>VRAM 8GB 또는 맥 통합 메모리 16~24GB</td></tr>
+<tr><td>14B급 모델, 그림 생성</td><td>그래픽 메모리</td><td>VRAM 12GB 이상</td></tr>
+<tr><td>30B급 이상 모델, 영상 생성</td><td>그래픽 메모리</td><td>VRAM 24GB 또는 통합 메모리 48GB 이상</td></tr></table>
+<p class="mut">최소 구성은 아래 자료를 바탕으로 편집팀이 정한 기준이고, 대화 AI는 4비트로 압축한 모델을 기준으로 했습니다. 그림·영상 생성은 모델, 해상도, 영상 길이에 따라 필요한 메모리가 크게 달라집니다. 8B의 B는 10억 개라는 뜻으로, 숫자가 클수록 모델이 크고 메모리를 많이 씁니다.</p>
+<h2>AI 모델 크기별 필요 메모리 계산기</h2>
+<div class="armchk"><p>돌리려는 모델 크기를 넣으면 필요한 그래픽 메모리와 맞는 노트북을 알려 줍니다.</p>
+<label>모델 크기(B, 10억 개 단위) <input id="lp" type="number" min="0.5" step="0.5" value="8" inputmode="decimal"></label>
+<label>압축(양자화) <select id="lb"><option value="4">4비트 (가장 많이 씀)</option><option value="8">8비트 (품질 우선)</option><option value="16">16비트 (원본에 가까움)</option></select></label>
+<button type="button" id="lgo">계산하기</button><div id="lres"></div></div>
+<script>(function(){var $=function(i){return document.getElementById(i)};function f(){var p=+$('lp').value,b=+$('lb').value;if(!p||p<0){$('lres').innerHTML='<p>모델 크기를 숫자로 넣어 주세요.</p>';return}var n=p*b/8*1.4,g=[[8,'RTX 5050·5060'],[12,'RTX 5070 Ti 또는 5070 12GB형'],[16,'RTX 5080'],[24,'RTX 5090']],m=[16,24,32,48,64,128],a='',c='';g.some(function(x){if(x[0]>=n){a='그래픽 메모리 '+x[0]+'GB — '+x[1];return true}});m.some(function(x){if(x*0.7>=n){c=x+'GB';return true}});
+$('lres').innerHTML='<p>필요한 메모리: <b>약 '+n.toFixed(1)+'GB</b></p><p>윈도우 노트북: '+(a?'✅ '+a+' 이상':'❌ 노트북 GPU 하나에는 다 올라가지 않습니다')+'</p><p>맥: '+(c?'✅ 통합 메모리 '+c+' 이상 (70%를 AI에 쓴다고 볼 때)':'❌ 통합 메모리 128GB로도 부족합니다')+'</p><p class="mut">어림값입니다. 긴 문서를 넣으면 더 필요하고, 모델 구조에 따라 달라집니다.</p>'}$('lgo').onclick=f;f()})();</script>
+<p class="mut">계산식: 모델 크기 × 비트 ÷ 8 × 1.4 (<a href="https://plugable.com/blogs/news/gpu-vram-requirements-for-local-llms-plugable-guide" target="_blank" rel="noopener nofollow">플러거블 가이드</a>, 2026-06). 맥에서 AI가 쓸 수 있는 비율 약 70%는 <a href="https://notebookcheck.net/Your-own-ChatGPT-offline-AI-without-the-cloud-on-your-laptop.1341872.0.html" target="_blank" rel="noopener nofollow">노트북체크</a>(2026-07) 설명을 따랐습니다. 1.4는 여유분을 더한 추정값, 70%는 계산을 위한 가정이라 실행 프로그램과 설정에 따라 실제 값은 달라집니다.</p>
+<h2>1순위: 그래픽 메모리가 넘치면 속도가 무너집니다</h2>
+<p>로컬 AI에서 그래픽 메모리는 '얼마나 빠른가'보다 '돌아가느냐'를 가릅니다. <a href="https://localllm.in/blog/lm-studio-vram-requirements-for-local-llms" target="_blank" rel="noopener nofollow">LocalLLM</a>의 시험에서 8GB 그래픽카드(RTX 4060)에 다 들어간 8B 모델은 1초에 약 42토큰(글자 조각)을 썼지만, 메모리가 넘쳐 일부가 일반 RAM으로 밀려난 27B 모델은 약 1.6토큰에 그쳤습니다. 모델 크기가 달라 똑같은 비교는 아니지만, 답을 읽는 속도보다 느려지는 수준입니다.</p>
+<table class="gtab"><tr><th>노트북용 GPU</th><th>그래픽 메모리</th><th>GPU 전력 범위</th><th>4비트로 어울리는 모델</th></tr>
+<tr><td>RTX 5050</td><td>8GB</td><td>35~100W</td><td>8B급</td></tr>
+<tr><td>RTX 5060</td><td>8GB</td><td>45~100W</td><td>8B급</td></tr>
+<tr><td>RTX 5070</td><td><b>8GB 또는 12GB</b></td><td>50~100W</td><td>8B급 / 14B급</td></tr>
+<tr><td>RTX 5070 Ti</td><td>12GB</td><td>60~115W</td><td>14B급</td></tr>
+<tr><td>RTX 5080</td><td>16GB</td><td>80~150W</td><td>14~20B급</td></tr>
+<tr><td>RTX 5090</td><td>24GB</td><td>95~150W</td><td>30B급</td></tr></table>
+<p class="mut">메모리·전력: <a href="https://www.nvidia.com/en-gb/geforce/laptops/compare.md" target="_blank" rel="noopener nofollow">엔비디아 공식 비교표(영문)</a>(2026-12-15 확인). 어울리는 모델은 위 계산식으로 편집팀이 계산했습니다.</p>
+<p>이 표에서 조심할 줄은 <b>RTX 5070</b>입니다. 엔비디아 표에 8GB와 12GB가 함께 적혀 있어, 이름이 같아도 AI로 할 수 있는 일이 달라집니다. 상품 제목에 'RTX 5070'만 있으면 상세 사양에서 그래픽 메모리를 꼭 확인하세요. 같은 GPU도 노트북마다 소비전력(TGP)과 냉각 성능이 달라 속도 차이가 납니다.</p>
+<p>그림 생성도 메모리가 먼저입니다. <a href="https://comfyui-wiki.com/en/install/install-comfyui/gpu-buying-guide" target="_blank" rel="noopener nofollow">ComfyUI 위키</a>는 SDXL에 최소 8GB·권장 12GB를, FLUX.1 Dev 8비트판에 최소 8GB·권장 12GB를 적어 두었습니다.</p>
+<h2>맥북은 계산이 다릅니다</h2>
+<p>맥은 RAM과 그래픽 메모리를 나누지 않고 하나(통합 메모리)로 씁니다. 그래서 얇은 노트북에서도 큰 모델을 올릴 수 있지만, 16GB를 통째로 AI에 쓸 수는 없습니다. 70%로 잡으면 약 11GB입니다. 2026년 12월 기준 <a href="https://support.apple.com/126320" target="_blank" rel="noopener nofollow">맥북 에어 M5</a>와 <a href="https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/" target="_blank" rel="noopener nofollow">14인치 맥북 프로 M6</a>는 모두 16GB에서 시작해 32GB까지 고를 수 있고, <a href="https://www.apple.com/bh/newsroom/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max" target="_blank" rel="noopener nofollow">M5 Pro는 64GB, M5 Max는 128GB</a>까지 됩니다(세부 칩 구성에 따라 고를 수 있는 용량이 다름). 즉 30B급 이상이 목표라면 새 칩 이름보다 <b>Pro·Max 칩과 메모리 용량</b>이 중요합니다.</p>
+<h2>2순위: RAM은 나중에 못 늘릴 수 있습니다</h2>
+<p>노트북체크는 로컬 AI에서 8GB는 아주 작은 모델만 가능하고, 16GB부터 쓸 만해진다고 설명합니다. 편집팀 기준으로는 로컬 AI를 할 생각이면 32GB를 권합니다. 맥북과 얇은 윈도우 노트북은 메모리가 기판에 붙어 있어 나중에 늘릴 수 없는 경우가 많으니, <b>살 때 정한 용량이 끝</b>이라고 생각하고 고르세요.</p>
+<p>가격도 고려해야 합니다. <a href="https://magazine.hankyung.com/business/article/202604099745b" target="_blank" rel="noopener nofollow">한경비즈니스</a>에 따르면 메모리값이 오르면서 2026년형 LG 그램 16인치는 출시 때 314만 원에서 4월 354만 원이 됐습니다. 작년 가격을 떠올리고 기다리기보다, 필요한 메모리를 정한 뒤 그 조건에서 싼 제품을 찾는 편이 현실적입니다.</p>
+<h2>3순위: NPU는 '윈도우 AI 기능용'입니다</h2>
+<p>NPU는 전기를 적게 쓰며 작은 AI 작업을 계속 돌리는 부품입니다. <a href="https://support.microsoft.com/en-us/topic/windows-next-generation-ai-device-hardware-requirements-35782169-6eab-4d63-a5c5-c498c3037364" target="_blank" rel="noopener nofollow">마이크로소프트</a>의 코파일럿+ PC 조건은 <b>NPU 40TOPS 이상, RAM 16GB, 저장장치 256GB 이상</b>입니다. 2026년에 나온 주요 칩은 이 기준을 넘는 제품이 많지만, 같은 시리즈 안에서도 모델마다 수치가 다르니 정확한 CPU 이름으로 확인하세요. <a href="https://www.coolblue.nl/en/advice/everything-on-the-intel-core-ultra-series-3-processors.html" target="_blank" rel="noopener nofollow">인텔 코어 울트라 시리즈 3</a>는 47~50TOPS, <a href="https://www.pcworld.com/article/3021699/amds-ryzen-ai-400-processors-play-it-safe-but-add-desktops-too.html" target="_blank" rel="noopener nofollow">AMD 라이젠 AI 400</a>은 최대 60TOPS입니다.</p>
+<p>문제는 많이 쓰는 로컬 AI 프로그램이 NPU를 쓰지 않는다는 점입니다. <a href="https://www.storagereview.com/best/local-llm-tools" target="_blank" rel="noopener nofollow">스토리지리뷰</a>(2026년 12월 갱신)는 올라마(Ollama)와 LM 스튜디오로는 NPU가 전혀 일하지 않으며, 쓰려면 AMD·퀄컴이 내놓은 전용 도구가 필요하다고 설명합니다. 프로그램은 계속 바뀌니 살 때의 최신 버전에서 NPU를 지원하는지 한 번 더 확인하세요. 그래서 'NPU 50TOPS라서 AI가 빠르다'는 문구만 보고 로컬 AI용으로 사면 실망하기 쉽습니다. 회의 배경 흐림, 실시간 자막, 긴 배터리가 중요하다면 NPU가 값을 합니다.</p>
+<h2>전문가는 무엇을 쓰나: 우리 데이터</h2>
+<p>이 사이트에서 본인 글·인터뷰로 노트북이 확인된 사람은 3명입니다. 개발 강사 켄트 C. 도즈는 <a href="https://kentcdodds.com/uses" target="_blank" rel="noopener nofollow">맥북 프로 16(M4 Max)</a>, 가수·프로듀서 찰리 푸스는 인터뷰 당시 맥북 프로(M1 Max), 루비 온 레일즈를 만든 DHH는 <a href="https://world.hey.com/dhh/the-new-framework-13-hx370-68675e0e" target="_blank" rel="noopener nofollow">프레임워크 13(AMD HX370)</a>을 썼습니다. 세 사람 모두 AI 때문에 골랐다고 밝힌 것은 아니고 3명이라 일반화할 수도 없습니다. 다만 맥을 쓰는 두 명은 <b>모두 기본 칩이 아니라 Max 칩</b>을 골랐습니다. 오래 쓸 작업용이라면 화면 크기보다 칩 등급과 메모리에 돈을 쓰는 선택이 보입니다.</p>
+<h2>주문 전 1분 점검</h2>
+<p>① 상세 사양에서 '그래픽 메모리' GB 확인(제목만 믿지 않기) ② RAM 용량과 나중에 추가할 수 있는지 ③ GPU 전력(W 또는 TGP) ④ 저장장치: 8B 모델 하나가 약 5GB, 30B급은 약 19GB라 1TB가 편합니다 ⑤ 윈도우 포함 여부: 'Free DOS'나 '윈도우 미설치'라고 적힌 제품은 윈도우를 따로 사서 깔아야 합니다 ⑥ 무게와 충전기 무게 합계. 고성능 GPU 노트북은 충전기까지 들고 다녀야 제 속도가 나는 경우가 많습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. AI를 배우는 학생인데 GPU 노트북이 꼭 필요한가요?</b> 처음부터는 아닙니다. 구글 코랩처럼 브라우저에서 GPU를 빌려 쓰는 서비스로 시작하고, 매일 쓰게 됐을 때 사도 늦지 않습니다.</p>
+<p><b>Q. 노트북과 데스크톱 중 무엇이 낫나요?</b> 들고 다닐 필요가 없다면 데스크톱이 열과 소음에 유리하고 그래픽카드를 바꿀 수 있습니다. 노트북 GPU는 나중에 바꿀 수 없는 제품이 대부분입니다.</p>
+<p><b>Q. 로컬 AI가 챗GPT만큼 똑똑한가요?</b> 노트북에 올라가는 8~14B 모델은 큰 클라우드 모델보다 복잡한 문제에 약한 편입니다. 대신 인터넷 없이 쓸 수 있고 문서를 밖으로 보내지 않는 것이 장점입니다.</p>'''),
+
+dict(slug='usb-c-hub-vs-dock-guide', field='desk', date='2026-12-15',
+ title='USB-C 허브와 도킹스테이션 차이 — 듀얼 모니터 되는지 먼저 확인',
+ desc='USB-C 허브와 도킹스테이션의 차이는 크기가 아니라 전원·속도·모니터 연결 방식입니다. 맥북 칩별 외부 모니터 수와 확인 도구로 헛돈 쓰지 않게 정리했습니다.',
+ refs=[('wes-bos', 'CalDigit'), ('nico-nomadcoders', 'Dell')],
+ buys=[['USB-C 허브', 'USB-C 허브 (PD 100W·HDMI 4K 60Hz)', '쿠팡 검색 결과 · 4K 30Hz 제품이 섞여 있으니 60Hz 표시 확인', 'USB-C 허브 PD 100W HDMI 4K 60Hz', '모니터 1대, 들고 다니며 쓰는 사람'], ['도킹스테이션', '썬더볼트 4 도킹스테이션', '쿠팡 검색 결과 · 전원 어댑터 포함, 노트북 충전 W 확인', '썬더볼트4 도킹스테이션', '선 하나로 충전·모니터·외장 SSD를 쓰는 사람'], ['도킹스테이션', '디스플레이링크 도킹스테이션', '쿠팡 검색 결과 · 프로그램 설치 필요, 넷플릭스 등 보호 영상 제한', '디스플레이링크 도킹스테이션 듀얼 모니터', 'M1·M2 기본형 맥북으로 모니터 2대를 써야 하는 사람'], ['도킹스테이션', 'CalDigit TS4', '썬더볼트 4 · 포트 18개 · 노트북 충전 최대 98W', '칼디짓 TS4', '주변기기가 많은 고정 책상']],
+ body='''<h2>핵심 결론</h2>
+<p><b>모니터 1대에 들고 다닌다면 USB-C 허브, 책상에 고정해 두고 모니터 2대·유선 인터넷·외장 SSD를 함께 쓴다면 도킹스테이션</b>입니다. 다만 사기 전에 더 중요한 확인이 있습니다. <b>내 노트북이 외부 모니터를 몇 대까지 지원하는가</b>입니다. 일반 썬더볼트 독은 노트북의 한계를 넘겨 주지 못합니다(뒤에 설명할 디스플레이링크 방식만 예외). 비싼 독을 사도 모니터 2대에 같은 화면만 나오는 일은 대부분 이 확인을 빼먹어서 생깁니다.</p>
+<h2>한눈에 비교</h2>
+<table class="gtab"><tr><th></th><th>USB-C 허브</th><th>썬더볼트 독</th><th>디스플레이링크 독</th></tr>
+<tr><td>전원</td><td>보통 노트북 충전기를 꽂아 나눠 씀</td><td>독 전용 어댑터</td><td>독 전용 어댑터인 제품이 많음</td></tr>
+<tr><td>전체 속도</td><td>대부분 5 또는 10Gbps를 나눠 씀(USB4 제품은 더 빠름)</td><td>TB3·4는 40, TB5는 80Gbps(화면용은 한 방향 최대 120)</td><td>USB 연결 속도에 따름</td></tr>
+<tr><td>모니터</td><td>보통 4K 1대</td><td>노트북이 지원하는 만큼</td><td>노트북 한계를 넘겨 추가 가능</td></tr>
+<tr><td>프로그램 설치</td><td>없음</td><td>없음</td><td><b>필요</b></td></tr>
+<tr><td>어울리는 곳</td><td>카페·출장·강의실</td><td>고정 책상</td><td>모니터 1대만 되는 맥의 우회로</td></tr></table>
+<p class="mut">속도·모니터: <a href="https://www.owc.com/blog/thunderbolt-dock-vs-usb-c-hub-whats-the-actual-difference" target="_blank" rel="noopener nofollow">OWC</a>(2026-07), <a href="https://plugable.com/blogs/news/navigating-usb-c-docking-understanding-alt-mode-mst-displaylink-and-thunderbolt" target="_blank" rel="noopener nofollow">플러거블</a>(2026-09). 둘 다 독을 파는 회사라 제품 추천은 빼고 기술 설명만 참고했습니다. '허브'와 '독'은 법으로 정한 이름이 아니어서 제품명만으로 구분하면 안 됩니다.</p>
+<h2>내 상황에 맞는 것 확인하기</h2>
+<div class="armchk"><p>노트북과 모니터 수를 고르면 무엇이 맞는지 알려 줍니다.</p>
+<label>노트북 <select id="dh"><option value="">선택</option><option value="1">맥북 M1·M2 (기본 칩)</option><option value="3">맥북 M3 (기본 칩)</option><option value="n">맥북 네오</option><option value="2">맥북 M4·M5·M6 (기본 칩)</option><option value="p">맥북 Pro·Max 칩</option><option value="wt">윈도우 (썬더볼트·USB4 있음)</option><option value="wu">윈도우 (일반 USB-C)</option></select></label>
+<label>외부 모니터 수 <select id="dm"><option value="0">0대</option><option value="1" selected>1대</option><option value="2">2대</option><option value="3">3대 이상</option></select></label>
+<label>쓰는 곳 <select id="du"><option value="m">들고 다님</option><option value="f">책상에 고정</option></select></label>
+<button type="button" id="dgo">확인하기</button><div id="dres"></div></div>
+<script>(function(){var $=function(i){return document.getElementById(i)};$('dgo').onclick=function(){var h=$('dh').value,m=+$('dm').value,u=$('du').value,o=[];if(!h){$('dres').innerHTML='<p>노트북을 골라 주세요.</p>';return}var mac='13n2p'.indexOf(h)>=0,max={'1':1,'3':1,'n':1,'2':2,'p':2}[h];
+if(mac&&m>max){if(h==='p')o.push('⚠ 3대 이상은 칩마다 다릅니다. 애플 사양에서 내 모델의 외부 디스플레이 수를 먼저 확인하세요.');else if(h==='3'&&m===2)o.push('⚠ M3 기본 칩은 노트북 덮개를 닫아야 외부 모니터 2대가 됩니다. 덮개를 열고 쓰려면 디스플레이링크 독이 필요합니다.');else o.push('❌ 이 맥은 기본으로 외부 모니터 '+(h==='3'?'1대(덮개를 닫으면 2대)':max+'대')+'까지입니다. 썬더볼트 독을 사도 늘지 않습니다. 더 쓰려면 디스플레이링크 독이 필요합니다.')}
+else if(m<=1)o.push(u==='m'?'✅ USB-C 허브면 충분합니다. 4K 모니터라면 60Hz 지원을 확인하세요.':'✅ 허브로도 됩니다. 외장 SSD·유선 인터넷·충전을 선 하나로 묶고 싶으면 독이 편합니다.');
+else if(mac)o.push('✅ 썬더볼트 독이 맞습니다. HDMI 2개 달린 일반 USB-C 허브는 맥에서 두 화면이 똑같이 나올 수 있으니 피하세요.');
+else if(h==='wt')o.push('✅ 썬더볼트·USB4 독이 맞습니다. 노트북 사양에서 외부 모니터 지원 수를 확인하세요.');
+else o.push('⚠ MST 지원 독으로 가능할 수 있습니다. 노트북 USB-C가 화면 출력(DP Alt 모드)을 지원하는지 먼저 확인하세요.');
+if(mac&&m>=1&&h==='n')o.push('• 맥북 네오는 썬더볼트가 없어 썬더볼트 독의 속도를 살릴 수 없습니다.');
+if(h==='wu')o.push('• USB-C 구멍이 있어도 충전·데이터만 되고 화면은 안 나오는 노트북이 있습니다.');
+$('dres').innerHTML=o.map(function(x){return '<p>'+x+'</p>'}).join('')}})();</script>
+<h2>1. 맥북은 칩마다 모니터 수가 다릅니다</h2>
+<table class="gtab"><tr><th>맥북 칩</th><th>기본 외부 모니터 수</th></tr>
+<tr><td>M1·M2 (기본)</td><td>1대</td></tr>
+<tr><td>M3 (기본)</td><td>1대, 덮개를 닫으면 2대</td></tr>
+<tr><td>M4·M5 (기본)</td><td>2대</td></tr>
+<tr><td>M6 (14인치 맥북 프로)</td><td>2대</td></tr>
+<tr><td>맥북 네오(A18 Pro)</td><td>1대(4K 60Hz), 썬더볼트 없음</td></tr>
+<tr><td>M1~M4 Pro / M5 Pro</td><td>2대 / 3대</td></tr>
+<tr><td>M1~M5 Max</td><td>4대</td></tr></table>
+<p class="mut">출처: <a href="https://plugable.com/blogs/news/understanding-multiple-displays-on-apple-silicon-macs" target="_blank" rel="noopener nofollow">플러거블 정리표</a>(2026-11 갱신), M5 에어와 M6는 <a href="https://support.apple.com/126320" target="_blank" rel="noopener nofollow">애플 사양</a>·<a href="https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/" target="_blank" rel="noopener nofollow">애플 발표</a>로 확인. 해상도와 주사율이 높으면 줄어들 수 있습니다.</p>
+<h2>2. 'HDMI 2개'라고 맥에서 2대가 되는 건 아닙니다</h2>
+<p>가장 흔한 실패입니다. HDMI가 2개 달린 USB-C 허브 중에는 화면 신호 하나를 둘로 나누는 <b>MST</b> 방식이 많습니다. 윈도우에서는 노트북의 GPU와 USB-C 화면 출력이 MST를 지원하면 두 모니터에 서로 다른 화면이 나오지만, <a href="https://kb.plugable.com/understanding-mst-multi-display-setups-with-windows-macos-and-displayport" target="_blank" rel="noopener nofollow">맥은 MST로 화면 확장을 지원하지 않아</a> <b>두 모니터에 똑같은 화면</b>이 나옵니다. 상품 설명에 '윈도우 확장 / 맥 미러링'이라고 작게 적혀 있다면 이 방식입니다.</p>
+<p>M1·M2 맥북으로 꼭 2대를 쓰고 싶다면 <b>디스플레이링크</b> 독이 방법입니다. 대신 프로그램을 설치하고 '화면 기록' 권한을 줘야 하고, 넷플릭스처럼 복사 방지가 걸린 영상은 그 화면에서 재생되지 않거나 검게 나올 수 있습니다. 빠른 게임이나 색이 중요한 영상 작업에도 맞지 않습니다. 문서·코딩용 두 번째 화면으로 생각하세요.</p>
+<h2>3. 충전 W: 허브가 먼저 떼어 갑니다</h2>
+<p>허브에 'PD 100W'라고 적혀 있어도 노트북에 100W가 가는 건 아닙니다. <a href="https://www.anker.com/blogs/hubs-and-docks/how-to-choose-usb-c-hub-2026" target="_blank" rel="noopener nofollow">앤커</a>는 허브가 15~20W를 자기 몫으로 남겨 노트북에는 80~85W 정도가 간다고 설명합니다. 제품마다 다르니 상세 설명에서 '노트북에 실제로 가는 W'를 확인하세요. 65W 충전기를 허브에 꽂으면 노트북 몫은 45~50W로 줄어드는 셈입니다(같은 양을 떼어 간다고 볼 때의 계산). 문서 작업은 괜찮아도 영상 편집 중에는 배터리가 천천히 줄 수 있습니다.</p>
+<p>독은 큰 어댑터가 따로 있어 이 걱정이 적습니다. 웨스 보스가 쓰는 CalDigit TS4는 노트북에 최대 98W를 보냅니다. 그래도 GPU가 들어간 고성능 노트북은 이보다 많이 써서, 무거운 작업을 할 때는 원래 충전기를 꽂는 편이 안전합니다.</p>
+<h2>4. 속도는 나눠 씁니다</h2>
+<p>USB-C는 구멍 모양 이름일 뿐이고, 속도는 안쪽 규격이 정합니다. 10Gbps 허브에 모니터·외장 SSD·유선 인터넷을 다 꽂으면 그 안에서 나눠 쓰니 파일 복사가 느려집니다. 영상 파일을 자주 옮긴다면 40Gbps인 썬더볼트 4 독이 차이가 납니다. 반대로 문서 작업과 마우스·키보드 연결이 전부라면 비싼 독의 속도는 느끼기 어렵습니다.</p>
+<p>썬더볼트 5 독은 썬더볼트 4 노트북에서도 쓸 수 있지만 속도는 노트북에 맞춰 내려갑니다. 노트북이 썬더볼트 4라면 썬더볼트 5 독에 더 쓸 이유가 크지 않습니다.</p>
+<h2>5. 세 번째 선택지: 독이 들어 있는 모니터</h2>
+<p>모니터를 새로 살 계획이라면 독이 필요 없을 수도 있습니다. 노마드코더 니꼬는 <a href="https://maily.so/nomadcoders/posts/2qzpekqeo4x" target="_blank" rel="noopener nofollow">뉴스레터</a>에서 Dell U2723QE를 쓰며 모니터에 포트가 많아 독이 필요 없다고 했습니다. <a href="https://techradar.com/reviews/dell-ultrasharp-u2723qe-4k-usb-c-hub-monitor-review" target="_blank" rel="noopener nofollow">테크레이더 리뷰</a>를 보면 이 모니터는 USB-C 선 하나로 90W 충전, 유선 인터넷, USB 단자 여러 개를 해결합니다. 출시된 지 몇 년 된 모델이라 2026년 12월 미국 델 공식몰에서는 구매할 수 없는 상태였으니, 후속 모델도 같이 비교하세요.</p>
+<h2>우리 데이터로 본 선택</h2>
+<p>우리 사이트 데스크 셋업 5명 중 노트북 연결 방식이 확인된 사람은 2명인데 답이 서로 다릅니다. <a href="https://wesbos.com/uses" target="_blank" rel="noopener nofollow">웨스 보스</a>는 모니터 2대에 카메라·마이크·조명까지 쓰고 <b>전용 독</b>을, 니꼬는 모니터 1대를 중심으로 <b>독이 들어 있는 모니터</b>를 골랐습니다. 2명뿐이라 통계는 아니지만 기준은 분명합니다. <b>꽂을 장비가 많으면 독, 화면 하나로 끝나면 모니터 일체형.</b> 두 사람 모두 '선 하나로 연결'이라는 목표는 같았습니다.</p>
+<h2>상황별 선택</h2>
+<table class="gtab"><tr><th>상황</th><th>선택</th><th>꼭 확인</th></tr>
+<tr><td>카페·강의실에서 HDMI와 USB만</td><td>USB-C 허브</td><td>4K 60Hz, 선 길이</td></tr>
+<tr><td>집 책상, 모니터 1대</td><td>허브 또는 USB-C 모니터</td><td>충전 W</td></tr>
+<tr><td>집 책상, 모니터 2대(M4 이후 맥)</td><td>썬더볼트 독</td><td>화면 단자 수</td></tr>
+<tr><td>M1·M2 맥북, 모니터 2대</td><td>디스플레이링크 독</td><td>macOS 버전 지원</td></tr>
+<tr><td>회사 윈도우 노트북, 모니터 2대</td><td>MST 또는 썬더볼트 독</td><td>노트북 USB-C 화면 출력 지원</td></tr></table>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 허브가 뜨거운데 고장인가요?</b> 어느 정도 열은 정상입니다. 앤커는 많은 허브가 최대로 쓸 때 약 50도까지는 안전하게 동작한다고 설명합니다. 만지기 힘들 만큼 뜨겁거나 화면이 자꾸 끊기면 사용을 멈추고 꽂은 장치를 줄여 보세요.</p>
+<p><b>Q. 4K 모니터인데 마우스가 뚝뚝 끊겨 보여요.</b> 허브가 4K 30Hz까지만 지원할 가능성이 큽니다. 디스플레이 설정에서 주사율을 확인하고, 30Hz로 잡혀 있다면 4K 60Hz 지원 허브와 케이블로 바꾸세요.</p>
+<p><b>Q. 아무 USB-C 케이블이나 써도 되나요?</b> 안 됩니다. 충전만 되는 케이블은 화면이 나오지 않습니다. 독에 들어 있는 케이블을 쓰고, 따로 산다면 썬더볼트 4 또는 USB4 표시가 있는 것을 고르세요.</p>'''),
 ]
