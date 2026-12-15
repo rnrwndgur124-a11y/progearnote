@@ -526,3 +526,62 @@ dict(slug='tablet-buying-guide', field='tech', date='2026-12-15',
 <h2>확인한 자료</h2>
 <p class="mut"><a href="https://www.apple.com/kr/shop/buy-ipad/ipad-air" rel="noopener" target="_blank">애플 스토어 아이패드 에어 가격</a>, <a href="https://www.apple.com/kr/ipad-air/specs/" rel="noopener" target="_blank">에어 사양</a>, <a href="https://www.apple.com/kr/ipad-11/specs/" rel="noopener" target="_blank">아이패드(A16) 사양</a>, <a href="https://www.apple.com/kr/newsroom/2026/03/apple-introduces-the-new-ipad-air-powered-by-m4" rel="noopener" target="_blank">에어(M4) 출시 자료</a>, <a href="https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b0%a4%eb%9f%ad%ec%8b%9c-%ed%83%ad-s11-%ec%8b%9c%eb%a6%ac%ec%a6%88-%ea%b3%b5%ea%b0%9c" rel="noopener" target="_blank">삼성 갤럭시 탭 S11 발표</a>, <a href="https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b0%a4%eb%9f%ad%ec%8b%9c-%ed%83%ad-s10-fe-%ec%8b%9c%eb%a6%ac%ec%a6%88-%ec%b6%9c%ec%8b%9c" rel="noopener" target="_blank">S10 FE 발표</a>, <a href="https://apps.apple.com/us/app/-/id1631624924" rel="noopener" target="_blank">파이널컷 프로 앱스토어</a>, <a href="https://dizzotv.com/site/data/html_dir/2026/10/01/2026100180023.html" rel="noopener" target="_blank">갤럭시 탭 S12 출시 기사</a>. 쿠팡 가격은 2026-12-15 확인.</p>'''),
 ]
+
+GUIDES += [
+dict(slug='developer-monitor-guide', field='desk', date='2026-12-15',
+ title='개발자 모니터 고르는 법 — 4K·울트라와이드·3:2, 코드가 몇 줄 보이나',
+ desc='27인치 4K, 34인치 울트라와이드, 3:2 모니터에 코드가 몇 줄, 몇 칸 보이는지 직접 계산했습니다. 글자 선명도, USB-C 충전, 색상까지 개발자 모니터 고르는 기준과 계산기.',
+ refs=[('nico-nomadcoders', 'Dell U2723QE'), ('wes-bos', 'BenQ RD280U'), ('kent-c-dodds', 'LG 울트라파인 5K')],
+ buys=[['모니터', '델 S2725QC 27인치 4K', '120Hz · USB-C 65W 충전 · 피벗', '델 S2725QC', '대부분의 개발자, 노트북 한 선 연결'], ['모니터', '델 U2725QE 27인치 4K', '120Hz · 썬더볼트 4 140W 충전 · 명암비 3000:1', '델 U2725QE', '충전 출력이 큰 노트북, 주변기기가 많은 사람'], ['모니터', '벤큐 RD280UA 28.2인치 3:2', '3840×2560 · USB-C 90W · 암 스탠드', '벤큐 RD280UA', '한 화면에서 코드를 길게 보고 싶은 사람'], ['모니터', 'HP P34hc G4 34인치 울트라와이드', '3440×1440 · 60Hz · USB-C 65W', 'HP P34hc G4', '창 세 개를 나란히 두는 사람'], ['모니터', '에이수스 ProArt PA27JCV 27인치 5K', '218ppi · 60Hz · USB-C 96W · DCI-P3 99%', '에이수스 PA27JCV', '맥에서 글자 선명도와 색을 함께 보는 사람'], ['모니터', '인터픽셀 IPQ2726 27인치 QHD', 'IPS · 100Hz · USB-C와 피벗은 상품 설명에서 확인', '인터픽셀 IPQ2726', '15만 원대로 시작하거나 보조 화면이 필요한 사람']],
+ body='''<h2>핵심 결론</h2>
+<p><b>하나만 산다면 27인치 4K에 USB-C 충전이 되는 모니터</b>가 가장 무난합니다. 코드를 위아래로 길게 보고 싶으면 3:2 비율이나 세로로 돌린 모니터, 편집기·브라우저·터미널을 나란히 두려면 34인치 울트라와이드입니다. 여기서 많이 오해하는 점이 하나 있습니다. <b>글자 크기를 똑같이 맞추면 27인치 4K와 27인치 QHD에 보이는 코드 줄 수는 같습니다.</b> 4K에 돈을 더 내는 이유는 넓이가 아니라 글자 선명도입니다.</p>
+<h2>코드가 몇 줄, 몇 칸 보이나 (직접 계산)</h2>
+<table class="gtab"><tr><th>화면</th><th>화소 밀도</th><th>배율</th><th>작업 넓이</th><th>코드 줄 수</th><th>100자 칸</th></tr>
+<tr><td>27인치 QHD</td><td>109ppi</td><td>100%</td><td>2560×1440</td><td><b>64줄</b></td><td>2칸</td></tr>
+<tr><td>27인치 4K</td><td>163ppi</td><td>150%</td><td>2560×1440</td><td><b>64줄</b></td><td>2칸</td></tr>
+<tr><td>27인치 5K</td><td>218ppi</td><td>200%</td><td>2560×1440</td><td><b>64줄</b></td><td>2칸</td></tr>
+<tr><td>28.2인치 3:2 (3840×2560)</td><td>164ppi</td><td>150%</td><td>2560×1707</td><td><b>77줄</b></td><td>2칸</td></tr>
+<tr><td>34인치 울트라와이드</td><td>110ppi</td><td>100%</td><td>3440×1440</td><td><b>64줄</b></td><td>3칸</td></tr>
+<tr><td>31.5인치 4K</td><td>140ppi</td><td>125%</td><td>3072×1728</td><td><b>78줄</b></td><td>3칸</td></tr>
+<tr><td>27인치 4K 세로</td><td>163ppi</td><td>150%</td><td>1440×2560</td><td><b>120줄</b></td><td>1칸</td></tr></table>
+<p class="mut">계산 조건: 글자 크기 14, 줄 높이 20픽셀, 글자 폭 8.4픽셀. 위아래 메뉴·탭·작업 표시줄로 160픽셀, 왼쪽 파일 목록으로 300픽셀, 칸마다 줄 번호 등으로 60픽셀을 뺐습니다. 편집기 하나를 전체 화면으로 띄웠을 때의 값이며, 터미널을 아래에 열면 줄 수가 줄어듭니다. 배율은 눈에 보이는 글자의 실제 크기가 서로 비슷해지도록(화소 밀도 ÷ 배율이 약 109~112) 맞췄습니다.</p>
+<h2>내 설정으로 계산해 보기</h2>
+<div class="armchk"><p>모니터와 배율, 편집기 글자 크기를 고르면 보이는 줄 수와 나란히 둘 수 있는 칸 수가 나옵니다.</p>
+<label>모니터 <select id="ds"><option value="2560,1440,27">27인치 QHD</option><option value="3840,2160,27" selected>27인치 4K</option><option value="5120,2880,27">27인치 5K</option><option value="3840,2560,28.2">28.2인치 3:2 (3840×2560)</option><option value="3840,2160,31.5">31.5인치 4K</option><option value="3440,1440,34">34인치 울트라와이드</option><option value="1920,1080,24">24인치 FHD</option></select></label>
+<label>화면 배율 <select id="dz"><option value="1">100%</option><option value="1.25">125%</option><option value="1.5" selected>150%</option><option value="1.75">175%</option><option value="2">200%</option></select></label>
+<label>편집기 글자 크기 <input id="df" type="number" value="14" min="8" max="40" step="1" inputmode="numeric" style="width:80px"></label>
+<label>한 줄 글자 수 <input id="dc" type="number" value="100" min="40" max="200" step="10" inputmode="numeric" style="width:80px"></label>
+<label><input id="dv" type="checkbox"> 세로로 세워서 쓴다</label>
+<div id="dres" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},s=g('ds'),z=g('dz'),f=g('df'),c=g('dc'),v=g('dv'),r=g('dres');function k(){var a=s.value.split(',').map(Number),q=+z.value,n=+f.value,m=+c.value;if(!(n>=8&&n<=40&&m>=40&&m<=200)){r.innerHTML='<p>글자 크기는 8~40, 한 줄 글자 수는 40~200 사이로 넣어 주세요.</p>';return}var p=Math.sqrt(a[0]*a[0]+a[1]*a[1])/a[2],w=a[0]/q,h=a[1]/q;if(v.checked){var t=w;w=h;h=t}var l=Math.max(0,Math.floor((h-160)/(n*20/14)+1e-6)),o=Math.max(0,Math.floor((w-300)/(m*n*0.6+60)+1e-6)),e=p/q,x='<p><b>코드 약 '+l+'줄 · '+m+'자 칸 '+o+'개</b> · 작업 넓이 '+Math.round(w)+'×'+Math.round(h)+' · 화소 밀도 '+Math.round(p)+'ppi</p>';if(e>135)x+='<p>이 배율이면 글자가 실제로 꽤 작게 보입니다. 배율을 한 단계 올려 보세요.</p>';else if(e<88)x+='<p>글자가 크게 보이는 설정입니다. 멀리 두고 보거나 큰 글자가 편한 사람에게 맞습니다.</p>';if(o<1)x+='<p>한 줄이 화면을 넘어갑니다. 파일 목록을 접거나 한 줄 글자 수를 줄이세요.</p>';r.innerHTML=x}[s,z,f,c,v].forEach(function(y){y.addEventListener('input',k);y.addEventListener('change',k)});k()})();</script>
+<h2>고르는 기준 5가지</h2>
+<p><b>1. 글자 선명도는 화소 밀도(ppi)로 봅니다.</b> 1인치 안에 점이 몇 개 있는지를 나타내는 숫자입니다. 27인치 QHD는 109, 27인치 4K는 163, 27인치 5K는 218입니다. 같은 크기의 글자를 그릴 때 4K는 QHD보다 가로세로 1.5배 많은 점을 쓰니 획이 매끄럽습니다. 모니터와 맥의 화소 밀도를 비교한 디지텍(digitec) 기사에서는 5K와 4K의 차이는 보이지만 작고, QHD는 눈에 띄게 흐리다고 평가했습니다.</p>
+<p><b>2. 세로 공간은 비율과 방향이 정합니다.</b> 계산표에서 글자 크기가 비슷할 때 28.2인치 3:2 화면은 27인치 16:9보다 13줄, 약 20% 더 보입니다. 세로로 돌린 27인치 4K는 120줄로 가장 길지만 100자 칸이 하나뿐이라 혼자 쓰기보다 보조 화면에 어울립니다. 배치 요령은 <a href="/pro/desk/dual-vertical-monitor-guide/">듀얼·세로 모니터 배치법</a>에 따로 정리했습니다.</p>
+<p><b>3. 울트라와이드는 옆으로만 넓습니다.</b> 34인치 3440×1440은 이름과 달리 세로 줄 수가 27인치 QHD와 같고, 화소 밀도도 110ppi로 QHD 수준입니다. 창을 나란히 두는 데는 좋지만 4K의 선명함을 기대하면 실망합니다. 폭도 약 80cm라서 <a href="/pro/desk/desk-size-guide/">책상 크기</a>를 먼저 재 보세요.</p>
+<p><b>4. USB-C가 있어도 노트북 충전은 따로 확인해야 합니다.</b> 대표적인 예가 델 U2724D입니다. 델 사양서를 보면 PC에 연결하는 USB-C 단자는 '데이터 전용'이고, 다른 USB-C 단자도 주변기기용 15W입니다. 케이블 하나로 화면과 충전을 해결하려면 사양표에 <b>영상 출력(DisplayPort Alt Mode 또는 썬더볼트)과 65W·90W 같은 충전 출력이 함께</b> 적혀 있어야 합니다. 노트북의 USB-C 단자와 케이블도 영상을 지원해야 합니다. 이름이 한 글자만 달라도 단자 구성이 달라질 수 있으니 모델명을 끝까지 확인하세요.</p>
+<p><b>5. 주사율과 색은 하는 일에 맞춥니다.</b> 코드만 쓴다면 60Hz로도 일은 됩니다. 120Hz는 긴 코드를 스크롤할 때 움직임이 더 부드럽습니다. 색은 웹 화면을 만들 때 sRGB 99~100%면 출발점으로 충분하고, 앱 디자인이나 사진·영상까지 다루면 DCI-P3 범위가 넓은지와 함께 출고 때 색을 맞춘(캘리브레이션) 제품인지도 보세요.</p>
+<h2>모델별 비교 (쿠팡 가격 2026-12-15)</h2>
+<table class="gtab"><tr><th>모델</th><th>화면</th><th>주사율</th><th>USB-C 충전</th><th>세로 회전</th><th>판매가</th></tr>
+<tr><td>인터픽셀 IPQ2726(무결점)</td><td>27인치 QHD</td><td>100Hz</td><td>확인 필요</td><td>확인 필요</td><td>155,820원</td></tr>
+<tr><td>HP P34hc G4</td><td>34인치 3440×1440</td><td>60Hz</td><td>65W</td><td>사양에 없음</td><td>329,000원</td></tr>
+<tr><td>델 S2725QC</td><td>27인치 4K</td><td>120Hz</td><td>65W</td><td>가능</td><td>489,000원</td></tr>
+<tr><td>델 U2725QE</td><td>27인치 4K</td><td>120Hz</td><td>140W</td><td>가능</td><td>949,000원</td></tr>
+<tr><td>벤큐 RD280UA</td><td>28.2인치 3:2</td><td>60Hz*</td><td>90W</td><td>가능</td><td>990,000원</td></tr>
+<tr><td>에이수스 PA27JCV</td><td>27인치 5K</td><td>60Hz</td><td>96W</td><td>가능</td><td>1,045,120원</td></tr></table>
+<p class="mut">회원·쿠폰·카드 할인을 빼고 적은 값이라 실제 결제 금액은 더 낮을 수 있습니다. 예를 들어 PA27JCV는 같은 날 쿠폰과 지정 카드 할인을 모두 적용하면 848,880원으로 표시됐습니다. *주사율은 스탠드만 다른 RD280U의 공식 사양 기준입니다.</p>
+<h2>델 S2725QC와 U2725QE, 두 배 가격의 차이</h2>
+<p>둘 다 27인치 4K 120Hz라서 글자 선명도와 코드 줄 수는 같습니다. 46만 원 차이는 다른 데서 납니다. U2725QE는 썬더볼트 4로 최대 140W를 충전하고, 기본 명암비가 3000:1로 S2725QC(1500:1)의 두 배입니다. 거꾸로 말하면 <b>65W 이하로 충전되는 노트북을 쓰고 어두운 화면의 검은색에 민감하지 않다면 S2725QC가 합리적</b>입니다. 고성능 노트북은 65W로 연결하면 무거운 작업 중 배터리가 천천히 줄 수 있으니, 노트북에 딸려 온 충전기의 와트 숫자를 먼저 보세요.</p>
+<h2>실제 개발자들은 무엇을 쓰나</h2>
+<p>이 사이트에서 본인 글로 모니터를 확인한 개발자는 3명, 모니터는 모두 5대입니다. 노마드코더의 니꼬는 델 U2723QE 한 대를 쓰면서 USB-C 단자가 많아 독이 따로 필요 없다고 했습니다. 웨스 보스는 3:2 비율의 벤큐 RD280U를 메인으로 두고 왼쪽에 RD320UA를 세로로 세웠습니다. 켄트 C. 도즈는 LG 5K 모니터를 두 대 씁니다.</p>
+<p><b>5대 모두 4K 이상이고 울트라와이드는 한 대도 없습니다.</b> 공간이 더 필요하면 옆으로 긴 한 대 대신 3:2 화면이나 두 번째 모니터를 골랐습니다. 다만 세 명뿐이라 '개발자는 울트라와이드를 안 쓴다'고 말할 수 있는 숫자는 아닙니다. 또 니꼬의 U2723QE는 같은 날 쿠팡에서 새 제품 대신 리퍼비시 상품만 보였고, 켄트의 LG 27MD5KL은 LG 미국 공식 페이지에 단종으로 표시돼 있습니다. 지금 산다면 각각 U2725QE와 PA27JCV가 비슷한 자리를 대신할 수 있습니다.</p>
+<h2>맥을 쓴다면 알아 둘 점</h2>
+<p>27인치 4K를 맥에 연결해 'QHD처럼 보이게' 설정하면, 맥은 화면을 5K 크기로 그린 다음 4K로 줄여서 보여 줍니다. 그래서 흐려지거나 느려진다는 걱정이 많은데, 디지텍 기자가 눈을 가리고 비교한 시험에서는 차이를 구별하지 못했고, 그 시험 환경에서 사진 내보내기(라이트룸) 시간은 약 5% 늘었습니다. 한 사람이 자기 장비로 해 본 결과이니 참고용으로 보세요. 5K가 더 또렷한 것은 맞지만, <b>4K를 피해야 할 이유는 아닙니다.</b></p>
+<h2>상황별 추천</h2>
+<p><b>노트북 한 대로 일한다:</b> 델 S2725QC. <b>충전 출력이 크거나 주변기기가 많다:</b> 델 U2725QE. <b>모니터를 한 대만 두고 긴 코드를 본다:</b> 벤큐 RD280UA. <b>로그·문서·코드를 나란히 띄운다:</b> HP P34hc G4 같은 34인치. <b>맥에서 디자인도 한다:</b> 에이수스 PA27JCV. <b>예산 20만 원 이하:</b> 27인치 QHD로 시작하고 나중에 세로 보조 화면으로 돌려 쓰되, 피벗이나 VESA 나사 구멍이 있는지 먼저 확인하세요.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 4K 60Hz와 QHD 144Hz 중 무엇이 나을까요?</b> 글자를 오래 읽는 일이 대부분이면 4K, 퇴근 후 게임까지 한다면 QHD 고주사율이 편합니다. 게임 비중이 크다면 <a href="/best/monitor/">프로게이머 모니터 순위</a>를 함께 보세요.</p>
+<p><b>Q. OLED 모니터로 코딩해도 되나요?</b> 쓸 수는 있지만 글자 테두리에 색이 살짝 번져 보일 수 있습니다. 점의 배열이 일반 LCD와 다르기 때문입니다. 모니터 전문 매체 PC모니터스는 화소 밀도가 높을수록 이 번짐이 덜 보인다고 설명합니다. 메뉴와 탭처럼 같은 자리에 오래 떠 있는 화면은 화면에 자국이 남는 번인 걱정도 있으니, 사기 전에 매장에서 작은 글자를 직접 보는 것을 권합니다.</p>
+<p><b>Q. 벤큐 RD280U와 RD280UA는 무엇이 다른가요?</b> 스탠드가 다릅니다. 벤큐 공식 FAQ는 RD280U 기본 스탠드로는 세로 회전이 안 된다고 안내하고, RD280UA는 세로 회전이 되는 암 형태 스탠드가 들어 있습니다. RD280U를 따로 산 모니터암에 단다면 화면 무게가 7.5kg이라 델 S2725QC(4.85kg)보다 훨씬 무겁습니다. <a href="/pro/desk/monitor-arm-guide/">모니터암 호환 확인 도구</a>에 숫자를 넣어 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">가격: 쿠팡 검색 결과(2026-12-15 확인). 사양: <a href="https://www.dell.com/en-uk/shop/dell-ultrasharp-27-4k-thunderbolt-hub-monitor-u2725qe/apd/210-bqtl/monitors-monitor-accessories" rel="noopener" target="_blank">델 U2725QE</a>, <a href="https://www.dell.com/en-uk/shop/dell-27-plus-4k-usb-c-monitor-s2725qc/apd/210-bqws/monitors-monitor-accessories" rel="noopener" target="_blank">델 S2725QC</a>, <a href="https://www.delltechnologies.com/asset/ja-jp/products/electronics-and-accessories/technical-support/dell-ultrasharp-27-monitor-u2724d-datasheet.pdf" rel="noopener" target="_blank">델 U2724D 사양서</a>, <a href="https://benq.com/en-sg/monitor/programming/rd280u/spec.html" rel="noopener" target="_blank">벤큐 RD280U</a>, <a href="https://benq.com/ko-kr/monitor/programming/rd280ua.html" rel="noopener" target="_blank">벤큐 RD280UA</a>, <a href="https://www.asus.com/in/displays-desktops/monitors/proart/proart-display-5k-pa27jcv/techspec/" rel="noopener" target="_blank">에이수스 PA27JCV</a>, <a href="https://hp.com/ie-en/products/monitors/product-details/product-specifications/2100185175" rel="noopener" target="_blank">HP P34hc G4</a>, <a href="https://www.lg.com/us/monitors/lg-27md5kl-b-5k-uhd-led-monitor" rel="noopener" target="_blank">LG 27MD5KL</a>. 글자 선명도: <a href="https://www.digitec.ch/en/page/monitors-for-macs-do-you-need-apples-pixel-density-29321" rel="noopener" target="_blank">디지텍 맥 모니터 화소 밀도 비교</a>, <a href="https://pcmonitors.info/articles/qd-oled-and-woled-fringing-issues/" rel="noopener" target="_blank">PC모니터스 OLED 글자 번짐</a>. 코드 줄 수와 칸 수, 화소 밀도는 프로장비노트가 직접 계산했습니다.</p>'''),
+]
