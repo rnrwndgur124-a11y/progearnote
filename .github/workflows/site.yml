@@ -55,6 +55,9 @@ jobs:
           import json, urllib.request
           key = '7f3c9a1e5b2d4f8a9c6e0b1d2a3f4e5c'
           urls = urllib.request.urlopen('https://progearnote.com/indexnow-urls.txt').read().decode().split()[:10000]
+          if not urls:
+              print('바뀐 페이지 없음'); raise SystemExit(0)
+          print(len(urls), 'urls')
           body = json.dumps({'host': 'progearnote.com', 'key': key, 'keyLocation': f'https://progearnote.com/{key}.txt', 'urlList': urls}).encode()
           for ep in ('https://api.indexnow.org/indexnow', 'https://searchadvisor.naver.com/indexnow'):
               try:

@@ -268,6 +268,30 @@ def write(path, content):
         full = os.path.join(full, 'index.html')
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, 'w', encoding='utf-8').write(content)
+    if full.endswith('index.html'):
+        import hashlib
+        norm_c = re.sub(r'20\d\d\s*[-./년]\s*\d{1,2}\s*[-./월]\s*\d{1,2}\s*일?', '', content)
+        PAGE_HASH['/' + rel.strip('/') + ('/' if rel.strip('/') else '')] = hashlib.md5(norm_c.encode('utf-8')).hexdigest()[:12]
+
+PAGE_HASH = {}
+CHANGED = set()
+
+def lastmods():
+    # 실제로 내용이 바뀐 날만 lastmod로 (매일 전부 오늘 날짜로 내보내면 구글이 lastmod를 무시함)
+    prev = {}
+    try:
+        import urllib.request
+        prev = json.loads(urllib.request.urlopen(ORIGIN + ROOT + 'lastmod.json', timeout=20).read().decode('utf-8'))
+    except Exception:
+        pass
+    out = {}
+    for path, h in PAGE_HASH.items():
+        o = prev.get(path)
+        out[path] = [h, o[1] if (o and o[0] == h) else TODAY]
+        if not (o and o[0] == h):
+            CHANGED.add(path)
+    json.dump(out, open(os.path.join(OUT, 'lastmod.json'), 'w', encoding='utf-8'), separators=(',', ':'))
+    return out
 
 def gear_counts(ps, slot):
     c, nm = collections.Counter(), {}
@@ -2041,7 +2065,9 @@ def main():
     search = _prow + search
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + '</urlset>\n'
+    LM = lastmods()
+    _seen = set(); urls = [u for u in urls if not (u in _seen or _seen.add(u))]
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{(LM.get(u) or [0, TODAY])[1]}</lastmod></url>\n' for u in urls) + '</urlset>\n'
     open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'stat.js'), os.path.join(OUT, 'stat.js'))
@@ -2053,7 +2079,8 @@ def main():
     open(os.path.join(OUT, 'rss.xml'), 'w', encoding='utf-8').write(rss)
     open(os.path.join(OUT, INDEXNOW_KEY + '.txt'), 'w').write(INDEXNOW_KEY)
     open(os.path.join(OUT, 'ads.txt'), 'w').write('google.com, ' + ADSENSE_PUB.replace('ca-', '') + ', DIRECT, f08c47fec0942fa0\n')
-    open(os.path.join(OUT, 'indexnow-urls.txt'), 'w').write('\n'.join(ORIGIN + u for u in urls) + '\n')
+    # 바뀐 페이지만 알림 (매 배포마다 전체 주소를 보내면 스팸처럼 보임)
+    open(os.path.join(OUT, 'indexnow-urls.txt'), 'w').write('\n'.join(ORIGIN + u for u in urls if u in CHANGED) + '\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
     nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>')
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(nf)
