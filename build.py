@@ -1373,7 +1373,7 @@ def chair_page(pages):
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>선수들이 실제 경기에서 앉는 의자</p></div></div><div class="tops">{ev}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로팀이 쓰는 의자·책상</h2><p>브랜드별로 어떤 팀이 쓰는지</p></div></div><div class="gear">{''.join(cards)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>팀별 공식 의자 파트너</h2><p>발표 연도 기준. 후원은 해마다 바뀔 수 있어요.</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>의자</th><th>발표</th><th>출처</th><th>우리 사이트 선수</th></tr></thead><tbody>{rows}</tbody></table></div></section>
-{fh}<p class="note">팀 공식 의자는 팀이 후원사에게서 받아 쓰는 의자로, 선수 개인이 집에서 쓰는 의자와 다를 수 있습니다.</p></main>"""
+{fh}<p class="note">팀 공식 의자는 팀이 후원사에게서 받아 쓰는 의자로, 선수 개인이 집에서 쓰는 의자와 다를 수 있습니다.</p><section class="sec"><div class="chips"><a href="{ROOT}pro/desk/herman-miller-aeron-vs-sidiz-t50/">허먼밀러 에어론 vs 시디즈 T50 비교</a><a href="{ROOT}pro/desk/desk-size-guide/">책상 크기 고르는 법</a></div></section></main>"""
     write(path, shell(f"프로게이머 의자·책상 — 페이커(T1)·젠지·대회 공식 게이밍 의자 총정리 ({SITE})", "프로게이머가 쓰는 게이밍 의자와 책상. 월즈·MSI·LCK·VCT 공식 의자 시크릿랩 타이탄 에보, T1·G2·Fnatic·젠지·KT 팀별 공식 의자(허먼밀러·앤다시트·시디즈 GC PRO)와 출처.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 의자·책상", path)])], keywords="프로게이머 의자, 게이밍 의자 추천, 페이커 의자, T1 의자, 시크릿랩 타이탄 에보, 허먼밀러 엠바디 게이밍, 시디즈 GC PRO, 앤다시트, 레이저 이스커 V2, 프로게이머 책상, 모션 데스크, 롤드컵 의자"))
     return path

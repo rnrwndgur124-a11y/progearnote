@@ -15,7 +15,7 @@ dict(slug='youtube-mic-guide', field='creator',
 <h2>3. 지향성: 어느 방향 소리를 잡나</h2>
 <p>대부분의 방송용 마이크는 앞쪽 소리만 잡는 <b>단일지향성(카디오이드)</b>입니다. 켄트 C. 도즈가 쓰는 젠하이저 MKH 50은 그보다 더 좁게 앞만 잡는 <b>초지향성</b>이라, 마이크를 화면 밖 위쪽에 두고도 목소리를 깨끗하게 담을 수 있습니다. 얼굴 앞에 마이크가 보이는 게 싫다면 이런 방식이 맞고, 대신 입과 마이크의 방향이 조금만 틀어져도 소리가 달라지니 자리를 잘 잡아야 합니다.</p>
 <h2>4. 마이크만큼 중요한 것: 거리와 붐암</h2>
-<p>같은 마이크라도 입과의 거리에 따라 소리가 크게 달라집니다. 다이내믹 마이크는 주먹 하나(약 5~10cm) 거리, 콘덴서는 그보다 조금 멀리 두는 것이 일반적입니다. 책상 위에 스탠드로 세우면 키보드 진동이 그대로 전달되기 쉬워서, 많은 유튜버가 책상 모서리에 고정하는 <b>붐암</b>을 씁니다. 웨스 보스도 PR 40을 붐암에 달아 씁니다.</p>
+<p>같은 마이크라도 입과의 거리에 따라 소리가 크게 달라집니다. 다이내믹 마이크는 주먹 하나(약 5~10cm) 거리, 콘덴서는 그보다 조금 멀리 두는 것이 일반적입니다. 책상 위에 스탠드로 세우면 키보드 진동이 그대로 전달되기 쉬워서, 많은 유튜버가 책상 모서리에 고정하는 <b>붐암</b>을 씁니다. 웨스 보스도 PR 40을 붐암에 달아 씁니다. 3만 원대와 16만 원대 암이 무엇이 다른지는 <a href="/pro/creator/elgato-wave-mic-arm-vs-budget-boom-arm/">엘가토 웨이브 암 vs 일반 붐암 비교</a>에 정리했습니다.</p>
 <h2>정리: 이렇게 고르세요</h2>
 <p>① 방이 울리고 소음이 있다면 다이내믹, 조용한 방에서 노래·내레이션이라면 콘덴서. ② 간단하게 시작하려면 USB, 나중에 넓힐 생각이면 XLR + 오디오 인터페이스. ③ 얼굴 앞에 마이크를 두기 싫다면 초지향성 마이크를 위에서. ④ 어떤 마이크든 붐암과 적당한 거리가 소리의 절반을 결정합니다. USB와 XLR이 둘 다 되는 제품이 궁금하면 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 보세요. 아래는 실제로 이 마이크들을 쓰는 사람과 출처입니다.</p>'''),
 
@@ -901,7 +901,7 @@ dict(slug='developer-desk-setup-analysis', field='desk',
 <h2>차이점: 데스크톱 vs 맥북</h2>
 <p>리누스 토르발스는 리눅스 커널 빌드를 위해 코어가 많은 스레드리퍼 데스크톱을 쓰고, 2025년 12월 Linus Tech Tips 영상에서 새로 맞춘 PC도 스레드리퍼 9960X에 오류를 잡아 주는 ECC 메모리를 고집했습니다. DHH도 회사 서비스의 테스트를 빠르게 돌리려고 작은 프레임워크 데스크톱을 쓴다고 본인 블로그에 적었습니다. 반면 켄트 C. 도즈는 고성능 맥북 프로 하나로 일합니다. <b>빌드·테스트를 매일 무겁게 돌리는지</b>가 데스크톱과 노트북을 가르는 기준이라는 걸 알 수 있습니다.</p>
 <h2>나에게 적용하기</h2>
-<p>① 모니터부터: 글자 작업이 많다면 27인치 4K 이상. 노트북을 쓴다면 USB-C 한 줄 연결이 편합니다. ② 키보드는 높이가 낮은 것부터 써 보기. ③ 오래 앉는다면 의자나 스탠딩 책상 중 하나에 먼저 투자. ④ 화상 회의가 많다면 카메라보다 조명 하나가 먼저. ⑤ 빌드가 무겁지 않다면 노트북 + 도킹스테이션으로 충분합니다.</p>
+<p>① 모니터부터: 글자 작업이 많다면 27인치 4K 이상. 노트북을 쓴다면 USB-C 한 줄 연결이 편합니다. ② 키보드는 높이가 낮은 것부터 써 보기. ③ 오래 앉는다면 의자나 스탠딩 책상 중 하나에 먼저 투자(의자는 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs 시디즈 T50 비교</a> 참고). ④ 화상 회의가 많다면 카메라보다 조명 하나가 먼저. ⑤ 빌드가 무겁지 않다면 노트북 + 도킹스테이션으로 충분합니다.</p>
 <p class="mut">표의 "출처에 없음"은 그 사람이 쓰지 않는다는 뜻이 아니라, 우리가 확인한 출처에 나오지 않았다는 뜻입니다. 각 장비의 출처와 확인 날짜는 아래 카드에 있습니다.</p>'''),
 ]
 
@@ -1368,7 +1368,7 @@ GUIDES += [
 <p><b>PodMic USB는 부품으로 막는 쪽입니다.</b> 안쪽 팝 필터에 바깥 팝 필터가 하나 더 들어 있고, 톰스하드웨어와 게임스레이더 모두 바람 소리가 거의 없었다고 했습니다. 노이즈 게이트는 말하지 않을 때 소리를 닫는 기능이라, 말하는 동안 들리는 소음까지 지워 주지는 않습니다.</p>
 <p class="mut">두 제품 모두 이 보정은 USB로 연결했을 때를 기준으로 안내합니다. XLR로만 쓸 계획이라면 보정 기능 값을 내고 못 쓰는 셈이니, XLR 전용 마이크와 값을 비교하세요. 페타픽셀은 MV7+의 설정이 XLR에서도 적용된다고 적었지만, 슈어 사양서와 다른 두 리뷰는 USB 전용으로 설명합니다.</p>
 <h2>실제 예산: 마이크 값만 보면 안 됩니다</h2>
-<p>두 제품 모두 기본 구성에 스탠드가 없습니다. 특히 PodMic USB는 900g이라 값싼 붐암에서는 처집니다. 게임스레이더는 저렴한 암이 버티지 못했고, 로데 PSA1과 엘가토 웨이브 마이크 암은 버텼다고 했습니다. 암을 고를 때는 상품 설명의 <b>지원 무게</b>를 보세요. 로데 PSA1+는 공식 지원 범위가 94g~1.2kg입니다.</p>
+<p>두 제품 모두 기본 구성에 스탠드가 없습니다. 특히 PodMic USB는 900g이라 값싼 붐암에서는 처집니다. 게임스레이더는 저렴한 암이 버티지 못했고, 로데 PSA1과 엘가토 웨이브 마이크 암은 버텼다고 했습니다. 암을 고를 때는 상품 설명의 <b>지원 무게</b>를 보세요. 로데 PSA1+는 공식 지원 범위가 94g~1.2kg입니다. 다른 암과의 차이는 <a href="/pro/creator/elgato-wave-mic-arm-vs-budget-boom-arm/">엘가토 웨이브 암 vs 일반 붐암</a>에서 무게를 넣어 비교할 수 있습니다.</p>
 <div class="armchk"><label>붐암 <select id="ba"><option value="0">이미 있음</option><option value="208000" selected>로데 PSA1+ (208,000원)</option><option value="x">직접 입력</option></select></label><label id="bxl" style="display:none">붐암 가격(원) <input id="bx" type="number" min="0" step="1000" value="50000" inputmode="numeric" style="width:110px"></label><label>헤드폰 가격(원) <input id="bh" type="number" min="0" step="1000" value="0" inputmode="numeric" style="width:110px"></label><div id="br" aria-live="polite"></div></div>
 <script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return n.toLocaleString('ko-KR')+'원'};function k(){var c=g('ba').value==='x';g('bxl').style.display=c?'block':'none';var a=c?Math.max(0,+g('bx').value||0):+g('ba').value,h=Math.max(0,+g('bh').value||0);g('br').innerHTML='<table class="gtab"><tr><th></th><th>MV7+</th><th>PodMic USB</th></tr><tr><td>마이크</td><td>'+w(441750)+'</td><td>'+w(383000)+'</td></tr><tr><td>붐암·헤드폰</td><td>'+w(a+h)+'</td><td>'+w(a+h)+'</td></tr><tr><td><b>합계</b></td><td><b>'+w(441750+a+h)+'</b></td><td><b>'+w(383000+a+h)+'</b></td></tr></table>'}['ba','bx','bh'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
 <p class="mut">2026-12-16 쿠팡 검색 화면 값입니다. MV7+는 회원 할인과 쿠폰이 들어간 값으로, 할인 전 표시 가격은 465,000원이었습니다. PodMic USB도 할인 전에는 399,000원입니다.</p>
@@ -1515,4 +1515,118 @@ GUIDES += [
 <p><b>Q. 영화만 볼 건데 VR이 맞나요?</b> 누워서 화면만 크게 보고 싶다면 500g짜리 헤드셋보다 가벼운 AR 안경이 맞을 수 있습니다. <a href="/pro/tech/smart-glasses-vs-ar-glasses/">AI 스마트 글래스와 AR 안경 차이</a>를 보세요. 콘솔 VR까지 넓게 비교하려면 <a href="/pro/tech/vr-headset-guide/">VR 기기 고르는 법</a>에 정리했습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">가격: <a href="https://www.meta.com/kr/quest/shop-all/" rel="noopener nofollow" target="_blank">메타 한국 공식 스토어(2026-12-16 확인)</a>, <a href="https://www.bodnara.co.kr/bbs/article.html?num=212095" rel="noopener nofollow" target="_blank">보드나라 가격 인상 기사(2026-04-17)</a>. 3S 256GB의 715,000원은 이 기사 기준입니다. 나이: <a href="https://www.meta.com/kr/quest/parent-info/" rel="noopener nofollow" target="_blank">메타 부모 안내</a>. 사양과 평가: <a href="https://www.uploadvr.com/quest-3s-specs/" rel="noopener nofollow" target="_blank">업로드VR(2024-10-15)</a>, <a href="https://www.androidcentral.com/gaming/virtual-reality/meta-quest-3s-vs-quest-3" rel="noopener nofollow" target="_blank">안드로이드센트럴(2026-06-06 수정)</a>, <a href="https://tomshardware.com/virtual-reality/meta-quest-3s-review" rel="noopener nofollow" target="_blank">톰스하드웨어(2024-12-07)</a>, <a href="https://techradar.com/computing/virtual-reality-augmented-reality/meta-quest-3-vs-meta-quest-3s-which-meta-headset-is-right-for-you" rel="noopener nofollow" target="_blank">테크레이더(2024-10-02)</a>, <a href="https://www.techadvisor.com/article/2490328/meta-quest-3-vs-3s-review.html" rel="noopener nofollow" target="_blank">테크어드바이저(2024-11-19)</a>, <a href="https://www.which.co.uk/news/article/meta-quest-3-vs-3s-a3i1j1h4SpIL" rel="noopener nofollow" target="_blank">Which?(2026-01-12)</a>, <a href="https://vr.org/quest-3-vs-quest-3s" rel="noopener nofollow" target="_blank">VR.org(2026-12-06 수정)</a>. 퀘스트 3의 53~75mm는 맞출 수 있는 눈 사이 거리이고, 렌즈가 실제로 움직이는 범위는 58~71mm로 적은 매체도 있습니다. 쿠팡 가격은 2026-12-16 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+# ── 제품 1:1 비교 (데스크·유튜버) ── /pro/desk/<slug>/ , /pro/creator/<slug>/
+GUIDES += [
+    dict(slug='herman-miller-aeron-vs-sidiz-t50', field='desk', date='2026-12-16',
+         title='허먼밀러 에어론 vs 시디즈 T50 — 6배 가격, 무엇이 다른가',
+         desc='에어론은 258만 원, 시디즈 T50 2세대는 41만 9천 원. 좌판 깊이, 보증 12년과 5년의 조건, 병행수입 A/S, 하루 비용 계산기로 어느 쪽이 맞는지 정리했습니다.',
+         refs=[('wes-bos', 'Herman Miller Aeron'), ('mkbhd', '허먼밀러 엠바디'), ('armin-ronacher', '이케아 마르쿠스')],
+         buys=[['의자', '시디즈 T50', '헤드레스트·허리 받침·좌판 조절 · 상품명에서 세대(1·2세대)와 HF/HLDA를 꼭 확인', '시디즈 T50', '50만 원 안쪽에서 조절 기능을 다 갖추고 싶은 사람'],
+               ['의자', '시디즈 T50 AIR', '앉는 면까지 메쉬 · 1세대와 2세대가 섞여 팔릴 수 있음', '시디즈 T50 AIR', '여름에 엉덩이와 허벅지에 땀이 차는 사람'],
+               ['의자', '허먼밀러 에어론', '좌판과 등판 모두 메쉬 · 사이즈와 판매자(공식·병행)를 확인', '허먼밀러 에어론', '하루 8시간 넘게 앉고 10년 이상 쓸 사람'],
+               ['의자', '이케아 마르쿠스', '개발자 아르민 로나허가 쓰는 기본형', '이케아 마르쿠스 의자', '조절 기능보다 예산이 먼저인 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>대부분은 시디즈 T50 2세대로 충분합니다. 에어론은 하루 대부분을 의자에서 보내고, 직접 앉아 보니 몸에 맞았고, 공식 판매처에서 살 때 고르세요.</b> 두 의자의 값은 약 6배 차이지만 편안함이 6배가 되지는 않습니다. 에어론 값에는 12년 보증과 메쉬 좌판, 앞으로 기울이는 자세가 들어 있고, T50에는 에어론에 없는 헤드레스트와 좌판 깊이 조절이 들어 있습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>집에서 하루 4~6시간</td><td><b>T50 2세대</b></td><td>조절 기능이 충분하고 216만 5,000원이 남음</td></tr>
+<tr><td>머리를 기대고 쉬는 시간이 길다</td><td><b>T50 2세대</b></td><td>헤드레스트가 기본. 에어론은 따로 사야 함</td></tr>
+<tr><td>가족이 같이 쓴다</td><td><b>T50 2세대</b></td><td>좌판 깊이를 사람마다 바꿀 수 있음</td></tr>
+<tr><td>하루 8시간 넘게, 10년 이상</td><td><b>에어론</b></td><td>하루 24시간 사용 기준 12년 보증</td></tr>
+<tr><td>땀이 많지만 예산은 50만 원</td><td><b>T50 AIR 2세대</b></td><td>앉는 면까지 메쉬</td></tr></table>
+<h2>가격: 같은 이름도 판매처마다 다릅니다</h2>
+<table class="gtab"><tr><th>제품</th><th>가격</th><th>확인한 곳</th></tr>
+<tr><td>시디즈 T50 HF</td><td>309,000원</td><td>공식몰 회원가, 2026-11-04</td></tr>
+<tr><td><b>시디즈 T50 2세대</b></td><td><b>419,000원</b></td><td>공식몰 회원가, 2026-11-04</td></tr>
+<tr><td>시디즈 T50 AIR 2세대</td><td>434,000원</td><td>공식몰 회원가, 2026-11-04</td></tr>
+<tr><td>에어론 풀옵션, 직수입</td><td>약 160만~190만 원대</td><td>비교 기사, 2026-11-06</td></tr>
+<tr><td><b>에어론 풀옵션, 공식수입원</b></td><td><b>2,584,000원</b></td><td>29CM(스페이스로직), 2026-12-16</td></tr>
+<tr><td>에어론 게이밍 에디션</td><td>2,980,000원</td><td>허먼밀러 게이밍 한국 공식 사이트</td></tr></table>
+<p><b>T50 HF를 T50 2세대로 착각하지 마세요.</b> HF는 팔걸이가 고정이고 허리 받침이 없으며, 좌판 깊이도 바꿀 수 없습니다. 11만 원 싸지만 이 글에서 말하는 조절 기능이 대부분 빠진 다른 의자입니다.</p>
+<h2>내 돈으로 계산하면 하루 얼마일까</h2>
+<div class="armchk"><p>값과 쓸 기간을 바꿔 보세요. 처음 숫자는 위 표의 가격과 보증 기간입니다. 수리비와 중고로 되판 값은 넣지 않았습니다.</p><label>에어론 가격 <input type="number" id="ap" value="2584000" step="10000" min="0" style="width:8em">원</label><label>에어론 쓸 기간 <input type="number" id="ay" value="12" min="1" max="30" style="width:4em">년</label><label>T50 가격 <input type="number" id="tp" value="419000" step="10000" min="0" style="width:8em">원</label><label>T50 쓸 기간 <input type="number" id="ty" value="5" min="1" max="30" style="width:4em">년</label><label>1년에 앉는 날 <input type="number" id="dd" value="250" min="1" max="365" style="width:5em">일</label><div id="cr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},v=function(i,m){return Math.max(m,+g(i).value||m)},w=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};function k(){var a=v('ap',0)/v('ay',1),t=v('tp',0)/v('ty',1),d=Math.min(365,v('dd',1));g('cr').innerHTML='<table class="gtab"><tr><th></th><th>1년</th><th>앉는 날 하루</th></tr><tr><td><b>에어론</b></td><td>'+w(a)+'</td><td><b>'+w(a/d)+'</b></td></tr><tr><td><b>T50</b></td><td>'+w(t)+'</td><td><b>'+w(t/d)+'</b></td></tr></table>'+(t>0?'<p>에어론이 1년에 드는 돈까지 T50과 같아지려면 <b>약 '+(v('ap',0)/t).toFixed(1)+'년</b>을 써야 합니다.</p>':'')}['ap','ay','tp','ty','dd'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p>기본값으로 보면 앉는 날 하루에 에어론은 약 861원, T50은 약 335원입니다. 12년 동안 T50을 5년마다 새로 사면 세 번, 125만 7,000원이 들어 <b>그래도 에어론보다 쌉니다.</b> 물론 보증 기간이 곧 수명은 아니라서, 둘 다 더 오래 쓸 수도 있습니다. 에어론은 아끼려고 사는 의자가 아니라, 앉았을 때의 느낌에 돈을 더 내는 의자입니다.</p>
+<h2>사양 비교</h2>
+<table class="gtab"><tr><th></th><th>에어론 (B 사이즈)</th><th>T50 2세대 (AIR 포함)</th></tr>
+<tr><td><b>앉는 면</b></td><td>메쉬</td><td>패브릭, AIR는 메쉬. 좌판을 바꿔 끼울 수 있음</td></tr>
+<tr><td><b>좌판 깊이</b></td><td>432mm 고정</td><td><b>515~570mm 조절</b> (AIR 2세대 표기)</td></tr>
+<tr><td><b>좌판 높이</b></td><td>450~580mm</td><td><b>440~510mm</b> (AIR 2세대 표기)</td></tr>
+<tr><td><b>등 기울기</b></td><td>범위 제한 3단계, 원하는 각도에서 잠그는 기능 없음</td><td>105~130도, 5단계</td></tr>
+<tr><td><b>앞으로 기울이기</b></td><td>있음(풀옵션)</td><td>AIR 2세대 있음(다나와 표기)</td></tr>
+<tr><td><b>허리 받침</b></td><td>허리와 골반 위쪽을 받치는 포스처핏 SL</td><td>높이 50mm, 깊이 10mm 조절</td></tr>
+<tr><td><b>팔걸이</b></td><td>높이·좌우·앞뒤 방향</td><td>높이·앞뒤·좌우·각도</td></tr>
+<tr><td><b>헤드레스트</b></td><td>없음</td><td><b>기본 포함</b></td></tr>
+<tr><td><b>보증</b></td><td><b>12년</b></td><td>5년(정품 등록 조건 확인)</td></tr></table>
+<p>T50 쪽 좌판 숫자는 같은 메쉬 좌판인 AIR 2세대 값이고, 앞의 비용 계산은 패브릭 좌판인 일반 2세대 값입니다. AIR는 여기에 1만 5,000원만 더하면 됩니다. 에어론 높이는 한국 공식 게이밍 사이트의 B 사이즈 값이며 실린더 종류에 따라 달라집니다. 좌판 깊이는 회사마다 재는 자리가 달라 두 숫자를 그대로 빼면 안 됩니다. 중요한 것은 <b>에어론은 고정, T50은 조절</b>이라는 점입니다.</p>
+<h2>에어론은 사이즈를 잘못 사면 되돌릴 수 없습니다</h2>
+<p>에어론은 A·B·C 세 크기가 있고 좌판 깊이를 나중에 바꿀 수 없습니다. 한국 공식 게이밍 사이트에는 B와 C만 있습니다. B를 8개월 쓴 국내 블로거(175cm, 75kg)는 160cm 이하는 A, 160~180cm는 B, 180cm 이상은 C를 기준으로 들면서, 180cm가 넘으면 B의 등판이 짧게 느껴진다고 적었습니다.</p>
+<p><b>매장에서는 이렇게 확인하세요.</b> 엉덩이를 끝까지 넣고 등을 기댄 다음, 무릎 뒤와 좌판 끝 사이에 손가락 두 개가 들어가는지 봅니다. 안 들어가면 좌판이 깊은 것이고, 주먹이 통째로 들어가면 허벅지가 덜 받쳐집니다. 그 상태로 발바닥이 바닥에 다 닿아야 합니다.</p>
+<p>T50은 이 문제를 손잡이로 풉니다. 다만 1세대 T50 AIR는 가장 낮춰도 좌판이 46cm여서 키가 작으면 발이 뜰 수 있습니다. AIR 2세대는 44cm까지 내려갑니다.</p>
+<h2>12년 보증, 어디서 샀는지가 조건입니다</h2>
+<p>허먼밀러 한국 공식 사이트는 하루 24시간 사용 기준으로 12년, 바퀴와 실린더, 기울임 장치까지 보증한다고 안내합니다. 그런데 비교 기사에 따르면 이 보증은 <b>공인되지 않은 판매처의 제품에는 적용되지 않습니다.</b> 직수입 제품은 판매자가 대신 A/S를 받아 주는 방식이라, 그 판매자가 몇 년 뒤에도 남아 있어야 의미가 있습니다.</p>
+<p>공식과 직수입의 값 차이는 크게는 90만 원이 넘습니다. 싼 쪽을 고르더라도 주문 전에 세 가지를 글로 남겨 받으세요. <b>① 제조번호 라벨이 붙은 채로 오는지 ② 고장 나면 누가, 어디서 고치는지 ③ 왕복 배송비는 누가 내는지.</b></p>
+<p>T50도 조건이 있습니다. 2021년 사용기에는 보증이 1년뿐이라는 불만이 있었지만 지금은 5년으로 안내됩니다. 시디즈가 제품을 제공한 2026년 8월 후기에는 <b>정품 등록을 해야 5년</b>이라고 나와 있으니, 받자마자 등록하세요. 5년 내내 공짜로 고쳐 준다는 뜻도 아닙니다. 시디즈 안내에 따르면 수리비는 출장비와 부품비로 정해지고, <b>무상은 구매 후 1년 안의 보증 대상 결함</b>입니다. 소모품 보증도 1년입니다.</p>
+<h2>써 본 사람들이 말한 단점</h2>
+<p><b>에어론.</b> 원하는 각도에서 등판을 잠글 수 없고, 기본 바퀴는 움직일 때 소리가 난다는 사용기가 있습니다. 웹 개발자 웨스 보스도 에어론을 쓰면서 바퀴를 롤러블레이드식으로 바꿨습니다. 헤드레스트도 따로 사야 하는데, 허먼밀러 순정이 아니라 다른 회사의 호환 제품이라 보증도 따로입니다.</p>
+<p><b>T50.</b> 1세대를 6년쯤 쓴 클리앙 사용자는 오래 앉으면 좌판이 불편했고, 허리 받침이 잘 느껴지지 않으며, 기울기를 잠가도 유격이 있다고 했습니다. 다른 사용자는 1년쯤 지나 메쉬가 늘어질 수 있다고 적었습니다. 호주 리뷰어는 조절 기능과 디자인을 칭찬하면서도 마감에는 5점 만점에 2점을 줬습니다. 모두 1세대 평가이고, 2세대에서는 허리 받침이 약 1.5배 넓어지고 헐거움을 고쳤다고 합니다. 2세대는 나온 지 얼마 안 돼 <b>몇 년 쓴 평가가 아직 없습니다.</b></p>
+<h2>쿠팡에서 살 때 확인할 것</h2>
+<p>2026년 12월 초 조사에서 쿠팡의 T50은 1세대뿐이었고, HLDA가 30만 원대 후반부터였습니다. 1세대 HLDA와 공식몰의 2세대가 몇만 원 차이라면 <b>2세대를 고르는 편이 낫습니다.</b> 1세대 의자에는 2세대 좌판이 맞지 않아 나중에 부품만 바꿀 수도 없습니다. 상품명에 HF, HLDA, 2세대 가운데 무엇이 적혀 있는지 먼저 보세요.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 에어론을 사면 허리가 안 아픈가요?</b> 그렇게 말할 근거는 찾지 못했습니다. 어떤 의자든 한 자세로 오래 있으면 불편합니다. 30분에서 1시간마다 일어나는 습관이 먼저이고, 통증이 이어지면 의자를 바꾸기 전에 진료를 받으세요.</p>
+<p><b>Q. 게임용으로는 어느 쪽인가요?</b> 화면 쪽으로 몸을 숙이고 집중하면 앞으로 기울이는 기능이 있는 의자가 편합니다. 뒤로 눕듯이 쉬는 시간이 길면 헤드레스트가 있는 T50이 맞습니다. 프로팀이 쓰는 의자는 <a href="/chair/">프로게이머 의자·책상</a>에 정리했습니다.</p>
+<p><b>Q. 남는 216만 원은 어디에 쓰면 좋을까요?</b> 팔꿈치 높이가 안 맞으면 좋은 의자도 소용이 없습니다. <a href="/pro/desk/desk-size-guide/">책상 크기와 높이</a>, <a href="/pro/desk/monitor-arm-guide/">모니터암</a>부터 맞추는 편이 체감이 큽니다.</p>
+<p><b>Q. 중고 에어론은 어떤가요?</b> 2016년에 크게 바뀌었으니 신형(리마스터드)인지부터 확인하세요. 남은 보증이 새 주인에게 넘어오는지도 판매자 말만 믿지 말고 공식 딜러에 물어봐야 합니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">에어론: <a href="https://krgaming.hermanmiller.com/products/aeron-chair" rel="noopener nofollow" target="_blank">허먼밀러 게이밍 한국(가격·보증·크기)</a>, <a href="https://hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/emea/aeron_chairs_product_sheet_en-gb.pdf" rel="noopener nofollow" target="_blank">허먼밀러 제품 자료(좌판 깊이)</a>, <a href="https://www.29cm.co.kr/products/4107813" rel="noopener nofollow" target="_blank">29CM 공식수입원 판매가</a>, <a href="https://choicemon.com/herman-miller-chair-comparison/" rel="noopener nofollow" target="_blank">초이스몬 비교(2026-11-06)</a>, <a href="https://eunminlog.site/reviews/lifestyle/aeron-b-graphite-review" rel="noopener nofollow" target="_blank">B 사이즈 사용기(2026-05-25)</a>. T50: <a href="https://ittemlab.com/%EC%8B%9C%EB%94%94%EC%A6%88-t50/" rel="noopener nofollow" target="_blank">잇템랩 세대 비교(2026-12-05 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">초이스몬 시디즈 정리(2026-11-07)</a>, <a href="https://kr.sidiz.com/blogs/service-faq-new?page=3" rel="noopener nofollow" target="_blank">시디즈 서비스 안내(보증·수리비)</a>, <a href="https://prod.danawa.com/info/?pcode=123845104" rel="noopener nofollow" target="_blank">다나와 T50 AIR 2세대</a>, <a href="https://www.clien.net/service/board/use/15794527" rel="noopener nofollow" target="_blank">클리앙 6년 사용기(2021-01-13)</a>, <a href="https://www.clien.net/service/board/use/11033060" rel="noopener nofollow" target="_blank">클리앙 T55·T50 사용기(2017-08-01)</a>, <a href="https://arielle.com.au/sidiz-t50-review" rel="noopener nofollow" target="_blank">아리엘(2026-01-22 수정)</a>, <a href="https://www.inven.co.kr/board/it/2630/18778" rel="noopener nofollow" target="_blank">인벤 2세대 후기(제품 제공, 2026-08-29)</a>. 가격은 매일 바뀝니다. 프로장비노트가 두 의자에 직접 앉아 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='elgato-wave-mic-arm-vs-budget-boom-arm', field='creator', date='2026-12-16',
+         title='엘가토 웨이브 암 vs 일반 붐암 — 내 마이크 무게로 고르기',
+         desc='3만 8천 원 붐암과 16만 원대 엘가토 웨이브 마이크 암 MK.2. 마이크 무게, 책상 두께, 나사 규격을 넣으면 달 수 있는 암을 알려 주는 계산기와 함께 비교했습니다.',
+         refs=[('wes-bos', 'Heil PR 40')],
+         buys=[['붐암', '뉴워 NW-35 계열 붐암', '1.5kg까지 표기 · 공식몰 38,000원 · 케이블은 끈으로 묶음', '뉴워 마이크 붐암', '첫 붐암이고 자리를 자주 바꾸지 않는 사람'],
+               ['붐암', '엘가토 웨이브 마이크 암', '후속인 MK.2는 200~1,200g · 상품명에 MK.2가 있는지 확인', '엘가토 웨이브 마이크 암', '방송 중에 마이크를 자주 당기고 미는 사람'],
+               ['붐암', '엘가토 웨이브 마이크 암 LP', '모니터 아래로 낮게 지나가는 형태', '엘가토 웨이브 마이크 암 LP', '카메라나 모니터를 암이 가리는 게 싫은 사람'],
+               ['붐암', '로데 PSA1+', '94g~1.2kg · 스프링이 안에 있음 · 2026-12-16 쿠팡 208,000원', '로데 PSA1+', '아주 가벼운 마이크부터 방송용까지 바꿔 쓸 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>마이크를 한 번 맞춰 놓고 거의 안 움직이면 3만~4만 원대 붐암으로 시작하세요. 녹화 때마다 당겼다 밀었다 하거나, PodMic USB(900g)처럼 무거운 방송용 마이크를 쓰면 엘가토 웨이브 마이크 암 MK.2나 로데 PSA1+가 맞습니다.</b> 비싼 암을 산다고 목소리가 좋아지지는 않습니다. 돈을 더 내고 얻는 것은 <b>놓은 자리에 그대로 있는 것, 움직일 때 조용한 것, 선이 안 보이는 것</b>입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>첫 USB 마이크, 자리 고정</td><td><b>일반 붐암</b></td><td>MK.2보다 약 12만 6,000원 쌈</td></tr>
+<tr><td>방송 중 자주 움직인다</td><td><b>웨이브 암 MK.2</b></td><td>200~1,200g, 선이 암 안으로 들어감</td></tr>
+<tr><td>암이 화면에 나오는 게 싫다</td><td><b>웨이브 암 LP, MK.2</b></td><td>모니터 아래로 낮게 놓을 수 있음</td></tr>
+<tr><td>200g도 안 되는 가벼운 마이크</td><td><b>로데 PSA1+</b></td><td>94g부터 버티는 것으로 표기</td></tr></table>
+<h2>내 마이크를 달 수 있는 암 찾기</h2>
+<div class="armchk"><label>마이크 <select id="mw"><option value="573.5">슈어 MV7+ (573.5g)</option><option value="900" selected>로데 PodMic USB (900g)</option><option value="x">직접 입력</option></select></label><label id="mxl" style="display:none">마이크 무게 <input type="number" id="mx" value="400" min="0" style="width:5em">g</label><label>쇼크마운트·팝필터 무게 <input type="number" id="sw" value="0" min="0" style="width:5em">g</label><label>책상 두께 <input type="number" id="dt" value="25" min="1" style="width:5em">mm</label><div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},A=[['뉴워 NW-35',0,1500,70],['웨이브 암 1세대',250,1000,60],['웨이브 암 MK.2',200,1200,60],['로데 PSA1+',94,1200,0]];function k(){var c=g('mw').value==='x';g('mxl').style.display=c?'block':'none';var m=(c?Math.max(0,+g('mx').value||0):+g('mw').value)+Math.max(0,+g('sw').value||0),d=Math.max(1,+g('dt').value||1);g('mr').innerHTML='<p>암에 걸리는 무게는 <b>'+m+'g</b>입니다.</p><table class="gtab"><tr><th>암</th><th>무게</th><th>책상 두께</th></tr>'+A.map(function(a){var r=m>a[2]?'❌ '+a[2]+'g 초과':(m<a[1]?(a[0].indexOf('1세대')>0?'⚠ 가벼움, 무게추 필요':'⚠ 가벼워 떠오를 수 있음'):(m>a[2]*0.9?'⚠ 한계에 가까움':'⭕ 사양 범위 안'));return '<tr><td><b>'+a[0]+'</b></td><td>'+r+'</td><td>'+(a[3]?(d>a[3]?'❌ '+a[3]+'mm 초과':'⭕ 사양 범위 안'):'상품 설명 확인')+'</td></tr>'}).join('')+'</table><p>제조사 표기값으로만 따진 결과입니다. "한계에 가까움"은 최대 하중의 90%를 넘을 때 뜨며, 제조사 기준이 아니라 프로장비노트가 여유를 두려고 정한 선입니다. 유리 상판이나 얇은 합판은 두께가 맞아도 달지 마세요.</p>'}['mw','mx','sw','dt'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p><b>표기 하중이 크다고 더 튼튼한 것은 아닙니다.</b> 3만 8,000원짜리 뉴워가 1.5kg, 16만 원대 엘가토가 1.2kg으로 오히려 싼 쪽 숫자가 큽니다. 하지만 이 숫자는 "달 수 있다"는 뜻이지 "팔을 끝까지 뻗어도 안 처진다"는 시험 결과가 아닙니다. 게임스레이더는 900g인 PodMic USB를 시험하면서 저렴한 암은 버티지 못했고, 로데 PSA1과 엘가토 웨이브 마이크 암은 버텼다고 적었습니다.</p>
+<p><b>가벼운 것도 문제입니다.</b> 스프링 암은 무게와 스프링 힘이 맞아야 멈춥니다. 프리마게임스는 가벼운 마이크를 단 1세대 웨이브 암이 위로 튀어 오르지 않게 하려면 무게추가 필요했다고 했습니다. MK.2는 무게추 없이 200g부터 쓰도록 바뀌었습니다.</p>
+<h2>사양과 가격 비교</h2>
+<table class="gtab"><tr><th></th><th>일반 붐암 (뉴워 NW-35)</th><th>웨이브 암 1세대</th><th>웨이브 암 MK.2</th></tr>
+<tr><td><b>가격</b></td><td><b>38,000원</b></td><td>148,500원(재고 없음)</td><td>약 164,000원(공식 사이트 표시가)</td></tr>
+<tr><td><b>마이크 무게</b></td><td>1.5kg까지</td><td>250~1,000g</td><td>200~1,200g</td></tr>
+<tr><td><b>가로로 닿는 거리</b></td><td>표기 없음</td><td>780mm</td><td><b>950mm</b></td></tr>
+<tr><td><b>물리는 책상 두께</b></td><td><b>70mm까지</b></td><td>60mm까지</td><td>60mm까지</td></tr>
+<tr><td><b>선 정리</b></td><td>끈 5개로 묶음</td><td>암 안쪽 홈과 덮개</td><td>암 안쪽 홈과 덮개</td></tr>
+<tr><td><b>나사</b></td><td>3/8, 5/8인치</td><td>1/4, 3/8, 5/8인치</td><td>1/4, 3/8, 5/8인치</td></tr>
+<tr><td><b>낮게 놓기</b></td><td>위로 꺾이는 형태</td><td>위로 꺾이는 형태</td><td><b>높게, 낮게 둘 다</b></td></tr></table>
+<p>뉴워와 MK.2는 각 공식 사이트, 1세대는 컴퓨존에서 2026년 12월 16일에 확인한 값입니다.</p>
+<p><b>지금 새로 산다면 엘가토는 MK.2입니다.</b> 엘가토 한국 사이트에서 1세대 주소로 들어가면 MK.2 페이지가 열리고, 컴퓨존의 1세대는 재고가 없고 입고 예정일도 미정이었습니다. 오픈마켓에서는 둘 다 "웨이브 마이크 암"으로 적혀 있을 수 있습니다. 상품명에 MK.2가 없고 하중이 1kg이라고 적혀 있으면 1세대입니다.</p>
+<h2>싼 붐암으로 충분한 경우</h2>
+<p>암은 조이고 나면 움직이지 않는 막대입니다. 앉는 자리가 정해져 있고, 마이크가 600g 안쪽이고, 책상을 세게 치지 않는다면 일반 붐암으로도 할 일을 다 합니다. 남는 12만 6,000원이면 팝필터와 쇼크마운트를 사고도 남고, 조명에 보탤 수도 있습니다.</p>
+<p>대신 이 세 가지는 감안하세요.</p>
+<p><b>① 움직이면 소리가 날 수 있습니다.</b> 스프링이 밖에 드러난 제품은 건드릴 때 "띠잉" 하는 울림이 마이크로 들어갈 수 있습니다. 녹음 중에는 손대지 말고, 스프링에 천이나 케이블 타이를 감아 울림을 줄이세요. <b>② 시간이 지나면 관절이 헐거워질 수 있습니다.</b> 가끔 나사를 조여 주세요. <b>③ 나사 규격이 안 맞을 수 있습니다.</b> 뉴워 NW-35는 1/4인치 나사를 쓰는 블루 예티 나노에는 맞지 않는다고 제조사가 직접 적어 두었습니다. 다른 저가 제품은 모델마다 다르니 상세 설명을 보세요.</p>
+<h2>돈을 더 낼 만한 경우</h2>
+<p><b>마이크를 하루에도 몇 번씩 움직인다면</b> 차이가 바로 느껴집니다. 게임할 때 밀어 두고 말할 때 당겨 오는 사람에게 중요한 것은 하중이 아니라 놓은 자리에 멈추는 힘입니다. 1.2kg까지 버티는 MK.2에 슈어 SM7B를 달아 매일 쓴 리뷰어는 놓은 자리에 그대로 있었다고 했습니다.</p>
+<p><b>얼굴이 나오는 방송이라면</b> 낮게 놓는 형태가 유리합니다. 암이 얼굴 앞을 지나지 않고 모니터 아래로 들어옵니다. 처음부터 낮게만 쓸 생각이면 LP도 있습니다. 하중은 판매처마다 1kg과 2kg으로 다르게 적혀 있으니, 무거운 마이크를 달기 전에 엘가토 공식 표기를 확인하세요.</p>
+<h2>웨이브 암 MK.2의 단점</h2>
+<p>장력을 바꾸려면 육각 렌치로 조여야 하고, 케이블 덮개가 플라스틱이라 굵은 선은 빡빡하게 들어갑니다. 지원 무게가 1.2kg까지라 렌즈를 단 카메라나 프롬프터를 올리는 용도로는 맞지 않습니다. 무엇보다 일반 붐암의 네 배가 넘는 값입니다. 이 돈을 쓰기 전에 마이크와 입 사이 거리부터 맞췄는지 생각해 보세요. <a href="/pro/creator/youtube-mic-guide/">유튜브 마이크 고르는 법</a>에 거리 기준이 있습니다.</p>
+<h2>사기 전에 재야 할 것 네 가지</h2>
+<p><b>1) 합친 무게.</b> 마이크만이 아니라 쇼크마운트, 팝필터까지 더합니다. <b>2) 책상 두께와 뒤쪽 공간.</b> 상판 아래에 철제 보강대나 서랍이 있으면 두께가 맞아도 클램프가 안 들어갑니다. 벽에 딱 붙은 책상은 옆면에 다세요. <b>3) 거리.</b> 클램프를 달 자리에서 입 앞까지 줄자로 잽니다. 끝까지 펴야 겨우 닿으면 처지기 쉬우니 20% 여유를 두세요. <b>4) 나사 규격.</b> 마이크 상세 페이지에서 1/4, 3/8, 5/8인치 가운데 무엇인지 봅니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 붐암을 쓰면 키보드 소리가 줄어드나요?</b> 책상에 세우는 스탠드보다 입 가까이 둘 수 있어, 목소리를 크게 잡고 키보드는 작게 만들 수 있습니다. 다만 암도 책상에 물려 있어서 쿵쿵 치는 진동은 타고 올라옵니다. 진동이 문제라면 비싼 암보다 쇼크마운트가 먼저입니다.</p>
+<p><b>Q. 처음에 싼 걸 샀다가 바꾸면 손해 아닌가요?</b> 처음 쓴 3만 8,000원을 버리는 셈입니다. 이미 900g짜리 마이크를 샀거나 얼굴이 나오는 방송을 매일 할 계획이면 처음부터 위 단계로 가세요. 아직 계속할지 모르겠다면 싼 것으로 시작하는 편이 안전합니다.</p>
+<p><b>Q. 모니터암에 마이크를 달 수 있나요?</b> 권하지 않습니다. 모니터암은 몇 kg짜리 화면에 맞춘 장력이라 1kg도 안 되는 마이크를 달면 위로 떠오릅니다.</p>
+<p><b>Q. 마이크도 아직 안 골랐어요.</b> 무게가 573.5g과 900g으로 갈리는 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 먼저 보고, 암은 그 무게에 맞춰 고르세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">엘가토: <a href="https://www.elgato.com/kr/ko/p/wave-mic-arm-mk2" rel="noopener nofollow" target="_blank">MK.2 한국 공식 페이지(가격·사양, 2026-12-16)</a>, <a href="https://www.elgato.com/explorer/products/wave/wave-mic-arm-vs-wave-mic-arm-mk2-whats-the-difference/" rel="noopener nofollow" target="_blank">1세대와 MK.2 차이</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=914596" rel="noopener nofollow" target="_blank">컴퓨존 1세대(2026-12-16)</a>. 일반 붐암: <a href="https://neewer.com/en-kr/collections/under-100-products/products/neewer-microphone-arm-mic-arm-microphone-stand-boom-suspension-scissor-stand-white-66601021" rel="noopener nofollow" target="_blank">뉴워 NW-35 공식</a>. 로데: <a href="https://rode.com/ko-kr/products/psa1-plus" rel="noopener nofollow" target="_blank">PSA1+ 공식</a>. 평가: <a href="https://gamesradar.com/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">게임스레이더(2023-11-02)</a>, <a href="https://primagames.com/gaming/elgato-wave-mic-arm-review" rel="noopener nofollow" target="_blank">프리마게임스(2021-08-16)</a>, <a href="https://gamingshogun.com/2025/12/17/stop-buying-cheap-mic-arms-why-the-elgato-wave-mic-arm-mk-2-is-worth-every-penny/" rel="noopener nofollow" target="_blank">게이밍쇼군(2025-12-17)</a>, <a href="https://producerhive.com/buyer-guides/accessories/best-microphone-suspension-boom-arms/" rel="noopener nofollow" target="_blank">프로듀서하이브(2025-04-03 수정)</a>. 여러 암의 처짐과 소음을 같은 조건에서 잰 자료는 찾지 못했습니다. 프로장비노트가 직접 시험하고 쓴 글은 아닙니다.</p>'''),
 ]
