@@ -807,3 +807,33 @@ dict(slug='monitor-light-bar-guide', field='desk', date='2026-12-15',
 <h2>확인한 자료</h2>
 <p class="mut">제품 사양: <a href="https://www.benq.com/en-me/lighting/monitor-light/screenbar/spec.html" rel="noopener" target="_blank">벤큐 스크린바</a>, <a href="https://www.benq.com/ko-kr/lighting/monitor-light/screenbar-pro.html" rel="noopener" target="_blank">벤큐 스크린바 프로(한국)</a>, <a href="https://www.benq.com/en-us/lighting/monitor-light/screenbar-halo-2/spec.html" rel="noopener" target="_blank">벤큐 헤일로 2</a>, <a href="https://www.benq.com/ko-kr/support/faq/0523002.html" rel="noopener" target="_blank">벤큐 헤일로 비호환 모니터 목록</a>, <a href="https://www.mi.com/kr/product/mi-computer-monitor-light-bar/" rel="noopener" target="_blank">샤오미 1세대(한국)</a>, <a href="https://www.mi.com/kr/support/faq/details/KA-39147/" rel="noopener" target="_blank">샤오미 질문 답변</a>, <a href="https://www.notebookcheck.net/Xiaomi-launches-Mijia-Monitor-Light-Bar-2-with-wireless-remote-and-108-LEDs.1341873.0.html" rel="noopener" target="_blank">노트북체크 미지아 2</a>, <a href="https://www.gizmochina.com/2026/07/13/xiaomi-launches-mijia-monitor-light-bar-2-through-crowdfunding/" rel="noopener" target="_blank">기즈모차이나 미지아 2</a>, <a href="https://gimmickbd.com/?p=15636" rel="noopener" target="_blank">해외 판매점 샤오미 1S</a>. 홈플래닛 두께는 쿠팡 상품 문의의 판매자 답변(2026-12-07)입니다. 밝기 기준: <a href="https://portal.kosha.or.kr/openapi/v1/file/down/FL000213802147603167899/3" rel="noopener" target="_blank">안전보건공단 E-G-3-2025</a>. USB 전류: <a href="https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/power-delivery/" rel="noopener" target="_blank">마이크로칩 USB 전원 안내</a>. 사용 후기: <a href="https://www.makeuseof.com/didnt-expect-hyped-accessory-worth-it-but-it-is/" rel="noopener" target="_blank">메이크유즈오브(2026-01-06)</a>, <a href="https://www.xda-developers.com/best-upgrade-made-home-office-wasnt-new-monitor-keyboard-chair/" rel="noopener" target="_blank">XDA(2026-07-14)</a>, <a href="https://stefanzweifel.dev/posts/2022/08/08/review-of-the-benq-screenbar/" rel="noopener" target="_blank">슈테판 츠바이펠(2022-08-08)</a>, <a href="https://www.creativebloq.com/reviews/quntis-screenlinear-pro-plus" rel="noopener" target="_blank">크리에이티브 블록(2023-02-02)</a>. 전류·전력량·넓이·가격 비교는 프로장비노트가 직접 계산했습니다.</p>'''),
 ]
+
+GUIDES += [
+dict(slug='developer-desk-setup-analysis', field='desk',
+ title='유명 개발자 5명의 책상 비교 — 공통으로 쓰는 장비는 무엇인가',
+ desc='리누스 토르발스, DHH, 니꼬(노마드코더), 웨스 보스, 켄트 C. 도즈가 본인 글·인터뷰에서 밝힌 책상 장비를 한 표로 모아 공통점을 분석했습니다.',
+ refs=[('wes-bos', 'BenQ RD280U'), ('kent-c-dodds', 'LG 울트라파인 5K'), ('nico-nomadcoders', 'Dell U2723QE'), ('dhh', 'Lofree'), ('linus-torvalds', '녹투아')],
+ buys=[['모니터', '27인치 4K USB-C 모니터', '쿠팡 검색 결과 · 노트북 한 줄 연결 · 사양표에서 USB-C 전원 공급(W) 확인', '27인치 4K USB-C 모니터', '노트북 하나로 책상을 꾸리는 개발자'], ['키보드', '로우 프로파일 기계식 키보드', '쿠팡 검색 결과 · 키 높이가 낮은 키보드', '로우프로파일 기계식 키보드', '손목을 덜 꺾고 싶은 사람'], ['도킹', '썬더볼트 4 도킹스테이션', '쿠팡 검색 결과 · 내 노트북이 썬더볼트·USB4를 지원하는지 먼저 확인', '썬더볼트4 도킹스테이션', '노트북을 들고 다니며 책상에 꽂아 쓰는 사람'], ['책상', '전동 스탠딩 책상', '앉았다 섰다', '전동 스탠딩 책상', '하루 8시간 넘게 앉는 사람']],
+ body='''<h2>핵심 결론</h2>
+<p>이 사이트에 정리한 유명 개발자 5명의 장비를 한 표에 모아 보면, 비싼 게이밍 장비보다 <b>글자가 선명한 고해상도 모니터</b>, <b>조용하고 오래 쓰는 기본 장비</b>, 그리고 강의·영상을 찍는 사람이라면 <b>책상 위 카메라·조명·마이크</b>가 공통으로 보입니다. 다섯 명의 출처는 모두 본인 글, 본인 사이트, 본인 뉴스레터, 또는 본인 PC를 다룬 인터뷰 기사이고, 시점이 2020년부터 2026년까지 서로 다르다는 점은 감안해야 합니다.</p>
+<h2>다섯 명의 책상 한눈에</h2>
+<table class="gtab"><tr><th>사람</th><th>컴퓨터</th><th>모니터</th><th>입력 장치</th><th>그 밖에</th></tr>
+<tr><td>리누스 토르발스</td><td>AMD 스레드리퍼 데스크톱 (2020년 3970X → 2025년 12월 새 PC는 9960X)</td><td>출처에 없음</td><td>출처에 없음</td><td>조용한 케이스·쿨러 · ECC 메모리</td></tr>
+<tr><td>DHH</td><td>프레임워크 데스크톱 · 프레임워크 13 노트북 · 비링크 미니 PC</td><td>출처에 없음</td><td>Lofree Flow84 로우 프로파일 키보드</td><td>작고 고칠 수 있는 기기</td></tr>
+<tr><td>니꼬(노마드코더)</td><td>출처에 없음</td><td>Dell 27인치 4K USB-C</td><td>출처에 없음</td><td>전동 스탠딩 책상 · 책상 아래 트레드밀 · 키 라이트</td></tr>
+<tr><td>웨스 보스</td><td>출처에 없음</td><td>BenQ 28인치 4K+ (3:2) + 32인치 4K</td><td>애플 매직 키보드 · 로지텍 MX Master 3S</td><td>허먼밀러 에어론 · 도킹스테이션 · 카메라·조명·마이크</td></tr>
+<tr><td>켄트 C. 도즈</td><td>맥북 프로 16</td><td>LG 울트라파인 5K</td><td>애플 매직 키보드 · 매직 트랙패드</td><td>직접 맞춘 스탠딩 책상 · 카메라 두 대 · 조명 · 마이크</td></tr></table>
+<h2>공통점 1. 모니터는 크기보다 해상도</h2>
+<p>모니터를 밝힌 세 명(니꼬, 웨스 보스, 켄트 C. 도즈)은 모두 <b>4K 이상</b>을 씁니다. 게이머가 주사율(Hz)을 먼저 보는 것과 달리, 하루 종일 코드와 글자를 읽는 개발자는 글자가 얼마나 매끄럽게 보이는지를 먼저 본다는 뜻입니다. 웨스 보스의 메인 모니터는 일반적인 16:9가 아니라 세로가 더 긴 3:2 비율이라 한 화면에 보이는 코드 줄이 많습니다. 니꼬의 모니터는 USB-C 한 줄로 노트북 화면과 전원을 함께 연결하는 모델입니다.</p>
+<h2>공통점 2. 애플 키보드, 혹은 낮은 키보드</h2>
+<p>키보드 모델이 확인된 세 명 중 두 명(웨스 보스, 켄트 C. 도즈)이 애플 매직 키보드를 쓰고, DHH는 키 높이가 낮은 로우 프로파일 기계식 키보드를 씁니다. 세 명 모두 <b>키가 낮고 얇은 키보드</b>라는 점이 같고, 공개된 목록에는 게이밍 키보드가 없었습니다. 손목을 덜 꺾는 낮은 키보드는 오래 타이핑하는 사람이 많이 고르는 형태입니다.</p>
+<h2>공통점 3. 오래 앉는 몸을 위한 장비</h2>
+<p>니꼬는 높이를 바꾸는 전동 스탠딩 책상에 책상 아래 트레드밀까지 두고, 켄트 C. 도즈는 직접 맞춘 스탠딩 책상을, 웨스 보스는 허먼밀러 에어론 의자를 씁니다. 다섯 명 중 세 명이 <b>자세를 바꾸거나 오래 앉는 몸</b>을 고려한 장비를 밝혔습니다. 켄트 C. 도즈는 스탠딩 책상 높이에 맞는 의자를 찾기가 어렵다고도 적었습니다.</p>
+<h2>공통점 4. 강의하는 개발자는 책상이 작은 스튜디오</h2>
+<p>강의와 콘텐츠를 만드는 웨스 보스와 켄트 C. 도즈는 둘 다 책상 위에 <b>소니 시네마 카메라 FX3</b>와 조명, 방송용 마이크를 갖췄습니다. 니꼬도 얼굴을 밝히는 키 라이트를 씁니다. 개발에 꼭 필요한 장비는 아니지만, 화상 회의나 영상 강의를 자주 한다면 노트북 내장 카메라에 조명 하나만 더해도 화면이 크게 달라집니다.</p>
+<h2>차이점: 데스크톱 vs 맥북</h2>
+<p>리누스 토르발스는 리눅스 커널 빌드를 위해 코어가 많은 스레드리퍼 데스크톱을 쓰고, 2025년 12월 Linus Tech Tips 영상에서 새로 맞춘 PC도 스레드리퍼 9960X에 오류를 잡아 주는 ECC 메모리를 고집했습니다. DHH도 회사 서비스의 테스트를 빠르게 돌리려고 작은 프레임워크 데스크톱을 쓴다고 본인 블로그에 적었습니다. 반면 켄트 C. 도즈는 고성능 맥북 프로 하나로 일합니다. <b>빌드·테스트를 매일 무겁게 돌리는지</b>가 데스크톱과 노트북을 가르는 기준이라는 걸 알 수 있습니다.</p>
+<h2>나에게 적용하기</h2>
+<p>① 모니터부터: 글자 작업이 많다면 27인치 4K 이상. 노트북을 쓴다면 USB-C 한 줄 연결이 편합니다. ② 키보드는 높이가 낮은 것부터 써 보기. ③ 오래 앉는다면 의자나 스탠딩 책상 중 하나에 먼저 투자. ④ 화상 회의가 많다면 카메라보다 조명 하나가 먼저. ⑤ 빌드가 무겁지 않다면 노트북 + 도킹스테이션으로 충분합니다.</p>
+<p class="mut">표의 "출처에 없음"은 그 사람이 쓰지 않는다는 뜻이 아니라, 우리가 확인한 출처에 나오지 않았다는 뜻입니다. 각 장비의 출처와 확인 날짜는 아래 카드에 있습니다.</p>'''),
+]
