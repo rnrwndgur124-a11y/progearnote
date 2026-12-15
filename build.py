@@ -190,19 +190,23 @@ def user_sens_html(nm, users):
 try:
     from pro_guides import GUIDES as _PG
     DEEP = [g for g in _PG if g['field'] == 'game']
+    SETS = [g for g in _PG if g.get('kind') == 'gameset']   # 예산별 게임 장비 세트 견적
 except Exception:
-    DEEP = []
+    DEEP, SETS = [], []
+
+def set_cards():
+    return ''.join(f"<a class='gpost' href='{ROOT}pro/{d['field']}/{d['slug']}/'><span class='tagx'>세트 견적</span><b>{esc(d['title'])}</b></a>" for d in SETS)
 
 def deep_links(names):
     """이 장비들을 다룬 심층 비교 글 링크(선수·장비·순위 페이지용)"""
     ns = [norm(n) for n in names if n]
     hit = [d for d in DEEP if any(n.startswith(m) for n in ns for m in d['match'])]
-    return ''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[d['slot']]} 비교</span><b>{esc(d['title'])}</b></a>" for d in hit)
+    return ''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[d['slot']]} 비교</span><b>{esc(d['title'])}</b></a>" for d in hit) + (set_cards() if hit else '')
 
 def deep_slot(k):
     """순위 페이지용: 그 부위의 심층 비교 글"""
     ds = [d for d in DEEP if d['slot'] == k]
-    return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 비교하기</h2></div></div><div class='gposts'>{''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[k]} 비교</span><b>{esc(d['title'])}</b></a>" for d in ds)}</div></section>" if ds else ''
+    return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 비교하기</h2></div></div><div class='gposts'>{''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[k]} 비교</span><b>{esc(d['title'])}</b></a>" for d in ds)}{set_cards()}</div></section>" if ds or SETS else ''
 
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []

@@ -429,7 +429,7 @@ dict(slug='youtube-gear-budget-guide', field='creator', date='2026-12-15',
  title='예산 30·50·100만 원 유튜브 장비 구성 — 실제 판매가로 짠 조합',
  desc='유튜브 장비를 30만·50만·100만 원으로 맞출 때 무엇부터 사야 하는지, 2026년 12월 15일 쿠팡 판매가를 더해 조합별 합계를 냈습니다. 내 구성 합계 계산기 포함.',
  refs=[('casey-neistat', 'Sony ZV-1'), ('casey-neistat', 'RØDE VideoMic'), ('nico-nomadcoders', 'Godox ES45'), ('wes-bos', 'Amaran 150c'), ('kent-c-dodds', 'Amaran 100x S')],
- buys=[['무선 마이크', 'DJI 마이크 미니 2 (스마트폰용 수신기 세트)', '스마트폰 USB-C에 꽂는 수신기 포함 구성인지 확인', 'DJI 마이크 미니 2', '모든 예산에서 첫 번째로 살 것'], ['삼각대', '스마트폰 삼각대 180cm급', '쿠팡 검색 결과 · 리모컨 포함 여부 확인', '스마트폰 삼각대 촬영용', '혼자 찍는 사람'], ['조명', '소프트박스 + 스탠드 세트', '쿠팡 검색 결과 · 전구가 들어 있는 세트인지 확인', '유튜브 조명 소프트박스 스탠드', '30만 원 구성, 앉아서 찍는 사람'], ['조명', '고독스 ES45', '2800~6500K · 책상 고정형', '고독스 ES45', '50만 원 이상, 책상에서 찍는 사람'], ['스마트폰 짐벌', 'DJI 오즈모 모바일 8', '걸으며 찍을 때 흔들림을 줄임', 'DJI 오즈모 모바일 8', '브이로그 (앉아서만 찍으면 필요 없음)'], ['카메라', 'DJI 오즈모 포켓 3', '1인치 센서 · 짐벌 내장 · 179g · microSD 별도', 'DJI 오즈모 포켓 3', '100만 원 구성, 스마트폰과 카메라를 나누고 싶은 사람']],
+ buys=[['무선 마이크', 'DJI 마이크 미니 2 (스마트폰용 수신기 세트)', '스마트폰 USB-C에 꽂는 수신기 포함 구성인지 확인', 'DJI 마이크 미니 2', '모든 예산에서 첫 번째로 살 것'], ['삼각대', '스마트폰 삼각대 180cm급', '쿠팡 검색 결과 · 리모컨 포함 여부 확인', '스마트폰 삼각대 촬영용', '혼자 찍는 사람'], ['조명', '소프트박스 + 스탠드 세트', '쿠팡 검색 결과 · 전구가 들어 있는 세트인지 확인', '유튜브 조명 소프트박스 스탠드', '30만 원 구성, 앉아서 찍는 사람'], ['조명', '고독스 ES45', '2800~6500K · 책상 고정형', '고독스 ES45', '50만 원 이상, 책상에서 찍는 사람'], ['스마트폰 짐벌', 'DJI 오즈모 모바일 8', '걸으며 찍을 때 흔들림을 줄임', 'DJI 오즈모 모바일 8', '브이로그 (앉아서만 찍으면 필요 없음)'], ['카메라', 'DJI 오즈모 포켓 3', '1인치 센서 · 짐벌 내장 · 179g · microSD 별도', 'DJI 오즈모 포켓 3', '100만 원 구성, 스마트폰과 카메라를 나누고 싶은 사람'], ['마이크', '로데 PodMic USB', '900g · USB-C와 XLR · 2026-12-16 쿠팡 383,000원', '로데 PodMic USB', '목소리만 나오는 해설 영상'], ['붐암', '뉴워 NW-35 계열 붐암', '1.5kg까지 표기 · 공식몰 38,000원', '뉴워 마이크 붐암', '책상에 고정 마이크를 둘 사람']],
  body='''<h2>핵심 결론</h2>
 <p><b>30만 원이면 마이크·삼각대·조명, 50만 원이면 더 좋은 조명과 짐벌, 전용 카메라는 100만 원부터</b>입니다. 스마트폰이 이미 있다는 전제입니다. 2026년 12월 15일 쿠팡 판매가를 직접 더해 보니 30만 원 구성은 실제로 약 17만~25만 원, 50만 원 구성은 약 41만 원, 100만 원 구성은 약 86만 원에 맞춰졌습니다. 남는 돈은 억지로 쓰지 말고, 10편쯤 찍어 본 뒤 부족한 곳에 쓰는 편이 낫습니다.</p>
 <h2>예산별 구성 한눈에 보기</h2>
@@ -456,6 +456,20 @@ dict(slug='youtube-gear-budget-guide', field='creator', date='2026-12-15',
 <p><b>2. 조명은 카메라보다 싸고 효과가 빠릅니다.</b> 얼굴에 빛이 충분하면 스마트폰도 잡티가 크게 줄어듭니다. 5만 원대 소프트박스로 시작해도 되고, 책상이 좁다면 집게로 고정하는 ES45 같은 제품이 자리를 덜 차지합니다.</p>
 <p><b>3. 짐벌과 조명은 촬영 장소로 고릅니다.</b> 앉아서 찍으면 조명, 걸으며 찍으면 짐벌입니다. 30만 원에서 둘 다 사려고 하면 양쪽 다 아쉬운 제품을 고르게 됩니다.</p>
 <p><b>4. 카메라는 마지막입니다.</b> 카메라는 본체 값만으로 끝나지 않습니다. 메모리카드, 여분 배터리, 때로는 렌즈까지 함께 계산해야 합니다.</p>
+<h2>50만 원 입문 세트: 찍을 영상별로 다시 짜기</h2>
+<p>위 표의 412,100원 구성은 실내와 야외를 다 찍는 사람용입니다. 한 가지만 찍는다면 살 물건이 달라지고, 대부분 50만 원을 다 쓸 필요도 없습니다. 같은 판매가로 다시 더했습니다.</p>
+<table class="gtab"><tr><th>찍을 영상</th><th>구성</th><th>합계</th><th>빼도 되는 것</th></tr>
+<tr><td><b>얼굴 나오는 토크·강의</b></td><td>무선 마이크 90,590 + 삼각대 28,910 + 고독스 ES45 164,900</td><td><b>284,400원</b></td><td>짐벌, 두 번째 조명</td></tr>
+<tr><td><b>책상 위 제품 리뷰</b></td><td>위 구성 + 소프트박스 세트 51,110</td><td><b>335,510원</b></td><td>짐벌</td></tr>
+<tr><td><b>목소리만 나오는 해설</b></td><td>로데 PodMic USB 383,000 + 뉴워 붐암 38,000</td><td><b>421,000원</b></td><td>카메라, 조명, 삼각대</td></tr></table>
+<p class="mut">PodMic USB는 2026-12-16 쿠팡, 뉴워 붐암은 같은 날 뉴워 공식몰 가격입니다. 나머지는 2026-12-15 쿠팡 판매가입니다.</p>
+<p><b>제품 리뷰만 조명이 두 개인 이유.</b> 손과 물건을 가까이 찍으면 손 그림자가 물건을 덮습니다. 큰 소프트박스를 주 조명으로 옆에 두고 ES45를 반대쪽에서 약하게 켜면 그림자가 옅어집니다. 얼굴만 찍을 때는 조명 하나에 반대편 흰 벽으로도 충분합니다.</p>
+<p><b>목소리만 나오는 채널은 마이크에 몰아주세요.</b> 시청자가 듣는 것이 전부이기 때문입니다. 다만 PodMic USB는 900g이라 싼 붐암에서는 처질 수 있습니다. 뉴워 NW-35는 1.5kg까지로 표기돼 있지만 팔을 길게 뻗지 말고 쓰세요. 처짐이 걱정되면 <a href="/pro/creator/elgato-wave-mic-arm-vs-budget-boom-arm/">붐암 비교</a>에서 무게를 넣어 보세요. 방이 조용하다면 더 싼 USB 마이크로 시작하고 차액을 남겨도 됩니다.</p>
+<h2>작은 방에 놓는 법: 거리만 바꿔도 달라집니다</h2>
+<p><b>① 조명은 가깝게.</b> 빛의 세기는 거리의 제곱에 반비례합니다. 조명을 2m에서 1m로 당기면 얼굴에 닿는 빛이 약 4배가 됩니다(점광원으로 계산한 값이라 큰 소프트박스는 이보다 덜 변합니다). 더 비싼 조명을 사기 전에 화면에 안 잡히는 선까지 당겨 보세요.</p>
+<p><b>② 벽에서 떨어져 앉기.</b> 등을 벽에 붙이면 그림자가 벽에 그대로 찍히고 배경도 답답해 보입니다. 책상을 방 가운데 쪽으로 돌려 등 뒤에 1m라도 비우세요. <b>③ 마이크는 입에서 한 뼘.</b> 무선 마이크는 가슴 위쪽에, 방송용 마이크는 주먹 하나 거리에 둡니다. 마이크가 멀면 방 울림이 커지고, 이건 편집으로 되돌리기 어렵습니다. <b>④ 스마트폰은 눈높이, 뒤쪽 카메라로.</b> 대개 뒤쪽 카메라가 화질이 더 좋습니다. 화면이 안 보이니 30초만 시험으로 찍어 구도와 소리를 확인하고 시작하세요.</p>
+<h2>50만 원 중 남은 돈은 언제 쓸까</h2>
+<p>바로 쓰지 말고 다섯 편을 올린 뒤에 정하세요. 편집하다 같은 문제가 세 번 나오면 그것이 다음에 살 물건입니다. 소리가 자꾸 울리면 마이크 거리와 커튼, 얼굴이 어두우면 두 번째 조명, 걸을 때 흔들리면 짐벌입니다. 세 번이 안 나오면 아직 살 때가 아닙니다.</p>
 <h2>100만 원인데 왜 미러리스가 아닐까</h2>
 <p>많이 찾는 소니 ZV-E10 II는 같은 날 쿠팡에서 본체만 1,340,000원, 기본 렌즈 포함이 1,359,000원이었습니다. <b>카메라 하나로 이미 100만 원을 넘고</b> 마이크와 조명을 살 돈이 남지 않습니다. 이전 모델인 ZV-E10은 본체가 680,000원으로 보였지만 렌즈가 따로 필요합니다. 배경이 크게 흐려지는 화면이 꼭 필요하다면 예산을 160만 원 이상으로 잡거나 중고 본체를 알아보는 편이 현실적입니다.</p>
 <p>오즈모 포켓 3는 DJI 공식 사양 기준으로 1인치 센서에 4K 60프레임(슬로모션 120프레임)까지 찍고, 무게는 179g, 흔들림을 잡는 짐벌이 들어 있습니다. 배터리는 1080p 24프레임 시험 조건에서 166분입니다. 후속 제품도 나와 있어 값이 내려온 지금이 100만 원 구성에 넣기 좋은 가격대입니다. 대신 렌즈를 바꿀 수 없고 저장공간이 없어 microSD를 꼭 함께 사야 합니다.</p>
@@ -1629,4 +1643,84 @@ GUIDES += [
 <p><b>Q. 마이크도 아직 안 골랐어요.</b> 무게가 573.5g과 900g으로 갈리는 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 먼저 보고, 암은 그 무게에 맞춰 고르세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">엘가토: <a href="https://www.elgato.com/kr/ko/p/wave-mic-arm-mk2" rel="noopener nofollow" target="_blank">MK.2 한국 공식 페이지(가격·사양, 2026-12-16)</a>, <a href="https://www.elgato.com/explorer/products/wave/wave-mic-arm-vs-wave-mic-arm-mk2-whats-the-difference/" rel="noopener nofollow" target="_blank">1세대와 MK.2 차이</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=914596" rel="noopener nofollow" target="_blank">컴퓨존 1세대(2026-12-16)</a>. 일반 붐암: <a href="https://neewer.com/en-kr/collections/under-100-products/products/neewer-microphone-arm-mic-arm-microphone-stand-boom-suspension-scissor-stand-white-66601021" rel="noopener nofollow" target="_blank">뉴워 NW-35 공식</a>. 로데: <a href="https://rode.com/ko-kr/products/psa1-plus" rel="noopener nofollow" target="_blank">PSA1+ 공식</a>. 평가: <a href="https://gamesradar.com/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">게임스레이더(2023-11-02)</a>, <a href="https://primagames.com/gaming/elgato-wave-mic-arm-review" rel="noopener nofollow" target="_blank">프리마게임스(2021-08-16)</a>, <a href="https://gamingshogun.com/2025/12/17/stop-buying-cheap-mic-arms-why-the-elgato-wave-mic-arm-mk-2-is-worth-every-penny/" rel="noopener nofollow" target="_blank">게이밍쇼군(2025-12-17)</a>, <a href="https://producerhive.com/buyer-guides/accessories/best-microphone-suspension-boom-arms/" rel="noopener nofollow" target="_blank">프로듀서하이브(2025-04-03 수정)</a>. 여러 암의 처짐과 소음을 같은 조건에서 잰 자료는 찾지 못했습니다. 프로장비노트가 직접 시험하고 쓴 글은 아닙니다.</p>'''),
+]
+
+# ── 예산별 세트 견적 ── /pro/desk/<slug>/
+GUIDES += [
+    dict(slug='gaming-desk-1m-won-set', field='desk', kind='gameset', date='2026-12-16',
+         title='100만 원 게이밍 데스크 — 52만 원이면 충분한 사람, 95만 원까지 쓸 사람',
+         desc='모니터·마우스·키보드·헤드셋·패드를 실제 판매가로 더한 세트 4가지. 38만 6,800원부터 95만 3,650원까지, 프로 기록 1,096건으로 어디에 돈을 쓸지 정하고 계산기로 내 조합을 맞춰 봅니다.',
+         refs=[],
+         buys=[['모니터', '한성 TFG24F24P', '24인치 FHD · 240Hz · 2026-12-16 한성 공식몰 139,000원', '한성 TFG24F24P', '처음 사는 240Hz. 화면보다 다른 곳에 돈을 쓸 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 1,000Hz · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '발로란트 프로가 많이 쓰는 모양을 싸게 살 사람'],
+               ['키보드', '한성 TFG Magnetox 2XL', '래피드 트리거 · 한글 자판 · 2026-12-16 한성 공식몰 74,000원', '한성 TFG Magnetox 2XL', '20만 원 넘는 키보드가 부담스러운 사람'],
+               ['헤드셋', '하이퍼엑스 클라우드 3 (유선)', '마이크 포함 320g · 보증 2년 · 2026-12-16 HP 공식몰 119,000원', '하이퍼엑스 클라우드 3', '프로가 많이 쓰는 계열을 고르고 싶은 사람'],
+               ['모니터', '벤큐 조위 XL2540X+', '280Hz · 높이 조절 155mm · 2026-12-16 쿠팡 570,000원', '벤큐 조위 XL2540X+', '게임 프레임이 280을 넘고 매일 FPS를 하는 사람'],
+               ['마우스', '로지텍 G304', 'AA 건전지 · 99g · 2026-12-16 로지텍 게이밍 스토어 34,900원', '로지텍 G304', '40만 원 안쪽으로 끝낼 사람'],
+               ['마우스패드', '조위 G-SR-SE', '2026-12-16 조위 공식몰 64,000원', '조위 G-SR-SE', '감도가 낮아 팔을 크게 쓰는 사람'],
+               ['모니터', '레노버 리전 24-10', '240Hz · 높이 조절 135mm · 세로 회전', '레노버 리전 24-10 모니터', '모니터암 없이 화면 높이를 맞추고 싶은 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>100만 원을 다 쓰지 않아도 됩니다. 발로란트나 CS2를 주로 한다면 52만 2,650원짜리 추천 세트에서 멈추고, 남는 47만여 원은 컴퓨터나 의자에 쓰는 편이 낫습니다.</b> 95만 원까지 올리는 세트는 게임 프레임이 늘 280을 넘고, 화면 높이와 각도까지 매번 똑같이 맞추고 싶은 사람에게만 권합니다. 손에 잘 맞는 장비가 이미 있다면 그것은 그대로 두세요. 이 글의 예산에는 <b>컴퓨터 본체와 책상, 의자가 들어 있지 않습니다.</b></p>
+<table class="gtab"><tr><th>세트</th><th>모니터</th><th>마우스</th><th>키보드</th><th>합계</th></tr>
+<tr><td><b>실속</b></td><td>한성 240Hz</td><td>로지텍 G304</td><td>한성 자석축</td><td><b>386,800원</b></td></tr>
+<tr><td><b>추천</b></td><td>한성 240Hz</td><td>바이퍼 V3 프로 SE</td><td>한성 자석축</td><td><b>522,650원</b></td></tr>
+<tr><td><b>손 장비 먼저</b></td><td>한성 240Hz</td><td>지슈라2</td><td>헌츠맨 V3 프로 미니</td><td><b>709,010원</b></td></tr>
+<tr><td><b>화면 먼저</b></td><td>조위 280Hz</td><td>바이퍼 V3 프로 SE</td><td>한성 자석축</td><td><b>953,650원</b></td></tr></table>
+<p class="mut">헤드셋은 네 세트 모두 하이퍼엑스 클라우드 3 유선(119,000원)입니다. 마우스패드는 실속 세트가 로지텍 G240(19,900원), 나머지는 조위 G-SR-SE(64,000원)입니다. 2026년 12월 16일에 확인한 판매가이고 배송비와 카드 할인은 뺐습니다.</p>
+<h2>내 조합 맞춰 보기</h2>
+<div class="armchk"><p>이미 있는 물건은 "있음"으로 바꾸세요. 게임 프레임은 지금 컴퓨터로 게임할 때 화면에 뜨는 숫자입니다.</p>
+<label>모니터 <select id="s0"><option value="139000">한성 TFG24F24P 240Hz (139,000)</option><option value="570000">조위 XL2540X+ 280Hz (570,000)</option><option value="0">있음</option></select></label>
+<label>마우스 <select id="s1"><option value="34900">로지텍 G304 (34,900)</option><option value="126650" selected>바이퍼 V3 프로 SE (126,650)</option><option value="136840">지슈라2 (136,840)</option><option value="0">있음</option></select></label>
+<label>키보드 <select id="s2"><option value="74000">한성 Magnetox 2XL (74,000)</option><option value="250170">헌츠맨 V3 프로 미니 (250,170)</option><option value="0">있음</option></select></label>
+<label>헤드셋 <select id="s3"><option value="119000">클라우드 3 유선 (119,000)</option><option value="0">있음</option></select></label>
+<label>마우스패드 <select id="s4"><option value="19900">로지텍 G240 (19,900)</option><option value="64000" selected>조위 G-SR-SE (64,000)</option><option value="0">있음</option></select></label>
+<label>내 예산(원) <input id="sb" type="number" value="1000000" step="10000" min="0" inputmode="numeric" style="width:120px"></label>
+<label>게임 프레임(fps) <input id="sf" type="number" value="200" step="10" min="0" inputmode="numeric" style="width:80px"></label>
+<div id="sr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},I=['s0','s1','s2','s3','s4'];function w(n){return n.toLocaleString('ko-KR')+'원'}function k(){var s=0;I.forEach(function(i){s+=+g(i).value});var b=Math.max(0,+g('sb').value||0),f=Math.max(0,+g('sf').value||0),m=+g('s0').value,d=b-s,o='<p><b>합계 '+w(s)+'</b> · '+(d>=0?'예산에서 '+w(d)+' 남음':'예산보다 '+w(-d)+' 초과')+'</p>',h=m===570000?280:m===139000?240:0;if(h&&f&&f<h)o+='<p>프레임이 '+f+'이라 '+h+'Hz 화면을 다 채우지 못합니다. '+(h===280?'<b>240Hz로 내리고 남는 돈을 컴퓨터에 쓰는 쪽이 낫습니다.</b>':'화면은 이 정도로 충분하니, 다음 돈은 컴퓨터에 쓰세요.')+'</p>';if(h&&f>=h)o+='<p>프레임이 '+h+'Hz를 채웁니다.'+(h===240&&f>=280&&d>=431000?' 남는 예산으로 280Hz 조위까지 올릴 수 있습니다.':'')+'</p>';if(m===139000)o+='<p>한성 모니터는 앞뒤 기울기만 조절됩니다. 화면이 낮으면 받침대나 모니터암 값을 더하세요.</p>';if(m===570000)o+='<p>280Hz는 DP 케이블로 연결해야 나옵니다. HDMI로 꽂으면 최대 240Hz입니다.</p>';g('sr').innerHTML=o}I.concat(['sb','sf']).forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<h2>프로 기록으로 본 돈 쓸 곳</h2>
+<p>프로장비노트에 있는 26개 게임 선수 기록 가운데 2025년 이후에 확인된 1,096건을 부위별로 셌습니다. 부위마다 빈칸이 있어 전체 건수는 다릅니다. 많이 쓴다는 뜻이지 성능 순위는 아닙니다.</p>
+<table class="gtab"><tr><th>부위</th><th>프로 기록</th><th>그래서 세트에는</th></tr>
+<tr><td><b>모니터</b></td><td>632건 중 568건(89.9%)이 240Hz 이상</td><td>240Hz를 최소 기준으로 잡음</td></tr>
+<tr><td><b>마우스</b></td><td>910건 중 지슈라2 151건(16.6%), 바이퍼 V3 프로 71건(7.8%)</td><td>두 모양 중 손에 맞는 쪽(SE는 V3 프로와 같은 모양의 보급형)</td></tr>
+<tr><td><b>키보드</b></td><td>897건 중 우팅 285건(31.8%)</td><td>브랜드보다 래피드 트리거 기능을 챙김</td></tr>
+<tr><td><b>헤드셋</b></td><td>788건 중 하이퍼엑스 클라우드 2·3 계열 193건(24.5%)</td><td>지금 파는 클라우드 3</td></tr></table>
+<p><b>정직하게 말하면 실속 세트의 물건은 프로가 거의 안 씁니다.</b> 한성 모니터와 한성 키보드는 이 기록에 한 건도 없고, G304는 해외판 이름인 G305까지 합쳐 3건입니다. 프로는 장비를 후원받는 경우가 많아 값을 따질 이유가 적습니다. 그래서 여기서는 프로의 모델명을 그대로 베끼지 않고, <b>240Hz·가벼운 무선 마우스·래피드 트리거</b>라는 공통점을 예산 안에서 맞췄습니다.</p>
+<h2>모니터: 43만 1,000원 차이로 얻는 것</h2>
+<table class="gtab"><tr><th></th><th>한성 TFG24F24P</th><th>조위 XL2540X+</th></tr>
+<tr><td><b>가격</b></td><td><b>139,000원</b></td><td>570,000원</td></tr>
+<tr><td><b>주사율</b></td><td>240Hz</td><td><b>280Hz</b></td></tr>
+<tr><td><b>화면 한 장의 간격</b></td><td>약 4.17ms</td><td>약 3.57ms</td></tr>
+<tr><td><b>패널</b></td><td>Fast IPS</td><td>Fast TN</td></tr>
+<tr><td><b>높이 조절</b></td><td>없음(기울기만)</td><td><b>155mm</b></td></tr>
+<tr><td><b>좌우 회전</b></td><td>표기 없음</td><td><b>45도씩</b></td></tr></table>
+<p>240Hz에서 280Hz로 올라가면 새 화면이 나오는 간격이 약 0.6ms 짧아집니다. 60Hz에서 240Hz로 갈 때 약 12.5ms가 줄어드는 것과 비교하면 작은 차이입니다. 조위 값에는 이 40Hz 말고도 <b>높이 조절 스탠드와 FPS용 화면 설정 기능</b>이 들어 있습니다. 화면 높이를 매번 똑같이 맞추고 게임만 하는 사람에게는 쓸모가 있고, 영상도 보고 과제도 하는 책상이라면 옆에서 봐도 색이 덜 변하는 IPS 쪽이 편합니다.</p>
+<p><b>조위라고 다 잔상 감소 기능(DyAc)이 있는 것은 아닙니다.</b> XL2540X+는 공식 사양표에 DyAc 항목이 없습니다. 프로가 많이 쓰는 XL2566K와의 차이는 <a href="/compare/zowie-xl2566k-vs-zowie-xl2546x/">XL2566K vs XL2546X</a>에 정리했습니다.</p>
+<p><b>한성의 약점은 스탠드입니다.</b> 높이가 고정이라 앉은키가 크면 고개를 숙이게 됩니다. 뒤에 100×100mm 나사 구멍이 있어 모니터암은 달 수 있습니다. 암까지 살 생각이면 높이가 135mm 움직이고 세로로도 돌아가는 레노버 리전 24-10(2026년 10월 기준 14만~18만 원대로 소개됨)과 합계를 비교하세요. 암을 고르는 기준은 <a href="/pro/desk/monitor-arm-guide/">모니터암 구매 전 확인할 5가지</a>에 있습니다.</p>
+<h2>마우스: 여기는 아끼지 않는 편이 낫습니다</h2>
+<p>실속 세트에서 추천 세트로 올릴 때 늘어나는 13만 5,850원 가운데 9만 1,750원이 마우스 값입니다. G304는 건전지를 넣으면 99g, 바이퍼 V3 프로 SE는 54g입니다. <b>거의 절반 무게</b>라서 손에 쥐자마자 차이가 납니다. 모니터의 0.6ms보다 훨씬 알아채기 쉽습니다.</p>
+<p>손바닥을 얹어 편하게 잡으면 지슈라2, 손가락을 세워 잡으면 바이퍼 쪽이 맞는 경우가 많습니다. 레이저 설명으로 SE는 원래 모델과 모양·무게가 같고, 들어 있는 수신기만 1,000Hz입니다. 자세한 차이는 <a href="/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/">지슈라2 vs 바이퍼 V3 프로</a>, 내 손에 맞는 크기는 <a href="/mouse-size/">손 크기로 마우스 찾기</a>에서 볼 수 있습니다.</p>
+<h2>키보드: 7만 4,000원으로도 되는 것과 안 되는 것</h2>
+<p><b>래피드 트리거</b>는 키를 살짝 떼는 순간 입력이 끊기는 기능입니다. 발로란트와 CS2처럼 멈춰야 총이 똑바로 나가는 게임에서 쓸모가 큽니다. 한성 Magnetox 2XL은 퀘이사존 사양표 기준으로 이 감도를 0.05~2.35mm 사이에서 정할 수 있고(기본 0.40mm), 한글이 새겨져 있고, 스위치도 바꿔 끼울 수 있습니다.</p>
+<p>숫자를 가장 작게 낮춘다고 실력이 느는 것은 아니니 기본값에서 조금씩 줄여 보세요. 아쉬운 점도 있습니다. 퀘이사존은 타건 소리가 커서 여럿이 쓰는 사무실에는 맞지 않고, 표시등이 너무 많다고 적었습니다. 조용한 저소음 축은 1만 원을 더 냅니다. 또 방향키까지 있는 87키라 가로가 36cm입니다. 마우스를 크게 휘두르는 사람은 <b>60% 크기인 헌츠맨 V3 프로 미니나 우팅 60HE</b>가 자리를 덜 차지합니다. 17만 6,170원을 더 낼 만한 이유가 되는지는 <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/">우팅 60HE vs 헌츠맨 V3 프로 미니</a>를 보고 정하세요.</p>
+<h2>마우스패드: 감도를 먼저 계산하세요</h2>
+<p>패드 크기는 취향이 아니라 계산으로 나옵니다. 2025년 이후 기록에서 발로란트 프로의 eDPI(DPI×게임 감도) 중앙값은 <b>225</b>(159건), CS2는 <b>800</b>(192건)입니다. 이 감도로 조준경을 켜지 않고 반 바퀴(180도)를 돌려면 마우스를 <b>발로란트는 약 29cm, CS2는 약 26cm</b> 밀어야 합니다. 패드 폭이 이보다 좁으면 한 번에 뒤를 돌아볼 수 없습니다.</p>
+<p>조위 G-SR의 크기는 47×39cm라 여유가 있습니다. 키보드 36cm와 나란히 놓으면 83cm이니, 책상 폭에서 모니터 받침과 팔꿈치 자리까지 빼고 남는지 재 보세요. 감도가 높은 편이면 G240으로 시작해도 됩니다. 다만 G240은 작은 편이니 상품 페이지에서 크기를 꼭 확인하세요. 내 감도가 프로들 사이에서 어디쯤인지는 <a href="/edpi/">eDPI 순위</a>에서 볼 수 있습니다.</p>
+<h2>사기 전에 프레임부터 재세요</h2>
+<p>모니터가 1초에 240번 바뀌어도 컴퓨터가 150장만 만들면 나머지는 빈자리입니다. 라이엇이 발로란트 <b>144프레임</b>용으로 안내한 사양은 인텔 i5-9400F나 라이젠 5 2600X에 GTX 1050 Ti급입니다. 240프레임 기준은 따로 공개하지 않았으니, 이 정도 컴퓨터라면 240을 늘 채운다고 기대하지 마세요. CS2는 발로란트보다 무겁습니다.</p>
+<p>발로란트는 설정의 비디오 → 통계에서, CS2는 게임 안 성능 표시 설정에서 프레임을 볼 수 있습니다. 훈련장이 아니라 <b>연막이 터지고 여럿이 싸우는 순간</b>의 숫자를 보세요.</p>
+<table class="gtab"><tr><th>싸울 때 프레임</th><th>모니터는 이렇게</th></tr>
+<tr><td>150 아래</td><td>쓰던 화면이 144Hz 이상이면 그대로 두고 컴퓨터부터</td></tr>
+<tr><td>150~280</td><td>240Hz에서 멈추기</td></tr>
+<tr><td>280 위</td><td>280Hz도 고려할 만함. 그래도 값은 스탠드까지 보고 판단</td></tr></table>
+<p class="mut">표의 기준선은 모니터 주사율에 맞춰 프로장비노트가 정한 것입니다. 실속 세트와 추천 세트는 모니터가 같으니, 둘 사이는 프레임이 아니라 <b>마우스 무게와 패드 크기</b>로 고르세요.</p>
+<h2>한 번에 못 산다면 이 순서로</h2>
+<p>지금 가장 불편한 것부터 바꾸는 게 먼저입니다. 딱히 없다면 <b>① 모니터 → ② 마우스 → ③ 패드 → ④ 키보드 → ⑤ 헤드셋</b> 순서를 권합니다. 60Hz나 75Hz 화면을 쓰고 있다면 240Hz 모니터가 가장 크게 달라집니다. 이미 144Hz 이상이면 마우스부터 바꾸세요. 헤드셋은 쓰던 이어폰으로 한동안 버틸 수 있어 마지막입니다. 클라우드 3 유선은 선이 1.2m라서, 본체를 책상 아래 두었다면 앞쪽 단자까지 닿는지 재 보고 사세요.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 27인치 QHD로 가면 안 되나요?</b> 됩니다. 글자가 선명하고 롤이나 싱글 게임에는 더 좋습니다. 대신 그려야 할 점이 FHD의 약 1.8배라 프레임이 떨어집니다. FPS 성적이 먼저라면 24인치 FHD가 무난합니다. 프로 기록에서도 2025년 이후 해상도가 적힌 636건 중 QHD는 56건(8.8%)뿐입니다.</p>
+<p><b>Q. 무선 헤드셋이 낫지 않나요?</b> 편하지만 값이 더 들고 충전해야 합니다. 프로 기록의 클라우드 2·3 계열 193건에서도 이름에 무선(Wireless)이 붙은 것은 34건(17.6%)입니다.</p>
+<p><b>Q. 세트로 묶인 키보드·마우스·헤드셋은요?</b> 3만~5만 원짜리 묶음에는 래피드 트리거도 가벼운 무선 마우스도 들어 있지 않은 것이 보통입니다. 그 돈이면 G304 하나를 사고 나머지는 쓰던 것을 쓰세요.</p>
+<p><b>Q. 콘솔에도 쓸 수 있나요?</b> 조위 XL2540X+는 콘솔을 HDMI로 연결하면 최대 120Hz로 안내합니다. 콘솔만 한다면 280Hz 값을 낼 이유가 없습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2025-01-01 이후 확인분, 이름 표기 차이는 합침, 여러 게임에 등록된 선수는 중복될 수 있음). 가격·사양(2026-12-16 확인): <a href="https://www.superstore.co.kr/item/item.html?pn=203440" rel="noopener nofollow" target="_blank">한성 TFG24F24P</a>, <a href="https://www.superstore.co.kr/item/item.html?pn=220563" rel="noopener nofollow" target="_blank">한성 Magnetox 2XL</a>, <a href="https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html" rel="noopener nofollow" target="_blank">HP 공식몰 클라우드 3</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=20" rel="noopener nofollow" target="_blank">로지텍 게이밍 스토어 G304</a>·<a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=40" rel="noopener nofollow" target="_blank">G240</a>, <a href="https://www.zowie.co.kr/main/index.php?pcView=y" rel="noopener nofollow" target="_blank">조위 공식몰</a>, <a href="https://zowie.benq.com/en-ap/monitor/xl2540x-plus.html" rel="noopener nofollow" target="_blank">XL2540X+ 사양</a>. 바이퍼·지슈라2·헌츠맨·XL2540X+ 가격은 쿠팡 표시가입니다. 평가·참고: <a href="https://quasarzone.com/bbs/qc_qsz/views/2112490" rel="noopener nofollow" target="_blank">퀘이사존 Magnetox 2XL</a>, <a href="https://choicemon.com/24-inch-monitor/" rel="noopener nofollow" target="_blank">초이스몬 24인치 모니터(2026-10-23)</a>, <a href="https://support.riotgames.com/en-us/valorant/support-tools/minimum-recommended-pc-specs" rel="noopener nofollow" target="_blank">라이엇 발로란트 사양</a>. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다. 한성 모니터와 조위를 같은 조건에서 잰 자료는 찾지 못했습니다.</p>'''),
 ]
