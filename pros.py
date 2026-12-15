@@ -169,7 +169,7 @@ def pages(shell, write, root, origin):
                         break
         path = f"{root}pro/{fd}/{g['slug']}/"
         body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(fname)}</a></div>"
-                f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {TODAY_G}</p>{g['body']}</article>"
+                f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g.get('date', '2026-12-15')}</p>{g['body']}</article>"
                 + (f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>쿠팡에서 같은 종류의 제품을 비교해 보세요</p></div></div><div class='pgrid'>{''.join(item_card(b, root) for b in g.get('buys', []))}</div></section>" if g.get('buys') else '')
                 + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>본인 사이트·영상·인터뷰 출처</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
                 + f"<section class='sec'>{NOTICE}</section></main>")
