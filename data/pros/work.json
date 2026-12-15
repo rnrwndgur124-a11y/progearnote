@@ -59,6 +59,41 @@
      "기가바이트 TRX40 AORUS MASTER"
     ]
    ]
+  },
+  {
+   "slug": "dhh",
+   "name": "데이비드 하이네마이어 핸슨 (DHH)",
+   "en": "David Heinemeier Hansson",
+   "role": "덴마크 · 루비 온 레일즈 창시자 · 37signals CTO",
+   "region": "global",
+   "checked": "2026-12-15",
+   "summary": "DHH는 본인 블로그에서 프레임워크 13 노트북을 '최근 10년 중 가장 좋아하는 노트북'이라고 했습니다. 2025년 회사 개발자 기본 장비를 리눅스(오마키)로 바꾸면서 노트북은 프레임워크 13, 데스크톱은 비링크 미니 PC나 프레임워크 데스크톱으로 정했습니다.",
+   "src": {
+    "type": "본인 블로그",
+    "outlet": "HEY World 'The new Framework 13 HX370' · 37signals 'Moving to Omarchy'",
+    "url": "https://world.hey.com/dhh/the-new-framework-13-hx370-68675e0e",
+    "date": "2025-04~08"
+   },
+   "items": [
+    [
+     "노트북",
+     "프레임워크 13 노트북",
+     "AMD HX370 · '리눅스 노트북 중 최고'라고 평가",
+     "프레임워크 노트북"
+    ],
+    [
+     "미니 PC",
+     "비링크 SER9 미니 PC",
+     "37signals 개발자 데스크톱 표준 후보",
+     "비링크 SER9"
+    ],
+    [
+     "키보드",
+     "Lofree Flow84 로우 프로파일 키보드",
+     "행사 기념품으로 후원받아 배포 · 협찬 관계 있음",
+     "로프리 플로우 키보드"
+    ]
+   ]
   }
  ]
 }
