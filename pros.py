@@ -103,6 +103,8 @@ CSS = """
 .promos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 0 4px;scrollbar-width:none}
 .promo{scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;min-height:150px;padding:20px;border-radius:14px;color:#fff;justify-content:flex-end}
 .promo span{font-size:12px;font-weight:800;opacity:.8}.promo b{font-size:22px;line-height:1.25}.promo em{font-style:normal;font-size:13.5px;opacity:.85}
+.armchk{border:1px solid var(--ln2);border-radius:12px;padding:14px 16px;background:var(--s1);margin:8px 0 18px}.armchk label{display:block;margin:6px 0;font-size:15px}.armchk input,.armchk select{margin-left:6px;padding:4px 6px}.armchk button{margin-top:8px;padding:8px 16px;border-radius:8px;background:#111;color:#fff;border:0;font-weight:700}#ares p{margin:6px 0 0}
+.gtab{border-collapse:collapse;width:100%;margin:8px 0 18px;font-size:15px}.gtab th,.gtab td{border:1px solid var(--ln2);padding:8px 10px;text-align:left}.gtab th{background:var(--s2)}
 .guide{max-width:760px;font-size:16.5px;line-height:1.8}.guide h2{font-size:21px;margin:28px 0 8px}.guide p{margin:0 0 14px}
 .srcb{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:12px 16px;border-radius:12px;border:1px solid var(--ln2);background:var(--s1);margin:12px 0 18px;font-size:14px}
 .srcb .st{font-weight:800;color:var(--ac)}.srcb a{text-decoration:underline;text-underline-offset:3px}.srcb .sd{color:var(--mut)}
@@ -167,6 +169,7 @@ def pages(shell, write, root, origin):
         path = f"{root}pro/{fd}/{g['slug']}/"
         body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(fname)}</a></div>"
                 f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {TODAY_G}</p>{g['body']}</article>"
+                + (f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>쿠팡에서 같은 종류의 제품을 비교해 보세요</p></div></div><div class='pgrid'>{''.join(item_card(b, root) for b in g.get('buys', []))}</div></section>" if g.get('buys') else '')
                 + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>본인 사이트·영상·인터뷰 출처</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
                 + f"<section class='sec'>{NOTICE}</section></main>")
         write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body))
