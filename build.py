@@ -601,6 +601,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=11">{extra_head}{ldj}</head><body>
@@ -912,10 +913,11 @@ def static_pages():
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
 <h2>브라우저에 저장되는 정보</h2><p>감도 변환기 값, 내 장비 찾기에서 고른 장비, 최근 본 선수 목록은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
 <h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 Google Firebase(Firestore)에 저장되며, 이름·IP 주소·기기 식별 정보는 저장하지 않습니다.</p>
+<h2>Google 애널리틱스</h2><p>어떤 글이 도움이 되는지 알기 위해 Google 애널리틱스를 사용합니다. Google 애널리틱스는 쿠키로 방문 페이지, 머문 시간, 유입 경로, 대략적인 지역(시·도 수준), 기기·브라우저 종류, 외부 링크 클릭 같은 이용 정보를 수집하며, 이름·연락처는 수집하지 않습니다. 수집된 정보는 Google의 <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">개인정보처리방침</a>에 따라 처리되며, <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google 애널리틱스 차단 부가기능</a>이나 브라우저 쿠키 설정으로 수집을 거부할 수 있습니다.</p>
 <h2>광고와 쿠키</h2><p>이 사이트는 Google 애드센스 등 제3자 광고를 게재할 수 있습니다. Google을 포함한 제3자 공급업체는 쿠키를 사용해 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 게재할 수 있습니다. Google은 광고 쿠키를 사용해 이용자에게 맞춤 광고를 보여 줄 수 있으며, 이용자는 <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 제3자 공급업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>에서도 끌 수 있습니다.</p>
 <h2>제휴 링크</h2><p>"쿠팡 최저가 보기" 버튼은 쿠팡 파트너스 제휴 링크입니다. 이 링크를 통해 구매가 이루어지면 프로장비노트가 일정액의 수수료를 받으며, 구매자에게 추가 비용은 없습니다. 링크를 누르면 쿠팡의 개인정보처리방침이 적용됩니다.</p>
 <h2>문의</h2><p>개인정보 관련 문의는 <a href="CONTACT">문의 페이지</a>를 이용해 주세요.</p>
-<p class="sub">시행일: 2026년 12월 3일</p>"""),
+<p class="sub">시행일: 2026년 12월 3일 · 개정: 2026년 12월 15일(Google 애널리틱스 추가)</p>"""),
      'terms': ('이용약관', """<p>프로장비노트는 게임사, 대회 주최사, 팀, 선수, 장비 제조사와 관계없는 비공식 팬 사이트입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
 <h2>정보의 정확성</h2><p>선수 장비 정보는 공개 자료를 정리한 것으로, 선수가 장비를 바꿨거나 원 자료가 틀렸을 수 있습니다. 구매 결정 전 제조사 정보를 함께 확인해 주세요.</p>
 <h2>책임의 한계</h2><p>이 사이트의 정보를 이용해 생긴 손해에 대해 운영자는 법이 허용하는 범위에서 책임지지 않습니다.</p>"""),
