@@ -1252,4 +1252,80 @@ GUIDES += [
 <p><b>Q. 텐키리스로 비교하고 싶어요.</b> <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-tkl/">우팅 60HE vs 헌츠맨 V3 프로 TKL</a>과 <a href="/best/keyboard/">프로 키보드 순위</a>를 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 제품: <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/product/wooting-60he" rel="noopener nofollow" target="_blank">우팅 60HE</a>, <a href="https://www.razer.com/eu-en/gaming-keyboards/razer-huntsman-v3-pro-mini" rel="noopener nofollow" target="_blank">레이저 헌츠맨 V3 프로 미니</a>, <a href="https://www.razer.com/newsroom/product-news/huntsman-v3-pro-mini-8khz" rel="noopener nofollow" target="_blank">8KHz 모델 발표(2026-10-01)</a>. 리뷰: <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-v2-vs-razer-huntsman-v3-pro-mini-tkl/101012/44990" rel="noopener nofollow" target="_blank">RTINGS V2 비교</a>, <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini-tkl/34571/44990" rel="noopener nofollow" target="_blank">RTINGS 60HE 비교</a>, <a href="https://pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>. 게임 규칙: <a href="https://www.pcgamer.com/games/fps/valve-says-weve-decided-to-draw-a-clear-line-and-bans-snap-tap-keyboard-automation-from-counter-strike-2" rel="noopener nofollow" target="_blank">PC게이머 밸브 발표(2024-08-20)</a>, <a href="https://dexerto.com/tech/counter-strike-2-players-report-being-wrongly-kicked-for-input-automation-after-socd-update-2868830" rel="noopener nofollow" target="_blank">덱서토 시험(2024-08-20)</a>, <a href="https://wooting.io/post/rappy-snappy-tappy" rel="noopener nofollow" target="_blank">우팅 기능 설명(2024-08-28)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='zowie-xl2566k-vs-zowie-xl2546x', field='game', kind='compare', date='2026-12-16', ko=('XL2566K', 'XL2546X'), slot='monitor',
+         match=['zowiexl2566k', 'zowiexl2546x', 'zowiexl2566x'],
+         title='XL2566K vs XL2546X — 프로는 2566K, 지금 새로 산다면 플러스 모델',
+         desc='최근 2년 프로 기록 747건에서 XL2566K 84건, XL2546X 8건. 360Hz와 DyAc 2의 차이, 실측 밝기·응답속도, 이름은 구형인데 신형이 오는 쿠팡 판매 상황까지 정리했습니다.',
+         refs=[],
+         buys=[['모니터', '벤큐 조위 XL2546X+', '280Hz · DyAc 2 · 2026-12-16 쿠팡 790,000원', '벤큐 조위 XL2546X+', 'XL2546X를 보던 사람. 같은 값에 40Hz 높은 후속 모델'],
+               ['모니터', '벤큐 조위 XL2566X+', '400Hz · DyAc 2 · 2026-12-16 쿠팡 1,087,000원', '벤큐 조위 XL2566X+', 'XL2566K를 보던 사람. 게임 프레임이 300을 넉넉히 넘을 때'],
+               ['모니터', '벤큐 조위 XL2540X+', '280Hz · 공식 사양표에 DyAc 없음 · 2026-12-16 쿠팡 570,000원', '벤큐 조위 XL2540X+', '잔상 감소 기능 없이 높은 주사율만 필요한 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>총 게임용으로 둘만 놓고 보면 XL2566K가 낫습니다. 그런데 새 제품으로 산다면 후속 모델을 먼저 보세요.</b> 벤큐 조위 국내 공식몰의 모니터 목록에는 이제 두 모델이 없고, 이름 끝에 플러스가 붙은 후속 모델만 있습니다. 쿠팡에서도 XL2566K라는 이름의 상품을 열어 보면 실제로는 XL2566X+를 보내 준다고 적혀 있습니다(2026-12-16 확인).</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>새 제품, 게임 프레임이 240 안팎</td><td><b>XL2546X+</b></td><td>XL2546X와 같은 79만 원인데 280Hz입니다</td></tr>
+<tr><td>새 제품, 프레임이 300을 넉넉히 넘음</td><td><b>XL2566X+</b></td><td>XL2566K의 후속. 400Hz에 DyAc 2가 들어갑니다</td></tr>
+<tr><td>중고로 싸게 사고 싶음</td><td><b>XL2566K</b></td><td>더 빠르고, 프로 사용 기록도 훨씬 많습니다</td></tr>
+<tr><td>잔상 감소 기능은 필요 없음</td><td><b>XL2540X+</b></td><td>57만 원. 280Hz만 가져갑니다</td></tr></table>
+<h2>우리 데이터: 84 대 8</h2>
+<p>프로장비노트가 모은 프로 기록 가운데 2025년 이후 확인된 모니터는 747건입니다. 이 중 XL2566K가 <b>84건(11.2%)으로 단일 모델 1위</b>이고, XL2546X는 <b>8건(1.1%)</b>입니다.</p>
+<table class="gtab"><tr><th>2025년 이후 기록</th><th>XL2566K<br>(360Hz)</th><th>XL2546X<br>(240Hz)</th><th>XL2566X+<br>(400Hz)</th></tr>
+<tr><td><b>전체</b> (747건)</td><td><b>84건 · 11.2%</b></td><td>8건 · 1.1%</td><td>45건 · 6.0%</td></tr>
+<tr><td><b>CS2</b> (195건)</td><td><b>48건 · 24.6%</b></td><td>1건 · 0.5%</td><td>20건 · 10.3%</td></tr>
+<tr><td><b>발로란트</b> (170건)</td><td><b>23건 · 13.5%</b></td><td>2건 · 1.2%</td><td>15건 · 8.8%</td></tr>
+<tr><td><b>레인보우 식스</b> (72건)</td><td><b>8건 · 11.1%</b></td><td>2건 · 2.8%</td><td>4건 · 5.6%</td></tr></table>
+<p><b>XL2546X가 나빠서 8건인 것은 아닙니다.</b> 이 모델은 나온 지 약 1년 만인 2024년 11월에 후속 XL2546X+가 발표됐습니다. 같은 240Hz인 구형 XL2546K는 최근 2년에도 70건이 남아 있습니다. 240Hz를 쓰던 프로는 쓰던 것을 계속 썼고, 바꾼 사람은 360Hz 이상으로 올라갔을 가능성이 큽니다. 기록에 이유까지 적혀 있지는 않아 이 부분은 짐작입니다.</p>
+<p><b>올해는 순위가 바뀌었습니다.</b> 2026년에 확인된 276건만 세면 XL2566X+가 25건으로 XL2566K 21건을 앞섭니다. 2025년에는 20건 대 63건이었습니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 BenQ·ZOWIE처럼 상표 표기가 다른 같은 모델은 합쳤습니다. 이름이 애매하게 적힌 기록(예: 플러스가 빠진 'XL2566X' 5건)은 표에서 뺐습니다. 대회장 모니터와 후원 계약의 영향이 섞여 있을 수 있습니다.</p>
+<h2>스펙 비교: 크게 다른 것은 세 줄</h2>
+<table class="gtab"><tr><th></th><th>XL2566K</th><th>XL2546X</th></tr>
+<tr><td><b>주사율</b></td><td><b>360Hz</b></td><td>240Hz</td></tr>
+<tr><td><b>잔상 감소</b></td><td>DyAc⁺</td><td><b>DyAc 2</b> (백라이트 두 줄)</td></tr>
+<tr><td><b>단자</b></td><td>DP 1.4 1개, HDMI 2.0 2개</td><td>DP 1.2 1개, <b>HDMI 2.0 3개</b></td></tr>
+<tr><td>화면</td><td>24.5인치 FHD, TN</td><td>24.5인치 FHD, TN</td></tr>
+<tr><td>밝기·명암비(공식)</td><td>320니트 · 1000:1</td><td>320니트 · 1000:1</td></tr>
+<tr><td>높이 조절</td><td>155mm</td><td>155mm</td></tr>
+<tr><td>뒤로 젖히기</td><td>23도</td><td>35도</td></tr>
+<tr><td>무게</td><td>6.2kg</td><td>6.1kg</td></tr>
+<tr><td>가변 주사율</td><td>DyAc를 끌 때만</td><td>DyAc를 끌 때만</td></tr></table>
+<p>결국 <b>"더 높은 주사율이냐, 더 새로운 잔상 감소냐"</b>의 선택입니다. 모니터 수백 대를 재는 RTINGS는 두 모델을 비교하면서 XL2566K 쪽 손을 들었습니다. 빠르게 움직이는 물체가 조금 더 또렷하다는 이유입니다. 대신 두 제품 모두 화질 자체는 좋지 않다고 했습니다.</p>
+<h2>DyAc 2는 DyAc⁺와 무엇이 다른가</h2>
+<p>DyAc는 화면 뒤 조명을 아주 짧게 껐다 켜서 움직이는 물체가 번져 보이는 것을 줄이는 기능입니다. 조위 설명으로는 DyAc 2가 이 조명을 두 줄로 나눠 잔상을 더 줄이고 빛도 부드럽게 냅니다. RTINGS도 240Hz끼리 비교한 XL2546K와 XL2546X에서는 DyAc 2가 들어간 쪽을 더 낫다고 봤습니다.</p>
+<p><b>다만 240Hz 이상에서는 차이를 크게 기대하지 않는 편이 좋습니다.</b> PC게이머는 XL2546X 리뷰에서 240Hz를 넘어가면 차이가 극적이지 않다고 썼습니다. 원 이스포츠도 이미 고주사율에 익숙한 사람은 바로 느끼지 못할 수 있다고 했습니다. 느끼는 정도는 게임과 사람에 따라 다르고, 60Hz에서 넘어오는 사람에게는 둘 다 큰 변화입니다.</p>
+<p>화면이 깜빡이는 방식이라 눈이 예민한 사람은 DyAc를 켰을 때 머리가 아플 수 있습니다. 프로세팅스도 XL2566K 리뷰에서 같은 점을 적었습니다. 매장이나 PC방에서 켠 상태로 10분 정도 써 보고 정하세요.</p>
+<h2>내 컴퓨터로는 몇 Hz까지 의미가 있을까</h2>
+<p>모니터가 360Hz라도 게임이 200프레임이면 새 그림은 1초에 200장뿐입니다. 평소 하는 게임의 <b>평균 프레임</b>을 넣어 보세요.</p>
+<div class="armchk"><label>평균 프레임(FPS) <input id="xf" type="number" min="30" max="1000" step="10" value="280" inputmode="numeric" style="width:90px"></label><div id="xr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},M=[['XL2546X',240],['XL2546X+',280],['XL2566K',360],['XL2566X+',400]];function k(){var f=+g('xf').value;if(!(f>=30&&f<=1000)){g('xr').innerHTML='<p>30에서 1000 사이로 넣어 주세요.</p>';return}var s='<table class="gtab"><tr><th>모니터</th><th>1초에 보는 새 그림</th><th>그림 간격</th></tr>'+M.map(function(m){var n=Math.min(f,m[1]);return '<tr><td>'+m[0]+' ('+m[1]+'Hz)</td><td>'+n+'장'+(f<m[1]?' (주사율이 남음)':'')+'</td><td>'+(1000/n).toFixed(2)+'ms</td></tr>'}).join('')+'</table>';s+='<p><b>'+(f<=240?'240Hz급으로 충분합니다. 모니터보다 그래픽 설정이나 부품을 먼저 보세요.':f<=300?'280Hz급(XL2546X+)이 가장 알맞습니다.':'360Hz 이상을 살 만합니다. 교전 중에 프레임이 얼마나 떨어지는지도 확인하세요.')+'</b></p>';g('xr').innerHTML=s}g('xf').addEventListener('input',k);k()})();</script>
+<p class="mut">그림 간격은 1000을 화면에 나오는 프레임 수로 나눈 값으로, 이론상 가장 좋은 경우입니다. 실제 화면은 프레임이 흔들리는 정도와 동기화 설정에 따라 달라지니, 평균만 보지 말고 교전 중 최저 프레임도 확인하세요.</p>
+<p>계산해 보면 240Hz에서 360Hz로 갈 때 그림 간격은 4.17ms에서 2.78ms로 <b>1.39ms</b> 줄어듭니다. 60Hz에서 240Hz로 갈 때 줄어드는 12.5ms와 비교하면 약 9분의 1입니다. 조위가 안내하는 그래픽카드는 240~280Hz가 최소 GTX 980이나 RX 480, 360~400Hz는 RTX 30이나 RX 6000 시리즈입니다. 실제로는 CPU가 먼저 한계에 닿는 경우도 많습니다.</p>
+<h2>실측으로 본 XL2566K</h2>
+<table class="gtab"><tr><th>항목</th><th>TFT센트럴 (2022-12)</th><th>테크스팟 (2023-06)</th></tr>
+<tr><td><b>최대 밝기</b></td><td>338니트</td><td>353니트 (DyAc⁺ 켜면 330니트)</td></tr>
+<tr><td><b>평균 응답속도</b></td><td>2.1ms (360Hz, AMA 높음)<br>가변 주사율을 켜면 3.1ms</td><td>3.96ms (360Hz, AMA 높음)</td></tr>
+<tr><td><b>명암비</b></td><td>1010:1</td><td>1091:1</td></tr>
+<tr><td><b>sRGB 색 범위</b></td><td>91%</td><td>약 98%</td></tr></table>
+<p>응답속도는 두 곳의 재는 방법이 달라 숫자끼리 비교하면 안 됩니다. 공통점은 <b>AMA를 '높음'으로 두라</b>는 권장입니다. '프리미엄'은 조금 더 빠르지만 물체 뒤에 반대색 그림자가 늘어납니다. 잔상 감소를 켜도 밝기가 거의 떨어지지 않는 점은 큰 장점입니다.</p>
+<p>이 두 곳은 XL2546X를 재지 않아 표에 넣지 못했습니다. 두 모델을 같은 방식으로 잰 수치가 필요하면 아래 자료의 RTINGS 비교 페이지를 보세요.</p>
+<h2>가격과 판매 상황: 상품명과 모델명을 따로 보세요</h2>
+<table class="gtab"><tr><th>모델</th><th>2026-12-16 가격</th><th>참고</th></tr>
+<tr><td><b>XL2546X</b></td><td>쿠팡 790,000원</td><td>후속 모델과 같은 값이라 새로 살 이유가 적습니다</td></tr>
+<tr><td><b>XL2546X+</b></td><td>쿠팡 790,000원<br>(특정 카드 750,500원)</td><td>공식몰도 790,000원</td></tr>
+<tr><td><b>XL2566K</b></td><td>새 제품 확인 안 됨</td><td>1,090,000원 상품은 XL2566X+를 보냄</td></tr>
+<tr><td><b>XL2566X+</b></td><td>쿠팡 1,087,000원</td><td>공식몰 1,090,000원</td></tr>
+<tr><td><b>XL2540X+</b></td><td>쿠팡 570,000원</td><td>공식 사양표에 DyAc 항목이 없습니다</td></tr></table>
+<p><b>쿠팡에서는 '모델명/품번' 칸을 보세요.</b> 상품 이름에는 XL2566K나 XL2546K가 크게 적혀 있어도, 그 칸이나 제목 뒤쪽에 "신제품 대체 발송"이라고 된 상품이 여럿 있습니다. 더 새 모델이 오는 것이라 손해는 아니지만, 화면이 24.5인치에서 <b>24.1인치</b>로 조금 작아집니다.</p>
+<p><b>중고는 값 차이로 판단하세요.</b> 같은 날 번개장터에 최근 한 달 안에 올라온 글을 보면 XL2566K는 58만 원과 71만 원, XL2546X는 50만 원이었습니다. 판매자가 부른 값이고 글 수가 적으니 흐름만 참고하세요. 71만 원이면 8만 원을 더해 보증이 있는 새 XL2546X+와도 비교해 볼 만합니다.</p>
+<p><b>중고로 살 때 확인할 것.</b> 흰 화면과 검은 화면에서 죽은 점이나 줄이 있는지, DyAc를 켰을 때 화면이 고르게 밝은지, 윈도 설정에 제 주사율(XL2566K는 360Hz, XL2546X는 240Hz)이 뜨는지 보세요. DP와 HDMI 단자를 모두 꽂아 보고, 전용 조절기(S 스위치)·빛 가림막·영수증과 남은 보증 기간까지 물어보세요.</p>
+<h2>두 제품의 단점</h2>
+<p><b>공통.</b> TN 화면이라 위나 아래에서 보면 색이 변합니다. 영화·사진·영상 편집용으로는 같은 값의 IPS나 OLED가 훨씬 좋습니다. 잔상 감소와 가변 주사율(프리싱크)을 동시에 쓸 수 없고, USB 단자도 사양표에 없습니다. FHD라 글자 작업을 오래 하기에도 거칠게 느껴질 수 있습니다.</p>
+<p><b>XL2566K.</b> 360Hz는 DP 단자로만 나옵니다. HDMI로 꽂으면 240Hz가 한계입니다. 테크스팟은 실력 경쟁을 진지하게 하는 사람이 아니면 추천하기 어렵다고 했습니다.</p>
+<p><b>XL2546X.</b> 240Hz만 필요하다면 더 싼 모니터가 많습니다. DyAc 2와 155mm 받침대, 전용 조절기를 쓰지 않을 사람이라면 이 값을 낼 이유가 적습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. XL2546K를 쓰는데 바꿔야 하나요?</b> XL2546X나 XL2546X+로 옮기면 주사율 차이는 0~40Hz뿐입니다. 고장이 아니라면 그대로 쓰고, 바꾼다면 360Hz 이상으로 가는 편이 차이가 분명합니다. <a href="/compare/zowie-xl2546k-vs-zowie-xl2566k/">XL2546K vs XL2566K 비교</a>를 보세요.</p>
+<p><b>Q. XL2566K를 쓰는데 XL2566X+로 갈 만한가요?</b> 그림 간격으로는 2.78ms에서 2.5ms, 0.28ms 차이입니다. 조작이 그만큼 빨라진다는 뜻이 아니라 화면이 바뀌는 간격만 본 숫자입니다. 주사율보다 DyAc 2가 궁금할 때만 의미가 있습니다. <a href="/compare/zowie-xl2566k-vs-zowie-xl2566x/">XL2566K vs XL2566X+ 비교</a>에 정리했습니다.</p>
+<p><b>Q. 플레이스테이션5에도 좋은가요?</b> 게임기는 두 모델 모두 FHD 120Hz까지입니다. 게임기가 주력이면 4K 모니터나 TV가 낫습니다.</p>
+<p><b>Q. 사고 나서 무엇부터 설정하나요?</b> 윈도 디스플레이 설정에서 주사율을 최대로 바꾸는 일이 먼저입니다. 순서는 <a href="/guide/gaming-monitor-setup-checklist/">새 모니터 설정 점검표</a>에 있습니다. 다른 모델은 <a href="/best/monitor/">프로 모니터 순위</a>에서 볼 수 있습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 사양: 조위 공식 <a href="https://zowie.benq.com/en-me/monitor/xl2566k.html" rel="noopener nofollow" target="_blank">XL2566K</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2546x.html" rel="noopener nofollow" target="_blank">XL2546X</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">XL2566X+</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2546x-plus.html" rel="noopener nofollow" target="_blank">XL2546X+</a>, <a href="https://zowie.benq.eu/en-uk/monitor/xl2540x-plus.html" rel="noopener nofollow" target="_blank">XL2540X+</a>, <a href="https://zowie.benq.com/en-sg/support/products/monitor/xl2546x/faq.html" rel="noopener nofollow" target="_blank">그래픽카드 안내</a>, <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">국내 공식몰 모니터 목록</a>. 리뷰: <a href="https://tftcentral.co.uk/reviews/benq-zowie-xl2566k" rel="noopener nofollow" target="_blank">TFT센트럴 XL2566K(2022-12-13)</a>, <a href="https://www.techspot.com/review/2681-benq-zowie-xl2566k/" rel="noopener nofollow" target="_blank">테크스팟 XL2566K(2023-06-14)</a>, <a href="https://prosettings.net/reviews/zowie-xl-2566k" rel="noopener nofollow" target="_blank">프로세팅스 XL2566K</a>, <a href="https://www.rtings.com/monitor/tools/compare/benq-zowie-xl2546x-benq-zowie-xl2566k/50234/35039" rel="noopener nofollow" target="_blank">RTINGS XL2546X·XL2566K 비교</a>, <a href="https://www.rtings.com/monitor/tools/compare/benq-zowie-xl2546k-vs-benq-zowie-xl2546x/17783/50234" rel="noopener nofollow" target="_blank">RTINGS XL2546K·XL2546X 비교</a>, <a href="https://pcgamer.com/hardware/gaming-monitors/benq-zowie-xl2546x-gaming-monitor-review" rel="noopener nofollow" target="_blank">PC게이머 XL2546X(2024-03-17)</a>, <a href="https://www.oneesports.gg/gaming/benq-zowie-xl2546x-review/" rel="noopener nofollow" target="_blank">원 이스포츠 XL2546X(2024-03-18)</a>, <a href="https://www.notebookcheck.net/Zowie-XL2546X-Plus-BenQ-releases-new-280-Hz-Esports-gaming-monitor-for-499-99.921922.0.html" rel="noopener nofollow" target="_blank">노트북체크 XL2546X+ 출시(2024-11-21)</a>. 가격은 2026-12-16 쿠팡·공식몰·번개장터 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
