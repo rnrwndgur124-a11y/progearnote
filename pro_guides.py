@@ -409,7 +409,7 @@ $('dres').innerHTML=o.map(function(x){return '<p>'+x+'</p>'}).join('')}})();</sc
 <h2>5. 세 번째 선택지: 독이 들어 있는 모니터</h2>
 <p>모니터를 새로 살 계획이라면 독이 필요 없을 수도 있습니다. 노마드코더 니꼬는 <a href="https://maily.so/nomadcoders/posts/2qzpekqeo4x" target="_blank" rel="noopener nofollow">뉴스레터</a>에서 Dell U2723QE를 쓰며 모니터에 포트가 많아 독이 필요 없다고 했습니다. <a href="https://techradar.com/reviews/dell-ultrasharp-u2723qe-4k-usb-c-hub-monitor-review" target="_blank" rel="noopener nofollow">테크레이더 리뷰</a>를 보면 이 모니터는 USB-C 선 하나로 90W 충전, 유선 인터넷, USB 단자 여러 개를 해결합니다. 출시된 지 몇 년 된 모델이라 2026년 12월 미국 델 공식몰에서는 구매할 수 없는 상태였으니, 후속 모델도 같이 비교하세요.</p>
 <h2>우리 데이터로 본 선택</h2>
-<p>우리 사이트 데스크 셋업 5명 중 노트북 연결 방식이 확인된 사람은 2명인데 답이 서로 다릅니다. <a href="https://wesbos.com/uses" target="_blank" rel="noopener nofollow">웨스 보스</a>는 모니터 2대에 카메라·마이크·조명까지 쓰고 <b>전용 독</b>을, 니꼬는 모니터 1대를 중심으로 <b>독이 들어 있는 모니터</b>를 골랐습니다. 2명뿐이라 통계는 아니지만 기준은 분명합니다. <b>꽂을 장비가 많으면 독, 화면 하나로 끝나면 모니터 일체형.</b> 두 사람 모두 '선 하나로 연결'이라는 목표는 같았습니다.</p>
+<p>우리 사이트 데스크 셋업 6명 중 노트북 연결 방식이 확인된 사람은 3명인데 답이 서로 다릅니다. <a href="https://wesbos.com/uses" target="_blank" rel="noopener nofollow">웨스 보스</a>는 모니터 2대에 카메라·마이크·조명까지 쓰고 <b>전용 독</b>을, 니꼬는 모니터 1대를 중심으로 <b>독이 들어 있는 모니터</b>를 골랐습니다. <a href="/pro/desk/armin-ronacher/">아르민 로나허</a>는 2020년 글에서 USB-C 허브를 쓰되 전원은 노트북에 바로 꽂는다고 했습니다. 3명뿐이라 통계는 아니지만 기준은 분명합니다. <b>꽂을 장비가 많으면 독, 화면 하나로 끝나면 모니터 일체형.</b> 웨스 보스와 니꼬 모두 '선 하나로 연결'이라는 목표는 같았습니다.</p>
 <h2>상황별 선택</h2>
 <table class="gtab"><tr><th>상황</th><th>선택</th><th>꼭 확인</th></tr>
 <tr><td>카페·강의실에서 HDMI와 USB만</td><td>USB-C 허브</td><td>4K 60Hz, 선 길이</td></tr>
@@ -1043,4 +1043,75 @@ dict(slug='tripod-vs-gimbal-guide', field='creator', date='2026-12-15',
 <p><b>Q. 흔들림과 소리 중 무엇이 먼저인가요?</b> 소리입니다. 삼각대는 3만 원 안팎으로 해결하고, 남는 돈은 <a href="/pro/creator/wireless-mic-guide/">무선 마이크</a>와 <a href="/pro/creator/video-lighting-guide/">조명</a>에 쓰세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">짐벌 사양: <a href="https://www.dji.com/support/product/osmo-mobile-8?set_region=US" rel="noopener nofollow" target="_blank">DJI 오즈모 모바일 8</a>, <a href="https://www.dji.com/kr/rs-4-mini/specs" rel="noopener nofollow" target="_blank">DJI RS 4 Mini</a>, <a href="https://www.dji.com/support/product/rs-5" rel="noopener nofollow" target="_blank">DJI RS 5</a>, <a href="https://store.dji.com/product/dji-rs-5" rel="noopener nofollow" target="_blank">RS 시리즈 비교</a>, <a href="https://www.aap.com.au/aapreleases/cision20260507ae48004/" rel="noopener nofollow" target="_blank">오즈모 모바일 8P 발표(2026-05-07)</a>, <a href="https://fstoppers.com/reviews/review-dji-osmo-mobile-8-much-needed-update-smartphone-videographers-715809" rel="noopener nofollow" target="_blank">F스토퍼스 리뷰</a>. 삼각대: <a href="https://www.manfrotto.com/global-en/befree-advanced-as-lever-alu-tripod-mkbfrla4fb-bh/" rel="noopener nofollow" target="_blank">맨프로토 비프리 어드밴스드 AS</a>, <a href="https://www.manfrotto.com/global-en/safety-payload/" rel="noopener nofollow" target="_blank">맨프로토 안전 하중 설명</a>, <a href="https://content.abt.com/documents/173341/peak-design-pro-series-tripod-spec-sheet.pdf" rel="noopener nofollow" target="_blank">피크디자인 사양표</a>, <a href="https://smallrig.com/de/smallrig-heavy-duty-fluid-head-tripod-ad-01-3751b.html" rel="noopener nofollow" target="_blank">스몰리그 AD-01</a>, <a href="https://www.bhphotovideo.com/c/product/1774976-REG/smallrig_3751b_ad_01_heavy_duty_tripod_with.html" rel="noopener nofollow" target="_blank">B&amp;H AD-01(접은 길이)</a>, <a href="https://www.digitalcameraworld.com/reviews/smallrig-heavy-duty-fluid-head-tripod-ad-01-3751-review" rel="noopener nofollow" target="_blank">디지털카메라월드 AD-01 리뷰</a>, <a href="https://www.ulanzi.com/en-gb/blogs/guides/tripod-head-camera-weight-3x-rule" rel="noopener nofollow" target="_blank">울란지 하중 안내</a>. 카메라·폰: <a href="https://www.dpreview.com/reviews/8510905811/3" rel="noopener nofollow" target="_blank">디피리뷰 ZV-E10 II</a>, <a href="https://www.bhphotovideo.com/explora/node/119996" rel="noopener nofollow" target="_blank">B&amp;H(본체 무게)</a>, <a href="https://www.sony.co.uk/electronics/interchangeable-lenses/selp16502/specifications" rel="noopener nofollow" target="_blank">소니 16-50mm II</a>, <a href="https://www.phonearena.com/reviews/samsung-galaxy-s26-ultra-vs-iphone-17-pro-max_id7704" rel="noopener nofollow" target="_blank">폰아레나 폰 크기 비교</a>. 손떨림 보정: <a href="https://helpguide.sony.net/ilc/2430/v1/en/print.pdf" rel="noopener nofollow" target="_blank">소니 ZV-E10 II 설명서(280·322쪽)</a>. 제작자: <a href="https://www.jeffsu.org/yt-gear/" rel="noopener nofollow" target="_blank">제프 수(2026-04-14)</a>, <a href="https://blog.henrys.com/whats-in-my-bag-my-essential-camera-editing-gear-for-content-creation/" rel="noopener nofollow" target="_blank">조 도너휴(2025-04-10)</a>. 가격은 2026-12-15 쿠팡 검색 화면 기준이며 쿠폰·배송 조건에 따라 달라집니다. 무게·여유·화면 폭은 프로장비노트가 직접 계산했습니다.</p>'''),
+dict(slug='desk-cable-management-guide', field='desk', date='2026-12-15',
+ title='책상 케이블 정리 방법 — 멀티탭부터 매달고 선은 한 줄만 내리기',
+ desc='멀티탭을 책상 밑에 매달면 케이블 정리의 절반이 끝납니다. 내 책상에 필요한 멀티탭 선 길이와 전력 계산기, 트레이 3종 비교, 화재 통계로 본 묶을 때 주의점, 8,700원부터 짠 조합 4가지.',
+ refs=[('armin-ronacher', '이도센'), ('armin-ronacher', '스코디스'), ('wes-bos', 'CalDigit TS4'), ('nico-nomadcoders', 'Dell U2723QE')],
+ buys=[['케이블 트레이', '엔산마운트 CC-9 클램프 트레이', '60×10.5cm · 5kg · 상판 5~50mm · 2026-12-15 쿠팡 17,000원(할인가)', '엔산마운트 CC-9 멀티탭 트레이', '구멍을 못 뚫는 책상, 멀티탭을 바닥에서 올리고 싶은 사람'], ['멀티탭', '현대일렉트릭 HMP-63 (6구·3m)', '16A 250V · 개별 스위치 · 2026-12-15 쿠팡 17,070원(배송비 별도)', '현대일렉트릭 HMP-63', '전동 책상이거나 콘센트가 먼 사람'], ['벨크로 타이', '엔더 벨크로 케이블 타이 50개', '2026-12-15 쿠팡 4,800원(할인가)', '엔더 벨크로 케이블 타이 50개', '선을 자주 바꾸는 사람'], ['부착 클립', '엔더 잘붙는 전선정리 고정 클립 30개', '2026-12-15 쿠팡 3,900원(할인가)', '엔더 잘붙는 전선정리 고정 클립', '책상 다리·뒷면을 따라 선을 붙일 사람'], ['감싸는 망', '컴잇 매직케이블 25mm × 3m', '2026-12-15 쿠팡 5,730원', '컴잇 매직케이블 전선정리 25mm', '바닥으로 내려가는 선이 여러 가닥인 사람']],
+ body='''<h2>핵심 결론</h2>
+<p><b>멀티탭을 책상 밑에 매달고, 바닥으로 내려가는 선을 한두 가닥만 남기세요.</b> 케이블 정리의 절반은 이걸로 끝납니다. 모니터·노트북·스피커 전원이 책상 밑에서 끝나고, 벽까지 가는 전원선은 멀티탭 선 하나가 되기 때문입니다. 예쁜 묶음은 그다음입니다.</p>
+<p>돈은 많이 들지 않습니다. 2026-12-15 쿠팡 가격으로 클램프 트레이 17,000원, 벨크로 타이 50개 4,800원, 부착 클립 30개 3,900원을 더하면 <b>25,700원</b>입니다. 대신 순서와 길이를 틀리면 다시 풀어야 합니다. 특히 전동 책상은 선 길이를 먼저 재야 합니다.</p>
+<h2>시작 전: 멀티탭 선 길이와 전력 확인</h2>
+<div class="armchk"><p>책상 높이와 콘센트 위치를 넣으면 책상 밑 멀티탭에 필요한 선 길이와 전력 여유를 알려 줍니다.</p>
+<label>책상 <select id="cd"><option value="m">전동·높이 조절</option><option value="f">높이 고정</option></select></label>
+<label>가장 높을 때 상판 높이(cm) <input id="ch" type="number" min="50" max="140" value="127" inputmode="numeric" style="width:80px"></label>
+<label id="clw">가장 낮을 때 상판 높이(cm) <input id="cl" type="number" min="50" max="140" value="63" inputmode="numeric" style="width:80px"></label>
+<label>책상에서 콘센트까지 바닥 거리(cm) <input id="cx" type="number" min="0" max="800" value="50" inputmode="numeric" style="width:80px"></label>
+<label>콘센트 높이(cm) <input id="co" type="number" min="0" max="130" value="30" inputmode="numeric" style="width:80px"></label>
+<label>멀티탭 표시 <select id="ca"><option value="2800">16A 250V</option><option value="1750">10A 250V</option></select></label>
+<label>꽂을 기기 전력 합계(W) <input id="cw" type="number" min="0" max="9000" value="500" inputmode="numeric" style="width:90px"></label>
+<div id="cr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},n=function(x){return x.toLocaleString('ko-KR')};function k(){var m=g('cd').value==='m',H=+g('ch').value,l=+g('cl').value,x=+g('cx').value,o=+g('co').value,w=+g('cw').value,a=+g('ca').value,h='';g('clw').style.display=m?'':'none';if(!(H>=50&&H<=140&&x>=0&&x<=800&&o>=0&&o<=130&&w>=0)||(m&&!(l>=50&&l<=H))){g('cr').innerHTML='<p>숫자를 다시 확인해 주세요. 낮은 높이는 높은 높이보다 작아야 합니다.</p>';return}var need=Math.ceil((H-10+x+o)*1.1),s=[150,300,500,1000].filter(function(v){return v>=need})[0];h+='<p>필요한 멀티탭 선 길이: 약 <b>'+n(need)+'cm</b> → '+(s?'<b>'+(s/100)+'m 제품</b>':'10m로도 모자랍니다. 책상이나 콘센트 위치를 바꿔 보세요')+'</p>';if(m)h+='<p>책상이 <b>'+(H-l)+'cm</b> 오르내립니다. 벽이나 바닥으로 가는 모든 선(랜선, 바닥에 둔 PC의 모니터선 포함)은 가장 높을 때 기준으로 재고, 가장 낮을 때 남는 선이 바퀴에 밟히지 않게 하세요.</p>';h+=w>a?'<p>❌ 전력 합계 '+n(w)+'W가 권장 한도 '+n(a)+'W를 넘습니다. 큰 기기를 벽 콘센트로 옮기세요.</p>':'<p>✅ 권장 한도 '+n(a)+'W의 <b>'+Math.round(w/a*100)+'%</b>입니다.</p>';h+='<p>전기히터·온풍기는 합계가 한도 안이어도 벽 콘센트에 따로 꽂으세요.</p>';g('cr').innerHTML=h}g('cd').addEventListener('change',function(){g('ch').value=this.value==='m'?127:72;k()});['ch','cl','cx','co','ca','cw'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">계산 방법: 멀티탭이 상판보다 10cm 아래에 있고, 선이 바닥까지 내려갔다가 바닥을 따라 콘센트로 올라간다고 보고 10% 여유를 더했습니다. 처음 값은 이케아 이도센 책상(63~127cm)입니다. 전력 한도는 국내 가정 전압 220V에 전류를 곱한 값의 약 80%로, 16A 제품 2,800W, 10A 제품 1,750W입니다. LG전자는 16A 제품의 사용 한도를 3,300W로 안내하지만, 이 값은 250V 기준이라 여기서는 더 낮게 잡았습니다. 제품 라벨에 더 낮은 숫자가 있으면 라벨을 따르세요. 선이 다른 길로 돌아간다면 줄자로 실제 경로를 재야 합니다.</p>
+<p>계산해 보면 <b>흔한 1.5m 멀티탭은 생각보다 빠듯합니다.</b> 높이 72cm 고정 책상에 콘센트가 50cm 떨어져 있어도 약 157cm가 필요합니다. 127cm까지 올라가는 책상은 같은 자리에서 약 217cm입니다. 새로 산다면 3m를 먼저 보세요.</p>
+<h2>정리 순서 7단계</h2>
+<p><b>1. 사진을 찍고 전부 뽑기.</b> 멀티탭 스위치를 끄고 플러그를 뽑은 뒤 시작합니다. 어디 꽂혀 있었는지 사진을 남기면 다시 연결할 때 헤매지 않습니다.</p>
+<p><b>2. 선 줄이기.</b> 안 쓰는 충전기와 주인 없는 선을 먼저 뺍니다. 정리할 선이 줄어야 트레이도 작은 것으로 됩니다.</p>
+<p><b>3. 멀티탭을 책상 밑에 고정.</b> 스위치에 손이 닿고, 바람이 통하고, 무릎에는 닿지 않는 뒤쪽이 좋습니다. 새로 산다면 KC 인증, 접지, 과부하 차단 기능을 확인하세요.</p>
+<p><b>4. 어댑터와 굵은 전원선 먼저.</b> 자리를 많이 차지하는 것부터 트레이에 넣습니다.</p>
+<p><b>5. 화면·USB·랜선.</b> 양쪽 단자를 먼저 꽂고 남는 길이를 트레이 쪽으로 보냅니다. 거꾸로 하면 단자 앞에서 선이 당겨집니다.</p>
+<p><b>6. 벨크로로 느슨하게 묶기.</b> 선을 바꿀 때 풀 수 있고, 조이는 힘도 조절하기 쉽습니다.</p>
+<p><b>7. 움직여 보기.</b> 전동 책상은 끝까지 올렸다가 끝까지 내립니다. 모니터암도 쓰는 범위만큼 움직입니다. 당기거나 걸리는 선이 하나라도 있으면 그 자리에서 길이를 다시 잡으세요.</p>
+<h2>트레이 고르는 법: 나사식과 클램프식</h2>
+<table class="gtab"><tr><th>제품</th><th>고정 방식</th><th>크기</th><th>버티는 무게</th><th>가격</th></tr>
+<tr><td><b>엔산마운트 CC-9</b></td><td>클램프<br>(상판 5~50mm)</td><td>60×10.5cm<br>전체 높이 20.7cm</td><td>5kg</td><td>17,000원</td></tr>
+<tr><td><b>이케아 시그눔</b></td><td>상판 아래 부착<br>(유리 상판 불가)</td><td>70×16cm</td><td>10kg</td><td>7,900원</td></tr>
+<tr><td><b>이케아 푀르셰송</b></td><td>클램프<br>(상판 12~40mm)</td><td>38×11cm<br>높이 17cm</td><td>3kg</td><td>9,900원</td></tr></table>
+<p class="mut">CC-9는 2026-12-15 쿠팡 상품 페이지, 이케아는 한국 공식 사이트 기준입니다. 푀르셰송의 상판 두께만 일본 기즈모도 기사에서 확인했습니다. 이케아 제품은 공식몰 가격이며 배송비가 따로 붙을 수 있습니다.</p>
+<p><b>상판 두께보다 먼저 볼 것은 책상 뒤쪽입니다.</b> 클램프는 상판 끝을 위아래로 무는 방식이라, 뒤쪽에 철제 가로대나 가림판이 붙어 있으면 두께가 맞아도 물 자리가 없습니다. 벽에 바짝 붙인 책상도 클램프 두께만큼 앞으로 나와야 합니다. 나사식은 자리를 자유롭게 고를 수 있지만 상판에 구멍이 남습니다. 나사는 상판 두께보다 짧아야 하고, 속이 빈 상판은 나사가 빠질 수 있으니 책상 회사의 안내를 먼저 보세요. 빌려 쓰는 책상이나 회사 책상이라면 클램프가 낫습니다.</p>
+<p><b>길이와 무게는 멀티탭에 어댑터를 더해서 재세요.</b> 38cm 트레이에 6구 멀티탭을 넣으면 어댑터 자리가 거의 남지 않습니다. 미국 PCWorld의 얼레이나 이는 자기 책상에 <b>트레이 두 개</b>를 달아 하나에는 멀티탭, 다른 하나에는 미니 PC와 노트북 어댑터를 나눠 담는다고 썼습니다. 긴 트레이 하나가 안 들어가는 책상에 따라 할 만합니다.</p>
+<h2>예쁘게 묶다가 생기는 위험</h2>
+<p>전원선은 꽉 묶을수록 깔끔해 보이지만 안전과는 반대입니다. 한국화재보험협회 웹진은 전선을 케이블타이나 끈으로 묶으면 열이 빠져나가지 못해 <b>정격보다 낮은 전류에서도</b> 과부하가 생길 수 있다고 설명합니다.</p>
+<p>같은 글에 실린 소방청 통계를 보면 콘센트와 스위치 멀티탭에서 시작된 화재는 2020년 602건에서 2024년 841건으로 <b>약 40% 늘었습니다.</b> 2024년 건수 가운데 전기적 원인만 나눠 보면 순서가 뜻밖입니다.</p>
+<table class="gtab"><tr><th>전기적 원인 (2024년)</th><th>비율</th><th>책상에서 할 일</th></tr>
+<tr><td><b>헐거운 접촉</b></td><td>23.0%</td><td>플러그를 끝까지 꽂고, 선 무게가 플러그에 매달리지 않게 받치기</td></tr>
+<tr><td><b>먼지·습기로 전기가 흐름(트래킹)</b></td><td>22.9%</td><td>빈 구멍에 덮개, 마른 천으로 먼지 닦기</td></tr>
+<tr><td><b>문어발식 과부하</b></td><td>14.2%</td><td>전력 합계 확인, 히터는 벽 콘센트</td></tr></table>
+<p>많이 꽂는 것만 조심하기 쉽지만 <b>접촉 불량과 트래킹이 각각 과부하보다 많습니다.</b> 책상 밑에 매단 멀티탭은 눈에 안 보여서 둘 다 놓치기 쉽습니다. 멀티탭을 뚜껑 달린 상자에 넣기보다 열린 트레이에 두면 열이 빠지고 상태도 보입니다.</p>
+<p><b>지킬 것은 네 가지입니다.</b> ① 전원선은 벨크로로 느슨하게, 돌돌 말아 묶지 않기 ② 멀티탭에 멀티탭을 이어 꽂지 않기 ③ 전기히터·온풍기는 벽 콘센트에 ④ 타는 냄새, 변색, 흔들리는 소리가 나면 바로 바꾸기. 멀티탭은 법으로 정한 수명이 없지만, 같은 글은 한국전기안전공사와 한국환경공단이 1~2년을 권한다고 전합니다.</p>
+<h2>전동 책상은 '가장 높을 때'에 맞추세요</h2>
+<p>이케아 이도센은 63~127cm로 <b>64cm</b>를 오르내립니다. 바닥이나 벽으로 가는 선은 모두 그만큼 늘었다 줄었다 해야 합니다. 앉은 높이에 딱 맞춰 묶으면 일어서는 순간 단자가 뽑히거나 휘어집니다. 미국 로런스버클리 국립연구소는 전동 책상의 <b>조절 장치에서 전원선이 빠져 전기가 흐르는 단자가 드러난 사고</b>를 알리며 선 정리를 따로 안내합니다.</p>
+<p><b>그래서 멀티탭을 책상에 매다는 것이 더 중요합니다.</b> 모니터 2대, 노트북, 스피커, 조명을 바닥 멀티탭에 꽂으면 전원선 5가닥이 책상을 따라 움직입니다. 책상 밑에 매달면 1가닥입니다. 랜선이나 바닥에 둔 PC의 모니터선은 여전히 남으니, 움직이는 구간만 감싸는 망이나 케이블 체인 하나로 모으세요. 빽빽하게 채우지 말고, 책상 다리 틈에 끼이지 않는지도 봐야 합니다. PC 본체를 책상 위나 책상 밑 거치대로 옮기면 이 선들도 사라집니다.</p>
+<h2>신호선은 세게 꺾지 마세요</h2>
+<p>케이블 회사 모노프라이스는 HDMI 선을 굵기의 <b>4~5배보다 작은 반지름으로 꺾지 말라</b>고 안내합니다. 굵기 6mm 선이면 반지름 2.4~3cm, 동그란 고리로 치면 지름 5~6cm입니다. 제품마다 기준이 다르니 설명서에 숫자가 있으면 그 값을 따르세요. 모니터 뒤에서 바로 직각으로 꺾어 붙이면 이보다 작아지기 쉽습니다. 화면이 깜빡이기 시작했다면 새 선을 사기 전에 꺾인 곳부터 펴 보세요.</p>
+<h2>실제 개발자는 어떻게 정리하나</h2>
+<p>파이썬 웹 도구 플라스크(Flask)를 만든 <a href="/pro/desk/armin-ronacher/">아르민 로나허</a>는 2020년 글에서 이케아 이도센 책상의 선을 <b>세 군데로 나눠</b> 정리했다고 썼습니다. 일부는 책상 뒤 타공판(스코디스)에 고정하고, 일부는 책상 밑 그물에, 나머지는 직접 단 배선 덕트에 넣습니다. 가장 어려운 점으로는 책상이 올라갈 때 길어져야 하는 선을 꼽았습니다. 위에서 길이부터 재라고 한 이유와 같습니다.</p>
+<p>선 자체를 줄이는 사람도 있습니다. <a href="/pro/desk/wes-bos/">웨스 보스</a>는 도킹스테이션 칼디짓 TS4로 맥북을 선 하나로 연결하고, <a href="/pro/desk/nico-nomadcoders/">니꼬(노마드코더)</a>는 USB-C 단자가 많은 모니터를 써서 도킹스테이션이 필요 없다고 했습니다.</p>
+<p><b>우리 계산:</b> 노트북에 충전기, 모니터 2대, 키보드, 마우스, 랜선을 각각 꽂으면 매일 꽂고 빼는 선이 6개입니다. 도킹스테이션을 쓰면 1개입니다. 다만 나머지 선은 도킹스테이션 뒤로 옮겨 갈 뿐 없어지지 않고, 어댑터도 하나 늘어납니다. 전체 선을 줄이려면 모니터가 허브를 겸하거나 키보드와 마우스를 무선으로 바꿔야 합니다. 어느 쪽이 맞는지는 <a href="/pro/desk/usb-c-hub-vs-dock-guide/">USB-C 허브와 도킹스테이션 차이</a>에 정리했습니다.</p>
+<h2>예산별 조합</h2>
+<table class="gtab"><tr><th>조합</th><th>구성</th><th>합계</th><th>맞는 사람</th></tr>
+<tr><td><b>붙이고 묶기</b></td><td>벨크로 50개 + 클립 30개</td><td><b>8,700원</b></td><td>선이 4~5개인 노트북 책상</td></tr>
+<tr><td><b>기본</b></td><td>위 구성 + CC-9 트레이</td><td><b>25,700원</b></td><td>지금 쓰는 멀티탭이 멀쩡한 사람</td></tr>
+<tr><td><b>멀티탭까지</b></td><td>기본 + HMP-63 (6구·3m)</td><td><b>42,770원</b></td><td>멀티탭이 오래됐거나 선이 짧은 사람</td></tr>
+<tr><td><b>전동 책상</b></td><td>멀티탭까지 + 매직케이블 3m</td><td><b>48,500원</b></td><td>움직이는 선을 하나로 모을 사람</td></tr></table>
+<p class="mut">2026-12-15 쿠팡 가격이며 배송비는 뺐습니다. HMP-63은 확인한 판매자 기준 배송비 3,000원이 따로 있습니다.</p>
+<p>돈을 더 쓴다면 순서는 <b>트레이 → 3m 멀티탭 → 감싸는 망</b>입니다. 감싸는 망부터 사면 겉만 깔끔하고 바닥의 멀티탭과 먼지는 그대로입니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 양면테이프로 멀티탭을 붙여도 되나요?</b> 권하지 않습니다. 플러그를 꽂고 뺄 때마다 힘을 받고, 떨어지면 꽂힌 선이 한꺼번에 당겨집니다. 트레이에 얹거나 멀티탭 뒷면의 걸이 구멍에 나사로 거는 편이 낫습니다.</p>
+<p><b>Q. 남는 멀티탭 선은 어떻게 하나요?</b> 좁게 돌돌 말아 묶지 말고, 트레이 안에 길게 왕복으로 느슨하게 펴 두세요. 남는 길이가 1m를 넘으면 더 짧은 제품으로 바꾸는 것이 답입니다.</p>
+<p><b>Q. 케이블타이는 쓰면 안 되나요?</b> 다시 풀 일이 없는 가벼운 신호선에는 써도 됩니다. 꽉 조이지 말고, 전원선에는 벨크로를 쓰세요.</p>
+<p><b>Q. 전원선과 신호선을 꼭 나눠야 하나요?</b> 집 책상에서는 한 트레이에 넣어도 대체로 문제가 없습니다. 스피커에서 웅 하는 소리가 나면 아날로그 음성선부터 전원선과 떼어 보세요.</p>
+<p><b>Q. 모니터암 선은 얼마나 남겨야 하나요?</b> 정해진 숫자는 없습니다. 암을 가장 멀리, 가장 높이 뻗은 상태에서 선을 고정하세요. 암 고르는 법은 <a href="/pro/desk/monitor-arm-guide/">모니터암 구매 전 확인할 5가지</a>에 있습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">안전: <a href="https://www.kfpa.or.kr/webzine/202510/disaster8.html" rel="noopener nofollow" target="_blank">한국화재보험협회 웹진 113호(2025-10, 소방청 국가화재정보시스템 통계)</a>, <a href="https://www.lge.co.kr/support/solutions-20153187959242" rel="noopener nofollow" target="_blank">LG전자 콘센트·멀티탭 안내(2025-10-30)</a>, <a href="https://www.asiae.co.kr/en/article/2020031310093488459" rel="noopener nofollow" target="_blank">아시아경제 멀티탭 허용 용량</a>, <a href="https://eta-safety.lbl.gov/ergonomics/sit-stand-desk-wire-management" rel="noopener nofollow" target="_blank">로런스버클리 국립연구소 전동 책상 선 정리(2026-01-27 갱신)</a>. 제품: <a href="https://www.ikea.com/kr/en/p/signum-cable-trunking-horizontal-silver-colour-10200254" rel="noopener nofollow" target="_blank">이케아 시그눔</a>, <a href="https://www.ikea.com/kr/en/p/foersaesong-cable-management-tray-white-80573189" rel="noopener nofollow" target="_blank">이케아 푀르셰송</a>, <a href="https://www.gizmodo.jp/article/ikea-foersaesong/" rel="noopener nofollow" target="_blank">기즈모도 일본(2026-07-26)</a>, <a href="https://www.ikea.com/kr/en/p/idasen-desk-sit-stand-black-beige-s29280986" rel="noopener nofollow" target="_blank">이케아 이도센</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=312982" rel="noopener nofollow" target="_blank">컴퓨존 현대일렉트릭 HMP 시리즈(16A·250V)</a>. 케이블: <a href="https://monopricesupport.kayako.com/article/392-what-is-bend-radius-and-why-does-it-matter" rel="noopener nofollow" target="_blank">모노프라이스 굽힘 반지름(2025-07-08)</a>. 사용자: <a href="https://lucumr.pocoo.org/2020/5/24/my-standard-desktop/" rel="noopener nofollow" target="_blank">아르민 로나허(2020-05-24)</a>, <a href="https://www.pcworld.com/article/3190175/this-12-cable-tray-fixed-the-mess-behind-my-desk.html" rel="noopener nofollow" target="_blank">PCWorld(2026-07-22, 제휴 링크가 있는 기사)</a>, <a href="https://wesbos.com/uses" rel="noopener nofollow" target="_blank">웨스 보스</a>, <a href="https://maily.so/nomadcoders/posts/2qzpekqeo4x" rel="noopener nofollow" target="_blank">니꼬(2025-04-18)</a>. CC-9의 상판 두께와 무게는 쿠팡 상품 페이지 설명입니다. 화재 비율은 웹진 표의 건수(전기적 원인 752건)로 다시 계산해 맞춰 봤습니다. 선 길이와 조합 가격은 프로장비노트가 직접 계산했습니다.</p>'''),
 ]
