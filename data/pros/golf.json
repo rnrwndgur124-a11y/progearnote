@@ -610,6 +610,100 @@
      "테일러메이드 설명상 TP5보다 더 멀리·높게 날아가는 쪽"
     ]
    ]
+  },
+  {
+   "slug": "tommy-fleetwood",
+   "name": "토미 플리트우드",
+   "en": "Tommy Fleetwood",
+   "role": "잉글랜드 · 2025 투어 챔피언십 우승 · 2026 시즌",
+   "region": "global",
+   "checked": "2026-12-15",
+   "summary": "플리트우드는 14개 클럽을 모두 테일러메이드로 채우는 선수입니다. 3번 우드 대신 미니 드라이버를 넣고 9번 우드까지 쓰는 게 특징입니다. 아래는 2026년 8월 기준 장비입니다.",
+   "src": {
+    "type": "대회 장비 공개",
+    "outlet": "GolfWRX (Tommy Fleetwood WITB 2026 August) · Golf Monthly",
+    "url": "https://golfwrx.com/?p=784817",
+    "date": "2026-08"
+   },
+   "items": [
+    [
+     "드라이버",
+     "TaylorMade Qi4D LS 드라이버",
+     "9° · 후지쿠라 벤투스 TR 블루",
+     "테일러메이드 Qi4D LS 드라이버"
+    ],
+    [
+     "미니 드라이버",
+     "TaylorMade R7 Quad 미니 드라이버",
+     "13.5° · 3번 우드 대신 사용",
+     "테일러메이드 미니 드라이버"
+    ],
+    [
+     "우드",
+     "TaylorMade Qi35 페어웨이 우드",
+     "5번 우드 (9번은 Qi4D)",
+     "테일러메이드 Qi35 페어웨이우드"
+    ],
+    [
+     "아이언",
+     "TaylorMade P7TW 아이언",
+     "5번~PW",
+     "테일러메이드 P7TW 아이언"
+    ],
+    [
+     "퍼터",
+     "TaylorMade Spider Tour Black",
+     "그립 슈퍼스트로크 미드 슬림",
+     "테일러메이드 스파이더 투어 퍼터"
+    ],
+    [
+     "볼",
+     "TaylorMade TP5x Pix",
+     "",
+     "테일러메이드 TP5x 골프공"
+    ]
+   ]
+  },
+  {
+   "slug": "bryson-dechambeau",
+   "name": "브라이슨 디섐보",
+   "en": "Bryson DeChambeau",
+   "role": "미국 · LIV 골프 · US오픈 2회 우승",
+   "region": "global",
+   "checked": "2026-12-15",
+   "summary": "디섐보는 장비를 직접 실험하는 선수로 유명합니다. 2026년에는 크랭크 장타용 드라이버, 3D 프린팅 맞춤 아이언, 팔에 대고 치는 암락 퍼터를 썼습니다. 아이언은 본인 전용 시제품이라 시중에 팔지 않습니다.",
+   "src": {
+    "type": "대회 장비 공개",
+    "outlet": "Today's Golfer (Bryson DeChambeau WITB 2026) · GolfWRX",
+    "url": "https://www.todays-golfer.com/news-and-events/tour-news/2020/september/witb-bryson-dechambeau/",
+    "date": "2026-08"
+   },
+   "items": [
+    [
+     "드라이버",
+     "Krank Formula Fire Pro 드라이버",
+     "6° · 장타 대회용 브랜드",
+     "크랭크 드라이버"
+    ],
+    [
+     "퍼터",
+     "SIK Pro C-Series 암락 퍼터",
+     "팔뚝에 대고 치는 방식",
+     "SIK 퍼터"
+    ],
+    [
+     "그립",
+     "JumboMax 그립",
+     "아주 두꺼운 그립",
+     "점보맥스 그립"
+    ],
+    [
+     "볼",
+     "Titleist Pro V1x",
+     "더블 닷 버전",
+     "타이틀리스트 프로V1x"
+    ]
+   ]
   }
  ]
 }
