@@ -206,6 +206,9 @@ except Exception:
 def set_cards():
     return ''.join(f"<a class='gpost' href='{ROOT}pro/{d['field']}/{d['slug']}/'><span class='tagx'>세트 견적</span><b>{esc(d['title'])}</b></a>" for d in SETS)
 
+def sens_rep(g):
+    return f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
+
 def report_cards(gk=None, k=None):
     return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or d['slot'] == k))
 
@@ -777,7 +780,7 @@ def player_page(p, by_mouse, teammates):
         near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · eDPI {q['set']['edpi']:g}</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
-                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a></div>{near_html}</section>")
+                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'])}</div>{near_html}</section>")
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
         cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
         RF = [('fov', '시야각(FOV)', cam_), ('height', '카메라 높이', cam_), ('angle', '카메라 각도', cam_), ('distance', '카메라 거리', cam_), ('stiffness', '강성', cam_), ('swivelspeed', '회전 속도', cam_), ('transitionspeed', '전환 속도', cam_),
@@ -954,7 +957,7 @@ def sens_page(ps=()):
 <label for="sv">게임 감도</label><input id="sv" type="number" inputmode="decimal" value="0.4" min="0.001" step="0.01"></div>
 <div><div class="out" id="out"></div><p class="note" style="margin-top:12px">게임별 회전 값(발로란트 0.07, CS2·에이펙스·퀘이크·TF2 0.022, 오버워치 2 0.0066)으로 계산합니다.</p></div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>내 감도, 프로와 비교하면</h2><p class="sub">같은 게임 프로들의 실제 eDPI 기록과 비교합니다.</p></div></div><div id="pcmp" class="panel" style="padding:18px">불러오는 중…</div></section>
-<section class="sec prose"><h2>읽는 법</h2><p>cm/360은 마우스를 몇 cm 움직였을 때 캐릭터가 한 바퀴(360도) 도는지입니다. 숫자가 클수록 저감도입니다. eDPI는 DPI × 게임 감도로, 같은 게임 안에서 선수끼리 감도를 비교할 때 씁니다.</p></section></main>
+<section class="sec prose"><h2>읽는 법</h2><p>cm/360은 마우스를 몇 cm 움직였을 때 캐릭터가 한 바퀴(360도) 도는지입니다. 숫자가 클수록 저감도입니다. eDPI는 DPI × 게임 감도로, 같은 게임 안에서 선수끼리 감도를 비교할 때 씁니다. 게임끼리는 cm/360으로 비교해야 합니다. <a href="{ROOT}report/pro-mouse-weight-sensitivity/">게임별 프로 감도·마우스 무게 비교</a>에서 발로란트·CS2·에이펙스·오버워치 2 프로를 나란히 볼 수 있습니다.</p></section></main>
 <script>
 {{const Y={{val:.07,cs:.022,ow:.0066,apex:.022,qk:.022,tf2:.022}},N={{val:'발로란트',cs:'CS2',ow:'오버워치 2',apex:'에이펙스',qk:'퀘이크',tf2:'TF2'}};let PR=null;fetch('{ROOT}sens/pros.json').then(r=>r.json()).then(j=>{{PR=j;c()}}).catch(()=>{{}});
 const H=s=>String(s).replace(/[&<>"]/g,m=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}})[m]);
@@ -1846,7 +1849,7 @@ def edpi_page(ps):
 <label>게임 감도<br><input id="es" type="number" step="0.01" value="0.4" style="width:110px;font-size:18px;padding:8px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></label></div>
 <div id="eo" style="margin-top:16px"></div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 eDPI</h2><p>가운데 50% 범위와 중앙값</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>게임</th><th>프로</th><th>중앙값</th><th>가운데 50%</th></tr></thead><tbody>{rows}</tbody></table></div></section>
-{fh}<section class="sec"><div class="chips"><a href="{ROOT}sens/">감도 변환기</a><a href="{ROOT}guide/edpi-sensitivity-guide/">eDPI 가이드</a><a href="{ROOT}guide/windows-mouse-settings/">윈도우 마우스 설정</a></div></section></main>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}sens/">감도 변환기</a><a href="{ROOT}guide/edpi-sensitivity-guide/">eDPI 가이드</a><a href="{ROOT}guide/windows-mouse-settings/">윈도우 마우스 설정</a><a href="{ROOT}report/pro-mouse-weight-sensitivity/">📊 게임별 프로 감도·무게 비교</a></div></section></main>
 <script>(function(){{var D={json.dumps(D, ensure_ascii=False, separators=(',', ':'))};var $=function(i){{return document.getElementById(i)}};
 function E(s){{return String(s).replace(/[&<>"]/g,function(c){{return {{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]}})}}
 function run(){{var g=D[$('eg').value],d=parseFloat($('ed').value),s=parseFloat($('es').value);if(!(d>0&&s>0)){{$('eo').innerHTML='DPI와 감도를 넣어 주세요';return}}
@@ -1891,7 +1894,7 @@ def game_sens_page(gk, ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em></h1>
 <p class="lead">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.</p>
-<div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a></div></div></section>
+<div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a><a href="{ROOT}report/pro-mouse-weight-sensitivity/">📊 게임별 프로 감도·무게 비교</a></div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
 <section class="sec"><div class="sec-h"><div><h2>DPI 순위</h2></div></div><div class="tw"><table class="tbl"><tbody>{dpi_rows}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(g)} 프로 감도·장비 전체 표</h2><p>{len(show):,}명 · 유명·한국 선수 먼저 · 머리글을 누르면 정렬</p></div></div>

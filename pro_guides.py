@@ -2016,4 +2016,88 @@ GUIDES += [
 <p><b>Q. 한국 CS2 선수는요?</b> 2025년 이후 키보드까지 확인된 한국 선수가 없어 말할 수 없습니다.</p>
 <h2>집계 방법과 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/counterstrike/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) CS2 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-17~2026-12-15 확인분). "로지텍 Falchion Ace 75 HE"로 적힌 1명은 제품이 ASUS 것이라 ASUS로 옮겼습니다. 자석축·아날로그 여부는 모델 이름으로 나눴고, 확인하지 못한 3명(2025년 2명, 2026년 1명)은 어느 쪽에도 넣지 않았습니다. 후원 여부는 기록에 없습니다. 은퇴 선수 9명이 섞여 있습니다. 다른 통계: <a href="https://prosettings.net/guides/cs2-keyboard" rel="noopener nofollow" target="_blank">프로세팅스 CS2 키보드(966명)</a>. 게임 규칙·설정: <a href="https://www.dust2.us/news/51933/cs2-8-19-update-null-binds-snap-tap-and-jump-binds-banned-in-latest-update" rel="noopener nofollow" target="_blank">Dust2.us 밸브 발표(2024-08-19)</a>, <a href="https://wooting.io/post/wooting-cs2-guide-in-game-benefits-rapid-trigger-settings-and-pro-profiles" rel="noopener nofollow" target="_blank">우팅 CS2 안내(2026-04-09)</a>. 제품: <a href="https://pcgamer.com/hardware/gaming-keyboards/logitech-g-pro-x-tkl-rapid-review" rel="noopener nofollow" target="_blank">PC게이머 TKL RAPID</a>, <a href="https://www.techradar.com/nz/computing/keyboards/logitech-pro-x-tkl-rapid-gaming-keyboard-review" rel="noopener nofollow" target="_blank">테크레이더 TKL RAPID(2025-03-28)</a>, <a href="https://www.tomsguide.com/computing/keyboards/logitech-g-pro-x2-rapid-review" rel="noopener nofollow" target="_blank">톰스가이드 PRO X2 RAPID(2026-10-15)</a>, <a href="https://www.techradar.com/uk/computing/logitech-g-pro-x2-rapid-review" rel="noopener nofollow" target="_blank">테크레이더 PRO X2 RAPID(2026-10-19)</a>, <a href="https://wooting.io/post/wooting-80he-vs-80he-and-what-actually-changed" rel="noopener nofollow" target="_blank">우팅 80HE와 80HE+ 차이(2026-09-30)</a>. 가격: <a href="https://fallcent.com/product/?product_id=8497541045&amp;item_id=24595503549" rel="noopener nofollow" target="_blank">폴센트 로지텍(2026-12-16)</a>, 폴센트 레이저 TKL 검색 결과(2026-12-16 확인), <a href="https://wooting.io/products" rel="noopener nofollow" target="_blank">우팅 공식몰</a>. 프로장비노트가 키보드를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='pro-mouse-weight-sensitivity', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='mouse', date='2026-12-16',
+         title='게임별 프로 마우스 무게·감도 — 발로란트는 5년 새 느려졌고 CS2는 거의 그대로다',
+         desc='프로 감도 543명, 마우스 무게 453명을 직접 집계해 cm/360으로 바꿔 비교했습니다. 발로란트 58cm, CS2 52cm, 에이펙스 37cm, 오버워치 2 35cm. 무게는 다섯 게임 모두 평균 56~61g입니다.',
+         kw='프로 마우스 무게, 프로 평균 감도, 발로란트 프로 감도, CS2 프로 감도, 오버워치 프로 감도, 에이펙스 프로 감도, cm/360, eDPI 평균, 저감도',
+         links=[('edpi/', '내 감도는 프로 중 몇 %?'), ('sens/', '게임 감도 변환기'), ('val/sens/', '발로란트 프로 감도'), ('cs/sens/', 'CS2 프로 감도'), ('mouse-size/', '손 크기로 마우스 찾기'), ('report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'), ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로')],
+         buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '프로 무게 한가운데를 고르고 싶은 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '낮은 감도로 크게 움직이는 사람'],
+               ['마우스패드', '스틸시리즈 QcK Heavy L', '450×400mm · 두께 6mm · 2026-12-16 쿠팡 와우가 29,780원', '스틸시리즈 QcK Heavy', '패드가 좁아 감도를 못 낮추는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>마우스 무게는 게임이 달라도 거의 같습니다. 다섯 게임 모두 평균 56~61g입니다. 크게 다른 것은 감도입니다. 한 바퀴를 도는 데 발로란트 프로는 마우스를 58cm 움직이고, 오버워치 2 프로는 35cm만 움직입니다.</b> 마우스는 60g 안팎을 기준으로 삼으면 되고, 감도는 내가 하는 게임의 프로와 비교해야 합니다.</p>
+<table class="gtab"><tr><th>게임</th><th>무게 평균<br>(중앙값)</th><th>한 바퀴<br>거리</th><th>eDPI<br>(평균)</th></tr>
+<tr><td><b>발로란트</b></td><td><b>57.5g</b> (58g)<br>160명</td><td><b>58.2cm</b><br>48~73cm<br>174명</td><td>224.5<br>(239)</td></tr>
+<tr><td><b>CS2</b></td><td><b>60.8g</b> (60g)<br>152명</td><td><b>52.0cm</b><br>42~58cm<br>186명</td><td>800<br>(871)</td></tr>
+<tr><td><b>에이펙스</b></td><td><b>56.3g</b> (60g)<br>29명</td><td><b>37.1cm</b><br>32~43cm<br>57명</td><td>1,120<br>(1,225)</td></tr>
+<tr><td><b>오버워치 2</b></td><td><b>59.3g</b> (60g)<br>49명</td><td><b>34.6cm</b><br>29~43cm<br>65명</td><td>4,000<br>(4,284)</td></tr>
+<tr><td><b>레식</b></td><td><b>58.7g</b> (60g)<br>63명</td><td>비교 제외</td><td>4,800<br>(5,675)</td></tr></table>
+<p class="mut">2025년 1월 1일 이후에 확인된 기록입니다. 2026년 12월 16일에 집계했습니다. 한 바퀴 거리의 굵은 글씨는 중앙값, 그 아래는 가운데 절반이 들어가는 범위입니다. 레식(레인보우 식스)은 eDPI만 61명으로 셌습니다. 중앙값은 순서대로 세웠을 때 한가운데 선수의 값이라, 유난히 높거나 낮은 몇 명에게 덜 흔들립니다.</p>
+<h2>왜 eDPI로 비교하면 안 되나</h2>
+<p>eDPI는 DPI에 게임 감도를 곱한 값입니다. 같은 게임 안에서는 편하지만, 게임마다 감도 1의 크기가 다릅니다. 위 표에서 오버워치 2의 4,000과 발로란트의 224.5를 나란히 놓으면 18배 차이로 보이는데, 실제 손이 움직이는 거리는 1.7배 차이입니다.</p>
+<p>그래서 <b>마우스를 몇 cm 움직여야 화면이 한 바퀴 도는지(cm/360)</b>로 바꿨습니다. 숫자가 클수록 느린 감도입니다.</p>
+<p><b>레인보우 식스는 감도 비교에서 뺐습니다.</b> 설정 파일에서 감도 배율을 바꿀 수 있는데, 우리 기록에는 배율이 적혀 있지 않습니다. 실제로 78명 중 16명은 기본 배율로 계산하면 8cm도 안 움직이고 한 바퀴를 도는 값이 나옵니다. 배율을 바꿨거나 잘못 적힌 기록일 수 있는데, 어느 쪽인지 확인할 수 없습니다.</p>
+<h2>발로란트 프로의 감도는 5년 새 느려졌다</h2>
+<table class="gtab"><tr><th>감도를 확인한 해</th><th>발로란트<br>한 바퀴</th><th>발로란트<br>eDPI</th><th>CS<br>한 바퀴</th><th>발로란트 중<br>1600 DPI</th></tr>
+<tr><td>2021년</td><td>45.5cm <span class="mut">(103명)</span></td><td>287</td><td>52.0cm <span class="mut">(317명)</span></td><td>8%</td></tr>
+<tr><td>2022년</td><td>48.2cm <span class="mut">(134명)</span></td><td>271</td><td>52.0cm <span class="mut">(277명)</span></td><td>12%</td></tr>
+<tr><td>2023년</td><td>54.4cm <span class="mut">(149명)</span></td><td>240</td><td>52.0cm <span class="mut">(346명)</span></td><td>13%</td></tr>
+<tr><td>2024년</td><td>54.4cm <span class="mut">(150명)</span></td><td>240</td><td>49.5cm <span class="mut">(333명)</span></td><td>33%</td></tr>
+<tr><td>2025년</td><td>56.0cm <span class="mut">(117명)</span></td><td>233</td><td>50.7cm <span class="mut">(122명)</span></td><td>41%</td></tr>
+<tr><td><b>2026년</b></td><td><b>63.1cm</b> <span class="mut">(57명)</span></td><td><b>207</b></td><td><b>52.0cm</b> <span class="mut">(64명)</span></td><td><b>53%</b></td></tr></table>
+<p><b>2021년에는 발로란트 프로가 CS 프로보다 빨랐습니다. 지금은 반대입니다.</b> 발로란트는 45.5cm에서 63.1cm로 39% 길어졌고, CS는 다섯 해 동안 50cm 안팎에서 거의 움직이지 않았습니다.</p>
+<p><b>DPI를 올려서 생긴 착시는 아닙니다.</b> cm/360에는 DPI가 이미 들어 있습니다. 800 DPI를 쓰는 선수만 따로 봐도 2021년 45.7cm(54명), 2023년 51.9cm(94명), 2026년 59.4cm(20명)로 같은 방향입니다. 1600 DPI가 늘어난 것과 감도가 느려진 것은 함께 일어난 일이지만, 어느 쪽이 원인인지는 기록으로 알 수 없습니다.</p>
+<p class="mut">조심할 점: 같은 선수를 해마다 따라간 것이 아니라 그해에 확인된 선수들의 값입니다. 나라와 팀 구성이 해마다 다릅니다. 2026년은 57명이라 값이 흔들릴 수 있습니다. 얼마나 흔들리는지 보려고 같은 기록에서 무작위로 다시 뽑는 계산(부트스트랩)을 2,000번 했더니, 중앙값의 95% 범위가 2021년 41~47cm, 2026년 54~73cm였습니다. 선수를 더 조사한 것은 아닙니다. 정확히 63cm라고 믿기보다 "2021년보다 느려졌다"까지만 읽으세요. 해외 매체 닷이스포츠는 반대로 많은 프로의 eDPI가 높아졌다고 썼지만, 근거가 되는 인원이나 숫자는 함께 적지 않았습니다.</p>
+<h2>마우스는 두 게임 모두 가벼워졌다</h2>
+<table class="gtab"><tr><th>장비를 확인한 해</th><th>발로란트 평균</th><th>CS 평균</th></tr>
+<tr><td>2021년</td><td>72.4g</td><td>77.5g</td></tr>
+<tr><td>2022년</td><td>66.9g</td><td>71.1g</td></tr>
+<tr><td>2023년</td><td>65.4g</td><td>67.1g</td></tr>
+<tr><td>2024년</td><td>61.1g</td><td>65.0g</td></tr>
+<tr><td>2025년</td><td>57.8g</td><td>61.1g</td></tr>
+<tr><td><b>2026년</b></td><td><b>56.8g</b></td><td><b>60.2g</b></td></tr></table>
+<p>"느린 감도로 크게 움직이려고 가벼운 마우스를 쓴다"는 설명이 흔합니다. 그런데 <b>CS는 감도 중앙값이 거의 그대로인데 평균 무게는 17g 줄었습니다.</b> 그러니 감도가 느려져서 마우스가 가벼워졌다고 잘라 말할 수 없습니다. 시장에 나오는 마우스 자체가 가벼워진 영향도 있어 보이지만, 선수들이 바꾼 이유는 기록에 없습니다.</p>
+<p>2025년 이후 선수를 감도 순서로 세 묶음으로 나눠 무게를 비교해 봤습니다.</p>
+<table class="gtab"><tr><th></th><th>빠른 감도</th><th>중간</th><th>느린 감도</th></tr>
+<tr><td><b>발로란트</b> (121명)</td><td>59.6g</td><td>57.5g</td><td><b>55.1g</b></td></tr>
+<tr><td><b>CS2</b> (147명)</td><td>62.1g</td><td>58.9g</td><td>61.5g</td></tr></table>
+<p>발로란트는 느린 쪽이 4.5g 가볍지만 관계가 약합니다(순위상관 -0.14). CS2는 아예 흐름이 없습니다(0.04). <b>"저감도니까 무조건 50g 아래"라는 말은 프로 기록으로 뒷받침되지 않습니다.</b> 무게를 확인한 453명 중 50g 아래는 64명(14.1%), 70g 이상은 32명(7.1%)입니다. 열 명 중 여덟 명 가까이가 50~69g입니다.</p>
+<h2>내 감도와 패드, 프로와 비교하기</h2>
+<div class="armchk"><label>게임 <select id="sg"><option value="0">발로란트</option><option value="1">CS2</option><option value="2">에이펙스</option><option value="3">오버워치 2</option></select></label> <label>DPI <input id="sd" type="number" inputmode="decimal" value="800" min="50" step="50" style="width:6em"></label> <label>게임 감도 <input id="ss" type="number" inputmode="decimal" value="0.35" min="0.001" step="0.01" style="width:6em"></label> <label>패드 가로(cm) <input id="sp" type="number" inputmode="decimal" value="45" min="10" step="1" style="width:5em"></label><div id="so" aria-live="polite"></div></div>
+<script>(function(){var G=[['발로란트',.07,48,58.2,72.6,3],['CS2',.022,41.6,52,57.7,2],['에이펙스',.022,32.1,37.1,43.3,2],['오버워치 2',.0066,28.9,34.6,43.3,2]],D=['0.35','1.25','1.4','5'],$=function(i){return document.getElementById(i)};function k(){var g=G[+$('sg').value],d=parseFloat($('sd').value),s=parseFloat($('ss').value),w=parseFloat($('sp').value),o=$('so');if(!(d>0&&s>0)){o.innerHTML='<p>DPI와 게임 감도를 넣어 주세요.</p>';return}var c=914.4/(d*s*g[1]),t=c<g[2]-.1?'프로 중간 범위보다 <b>빠릅니다</b>':c>g[4]+.1?'프로 중간 범위보다 <b>느립니다</b>':'프로 <b>중간 범위 안</b>에 있습니다',h='<p>한 바퀴 <b>'+c.toFixed(1)+'cm</b> · 뒤로 돌기(180도) <b>'+(c/2).toFixed(1)+'cm</b></p><p>'+g[0]+' '+t+' ('+g[2]+'~'+g[4]+'cm). 프로 한가운데에 맞추려면 '+d+' DPI에서 감도 <b>'+(914.4/(d*g[1]*g[3])).toFixed(g[5])+'</b>입니다.</p>';if(w>6){var a=Math.round((w-6)/2/c*360);h+='<p>패드 한가운데에서 시작하면 한쪽으로 약 <b>'+a+'도</b>까지 돕니다. '+(a<180?'뒤로 돌려면 마우스를 들어 한 번 옮겨야 합니다.':'들지 않고 뒤로 돌 수 있습니다.')+'</p>'}h+='<p class="mut">같은 거리로 옮기면: '+G.filter(function(x){return x!==g}).map(function(x){return x[0]+' '+(914.4/(d*x[1]*c)).toFixed(x[5])}).join(' · ')+'</p>';o.innerHTML=h}$('sg').addEventListener('change',function(){$('ss').value=D[+this.value];k()});['sd','ss','sp'].forEach(function(i){$(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">패드 계산은 마우스 폭 6cm를 빼고 어림한 값입니다.</p>
+<h2>프로 값을 그대로 따라 하면 될까</h2>
+<p>엔비디아 연구진이 2022년에 감도별로 화면 속 표적을 맞히는 실험을 했습니다. <b>한 바퀴 20~80cm 사이가 가장 빨리 맞히는 구간</b>이었고, 명중률은 대체로 느린 감도에서 높았습니다. 다만 분석한 사람이 13명뿐이고, 멈춰 있는 표적을 맞히는 과제라 실제 경기와는 다릅니다.</p>
+<p>우리 기록에서 네 게임 프로 482명 중 <b>442명(91.7%)이 이 20~80cm 안에 있습니다.</b> 벗어난 40명 중 30명이 발로란트이고, 그중 29명은 80cm를 넘겨 더 느리게 씁니다. 그래서 이렇게 보시면 됩니다.</p>
+<table class="gtab"><tr><th>지금 내 감도</th><th>할 일</th></tr>
+<tr><td>한 바퀴 20cm보다 짧다</td><td>네 게임에서 이렇게 빠른 프로는 482명 중 6명입니다. 조준이 자꾸 지나친다면 <b>조금씩 낮춰 보세요.</b></td></tr>
+<tr><td>20~80cm 안이다</td><td>불편하지 않다면 <b>그대로 두세요.</b> 프로 중앙값에 맞추려고 일부러 바꿀 이유는 없습니다.</td></tr>
+<tr><td>80cm보다 길다</td><td>발로란트라면 174명 중 29명이 그렇게 씁니다. 에이펙스에서는 57명 중 한 명도 없습니다.</td></tr></table>
+<p><b>게임을 옮길 때가 가장 헷갈립니다.</b> 오버워치 2에서 중앙값으로 쓰던 사람이 같은 거리를 발로란트에 그대로 옮기면 34.6cm라서, 발로란트 프로 174명 중 165명보다 빠릅니다. 처음에는 같은 거리로 옮기고, 머리를 자꾸 지나치면 조금씩 낮추세요.</p>
+<h2>그래서 무엇을 살까</h2>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>값</th></tr>
+<tr><td>지금 마우스가 70g 아래이고 불편하지 않다</td><td><b>그대로 쓰세요</b></td><td>0원</td></tr>
+<tr><td>뒤로 돌 때 패드가 모자란다</td><td><b>스틸시리즈 QcK Heavy L</b> (450×400mm)</td><td>29,780원</td></tr>
+<tr><td>80g 넘는 마우스를 바꾸고 싶다</td><td><b>바이퍼 V3 프로 SE</b> (54g)</td><td>126,650원</td></tr>
+<tr><td>손바닥을 얹어 잡는다</td><td>지슈라2 (60g)</td><td>136,840원</td></tr></table>
+<p class="mut">2026년 12월 16일 쿠팡 표시가입니다. 마우스패드는 와우 회원가이고 일반 회원은 33,630원입니다.</p>
+<p><b>느린 감도인데 움직일 자리가 모자란다면 마우스보다 패드를 먼저 보세요.</b> 발로란트 중앙값(58.2cm)으로 뒤를 돌려면 29cm가 필요합니다. 가로 45cm 패드도 한가운데에서 시작하면 한쪽으로 19cm쯤이라 한 번은 들어 옮겨야 하고, 가로 25cm짜리 작은 패드라면 두세 번 옮겨야 합니다. QcK Heavy는 2025년 이후 패드가 확인된 CS2 프로 187명 중 26명(13.9%)이 써서 그 게임 1위입니다. 천 패드라 쓸수록 표면이 닳고, 두께가 6mm라 얇은 패드를 쓰던 사람은 손목 높이가 달라졌다고 느낄 수 있습니다. 쿠팡 60일 평균이 34,231원, 최저가 26,710원이라 <b>2만 원대면 싼 편입니다.</b></p>
+<p><b>마우스는 무게보다 모양을 보세요.</b> 54g과 60g의 차이보다 손에 맞는지가 먼저입니다. 두 모델의 차이는 <a href="/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/">지슈라2 vs 바이퍼 V3 프로</a>에 적었습니다. SE는 1,000Hz 수신기라 8,000Hz가 필요하면 맞지 않고, 지슈라2는 그보다 1만 원쯤 비쌉니다.</p>
+<h2>이름을 아는 선수의 감도</h2>
+<table class="gtab"><tr><th>선수</th><th>설정</th><th>한 바퀴</th><th>확인</th></tr>
+<tr><td><a href="/val/demon1/">Demon1</a> (발로란트)</td><td>1600 DPI · 0.1</td><td><b>81.6cm</b></td><td>2025-08</td></tr>
+<tr><td><a href="/val/derke/">Derke</a> (발로란트)</td><td>400 DPI · 0.74</td><td>44.1cm</td><td>2025-08</td></tr>
+<tr><td><a href="/cs/niko/">NiKo</a> (CS2)</td><td>1600 DPI · 0.45</td><td>57.7cm</td><td>2025-07</td></tr>
+<tr><td><a href="/cs/zywoo/">ZywOo</a> (CS2)</td><td>400 DPI · 2.0</td><td>52.0cm</td><td>2025-12</td></tr>
+<tr><td><a href="/ow/viol2t/">Viol2t</a> (오버워치 2)</td><td>800 DPI · 4.0</td><td>43.3cm</td><td>2025-12</td></tr>
+<tr><td><a href="/ow/shu/">shu</a> (오버워치 2)</td><td>800 DPI · 5.0</td><td>34.6cm</td><td>2026-03</td></tr></table>
+<p>같은 발로란트에서도 Demon1과 Derke는 거의 두 배 차이입니다. <b>느려야만 이기는 것도, 빨라야만 이기는 것도 아닙니다.</b></p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. DPI는 800과 1600 중 무엇이 좋나요?</b> 발로란트는 1600이 78명, 800이 71명으로 거의 반반입니다. CS2는 800이 101명, 400이 65명이고 1600은 12명뿐입니다. 한 바퀴 거리가 같다면 어느 쪽이든 손이 움직이는 거리는 같습니다. DPI를 두 배로 올렸다면 게임 감도는 반으로 줄이세요.</p>
+<p><b>Q. 50g 아래 마우스는 과한가요?</b> 64명이 쓰니 이상한 선택은 아닙니다. 다만 60g대를 쓰는 프로가 264명으로 네 배 많습니다. 멈출 때 조준이 흔들린다면 무게만 보지 말고 감도, 잡는 법, 패드가 미끄러운 정도를 함께 확인하세요.</p>
+<p><b>Q. 조준경을 켰을 때 감도도 들어 있나요?</b> 아니요. 조준하지 않은 기본 시점의 감도만 비교했습니다. 줌 감도는 게임마다 계산법이 달라 뺐습니다.</p>
+<p><b>Q. 이 값에 맞추면 실력이 오르나요?</b> 그렇게 말할 근거는 이 기록에 없습니다. 많이 쓰는 범위를 보여 줄 뿐입니다.</p>
+<h2>집계 방법과 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 감도는 감도 확인일, 무게는 장비 확인일을 기준으로 했습니다. 한 선수는 가장 최근 기록으로 한 번만 셌습니다. 거리 계산식은 360×2.54÷(DPI×감도×게임별 회전 값)이고, 회전 값은 발로란트 0.07, CS2·에이펙스 0.022, 오버워치 2 0.0066입니다(<a href="https://miniwebtool.com/game-sensitivity-converter/" rel="noopener nofollow" target="_blank">미니웹툴</a>). 한 바퀴 8cm보다 짧거나 150cm보다 긴 기록은 잘못 적힌 것으로 보고 발로란트 1명, CS2 4명을 뺐습니다. 레인보우 식스의 eDPI는 같은 방법으로 17명을 뺀 61명 값이라 참고만 하세요. 감도 배율: <a href="https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity" rel="noopener nofollow" target="_blank">유비소프트 안내</a>.</p>
+<p class="mut">무게는 마우스가 확인된 651명 중 453명(69.6%)만 알아냈습니다. 나머지 198명은 제품이 너무 다양하거나 수치를 확인하지 못해 뺐고, 그중에는 아주 가벼운 소량 생산 마우스가 많아 실제 평균은 조금 더 낮을 수 있습니다. 에이펙스는 67명 중 29명만 확인돼 특히 그렇습니다. 무게는 제조사 표기이고, 램주 쏜·아틀란티스·아틀란티스 미니와 엔드게임기어 OP1 8K는 <a href="https://techpowerup.com/review/lamzu-thorn/2.html" rel="noopener nofollow" target="_blank">테크파워업</a> 실측값입니다. 앞서 낸 발로란트 마우스 리포트(143명, 중앙값 60g)보다 17명을 더 확인해 중앙값이 58g으로 바뀌었습니다. 은퇴하거나 쉬는 선수도 조금 섞여 있습니다. 실험: <a href="https://ar5iv.labs.arxiv.org/html/2203.12050" rel="noopener nofollow" target="_blank">엔비디아 연구진 논문(2022)</a>. 다른 의견: <a href="https://dotesports.com/valorant/news/best-valorant-sensitivity-settings-dpi" rel="noopener nofollow" target="_blank">닷이스포츠(2025-12)</a>. 가격: <a href="https://fallcent.com/product/?product_id=200660649&amp;item_id=583605884" rel="noopener nofollow" target="_blank">폴센트 QcK Heavy(2026-12-16)</a>, 크기: <a href="https://prod.danawa.com/info/?pcode=2123376" rel="noopener nofollow" target="_blank">다나와</a>. 프로장비노트가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
