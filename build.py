@@ -197,6 +197,11 @@ except Exception:
 def set_cards():
     return ''.join(f"<a class='gpost' href='{ROOT}pro/{d['field']}/{d['slug']}/'><span class='tagx'>세트 견적</span><b>{esc(d['title'])}</b></a>" for d in SETS)
 
+def game_guides(ps):
+    """게임 페이지용: 이 게임에서 많이 쓰는 장비의 비교 글과 세트 견적"""
+    h = deep_links([n for k, _ in SLOTS for n, _c in gear_counts(ps, k).most_common(5)])
+    return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 읽어 볼 글</h2><p>많이 쓰는 장비끼리 비교하고, 예산에 맞춰 조합했습니다</p></div></div><div class='gposts'>{h}</div></section>" if h else ''
+
 def deep_links(names):
     """이 장비들을 다룬 심층 비교 글 링크(선수·장비·순위 페이지용)"""
     ns = [norm(n) for n in names if n]
@@ -839,7 +844,7 @@ def game_page(gk, ps):
 <p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{tot}명 기준 · 정보가 있는 선수만 집계</p></div></div><div class="rank">{rank_panels(ps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(ps, SLOTS[3:])}</div></section>
-<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
+{game_guides(ps)}<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>활동 중인 해외 선수</h2><p>{len(act)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in act)}</div></section></main>"""
     path = f"{ROOT}{GAME_SHORT[gk]}/"
     write(path, shell(f"{g} 프로 선수 장비 모음 — 마우스·키보드·모니터 순위 ({SITE})", f"{g} 프로게이머 {tot}명이 쓰는 마우스·키보드·마우스패드·헤드셋·모니터와 가장 많이 쓰는 장비 순위. 한국 선수 {len(kr)}명.", path, body))

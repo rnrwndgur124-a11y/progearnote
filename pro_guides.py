@@ -1720,7 +1720,81 @@ GUIDES += [
 <p><b>Q. 27인치 QHD로 가면 안 되나요?</b> 됩니다. 글자가 선명하고 롤이나 싱글 게임에는 더 좋습니다. 대신 그려야 할 점이 FHD의 약 1.8배라 프레임이 떨어집니다. FPS 성적이 먼저라면 24인치 FHD가 무난합니다. 프로 기록에서도 2025년 이후 해상도가 적힌 661건 중 QHD는 56건(8.5%)뿐입니다.</p>
 <p><b>Q. 무선 헤드셋이 낫지 않나요?</b> 편하지만 값이 더 들고 충전해야 합니다. 프로 기록의 클라우드 2·3 계열 202건에서도 이름에 무선(Wireless)이 붙은 것은 38건(18.8%)입니다.</p>
 <p><b>Q. 세트로 묶인 키보드·마우스·헤드셋은요?</b> 3만~5만 원짜리 묶음에는 래피드 트리거도 가벼운 무선 마우스도 들어 있지 않은 것이 보통입니다. 그 돈이면 G304 하나를 사고 나머지는 쓰던 것을 쓰세요.</p>
+<p><b>Q. 발로란트만 하고 예산이 더 있다면요?</b> <a href="/pro/desk/valorant-pro-2m-won-set/">200만 원 발로란트 프로 따라하기</a>에서 프로가 가장 많이 쓰는 물건으로 다시 계산했습니다.</p>
 <p><b>Q. 콘솔에도 쓸 수 있나요?</b> 조위 XL2540X+는 콘솔을 HDMI로 연결하면 최대 120Hz로 안내합니다. 콘솔만 한다면 280Hz 값을 낼 이유가 없습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16 수집, 2025-01-01 이후 확인분, 이름 표기 차이는 합침, 여러 게임에 등록된 선수는 중복될 수 있음). 가격·사양(2026-12-16 확인): <a href="https://www.superstore.co.kr/item/item.html?pn=203440" rel="noopener nofollow" target="_blank">한성 TFG24F24P</a>, <a href="https://www.superstore.co.kr/item/item.html?pn=220563" rel="noopener nofollow" target="_blank">한성 Magnetox 2XL</a>, <a href="https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html" rel="noopener nofollow" target="_blank">HP 공식몰 클라우드 3</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=20" rel="noopener nofollow" target="_blank">로지텍 게이밍 스토어 G304</a>·<a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=40" rel="noopener nofollow" target="_blank">G240</a>, <a href="https://www.zowie.co.kr/main/index.php?pcView=y" rel="noopener nofollow" target="_blank">조위 공식몰</a>, <a href="https://zowie.benq.com/en-ap/monitor/xl2540x-plus.html" rel="noopener nofollow" target="_blank">XL2540X+ 사양</a>. 바이퍼·지슈라2·헌츠맨·XL2540X+ 가격은 쿠팡 표시가입니다. 평가·참고: <a href="https://quasarzone.com/bbs/qc_qsz/views/2112490" rel="noopener nofollow" target="_blank">퀘이사존 Magnetox 2XL</a>, <a href="https://choicemon.com/24-inch-monitor/" rel="noopener nofollow" target="_blank">초이스몬 24인치 모니터(2026-10-23)</a>, <a href="https://support.riotgames.com/en-us/valorant/support-tools/minimum-recommended-pc-specs" rel="noopener nofollow" target="_blank">라이엇 발로란트 사양</a>. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다. 한성 모니터와 조위를 같은 조건에서 잰 자료는 찾지 못했습니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='valorant-pro-2m-won-set', field='desk', kind='gameset', date='2026-12-16', title='200만 원 발로란트 프로 따라하기 — 136만 원에서 멈춰도 되는 이유', desc='발로란트 프로 218명의 기록으로 고른 모니터·마우스·키보드·패드·헤드셋. 프로 선호 장비로 채우면 181만 3,990원, 추천 세트는 136만 3,920원. 내 프레임에 맞는 조합을 계산기로 확인합니다.', refs=[], buys=[['모니터', '벤큐 조위 XL2546X+', '280Hz · DyAc 2 · 2026-12-15 조위 공식몰 790,000원', '벤큐 조위 XL2546X+', '교전 중 프레임이 200~400인 대부분의 사람'], ['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 1,000Hz · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '프로가 많이 쓰는 모양을 덜 내고 쓸 사람'], ['키보드', '레이저 헌츠맨 V3 프로 미니', '한글 자판 · 2026-12-16 쿠팡 250,170원', '레이저 헌츠맨 V3 프로 미니', '국내 배송과 한글 자판이 필요한 사람'], ['키보드', '우팅 60HE V2', '8,000Hz · 2026-12-16 쿠팡 347,890원 + 배송비 30,000원', '우팅 60HE V2', '스위치를 바꿔 끼우며 오래 쓸 사람'], ['모니터', '벤큐 조위 XL2566X+', '400Hz · DyAc 2 · 2026-12-15 조위 공식몰 1,090,000원', '벤큐 조위 XL2566X+', '교전 중에도 400프레임 가까이 나오는 사람'], ['마우스패드', '아티산 닌자 FX 제로 소프트', 'L 42×33cm · XL 49×42cm · 판매자별 가격 차이 큼', '아티산 닌자 FX 제로 소프트', '거친 표면이 괜찮고 잘 멈추는 패드를 원하는 사람'], ['헤드셋', '하이퍼엑스 클라우드 3 (유선)', '320g · 2026-12-16 HP 공식몰 119,000원', '하이퍼엑스 클라우드 3', '헤드셋 값을 아껴 화면과 키보드에 쓸 사람'], ['헤드셋', '레이저 블랙샤크 V2 프로', '무선 · 320g · 2026-12-15 컴퓨존 274,000원', '레이저 블랙샤크 V2 프로', '선이 걸리는 것이 정말 싫은 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>프로가 가장 많이 고른 물건을 부위마다 하나씩 담으면 181만 3,990원입니다. 200만 원 안에 들어옵니다. 하지만 대부분은 136만 원대에서 멈추고 남는 63만여 원을 컴퓨터에 쓰는 편이 낫습니다.</b> 이 예산에서 가장 비싼 물건이 400Hz 모니터인데, 게임 프레임이 400 가까이 나오지 않으면 값을 못 하기 때문입니다. 컴퓨터 본체까지 새로 사야 한다면 프로 장비는 미루고 본체에 예산의 대부분을 쓰세요.</p>
+<table class="gtab"><tr><th>세트</th><th>모니터</th><th>마우스</th><th>키보드</th><th>헤드셋</th><th>합계</th></tr>
+<tr><td><b>추천</b></td><td>조위 280Hz</td><td>바이퍼 V3 프로 SE</td><td>헌츠맨 V3 프로 미니</td><td>클라우드 3 유선</td><td><b>1,363,920원</b></td></tr>
+<tr><td><b>프로 선호</b></td><td>조위 400Hz</td><td>바이퍼 V3 프로</td><td>우팅 60HE V2</td><td>클라우드 3 유선</td><td><b>1,813,990원</b></td></tr>
+<tr><td><b>프로 선호 + 무선 헤드셋</b></td><td>조위 400Hz</td><td>바이퍼 V3 프로</td><td>우팅 60HE V2</td><td>블랙샤크 V2 프로</td><td><b>1,968,990원</b></td></tr>
+<tr><td><b>본체부터</b></td><td>한성 240Hz</td><td>로지텍 G304</td><td>한성 자석축</td><td>쓰던 것</td><td><b>약 165만~197만 원</b><br>(본체 포함)</td></tr></table>
+<p class="mut">마우스패드는 위 세 세트가 아티산 제로 소프트 L(78,100원), 본체부터 세트는 헤드셋과 패드를 쓰던 것으로 쓰는 최소 구성입니다. 앞의 세 세트에는 <b>컴퓨터 본체·책상·의자가 들어 있지 않습니다.</b> 우팅은 해외 배송비 30,000원을 더했고, 나머지는 배송비와 카드 할인을 뺐습니다. 가격은 2026년 12월 15~16일 확인분, 본체만 9월 18일 가격입니다.</p>
+<h2>발로란트 프로 218명은 뭘 쓸까</h2>
+<p>프로장비노트에 있는 발로란트 선수 가운데 2025년 이후에 장비가 확인된 218명을 부위별로 셌습니다. 빈칸이 있는 선수가 있어 부위마다 전체 수가 다릅니다. 마우스를 뺀 나머지는 <b>브랜드나 계열을 합친 숫자</b>입니다.</p>
+<table class="gtab"><tr><th>부위</th><th>가장 많이 쓰는 것</th><th>프로 기록</th><th>세트에 넣은 것</th></tr>
+<tr><td><b>모니터</b></td><td>벤큐 조위</td><td>195명 중 124명(63.6%)</td><td>지금 파는 조위 XL2546X+·XL2566X+</td></tr>
+<tr><td><b>마우스</b></td><td>레이저 바이퍼 V3 프로</td><td>215명 중 40명(18.6%)</td><td>V3 프로 또는 모양이 같은 SE</td></tr>
+<tr><td><b>키보드</b></td><td>우팅</td><td>216명 중 102명(47.2%)</td><td>60HE의 새 버전 V2</td></tr>
+<tr><td><b>마우스패드</b></td><td>아티산</td><td>203명 중 90명(44.3%)</td><td>그중 가장 많은 제로(55명)</td></tr>
+<tr><td><b>헤드셋</b></td><td>하이퍼엑스 클라우드 2·3 계열</td><td>203명 중 64명(31.5%)</td><td>지금 파는 클라우드 3</td></tr></table>
+<p>세트에 넣은 바로 그 모델만 세면 숫자가 작아집니다. XL2566X+는 22명, 우팅 60HE V2는 8명이고 XL2546X+는 1명입니다. 프로가 많이 쓰던 이전 모델이 국내 공식몰에서 내려가거나 새 버전으로 바뀌어, 지금 살 수 있는 후속 제품으로 골랐기 때문입니다.</p>
+<p><b>그런데 정답 조합은 없습니다.</b> 다섯 부위가 모두 적힌 177명을 한 명씩 맞춰 봤더니, <b>다섯 개 모델이 전부 같은 선수는 한 쌍도 없었습니다.</b> 바이퍼 V3 프로·우팅·조위를 함께 쓰는 선수도 7명뿐입니다. <a href="/val/brazy/">brazy</a>와 <a href="/val/crazyguy/">crazyguy</a>가 여기에 들어갑니다. 그러니 "프로 세트"를 통째로 베끼기보다, 부위마다 왜 많이 쓰는지를 보고 내게 필요한 것만 고르는 편이 맞습니다.</p>
+<h2>내 예산에 맞춰 보기</h2>
+<div class="armchk"><p>이미 있는 물건은 "있음"으로 바꾸세요. 게임 프레임은 교전 중에 화면에 뜨는 숫자를 넣으면 됩니다.</p>
+<label>모니터 <select id="v0"><option value="139000">한성 TFG24F24P 240Hz (139,000)</option><option value="570000">조위 XL2540X+ 280Hz (570,000)</option><option value="790000" selected>조위 XL2546X+ 280Hz (790,000)</option><option value="1090000">조위 XL2566X+ 400Hz (1,090,000)</option><option value="0">있음</option></select></label>
+<label>마우스 <select id="v1"><option value="34900">로지텍 G304 (34,900)</option><option value="126650" selected>바이퍼 V3 프로 SE (126,650)</option><option value="136840">지슈라2 (136,840)</option><option value="149000">바이퍼 V3 프로 (149,000)</option><option value="0">있음</option></select></label>
+<label>키보드 <select id="v2"><option value="74000">한성 Magnetox 2XL (74,000)</option><option value="250170" selected>헌츠맨 V3 프로 미니 (250,170)</option><option value="377890">우팅 60HE V2, 배송비 포함 (377,890)</option><option value="0">있음</option></select></label>
+<label>마우스패드 <select id="v3"><option value="64000">조위 G-SR-SE (64,000)</option><option value="78100" selected>아티산 제로 소프트 L (78,100)</option><option value="0">있음</option></select></label>
+<label>헤드셋 <select id="v4"><option value="119000" selected>클라우드 3 유선 (119,000)</option><option value="274000">블랙샤크 V2 프로 (274,000)</option><option value="0">있음</option></select></label>
+<label>내 예산(원) <input id="vb" type="number" value="2000000" step="10000" min="0" inputmode="numeric" style="width:120px"></label>
+<label>교전 중 프레임(fps) <input id="vf" type="number" value="250" step="10" min="0" inputmode="numeric" style="width:80px"></label>
+<div id="vr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},I=['v0','v1','v2','v3','v4'],H={139000:240,570000:280,790000:280,1090000:400};function w(n){return n.toLocaleString('ko-KR')+'원'}function k(){var s=0;I.forEach(function(i){s+=+g(i).value});var d=Math.max(0,+g('vb').value||0)-s,f=Math.max(0,+g('vf').value||0),h=H[g('v0').value]||0,o='<p><b>합계 '+w(s)+'</b> · '+(d>=0?'예산에서 '+w(d)+' 남음':'예산보다 '+w(-d)+' 초과')+'</p>';if(h&&f){if(f>=h)o+='<p>프레임이 '+h+'Hz를 채웁니다. 이 모니터 값을 다 쓰는 컴퓨터입니다.</p>';else o+='<p>프레임이 '+f+'이라 '+h+'Hz 화면을 다 채우지 못합니다. '+(h===400?'<b>280Hz 조위로 내리면 30만 원이 남습니다.</b>':h===280&&f<240?'<b>240Hz 모니터로 내리고 남는 돈을 컴퓨터에 쓰는 쪽을 먼저 보세요.</b>':'이 정도 차이라면 화면은 그대로 두고 그래픽 설정부터 낮춰 보세요.')+'</p>'}if(h>=280)o+='<p>이 모니터는 DP 케이블로 연결해야 제 주사율이 나옵니다.</p>';g('vr').innerHTML=o}I.concat(['vb','vf']).forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<h2>모니터: 400Hz에 30만 원을 더 낼까</h2>
+<p>2025년 이후 주사율이 적힌 188명 중 360Hz 이상은 78명(41.5%)입니다. 2026년에 확인된 61명만 보면 38명(62.3%)으로 늘어납니다. <b>최근에 확인된 프로일수록 360Hz 이상이 많습니다.</b> 하지만 그것이 곧 우리에게도 필요하다는 뜻은 아닙니다.</p>
+<table class="gtab"><tr><th></th><th>조위 XL2546X+</th><th>조위 XL2566X+</th></tr>
+<tr><td><b>공식몰 가격</b></td><td><b>790,000원</b></td><td>1,090,000원</td></tr>
+<tr><td><b>주사율</b></td><td>280Hz</td><td><b>400Hz</b></td></tr>
+<tr><td><b>화면 한 장의 간격</b></td><td>약 3.57ms</td><td><b>2.5ms</b></td></tr>
+<tr><td><b>잔상 감소</b></td><td>DyAc 2</td><td>DyAc 2</td></tr>
+<tr><td><b>필요한 프레임</b></td><td>280 안팎</td><td>400 안팎</td></tr></table>
+<p>새 화면이 나오는 간격의 차이는 약 1ms입니다. 반응속도가 1ms 빨라진다는 뜻은 아닙니다. 톰스하드웨어는 XL2566X+를 280~540Hz 모니터들과 함께 잰 뒤, 입력 지연이 가장 빠른 것과 느린 것의 차이가 3ms뿐이었고 <b>280Hz 이상이면 무엇을 사도 안전한 선택</b>이라고 정리했습니다. 프로세팅스도 이 모니터에 만점을 주면서 360Hz에서 400Hz로 가는 것은 큰 차이가 아니라고 썼습니다. 대신 예전 360Hz 모델(XL2566K)보다 패널은 확실히 좋아졌다고 했습니다.</p>
+<p><b>단점도 또렷합니다.</b> 프로세팅스와 닷이스포츠는 영화나 작업까지 겸할 사람에게는 맞지 않는다고 봤습니다. HDR이 없고, 비스듬히 보면 색이 변하는 TN 패널이고, 스피커와 USB 단자도 없습니다. 프로세팅스의 제품은 240Hz를 넘으면 고주파음이 들렸습니다. 조위는 정상이라면 나지 않아야 할 소리라고 답했으니, 받은 제품에서 소리가 크면 교환을 문의하세요. HDMI로 꽂으면 최대 240Hz이고, 잔상 감소 기능(DyAc 2)은 화면 찢어짐을 막는 가변 주사율과 함께 켤 수 없습니다.</p>
+<p>이전 모델 XL2566K가 싸게 보이면 <a href="/compare/zowie-xl2566k-vs-zowie-xl2546x/">XL2566K vs XL2546X</a>부터 읽어 보세요. 상품 이름과 실제로 보내 주는 모델이 다른 경우가 있었습니다.</p>
+<h2>내 컴퓨터가 400프레임을 낼까</h2>
+<p>주사율은 컴퓨터가 그만큼 그려 줄 때만 쓸모가 있습니다. 하우매니FPS에 올라온 한 이용자의 실제 기록을 보면, <b>RTX 5060과 라이젠 7 5700X로 FHD 낮음 설정에서 평균 266프레임</b>이었습니다. 한 사람이 5분 남짓 잰 값이고 멀티스레드 렌더링을 꺼 둔 상태라 기준으로 삼기에는 부족합니다. 그래도 보급형 그래픽카드를 새로 샀다고 400프레임이 저절로 나오지는 않는다는 점은 보여 줍니다.</p>
+<p>발로란트는 그래픽카드보다 <b>CPU가 먼저 한계에 닿는 일</b>이 많은 게임입니다. 설정의 비디오 → 통계에서 FPS 표시를 켜고, 사격장이 아니라 실제 경기에서 <b>스킬이 겹치는 교전 순간</b>을 보세요.</p>
+<table class="gtab"><tr><th>교전 중 프레임</th><th>200만 원을 이렇게</th></tr>
+<tr><td>200 아래</td><td>본체부터. 모니터는 쓰던 것이나 240Hz</td></tr>
+<tr><td>200~300</td><td><b>추천 세트(280Hz)</b>에서 멈추고 63만 원은 남기기</td></tr>
+<tr><td>300~400</td><td>280Hz로도 충분. 400Hz는 여유가 있을 때만</td></tr>
+<tr><td>400 위</td><td>프로 선호 세트가 값을 합니다</td></tr></table>
+<p class="mut">기준선은 모니터 주사율에 맞춰 프로장비노트가 정한 것입니다.</p>
+<h2>키보드: 우팅과 헌츠맨, 12만 7,720원 차이</h2>
+<p>발로란트 프로 두 명 중 한 명 가까이가 우팅을 씁니다. 그중 60HE 계열이 86명입니다. 달리다 멈춰야 총이 똑바로 나가는 게임이라, 키를 살짝 떼는 순간 입력이 끊기는 <b>래피드 트리거</b>가 필요하기 때문입니다.</p>
+<p>이 기능은 헌츠맨 V3 프로 미니에도 있습니다. 같은 모델을 쓰는 발로란트 프로도 12명입니다. 헌츠맨은 한글 자판에 국내에서 바로 오고, 우팅은 해외에서 오며 배송비가 붙습니다. <b>스위치를 바꿔 끼우며 오래 쓸 생각이면 우팅, 그냥 잘되는 물건이 필요하면 헌츠맨</b>입니다. 우팅 V2는 네이버 판매가가 319,000원까지 내려간 기록도 있으니(12월 15일, 배송비 별도 확인) 두 곳을 비교하세요. 자세한 차이는 <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/">우팅 60HE vs 헌츠맨 V3 프로 미니</a>에 있습니다.</p>
+<h2>마우스패드: 같은 물건이 7만 원대와 18만 원대</h2>
+<p>아티산은 일본 브랜드라 판매자마다 값이 크게 다릅니다. 12월 15일 G마켓에서 <b>이름이 같은 제로 소프트 L 검정이 78,100원, 177,910원, 183,670원</b>에 함께 올라와 있었습니다. 첫 번째로 보이는 것을 바로 사지 말고 모델 번호 FX-ZR-SF-L과 색상, 배송비, 해외 배송이면 관부가세까지 맞춰서 비교하세요. 값이 크게 다른 물건들이 완전히 같은 제품인지는 확인하지 못했습니다.</p>
+<p>크기는 계산으로 고르면 됩니다. 발로란트 프로의 eDPI(DPI×게임 감도) 중앙값은 <b>224</b>(179명)이고, 이 감도로 뒤를 돌아보려면 마우스를 약 29cm 밀어야 합니다. L은 가로 42cm, XL은 49cm라 L로도 됩니다. 감도가 이보다 낮거나 팔을 크게 쓰면 XL이 편합니다.</p>
+<p>프로세팅스는 제로를 멈추기 쉬운 쪽에 가까운 만능 패드로 평가했습니다. 단점은 <b>표면이 거칠고 머리카락과 각질이 잘 낀다</b>는 것입니다. 맨팔이 닿는 게 싫다면 64,000원인 조위 G-SR-SE가 무난합니다. 발로란트 프로 13명이 이 계열을 씁니다.</p>
+<h2>마우스와 헤드셋: 여기서는 덜 써도 됩니다</h2>
+<p><b>마우스</b>는 바이퍼 V3 프로와 SE가 모양도 무게(54g)도 같습니다. 다른 것은 들어 있는 수신기가 8,000Hz냐 1,000Hz냐입니다. 그런데 수신 속도가 적힌 발로란트 프로 170명 중 <b>95명(55.9%)이 1,000Hz</b>를 씁니다. 많이 쓴다고 성능 차이가 없다는 증거는 아니지만, 22,350원을 아끼고 싶은 사람에게 SE는 괜찮은 선택입니다. 나중에 8,000Hz 수신기만 따로 살 수도 있습니다. 손바닥을 얹어 잡는 사람은 <a href="/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/">지슈라2와의 비교</a>를 보고 정하세요.</p>
+<p><b>헤드셋</b>은 119,000원짜리 유선 클라우드 3으로 시작하면 됩니다. 블랙샤크 V2 프로는 무선이고 발로란트 프로 25명이 쓰지만, 컴퓨존 가격이 274,000원으로 15만 5,000원 비쌉니다. 두 제품 모두 320g이라 무게로는 차이가 없습니다. 선이 걸리적거리는 것이 정말 싫을 때만 올리세요. 블랙샤크는 공식 스토어에서 품절이었으니 정품 보증을 확인하고 사는 것이 좋습니다.</p>
+<h2>본체까지 새로 사야 한다면</h2>
+<p>라이젠 5 7500F와 RTX 5060, 램 16GB가 들어간 완제품은 2026년 9월 18일 기준으로 <b>G마켓 카드 할인가 1,398,680원, 쿠팡 윈도우 포함 제품 1,723,950원</b>이었습니다. 구성과 할인 조건이 달라 32만 원 넘게 벌어집니다. 석 달 전 값이니 지금 가격은 꼭 다시 보세요.</p>
+<p>여기에 한성 240Hz 모니터, G304, 한성 자석축 키보드(합계 247,900원)를 더하면 약 165만~197만 원입니다. 헤드셋과 패드는 쓰던 것으로 버티고, 프로 장비는 한 해에 하나씩 바꾸는 편이 후회가 적습니다. 남은 물건을 더 싸게 채우는 방법은 <a href="/pro/desk/gaming-desk-1m-won-set/">100만 원 게이밍 데스크</a>에 정리했습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 한국 선수들도 이렇게 쓰나요?</b> 2025년 이후 장비가 확인된 한국 선수는 8명뿐이라 따로 비율을 내지 않았습니다. 모니터가 적힌 세 명(t3xture, MaKo, Kaoru)은 모두 조위를 씁니다. 선수별 장비는 <a href="/kr/">한국 선수</a>에서 볼 수 있습니다.</p>
+<p><b>Q. 이렇게 사면 티어가 오르나요?</b> 장비만으로 실력이 오른다는 근거는 찾지 못했습니다. 60Hz 화면이나 무겁고 끊기는 마우스를 바꾸는 것은 체감이 크지만, 이미 240Hz와 가벼운 마우스가 있다면 남은 차이는 작습니다.</p>
+<p><b>Q. 하나만 바꾼다면요?</b> 화면이 144Hz 아래면 모니터, 그 이상이면 래피드 트리거 키보드를 먼저 보세요. 그다음은 <a href="/val/">발로란트 프로 장비 순위</a>에서 지금 쓰는 물건과 비교해 정하세요.</p>
+<p><b>Q. OLED 모니터는 어떤가요?</b> 영상과 싱글 게임까지 즐기면 더 만족스러울 수 있습니다. 다만 값이 더 올라가고, 발로란트 프로 기록에서는 아직 조위가 63.6%입니다. 게임만 할 화면인지부터 정하세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계(2026-12-16 수집, 2025-01-01 이후 확인분). 후원 계약의 영향이 섞여 있을 수 있고, 많이 쓴다는 것이 성능 순위는 아닙니다. 가격: <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">조위 공식몰 모니터(2026-12-15)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1029663" rel="noopener nofollow" target="_blank">컴퓨존 블랙샤크 V2 프로</a>, <a href="https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html" rel="noopener nofollow" target="_blank">HP 공식몰 클라우드 3</a>, <a href="https://www.gmarket.co.kr/n/search?keyword=%EC%95%84%ED%8B%B0%EC%82%B0%EC%A0%9C%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8" rel="noopener nofollow" target="_blank">G마켓 아티산 제로 소프트</a>, <a href="https://fallcent.com/product/tEUDM7Eqp8UkVQTx3DZny2cbAl916RGw/" rel="noopener nofollow" target="_blank">폴센트 우팅 60HE V2(2026-12-15)</a>. 바이퍼·헌츠맨·우팅·지슈라2는 2026-12-16 쿠팡 표시가입니다. 본체: <a href="https://www.fmkorea.com/10348784947" rel="noopener nofollow" target="_blank">G마켓 완본체 소개 글(2026-09-18)</a>, <a href="https://ajoocom.com/p/9736042494" rel="noopener nofollow" target="_blank">아주컴 쿠팡 가격 기록(2026-09-18)</a>. 평가: <a href="https://www.tomshardware.com/monitors/gaming-monitors/benq-zowie-xl2566x-400-hz-25-inch-gaming-monitor-review/2" rel="noopener nofollow" target="_blank">톰스하드웨어 XL2566X+(2024-12-15)</a>, <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>, <a href="https://dotesports.com/hardware/reviews/zowie-xl2566x-400hz-gaming-monitor-review" rel="noopener nofollow" target="_blank">닷이스포츠 XL2566X+(2026-09-08)</a>, <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">프로세팅스 아티산 제로(2025-03-25)</a>. 프레임: <a href="https://howmanyfps.com/benchmarks/valorant/6adb60f33e6bcb063c647ea9" rel="noopener nofollow" target="_blank">하우매니FPS 이용자 기록(2026-10-23)</a>. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
