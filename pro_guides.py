@@ -214,7 +214,7 @@ dict(slug='desk-size-guide', field='desk',
 <h2>깊이: 600mm vs 700mm 이상</h2>
 <p>깊이가 얕으면 모니터가 눈에 너무 가까워지고, 키보드를 놓으면 팔꿈치를 걸칠 자리가 없습니다. 모니터 스탠드는 생각보다 앞뒤로 자리를 많이 차지해서, 깊이 600mm 책상에 큰 모니터를 스탠드째 놓으면 화면이 가깝게 느껴지기 쉽습니다. 모니터암을 쓰면 스탠드가 차지하던 자리가 비어 같은 깊이에서도 거리를 더 확보할 수 있습니다. 화면까지 약 50~100cm 범위에서 글자가 편한 거리를 확보하는 것이 목표입니다.</p>
 <h2>높이와 스탠딩 책상</h2>
-<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요.</p>
+<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요. 고정 책상과 전동 책상 네 가지의 값과 높이는 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 비교했습니다.</p>
 <h2>상판 재질과 두께</h2>
 <p>모니터암을 달 계획이라면 상판 두께와 단단함이 중요합니다. 클램프가 물 수 있는 두께 범위를 확인하고, 유리나 약한 상판은 제조사가 설치를 허용하는지 먼저 보세요. 원목이나 두꺼운 집성목 상판은 단단하지만 무겁습니다. 스탠딩 책상은 최대 하중에 상판 무게가 포함되는지 제조사마다 다르니 사양표에서 확인하세요.</p>
 <h2>자주 묻는 질문</h2>
@@ -592,7 +592,7 @@ dict(slug='developer-monitor-guide', field='desk', date='2026-12-15',
 <h2>맥을 쓴다면 알아 둘 점</h2>
 <p>27인치 4K를 맥에 연결해 'QHD처럼 보이게' 설정하면, 맥은 화면을 5K 크기로 그린 다음 4K로 줄여서 보여 줍니다. 그래서 흐려지거나 느려진다는 걱정이 많은데, 디지텍 기자가 눈을 가리고 비교한 시험에서는 차이를 구별하지 못했고, 그 시험 환경에서 사진 내보내기(라이트룸) 시간은 약 5% 늘었습니다. 한 사람이 자기 장비로 해 본 결과이니 참고용으로 보세요. 5K가 더 또렷한 것은 맞지만, <b>4K를 피해야 할 이유는 아닙니다.</b></p>
 <h2>상황별 추천</h2>
-<p><b>노트북 한 대로 일한다:</b> 델 S2725QC. <b>충전 출력이 크거나 주변기기가 많다:</b> 델 U2725QE. <b>모니터를 한 대만 두고 긴 코드를 본다:</b> 벤큐 RD280UA. <b>로그·문서·코드를 나란히 띄운다:</b> HP P34hc G4 같은 34인치. <b>맥에서 디자인도 한다:</b> 에이수스 PA27JCV. <b>예산 20만 원 이하:</b> 27인치 QHD로 시작하고 나중에 세로 보조 화면으로 돌려 쓰되, 피벗이나 VESA 나사 구멍이 있는지 먼저 확인하세요.</p>
+<p><b>노트북 한 대로 일한다:</b> 델 S2725QC. <b>충전 출력이 크거나 주변기기가 많다:</b> 델 U2725QE. <b>모니터를 한 대만 두고 긴 코드를 본다:</b> 벤큐 RD280UA. <b>로그·문서·코드를 나란히 띄운다:</b> HP P34hc G4 같은 34인치. <b>맥에서 디자인도 한다:</b> 에이수스 PA27JCV. <b>예산 20만 원 이하:</b> 27인치 QHD로 시작하고 나중에 세로 보조 화면으로 돌려 쓰되, 피벗이나 VESA 나사 구멍이 있는지 먼저 확인하세요. 의자와 책상까지 함께 산다면 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 예산을 나눠 보세요.</p>
 <h2>자주 묻는 질문</h2>
 <p><b>Q. 4K 60Hz와 QHD 144Hz 중 무엇이 나을까요?</b> 글자를 오래 읽는 일이 대부분이면 4K, 퇴근 후 게임까지 한다면 QHD 고주사율이 편합니다. 게임 비중이 크다면 <a href="/best/monitor/">프로게이머 모니터 순위</a>를 함께 보세요.</p>
 <p><b>Q. OLED 모니터로 코딩해도 되나요?</b> 쓸 수는 있지만 글자 테두리에 색이 살짝 번져 보일 수 있습니다. 점의 배열이 일반 LCD와 다르기 때문입니다. 모니터 전문 매체 PC모니터스는 화소 밀도가 높을수록 이 번짐이 덜 보인다고 설명합니다. 메뉴와 탭처럼 같은 자리에 오래 떠 있는 화면은 화면에 자국이 남는 번인 걱정도 있으니, 사기 전에 매장에서 작은 글자를 직접 보는 것을 권합니다.</p>
@@ -909,7 +909,7 @@ dict(slug='developer-desk-setup-analysis', field='desk',
 <h2>공통점 2. 애플 키보드, 혹은 낮은 키보드</h2>
 <p>키보드 모델이 확인된 세 명 중 두 명(웨스 보스, 켄트 C. 도즈)이 애플 매직 키보드를 쓰고, DHH는 키 높이가 낮은 로우 프로파일 기계식 키보드를 씁니다. 세 명 모두 <b>키가 낮고 얇은 키보드</b>라는 점이 같고, 공개된 목록에는 게이밍 키보드가 없었습니다. 손목을 덜 꺾는 낮은 키보드는 오래 타이핑하는 사람이 많이 고르는 형태입니다.</p>
 <h2>공통점 3. 오래 앉는 몸을 위한 장비</h2>
-<p>니꼬는 높이를 바꾸는 전동 스탠딩 책상에 책상 아래 트레드밀까지 두고, 켄트 C. 도즈는 직접 맞춘 스탠딩 책상을, 웨스 보스는 허먼밀러 에어론 의자를 씁니다. 다섯 명 중 세 명이 <b>자세를 바꾸거나 오래 앉는 몸</b>을 고려한 장비를 밝혔습니다. 켄트 C. 도즈는 스탠딩 책상 높이에 맞는 의자를 찾기가 어렵다고도 적었습니다.</p>
+<p>니꼬는 높이를 바꾸는 전동 스탠딩 책상에 책상 아래 트레드밀까지 두고, 켄트 C. 도즈는 직접 맞춘 스탠딩 책상을, 웨스 보스는 허먼밀러 에어론 의자를 씁니다. 다섯 명 중 세 명이 <b>자세를 바꾸거나 오래 앉는 몸</b>을 고려한 장비를 밝혔습니다. 켄트 C. 도즈는 스탠딩 책상 높이에 맞는 의자를 찾기가 어렵다고도 적었습니다. 이런 구성을 예산에 맞춰 산다면 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>을 보세요.</p>
 <h2>공통점 4. 강의하는 개발자는 책상이 작은 스튜디오</h2>
 <p>강의와 콘텐츠를 만드는 웨스 보스와 켄트 C. 도즈는 둘 다 책상 위에 <b>소니 시네마 카메라 FX3</b>와 조명, 방송용 마이크를 갖췄습니다. 니꼬도 얼굴을 밝히는 키 라이트를 씁니다. 개발에 꼭 필요한 장비는 아니지만, 화상 회의나 영상 강의를 자주 한다면 노트북 내장 카메라에 조명 하나만 더해도 화면이 크게 달라집니다.</p>
 <h2>차이점: 데스크톱 vs 맥북</h2>
@@ -1590,7 +1590,7 @@ GUIDES += [
 <h2>자주 묻는 질문</h2>
 <p><b>Q. 에어론을 사면 허리가 안 아픈가요?</b> 그렇게 말할 근거는 찾지 못했습니다. 어떤 의자든 한 자세로 오래 있으면 불편합니다. 30분에서 1시간마다 일어나는 습관이 먼저이고, 통증이 이어지면 의자를 바꾸기 전에 진료를 받으세요.</p>
 <p><b>Q. 게임용으로는 어느 쪽인가요?</b> 화면 쪽으로 몸을 숙이고 집중하면 앞으로 기울이는 기능이 있는 의자가 편합니다. 뒤로 눕듯이 쉬는 시간이 길면 헤드레스트가 있는 T50이 맞습니다. 프로팀이 쓰는 의자는 <a href="/chair/">프로게이머 의자·책상</a>에 정리했습니다.</p>
-<p><b>Q. 남는 216만 원은 어디에 쓰면 좋을까요?</b> 팔꿈치 높이가 안 맞으면 좋은 의자도 소용이 없습니다. <a href="/pro/desk/desk-size-guide/">책상 크기와 높이</a>, <a href="/pro/desk/monitor-arm-guide/">모니터암</a>부터 맞추는 편이 체감이 큽니다.</p>
+<p><b>Q. 남는 216만 원은 어디에 쓰면 좋을까요?</b> 팔꿈치 높이가 안 맞으면 좋은 의자도 소용이 없습니다. <a href="/pro/desk/desk-size-guide/">책상 크기와 높이</a>, <a href="/pro/desk/monitor-arm-guide/">모니터암</a>부터 맞추는 편이 체감이 큽니다. 모니터와 책상까지 한 번에 맞춘 예산은 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에 있습니다.</p>
 <p><b>Q. 중고 에어론은 어떤가요?</b> 2016년에 크게 바뀌었으니 신형(리마스터드)인지부터 확인하세요. 남은 보증이 새 주인에게 넘어오는지도 판매자 말만 믿지 말고 공식 딜러에 물어봐야 합니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">에어론: <a href="https://krgaming.hermanmiller.com/products/aeron-chair" rel="noopener nofollow" target="_blank">허먼밀러 게이밍 한국(가격·보증·크기)</a>, <a href="https://hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/emea/aeron_chairs_product_sheet_en-gb.pdf" rel="noopener nofollow" target="_blank">허먼밀러 제품 자료(좌판 깊이)</a>, <a href="https://www.29cm.co.kr/products/4107813" rel="noopener nofollow" target="_blank">29CM 공식수입원 판매가</a>, <a href="https://choicemon.com/herman-miller-chair-comparison/" rel="noopener nofollow" target="_blank">초이스몬 비교(2026-11-06)</a>, <a href="https://eunminlog.site/reviews/lifestyle/aeron-b-graphite-review" rel="noopener nofollow" target="_blank">B 사이즈 사용기(2026-05-25)</a>. T50: <a href="https://ittemlab.com/%EC%8B%9C%EB%94%94%EC%A6%88-t50/" rel="noopener nofollow" target="_blank">잇템랩 세대 비교(2026-12-05 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">초이스몬 시디즈 정리(2026-11-07)</a>, <a href="https://kr.sidiz.com/blogs/service-faq-new?page=3" rel="noopener nofollow" target="_blank">시디즈 서비스 안내(보증·수리비)</a>, <a href="https://prod.danawa.com/info/?pcode=123845104" rel="noopener nofollow" target="_blank">다나와 T50 AIR 2세대</a>, <a href="https://www.clien.net/service/board/use/15794527" rel="noopener nofollow" target="_blank">클리앙 6년 사용기(2021-01-13)</a>, <a href="https://www.clien.net/service/board/use/11033060" rel="noopener nofollow" target="_blank">클리앙 T55·T50 사용기(2017-08-01)</a>, <a href="https://arielle.com.au/sidiz-t50-review" rel="noopener nofollow" target="_blank">아리엘(2026-01-22 수정)</a>, <a href="https://www.inven.co.kr/board/it/2630/18778" rel="noopener nofollow" target="_blank">인벤 2세대 후기(제품 제공, 2026-08-29)</a>. 가격은 매일 바뀝니다. 프로장비노트가 두 의자에 직접 앉아 보고 쓴 글은 아닙니다.</p>'''),
@@ -1740,7 +1740,7 @@ GUIDES += [
 <p>프로장비노트에 있는 발로란트 선수 가운데 2025년 이후에 장비가 확인된 218명을 부위별로 셌습니다. 빈칸이 있는 선수가 있어 부위마다 전체 수가 다릅니다. 마우스를 뺀 나머지는 <b>브랜드나 계열을 합친 숫자</b>입니다.</p>
 <table class="gtab"><tr><th>부위</th><th>가장 많이 쓰는 것</th><th>프로 기록</th><th>세트에 넣은 것</th></tr>
 <tr><td><b>모니터</b></td><td>벤큐 조위</td><td>195명 중 124명(63.6%)</td><td>지금 파는 조위 XL2546X+·XL2566X+</td></tr>
-<tr><td><b>마우스</b></td><td>레이저 바이퍼 V3 프로</td><td>215명 중 40명(18.6%)</td><td>V3 프로 또는 모양이 같은 SE</td></tr>
+<tr><td><b>마우스</b></td><td>레이저 바이퍼 V3 프로</td><td>215명 중 41명(19.1%)</td><td>V3 프로 또는 모양이 같은 SE</td></tr>
 <tr><td><b>키보드</b></td><td>우팅</td><td>216명 중 102명(47.2%)</td><td>60HE의 새 버전 V2</td></tr>
 <tr><td><b>마우스패드</b></td><td>아티산</td><td>203명 중 90명(44.3%)</td><td>그중 가장 많은 제로(55명)</td></tr>
 <tr><td><b>헤드셋</b></td><td>하이퍼엑스 클라우드 2·3 계열</td><td>203명 중 64명(31.5%)</td><td>지금 파는 클라우드 3</td></tr></table>
@@ -1797,4 +1797,75 @@ GUIDES += [
 <p><b>Q. OLED 모니터는 어떤가요?</b> 영상과 싱글 게임까지 즐기면 더 만족스러울 수 있습니다. 다만 값이 더 올라가고, 발로란트 프로 기록에서는 아직 조위가 63.6%입니다. 게임만 할 화면인지부터 정하세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계(2026-12-16 수집, 2025-01-01 이후 확인분). 후원 계약의 영향이 섞여 있을 수 있고, 많이 쓴다는 것이 성능 순위는 아닙니다. 가격: <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">조위 공식몰 모니터(2026-12-15)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1029663" rel="noopener nofollow" target="_blank">컴퓨존 블랙샤크 V2 프로</a>, <a href="https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html" rel="noopener nofollow" target="_blank">HP 공식몰 클라우드 3</a>, <a href="https://www.gmarket.co.kr/n/search?keyword=%EC%95%84%ED%8B%B0%EC%82%B0%EC%A0%9C%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8" rel="noopener nofollow" target="_blank">G마켓 아티산 제로 소프트</a>, <a href="https://fallcent.com/product/tEUDM7Eqp8UkVQTx3DZny2cbAl916RGw/" rel="noopener nofollow" target="_blank">폴센트 우팅 60HE V2(2026-12-15)</a>. 바이퍼·헌츠맨·우팅·지슈라2는 2026-12-16 쿠팡 표시가입니다. 본체: <a href="https://www.fmkorea.com/10348784947" rel="noopener nofollow" target="_blank">G마켓 완본체 소개 글(2026-09-18)</a>, <a href="https://ajoocom.com/p/9736042494" rel="noopener nofollow" target="_blank">아주컴 쿠팡 가격 기록(2026-09-18)</a>. 평가: <a href="https://www.tomshardware.com/monitors/gaming-monitors/benq-zowie-xl2566x-400-hz-25-inch-gaming-monitor-review/2" rel="noopener nofollow" target="_blank">톰스하드웨어 XL2566X+(2024-12-15)</a>, <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>, <a href="https://dotesports.com/hardware/reviews/zowie-xl2566x-400hz-gaming-monitor-review" rel="noopener nofollow" target="_blank">닷이스포츠 XL2566X+(2026-09-08)</a>, <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">프로세팅스 아티산 제로(2025-03-25)</a>. 프레임: <a href="https://howmanyfps.com/benchmarks/valorant/6adb60f33e6bcb063c647ea9" rel="noopener nofollow" target="_blank">하우매니FPS 이용자 기록(2026-10-23)</a>. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='developer-desk-1-5m-won-set', field='desk', date='2026-12-16',
+         title='150만 원 개발자 책상 — 111만 원에서 멈출 사람, 전동 책상이 필요한 사람',
+         desc='27인치 4K 모니터, 의자, 책상을 실제 판매가로 더한 세트 4가지. 89만 5,000원부터 152만 원까지. 팔꿈치 높이를 재면 고정 책상과 전동 책상 중 무엇을 살지 계산기가 알려 줍니다.',
+         refs=[('nico-nomadcoders', 'Maidesite'), ('armin-ronacher', '이케아'), ('wes-bos', 'Herman Miller Aeron'), ('kent-c-dodds', '직접 맞춘')],
+         buys=[['모니터', '델 S2725QC 27인치 4K', '120Hz · USB-C 65W 충전 · 높이 130mm 조절 · 2026-12-15 쿠팡 489,000원', '델 S2725QC', '노트북 한 대로 일하는 대부분의 개발자'],
+               ['의자', '시디즈 T50', '세트 가격은 공식몰 2세대 419,000원 기준 · 상품명에서 1·2세대와 HF를 확인', '시디즈 T50', '하루 6시간 넘게 앉는 사람'],
+               ['책상', '데스커 컴퓨터데스크 2.0 1400×700', '높이 고정 · 공식몰 207,000원(2026년 10월 기준)', '데스커 컴퓨터데스크 1400 700', '앉은 팔꿈치 높이가 70cm 이상인 사람'],
+               ['전동 책상', '에이픽스 MD303D 1400', '듀얼 모터 3단 · 2026-12-04 쿠팡 329,000원', '에이픽스 MD303D 1400', '팔꿈치 높이가 65~70cm라 일반 책상이 높은 사람'],
+               ['전동 책상', '플렉시스팟 EJ2', '듀얼 모터 2단 · 70~119cm · 2026-12-04 쿠팡 248,000원 · 상판 크기 확인', '플렉시스팟 EJ2 전동 책상', '서서도 일하고 싶고 팔꿈치 높이가 70cm 이상인 사람'],
+               ['전동 책상', '데스커 모션데스크 알파2.0 1400', '공식몰 612,000원(2026년 11월 기준) · 모터 보증 5년', '데스커 모션데스크 알파 1400', '국내 브랜드의 긴 보증이 중요한 사람'],
+               ['의자', '이케아 마르쿠스', '2026-12-15 이케아 199,000원 · 보증 10년', '이케아 마르쿠스 의자', '90만 원 안에서 끝낼 사람'],
+               ['키보드', '로지텍 MX Keys S', '한글 각인 · 2026-12-15 쿠팡 141,700원', '로지텍 MX Keys S', '노트북 자판과 비슷한 낮은 키가 편한 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>150만 원으로 좋은 모니터, 좋은 의자, 브랜드 전동 책상을 다 사면 예산을 2만 원 넘깁니다.</b> 그래서 하나는 양보해야 합니다. 앉은 자세에서 잰 팔꿈치 높이가 대략 70cm 이상이면 <b>고정 책상을 넣은 111만 5,000원</b>에서 멈추세요. 그보다 낮으면 흔한 책상이 몸에 높으니, 돈을 더 내고 <b>낮게 내려가는 전동 책상</b>을 넣는 편이 맞습니다. 이 예산에 <b>노트북과 컴퓨터 본체는 들어 있지 않습니다.</b></p>
+<table class="gtab"><tr><th>세트</th><th>합계</th><th>모니터</th><th>의자</th><th>책상</th></tr>
+<tr><td><b>실속</b></td><td><b>895,000원</b></td><td>델 S2725QC</td><td>이케아 마르쿠스</td><td>데스커 고정 1400</td></tr>
+<tr><td><b>추천</b></td><td><b>1,115,000원</b></td><td>델 S2725QC</td><td>시디즈 T50 2세대</td><td>데스커 고정 1400</td></tr>
+<tr><td><b>낮은 책상이 필요할 때</b></td><td><b>1,237,000원</b></td><td>델 S2725QC</td><td>시디즈 T50 2세대</td><td>에이픽스 전동 1400</td></tr>
+<tr><td><b>브랜드 전동</b></td><td><b>1,520,000원</b><br>(2만 원 초과)</td><td>델 S2725QC</td><td>시디즈 T50 2세대</td><td>데스커 알파2.0 1400</td></tr></table>
+<p class="mut">키보드와 마우스는 쓰던 것을 그대로 쓰는 값입니다. 배송비, 설치비, 카드 할인은 뺐습니다. 모니터와 마르쿠스는 2026년 12월 15일, 에이픽스는 12월 4일, 시디즈 회원가는 11월 4일, 데스커 알파2.0은 11월, 고정 책상은 10월 기준이라 사기 전에 다시 확인하세요.</p>
+<h2>팔꿈치 높이부터 재세요</h2>
+<p>의자에 깊숙이 앉아 발바닥을 바닥에 붙이고, 어깨 힘을 뺀 채 팔꿈치를 직각으로 굽힙니다. <b>바닥에서 팔꿈치 아래까지</b>를 줄자로 재면 됩니다. <b>책상 높이에 키보드 두께를 더한 값</b>이 이 높이와 비슷하면 어깨가 들리지 않습니다. 재는 데 1분이면 되고, 아래 계산기에서 책상 종류가 갈립니다.</p>
+<div class="armchk"><p>이미 있는 물건은 "있음"으로 바꾸세요.</p>
+<label>모니터 <select id="d0"><option value="155820">인터픽셀 27인치 QHD (155,820)</option><option value="489000" selected>델 S2725QC 4K (489,000)</option><option value="949000">델 U2725QE 4K (949,000)</option><option value="0">있음</option></select></label>
+<label>의자 <select id="d1"><option value="199000">이케아 마르쿠스 (199,000)</option><option value="309000">시디즈 T50 HF (309,000)</option><option value="419000" selected>시디즈 T50 2세대 (419,000)</option><option value="0">있음</option></select></label>
+<label>책상 <select id="d2"><option value="207000" selected>데스커 고정 1400×700 (207,000)</option><option value="248000">플렉시스팟 EJ2 전동 (248,000)</option><option value="329000">에이픽스 MD303D 전동 (329,000)</option><option value="612000">데스커 알파2.0 전동 (612,000)</option><option value="0">있음</option></select></label>
+<label>키보드 <select id="d3"><option value="0" selected>있음</option><option value="141700">로지텍 MX Keys S (141,700)</option></select></label>
+<label>마우스 <select id="d4"><option value="0" selected>있음</option><option value="133900">로지텍 MX Master 3S (133,900)</option></select></label>
+<label>내 예산(원) <input id="db" type="number" value="1500000" step="10000" min="0" inputmode="numeric" style="width:120px"></label>
+<label>앉은 팔꿈치 높이(cm) <input id="de" type="number" value="71" step="0.5" min="50" max="90" inputmode="decimal" style="width:80px"></label>
+<label>노트북 충전기(W) <input id="dw" type="number" value="65" step="5" min="0" inputmode="numeric" style="width:80px"></label>
+<div id="dr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},I=['d0','d1','d2','d3','d4'];function w(n){return n.toLocaleString('ko-KR')+'원'}function k(){var s=0;I.forEach(function(i){s+=+g(i).value});var d=Math.max(0,+g('db').value||0)-s,e=+g('de').value||0,t=g('d2').value,p=+g('dw').value||0,m=g('d0').value,o='<p><b>합계 '+w(s)+'</b> · '+(d>=0?'예산에서 '+w(d)+' 남음':'예산보다 '+w(-d)+' 초과')+'</p>';if(e>=50&&e<=90){if(t==='207000')o+=e<70?'<p>팔꿈치가 '+e+'cm라 흔한 고정 책상(약 72cm)이 높습니다. <b>65cm 근처까지 내려가는 전동 책상</b>을 보거나, 의자를 올리고 발 받침을 두세요.</p>':e>75?'<p>팔꿈치가 '+e+'cm라 고정 책상이 낮을 수 있습니다. 책상 다리 밑 받침이나 전동 책상을 함께 보세요.</p>':'<p>흔한 고정 책상 높이(약 72cm)로도 크게 벗어나지 않습니다.</p>';if(t==='248000')o+=e<70?'<p>이 책상은 70cm가 가장 낮은 높이라 <b>내 팔꿈치('+e+'cm)까지 내려오지 않습니다.</b></p>':'<p>앉은 높이는 맞출 수 있습니다. 실제 최저 높이가 71.5cm였다는 사용기가 있으니 딱 70cm라면 여유가 없습니다.</p>';if(t==='329000')o+=e<65?'<p>판매 글마다 최저 높이가 60~65cm로 다르게 적혀 있습니다. <b>판매자에게 상판을 포함한 최저 높이를 물어보고</b> 사세요.</p>':'<p>판매 글에 적힌 높이대로면 맞출 수 있습니다. 상판을 포함한 최저 높이인지 사기 전에 확인하세요.</p>';if(t==='612000')o+='<p>확인한 데스커 글에는 이 모델의 높이 범위가 없었습니다. 공식몰이나 매장에서 최저 높이가 '+e+'cm 안팎까지 내려가는지 보세요.</p>'}else o+='<p>팔꿈치 높이는 50~90cm 사이로 넣어 주세요.</p>';if(m==='489000'&&p>65)o+='<p>노트북 충전기가 '+p+'W라 모니터의 65W로는 무거운 작업 중 배터리가 줄 수 있습니다. 충전기를 따로 꽂거나 140W인 U2725QE를 보세요.</p>';if(m==='155820')o+='<p>이 모니터는 USB-C 충전과 세로 회전을 확인하지 못했습니다. 상품 설명을 보고 고르세요.</p>';g('dr').innerHTML=o}I.concat(['db','de','dw']).forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">고정 책상 높이 72cm는 시중 책상에 흔한 값으로 넣은 것이고, 데스커 제품의 정확한 높이는 상품 페이지에서 확인하세요. 70cm와 75cm 기준선은 프로장비노트가 정했습니다.</p>
+<h2>전동 책상, 건강 때문에 사려는 거라면</h2>
+<p>솔직하게 말하면 근거가 약합니다. 연구 여러 편을 모아 검토하는 코크란의 2018년 보고서를 보면, 높이 조절 책상을 쓴 직장인은 처음 석 달 동안 <b>앉아 있는 시간이 하루 평균 100분</b> 줄었습니다. 그런데 3개월에서 1년 사이를 본 연구 두 편에서는 57분으로 줄었고, 연구진은 첫 결과의 근거 수준을 낮다고 매겼습니다. 1년이 넘는 효과는 자료가 없었습니다. 허리 통증이 낫는다고 말할 수 있는 결과도 아닙니다.</p>
+<p>국내 사용기도 비슷합니다. 데스커 전동 책상을 산 한 클리앙 이용자는 <b>서서 일하기를 일주일쯤 하고 그만뒀다</b>고 적었습니다. 그래도 이 물건이 쓸모 있는 이유는 따로 있습니다. <b>앉은 높이를 1cm 단위로 내 몸에 맞출 수 있다는 점</b>입니다. 한 사람의 예이지만, 키 167cm인 다른 이용자는 65~67cm가 편하다고 했습니다. 흔한 고정 책상(약 72cm)은 여기서 5cm쯤 높습니다.</p>
+<p>이 사이트에 정리한 개발자 가운데 책상을 밝힌 사람은 <a href="/pro/desk/nico-nomadcoders/">니꼬</a>, <a href="/pro/desk/kent-c-dodds/">켄트 C. 도즈</a>, <a href="/pro/desk/armin-ronacher/">아르민 로나허</a> 세 명이고, <b>셋 다 높이 조절 책상을 씁니다.</b> 세 명뿐이라 유행이라고 말할 숫자는 아니지만, 예산이 넉넉해지면 고려할 만한 물건인 것은 맞습니다.</p>
+<h2>책상 4종 비교</h2>
+<table class="gtab"><tr><th>책상</th><th>값</th><th>높이</th><th>걸리는 점</th></tr>
+<tr><td><b>데스커 컴퓨터데스크 2.0</b><br>1400×700</td><td><b>207,000원</b></td><td>고정</td><td>몸에 안 맞으면 의자나 발 받침으로 맞춰야 함</td></tr>
+<tr><td><b>플렉시스팟 EJ2</b><br>듀얼 모터 2단</td><td>248,000원</td><td>70~119cm</td><td>최저 높이가 높은 편. 드릴로 직접 조립. 상판 크기는 옵션 확인</td></tr>
+<tr><td><b>에이픽스 MD303D</b><br>1400, 듀얼 모터 3단</td><td>329,000원</td><td>60~65cm부터 125~128cm까지(글마다 다름)</td><td>모터 회사가 표기되지 않음. 공식몰에서는 349,000원에 품절 표시</td></tr>
+<tr><td><b>데스커 알파2.0</b><br>1390×700</td><td>612,000원</td><td>확인한 글에 없음</td><td>값. 대신 모터 5년, 조절 장치 3년 보증</td></tr></table>
+<p><b>고정 책상과 EJ2의 차이는 4만 1,000원뿐입니다.</b> 그럼 전동을 사는 게 이득처럼 보이지만, 조립이 문제입니다. 제조사에서 EJ2를 받아 오래 쓴 일본 블로거는 다리 약 30kg, 상판 약 20kg이라 세울 때 두 사람이 필요하고 전동 드라이버가 있어야 한다고 적었습니다. 사양표의 최저 높이는 69cm인데 표시창에는 71.5cm가 찍혔다고 합니다. 혼자 살고 공구가 없다면 고정 책상이 마음 편합니다.</p>
+<p><b>흔들림은 세웠을 때 나타납니다.</b> 데스커의 예전 전동 모델(지금은 단종)을 10개월 쓴 이용자는 높이 100cm 근처부터 모니터가 조금씩 흔들렸고 가장 높이면 쉽게 흔들렸다고 했습니다. 3단 다리로 30만 원짜리 책상을 직접 만든 이용자도 80cm 아래에서는 거의 흔들림이 없었지만 서서 쓸 때는 휘청이는 느낌이 있다고 했습니다. 주로 앉아서 쓸 사람에게는 큰 단점이 아닙니다.</p>
+<h2>모니터: 모니터암과 독을 안 사도 되는 쪽으로</h2>
+<p>48만 9,000원인 델 S2725QC를 고른 이유는 화질만이 아닙니다. 델 사양서를 보면 받침대가 <b>위아래로 130mm</b> 움직이고 세로로도 돌아갑니다. 그래서 모니터암이 꼭 필요하지 않습니다. USB-C로 화면 출력과 충전을 지원하는 노트북이라면 선 하나로 화면과 65W 충전이 함께 되고, 모니터에 USB-A 2개와 USB-C 1개가 더 있어 키보드와 마우스 수신기를 꽂을 독도 당장은 필요 없습니다.</p>
+<p>단점도 있습니다. <b>65W보다 큰 충전기를 쓰는 노트북</b>은 무거운 작업 중에 배터리가 줄 수 있습니다. 받침대가 앞뒤로 20cm를 차지해서 깊이 600mm 책상에서는 화면이 가깝습니다. 그래서 책상을 깊이 700mm로 골랐습니다. 유선 랜 단자도 사양서에 없습니다. 4K와 QHD에서 코드가 몇 줄 보이는지는 <a href="/pro/desk/developer-monitor-guide/">개발자 모니터 고르는 법</a>에서 계산해 볼 수 있습니다.</p>
+<h2>의자: 여기서 22만 원을 아낄까</h2>
+<p>마르쿠스는 199,000원, T50 2세대는 419,000원입니다. 마르쿠스는 좌판 높이와 등판 기울기를 바꿀 수 있지만, 허리 받침은 등판에 붙어 있습니다. 5년쯤 쓴 클리앙 이용자는 머리와 허리 받침, 튼튼한 뼈대를 칭찬했지만, 댓글에는 <b>키가 작으면 좌판이 높고 팔걸이가 허벅지에 닿는다</b>는 불만이 있었습니다. 이케아가 적은 최저 좌판 높이는 46cm입니다.</p>
+<p>T50 2세대는 팔걸이와 허리 받침, 좌판 깊이를 조절합니다. 하루 6시간 넘게 앉거나 가족이 함께 쓴다면 22만 원을 더 낼 만합니다. <b>T50 HF(309,000원)는 이름만 비슷하고</b> 팔걸이가 고정에 허리 받침이 없으니, 그 돈이면 마르쿠스와 먼저 비교하세요. LG 홈스타일에서는 같은 2세대가 408,200원이었습니다(12월 15일 확인). 자세한 조건은 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs T50</a>에 있습니다.</p>
+<h2>키보드와 마우스는 왜 뺐나</h2>
+<p>로지텍 MX Keys S(141,700원)와 MX Master 3S(133,900원)를 함께 사면 275,600원입니다. 추천 세트에 넣으면 139만 600원이라 예산 안에 들어오지만, 에이픽스 전동 책상 세트에 넣으면 151만 2,600원으로 넘칩니다.</p>
+<p>키보드와 마우스는 하나씩 바꾸기 쉽고 되팔기도 쉽습니다. 책상과 의자는 한번 들이면 바꾸기가 번거롭습니다. <b>큰 물건을 먼저 제대로 사고 작은 물건은 나중에</b> 사세요. 우리 기록에서 키보드를 밝힌 개발자 네 명 가운데 세 명(웨스 보스, 켄트 C. 도즈, 아르민 로나허)이 애플 매직 키보드를 씁니다. 기계식 키보드가 개발자의 필수품은 아니라는 뜻입니다.</p>
+<h2>한 번에 못 산다면 이 순서로</h2>
+<table class="gtab"><tr><th>지금 이렇다면</th><th>먼저 살 것</th></tr>
+<tr><td>노트북 화면만 보고 일한다</td><td><b>모니터</b>. 고개를 숙이는 자세부터 사라집니다</td></tr>
+<tr><td>식탁 의자나 접이식 의자에 앉는다</td><td><b>의자</b></td></tr>
+<tr><td>일하면 어깨가 올라간다</td><td><b>책상 높이</b>. 먼저 의자를 올리고 발 받침을 놓아 보세요. 돈이 거의 안 듭니다</td></tr>
+<tr><td>셋 다 괜찮은데 선이 지저분하다</td><td>새 장비 대신 <a href="/pro/desk/desk-cable-management-guide/">선 정리</a></td></tr></table>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 모니터를 두 대 놓고 싶어요.</b> 추천 세트에서 38만 5,000원이 남습니다. 같은 모니터를 한 대 더 사면 10만 4,000원이 모자라니, 15만 원대 QHD를 보조 화면으로 두는 쪽이 예산에 맞습니다. 1400mm 책상에 27인치 두 대는 빠듯하므로 <a href="/pro/desk/desk-size-guide/">책상 크기</a>를 먼저 보세요.</p>
+<p><b>Q. 전동 책상에 모니터암을 달아도 되나요?</b> 모델마다 다릅니다. 위에서 말한 예전 데스커 제품은 회사에서 모니터암을 권하지 않았다고 합니다. 주문 전에 상판 두께와 뒤쪽 프레임 위치를 묻고, <a href="/pro/desk/monitor-arm-guide/">모니터암 호환 확인 도구</a>에 넣어 보세요.</p>
+<p><b>Q. 게임도 하는데 이 구성이 맞나요?</b> S2725QC는 120Hz라 가볍게 즐기기에는 충분합니다. FPS가 먼저라면 화면을 바꿔야 하니 <a href="/pro/desk/gaming-desk-1m-won-set/">100만 원 게이밍 데스크</a>를 보세요.</p>
+<p><b>Q. 허리가 이미 아픈데 무엇부터 바꿀까요?</b> 이 글의 어떤 물건도 통증을 낫게 한다고 말할 근거가 없습니다. 아픔이 이어지면 장비보다 진료가 먼저입니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">가격·사양: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1253239&amp;BigDivNo=5&amp;MediumDivNo=1022&amp;DivNo=0" rel="noopener nofollow" target="_blank">컴퓨존 델 S2725QC(489,000원, 3년 보증)</a>, <a href="https://edshop.edsystem.cz/fileshare/products/specification/del/dell-27-plus-4k-usb-c-monitor-s2725qc-datasheet(844926).pdf" rel="noopener nofollow" target="_blank">델 S2725QC 사양서(2025-03)</a>, <a href="https://www.desker.co.kr/a/guide/motion-desk-budget-tier-ranking" rel="noopener nofollow" target="_blank">데스커 전동 책상 가격·보증(2026년 11월 기준)</a>, <a href="https://www.desker.co.kr/a/office-desk-1400-1600-selection" rel="noopener nofollow" target="_blank">데스커 고정 책상 가격(2026년 10월 기준)</a>, <a href="https://gola4u.com/dual-motor-motion-desk-comparison-guide/" rel="noopener nofollow" target="_blank">전동 책상 비교(쿠팡 가격 2026-12-04)</a>, <a href="https://apixgaming.com/" rel="noopener nofollow" target="_blank">에이픽스 공식몰</a>, <a href="https://www.dailysecu.com/news/articleView.html?idxno=165679" rel="noopener nofollow" target="_blank">MD303D 출시 기사(2025-04-25)</a>, <a href="https://dcreviewer.com/motion-desk/" rel="noopener nofollow" target="_blank">전동 책상 정리 글(2026-11-04 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">시디즈 공식몰 회원가(2026-11-04)</a>, <a href="https://homestyle.lge.co.kr/item?productId=G26080054342" rel="noopener nofollow" target="_blank">LG 홈스타일 T50 2세대</a>, <a href="https://www.ikea.com/kr/ko/p/markus-office-chair-vissle-light-grey-90521859/" rel="noopener nofollow" target="_blank">이케아 마르쿠스</a>, <a href="https://www.lowchart.com/7398594596-19656106012" rel="noopener nofollow" target="_blank">MX Keys S 쿠팡 가격 기록(2026-12-15)</a>, <a href="https://alltimeprice.com/product/?pid=8481545676-91556786716" rel="noopener nofollow" target="_blank">MX Master 3S 쿠팡 가격 기록</a>. 연구: <a href="https://pubmed.ncbi.nlm.nih.gov/29926475/" rel="noopener nofollow" target="_blank">코크란 검토(2018)</a>. 사용기: <a href="https://www.clien.net/service/board/use/16986791" rel="noopener nofollow" target="_blank">데스커 블루투스 모델(2022-02-21)</a>, <a href="https://www.clien.net/service/board/use/16712227" rel="noopener nofollow" target="_blank">데스커 DSMD0716 10개월(2021-11-22)</a>, <a href="https://www.clien.net/service/board/use/17247927" rel="noopener nofollow" target="_blank">전동 책상 구입기(2022-05-12)</a>, <a href="https://www.clien.net/service/board/use/18915281" rel="noopener nofollow" target="_blank">직접 만든 전동 책상(2025-02-12)</a>, <a href="https://misclog.jp/flexispot-ej2/" rel="noopener nofollow" target="_blank">EJ2 사용기(제품 제공, 2023-05-21 수정)</a>, <a href="https://www.clien.net/service/board/use/18689839" rel="noopener nofollow" target="_blank">마르쿠스 5년 사용기(2024-04-06)</a>. 에이픽스와 알파2.0은 광고가 아닌 오래 쓴 사용기를 찾지 못했습니다. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
