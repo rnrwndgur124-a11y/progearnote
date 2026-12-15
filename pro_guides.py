@@ -17,7 +17,7 @@ dict(slug='youtube-mic-guide', field='creator',
 <h2>4. 마이크만큼 중요한 것: 거리와 붐암</h2>
 <p>같은 마이크라도 입과의 거리에 따라 소리가 크게 달라집니다. 다이내믹 마이크는 주먹 하나(약 5~10cm) 거리, 콘덴서는 그보다 조금 멀리 두는 것이 일반적입니다. 책상 위에 스탠드로 세우면 키보드 진동이 그대로 전달되기 쉬워서, 많은 유튜버가 책상 모서리에 고정하는 <b>붐암</b>을 씁니다. 웨스 보스도 PR 40을 붐암에 달아 씁니다.</p>
 <h2>정리: 이렇게 고르세요</h2>
-<p>① 방이 울리고 소음이 있다면 다이내믹, 조용한 방에서 노래·내레이션이라면 콘덴서. ② 간단하게 시작하려면 USB, 나중에 넓힐 생각이면 XLR + 오디오 인터페이스. ③ 얼굴 앞에 마이크를 두기 싫다면 초지향성 마이크를 위에서. ④ 어떤 마이크든 붐암과 적당한 거리가 소리의 절반을 결정합니다. 아래는 실제로 이 마이크들을 쓰는 사람과 출처입니다.</p>'''),
+<p>① 방이 울리고 소음이 있다면 다이내믹, 조용한 방에서 노래·내레이션이라면 콘덴서. ② 간단하게 시작하려면 USB, 나중에 넓힐 생각이면 XLR + 오디오 인터페이스. ③ 얼굴 앞에 마이크를 두기 싫다면 초지향성 마이크를 위에서. ④ 어떤 마이크든 붐암과 적당한 거리가 소리의 절반을 결정합니다. USB와 XLR이 둘 다 되는 제품이 궁금하면 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 보세요. 아래는 실제로 이 마이크들을 쓰는 사람과 출처입니다.</p>'''),
 
 dict(slug='dual-vertical-monitor-guide', field='desk',
  title='개발자 듀얼 모니터·세로 모니터 배치법 — 실제로 쓰는 사람들의 책상',
@@ -1328,4 +1328,61 @@ GUIDES += [
 <p><b>Q. 사고 나서 무엇부터 설정하나요?</b> 윈도 디스플레이 설정에서 주사율을 최대로 바꾸는 일이 먼저입니다. 순서는 <a href="/guide/gaming-monitor-setup-checklist/">새 모니터 설정 점검표</a>에 있습니다. 다른 모델은 <a href="/best/monitor/">프로 모니터 순위</a>에서 볼 수 있습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 사양: 조위 공식 <a href="https://zowie.benq.com/en-me/monitor/xl2566k.html" rel="noopener nofollow" target="_blank">XL2566K</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2546x.html" rel="noopener nofollow" target="_blank">XL2546X</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">XL2566X+</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2546x-plus.html" rel="noopener nofollow" target="_blank">XL2546X+</a>, <a href="https://zowie.benq.eu/en-uk/monitor/xl2540x-plus.html" rel="noopener nofollow" target="_blank">XL2540X+</a>, <a href="https://zowie.benq.com/en-sg/support/products/monitor/xl2546x/faq.html" rel="noopener nofollow" target="_blank">그래픽카드 안내</a>, <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">국내 공식몰 모니터 목록</a>. 리뷰: <a href="https://tftcentral.co.uk/reviews/benq-zowie-xl2566k" rel="noopener nofollow" target="_blank">TFT센트럴 XL2566K(2022-12-13)</a>, <a href="https://www.techspot.com/review/2681-benq-zowie-xl2566k/" rel="noopener nofollow" target="_blank">테크스팟 XL2566K(2023-06-14)</a>, <a href="https://prosettings.net/reviews/zowie-xl-2566k" rel="noopener nofollow" target="_blank">프로세팅스 XL2566K</a>, <a href="https://www.rtings.com/monitor/tools/compare/benq-zowie-xl2546x-benq-zowie-xl2566k/50234/35039" rel="noopener nofollow" target="_blank">RTINGS XL2546X·XL2566K 비교</a>, <a href="https://www.rtings.com/monitor/tools/compare/benq-zowie-xl2546k-vs-benq-zowie-xl2546x/17783/50234" rel="noopener nofollow" target="_blank">RTINGS XL2546K·XL2546X 비교</a>, <a href="https://pcgamer.com/hardware/gaming-monitors/benq-zowie-xl2546x-gaming-monitor-review" rel="noopener nofollow" target="_blank">PC게이머 XL2546X(2024-03-17)</a>, <a href="https://www.oneesports.gg/gaming/benq-zowie-xl2546x-review/" rel="noopener nofollow" target="_blank">원 이스포츠 XL2546X(2024-03-18)</a>, <a href="https://www.notebookcheck.net/Zowie-XL2546X-Plus-BenQ-releases-new-280-Hz-Esports-gaming-monitor-for-499-99.921922.0.html" rel="noopener nofollow" target="_blank">노트북체크 XL2546X+ 출시(2024-11-21)</a>. 가격은 2026-12-16 쿠팡·공식몰·번개장터 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+# ── 제품 1:1 비교 (유튜버 장비) ── field='creator' 는 /pro/creator/<slug>/ 로 나간다
+GUIDES += [
+    dict(slug='shure-mv7-plus-vs-rode-podmic-usb', field='creator', date='2026-12-16',
+         title='슈어 MV7+ vs 로데 PodMic USB — 자동 보정은 슈어, 가격은 로데',
+         desc='둘 다 USB-C와 XLR이 되는 방송용 다이내믹 마이크입니다. 동시 출력, 소음 제거, 무게 900g에 맞는 붐암, 붐암까지 더한 실제 예산을 리뷰 10편과 공식 사양으로 비교했습니다.',
+         refs=[('charlie-puth', '슈어 SM7B'), ('jeff-su', 'Shure SM7B')],
+         buys=[['마이크', '슈어 MV7+', '573.5g · USB-C와 XLR 동시 출력 · 2026-12-16 쿠팡 441,750원(회원·쿠폰가)', '슈어 MV7+', '혼자 찍고 편집하며, 소리 보정을 마이크에 맡기고 싶은 사람'],
+               ['마이크', '로데 PodMic USB', '900g · 헤드폰 음량 다이얼 · 2026-12-16 쿠팡 383,000원', '로데 PodMic USB', '붐암이 이미 있고 나중에 XLR로 넓힐 사람'],
+               ['붐암', '로데 PSA1+', '무거운 방송용 마이크를 다는 책상 고정식 · 2026-12-16 쿠팡 208,000원', '로데 PSA1+', 'PodMic USB처럼 1kg 가까운 마이크를 책상에 달 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>자동 음량 조절이나 이중 녹음이 필요하면 MV7+, 비용을 아끼고 설정을 직접 만질 사람은 PodMic USB가 맞습니다.</b> 둘 다 입 가까이의 목소리를 잡고 방 소리는 덜 잡는 다이내믹 마이크라서, 기본 음질만으로는 승부가 크게 갈리지 않습니다. 차이는 <b>소리를 누가 다듬어 주느냐</b>와 <b>두 단자를 같이 쓸 수 있느냐</b>입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>말할 때 몸을 움직이고, 소리 편집이 귀찮다</td><td><b>MV7+</b></td><td>거리에 따라 소리 크기를 맞추는 자동 레벨과 실시간 소음 제거</td></tr>
+<tr><td>녹음 실패가 무섭다</td><td><b>MV7+</b></td><td>USB와 XLR을 동시에 녹음해 하나를 백업으로 남길 수 있음(인터페이스 필요)</td></tr>
+<tr><td>붐암이 있고, 조금이라도 싸게</td><td><b>PodMic USB</b></td><td>같은 날 5만 8,750원 저렴하고 팝 필터 포함</td></tr>
+<tr><td>녹음하며 헤드폰 소리를 손으로 조절</td><td><b>PodMic USB</b></td><td>본체에 헤드폰 음량 다이얼이 있음</td></tr></table>
+<h2>가장 큰 차이: 두 단자를 같이 쓸 수 있나</h2>
+<p>두 제품 모두 컴퓨터에 바로 꽂는 USB-C와, 오디오 인터페이스에 꽂는 XLR이 함께 있습니다. 상품 설명만 보면 똑같아 보이지만 실제로는 다릅니다.</p>
+<p><b>MV7+는 둘을 동시에 쓸 수 있습니다.</b> 사운드가이즈는 USB로는 보정한 소리를, XLR로는 원래 소리를 따로 녹음해 백업하는 방법을 소개했습니다. 다만 XLR 쪽을 녹음할 오디오 인터페이스나 녹음기가 하나 더 있어야 합니다. <b>PodMic USB는 안 됩니다.</b> 톰스하드웨어와 게임스레이더는 USB를 꽂으면 XLR이 꺼진다고 했고, 테크레이더도 동시에 녹음할 수 없는 점을 단점으로 꼽았습니다. 인터뷰나 생방송처럼 다시 찍을 수 없는 촬영이 많다면 이 한 가지로 MV7+를 골라도 됩니다.</p>
+<h2>스펙 비교</h2>
+<table class="gtab"><tr><th></th><th>MV7+</th><th>PodMic USB</th></tr>
+<tr><td><b>무게</b></td><td><b>573.5g</b></td><td>900g</td></tr>
+<tr><td><b>USB·XLR 동시 사용</b></td><td><b>가능</b></td><td>불가</td></tr>
+<tr><td><b>소리 보정</b> (USB 연결 때)</td><td>자동 레벨, 실시간 소음 제거, 팝 소리 줄이기, 잔향 넣기, 컴프레서</td><td>컴프레서, 노이즈 게이트, 저음 차단, 음색 강조 2종</td></tr>
+<tr><td><b>본체 조작</b></td><td>터치 막대(음소거·LED)</td><td><b>헤드폰 음량 다이얼</b></td></tr>
+<tr><td><b>헤드폰 단자</b></td><td>3.5mm</td><td>3.5mm</td></tr>
+<tr><td><b>USB 녹음 품질</b></td><td>최대 24비트 / 48kHz</td><td>24비트 / 48kHz</td></tr>
+<tr><td><b>주파수 범위</b></td><td>50Hz~16kHz</td><td>20Hz~20kHz</td></tr>
+<tr><td><b>들어 있는 것</b></td><td>USB-C 케이블 3m</td><td>USB-C 케이블 3m, <b>팝 필터</b></td></tr>
+<tr><td><b>스탠드</b></td><td>기본 구성엔 없음</td><td>없음</td></tr></table>
+<p><b>주파수 숫자가 넓다고 목소리가 더 좋은 것은 아닙니다.</b> 사람 말소리의 중요한 부분은 두 범위 안에 모두 들어갑니다. 실제 평가는 MV7+가 따뜻하고 또렷하다, PodMic USB가 따뜻하고 중간 음이 두툼하다는 쪽입니다. 테크레이더는 PodMic USB가 상자에서 꺼낸 상태로는 반짝이는 느낌이 조금 부족하다고 했습니다.</p>
+<h2>소음 제거와 자동 레벨, 얼마나 쓸 만한가</h2>
+<p><b>MV7+의 장점은 소프트웨어입니다.</b> 톰스가이드는 카페 소음 속에서 시험했는데, 말소리는 깨끗했고 숨을 쉬거나 말을 멈출 때만 배경음이 조금 들렸다고 했습니다. 뮤직레이더는 화상 통화에서 자동 레벨이 거리 변화를 잘 잡아 줬다고 평가했습니다. 편집 프로그램을 잘 모르는 사람에게는 이 두 기능이 값 차이보다 클 수 있습니다.</p>
+<p><b>팝 소리(ㅍ·ㅌ에서 바람이 터지는 소리)는 평가가 갈립니다.</b> PC게이머와 사운드가이즈는 문제가 없다고 했지만, 페타픽셀과 톰스가이드는 디지털 보정만으로는 부족했다고 썼습니다. 발음이 센 편이면 팝 필터를 따로 다는 편이 안전합니다.</p>
+<p><b>PodMic USB는 부품으로 막는 쪽입니다.</b> 안쪽 팝 필터에 바깥 팝 필터가 하나 더 들어 있고, 톰스하드웨어와 게임스레이더 모두 바람 소리가 거의 없었다고 했습니다. 노이즈 게이트는 말하지 않을 때 소리를 닫는 기능이라, 말하는 동안 들리는 소음까지 지워 주지는 않습니다.</p>
+<p class="mut">두 제품 모두 이 보정은 USB로 연결했을 때를 기준으로 안내합니다. XLR로만 쓸 계획이라면 보정 기능 값을 내고 못 쓰는 셈이니, XLR 전용 마이크와 값을 비교하세요. 페타픽셀은 MV7+의 설정이 XLR에서도 적용된다고 적었지만, 슈어 사양서와 다른 두 리뷰는 USB 전용으로 설명합니다.</p>
+<h2>실제 예산: 마이크 값만 보면 안 됩니다</h2>
+<p>두 제품 모두 기본 구성에 스탠드가 없습니다. 특히 PodMic USB는 900g이라 값싼 붐암에서는 처집니다. 게임스레이더는 저렴한 암이 버티지 못했고, 로데 PSA1과 엘가토 웨이브 마이크 암은 버텼다고 했습니다. 암을 고를 때는 상품 설명의 <b>지원 무게</b>를 보세요. 로데 PSA1+는 공식 지원 범위가 94g~1.2kg입니다.</p>
+<div class="armchk"><label>붐암 <select id="ba"><option value="0">이미 있음</option><option value="208000" selected>로데 PSA1+ (208,000원)</option><option value="x">직접 입력</option></select></label><label id="bxl" style="display:none">붐암 가격(원) <input id="bx" type="number" min="0" step="1000" value="50000" inputmode="numeric" style="width:110px"></label><label>헤드폰 가격(원) <input id="bh" type="number" min="0" step="1000" value="0" inputmode="numeric" style="width:110px"></label><div id="br" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return n.toLocaleString('ko-KR')+'원'};function k(){var c=g('ba').value==='x';g('bxl').style.display=c?'block':'none';var a=c?Math.max(0,+g('bx').value||0):+g('ba').value,h=Math.max(0,+g('bh').value||0);g('br').innerHTML='<table class="gtab"><tr><th></th><th>MV7+</th><th>PodMic USB</th></tr><tr><td>마이크</td><td>'+w(441750)+'</td><td>'+w(383000)+'</td></tr><tr><td>붐암·헤드폰</td><td>'+w(a+h)+'</td><td>'+w(a+h)+'</td></tr><tr><td><b>합계</b></td><td><b>'+w(441750+a+h)+'</b></td><td><b>'+w(383000+a+h)+'</b></td></tr></table>'}['ba','bx','bh'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">2026-12-16 쿠팡 검색 화면 값입니다. MV7+는 회원 할인과 쿠폰이 들어간 값으로, 할인 전 표시 가격은 465,000원이었습니다. PodMic USB도 할인 전에는 399,000원입니다.</p>
+<p><b>미국과 한국의 값 차이가 다릅니다.</b> 리뷰에 적힌 미국 출시가는 MV7+ 279달러, PodMic USB 199달러로 80달러 차이였습니다. 한국에서는 같은 날 할인가로 5만 8,750원, 할인 전 값으로 6만 6,000원 차이입니다. 해외 영상에서 "로데가 훨씬 싸다"고 하는 말은 한국 가격과 조금 어긋납니다.</p>
+<p><b>MV7과 MV7+를 헷갈리지 마세요.</b> 같은 날 쿠팡에서는 구형 MV7이 495,000원으로 신형 MV7+보다 비쌌습니다. 이름에 플러스가 있는지, 단자가 USB-C인지 확인하세요. 로데도 XLR만 되는 PodMic과 USB가 되는 PodMic USB가 따로 있습니다.</p>
+<h2>두 제품의 단점</h2>
+<p><b>MV7+.</b> 터치 막대를 스치면 음소거가 됩니다. 사운드가이즈와 페타픽셀이 똑같이 불편하다고 했으니, 앱에서 터치를 끄고 시작하세요. 헤드폰 음량을 돌리는 다이얼이 없어 앱에서 조절해야 합니다.</p>
+<p><b>PodMic USB.</b> 본체에 마이크 음량 조절과 음소거 버튼이 없습니다. 헤드폰 다이얼을 누르면 음소거가 되지만, USB로 연결하고 로데 커넥트나 유니파이를 켰을 때만 됩니다. OBS 같은 다른 프로그램만 쓴다면 음소거 단축키를 따로 정해 두세요. 톰스하드웨어 리뷰에서는 처음 꽂았을 때 소리가 매우 작았다고 했으니, 첫 녹음 전에 프로그램에서 입력 음량부터 올리세요. 책상 스탠드에 세우면 책상 울림이 들어간다는 지적도 있습니다.</p>
+<p><b>공통.</b> 얼굴 가까이 두어야 제 소리가 나서 화면에 마이크가 보입니다. 화면에 안 보이게 찍고 싶다면 <a href="/pro/creator/wireless-mic-guide/">무선 마이크</a>가 맞습니다. 노래나 악기를 섬세하게 담을 때는 콘덴서 마이크가 나을 수 있습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 오디오 인터페이스를 같이 사야 하나요?</b> USB로 쓰면 필요 없습니다. XLR로 쓸 때는 인터페이스와 XLR 케이블이 필요하니 그 값까지 더해서 비교하세요. 고르는 기준은 <a href="/pro/creator/audio-interface-guide/">오디오 인터페이스 고르는 법</a>에 있습니다.</p>
+<p><b>Q. 슈어 SM7B와 비교하면요?</b> 프로장비노트에 모은 사람 가운데 찰리 푸스와 제프 수가 SM7B를 쓴다고 밝혔습니다. SM7B는 XLR 전용이라 인터페이스가 따로 필요합니다. MV7+와 PodMic USB를 쓴다고 본인이 밝힌 사람은 아직 확인하지 못했습니다.</p>
+<p><b>Q. 휴대폰에도 꽂을 수 있나요?</b> 두 제품 모두 아이폰·안드로이드용 앱이나 호환 안내가 있습니다. 라이트닝 단자인 옛 아이폰은 애플 인증(MFi) 케이블이 따로 필요합니다.</p>
+<p><b>Q. 방이 많이 울리는데 어느 쪽이 낫나요?</b> 둘 다 콘덴서보다는 유리하지만, 방 울림을 없애 주지는 않습니다. 마이크를 주먹 하나 거리로 당기고, 뒤쪽 벽에 커튼이나 옷장을 두는 것이 먼저입니다. 기본 원리는 <a href="/pro/creator/youtube-mic-guide/">유튜브 마이크 고르는 법</a>을 보세요.</p>
+<p><b>Q. 마이크 다음에는 무엇을 사나요?</b> 카메라보다 조명이 먼저인 경우가 많습니다. 전체 순서는 <a href="/pro/creator/youtube-gear-budget-guide/">예산별 유튜브 장비</a>에 정리했습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사양: <a href="https://www.fullcompass.com/common/files/89157-MV7Specsheet.pdf" rel="noopener nofollow" target="_blank">슈어 MV7+ 사양서</a>, <a href="https://www.shure.com/en-MEA/products/microphones/mv7?variant=MV7%2B-K" rel="noopener nofollow" target="_blank">슈어 공식</a>, <a href="https://rode.com/ko-kr/products/podmic-usb" rel="noopener nofollow" target="_blank">로데 공식 PodMic USB</a>, <a href="https://edge.rode.com//pdf/products/1045/PodMicUSB%20White_Datasheet_FA.pdf" rel="noopener nofollow" target="_blank">로데 사양서</a>, <a href="https://rode.com/en-us/products/psa1-plus" rel="noopener nofollow" target="_blank">로데 PSA1+ 지원 무게</a>. MV7+ 리뷰: <a href="https://petapixel.com/2024/05/02/shure-mv7-review-the-best-studio-mic-for-most-people/" rel="noopener nofollow" target="_blank">페타픽셀(2024-05-02)</a>, <a href="https://www.tomsguide.com/audio/microphones/shure-mv7plus-podcast-microphone-review" rel="noopener nofollow" target="_blank">톰스가이드(2024-08-16)</a>, <a href="https://www.musicradar.com/reviews/one-of-the-most-versatile-feature-laden-mics-for-podcasting-shure-mv7-review" rel="noopener nofollow" target="_blank">뮤직레이더(2024-08-14)</a>, <a href="https://www.soundguys.com/shure-mv7-review-2-115549/" rel="noopener nofollow" target="_blank">사운드가이즈(2024-08-28)</a>, <a href="https://www.pcgamer.com/hardware/microphones/shure-mv7-plus-podcast-microphone-review" rel="noopener nofollow" target="_blank">PC게이머(2024-09-12)</a>, <a href="https://www.laptopmag.com/laptops/headsets-microphones/shure-mv7-review-a-winning-legacy" rel="noopener nofollow" target="_blank">랩톱맥(2024-05-16)</a>. PodMic USB 리뷰: <a href="https://www.tomshardware.com/reviews/rode-podmic-usb" rel="noopener nofollow" target="_blank">톰스하드웨어(2023-11-12)</a>, <a href="https://www.techradar.com/gaming/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">테크레이더(2024-09-01)</a>, <a href="https://gamesradar.com/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">게임스레이더(2023-11-02)</a>, <a href="https://www.musicradar.com/music-tech/microphones/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">뮤직레이더(2026-03-27)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
