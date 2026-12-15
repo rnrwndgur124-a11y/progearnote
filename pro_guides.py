@@ -734,4 +734,76 @@ dict(slug='pc-vr-connection-gpu-guide', field='tech', date='2026-12-15',
 <p><b>Q. 윈도우 10이어도 되나요?</b> 메타 호라이즌 링크와 스팀링크 모두 윈도우 10을 지원한다고 안내합니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">연결·지원 카드: <a href="https://www.meta.com/help/quest/140991407990979/" rel="noopener" target="_blank">메타 호라이즌 링크 PC 요구 사양</a>, <a href="https://www.meta.com/experiences/steam-link/5841245619310585/" rel="noopener" target="_blank">메타 스토어 스팀링크</a>, <a href="https://steamcommunity.com/app/250820/allnews/" rel="noopener" target="_blank">스팀VR 2.18 공지</a>, <a href="https://store.steampowered.com/news/app/250820/view/683019904491719692" rel="noopener" target="_blank">스팀VR 2.19 공지</a>, <a href="https://www.vrdesktop.net/" rel="noopener" target="_blank">버추얼 데스크톱 공식</a>, <a href="https://roadtovr.com/oculus-quest-pc-requirements-oculus-link-minimum-specs/" rel="noopener" target="_blank">로드투VR 링크 안내(2026-07-30)</a>, <a href="https://www.owl3d.com/guides/connect-meta-quest-to-pc" rel="noopener" target="_blank">Owl3D 연결 순서</a>, <a href="https://tech-insider.org/steam-link-vr-quest-setup-2026/" rel="noopener" target="_blank">테크인사이더 유선 스팀링크</a>. 화질 단계: <a href="https://vrdiscord.com/guides/quest-wireless/virtualdesktop.html" rel="noopener" target="_blank">VR 디스코드 버추얼 데스크톱 안내서</a>. 카드 성능: <a href="https://www.techspot.com/review/2992-nvidia-geforce-rtx-5060/" rel="noopener" target="_blank">테크스팟 RTX 5060</a>, <a href="https://www.techspot.com/review/3057-nvidia-geforce-rtx-70-series/" rel="noopener" target="_blank">테크스팟 RTX 70번대 비교</a>, <a href="https://technical.city/en/video/GeForce-RTX-3090-vs-GeForce-RTX-5070" rel="noopener" target="_blank">테크니컬시티 3090·5070</a>, <a href="https://note.com/jackvrclove/n/ne0bbdcde5fdd?hl=en" rel="noopener" target="_blank">VRChat 8GB·16GB 비교(2025-08-10)</a>. 인텔·스팀 프레임: <a href="https://vr.org/articles/steam-link-intel-arc-support-steamvr-2-19-5-beta-b580-owner-test-2026" rel="noopener" target="_blank">VR.org 인텔 아크</a>, <a href="https://vr.org/steam-frame" rel="noopener" target="_blank">VR.org 스팀 프레임(2026-12-06)</a>. 게임 사양은 스팀 상점 각 게임 페이지, 가격은 쿠팡 검색 결과(모두 2026-12-15 확인)입니다. 화소·전송량·가격 비교는 프로장비노트가 직접 계산했습니다.</p>'''),
+dict(slug='monitor-light-bar-guide', field='desk', date='2026-12-15',
+ title='모니터 라이트바 고르는 법 — 두께·커브드·USB 전원부터 확인',
+ desc='모니터 라이트바를 사기 전에 확인할 두께, 곡률, USB 전원을 정리했습니다. 내 모니터에 맞는 제품 찾기 도구, 7개 제품 사양과 쿠팡 가격, 직접 써 본 후기 4건의 장단점 포함.',
+ refs=[],
+ buys=[['라이트바', '홈플래닛 LED 모니터 조명 터치식', '두께 45mm까지(판매자 답변) · 2026-12-15 쿠팡 16,570원', '홈플래닛 LED 모니터 조명 터치식 스크린바', '라이트바가 나에게 필요한지 싸게 시험해 볼 사람'], ['라이트바', '샤오미 미지아 모니터 라이트 바 1S', 'MJGJD02YL · 두께 범위는 구매 전 확인 · 2026-12-15 쿠팡 39,900원', '샤오미 미지아 모니터 램프 1S MJGJD02YL', '평면 모니터에 무선 조절기 있는 제품을 3만 원대로 쓸 사람'], ['라이트바', '샤오미 미지아 모니터 라이트 바 2', '두께 5~65mm · 1000R~1800R · 2026-12-15 쿠팡 56,070원', '샤오미 미지아 모니터 라이트 바 2 MJGJD03YL', '커브드이거나 두꺼운 모니터를 쓰는 사람'], ['라이트바', '벤큐 스크린바', '두께 10~30mm · 5V 1A · 2026-12-15 쿠팡 149,000원', '벤큐 스크린바 아이케어 e리딩 램프', '두께 1~3cm 평면 모니터에 벤큐 제품을 쓰려는 사람'], ['라이트바', '벤큐 스크린바 프로', '두께 4.3~65mm · 220V 어댑터 포함 · 2026-12-15 쿠팡 185,070원', '벤큐 스크린바 프로', '전원 걱정 없이 책상을 넓게 밝히고 싶은 사람'], ['라이트바', '벤큐 스크린바 헤일로 2', '뒤쪽 벽 조명 · 5V 3A 필요 · 2026-12-15 쿠팡 231,570원', '벤큐 스크린바 헤일로2', '어두운 방에서 벽까지 비추고 싶은 사람']],
+ body='''<h2>핵심 결론</h2>
+<p><b>라이트바는 밝기보다 '내 모니터에 걸리느냐'와 '전기를 어디서 받느냐'로 골라야 합니다.</b> 밝기는 5만 원대인 샤오미 미지아 2도 1,100~1,800럭스(설치 높이 40~50cm)로 보도될 만큼 올라왔습니다. 호환성과 전원을 먼저 거른 다음 밝기, 빛이 닿는 넓이, 화면 반사를 비교하세요. 반대로 두께가 1cm가 안 되는 얇은 모니터, 많이 휜 커브드 모니터, 모니터 위에 웹캠을 올려 둔 책상에서는 비싼 제품도 안 맞을 수 있습니다. 평평하고 두께가 1~3cm인 모니터라면 선택지가 가장 넓고, 커브드이거나 얇다면 샤오미 미지아 2나 벤큐 스크린바 프로처럼 곡률과 두께 범위가 숫자로 적힌 제품만 보세요.</p>
+<h2>내 모니터에 맞는 제품 찾기</h2>
+<div class="armchk"><p>모니터 조건을 고르면 제조사·판매자가 밝힌 숫자와 하나씩 대조합니다.</p>
+<label>모니터 윗부분 두께(mm) <input id="lt" type="number" min="1" max="150" value="20" inputmode="numeric" style="width:80px"></label>
+<label>화면 모양 <select id="lc"><option value="0">평면</option><option value="3000">커브드 1800R보다 완만함(2300R·3000R 등)</option><option value="1500">커브드 1000R~1800R</option><option value="800">커브드 800R</option></select></label>
+<label>전원을 꽂을 곳 <select id="lp"><option value="0.5">USB 2.0 단자 (0.5A)</option><option value="0.9" selected>USB 3.0 단자 (0.9A)</option><option value="1.5">USB-C 단자 (1.5A)</option><option value="2">5V 2A 충전기</option><option value="3">5V 3A 충전기 또는 USB-C 3A 단자</option></select></label>
+<label>모니터 위 웹캠 <select id="lw"><option value="0">없음</option><option value="1">있음</option></select></label>
+<label>주로 보는 화면 <select id="lb"><option value="1">흰 바탕 (문서·웹)</option><option value="0">검은 바탕 (다크 모드·코딩)</option></select></label>
+<div id="lres" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},P=[['홈플래닛 터치식',0,45,0,0,0],['샤오미 1세대',1,32,1,1,0],['샤오미 미지아 2',5,65,2,0,0],['벤큐 스크린바',10,30,0,1,0],['벤큐 스크린바 프로',4.3,65,2,1.7,1],['벤큐 스크린바 헤일로 2',4.3,60,2,3,0]];function k(){var t=+g('lt').value,c=+g('lc').value,a=+g('lp').value,h='';if(!t){g('lres').innerHTML='<p>두께를 넣어 주세요.</p>';return}P.forEach(function(p){var s=0,m=[];function w(l,x){if(l>s)s=l;m.push(x)}if(t>p[2])w(2,'두께가 최대 '+p[2]+'mm를 넘습니다');else if(p[1]&&t<p[1])w(2,'두께가 최소 '+p[1]+'mm보다 얇습니다');else if(p[0]==='샤오미 1세대'&&t<10)w(1,'걸 수는 있지만 각도를 바꿀 때 손으로 잡아야 합니다');else m.push(p[1]?'두께 맞음':'두께는 최대치 안(최소치는 표기를 못 찾음)');if(c){if(p[3]===0)w(1,'커브드 지원 표기를 확인하지 못했습니다');else if(p[3]===1)w(1,'커브드 지원이라고 적혀 있지만 곡률 숫자가 없습니다');else if(c===800)w(2,'지원 곡률(1000R~1800R)보다 더 휘었습니다');else if(c===3000)w(1,'표기 범위(1000R~1800R) 밖이지만 더 평평한 쪽이라 판매처 확인이 필요합니다');else m.push('곡률 맞음')}if(!p[4])w(1,'필요한 전류를 확인하지 못했습니다');else if(a<p[4]){if(p[5])m.push('이 단자는 부족하니 들어 있는 전용 어댑터를 쓰세요');else w(1,'5V '+p[4]+'A가 필요해 이 단자는 표준 전류로는 모자랍니다')}else m.push('전원 충분');h+='<p>'+['✅','⚠','❌'][s]+' <b>'+p[0]+'</b>: '+m.join(' · ')+'</p>'});h+='<p><b>목표 밝기:</b> '+(g('lb').value==='1'?'책상 위 500~700럭스':'책상 위 300~500럭스')+' (안전보건공단 사무환경 지침)</p>';if(g('lw').value==='1')h+='<p><b>웹캠:</b> 라이트바와 자리가 겹칩니다. 웹캠을 옆으로 옮기거나 삼각대에 세울 자리가 있는지 먼저 보세요.</p>';g('lres').innerHTML=h}['lt','lc','lp','lw','lb'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">✅는 공개된 숫자와 맞다는 뜻이고 장착을 보증하지는 않습니다. 모니터 뒷면이 불룩하거나 위쪽에 송풍구·조명이 있으면 숫자가 맞아도 안 걸릴 수 있습니다.</p>
+<h2>제품별 공개 사양 비교</h2>
+<table class="gtab"><tr><th>제품</th><th>모니터 두께</th><th>커브드</th><th>필요 전원</th><th>밝기 표기</th><th>쿠팡 가격</th></tr>
+<tr><td>홈플래닛 터치식</td><td>45mm까지</td><td>확인 못 함</td><td>확인 못 함</td><td>확인 못 함</td><td>16,570원</td></tr>
+<tr><td>샤오미 1S<br>(MJGJD02YL)</td><td>확인 못 함</td><td>확인 못 함</td><td>5V 2A<br>(해외 판매점 표기)</td><td>300루멘<br>(해외 판매점 표기)</td><td>39,900원</td></tr>
+<tr><td>샤오미 1세대</td><td>1~32mm<br>(10mm 미만은 각도 조절 때 손으로 받침)</td><td>지원<br>(곡률 숫자 없음)</td><td>5V 1A</td><td>270루멘<br>(3900K·최대 밝기)</td><td>56,600원</td></tr>
+<tr><td><b>샤오미 미지아 2</b><br>(MJGJD03YL)</td><td>5~65mm<br>(매체 보도)</td><td>1000R~1800R<br>(매체 보도)</td><td>확인 못 함</td><td>500루멘<br>(매체 보도)</td><td>56,070원</td></tr>
+<tr><td>벤큐 스크린바</td><td>10~30mm</td><td>표기 없음</td><td>5V 1A</td><td>930럭스<br>(높이 45cm)</td><td>149,000원</td></tr>
+<tr><td><b>벤큐 스크린바 프로</b></td><td>4.3~65mm</td><td>1000R~1800R</td><td>5V 1.7A<br>(어댑터 포함)</td><td>1,000럭스 초과<br>(높이 50cm)</td><td>185,070원</td></tr>
+<tr><td>벤큐 스크린바<br>헤일로 2</td><td>4.3~60mm</td><td>1000R~1800R</td><td><b>5V 3A</b></td><td>1,000럭스 초과<br>(높이 50cm)</td><td>231,570원</td></tr></table>
+<p class="mut">가격은 2026-12-15 쿠팡 검색 화면 기준이고 쿠폰·배송비는 넣지 않았습니다. 루멘은 전등이 내는 빛의 총량, 럭스는 책상에 닿는 밝기라서 두 숫자를 바로 비교할 수 없습니다.</p>
+<h2>구매 기준 4가지</h2>
+<p><b>1. 두께는 테두리가 아니라 '집게가 닿는 곳'을 잽니다.</b> 라이트바는 앞쪽 턱을 화면 위에 걸치고 뒤쪽 무게추나 집게로 균형을 잡습니다. 그래서 맨 위 테두리만 재지 말고, 그 아래로 뒷면이 두꺼워지는 부분까지 함께 재야 합니다. 벤큐는 이전 모델인 스크린바 헤일로가 <b>자사 모니터 중에서도 EX2710, PD2770U 같은 모델에는 맞지 않는다</b>고 목록을 따로 공개했습니다. 같은 회사 제품끼리도 안 맞을 수 있으니, 다른 회사 모니터라면 더 확인해야 합니다.</p>
+<p><b>2. 커브드는 '지원'이라는 말보다 곡률 숫자를 봅니다.</b> R 앞의 숫자가 작을수록 많이 휜 화면입니다. 1000R~1800R로 적힌 제품은 800R 모니터를 보장하지 않습니다. 많이 휜 화면에 곧은 막대를 걸면 가운데와 양 끝의 거리가 달라져, 빛이 화면 쪽으로 새기 쉽습니다.</p>
+<p><b>3. 전원은 모니터 USB 단자를 믿지 마세요.</b> 아래에서 따로 계산했습니다.</p>
+<p><b>4. 책상에서 빛이 퍼지는 넓이를 봅니다.</b> 최대 밝기 숫자보다 '500럭스가 유지되는 넓이'가 실제 쓰임에 가깝습니다. 키보드 옆에 노트를 펴 놓고 쓰는 사람일수록 이 값이 중요합니다.</p>
+<h2>모니터 USB 단자에 꽂아도 될까 (직접 계산)</h2>
+<p>USB 규격이 정한 전류와 제품이 요구하는 전류를 맞춰 봤습니다.</p>
+<table class="gtab"><tr><th>꽂는 곳</th><th>규격 전류</th><th>샤오미 1세대·벤큐 스크린바<br>(1A)</th><th>스크린바 프로<br>(1.7A)</th><th>헤일로 2<br>(3A)</th></tr>
+<tr><td>USB 2.0</td><td>0.5A (2.5W)</td><td>절반만 충족</td><td>부족</td><td>부족</td></tr>
+<tr><td>USB 3.0</td><td>0.9A (4.5W)</td><td><b>0.1A 모자람</b></td><td>부족</td><td>부족</td></tr>
+<tr><td>USB-C 1.5A</td><td>1.5A (7.5W)</td><td>충분</td><td>0.2A 모자람</td><td>절반만 충족</td></tr>
+<tr><td>USB-C 3A</td><td>3A (15W)</td><td>충분</td><td>충분</td><td>딱 맞음</td></tr></table>
+<p><b>흔한 USB 3.0 단자도 규격만 보면 1A 제품에 조금 모자랍니다.</b> 충전을 지원하는 단자처럼 규격보다 전류를 더 주는 곳도 있고, 제품이 늘 최대 전류를 쓰는 것도 아니라서 실제로는 잘 켜지는 경우가 많습니다. 다만 불이 깜박이면 제품 고장보다 전원을 먼저 의심하세요. 샤오미도 깜박이거나 소음이 나면 5V 1A 이상 전원으로 바꾸고, USB 연장선이나 분배 케이블은 쓰지 말라고 안내합니다. 벤큐 스크린바 프로는 한국 판매분에 220V 전용 어댑터가 들어 있어 이 고민이 없습니다. <b>헤일로 2는 5V 3A가 필요하니</b> 사기 전에 꽂을 충전기부터 정해 두세요.</p>
+<p>전기 요금은 걱정할 수준이 아닙니다. 하루 8시간씩 한 달 22일을 최대 밝기로 켜도 5W 제품은 0.88kWh, 15W인 헤일로 2는 2.64kWh입니다.</p>
+<h2>벤큐는 어느 등급까지 살 만할까 (직접 계산)</h2>
+<table class="gtab"><tr><th>제품</th><th>500럭스가 닿는 넓이</th><th>1400×700mm<br>책상에서 차지하는 비율</th><th>가격</th></tr>
+<tr><td>스크린바</td><td>60×30cm</td><td>18%</td><td>149,000원</td></tr>
+<tr><td><b>스크린바 프로</b></td><td>85×50cm</td><td><b>43%</b></td><td>185,070원</td></tr>
+<tr><td>헤일로 2</td><td>85×50cm</td><td>43%</td><td>231,570원</td></tr></table>
+<p><b>노트나 서류까지 넓게 펴 놓고 쓴다면 스크린바보다 프로가 낫습니다.</b> 3만 6,070원(24%)을 더 내면 500럭스가 닿는 넓이가 약 2.4배가 되고, 얇은 모니터와 커브드까지 쓸 수 있습니다. 다만 넓이는 벤큐가 밝힌 값이고(스크린바 프로는 높이 50cm 기준), 실제 밝기는 모니터 높이와 막대 각도에 따라 달라집니다. <b>프로에서 헤일로 2로 올릴 때는 이유가 분명해야 합니다.</b> 앞쪽 빛의 넓이는 같고, 4만 6,500원 차이는 주로 모니터 뒤 벽을 비추는 조명과 무선 조절기 값입니다. 어두운 방에서 벽까지 은은하게 밝히고 싶은 사람에게만 의미가 있습니다.</p>
+<p><b>샤오미는 1세대를 새로 살 이유가 줄었습니다.</b> 2026년 7월 중국에서 공개된 미지아 2가 530원 더 싼데, 알려진 밝기는 270루멘에서 500루멘으로 늘었고(둘 다 3900K 기준) 곡률 범위도 숫자로 나와 있습니다. 이 사양은 출시를 다룬 매체 두 곳의 보도이고, 샤오미 공식 한국어 사양은 찾지 못했으니 판매 페이지에서 모델명 MJGJD03YL과 함께 다시 확인하세요. 1세대의 장점은 한국어 공식 안내와 질문 답변이 있다는 점입니다. 쿠팡의 미지아 2가 해외 직구 상품인지, 교환과 수리는 어디서 받는지 확인하고 고르세요.</p>
+<h2>얼마나 밝아야 할까: 흰 화면과 검은 화면이 다르다</h2>
+<p>한국산업안전보건공단의 사무환경 지침(2025년)은 모니터 작업대 주변 밝기를 화면 바탕색에 따라 다르게 권합니다. <b>검은색 계통이면 300~500럭스, 흰색 계통이면 500~700럭스</b>입니다. 라이트바 자체의 출력이나 모니터 화면 밝기가 아니라, 천장 등과 창문 빛까지 모두 합쳐 작업대 주변에 닿는 밝기를 말합니다. 같은 지침은 화면과 주변의 밝기 차이를 줄이라고 권합니다.</p>
+<p>이 기준으로 보면 다크 모드로 코딩하는 사람은 라이트바를 최대로 켤 필요가 없습니다. 천장 등이 이미 300럭스쯤 된다면 낮은 단계로도 충분합니다. 반대로 흰 문서를 종일 보는데 천장 등을 등지고 앉아 책상에 그림자가 진다면 라이트바 효과를 가장 크게 볼 수 있습니다. 라이트바가 있다고 방 전체 불을 끄지는 마세요. 책상만 밝고 주변이 어두우면 밝기 차이가 오히려 커집니다.</p>
+<h2>직접 써 본 사람들이 말한 장단점</h2>
+<p>저희가 장비 목록을 정리한 개발자·유튜버 가운데 라이트바를 쓴다고 확인된 사람은 아직 없습니다. 대신 직접 써 본 후기 4건을 읽고, 제품을 어떻게 구했는지까지 함께 적었습니다.</p>
+<table class="gtab"><tr><th>누가 · 제품</th><th>제품을 구한 방법</th><th>좋았던 점</th><th>아쉬운 점</th></tr>
+<tr><td>야둘라 아비디(메이크유즈오브)<br>벤큐 헤일로 1세대, 한 달</td><td><b>직접 구매</b></td><td>살 만했다고 평가</td><td>자동 밝기를 켜면 빛 색을 따로 못 바꿈, 조절기에 건전지 필요</td></tr>
+<tr><td>애덤 콘웨이(XDA)<br>벤큐 헤일로 2</td><td>벤큐 제공</td><td>화면에 비치는 빛이 없었음</td><td>뒤쪽 조명은 장식에 가깝고, 조절기 배터리가 안내된 3개월보다 빨리 닳음</td></tr>
+<tr><td>슈테판 츠바이펠(개발자)<br>벤큐 스크린바, 2주</td><td>벤큐 제공</td><td>화면 반사와 깜박임 없음</td><td>걸개가 모니터 내장 카메라 화면을 2mm 가려 옆으로 옮김</td></tr>
+<tr><td>에를링귀르 에이나르손(크리에이티브 블록)<br>퀀티스 스크린리니어 프로+, 몇 주</td><td>리뷰용 제공</td><td>자동 밝기가 유용함</td><td>테두리가 얇으면 걸개가 화면 일부를 가리고 웹캠 자리를 차지함</td></tr></table>
+<p><b>4건 중 2건이 카메라 자리를 불편한 점으로 꼽았습니다.</b> 화상회의를 자주 한다면 밝기보다 이 점이 먼저입니다. 벤큐의 웹캠 거치대는 사양표에 선택 부속으로 적혀 있으니 구성품에 들어 있는지 확인하세요. 또 화면 반사가 없다는 말은 모두 눈으로 본 느낌이고, 기계로 잰 자료는 찾지 못했습니다. 유리처럼 번들거리는 화면은 무광 화면보다 빛이 비치기 쉬우니 반품 조건을 보고 사는 편이 안전합니다.</p>
+<h2>사지 않아도 되는 사람</h2>
+<p><b>노트북만 쓰는 사람:</b> 모니터용 라이트바는 수직으로 걸어야 해서, 샤오미는 노트북에는 맞지 않는다고 안내합니다. 노트북 전용 제품이나 일반 스탠드를 보세요. <b>얼굴을 밝히려는 사람:</b> 라이트바는 책상을 비추는 등입니다. 방송이나 화상회의용 얼굴 조명은 <a href="/pro/creator/video-lighting-guide/">유튜브 조명 세팅 기초</a>를 보세요. <b>이미 밝은 스탠드가 있는 사람:</b> 책상 자리가 부족하지 않고 화면에 빛이 비치지 않는다면 급하지 않습니다.</p>
+<h2>상황별 추천</h2>
+<p><b>처음 써 보는 평면 모니터:</b> 1만 원대 홈플래닛으로 나에게 필요한지 시험해 보세요. 판매자는 두께 45mm까지 걸 수 있다고 답했습니다. <b>커브드이거나 두께가 3cm를 넘는 모니터:</b> 샤오미 미지아 2. <b>국내 보증과 전용 어댑터가 필요한 사람:</b> 벤큐 스크린바 프로. <b>불을 어둡게 하고 벽까지 비추고 싶은 사람:</b> 헤일로 2와 5V 3A 충전기.</p>
+<h2>설치하고 나서 할 일</h2>
+<p><b>1)</b> 모니터를 끄고 라이트바만 켜서 검은 화면에 빛줄기가 보이는지 확인합니다. <b>2)</b> 보이면 막대를 앞쪽 책상 방향으로 조금씩 돌립니다. <b>3)</b> 의자에 앉아 전구 알이 눈에 직접 보이지 않는지 봅니다. 보이면 모니터가 너무 높은 것이니 낮춥니다. <b>4)</b> 모니터암을 쓴다면 모니터·라이트바·웹캠 무게를 모두 더해 지원 무게 안인지 먼저 확인하고, 그다음 장력을 다시 맞춥니다. 스크린바 프로는 0.62kg, 헤일로 2는 0.8kg입니다. <a href="/pro/desk/monitor-arm-guide/">모니터암 호환성 확인 도구</a>에 합친 무게를 넣어 보세요. 무게가 위쪽에 얹히므로 화면이 앞으로 숙여지지 않는지도 봅니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 라이트바를 쓰면 눈이 좋아지나요?</b> 시력을 좋게 하는 제품이 아닙니다. 어두운 책상과 밝은 화면의 밝기 차이를 줄여 주는 조명입니다. 눈 통증이나 건조함이 계속되면 조명을 바꾸기보다 안과 진료를 받으세요.</p>
+<p><b>Q. 일반 스탠드와 무엇이 다른가요?</b> 빛이 책상 쪽으로만 향하게 만들어 화면 반사를 줄이고, 책상 자리를 차지하지 않습니다. 대신 빛이 닿는 곳이 모니터 앞으로 정해져 있어, 책상 끝에서 책을 읽는 용도라면 스탠드가 편합니다.</p>
+<p><b>Q. 두 대를 쓰면 라이트바도 두 개가 필요한가요?</b> 보통은 정면 모니터에 하나면 됩니다. 500럭스가 닿는 폭이 85cm인 제품은 27인치 모니터(가로 약 60cm)보다 넓게 비춥니다.</p>
+<p><b>Q. 색온도는 몇으로 맞추나요?</b> 정답은 없습니다. 여기 나온 샤오미 1세대·미지아 2와 벤큐 프로·헤일로 2는 모두 2700K(노란빛)부터 6500K(흰빛)까지 조절됩니다. 낮에는 천장 등과 비슷한 색, 밤에는 노란 쪽부터 시험해 보고 편한 값으로 맞추세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">제품 사양: <a href="https://www.benq.com/en-me/lighting/monitor-light/screenbar/spec.html" rel="noopener" target="_blank">벤큐 스크린바</a>, <a href="https://www.benq.com/ko-kr/lighting/monitor-light/screenbar-pro.html" rel="noopener" target="_blank">벤큐 스크린바 프로(한국)</a>, <a href="https://www.benq.com/en-us/lighting/monitor-light/screenbar-halo-2/spec.html" rel="noopener" target="_blank">벤큐 헤일로 2</a>, <a href="https://www.benq.com/ko-kr/support/faq/0523002.html" rel="noopener" target="_blank">벤큐 헤일로 비호환 모니터 목록</a>, <a href="https://www.mi.com/kr/product/mi-computer-monitor-light-bar/" rel="noopener" target="_blank">샤오미 1세대(한국)</a>, <a href="https://www.mi.com/kr/support/faq/details/KA-39147/" rel="noopener" target="_blank">샤오미 질문 답변</a>, <a href="https://www.notebookcheck.net/Xiaomi-launches-Mijia-Monitor-Light-Bar-2-with-wireless-remote-and-108-LEDs.1341873.0.html" rel="noopener" target="_blank">노트북체크 미지아 2</a>, <a href="https://www.gizmochina.com/2026/07/13/xiaomi-launches-mijia-monitor-light-bar-2-through-crowdfunding/" rel="noopener" target="_blank">기즈모차이나 미지아 2</a>, <a href="https://gimmickbd.com/?p=15636" rel="noopener" target="_blank">해외 판매점 샤오미 1S</a>. 홈플래닛 두께는 쿠팡 상품 문의의 판매자 답변(2026-12-07)입니다. 밝기 기준: <a href="https://portal.kosha.or.kr/openapi/v1/file/down/FL000213802147603167899/3" rel="noopener" target="_blank">안전보건공단 E-G-3-2025</a>. USB 전류: <a href="https://developerhelp.microchip.com/xwiki/bin/view/applications/usb/power-delivery/" rel="noopener" target="_blank">마이크로칩 USB 전원 안내</a>. 사용 후기: <a href="https://www.makeuseof.com/didnt-expect-hyped-accessory-worth-it-but-it-is/" rel="noopener" target="_blank">메이크유즈오브(2026-01-06)</a>, <a href="https://www.xda-developers.com/best-upgrade-made-home-office-wasnt-new-monitor-keyboard-chair/" rel="noopener" target="_blank">XDA(2026-07-14)</a>, <a href="https://stefanzweifel.dev/posts/2022/08/08/review-of-the-benq-screenbar/" rel="noopener" target="_blank">슈테판 츠바이펠(2022-08-08)</a>, <a href="https://www.creativebloq.com/reviews/quntis-screenlinear-pro-plus" rel="noopener" target="_blank">크리에이티브 블록(2023-02-02)</a>. 전류·전력량·넓이·가격 비교는 프로장비노트가 직접 계산했습니다.</p>'''),
 ]
