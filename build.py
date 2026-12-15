@@ -1086,7 +1086,7 @@ def best_page(k, all_ps):
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
 <main class="wrap">{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{fh}</main>"""
-    title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머가 가장 많이 쓰는 {l} ({SITE})"
+    title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머 사용률 1위는? ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
@@ -1113,7 +1113,7 @@ def game_slot_page(gk, k, ps):
 <p class="lead">{esc(g)} 프로 선수 {tot}명이 쓰는 {l}를 많이 쓰는 순서로 정리했습니다. 1위는 {esc(top[0][0])}입니다.</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
 <main class="wrap">{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{deep_slot(k)}{fh}</main>"""
-    title = f"{g} {l} 추천 — 프로 {l} 순위 TOP 25 ({SITE})"
+    title = f"{g} {l} 추천 순위 TOP 25 — 프로게이머 실제 사용 기준 ({SITE})"
     desc = f"{g} 프로게이머 {tot}명이 쓰는 {l} 순위. 1위 {top[0][0]}" + (f", 2위 {top[1][0]}" if len(top) > 1 else '') + f". 한국 {g} 선수 {l}도 함께."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
     return path

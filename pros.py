@@ -146,7 +146,7 @@ def pages(shell, write, root, origin):
         body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
                 f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께</p></div></div><div class='pgrid'>{allc}</div></section>{gsec}<section class='sec'>{NOTICE}</section></main>")
-        write(path, shell(f"{f['title']} — 프로가 실제로 쓰는 것 | 프로장비노트", f"{f['intro'][:140]}", path, body))
+        write(path, shell((f"{f['title']} | 프로장비노트" if '실제로 쓰는' in f['title'] else f"{f['title']} — 프로가 실제로 쓰는 것 | 프로장비노트"), f"{f['intro'][:140]}", path, body))
         urls.append(path)
         rows.append([path[len(root):], f['title'], f['name'], '', '분야', ''])
     # 가이드 글
