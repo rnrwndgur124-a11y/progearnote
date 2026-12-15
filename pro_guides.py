@@ -1740,7 +1740,7 @@ GUIDES += [
 <p>프로장비노트에 있는 발로란트 선수 가운데 2025년 이후에 장비가 확인된 218명을 부위별로 셌습니다. 빈칸이 있는 선수가 있어 부위마다 전체 수가 다릅니다. 마우스를 뺀 나머지는 <b>브랜드나 계열을 합친 숫자</b>입니다.</p>
 <table class="gtab"><tr><th>부위</th><th>가장 많이 쓰는 것</th><th>프로 기록</th><th>세트에 넣은 것</th></tr>
 <tr><td><b>모니터</b></td><td>벤큐 조위</td><td>195명 중 124명(63.6%)</td><td>지금 파는 조위 XL2546X+·XL2566X+</td></tr>
-<tr><td><b>마우스</b></td><td>레이저 바이퍼 V3 프로</td><td>215명 중 41명(19.1%)</td><td>V3 프로 또는 모양이 같은 SE</td></tr>
+<tr><td><b>마우스</b></td><td>레이저 바이퍼 V3 프로</td><td>215명 중 42명(19.5%)</td><td>V3 프로 또는 모양이 같은 SE</td></tr>
 <tr><td><b>키보드</b></td><td>우팅</td><td>216명 중 102명(47.2%)</td><td>60HE의 새 버전 V2</td></tr>
 <tr><td><b>마우스패드</b></td><td>아티산</td><td>203명 중 90명(44.3%)</td><td>그중 가장 많은 제로(55명)</td></tr>
 <tr><td><b>헤드셋</b></td><td>하이퍼엑스 클라우드 2·3 계열</td><td>203명 중 64명(31.5%)</td><td>지금 파는 클라우드 3</td></tr></table>
@@ -1868,4 +1868,74 @@ GUIDES += [
 <p><b>Q. 허리가 이미 아픈데 무엇부터 바꿀까요?</b> 이 글의 어떤 물건도 통증을 낫게 한다고 말할 근거가 없습니다. 아픔이 이어지면 장비보다 진료가 먼저입니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">가격·사양: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1253239&amp;BigDivNo=5&amp;MediumDivNo=1022&amp;DivNo=0" rel="noopener nofollow" target="_blank">컴퓨존 델 S2725QC(489,000원, 3년 보증)</a>, <a href="https://edshop.edsystem.cz/fileshare/products/specification/del/dell-27-plus-4k-usb-c-monitor-s2725qc-datasheet(844926).pdf" rel="noopener nofollow" target="_blank">델 S2725QC 사양서(2025-03)</a>, <a href="https://www.desker.co.kr/a/guide/motion-desk-budget-tier-ranking" rel="noopener nofollow" target="_blank">데스커 전동 책상 가격·보증(2026년 11월 기준)</a>, <a href="https://www.desker.co.kr/a/office-desk-1400-1600-selection" rel="noopener nofollow" target="_blank">데스커 고정 책상 가격(2026년 10월 기준)</a>, <a href="https://gola4u.com/dual-motor-motion-desk-comparison-guide/" rel="noopener nofollow" target="_blank">전동 책상 비교(쿠팡 가격 2026-12-04)</a>, <a href="https://apixgaming.com/" rel="noopener nofollow" target="_blank">에이픽스 공식몰</a>, <a href="https://www.dailysecu.com/news/articleView.html?idxno=165679" rel="noopener nofollow" target="_blank">MD303D 출시 기사(2025-04-25)</a>, <a href="https://dcreviewer.com/motion-desk/" rel="noopener nofollow" target="_blank">전동 책상 정리 글(2026-11-04 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">시디즈 공식몰 회원가(2026-11-04)</a>, <a href="https://homestyle.lge.co.kr/item?productId=G26080054342" rel="noopener nofollow" target="_blank">LG 홈스타일 T50 2세대</a>, <a href="https://www.ikea.com/kr/ko/p/markus-office-chair-vissle-light-grey-90521859/" rel="noopener nofollow" target="_blank">이케아 마르쿠스</a>, <a href="https://www.lowchart.com/7398594596-19656106012" rel="noopener nofollow" target="_blank">MX Keys S 쿠팡 가격 기록(2026-12-15)</a>, <a href="https://alltimeprice.com/product/?pid=8481545676-91556786716" rel="noopener nofollow" target="_blank">MX Master 3S 쿠팡 가격 기록</a>. 연구: <a href="https://pubmed.ncbi.nlm.nih.gov/29926475/" rel="noopener nofollow" target="_blank">코크란 검토(2018)</a>. 사용기: <a href="https://www.clien.net/service/board/use/16986791" rel="noopener nofollow" target="_blank">데스커 블루투스 모델(2022-02-21)</a>, <a href="https://www.clien.net/service/board/use/16712227" rel="noopener nofollow" target="_blank">데스커 DSMD0716 10개월(2021-11-22)</a>, <a href="https://www.clien.net/service/board/use/17247927" rel="noopener nofollow" target="_blank">전동 책상 구입기(2022-05-12)</a>, <a href="https://www.clien.net/service/board/use/18915281" rel="noopener nofollow" target="_blank">직접 만든 전동 책상(2025-02-12)</a>, <a href="https://misclog.jp/flexispot-ej2/" rel="noopener nofollow" target="_blank">EJ2 사용기(제품 제공, 2023-05-21 수정)</a>, <a href="https://www.clien.net/service/board/use/18689839" rel="noopener nofollow" target="_blank">마르쿠스 5년 사용기(2024-04-06)</a>. 에이픽스와 알파2.0은 광고가 아닌 오래 쓴 사용기를 찾지 못했습니다. 프로장비노트가 물건을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='valorant-pro-mouse-top10', field='game', kind='report', games=['valorant'], slot='mouse', date='2026-12-16',
+         title='발로란트 프로 마우스 TOP 10 — 최근 2년 1위와 올해 1위가 다르다',
+         desc='발로란트 프로 214명의 마우스를 직접 집계했습니다. 2025년 이후 전체 1위는 레이저 바이퍼 V3 프로 42명, 2026년에 확인된 67명만 보면 로지텍 슈퍼스트라이크 12명이 1위. 연도별 변화와 살 만한 모델 정리.',
+         kw='발로란트 프로 마우스, 발로란트 마우스 추천, 발로란트 프로 마우스 순위, 바이퍼 V3 프로, 슈퍼스트라이크, 바이퍼 V4 프로',
+         links=[('val/mouse/', '발로란트 프로 마우스 전체 순위'), ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'), ('pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트'), ('mouse-size/', '손 크기로 마우스 찾기'), ('edpi/', '프로 감도 순위'), ('trend/', '연도별 장비 트렌드')],
+         buys=[['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 1,000Hz 수신기 · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '가장 많이 쓰는 모양을 덜 내고 쓸 사람'],
+               ['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '손바닥을 얹어 편하게 잡는 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로', '54g · 8,000Hz 수신기 포함 · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '프로가 가장 많이 쓰는 그 모델을 원하는 사람'],
+               ['마우스', '로지텍 PRO X2 SUPERSTRIKE', '61g · 클릭 깊이 조절 · 출시가 259,000원(2026년 2월)', '로지텍 PRO X2 SUPERSTRIKE', '클릭 감각까지 직접 맞추고 싶은 사람'],
+               ['마우스', '레이저 바이퍼 V4 프로', '49g · 레이저 공식가 239,000원(2026-03-25)', '레이저 바이퍼 V4 프로', '1g이라도 가벼운 쪽이 좋은 사람'],
+               ['마우스', '램주 마야 X', '47g · 2026년에도 5명이 쓰는 모델', '램주 마야 X', '로지텍·레이저 말고 다른 모양을 찾는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>발로란트 프로가 가장 많이 쓰는 마우스는 레이저 바이퍼 V3 프로입니다. 214명 중 42명(19.6%)입니다. 그런데 2026년에 장비가 확인된 67명만 세면 1위가 바뀝니다. 로지텍 PRO X2 슈퍼스트라이크가 12명(17.9%)이고, 바이퍼 V3 프로는 5명(7.5%)입니다.</b> 새 마우스로 갈아타는 흐름은 보이지만, 값이 10만 원 넘게 비싼 새 모델을 따라 살 필요까지는 없습니다. 이유는 아래 숫자에 있습니다.</p>
+<table class="gtab"><tr><th>순위</th><th>마우스</th><th>인원</th><th>비율</th><th>무게</th></tr>
+<tr><td><b>1</b></td><td><b>레이저 바이퍼 V3 프로</b></td><td><b>42명</b></td><td>19.6%</td><td>54g</td></tr>
+<tr><td><b>2</b></td><td>로지텍 지슈라2</td><td>25명</td><td>11.7%</td><td>60g</td></tr>
+<tr><td><b>3</b></td><td>로지텍 지슈라(1세대)</td><td>24명</td><td>11.2%</td><td>63g 미만</td></tr>
+<tr><td><b>4</b></td><td>램주 마야 X</td><td>14명</td><td>6.5%</td><td>47g</td></tr>
+<tr><td><b>5</b></td><td>로지텍 PRO X2 슈퍼스트라이크</td><td>12명</td><td>5.6%</td><td>61g</td></tr>
+<tr><td><b>6</b></td><td>레이저 바이퍼 V4 프로</td><td>8명</td><td>3.7%</td><td>49g</td></tr>
+<tr><td><b>7</b></td><td>레이저 데스애더 V3 프로</td><td>6명</td><td>2.8%</td><td>63g</td></tr>
+<tr><td><b>8</b></td><td>램주 쏜</td><td>5명</td><td>2.3%</td><td>확인 전</td></tr>
+<tr><td><b>공동 9</b></td><td>램주 아틀란티스</td><td>4명</td><td>1.9%</td><td>확인 전</td></tr>
+<tr><td><b>공동 9</b></td><td>램주 마야</td><td>4명</td><td>1.9%</td><td>확인 전</td></tr></table>
+<p class="mut">2025년 1월 1일 이후에 장비가 확인됐고 마우스 모델까지 적힌 발로란트 선수 214명 기준입니다. 2026년 12월 16일에 집계했습니다. 한 선수는 가장 최근 기록으로 한 번만 셌고, 색상판·한정판은 원래 모델에 합쳤습니다.</p>
+<h2>1년 사이에 순위가 이렇게 움직였다</h2>
+<table class="gtab"><tr><th>마우스</th><th>2023~24년<br>(356명)</th><th>2025년<br>(147명)</th><th>2026년<br>(67명)</th></tr>
+<tr><td>지슈라(1세대)</td><td><b>108명 · 30.3%</b></td><td>18명 · 12.2%</td><td>6명 · 9.0%</td></tr>
+<tr><td>지슈라2</td><td>40명 · 11.2%</td><td>21명 · 14.3%</td><td>4명 · 6.0%</td></tr>
+<tr><td>바이퍼 V3 프로</td><td>21명 · 5.9%</td><td><b>37명 · 25.2%</b></td><td>5명 · 7.5%</td></tr>
+<tr><td>슈퍼스트라이크</td><td>없음</td><td>없음</td><td><b>12명 · 17.9%</b></td></tr>
+<tr><td>바이퍼 V4 프로</td><td>없음</td><td>없음</td><td>8명 · 11.9%</td></tr></table>
+<p>2023~24년에는 지슈라 1세대가, 2025년에는 바이퍼 V3 프로가, 2026년에는 슈퍼스트라이크가 1위입니다. <b>기간마다 1위가 다릅니다.</b> 올해 나온 두 모델을 합치면 20명, 67명 중 29.9%입니다. <a href="/val/zander/">Zander</a>와 <a href="/val/marteen/">marteen</a>은 슈퍼스트라이크, <a href="/val/artzin/">artzin</a>과 <a href="/val/cortezia/">cortezia</a>는 바이퍼 V4 프로로 12월에 확인됐습니다. 반대로 <a href="/val/zekken/">zekken</a>처럼 8월에도 바이퍼 V3 프로를 그대로 쓰는 선수도 있습니다.</p>
+<p><b>이 숫자를 볼 때 조심할 점이 있습니다.</b> 선수 기록은 장비를 바꿨을 때 고쳐지는 경우가 많습니다. 그래서 최근 기록만 모으면 새 제품을 산 사람이 실제보다 많아 보일 수 있습니다. 또 같은 선수들을 해마다 따라가며 센 것이 아니라 그해에 확인된 선수들의 비율이라, 갈아탄 비율로 읽으면 안 됩니다. 2026년은 67명뿐이라 다섯 명만 바뀌어도 순위가 뒤집힙니다. "프로 다섯 명 중 한 명이 새 마우스로 갈아탔다"가 아니라 <b>"올해 새로 확인된 선수 중에서는 새 모델이 많았다"</b>로 읽는 것이 맞습니다.</p>
+<h2>이름 말고 모양으로 묶으면</h2>
+<p>지슈라, 지슈라2, 슈퍼스트라이크는 이름과 속은 달라도 로지텍이 밝힌 크기가 <b>125×63.5×40mm로 똑같습니다.</b> 이 세 모델을 한 묶음으로 세면 순위가 다시 바뀝니다.</p>
+<table class="gtab"><tr><th>모양</th><th>2025년 이후 (214명)</th><th>2026년만 (67명)</th></tr>
+<tr><td><b>지슈라 계열</b> (1세대·2세대·슈퍼스트라이크)</td><td><b>61명 · 28.5%</b></td><td><b>22명 · 32.8%</b></td></tr>
+<tr><td><b>바이퍼 계열</b> (V3 프로·V4 프로)</td><td>50명 · 23.4%</td><td>13명 · 19.4%</td></tr></table>
+<p>한 모델로는 바이퍼 V3 프로가 1위지만, <b>모양으로는 지슈라 쪽이 더 많습니다.</b> 다만 선수마다 전에 무엇을 썼는지는 확인하지 않았고, 치수가 같아도 잡는 느낌까지 같다는 뜻은 아닙니다. 그래도 마우스를 고를 때는 최신 모델인지보다 두 모양 가운데 어느 쪽이 손에 맞는지가 먼저입니다. 손바닥을 얹는 편이면 지슈라, 손가락을 세우는 편이면 바이퍼부터 잡아 보세요. 둘의 차이는 <a href="/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/">지슈라2 vs 바이퍼 V3 프로</a>에 자세히 적었습니다.</p>
+<h2>내 마우스는 프로 몇 명이 쓸까</h2>
+<div class="armchk"><label>마우스 <select id="rm"><option value="0">바이퍼 V3 프로</option><option value="1">지슈라2</option><option value="2">지슈라(1세대)</option><option value="3">램주 마야 X</option><option value="4">슈퍼스트라이크</option><option value="5">바이퍼 V4 프로</option><option value="6">데스애더 V3 프로</option><option value="7">램주 쏜</option></select></label><div id="rr" aria-live="polite"></div></div>
+<script>(function(){var D=[['바이퍼 V3 프로',42,37,5,'이미 갖고 있다면 바꿀 이유가 거의 없습니다. 처음 산다면 모양이 같은 SE가 2만 2,350원 쌉니다.'],['지슈라2',25,21,4,'1세대와 크기가 같고 3g쯤 가볍습니다. 1세대가 멀쩡하다면 모양 때문에 바꿀 이유는 없습니다.'],['지슈라 1세대',24,18,6,'2020년에 나온 마우스인데 올해 확인된 선수 중에도 6명이 씁니다. 클릭과 배터리가 멀쩡하면 계속 쓰세요.'],['램주 마야 X',14,9,5,'로지텍과 레이저가 아닌 마우스 중 가장 많습니다. 47g으로 이 표에서 가장 가볍습니다.'],['슈퍼스트라이크',12,0,12,'지슈라와 크기가 같습니다. 클릭 방식이 완전히 다르니 매장에서 눌러 보고 정하세요.'],['바이퍼 V4 프로',8,0,8,'바이퍼 V3 프로보다 5g 가볍습니다. 8명의 감도 중앙값(eDPI)은 160으로 전체 224보다 낮습니다.'],['데스애더 V3 프로',6,6,0,'오른손에 맞춘 높은 모양입니다. 손이 크고 손바닥을 얹는 사람에게 맞습니다.'],['램주 쏜',5,4,1,'쏜 4K와 팀 프나틱 한정판을 합친 숫자입니다. 다섯 명뿐이니 손 모양에 맞는지부터 확인하세요.']],s=document.getElementById('rm'),r=document.getElementById('rr');function k(){var d=D[+s.value];r.innerHTML='<p><b>'+d[0]+' '+d[1]+'명</b> (214명 중 '+(d[1]/214*100).toFixed(1)+'%) · 2025년 확인 '+d[2]+'명, 2026년 확인 '+d[3]+'명</p><p>'+d[4]+'</p>'}s.addEventListener('change',k);k()})();</script>
+<h2>상위 10개 밖은 어떨까</h2>
+<p>TOP 10을 모두 합치면 144명, 67.3%입니다. 나머지 70명은 <b>54가지 모델</b>로 흩어져 있고, 그중 42가지는 한 명씩만 씁니다. 브랜드로 보면 레이저 72명(33.6%), 로지텍 66명(30.8%), 램주 30명(14.0%) 순입니다. 세 회사를 합치면 열 명 중 여덟 명 가까이 됩니다.</p>
+<p><b>그래도 정답 마우스는 없습니다.</b> 1위도 다섯 명 중 한 명이 안 됩니다. 같은 총 게임인 CS2는 분위기가 다릅니다. 2026년에 확인된 CS2 선수 68명 중에서는 지슈라2가 21명(30.9%)으로 뚜렷한 1위이고, 슈퍼스트라이크는 7명입니다.</p>
+<h2>무게와 감도: 새 모델보다 먼저 맞출 것</h2>
+<p><b>무게.</b> 제조사 무게를 확인한 143명의 중앙값은 60g이고, 139명(97.2%)이 63g 이하를 씁니다. 무게를 확인하지 못한 71명은 뺐습니다. 지금 쓰는 마우스가 80g을 넘는다면 바꿨을 때 차이를 느끼기 쉽습니다. 이미 60g 안팎이면 5g을 더 줄이려고 새로 살 이유는 크지 않습니다.</p>
+<p><b>감도.</b> eDPI(DPI×게임 감도) 중앙값은 224입니다(175명). DPI는 800이 78명(44.3%), 1600이 74명(42.0%)으로 거의 반반입니다(176명). 내 숫자가 어디쯤인지는 <a href="/edpi/">프로 감도 순위</a>에서 볼 수 있습니다.</p>
+<p><b>폴링레이트.</b> 마우스가 1초에 위치를 알리는 횟수입니다. 값이 적힌 166명 중 94명(56.6%)이 1,000Hz를 쓰고, 8,000Hz는 13명(7.8%)입니다. 새 마우스들이 앞세우는 8,000Hz를 실제로 켜고 쓰는 선수는 열두 명 중 한 명꼴입니다.</p>
+<h2>그래서 무엇을 살까</h2>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>값</th></tr>
+<tr><td>처음 사는 프로급 마우스</td><td><b>바이퍼 V3 프로 SE</b></td><td>126,650원</td></tr>
+<tr><td>손바닥을 얹어 잡는다</td><td><b>지슈라2</b></td><td>136,840원</td></tr>
+<tr><td>8,000Hz까지 써 보고 싶다</td><td>바이퍼 V3 프로</td><td>149,000원</td></tr>
+<tr><td>가장 가벼운 바이퍼</td><td>바이퍼 V4 프로</td><td>239,000원(3월 공식가)</td></tr>
+<tr><td>클릭 깊이를 직접 정하고 싶다</td><td>슈퍼스트라이크</td><td>259,000원(2월 출시가)</td></tr></table>
+<p class="mut">표는 출발점일 뿐이고, 손 크기와 잡는 법에 맞는지가 먼저입니다. 위 세 개는 2026년 12월 16일 쿠팡 표시가입니다. 아래 두 개는 출시 무렵 가격이라 지금은 다를 수 있습니다.</p>
+<p><b>슈퍼스트라이크</b>는 버튼이 눌리는 깊이를 조절하고 진동으로 클릭 느낌을 만드는 마우스입니다. 테크레이더는 발상을 높이 사면서도 이 진동 클릭에는 아직 완전히 설득되지 않았다고 했고, 왼손용이 없다는 점과 비싼 값을 단점으로 꼽았습니다. 톰스가이드도 가볍게 즐기는 사람은 이득을 못 볼 수 있다고 봤습니다.</p>
+<p><b>바이퍼 V4 프로</b>는 49g이고 1,000Hz에서 180시간을 쓴다고 안내됩니다. 인벤과 퀘이사존 모두 비싼 값을 지적했고, 톰스가이드 리뷰를 소개한 기사에는 클릭 소리가 크다는 내용도 있습니다. <b>바이퍼 V3 프로 SE와 11만 원 넘게 차이가 나는데, 프로 기록만으로는 그만큼 더 잘 맞는다고 말할 근거가 없습니다.</b></p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 한국 발로란트 선수는 무엇을 쓰나요?</b> 2025년 이후 확인된 한국 선수는 9명뿐이라 순위를 내기에는 적습니다. 다섯 명이 바이퍼 V3 프로, <a href="/val/hyunmin/">HYUNMIN</a>이 바이퍼 V4 프로, <a href="/val/t3xture/">t3xture</a>가 지슈라2, <a href="/val/mako/">MaKo</a>가 데스애더 V3 프로, Kaoru가 램주 마야입니다.</p>
+<p><b>Q. 프로가 많이 쓰면 좋은 마우스인가요?</b> 많이 쓴다는 것과 성능이 1위라는 것은 다릅니다. 팀 후원 때문에 정해진 장비를 쓰는 선수도 있을 수 있고, 이 기록에는 후원 여부가 적혀 있지 않습니다.</p>
+<p><b>Q. 지슈라 1세대를 지금 새로 사도 되나요?</b> 2020년 제품이라 같은 크기의 지슈라2를 먼저 보세요. 이미 쓰고 있다면 바꿀 필요는 없습니다.</p>
+<p><b>Q. 손이 작으면요?</b> 무게보다 길이와 폭을 먼저 보세요. <a href="/mouse-size/">손 크기로 마우스 찾기</a>에 손 길이를 넣으면 크기가 맞는 모델을 추려 줍니다.</p>
+<h2>집계 방법과 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-03~2026-12-14 확인분). "G Pro X Superlight"와 "G PRO SUPERLIGHT"처럼 표기만 다른 이름은 합쳤고, 수신기만 다른 4K·8K 표기도 합쳤고, 지슈라2 DEX처럼 모양이 다른 모델은 따로 셌습니다. 프로나 하이퍼스피드 표시 없이 "Viper V3"로만 적힌 2명은 어느 모델인지 알 수 없어 1위에 넣지 않았습니다. 이름이 PRO X3 SUPERSTRIKE로 적힌 2명은 제품을 확인하지 못해 슈퍼스트라이크에 넣지 않았습니다. 은퇴·휴식 중인 선수 8명 안팎이 섞여 있습니다. 무게는 제조사 표기이며 V4 프로는 인벤·퀘이사존 확인값입니다. 제품 자료: <a href="https://www.techradar.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 슈퍼스트라이크(2026-05-30)</a>, <a href="https://www.tomsguide.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">톰스가이드 슈퍼스트라이크(2026-02-10)</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">슈퍼스트라이크 국내 출시가(2026-02-12)</a>, <a href="https://www.inven.co.kr/webzine/news/?news=314723" rel="noopener nofollow" target="_blank">인벤 바이퍼 V4 프로(2026-03-25)</a>, <a href="https://quasarzone.com/bbs/qc_qsz/views/2097957" rel="noopener nofollow" target="_blank">퀘이사존 바이퍼 V4 프로</a>, <a href="https://www.autodaily.co.kr/news/articleView.html?idxno=545564" rel="noopener nofollow" target="_blank">엠투데이(2026-07-08)</a>. 프로장비노트가 마우스를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]

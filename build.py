@@ -92,7 +92,8 @@ def load():
             if key in seen:
                 continue
             seen.add(key)
-            country = clean(r.get('country'))
+            country = clean((r.get('country') or '').split('<!--')[0])
+            country = 'South Korea' if country.lower() in ('south korea', 'korea', 'kr') else country
             players.append({
                 'game': game, 'slug': s, 'title': r['t'], 'id': pid,
                 'ko': clean(r.get('lid')), 'name': clean(r.get('name')), 'rom': clean(r.get('rom')),
@@ -189,17 +190,21 @@ def user_sens_html(nm, users):
 
 try:
     from pro_guides import GUIDES as _PG
-    DEEP = [g for g in _PG if g['field'] == 'game']
+    DEEP = [g for g in _PG if g['field'] == 'game' and g.get('kind') != 'report']
+    REPORTS = [g for g in _PG if g.get('kind') == 'report']   # players.json 집계 리포트 → /report/<slug>/
     SETS = [g for g in _PG if g.get('kind') == 'gameset']   # 예산별 게임 장비 세트 견적
 except Exception:
-    DEEP, SETS = [], []
+    DEEP, SETS, REPORTS = [], [], []
 
 def set_cards():
     return ''.join(f"<a class='gpost' href='{ROOT}pro/{d['field']}/{d['slug']}/'><span class='tagx'>세트 견적</span><b>{esc(d['title'])}</b></a>" for d in SETS)
 
+def report_cards(gk=None, k=None):
+    return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or d['slot'] == k))
+
 def game_guides(ps):
     """게임 페이지용: 이 게임에서 많이 쓰는 장비의 비교 글과 세트 견적"""
-    h = deep_links([n for k, _ in SLOTS for n, _c in gear_counts(ps, k).most_common(5)])
+    h = (report_cards(ps[0]['game']) if ps else '') + deep_links([n for k, _ in SLOTS for n, _c in gear_counts(ps, k).most_common(5)])
     return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 읽어 볼 글</h2><p>많이 쓰는 장비끼리 비교하고, 예산에 맞춰 조합했습니다</p></div></div><div class='gposts'>{h}</div></section>" if h else ''
 
 def deep_links(names):
@@ -1131,7 +1136,7 @@ def game_slot_page(gk, k, ps):
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 {l} 순위</h1>
 <p class="lead">{esc(g)} 프로 선수 {tot}명이 쓰는 {l}를 많이 쓰는 순서로 정리했습니다. 1위는 {esc(top[0][0])}입니다.</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
 <main class="wrap">{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
-{f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{deep_slot(k)}{fh}</main>"""
+{f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{g} {l} 추천 순위 TOP 25 — 프로게이머 실제 사용 기준 ({SITE})"
     desc = f"{g} 프로게이머 {tot}명이 쓰는 {l} 순위. 1위 {top[0][0]}" + (f", 2위 {top[1][0]}" if len(top) > 1 else '') + f". 한국 {g} 선수 {l}도 함께."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
@@ -2118,7 +2123,7 @@ def main():
     recent = sorted([p for p in pages if p['date'][:4].isdigit()], key=lambda p: p['date'], reverse=True)[:60]
     try:
         import pro_guides as _pg
-        items = [(f"{ROOT}pro/{g['field']}/{g['slug']}/", g['title'], g['desc']) for g in reversed(_pg.GUIDES)] + items
+        items = [(ROOT + ('report/' if g.get('kind') == 'report' else 'compare/' if g['field'] == 'game' else f"pro/{g['field']}/") + g['slug'] + '/', g['title'], g['desc']) for g in reversed(_pg.GUIDES)] + items
     except Exception as e:
         print('rss guides skip', e)
     items += [(url(p), f"{p['id']} 장비 — {GAMES[p['game']]}", ', '.join(p['gear'][k]['full'] for k, _ in SLOTS if k in p['gear'])) for p in recent]
