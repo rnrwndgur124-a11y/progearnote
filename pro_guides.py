@@ -89,6 +89,7 @@ dict(slug='youtube-camera-guide', field='creator',
 <tr><td>토크·강의(실내)</td><td>스마트폰 또는 입문 미러리스 + 기본 렌즈</td><td>삼각대, 마이크, 키 라이트</td></tr>
 <tr><td>브이로그(걸으며)</td><td>스마트폰 + 짐벌, 또는 소형 브이로그 카메라</td><td>광각 렌즈, 여분 배터리, 바람막이 달린 마이크</td></tr>
 <tr><td>야외·운동</td><td>액션캠</td><td>마운트, 메모리카드, 여분 배터리</td></tr></table>
+<p>미러리스로 마음을 정했다면 <a href='/pro/creator/sony-zv-e10-ii-vs-canon-eos-r50/'>소니 ZV-E10 II vs 캐논 R50 비교</a>에서 배터리 시간과 과열, 한국 가격을 확인하세요.</p>
 <h2>이런 순서로 장비를 늘리세요</h2>
 <p>① 스마트폰 + 저렴한 핀마이크로 10편쯤 찍어 봅니다. ② 소리가 아쉬우면 마이크, 얼굴이 어두우면 조명을 먼저 삽니다. ③ 그래도 화면이 아쉬울 때 미러리스로 넘어갑니다. 이때 처음부터 비싼 렌즈를 사기보다, 기본 렌즈로 시작해 어떤 화면이 부족한지 확인한 뒤 렌즈를 추가하는 편이 돈을 아낍니다. 스마트폰으로 걸으며 찍을 때 내장 손떨림 보정이 부족하다고 느끼면 짐벌을 고려하세요.</p>
 <h2>자주 묻는 질문</h2>
@@ -164,7 +165,7 @@ dict(slug='vr-headset-guide', field='tech',
 <h2>멀미를 줄이는 법</h2>
 <p>처음에는 10~15분씩 짧게 쓰고, 화면이 미끄러지듯 움직이는 게임보다 순간 이동 방식 게임으로 시작하세요. 눈 사이 거리를 정확히 맞추고, 기기를 얼굴에 단단히 고정하면 어지러움이 줄어듭니다. 어지러움을 느끼면 즉시 기기를 벗고, 증상이 완전히 사라질 때까지 사용을 멈추세요.</p>
 <h2>자주 묻는 질문</h2>
-<p><b>Q. 퀘스트 3과 3S 중 무엇을 사야 하나요?</b> 처음 체험해 보고 게임 위주라면 3S로 충분하다는 평이 많고, 영상 화질과 선명함을 중시하거나 오래 쓸 생각이라면 3이 낫다는 평이 많습니다. 두 기기 모두 스냅드래곤 XR2 2세대 칩과 8GB 메모리를 써서 기본 성능은 비슷하고, 렌즈와 화면에서 차이가 납니다.</p>
+<p><b>Q. 퀘스트 3과 3S 중 무엇을 사야 하나요?</b> 처음 체험해 보고 게임 위주라면 3S로 충분하다는 평이 많고, 영상 화질과 선명함을 중시하거나 오래 쓸 생각이라면 3이 낫다는 평이 많습니다. 두 기기 모두 스냅드래곤 XR2 2세대 칩과 8GB 메모리를 써서 기본 성능은 비슷하고, 렌즈와 화면에서 차이가 납니다. 눈 사이 거리, 저장 공간, 액세서리 값까지 따진 자세한 글은 <a href='/pro/tech/meta-quest-3-vs-quest-3s/'>메타 퀘스트 3 vs 3S 비교</a>에 있습니다.</p>
 <p><b>Q. 아이들이 써도 되나요?</b> 제조사마다 권장 나이와 사용 시간 안내가 있습니다. 구매 전에 해당 제품의 안전 안내를 꼭 확인하세요.</p>
 <p class="mut">가격은 작성일(2026-12-15) 기준 메타 한국 공식 스토어의 정상가이며, 할인 기간·판매처에 따라 더 낮거나 다를 수 있습니다.</p>'''),
 ]
@@ -1385,4 +1386,133 @@ GUIDES += [
 <p><b>Q. 마이크 다음에는 무엇을 사나요?</b> 카메라보다 조명이 먼저인 경우가 많습니다. 전체 순서는 <a href="/pro/creator/youtube-gear-budget-guide/">예산별 유튜브 장비</a>에 정리했습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사양: <a href="https://www.fullcompass.com/common/files/89157-MV7Specsheet.pdf" rel="noopener nofollow" target="_blank">슈어 MV7+ 사양서</a>, <a href="https://www.shure.com/en-MEA/products/microphones/mv7?variant=MV7%2B-K" rel="noopener nofollow" target="_blank">슈어 공식</a>, <a href="https://rode.com/ko-kr/products/podmic-usb" rel="noopener nofollow" target="_blank">로데 공식 PodMic USB</a>, <a href="https://edge.rode.com//pdf/products/1045/PodMicUSB%20White_Datasheet_FA.pdf" rel="noopener nofollow" target="_blank">로데 사양서</a>, <a href="https://rode.com/en-us/products/psa1-plus" rel="noopener nofollow" target="_blank">로데 PSA1+ 지원 무게</a>. MV7+ 리뷰: <a href="https://petapixel.com/2024/05/02/shure-mv7-review-the-best-studio-mic-for-most-people/" rel="noopener nofollow" target="_blank">페타픽셀(2024-05-02)</a>, <a href="https://www.tomsguide.com/audio/microphones/shure-mv7plus-podcast-microphone-review" rel="noopener nofollow" target="_blank">톰스가이드(2024-08-16)</a>, <a href="https://www.musicradar.com/reviews/one-of-the-most-versatile-feature-laden-mics-for-podcasting-shure-mv7-review" rel="noopener nofollow" target="_blank">뮤직레이더(2024-08-14)</a>, <a href="https://www.soundguys.com/shure-mv7-review-2-115549/" rel="noopener nofollow" target="_blank">사운드가이즈(2024-08-28)</a>, <a href="https://www.pcgamer.com/hardware/microphones/shure-mv7-plus-podcast-microphone-review" rel="noopener nofollow" target="_blank">PC게이머(2024-09-12)</a>, <a href="https://www.laptopmag.com/laptops/headsets-microphones/shure-mv7-review-a-winning-legacy" rel="noopener nofollow" target="_blank">랩톱맥(2024-05-16)</a>. PodMic USB 리뷰: <a href="https://www.tomshardware.com/reviews/rode-podmic-usb" rel="noopener nofollow" target="_blank">톰스하드웨어(2023-11-12)</a>, <a href="https://www.techradar.com/gaming/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">테크레이더(2024-09-01)</a>, <a href="https://gamesradar.com/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">게임스레이더(2023-11-02)</a>, <a href="https://www.musicradar.com/music-tech/microphones/rode-podmic-usb-review" rel="noopener nofollow" target="_blank">뮤직레이더(2026-03-27)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='sony-zv-e10-ii-vs-canon-eos-r50', field='creator', date='2026-12-16',
+         title='소니 ZV-E10 II vs 캐논 R50 — 길게 찍으면 소니, 사진도 찍으면 캐논',
+         desc='유튜브 입문 카메라 두 대를 배터리로 찍는 시간, 과열, 셀프 촬영 때 화면 넓이, 한국 판매가로 비교했습니다. R50보다 싸게 팔리는 영상용 R50 V까지 함께 봅니다.',
+         refs=[('casey-neistat', 'Sony ZV-1'), ('peter-mckinnon', 'Canon EOS R5')],
+         buys=[['브이로그 카메라', '소니 ZV-E10 II (16-50mm II 렌즈킷)', '4K 60프레임 · 배터리 한 개로 약 130분 · 2026-12-16 쿠팡 1,359,000원', '소니 ZV-E10M2', '강의·인터뷰처럼 길게 찍고, 나중에 렌즈를 늘릴 사람'],
+               ['미러리스', '캐논 EOS R50 (18-45mm 렌즈킷)', '뷰파인더·내장 플래시 · 4K 30프레임 · 2026-12-16 쿠팡 1,069,000원', '캐논 EOS R50', '여행·가족 사진과 짧은 영상을 한 대로 찍을 사람'],
+               ['브이로그 카메라', '캐논 EOS R50 V (14-30mm 렌즈킷)', '넓은 파워줌 렌즈 · 헤드폰 단자 · 2026-12-16 쿠팡 958,000원', '캐논 EOS R50 V', '사진보다 영상, 예산은 100만 원 안쪽인 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>한 번에 오래 찍는 유튜브라면 ZV-E10 II, 사진을 절반 넘게 찍는다면 R50입니다.</b> 4K 30프레임 화질은 둘 다 6K로 읽어 줄이는 방식이라 큰 차이가 나기 어렵습니다. 갈리는 곳은 배터리, 4K 60프레임, 헤드폰 단자, 그리고 뷰파인더입니다. 그런데 한국에서는 세 번째 후보가 있습니다. 영상용으로 나온 <b>캐논 R50 V 렌즈킷이 R50 렌즈킷보다 싸게</b> 팔리고 있어서, 영상만 찍을 사람이 R50을 살 이유가 많이 줄었습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>강의·인터뷰·토크를 30분 넘게 찍는다</td><td><b>ZV-E10 II</b></td><td>배터리 하나로 실제 촬영 약 130분. R50은 약 50분</td></tr>
+<tr><td>움직임이 많아 4K 60프레임이 필요하다</td><td><b>ZV-E10 II</b></td><td>화면이 1.1배만 잘림. R50은 4K 60프레임이 없음</td></tr>
+<tr><td>사진도 많이 찍고 눈으로 보며 찍고 싶다</td><td><b>R50</b></td><td>뷰파인더와 내장 플래시가 있음</td></tr>
+<tr><td>영상 위주인데 100만 원 안쪽</td><td><b>R50 V</b></td><td>같은 날 958,000원. 헤드폰 단자와 더 넓은 렌즈</td></tr></table>
+<h2>배터리: 가장 크게 벌어지는 차이</h2>
+<p>소니 공식 사양에서 ZV-E10 II는 배터리 하나로 <b>실제 촬영 약 130분</b>, 켜 놓고 계속 찍으면 약 195분입니다. 껐다 켜고 줌을 쓰는 상황까지 넣은 값이 130분입니다. R50은 톰스가이드와 페타픽셀이 전한 캐논 기준으로 <b>약 50분</b>입니다. 이 값대로면 두 시간을 나눠 찍는 행사에서 소니는 배터리 하나, R50은 세 개가 필요합니다. 배터리가 남아도 열 때문에 멈출 수 있으니 바로 아래 과열 부분도 같이 보세요.</p>
+<div class="armchk"><p>하루에 녹화 버튼을 눌러 둔 시간을 넣으면 필요한 배터리 수를 알려 줍니다.</p><label>하루 녹화 시간(분) <input id="cm" type="number" min="1" max="1000" value="90" inputmode="numeric" style="width:100px"></label><div id="cr" aria-live="polite"></div></div>
+<script>(function(){var i=document.getElementById('cm'),o=document.getElementById('cr');function k(){var m=Math.min(1000,Math.max(1,+i.value||1)),r=[['ZV-E10 II',130],['R50',50],['R50 V',70]];o.innerHTML='<table class="gtab"><tr><th></th><th>배터리 1개</th><th>필요한 배터리</th></tr>'+r.map(function(x){return '<tr><td><b>'+x[0]+'</b></td><td>약 '+x[1]+'분</td><td><b>'+Math.ceil(m/x[1])+'개</b></td></tr>'}).join('')+'</table>'}i.addEventListener('input',k);k()})();</script>
+<p class="mut">세 회사 자료의 측정 조건이 똑같지는 않습니다. ZV-E10 II는 CIPA 실촬영 기준, R50 V는 캐논 일본 공식의 4K 30프레임 값(자동 초점 일부를 끈 조건)입니다. 추운 날에는 더 짧아지니 계산보다 한 개 더 챙기세요.</p>
+<h2>과열: 소니는 사자마자 설정 하나를 바꾸세요</h2>
+<p><b>ZV-E10 II는 처음 설정 그대로 쓰면 4K에서 약 5분 만에 꺼질 수 있습니다.</b> DP리뷰가 설명서의 이 숫자를 직접 시험해 맞다고 확인했습니다. 고장이 아니라 온도 제한이 낮게 잡혀 있기 때문입니다. 메뉴에서 자동 전원 꺼짐 온도(Auto Power OFF Temp.)를 <b>높음(High)</b>으로 바꾸면 크게 늘어납니다. DP리뷰는 이 설정으로 4K 60프레임 최고 화질에서 1시간 17분, 용량을 낮춘 설정에서 1시간 53분을 찍었습니다. 소니 설명서의 안내는 더 보수적입니다. 높음으로 두고 4K 60프레임을 찍을 때 <b>25도에서 약 30분, 40도에서 약 10분</b>입니다. 본체가 뜨거워져 저온 화상 위험이 있으니, 소니 안내대로 손에 들지 말고 삼각대에 올렸을 때만 쓰세요.</p>
+<p>다른 매체의 4K 60프레임 시험은 더 짧았습니다. 테크레이더는 24분, 톰스가이드는 약 40분, 디지털카메라월드는 약 45분에 멈췄습니다. 긴 강의는 4K 60프레임 대신 <b>4K 30프레임이나 낮은 용량 설정</b>으로 찍는 편이 안전합니다.</p>
+<p><b>R50도 자유롭지 않습니다.</b> 캐논 일본 공식은 23도에서 4K 30프레임을 45분 이상, 풀HD 60프레임은 제한 없이 이어 찍을 수 있다고 안내합니다. 톰스가이드 시험에서는 4K를 15분쯤 찍자 과열 경고가 떴습니다. 캐논 유럽 공식은 영상 하나의 최대 길이를 1시간으로 적었습니다. 여름 야외라면 두 제품 모두 짧게 끊어 찍는 습관이 필요합니다.</p>
+<h2>스펙 비교</h2>
+<table class="gtab"><tr><th></th><th>ZV-E10 II</th><th>R50</th><th>R50 V</th></tr>
+<tr><td><b>4K 30프레임</b></td><td>잘림 없음</td><td>잘림 없음</td><td>잘림 없음</td></tr>
+<tr><td><b>4K 60프레임</b></td><td><b>1.1배 잘림</b></td><td>없음</td><td>1.56배 잘림</td></tr>
+<tr><td><b>색 보정용 로그</b></td><td>S-Log3</td><td>없음</td><td>캐논 로그 3</td></tr>
+<tr><td><b>마이크 단자</b></td><td>있음</td><td>있음</td><td>있음</td></tr>
+<tr><td><b>헤드폰 단자</b></td><td>있음</td><td><b>없음</b></td><td>있음</td></tr>
+<tr><td><b>뷰파인더</b></td><td>없음</td><td><b>있음</b></td><td>없음</td></tr>
+<tr><td><b>본체 손떨림 보정</b></td><td>없음</td><td>없음</td><td>없음</td></tr>
+<tr><td><b>메모리카드</b></td><td>1개 (UHS-II)</td><td>1개 (UHS-I)</td><td>1개 (UHS-II)</td></tr>
+<tr><td><b>무게</b> (배터리·카드 포함)</td><td>약 377g</td><td>약 375g</td><td>약 370g</td></tr></table>
+<p>무게는 사실상 같습니다. 로그는 색을 나중에 만지기 위한 흐릿한 원본 촬영 방식이라, 편집에서 색 보정을 하지 않는다면 없어도 됩니다. 헤드폰 단자는 다릅니다. 혼자 찍을 때 잡음이나 끊김을 귀로 바로 확인할 수 있는 단자라서, <b>외부 마이크를 쓸 계획이면 R50의 가장 아픈 단점</b>입니다.</p>
+<h2>팔을 뻗어 나를 찍으면 얼마나 넓게 나오나</h2>
+<p>브이로그는 렌즈의 가장 넓은 쪽 숫자가 중요합니다. 손떨림 보정을 켜면 화면이 더 잘려 얼굴이 커집니다. 기본 렌즈의 가장 넓은 화각을 풀프레임 기준으로 바꿔 계산했습니다. <b>숫자가 작을수록 배경이 많이 들어갑니다.</b></p>
+<table class="gtab"><tr><th>기본 렌즈, 4K 30프레임</th><th>보정 끔</th><th>보정 강하게</th></tr>
+<tr><td><b>ZV-E10 II</b> (16-50mm)</td><td>약 24mm</td><td>약 32mm</td></tr>
+<tr><td><b>R50</b> (18-45mm)</td><td>약 29mm</td><td>약 40mm</td></tr>
+<tr><td><b>R50 V</b> (14-30mm)</td><td><b>약 22mm</b></td><td>약 32mm</td></tr></table>
+<p><b>4K 60프레임으로 바꾸면 순서가 뒤집힙니다.</b> 보정을 꺼도 ZV-E10 II는 약 26mm인데 R50 V는 약 35mm로 좁아집니다. 셀프 촬영을 60프레임으로 찍을 계획이라면 소니가 맞습니다.</p>
+<p class="mut">계산: 렌즈 숫자 × 센서 배율(소니 1.5, 캐논 1.6) × 보정 때 잘림(DP리뷰 ZV-E10 II 1.33배, R50 V 1.41배, 아마추어포토그래퍼 R50 1.4배). 아마추어포토그래퍼는 ZV-E10 II의 잘림을 1.5배로 적었고, 그 값이면 약 36mm입니다.</p>
+<p>R50 기본 렌즈로 보정까지 켜면 약 40mm라서, 팔을 뻗어도 얼굴이 화면을 꽉 채웁니다. 아마추어포토그래퍼도 R50 기본 렌즈가 브이로그에는 좁다고 지적했습니다. 걸으며 찍는 영상이 중심이라면 카메라를 바꾸기 전에 <a href="/pro/creator/tripod-vs-gimbal-guide/">삼각대와 짐벌 차이</a>부터 보세요. 세 제품 모두 본체 보정이 없어, 걷는 영상은 짐벌 쪽이 효과가 큽니다.</p>
+<h2>한국 가격: R50 V가 R50보다 쌉니다</h2>
+<table class="gtab"><tr><th>렌즈킷 (2026-12-16 쿠팡)</th><th>가격</th><th>R50과 차이</th></tr>
+<tr><td>ZV-E10 II + 16-50mm II</td><td>1,359,000원</td><td>+290,000원</td></tr>
+<tr><td>R50 + 18-45mm</td><td>1,069,000원</td><td>기준</td></tr>
+<tr><td>R50 V + 14-30mm</td><td><b>958,000원</b></td><td><b>−111,000원</b></td></tr></table>
+<p>R50 V는 2025년 4월 국내에 나올 때 렌즈킷이 1,299,000원이었습니다. 지금은 34만 1,000원 내려왔습니다. 128GB 카드가 든 묶음도 많은데, R50 묶음 1,185,000원과 R50 V 묶음 1,069,000원처럼 따로 살 때보다 11만 원쯤 비쌉니다. 카드·가방 값을 따져 보고 고르세요.</p>
+<p><b>이름을 꼭 확인하세요.</b> 소니는 1세대 ZV-E10 렌즈킷(같은 날 797,500원)이 함께 검색됩니다. 상품명에 <b>M2</b>가 있어야 2세대입니다. 캐논은 <b>V가 붙으면 뷰파인더 없는 영상용</b>, 없으면 사진 겸용입니다.</p>
+<h2>세 제품의 단점</h2>
+<p><b>ZV-E10 II.</b> 뷰파인더가 없어 햇빛 아래에서 화면이 잘 안 보입니다. 기계식 셔터도 없어서 빠르게 움직이는 피사체 사진이 휘거나, 실내조명 아래에서 줄무늬가 생길 수 있습니다. 사진 중심인 사람에게는 맞지 않습니다.</p>
+<p><b>R50.</b> 짧은 배터리와 헤드폰 단자 없음이 가장 큽니다. DP리뷰는 4K로 찍으며 카메라를 옆으로 돌리면 화면이 꽤 휜다고 했습니다. 전용 렌즈가 적다는 지적도 여러 리뷰에서 나왔으니, 나중에 살 렌즈가 있는지 먼저 확인하세요.</p>
+<p><b>R50 V.</b> 4K 60프레임에서 1.56배나 잘려, 14mm 렌즈의 넓은 장점이 사라집니다. DP리뷰는 4K에서 화면을 읽는 속도가 느려 빠른 움직임이 휜다고 평가했습니다. 걷거나 뛰는 장면이 많다면 소니가 낫습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 책상 앞에서만 찍는데 뭐가 낫나요?</b> 한 편이 30분 안쪽이면 R50 V로 충분합니다. 한 시간 넘게 이어 찍는 강의라면 배터리가 오래가는 ZV-E10 II가 편합니다. 아직 스마트폰으로 찍어 보지 않았다면 <a href="/pro/creator/youtube-camera-guide/">스마트폰 vs 미러리스</a>를 먼저 읽어 보세요. 카메라가 필요 없을 수도 있습니다.</p>
+<p><b>Q. 방송용 웹캠으로도 쓸 수 있나요?</b> 세 제품 모두 USB로 연결해 웹캠처럼 씁니다. R50은 풀HD 30프레임까지이고, ZV-E10 II는 4K까지 보냅니다. 얼굴만 작게 띄우는 방송이라면 <a href="/pro/creator/streaming-webcam-guide/">웹캠</a>이 훨씬 싸고 간단합니다.</p>
+<p><b>Q. 카메라 말고 무엇을 같이 사야 하나요?</b> 메모리카드, 여분 배터리, 삼각대, 마이크입니다. 본체에 예산을 다 쓰면 소리와 조명이 부족해집니다. <a href="/pro/creator/youtube-gear-budget-guide/">예산별 유튜브 장비</a>에서 나누는 방법을 보세요. 마이크는 <a href="/pro/creator/wireless-mic-guide/">무선 마이크</a>와 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">책상용 마이크 비교</a>에 정리했습니다.</p>
+<p><b>Q. 유명 유튜버도 이 카메라를 쓰나요?</b> 프로장비노트에 모은 사람 가운데 세 제품을 쓴다고 본인이 밝힌 사람은 아직 없습니다. 케이시 나이스탯은 같은 소니 브이로그 계열의 작은 카메라 ZV-1을, 피터 맥키넌은 캐논의 상위 기종 R5를 꼽았습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사양: <a href="https://www.sony.jp/ichigan/products/ZV-E10M2/spec.html" rel="noopener nofollow" target="_blank">소니 공식 ZV-E10 II</a>, <a href="https://helpguide.sony.net/ilc/2430/v1/en/contents/0601L_auto_power_off_temperature.html" rel="noopener nofollow" target="_blank">소니 ZV-E10M2 설명서 온도 설정</a>, <a href="https://asia.canon/en/consumer/eos-r50/body/specification" rel="noopener nofollow" target="_blank">캐논 공식 R50</a>, <a href="https://personal.canon.jp/product/camera/eos/r50/feature/movie" rel="noopener nofollow" target="_blank">캐논 일본 R50 동영상 시간표</a>, <a href="https://www.canon-europe.com/cameras/eos-r50" rel="noopener nofollow" target="_blank">캐논 유럽 R50</a>, <a href="https://personal.canon.jp/product/camera/eos/r50v/spec" rel="noopener nofollow" target="_blank">캐논 일본 R50 V</a>. ZV-E10 II 리뷰: <a href="https://www.dpreview.com/reviews/sony-zv-e10-ii-vlogging-camera-review/" rel="noopener nofollow" target="_blank">DP리뷰(2024-10-02)</a>, <a href="https://petapixel.com/2024/07/10/sony-zv-e10-ii-review-finally-a-great-affordable-creators-camera" rel="noopener nofollow" target="_blank">페타픽셀(2024-07-10)</a>, <a href="https://www.techradar.com/cameras/mirrorless-cameras/sony-zv-e10-ii-review" rel="noopener nofollow" target="_blank">테크레이더(2024-07-10)</a>, <a href="https://www.digitalcameraworld.com/reviews/sony-zv-e10-ii-review" rel="noopener nofollow" target="_blank">디지털카메라월드(2024-07-15)</a>, <a href="https://tomsguide.com/cameras-photography/sony-zv-e10-ii-review" rel="noopener nofollow" target="_blank">톰스가이드(2024-10-02)</a>, <a href="https://amateurphotographer.com/review/sony-zv-e10-ii-review/" rel="noopener nofollow" target="_blank">아마추어포토그래퍼(2026-06-16 수정)</a>. R50 리뷰: <a href="https://www.dpreview.com/reviews/canon-eos-r50-review-compact-capable-but-lacking-for-lenses/" rel="noopener nofollow" target="_blank">DP리뷰(2023-09-19)</a>, <a href="https://engadget.com/canon-eos-r50-camera-review-123006238.html" rel="noopener nofollow" target="_blank">엔가젯(2023-07-18)</a>, <a href="https://www.tomsguide.com/reviews/canon-eos-r50" rel="noopener nofollow" target="_blank">톰스가이드(2023-08-16)</a>, <a href="https://amateurphotographer.com/review/canon-eos-r50-review" rel="noopener nofollow" target="_blank">아마추어포토그래퍼(2026-03-18 수정)</a>, <a href="https://petapixel.com/pixelmeter/canon-eos-r50/" rel="noopener nofollow" target="_blank">페타픽셀 종합</a>. R50 V: <a href="https://www.dpreview.com/reviews/canon-eos-r50-v-review-vlogging-camera/" rel="noopener nofollow" target="_blank">DP리뷰(2025-05-27)</a>, <a href="https://www.ddaily.co.kr/page/view/2025042409555471482" rel="noopener nofollow" target="_blank">디지털데일리 국내 출시가(2025-04-24)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 세 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+# ── 제품 1:1 비교 (AI·VR 전자기기) ── /pro/tech/<slug>/
+GUIDES += [
+    dict(slug='meta-quest-3-vs-quest-3s', field='tech', date='2026-12-16',
+         title='메타 퀘스트 3 vs 3S — 게임만 하면 3S, 영상과 글자까지 보면 퀘스트 3',
+         desc='칩과 게임은 똑같고 렌즈·화면·저장 공간이 다릅니다. 2026년 4월 인상 뒤 한국 가격, 안경, 눈 사이 거리, 헤드폰 단자, 액세서리까지 더한 총비용으로 비교했습니다.',
+         refs=[],
+         buys=[['단독형 VR', '메타 퀘스트 3S 128GB', '퀘스트 3과 같은 칩·같은 게임 · 2026-12-16 쿠팡 528,000원', '메타 퀘스트 3S', 'VR이 처음이고 게임·운동이 목적인 사람'],
+               ['단독형 VR', '메타 퀘스트 3 512GB', '팬케이크 렌즈 · 2026-12-16 쿠팡 979,000원(5m 링크 케이블 포함)', '메타 퀘스트 3', '영화·가상 모니터·PC VR까지 오래 쓸 사람'],
+               ['액세서리', '퀘스트 3/3S 배터리 헤드 스트랩', '무게를 뒤로 나누고 사용 시간을 늘림 · 3S 호환 표시 확인', '퀘스트3 배터리 스트랩', '한 번에 두 시간 넘게 쓰는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>VR이 처음이고 게임이 목적이면 퀘스트 3S 128GB로 충분합니다. 영화나 글자를 보는 시간이 길거나, 게임도 넓고 선명한 화면으로 하고 싶으면 퀘스트 3으로 가세요.</b> 두 제품은 칩(스냅드래곤 XR2 2세대)과 메모리(8GB), 컨트롤러가 같고 할 수 있는 게임도 같습니다. 3S가 느린 제품이 아닙니다. 돈을 더 내고 얻는 것은 <b>더 선명하고 넓은 화면, 얇은 본체, 넉넉한 저장 공간</b>입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>처음 써 보고, 게임·운동 위주</td><td><b>3S 128GB</b></td><td>같은 게임을 공식가 기준 40만 7,000원 싸게</td></tr>
+<tr><td>영화·가상 모니터·웹 글자</td><td><b>퀘스트 3</b></td><td>같은 각도 안에 점이 25% 더 촘촘함</td></tr>
+<tr><td>가족이 번갈아 쓴다</td><td><b>퀘스트 3</b></td><td>렌즈 간격을 돌려서 맞춤. 3S는 3단계뿐</td></tr>
+<tr><td>3S 256GB를 고민 중</td><td><b>퀘스트 3도 비교</b></td><td>24만 2,000원 더 내면 저장 공간 두 배에 렌즈까지 바뀜</td></tr></table>
+<h2>화면 차이, 숫자로 보면</h2>
+<table class="gtab"><tr><th></th><th>퀘스트 3S</th><th>퀘스트 3</th></tr>
+<tr><td><b>렌즈</b></td><td>프레넬</td><td><b>팬케이크</b></td></tr>
+<tr><td><b>한쪽 눈 해상도</b></td><td>1832 × 1920</td><td><b>2064 × 2208</b></td></tr>
+<tr><td><b>선명도</b> (1도당 점 수)</td><td>약 20개</td><td><b>약 25개</b></td></tr>
+<tr><td><b>좌우로 보이는 넓이</b></td><td>약 96도</td><td><b>약 110도</b></td></tr>
+<tr><td><b>화면 주사율</b></td><td>최대 120Hz</td><td>최대 120Hz</td></tr></table>
+<p>곱해 보면 한쪽 눈의 점은 3S가 약 352만 개, 퀘스트 3이 약 456만 개로 <b>30%쯤 많습니다.</b> 그런데 실제로 크게 느끼는 것은 렌즈입니다. 프레넬은 동심원 홈이 파인 렌즈라 한가운데는 또렷하지만 가장자리로 갈수록 흐려지고, 밝은 글자 둘레에 빛 번짐이 보일 수 있습니다. 팬케이크는 가장자리까지 고르게 보입니다.</p>
+<p><b>그래서 용도에 따라 체감이 다릅니다.</b> 블록을 베거나 공을 치는 게임은 시선이 가운데에 머물러 차이가 작습니다. 자막, 웹페이지, 가상 모니터는 눈이 구석까지 움직이니 차이가 바로 보입니다. 영국 소비자 매체 위치(Which?)도 영화와 글 읽기는 퀘스트 3, 짧게 즐기는 용도는 3S를 권했습니다.</p>
+<h2>한국 가격: 2026년 4월에 크게 올랐습니다</h2>
+<table class="gtab"><tr><th></th><th>인상 전</th><th>지금 정상가</th><th>오른 금액</th></tr>
+<tr><td>3S 128GB</td><td>439,000원</td><td>550,000원</td><td>+111,000원</td></tr>
+<tr><td>3S 256GB</td><td>579,000원</td><td>715,000원</td><td>+136,000원</td></tr>
+<tr><td>퀘스트 3 512GB</td><td>729,000원</td><td>957,000원</td><td><b>+228,000원</b></td></tr></table>
+<p>2026년 4월 19일 인상 뒤로 두 제품의 간격이 더 벌어졌습니다. 예전에는 29만 원만 더 내면 3S 128GB에서 퀘스트 3으로 갈 수 있었는데 지금은 40만 7,000원입니다. 옛날 글이나 영상의 "조금 더 보태서 퀘스트 3"이라는 조언은 지금 가격에는 덜 맞습니다.</p>
+<p><b>사기 전에 공식 스토어 값도 꼭 같이 보세요.</b> 2026년 12월 16일에 확인하니 메타 공식 스토어가 <b>12월 24일까지 3S를 최저 495,000원</b>에 팔고 있었습니다. 같은 시각 쿠팡의 3S 128GB는 528,000원이었습니다. 할인이 끝나면 순서가 바뀔 수 있습니다.</p>
+<p><b>해외 직구 상품도 섞여 있습니다.</b> 쿠팡에는 값이 유난히 싸지만 도착이 열흘 넘게 걸리는 상품이 같이 나옵니다. 상품명이나 상세 설명에 <b>국내 정식 발매, 국내 공식 A/S</b>가 적혀 있는지 확인하세요.</p>
+<h2>액세서리까지 더한 총비용</h2>
+<div class="armchk"><p>필요한 것만 골라 보세요. 2026-12-16 메타 공식 스토어 정상가입니다(3S 256GB만 4월 인상 기사 기준).</p><label><input type="checkbox" id="qa"> 배터리 있는 엘리트 스트랩 (189,000원)</label><label><input type="checkbox" id="qb"> 휴대용 케이스 (109,000원)</label><label><input type="checkbox" id="qc"> PC 연결용 링크 케이블 (111,580원)</label><div id="qr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return n.toLocaleString('ko-KR')+'원'};function k(){var a=(g('qa').checked?189000:0)+(g('qb').checked?109000:0)+(g('qc').checked?111580:0);g('qr').innerHTML='<table class="gtab"><tr><th></th><th>본체</th><th>액세서리 포함</th></tr>'+[['3S 128GB',550000],['3S 256GB',715000],['퀘스트 3 512GB',957000]].map(function(x){return '<tr><td><b>'+x[0]+'</b></td><td>'+w(x[1])+'</td><td><b>'+w(x[1]+a)+'</b></td></tr>'}).join('')+'</table>'}['qa','qb','qc'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
+<p>처음부터 다 살 필요는 없습니다. 기본 스트랩으로 일주일 써 보고, 얼굴이 눌리면 스트랩을, PC 게임을 할 때 케이블을 사도 늦지 않습니다. PC 연결은 무선으로도 되니 <a href="/pro/tech/pc-vr-connection-gpu-guide/">PC VR 연결 방법 4가지</a>를 먼저 보세요.</p>
+<h2>저장 공간: 128GB로 될까</h2>
+<p>3S는 128GB와 256GB, 퀘스트 3은 512GB만 팝니다. 나중에 카드를 꽂아 늘릴 수 없으니 살 때 정해야 합니다. 게임 서너 개를 돌려 가며 하고, 안 하는 게임은 지우는 사람이면 128GB로 지낼 수 있습니다. 산 게임은 지워도 다시 받을 수 있습니다. 큰 게임을 여러 개 깔아 두거나 영화를 저장해 들고 다닐 사람은 256GB부터 보세요.</p>
+<p>3S를 128GB에서 256GB로 올리는 값은 16만 5,000원입니다. 거기서 24만 2,000원을 더 내면 512GB와 팬케이크 렌즈가 함께 옵니다. <b>256GB가 꼭 필요한 사람일수록 퀘스트 3과 나란히 놓고 볼 만합니다.</b></p>
+<h2>써 보면 걸리는 차이</h2>
+<table class="gtab"><tr><th></th><th>퀘스트 3S</th><th>퀘스트 3</th></tr>
+<tr><td><b>렌즈 간격</b></td><td>58·63·68mm 3단계</td><td><b>다이얼로 이어서 조절</b> (눈 사이 거리 53~75mm 대응)</td></tr>
+<tr><td><b>안경</b></td><td>들어 있는 간격 띄우개를 끼움</td><td><b>본체에서 바로 조절</b></td></tr>
+<tr><td><b>3.5mm 이어폰 단자</b></td><td>없음</td><td><b>있음</b></td></tr>
+<tr><td><b>어두운 방 손 인식</b></td><td><b>적외선 조명이 있어 유리</b></td><td>불리</td></tr>
+<tr><td><b>배터리</b> (메타 평균값)</td><td><b>약 2.5시간</b></td><td>약 2.2시간</td></tr>
+<tr><td><b>무게</b></td><td>514g</td><td>515g</td></tr>
+<tr><td><b>본체 두께</b></td><td>73.9mm</td><td><b>62.3mm</b></td></tr></table>
+<p><b>눈 사이 거리가 가장 중요합니다.</b> 안경점에서 안경을 맞출 때 재는 동공 간 거리가 이 값입니다. 58·63·68mm에서 멀수록 3S 화면이 흐리거나 눈이 피로할 수 있습니다. 60~61mm나 65~66mm처럼 중간에 걸리는 사람, 또는 성인과 청소년이 함께 쓰는 집은 퀘스트 3이 편합니다. 사기 전에 자기 숫자부터 확인하세요.</p>
+<p><b>무게는 같아도 느낌은 다릅니다.</b> 1g 차이지만 3S가 11.6mm 두꺼워 무게가 얼굴에서 더 멀리 나갑니다. Which? 평가자는 30분쯤 지나자 3S가 목에 더 무겁게 느껴졌다고 했습니다. 반면 테크어드바이저는 착용감이 거의 비슷했다고 했으니, 사람마다 차이가 있습니다.</p>
+<p><b>배터리는 둘 다 짧습니다.</b> 테크어드바이저의 시험에서는 둘 다 두 시간을 조금 넘겼고, 완전히 충전하는 데도 두 시간 안팎이 걸렸습니다. 영화 한 편을 보면 거의 끝난다고 생각하세요.</p>
+<h2>두 제품의 단점</h2>
+<p><b>3S.</b> 가장자리가 흐리고 이어폰 단자가 없습니다. 유선 이어폰을 쓰려면 USB-C 변환 어댑터가 필요합니다. 벗었을 때를 알아채는 센서도 없어 전원 버튼을 눌러 직접 재워야 하고, 잊으면 배터리가 줄어 있습니다.</p>
+<p><b>퀘스트 3.</b> 값이 가장 큰 단점입니다. 성능이 같아서 게임만 하는 사람은 40만 원어치 차이를 못 느낄 수 있습니다. 불을 끈 방에서는 손 인식이 자주 끊겼다는 평가도 있습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 새 모델이 곧 나오나요?</b> VR 전문 매체 VR.org는 2026년 12월 6일 글에서 퀘스트 4는 아직 발표되지 않았고, 퀘스트 3과 3S가 지금 메타의 주력 제품이라고 정리했습니다. 안경 모양의 다른 신제품은 2027년 봄 예정이지만 1,299.99달러라 이 두 제품의 대체품은 아닙니다.</p>
+<p><b>Q. 아이가 써도 되나요?</b> 메타 한국 안내에 따르면 <b>만 11세 미만은 사용할 수 없고</b>, 만 11~13세는 부모가 만들고 관리하는 계정이 필요합니다. 만 14세부터 본인 계정으로 씁니다. 선물하기 전에 나이를 먼저 확인하세요.</p>
+<p><b>Q. PC VR용으로는 무엇이 낫나요?</b> 연결 방법은 같습니다. PC가 좋을수록 화면을 선명하게 보내 주므로 퀘스트 3의 렌즈와 해상도가 더 값을 합니다. 그래픽카드가 낮다면 본체보다 PC가 먼저입니다.</p>
+<p><b>Q. 영화만 볼 건데 VR이 맞나요?</b> 누워서 화면만 크게 보고 싶다면 500g짜리 헤드셋보다 가벼운 AR 안경이 맞을 수 있습니다. <a href="/pro/tech/smart-glasses-vs-ar-glasses/">AI 스마트 글래스와 AR 안경 차이</a>를 보세요. 콘솔 VR까지 넓게 비교하려면 <a href="/pro/tech/vr-headset-guide/">VR 기기 고르는 법</a>에 정리했습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">가격: <a href="https://www.meta.com/kr/quest/shop-all/" rel="noopener nofollow" target="_blank">메타 한국 공식 스토어(2026-12-16 확인)</a>, <a href="https://www.bodnara.co.kr/bbs/article.html?num=212095" rel="noopener nofollow" target="_blank">보드나라 가격 인상 기사(2026-04-17)</a>. 3S 256GB의 715,000원은 이 기사 기준입니다. 나이: <a href="https://www.meta.com/kr/quest/parent-info/" rel="noopener nofollow" target="_blank">메타 부모 안내</a>. 사양과 평가: <a href="https://www.uploadvr.com/quest-3s-specs/" rel="noopener nofollow" target="_blank">업로드VR(2024-10-15)</a>, <a href="https://www.androidcentral.com/gaming/virtual-reality/meta-quest-3s-vs-quest-3" rel="noopener nofollow" target="_blank">안드로이드센트럴(2026-06-06 수정)</a>, <a href="https://tomshardware.com/virtual-reality/meta-quest-3s-review" rel="noopener nofollow" target="_blank">톰스하드웨어(2024-12-07)</a>, <a href="https://techradar.com/computing/virtual-reality-augmented-reality/meta-quest-3-vs-meta-quest-3s-which-meta-headset-is-right-for-you" rel="noopener nofollow" target="_blank">테크레이더(2024-10-02)</a>, <a href="https://www.techadvisor.com/article/2490328/meta-quest-3-vs-3s-review.html" rel="noopener nofollow" target="_blank">테크어드바이저(2024-11-19)</a>, <a href="https://www.which.co.uk/news/article/meta-quest-3-vs-3s-a3i1j1h4SpIL" rel="noopener nofollow" target="_blank">Which?(2026-01-12)</a>, <a href="https://vr.org/quest-3-vs-quest-3s" rel="noopener nofollow" target="_blank">VR.org(2026-12-06 수정)</a>. 퀘스트 3의 53~75mm는 맞출 수 있는 눈 사이 거리이고, 렌즈가 실제로 움직이는 범위는 58~71mm로 적은 매체도 있습니다. 쿠팡 가격은 2026-12-16 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
