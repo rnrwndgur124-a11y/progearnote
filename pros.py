@@ -1,7 +1,13 @@
 # 프로가 쓰는 것: 유튜버 장비·데스크 셋업·AI·VR 기기 인물 → 물건 → 출처 → 쿠팡 (게임 장비는 build.py)
 import json, os, glob, html
+try:
+    from pro_guides import GUIDES
+except Exception:
+    GUIDES = []
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+import datetime as _dt
+TODAY_G = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime('%Y-%m-%d')
 FIELD_ORDER = ['creator', 'desk', 'tech']
 ARCHIVED = ['golf', 'books', 'sports', 'beauty', 'fashion', 'study', 'work', 'music']  # 2026-12-15 사이트에서 내림, data/pros_archive/
 FIELD_COLOR = {'desk': '#2b59c3', 'tech': '#6b3fd6', 'golf': '#1f8a4c', 'books': '#7a4ce0', 'sports': '#e05a1f', 'beauty': '#e0467a', 'fashion': '#222', 'study': '#1f6fe0', 'creator': '#e0a21f', 'work': '#0f8f9a', 'music': '#b8325a'}
@@ -97,6 +103,7 @@ CSS = """
 .promos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 0 4px;scrollbar-width:none}
 .promo{scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;min-height:150px;padding:20px;border-radius:14px;color:#fff;justify-content:flex-end}
 .promo span{font-size:12px;font-weight:800;opacity:.8}.promo b{font-size:22px;line-height:1.25}.promo em{font-style:normal;font-size:13.5px;opacity:.85}
+.guide{max-width:760px;font-size:16.5px;line-height:1.8}.guide h2{font-size:21px;margin:28px 0 8px}.guide p{margin:0 0 14px}
 .srcb{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;padding:12px 16px;border-radius:12px;border:1px solid var(--ln2);background:var(--s1);margin:12px 0 18px;font-size:14px}
 .srcb .st{font-weight:800;color:var(--ac)}.srcb a{text-decoration:underline;text-underline-offset:3px}.srcb .sd{color:var(--mut)}
 """
@@ -131,12 +138,40 @@ def pages(shell, write, root, origin):
         pc = lambda p: f"<a class='pperson' href='{root}pro/{fd}/{p['slug']}/'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><b>{esc(p['name'])}</b><span>{esc(p['role'])}</span></div></a>"
         people = ''.join(f"<h3 class='rg'>{lbl} <span>{len(L)}명</span></h3><div class='plist'>{''.join(pc(p) for p in L)}</div>" for lbl, L in [('🇰🇷 국내', [p for p in f['people'] if p.get('region') == 'kr']), ('🌍 해외', [p for p in f['people'] if p.get('region') != 'kr'])] if L)
         allc = ''.join(item_card(it, root, p, fd) for p in f['people'] for it in p['items'])
+        gl = [g for g in GUIDES if g['field'] == fd]
+        gsec = (f"<section class='sec'><div class='sec-h'><div><h2>가이드</h2><p>실제로 쓰는 사람들의 장비로 정리한 고르는 법</p></div></div><div class='fcards'>" + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{g['slug']}/' style='--fc:{fc}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in gl) + "</div></section>") if gl else ''
         body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
-                f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께</p></div></div><div class='pgrid'>{allc}</div></section><section class='sec'>{NOTICE}</section></main>")
+                f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께</p></div></div><div class='pgrid'>{allc}</div></section>{gsec}<section class='sec'>{NOTICE}</section></main>")
         write(path, shell(f"{f['title']} — 프로가 실제로 쓰는 것 | 프로장비노트", f"{f['intro'][:140]}", path, body))
         urls.append(path)
         rows.append([path[len(root):], f['title'], f['name'], '', '분야', ''])
+    # 가이드 글
+    byslug = {(f['field'], p['slug']): (p, f['field']) for f in fields for p in f['people']}
+    allp = {p['slug']: (p, f['field']) for f in fields for p in f['people']}
+    for g in GUIDES:
+        fd = g['field']
+        if fd not in {f['field'] for f in fields}:
+            continue
+        fname = [f['name'] for f in fields if f['field'] == fd][0]
+        cards, seen = [], set()
+        for ps, nm in g['refs']:
+            if ps not in allp:
+                continue
+            p, pf = allp[ps]
+            for it in p['items']:
+                if (not nm or nm.split()[0] in it[1] or nm in it[1]) and (ps, it[1]) not in seen:
+                    seen.add((ps, it[1])); cards.append(item_card(it, root, p, pf))
+                    if not nm or len([c for c in seen if c[0] == ps]) >= 2:
+                        break
+        path = f"{root}pro/{fd}/{g['slug']}/"
+        body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(fname)}</a></div>"
+                f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {TODAY_G}</p>{g['body']}</article>"
+                + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>본인 사이트·영상·인터뷰 출처</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
+                + f"<section class='sec'>{NOTICE}</section></main>")
+        write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body))
+        urls.append(path)
+        rows.append([path[len(root):], g['title'].split(' — ')[0], g['desc'][:60], '', '가이드', ''])
     # 허브
     path = f"{root}pro/"
     fcards = ''.join(f"<a class='fcard' href='{root}pro/{f['field']}/' style='--fc:{FIELD_COLOR.get(f['field'], '#111')}'><i>{esc(f['name'][0])}</i><b>{esc(f['name'])}</b><span>{len(f['people'])}명 · {sum(len(p['items']) for p in f['people'])}개</span></a>" for f in fields)
