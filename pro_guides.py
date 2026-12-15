@@ -1115,3 +1115,141 @@ dict(slug='desk-cable-management-guide', field='desk', date='2026-12-15',
 <h2>확인한 자료</h2>
 <p class="mut">안전: <a href="https://www.kfpa.or.kr/webzine/202510/disaster8.html" rel="noopener nofollow" target="_blank">한국화재보험협회 웹진 113호(2025-10, 소방청 국가화재정보시스템 통계)</a>, <a href="https://www.lge.co.kr/support/solutions-20153187959242" rel="noopener nofollow" target="_blank">LG전자 콘센트·멀티탭 안내(2025-10-30)</a>, <a href="https://www.asiae.co.kr/en/article/2020031310093488459" rel="noopener nofollow" target="_blank">아시아경제 멀티탭 허용 용량</a>, <a href="https://eta-safety.lbl.gov/ergonomics/sit-stand-desk-wire-management" rel="noopener nofollow" target="_blank">로런스버클리 국립연구소 전동 책상 선 정리(2026-01-27 갱신)</a>. 제품: <a href="https://www.ikea.com/kr/en/p/signum-cable-trunking-horizontal-silver-colour-10200254" rel="noopener nofollow" target="_blank">이케아 시그눔</a>, <a href="https://www.ikea.com/kr/en/p/foersaesong-cable-management-tray-white-80573189" rel="noopener nofollow" target="_blank">이케아 푀르셰송</a>, <a href="https://www.gizmodo.jp/article/ikea-foersaesong/" rel="noopener nofollow" target="_blank">기즈모도 일본(2026-07-26)</a>, <a href="https://www.ikea.com/kr/en/p/idasen-desk-sit-stand-black-beige-s29280986" rel="noopener nofollow" target="_blank">이케아 이도센</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=312982" rel="noopener nofollow" target="_blank">컴퓨존 현대일렉트릭 HMP 시리즈(16A·250V)</a>. 케이블: <a href="https://monopricesupport.kayako.com/article/392-what-is-bend-radius-and-why-does-it-matter" rel="noopener nofollow" target="_blank">모노프라이스 굽힘 반지름(2025-07-08)</a>. 사용자: <a href="https://lucumr.pocoo.org/2020/5/24/my-standard-desktop/" rel="noopener nofollow" target="_blank">아르민 로나허(2020-05-24)</a>, <a href="https://www.pcworld.com/article/3190175/this-12-cable-tray-fixed-the-mess-behind-my-desk.html" rel="noopener nofollow" target="_blank">PCWorld(2026-07-22, 제휴 링크가 있는 기사)</a>, <a href="https://wesbos.com/uses" rel="noopener nofollow" target="_blank">웨스 보스</a>, <a href="https://maily.so/nomadcoders/posts/2qzpekqeo4x" rel="noopener nofollow" target="_blank">니꼬(2025-04-18)</a>. CC-9의 상판 두께와 무게는 쿠팡 상품 페이지 설명입니다. 화재 비율은 웹진 표의 건수(전기적 원인 752건)로 다시 계산해 맞춰 봤습니다. 선 길이와 조합 가격은 프로장비노트가 직접 계산했습니다.</p>'''),
 ]
+
+# ── 제품 1:1 비교 (게임) ── field='game' 은 /compare/<slug>/ 로 나간다. match: 이 제품을 쓰는 선수·장비 페이지에 링크를 건다(norm 이름 앞부분)
+GUIDES += [
+    dict(slug='logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro', field='game', kind='compare', date='2026-12-16', ko=('지슈라2', '바이퍼 V3 프로'), slot='mouse',
+         match=['logitechgproxsuperlight2', 'logitechsuperlight2', 'razerviperv3pro'],
+         title='지슈라2 vs 바이퍼 V3 프로 — 발로란트 프로는 바이퍼, CS2 프로는 지슈라2',
+         desc='최근 2년 프로 875명 기록으로 비교했습니다. 발로란트는 바이퍼 V3 프로 40명 대 지슈라2 21명, CS2는 10명 대 68명. 무게·배터리·가격 차이와 SE 모델까지 정리.',
+         refs=[],
+         buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · DPI 버튼 없음 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '손바닥을 얹어 잡거나 무선 충전 패드를 쓸 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로', '54g · 8,000Hz 수신기 포함 · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '손가락을 세워 잡고 가벼운 쪽을 원하는 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 1,000Hz 수신기 포함 · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '같은 모양을 더 싸게, 1,000Hz로 쓸 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>성능으로는 승부가 나지 않습니다. 손 모양과 쓰는 방식으로 고르세요.</b> 둘 다 프로가 대회에서 쓰는 마우스이고, 마우스 수백 개를 재는 RTINGS의 테스트 담당자도 둘 중 하나가 확실히 낫다고 말하지 않겠다고 썼습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>손바닥을 받쳐 주는 둥근 모양이 좋다</td><td><b>지슈라2</b></td><td>등이 낮고 옆면이 완만합니다</td></tr>
+<tr><td>손가락을 세워 잡고 가벼운 쪽이 좋다</td><td><b>바이퍼 V3 프로</b></td><td>6g 가볍고 뒤쪽이 솟아 손바닥 끝을 받칩니다</td></tr>
+<tr><td>충전선을 꽂기 싫다</td><td><b>지슈라2</b></td><td>무선 충전 패드(POWERPLAY, 별매)를 지원합니다</td></tr>
+<tr><td>1,000Hz로 충분하다</td><td><b>바이퍼 V3 프로 SE</b></td><td>무게가 같고 22,350원 쌉니다</td></tr></table>
+<h2>우리 데이터: 게임마다 이기는 쪽이 다르다</h2>
+<p>전체 숫자만 보면 지슈라2가 앞섭니다. 프로장비노트가 모은 프로 기록에서 2025년 이후 확인된 마우스는 875명분이고, 이 가운데 지슈라2가 <b>151명(17.3%)</b>, 바이퍼 V3 프로가 <b>65명(7.4%)</b>입니다. 그런데 게임별로 나누면 결과가 뒤집힙니다.</p>
+<table class="gtab"><tr><th>게임 (2025년 이후)</th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>
+<tr><td><b>발로란트</b> (196명)</td><td>21명 · 10.7%</td><td><b>40명 · 20.4%</b></td></tr>
+<tr><td><b>CS2</b> (195명)</td><td><b>68명 · 34.9%</b></td><td>10명 · 5.1%</td></tr>
+<tr><td><b>크로스파이어</b> (40명)</td><td><b>21명 · 52.5%</b></td><td>0명</td></tr>
+<tr><td><b>오버워치 2</b> (76명)</td><td><b>11명 · 14.5%</b></td><td>1명 · 1.3%</td></tr>
+<tr><td><b>레인보우 식스</b> (94명)</td><td><b>9명 · 9.6%</b></td><td>6명 · 6.4%</td></tr>
+<tr><td><b>에이펙스</b> (67명)</td><td><b>8명 · 11.9%</b></td><td>2명 · 3.0%</td></tr></table>
+<p>발로란트에서는 바이퍼 V3 프로가 약 두 배이고, CS2에서는 지슈라2가 약 일곱 배입니다. "프로가 많이 쓴다"는 말만 듣고 사면 내 게임과 반대로 고를 수 있습니다.</p>
+<p><b>그렇다고 게임이 마우스를 정해 주는 것은 아닙니다.</b> 감도를 보면 두 마우스 사용자가 거의 같습니다. 발로란트 eDPI(DPI×게임 감도) 중앙값은 <b>양쪽 모두 240</b>이고, CS2는 지슈라2 840, 바이퍼 V3 프로 820입니다. 팀 후원사나 동료의 영향도 섞여 있어서, 이 표는 "검증된 정도"로만 읽는 것이 안전합니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 색상·표기가 다른 같은 제품은 합치고, 모양이 다른 DEX·2c·SE는 뺐습니다. 사이트의 장비 페이지 숫자는 표기별로 따로 세어 조금 다를 수 있습니다. 감도 중앙값은 전체 기간, 발로란트 51명 대 45명, CS2 166명 대 22명 기준입니다.</p>
+<h2>스펙 비교</h2>
+<table class="gtab"><tr><th></th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>
+<tr><td><b>무게</b></td><td>공식 60g<br>RTINGS 실측 59.4g</td><td><b>공식 54g</b> (흰색 55g)<br>RTINGS 실측 53.8g</td></tr>
+<tr><td><b>길이×너비×높이</b></td><td>125 × 63.5 × 40mm</td><td>127.1 × 63.9 × 39.9mm</td></tr>
+<tr><td><b>센서</b></td><td>HERO 2 (44,000DPI)</td><td>Focus Pro 35K Gen-2 (35,000DPI)</td></tr>
+<tr><td><b>무선 최대 폴링</b></td><td>8,000Hz<br>(최신 펌웨어)</td><td>8,000Hz<br>(수신기 포함)</td></tr>
+<tr><td><b>클릭 수명(제조사)</b></td><td>7천만 회</td><td><b>9천만 회</b></td></tr>
+<tr><td><b>DPI 바꾸는 버튼</b></td><td>없음</td><td><b>바닥에 있음</b></td></tr>
+<tr><td><b>본체 저장 프로필</b></td><td><b>최대 5개</b></td><td>1개</td></tr>
+<tr><td><b>무선 충전 패드</b></td><td><b>지원</b> (패드 별매)</td><td>공식 안내 없음</td></tr>
+<tr><td><b>그립 테이프</b></td><td>들어 있음</td><td>들어 있음</td></tr></table>
+<p><b>크기는 거의 같습니다.</b> 길이 2.1mm, 너비 0.4mm, 높이 0.1mm 차이입니다. 손 크기 표로는 두 마우스를 가릴 수 없다는 뜻입니다. 차이는 숫자에 안 나오는 곡선에 있습니다. 지슈라2는 둥글고 완만해서 여러 방식으로 잡기 편하고, 바이퍼 V3 프로는 뒤쪽이 솟고 옆면이 평평합니다. 최근 두 제품을 비교한 더 가제티어도 바이퍼는 손가락을 세우는 쪽, 지슈라2는 손바닥을 얹는 쪽에 맞는다고 정리했습니다.</p>
+<h2>8,000Hz, 프로는 얼마나 쓸까</h2>
+<p>두 제품 모두 8,000Hz를 내세웁니다. 하지만 2025년 이후 기록에서 폴링 레이트까지 적힌 두 마우스 사용자 125명을 세어 보면 <b>1,000Hz가 64명(51%)</b>으로 가장 많고, 8,000Hz는 24명(19%)입니다. 나머지는 대부분 2,000~4,000Hz입니다.</p>
+<p>이유는 배터리로 짐작할 수 있습니다. 하루에 몇 시간 쓰는지 넣으면 며칠마다 충전해야 하는지 알려 줍니다.</p>
+<div class="armchk"><label>하루 사용 시간 <input id="mh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},A=[[1000,100,95],[2000,60,62],[4000,40,40],[8000,20,17]];function d(x){return x>=10?Math.round(x):Math.round(x*10)/10}function k(){var h=+g('mh').value;if(!(h>0&&h<=24)){g('mr').innerHTML='<p>1시간에서 24시간 사이로 넣어 주세요.</p>';return}g('mr').innerHTML='<table class="gtab"><tr><th>폴링 레이트</th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>'+A.map(function(a){return '<tr><td>'+a[0].toLocaleString('ko-KR')+'Hz</td><td>약 '+d(a[1]/h)+'일</td><td>약 '+d(a[2]/h)+'일</td></tr>'}).join('')+'</table>'}g('mh').addEventListener('input',k);k()})();</script>
+<p class="mut">지슈라2는 테크파워업 리뷰의 대략적인 사용 시간(100·60·40·20시간), 바이퍼 V3 프로는 레이저 공식 수치(95·62·40·17시간)를 하루 사용 시간으로 나눴습니다. 재는 방법이 달라 두 제품의 작은 차이에는 의미를 두지 마세요.</p>
+<p>하루 4시간이면 8,000Hz에서는 둘 다 <b>4~5일</b>마다, 1,000Hz에서는 <b>3주 넘게</b> 갑니다. 높은 폴링은 컴퓨터 CPU도 더 쓰기 때문에, 사양이 낮으면 프레임이 흔들릴 수 있습니다. 테크파워업이 잰 지슈라2의 클릭 지연은 1,000Hz 1.4ms, 8,000Hz 0.9ms로 <b>0.5ms 차이</b>였습니다. 먼저 1,000Hz로 쓰고, 게임 프레임이 넉넉할 때 올려 보세요. 설정 순서는 <a href="/guide/wireless-mouse-tips/">무선 게이밍 마우스 잘 쓰는 법</a>에 있습니다.</p>
+<h2>가격: 지금은 세 가지를 같이 보세요</h2>
+<table class="gtab"><tr><th>제품</th><th>2026-12-16 쿠팡</th><th>차이</th></tr>
+<tr><td><b>바이퍼 V3 프로 SE</b></td><td><b>126,650원</b> (쿠폰가)</td><td>1,000Hz 수신기. 8,000Hz는 수신기 별매</td></tr>
+<tr><td><b>지슈라2</b></td><td><b>136,840원</b></td><td>검정·흰색·핑크 같은 값</td></tr>
+<tr><td><b>바이퍼 V3 프로</b></td><td><b>149,000원</b></td><td>8,000Hz 수신기 포함</td></tr>
+<tr><td>바이퍼 V4 프로</td><td>220,570원 (회원 할인가)</td><td>49g, 1,000Hz에서 180시간</td></tr>
+<tr><td>PRO X2 SUPERSTRIKE</td><td>259,000원</td><td>61g, 클릭 방식이 다른 로지텍 상위 제품</td></tr></table>
+<p><b>SE가 눈에 띕니다.</b> 레이저 설명으로는 모양·코팅·무게가 V3 프로와 같고 기본 수신기만 1,000Hz입니다. 위에서 본 것처럼 프로도 절반은 1,000Hz로 씁니다. 나중에 8,000Hz가 궁금하면 수신기만 따로 사면 되지만, 그 값을 더하면 처음부터 V3 프로를 사는 편이 나을 수 있습니다.</p>
+<p><b>후속 제품은 기다릴 이유가 될까요?</b> 2026년에 확인된 프로 303명 가운데 SUPERSTRIKE는 35명으로 지슈라2(35명)와 벌써 같고, 바이퍼 V4 프로는 10명으로 V3 프로(16명)를 따라가는 중입니다. 다만 값이 7만~12만 원 더 비쌉니다. V4 프로는 V3 프로와 모양이 같으니, 5g과 배터리에 7만 원을 낼지만 정하면 됩니다.</p>
+<h2>두 제품의 단점</h2>
+<p><b>지슈라2.</b> DPI 버튼이 없어 게임 중에 바꾸려면 다른 버튼에 기능을 넣어야 합니다. RTINGS는 마감과 바닥 피트에서 바이퍼가 조금 낫다고 봤습니다. 예전 펌웨어라면 G HUB에서 업데이트해야 44,000DPI와 높은 폴링을 쓸 수 있습니다.</p>
+<p><b>바이퍼 V3 프로.</b> 유선으로 꽂으면 1,000Hz까지만 됩니다. 본체에 저장되는 프로필이 하나라 PC방이나 대회장처럼 컴퓨터를 옮겨 다니면 불편합니다. 손바닥을 완전히 얹는 사람에게는 옆면이 허전할 수 있습니다.</p>
+<p><b>공통.</b> 겉모양은 좌우 대칭이지만 옆 버튼이 왼쪽에만 있어 왼손잡이에게는 맞지 않습니다. 버튼이 많이 필요한 MMORPG나 사무용으로도 비싼 선택입니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 지슈라1을 쓰는데 바꿔야 하나요?</b> 크기가 같고 무게는 3g 차이입니다. 배터리나 클릭에 문제가 없다면 급하지 않습니다. 충전 단자가 USB-C로 바뀐 점이 매일 느끼는 가장 큰 차이입니다. <a href="/compare/logitech-g-pro-x-superlight-vs-logitech-g-pro-x-superlight-2/">지슈라1 vs 지슈라2 비교</a>에서 확인하세요.</p>
+<p><b>Q. 손이 작으면요?</b> 둘 다 길이 125mm가 넘는 큰 편이라, 이 둘 중에서 고르기보다 더 작은 마우스를 찾는 것이 맞습니다. <a href="/mouse-size/">내 손에 맞는 마우스 찾기</a>에 손 길이를 넣어 보세요.</p>
+<p><b>Q. 페이커는 어떤 마우스를 쓰나요?</b> 레이저가 페이커 이름을 붙인 바이퍼 V3 프로를 따로 팝니다. 같은 날 쿠팡 가격은 239,000원으로, 일반판보다 9만 원 비쌉니다. 롤 선수 장비는 <a href="/lol/">롤 프로 장비</a>에 출처와 함께 모았습니다.</p>
+<p><b>Q. 매장에서 무엇을 확인하면 되나요?</b> 평소 잡는 대로 쥐고 옆 버튼에 엄지가 바로 닿는지, 마우스를 들어 올릴 때 약지와 새끼손가락이 미끄러지지 않는지 두 가지만 보세요. 둘의 무게와 크기 차이보다 이쪽이 훨씬 크게 느껴집니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용자 수·감도·폴링: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 바이퍼 V3 프로</a>, <a href="https://www.razer.com/blog/we-built-the-razer-viper-v3-pro-se-for-a-reason-heres-why/" rel="noopener nofollow" target="_blank">레이저 블로그 V3 프로 SE(2026-01-30)</a>, <a href="https://www.razer.com/blog/razer-viper-v4-pro-same-trusted-shape-sharper-performance" rel="noopener nofollow" target="_blank">V4 프로와 V3 프로 비교(2026-05-15)</a>, <a href="https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse" rel="noopener nofollow" target="_blank">로지텍 공식</a>. 리뷰: <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/42437/59884" rel="noopener nofollow" target="_blank">RTINGS 비교와 담당자 댓글</a>, <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">테크파워업 지슈라2</a>, <a href="https://www.tomshardware.com/reviews/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">톰스하드웨어 지슈라2</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/razer-viper-v3-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어 바이퍼 V3 프로</a>, <a href="https://the-gadgeteer.com/2026/12/07/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/" rel="noopener nofollow" target="_blank">더 가제티어(2026-12-07)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='wooting-60he-vs-razer-huntsman-v3-pro-mini', field='game', kind='compare', date='2026-12-16', ko=('우팅 60HE', '헌츠맨 V3 프로 미니'), slot='keyboard',
+         match=['wooting60he', 'wootingwooting60he', 'razerhuntsmanv3promini'],
+         title='우팅 60HE vs 헌츠맨 V3 프로 미니 — 프로는 우팅, 한국에서 사기는 헌츠맨',
+         desc='최근 2년 프로 870명 중 우팅 60HE 계열 177명, 헌츠맨 V3 프로 미니 14명. 60HE 플러스·V2·8KHz 모델까지 실제 구매 가격, 스위치, CS2에서 꺼야 할 기능을 비교했습니다.',
+         refs=[],
+         buys=[['키보드', '레이저 헌츠맨 V3 프로 미니', '한글 배열(KR) · 2026-12-16 쿠팡 250,170원 · 무료반품', '레이저 헌츠맨 V3 프로 미니', '한글 배열과 빠른 배송이 필요한 사람'],
+               ['키보드', '레이저 헌츠맨 V3 프로 미니 8KHz', '2026년 10월 발표 · 2026-12-16 쿠팡 262,990원', '레이저 헌츠맨 V3 프로 미니 8KHz', '헌츠맨을 새로 살 사람 (일반판과 12,820원 차이)'],
+               ['키보드', '우팅 60HE+', '1,000Hz · 2026-12-16 쿠팡 285,000원 + 배송비 30,000원', '우팅 60HE 플러스', '프로가 가장 많이 쓴 모양을 더 싸게 살 사람'],
+               ['키보드', '우팅 60HE V2', '8,000Hz · 2026-12-16 쿠팡 347,890원 + 배송비 30,000원', '우팅 60HE V2', '스위치를 바꿔 끼우고 오래 쓸 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>프로를 따라 사면 우팅 60HE, 한국에서 편하게 사서 쓰려면 헌츠맨 V3 프로 미니입니다.</b> 게임에 필요한 핵심 기능은 같습니다. 둘 다 키를 얼마나 눌러야 입력되는지 0.1mm부터 정할 수 있고, 손가락을 살짝 떼는 순간 입력이 끊기는 래피드 트리거가 됩니다. 갈리는 곳은 <b>타건감, 부품 교체, 한글 배열, 배송비</b>입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th></tr>
+<tr><td>키에 한글이 적혀 있어야 하고 반품도 쉬워야 한다</td><td><b>헌츠맨 V3 프로 미니</b> (KR)</td></tr>
+<tr><td>스위치와 케이스를 바꿔 가며 오래 쓰고 싶다</td><td><b>우팅 60HE V2</b></td></tr>
+<tr><td>기능만 같으면 되고 우팅을 원한다</td><td><b>우팅 60HE+</b></td></tr>
+<tr><td>방향키가 필요하다</td><td>둘 다 아님 → <b>우팅 80HE</b>나 텐키리스</td></tr></table>
+<h2>우리 데이터: 우팅 177명, 헌츠맨 미니 14명</h2>
+<p>프로장비노트가 모은 기록에서 2025년 이후 확인된 키보드는 870명분입니다. 우팅 60HE 계열(60HE·60HE+·V2)은 <b>177명(20.3%)</b>으로 다섯 명 중 한 명입니다. 헌츠맨 V3 프로 미니는 <b>14명(1.6%)</b>이고, 텐키리스와 풀사이즈까지 헌츠맨 V3 프로를 다 더해도 31명입니다.</p>
+<table class="gtab"><tr><th>게임 (2025년 이후)</th><th>우팅 60HE 계열</th><th>우팅 80HE</th><th>헌츠맨 V3 프로 미니</th></tr>
+<tr><td><b>발로란트</b> (197명)</td><td><b>77명 · 39.1%</b></td><td>12명</td><td>12명 · 6.1%</td></tr>
+<tr><td><b>CS2</b> (194명)</td><td>17명 · 8.8%</td><td>14명</td><td>1명</td></tr>
+<tr><td><b>오버워치 2</b> (65명)</td><td><b>21명 · 32.3%</b></td><td>6명</td><td>0명</td></tr>
+<tr><td><b>에이펙스</b> (60명)</td><td><b>20명 · 33.3%</b></td><td>3명</td><td>0명</td></tr>
+<tr><td><b>레인보우 식스</b> (89명)</td><td>17명 · 19.1%</td><td>7명</td><td>1명</td></tr>
+<tr><td><b>osu!</b> (88명)</td><td>15명 · 17.0%</td><td>11명</td><td>0명</td></tr></table>
+<p><b>한국 선수만 보면 반대입니다.</b> 같은 기간 한국 선수는 헌츠맨 V3 프로 미니가 6명, 우팅 60HE 계열이 3명입니다. 다만 사람 수가 적고, 헌츠맨 6명은 모두 발로란트 선수이며 그중 4명은 같은 날(2025-03-04) 확인된 기록입니다. 팀이 같은 장비를 받았을 가능성이 있어 "한국 프로의 취향"이라고 부르기는 이릅니다.</p>
+<p><b>더 눈여겨볼 변화는 80HE입니다.</b> 우팅 80HE는 방향키가 있는 큰 모델인데, 확인된 프로 중 비율이 2024년 1.0%(726명 중 7명), 2025년 5.1%(574명 중 29명), 2026년 <b>12.8%</b>(296명 중 38명)로 올랐습니다. 60HE 계열은 같은 기간 19.6%, 20.6%, 19.9%로 제자리입니다. 60% 크기가 무조건 유리해서 쓰는 것은 아니라는 뜻입니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 표기가 다른 같은 제품을 합쳤습니다. 해마다 확인된 선수와 게임 구성이 달라 1~2%p 차이는 의미를 두지 않는 것이 좋습니다.</p>
+<h2>네 모델 비교</h2>
+<table class="gtab"><tr><th></th><th>우팅 60HE+</th><th>우팅 60HE V2</th><th>헌츠맨 V3 프로 미니</th><th>미니 8KHz</th></tr>
+<tr><td><b>스위치</b></td><td>자석축<br>(Lekker)</td><td>자석축<br>(Lekker Tikken)</td><td>아날로그 광축<br>(Gen-2)</td><td>아날로그 광축<br>(Gen-2, 윤활)</td></tr>
+<tr><td><b>입력 지점</b></td><td>0.1~4.0mm</td><td>0.1mm부터</td><td>0.1~4.0mm</td><td>0.1~4.0mm</td></tr>
+<tr><td><b>폴링</b></td><td>1,000Hz</td><td><b>8,000Hz</b></td><td>8,000Hz 미지원</td><td><b>8,000Hz</b></td></tr>
+<tr><td><b>스위치 교체</b></td><td>가능</td><td><b>가능</b></td><td>불가</td><td>공식 안내 없음</td></tr>
+<tr><td><b>케이스</b></td><td>플라스틱</td><td>플라스틱 또는 알루미늄</td><td>알루미늄 상판</td><td>알루미늄 상판</td></tr>
+<tr><td><b>설정</b></td><td colspan="2">웹 브라우저(Wootility)</td><td>시냅스 프로그램</td><td>시냅스·웹</td></tr>
+<tr><td><b>배열</b></td><td colspan="2">영문(미국·유럽식)</td><td><b>한글 배열 판매</b></td><td><b>한글 배열 판매</b></td></tr></table>
+<p><b>자석축과 광축은 무엇이 다를까요?</b> 자석축은 키 안의 자석이 가까워지는 정도를, 광축은 빛이 지나가는 양을 읽습니다. 둘 다 키가 얼마나 눌렸는지 연속으로 재기 때문에 게임에서 할 수 있는 일은 거의 같습니다. 차이는 부품입니다. 우팅은 호환되는 자석축을 사서 바꿔 끼울 수 있고(일반 기계식 축은 안 됩니다), RTINGS는 헌츠맨 V3 프로를 스위치 교체 불가로 표시했습니다.</p>
+<p>RTINGS는 우팅 쪽이 타건감과 정숙함에서 낫고 지연도 조금 짧다고 봤습니다. 그러면서 60HE V2와의 지연 차이는 <b>게임에서 느끼기 어렵다</b>고 덧붙였습니다. 레이저는 8KHz 모델의 평균 지연이 0.48ms라고 발표했지만, 자기 회사 시험이라 다른 리뷰의 측정값과 나란히 놓을 숫자는 아닙니다.</p>
+<h2>실제로 내는 돈</h2>
+<p>우팅은 쿠팡에서도 해외 판매자 상품이 많아 배송비가 따로 붙습니다. 상품값만 비교하면 틀립니다.</p>
+<table class="gtab"><tr><th>제품 (2026-12-16 쿠팡)</th><th>상품값</th><th>배송비</th><th>합계</th><th>도착 예정</th></tr>
+<tr><td><b>헌츠맨 V3 프로 미니 KR</b></td><td>250,170원</td><td>무료</td><td><b>250,170원</b></td><td>1~2일</td></tr>
+<tr><td><b>헌츠맨 미니 8KHz KR</b></td><td>262,990원</td><td>무료</td><td><b>262,990원</b></td><td>1~2일</td></tr>
+<tr><td><b>우팅 60HE+</b></td><td>285,000원</td><td>30,000원</td><td><b>315,000원</b></td><td>약 8일</td></tr>
+<tr><td><b>우팅 60HE V2 (일반)</b></td><td>347,890원</td><td>30,000원</td><td><b>377,890원</b></td><td>약 8일</td></tr></table>
+<p><b>헌츠맨과 60HE+는 64,830원, 60HE V2와는 127,720원 차이입니다.</b> 우팅 공식몰 가격은 60HE+ 154.99달러, V2 플라스틱 179.99달러로 이보다 낮습니다. 대신 배송비와 관세·부가세를 더해야 하고, 고장 나면 해외로 보내야 할 수 있습니다. 공식몰에서 마지막 결제 금액까지 확인한 뒤 비교하세요.</p>
+<p>헌츠맨을 산다면 일반판과 8KHz의 차이가 <b>12,820원</b>뿐입니다. 같은 조건이라면 윤활된 스위치가 들어간 8KHz 쪽이 낫습니다. 검색 결과에는 중국에서 오는 164,000원짜리 헌츠맨도 있었습니다. 배열과 보증, 판매자를 확인하기 전에는 같은 물건이라고 보지 마세요.</p>
+<h2>사자마자 할 설정</h2>
+<p><b>1. 헌츠맨은 래피드 트리거부터 켜기.</b> 레이저 안내에 따르면 공장 기본 프로필은 입력 지점 2.0mm에 <b>래피드 트리거가 꺼져 있습니다.</b> 다른 프로필을 만들어 켜야 비싼 값을 합니다.</p>
+<p><b>2. 이동 키만 얕게.</b> WASD부터 조절하고 나머지는 그대로 두세요. 모든 키를 0.1mm로 낮추면 손가락을 얹기만 해도 눌립니다. 우팅 60HE V2를 리뷰한 PC게이머 기자도 글을 쓸 때는 1.6mm로 썼습니다.</p>
+<p><b>3. CS2를 한다면 동시 입력 처리 기능 끄기.</b> A와 D를 같이 눌렀을 때 키보드가 하나를 대신 떼어 주는 기능입니다. 레이저는 스냅 탭, 우팅은 스내피 태피와 래피 스내피라고 부릅니다. 밸브는 2024년 8월 이런 자동 입력을 공식 서버에서 감지하고, 의심되면 <b>경기에서 내보낼 수 있다</b>고 발표했습니다.</p>
+<table class="gtab"><tr><th>덱서토의 CS2 시험 (2024-08)</th><th>결과</th></tr>
+<tr><td>헌츠맨 V3 프로 · 스냅 탭 켬</td><td><b>경기에서 쫓겨남</b></td></tr>
+<tr><td>헌츠맨 V3 프로 · 스냅 탭 끔, 래피드 트리거 켬</td><td>문제없음</td></tr>
+<tr><td>우팅 60HE · 래피드 트리거 켬</td><td>문제없음</td></tr></table>
+<p><b>래피드 트리거 자체는 문제가 없었습니다.</b> 다른 게임과 대회는 규칙이 다르고 바뀔 수 있으니, 대회에 나간다면 그 대회 규정을 먼저 확인하세요.</p>
+<h2>두 제품의 단점</h2>
+<p><b>우팅 60HE.</b> 배송비까지 더하면 비싸고 기다려야 합니다. 한글이 적힌 배열이 없어 보통 오른쪽 Alt를 한/영 키로 씁니다. PC게이머는 V2의 일부 키에서 울리는 소리가 난다고 지적했고, 래피드 트리거만 필요한 사람에게는 값이 아깝다고 봤습니다.</p>
+<p><b>헌츠맨 V3 프로 미니.</b> 스위치가 고장 나거나 마음에 안 들어도 바꿔 끼울 수 없습니다. 케이스를 바꾸는 재미도 적습니다. 일반판은 설정에 시냅스 프로그램이 필요합니다.</p>
+<p><b>공통.</b> 60% 배열이라 방향키, F1~F12, Delete가 따로 없습니다. Fn 키와 함께 눌러야 하므로 문서 작업이 많거나 F키를 쓰는 게임을 한다면 금방 불편해집니다. 무선도 안 됩니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 60HE+를 쓰는데 V2로 바꿀까요?</b> 급하지 않습니다. 우팅 스스로도 대부분에게는 큰 변화가 아닌 <b>조금씩 나아진 정도</b>라고 설명하고, 60HE+의 스위치만 바꿔도 꽤 가까워진다고 안내합니다.</p>
+<p><b>Q. 더 싼 래피드 트리거 키보드는 없나요?</b> 있습니다. 같은 날 쿠팡에서 스틸시리즈 Apex Pro Mini 영문판이 122,180원이었습니다. 원리와 가격대별 선택은 <a href="/guide/rapid-trigger-keyboard/">래피드 트리거 키보드란?</a>에 정리했습니다.</p>
+<p><b>Q. 이 키보드를 사면 실력이 오르나요?</b> 멈추는 동작이 빨라지는 데는 도움이 됩니다. 하지만 2025년 이후 확인된 프로의 절반 이상은 우팅도 헌츠맨 V3 프로도 아닌 다른 키보드를 씁니다. 마우스 감도와 책상 공간이 정리되지 않았다면 그쪽이 먼저입니다.</p>
+<p><b>Q. 텐키리스로 비교하고 싶어요.</b> <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-tkl/">우팅 60HE vs 헌츠맨 V3 프로 TKL</a>과 <a href="/best/keyboard/">프로 키보드 순위</a>를 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 제품: <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/product/wooting-60he" rel="noopener nofollow" target="_blank">우팅 60HE</a>, <a href="https://www.razer.com/eu-en/gaming-keyboards/razer-huntsman-v3-pro-mini" rel="noopener nofollow" target="_blank">레이저 헌츠맨 V3 프로 미니</a>, <a href="https://www.razer.com/newsroom/product-news/huntsman-v3-pro-mini-8khz" rel="noopener nofollow" target="_blank">8KHz 모델 발표(2026-10-01)</a>. 리뷰: <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-v2-vs-razer-huntsman-v3-pro-mini-tkl/101012/44990" rel="noopener nofollow" target="_blank">RTINGS V2 비교</a>, <a href="https://www.rtings.com/keyboard/tools/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini-tkl/34571/44990" rel="noopener nofollow" target="_blank">RTINGS 60HE 비교</a>, <a href="https://pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>. 게임 규칙: <a href="https://www.pcgamer.com/games/fps/valve-says-weve-decided-to-draw-a-clear-line-and-bans-snap-tap-keyboard-automation-from-counter-strike-2" rel="noopener nofollow" target="_blank">PC게이머 밸브 발표(2024-08-20)</a>, <a href="https://dexerto.com/tech/counter-strike-2-players-report-being-wrongly-kicked-for-input-automation-after-socd-update-2868830" rel="noopener nofollow" target="_blank">덱서토 시험(2024-08-20)</a>, <a href="https://wooting.io/post/rappy-snappy-tappy" rel="noopener nofollow" target="_blank">우팅 기능 설명(2024-08-28)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]

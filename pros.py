@@ -154,6 +154,20 @@ def pages(shell, write, root, origin):
     allp = {p['slug']: (p, f['field']) for f in fields for p in f['people']}
     for g in GUIDES:
         fd = g['field']
+        if fd == 'game':   # 게임 장비 1:1 비교 글 → /compare/<slug>/
+            path = f"{root}compare/{g['slug']}/"
+            a, b = g['ko']
+            others = ''.join(f"<a href='{root}compare/{o['slug']}/'>{esc(o['ko'][0])} vs {esc(o['ko'][1])}</a>" for o in GUIDES if o['field'] == 'game' and o is not g)
+            body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}compare/'>장비 비교</a> › {esc(a)} vs {esc(b)}</div>"
+                    f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g['date']}</p>{g['body']}</article>"
+                    f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{''.join(item_card(x, root) for x in g['buys'])}</div></section>"
+                    f"<section class='sec'><div class='chips'>{others}<a href='{root}compare/'>다른 장비 비교</a><a href='{root}best/{g['slot']}/'>프로 {'마우스' if g['slot'] == 'mouse' else '키보드' if g['slot'] == 'keyboard' else '모니터'} 순위</a></div></section><section class='sec'>{NOTICE}</section></main>")
+            ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00",
+                   "author": {"@type": "Organization", "name": "프로장비노트 편집팀", "url": f"{origin}{root}about/"}, "mainEntityOfPage": origin + path, "image": origin + root + "og.png"}]
+            write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body, ld=ld, keywords=f"{a} vs {b}, {a} {b} 비교, {a} 차이, {b} 차이"))
+            urls.append(path)
+            rows.append([path[len(root):], f"{a} vs {b} 비교", g['desc'][:60], '', '비교', ''])
+            continue
         if fd not in {f['field'] for f in fields}:
             continue
         fname = [f['name'] for f in fields if f['field'] == fd][0]

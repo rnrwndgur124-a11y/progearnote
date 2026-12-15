@@ -187,6 +187,23 @@ def user_sens_html(nm, users):
     return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들의 감도</h2><p>{('가장 많이 쓰는 DPI ' + str(d0[0]) + ' (' + str(round(d0[1] / sum(dp.values()) * 100)) + '%)') if d0 else ''}</p></div></div>"
             f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>사용 프로</th><th>이 마우스 사용자 eDPI 중앙값</th><th>게임 전체 중앙값</th></tr></thead><tbody>{tr}</tbody></table></div>{box}</section>") if tr else ''
 
+try:
+    from pro_guides import GUIDES as _PG
+    DEEP = [g for g in _PG if g['field'] == 'game']
+except Exception:
+    DEEP = []
+
+def deep_links(names):
+    """이 장비들을 다룬 심층 비교 글 링크(선수·장비·순위 페이지용)"""
+    ns = [norm(n) for n in names if n]
+    hit = [d for d in DEEP if any(n.startswith(m) for n in ns for m in d['match'])]
+    return ''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[d['slot']]} 비교</span><b>{esc(d['title'])}</b></a>" for d in hit)
+
+def deep_slot(k):
+    """순위 페이지용: 그 부위의 심층 비교 글"""
+    ds = [d for d in DEEP if d['slot'] == k]
+    return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 비교하기</h2></div></div><div class='gposts'>{''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[k]} 비교</span><b>{esc(d['title'])}</b></a>" for d in ds)}</div></section>" if ds else ''
+
 def cmp_links(nm):
     n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
     for k, a, b in globals().get('CMP_PAIRS', []):
@@ -197,7 +214,8 @@ def cmp_links(nm):
         if n in keys(a) or n in keys(b):
             other = b if n in keys(a) else a
             out.append(f"<a href='{ROOT}compare/{slug(a)}-vs-{slug(b)}/'>vs {esc(prod_ko(other))} 비교</a>")
-    return f"<section class='sec'><div class='sec-h'><div><h2>많이 비교하는 장비</h2></div></div><div class='chips'>{''.join(out)}</div></section>" if out else ''
+    dl = deep_links([nm])
+    return f"<section class='sec'><div class='sec-h'><div><h2>많이 비교하는 장비</h2></div></div>{f'<div class=gposts style=margin-bottom:12px>{dl}</div>' if dl else ''}<div class='chips'>{''.join(out)}</div></section>" if out or dl else ''
 
 def spec_html(nm):
     x = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
@@ -749,6 +767,8 @@ def player_page(p, by_mouse, teammates):
             set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 카메라·컨트롤러 설정</h2><p>{('확인 날짜 ' + esc(cam_.get('date', ''))) if cam_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>"
                         f"<div class='chips' style='margin-top:10px'><a href='{ROOT}{GAME_SHORT['rocketleague']}/camera/'>로켓 리그 프로 카메라 평균값 보기 →</a></div></section>")
     summary = ' '.join(parts)
+    _dl = deep_links([p['gear'][k]['full'] for k in ('mouse', 'keyboard', 'monitor') if k in p['gear']])
+    deep_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 장비, 사기 전에 비교하기</h2><p>같은 값대의 다른 제품과 나란히 놓고 봤어요</p></div></div><div class='gposts'>{_dl}</div></section>" if _dl else ''
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
     chair_html = ''
     if tc:
@@ -774,7 +794,7 @@ def player_page(p, by_mouse, teammates):
 <p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:#eceef2;font-size:15px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-{set_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{set_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
@@ -853,8 +873,8 @@ def home(all_ps, pages):
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
 <section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
-<div class="cta2" style="margin-top:12px"><a href="{ROOT}vote/"><b>🗳 이번 주 게이머 투표</b><span>내 마우스·주사율 투표하고 프로 자료와 비교</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>지슈라2 vs 바이퍼 V3 프로 등 20개</span></a></div>
-<div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>인기 장비 공식 스펙·프로 사용 수 1:1 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div>
+<div class="cta2" style="margin-top:12px"><a href="{ROOT}vote/"><b>🗳 이번 주 게이머 투표</b><span>내 마우스·주사율 투표하고 프로 자료와 비교</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>지슈라2 vs 바이퍼 V3 프로 등 21개</span></a></div>
+<div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>발로란트는 바이퍼, CS2는 지슈라2 · 가격·배터리까지 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div>
 <div class="cta2" style="margin-top:12px"><a href="{ROOT}edpi/"><b>🎯 내 감도는 프로 중 몇 %?</b><span>DPI·감도 넣으면 프로 {sum(len(v) for v in GEDPI.values()):,}명과 비교 · 감도 비슷한 프로 찾기</span></a><a href="{ROOT}sens/"><b>🔁 감도 변환기</b><span>발로란트↔CS2↔오버워치 감도 그대로 옮기기</span></a></div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로들이 가장 많이 쓰는 장비</h2><p>{tot:,}명 기준 부위별 1위와 2~4위</p></div><a class="more" href="{ROOT}best/mouse/">TOP 30 전체 →</a></div>{H_TOPS}</section>
 <section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
@@ -1065,7 +1085,7 @@ def best_page(k, all_ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
 <main class="wrap">{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
-<section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{fh}</main>"""
+<section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{fh}</main>"""
     title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머가 가장 많이 쓰는 {l} ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
@@ -1092,7 +1112,7 @@ def game_slot_page(gk, k, ps):
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 {l} 순위</h1>
 <p class="lead">{esc(g)} 프로 선수 {tot}명이 쓰는 {l}를 많이 쓰는 순서로 정리했습니다. 1위는 {esc(top[0][0])}입니다.</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
 <main class="wrap">{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
-{f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{fh}</main>"""
+{f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{g} {l} 추천 — 프로 {l} 순위 TOP 25 ({SITE})"
     desc = f"{g} 프로게이머 {tot}명이 쓰는 {l} 순위. 1위 {top[0][0]}" + (f", 2위 {top[1][0]}" if len(top) > 1 else '') + f". 한국 {g} 선수 {l}도 함께."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
@@ -1627,6 +1647,7 @@ def compare_pages(ps):
         nick_ = lambda n: (PRODUCT_KO.get(norm(n), '') or '').split(',')[0].strip() or prod_ko(n)
         ka, kb = nick_(a), nick_(b)
         sl = f"{slug(a)}-vs-{slug(b)}"; path = f"{ROOT}compare/{sl}/"
+        if sl in {d['slug'] for d in DEEP}: continue   # 심층 비교 글(pro_guides.py)이 대신 나간다
         ga = collections.Counter(GAMES[p['game']] for p in ua); gb = collections.Counter(GAMES[p['game']] for p in ub)
         ya = [int(p['date'][:4]) for p in ua if p['date'][:4].isdigit()]; yb = [int(p['date'][:4]) for p in ub if p['date'][:4].isdigit()]
         ra = sum(1 for y in ya if y >= int(TODAY[:4]) - 1); rb = sum(1 for y in yb if y >= int(TODAY[:4]) - 1)
@@ -1672,9 +1693,11 @@ def compare_pages(ps):
         out.append(path); links.append((path, ka, kb, k))
     if links:
         path = f"{ROOT}compare/"
+        deep = ''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{SLOT_KO[d['slot']]}</span><b>{esc(d['title'])}</b><span class='mut'>{esc(d['desc'])}</span></a>" for d in DEEP)
         lis = ''.join(f"<a class='gc' href='{u}' style='display:block'><div class='mut'>{SLOT_KO[k]}</div><div class='m'>{esc(x)} <span style='color:#ff4d5a'>vs</span> {esc(y)}</div></a>" for u, x, y, k in links)
         body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 장비 비교</div><h1>인기 장비 <em>1:1 비교</em></h1><p class="lead">많이 고민하는 장비 두 개를 공식 스펙과 프로 사용 기록으로 나란히 비교했습니다. 원하는 두 제품을 직접 고르려면 <a href="{ROOT}vs/">장비 비교 도구</a>를 쓰세요.</p></div></section>
-<main class="wrap"><section class="sec"><div class="gear">{lis}</div></section></main>"""
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>자세히 비교한 글</h2><p>프로 사용률·실제 가격·단점까지</p></div></div><div class="gposts">{deep}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>스펙으로 빠르게 비교</h2></div></div><div class="gear">{lis}</div></section></main>"""
         write(path, shell(f"인기 게이밍 장비 1:1 비교 — 지슈라2 vs 바이퍼 V3 프로 등 ({SITE})", "지슈라2 vs 바이퍼 V3 프로, 데스애더 V3 프로 vs V4 프로, XL2546K vs XL2566K 등 인기 게이밍 장비를 공식 스펙과 프로 사용자 수로 비교.", path, body, ld=[crumbs_ld([(SITE, ROOT), ("장비 비교", path)])], keywords="게이밍 마우스 비교, 지슈라2 바이퍼 비교, 데스애더 비교, 조위 모니터 비교"))
         out.append(path)
     return out
