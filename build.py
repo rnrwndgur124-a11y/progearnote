@@ -603,7 +603,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="{ROOT}style.css?v=11">{extra_head}{ldj}</head><body>
-<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}pro/"{' class="on"' if path == ROOT + "pro/" else ''}>프로가 쓰는 것</a><a href="{ROOT}pro/golf/"{on(ROOT+"pro/golf/")}>골프</a><a href="{ROOT}pro/books/"{on(ROOT+"pro/books/")}>대가의 책</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
 <div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
 {body}
@@ -815,12 +815,13 @@ def home(all_ps, pages):
     body = f"""<section class="hero"><div class="wrap"><span class="eyebrow"><b></b>매일 새벽 자동 갱신 · {TODAY[5:7].lstrip('0')}월 {TODAY[8:].lstrip('0')}일 기준</span>
 <h1>프로가 실제로 쓰는 것<br><em>출처까지 전부</em></h1>
 <a class="reveal" href="{gear_url(HM_NAME) or ROOT + 'best/mouse/'}">🏆 프로 마우스 1위 <b>{esc(HM_KO)}</b> · 10명 중 {HM_N}명이 씀 <span>보러 가기 →</span></a>
-<p class="lead">프로게이머 {tot:,}명의 마우스·키보드부터 PGA 우승자의 골프 클럽, 손흥민 축구화, 빌 게이츠 추천 책까지. 누가 언제 어디서 썼는지 출처를 달고, 같은 모델을 바로 찾아볼 수 있게 정리했어요.</p>
-<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="사람·물건 검색 (예: 페이커, 김주형, 빌 게이츠, 프로V1)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
+<p class="lead">프로게이머 {tot:,}명의 마우스·키보드·모니터부터 2천만 유튜버의 카메라·마이크, 세계적 개발자의 책상까지. 누가 언제 어디서 썼는지 출처를 달고, 같은 모델을 바로 찾아볼 수 있게 정리했어요.</p>
+<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="사람·장비 검색 (예: 페이커, 지슈라, MKBHD, 모니터)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
 <div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
 <main class="wrap">
-{PRO_HOME}
-<section class="sec"><div class="sec-h"><div><h2>프로게이머가 가장 많이 쓰는 장비</h2><p>7천여 명 실제 장비 기준 부위별 1·2위</p></div><a class="more" href="{ROOT}best/mouse/">랭킹 전체 →</a></div><div class="pgrid">{game_top_grid(all_ps)}</div></section>
+{PRO_HOME.split('<!--PROGRID-->')[0]}
+<section class="sec"><div class="sec-h"><div><h2>프로게이머가 가장 많이 쓰는 장비</h2><p>프로 {tot:,}명 실제 장비 기준 부위별 1·2위</p></div><a class="more" href="{ROOT}best/mouse/">랭킹 전체 →</a></div><div class="pgrid">{game_top_grid(all_ps)}</div></section>
+{PRO_HOME.split('<!--PROGRID-->')[-1]}
 <section class="sec" id="hotWrap" hidden><div class="sec-h"><div><h2>🔥 오늘 많이 보는 페이지</h2><p id="hotSub">방문자들이 지금 많이 보는 선수·장비</p></div></div><div class="hotl" id="hot"></div></section>
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>⭐ 즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>

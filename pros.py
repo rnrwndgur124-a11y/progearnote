@@ -1,9 +1,10 @@
-# 프로가 쓰는 것: 분야별(골프·책·…) 인물 → 물건 → 출처 → 쿠팡
+# 프로가 쓰는 것: 유튜버 장비·데스크 셋업·AI·VR 기기 인물 → 물건 → 출처 → 쿠팡 (게임 장비는 build.py)
 import json, os, glob, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIELD_ORDER = ['golf', 'books', 'sports', 'beauty', 'fashion', 'study', 'creator', 'work', 'music']
-FIELD_COLOR = {'golf': '#1f8a4c', 'books': '#7a4ce0', 'sports': '#e05a1f', 'beauty': '#e0467a', 'fashion': '#222', 'study': '#1f6fe0', 'creator': '#e0a21f', 'work': '#0f8f9a', 'music': '#b8325a'}
+FIELD_ORDER = ['creator', 'desk', 'tech']
+ARCHIVED = ['golf', 'books', 'sports', 'beauty', 'fashion', 'study', 'work', 'music']  # 2026-12-15 사이트에서 내림, data/pros_archive/
+FIELD_COLOR = {'desk': '#2b59c3', 'tech': '#6b3fd6', 'golf': '#1f8a4c', 'books': '#7a4ce0', 'sports': '#e05a1f', 'beauty': '#e0467a', 'fashion': '#222', 'study': '#1f6fe0', 'creator': '#e0a21f', 'work': '#0f8f9a', 'music': '#b8325a'}
 
 
 def esc(s):
@@ -60,10 +61,10 @@ def src_badge(s):
             f"<span class='sd'>{esc(s['date'])}</span></div>")
 
 
-PROMOS = [('golf', 'PGA 우승자의 골프백', '셰플러·매킬로이·김주형이 우승할 때 든 클럽', '#0f5132'),
-          ('books', '억만장자가 읽은 책', '빌 게이츠·머스크·버핏이 직접 추천', '#3b1f7a'),
-          ('sports', '세계 1등이 신는 신발', '손흥민 축구화부터 킵초게 마라톤화까지', '#7a2e0f'),
-          ('creator', '2천만 유튜버의 책상', 'MKBHD가 10년 쓴 의자·스피커', '#111111')]
+PROMOS = [('game', '프로게이머 6천여 명의 마우스', '발로란트·CS2·롤 프로가 가장 많이 쓰는 순위', '#111111', 'best/mouse/'),
+          ('game', '프로가 쓰는 모니터', '240Hz·360Hz, 프로 사용률 순위', '#1d2a44', 'best/monitor/'),
+          ('creator', '2천만 유튜버의 장비', 'MKBHD·피터 맥키넌이 직접 밝힌 카메라·마이크', '#7a4a00', 'pro/creator/'),
+          ('desk', '리눅스 창시자의 책상', '리누스 토르발스·DHH가 쓰는 PC·키보드', '#0f2f7a', 'pro/desk/')]
 
 NOTICE = "<p class='note'>이 페이지는 공개된 자료(대회 장비 공개·본인 발언·기사)를 정리한 비공식 정보입니다. 해당 인물·소속사·브랜드와 관계가 없으며, 광고나 추천을 받은 것이 아닙니다. 정보 수정·삭제 요청은 <a href='/contact/'>문의</a>로 보내 주세요.</p>"
 
@@ -116,10 +117,10 @@ def pages(shell, write, root, origin):
             names = ', '.join(it[1] for it in p['items'][:4])
             body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(f['name'])}</a></div>"
                     f"<div class='phead'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><h1>{esc(p['name'])}<span class='ak'>{esc(p['en'])}</span></h1><p class='mut' style='margin:4px 0 0'>{esc(p['role'])}<span class='rbadge'>{'국내' if p.get('region') == 'kr' else '해외'}</span></p></div></div>"
-                    f"<p class='psum'>{esc(p['summary'])}</p>{src_badge(p['src'])}<p class='mut'>정리 · 프로장비노트 편집팀 · 출처 확인일 {esc(p.get('checked', '2026-12-15'))} · 쿠팡 링크는 같은 모델 검색 결과로 연결되며 판매 상품의 세부 사양(로프트·샤프트·판본)은 다를 수 있습니다.</p>"
-                    f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} {'추천한 책' if fd == 'books' else '쓴 것'} {len(p['items'])}가지</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{cards}</div></section>"
+                    f"<p class='psum'>{esc(p['summary'])}</p>{src_badge(p['src'])}<p class='mut'>정리 · 프로장비노트 편집팀 · 출처 확인일 {esc(p.get('checked', '2026-12-15'))} · 쿠팡 링크는 같은 모델 검색 결과로 연결되며 판매 상품의 세부 사양·세대는 다를 수 있습니다.</p>"
+                    f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} 쓴 장비 {len(p['items'])}가지</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{cards}</div></section>"
                     f"<section class='sec'>{NOTICE}</section></main>")
-            kind = {'golf': '골프 클럽·볼', 'books': '추천 책', 'sports': '신발·장비', 'creator': '책상·촬영 장비'}.get(fd, '쓰는 물건')
+            kind = {'creator': '촬영·녹음 장비', 'desk': '책상·PC 장비', 'tech': '태블릿·전자기기'}.get(fd, '쓰는 장비')
             title = f"{p['name']}({p['en']}) {kind} — {', '.join(it[1] for it in p['items'][:2])} | 프로장비노트"
             desc = f"{p['name']} {p['role']}. {names} 등 {len(p['items'])}가지. 출처: {p['src']['outlet']} ({p['src']['date']})."
             write(path, shell(title, desc, path, body))
@@ -139,16 +140,24 @@ def pages(shell, write, root, origin):
     # 허브
     path = f"{root}pro/"
     fcards = ''.join(f"<a class='fcard' href='{root}pro/{f['field']}/' style='--fc:{FIELD_COLOR.get(f['field'], '#111')}'><i>{esc(f['name'][0])}</i><b>{esc(f['name'])}</b><span>{len(f['people'])}명 · {sum(len(p['items']) for p in f['people'])}개</span></a>" for f in fields)
-    body = (f"<main class='wrap' style='padding-top:28px'>{tabs('')}<h1>프로가 실제로 쓰는 것</h1><p class='lead'>게이머·골퍼·세계적 대가까지, 그 사람들이 직접 쓰거나 추천한 물건을 출처와 함께 모았습니다. 출처가 확인된 것만 올립니다.</p>"
+    body = (f"<main class='wrap' style='padding-top:28px'>{tabs('')}<h1>프로가 실제로 쓰는 것</h1><p class='lead'>프로게이머·유튜버·개발자가 직접 쓴다고 밝힌 게임 장비, 촬영·녹음 장비, 책상 장비, 전자기기를 출처와 함께 모았습니다. 출처가 확인된 것만 올립니다.</p>"
             f"<section class='sec' style='padding-top:6px'><div class='fcards'><a class='fcard' href='{root}' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 장비</span></a>{fcards}</div></section><section class='sec'>{NOTICE}</section></main>")
-    write(path, shell("프로가 실제로 쓰는 것 — 골프·책·게임 분야별 | 프로장비노트", "프로 골퍼, 세계적 대가, 프로게이머가 실제로 쓰거나 추천한 물건을 출처와 함께 정리.", path, body))
+    write(path, shell("프로가 실제로 쓰는 것 — 게임·유튜버·데스크·전자기기 | 프로장비노트", "프로게이머·유튜버·개발자가 실제로 쓰는 게임 장비, 촬영 장비, 책상 장비, 전자기기를 출처와 함께 정리.", path, body))
     urls.append(path)
     # 첫 화면 블록
     ppl = [(p, f['field']) for f in fields for p in f['people']]
     feat = [(p, fd, p['items'][i]) for i in range(3) for p, fd in ppl if i < len(p['items'])][:16]
     have = {f['field'] for f in fields}
-    promos = ''.join(f"<a class='promo' href='{root}pro/{k}/' style='background:{c}'><span>기획전</span><b>{esc(t)}</b><em>{esc(d)}</em></a>" for k, t, d, c in PROMOS if k in have)
-    home = (f"<div class='promos'>{promos}</div><section class='sec'><div class='sec-h'><div><h2>프로가 실제로 쓰는 것</h2><p>골퍼·대가 분야 새로 열림 · 출처 확인된 것만</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
-            f"<div class='fcards' style='margin-bottom:16px'><a class='fcard' href='{root}#games' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 7천여 명</span></a>{fcards}</div>"
+    promos = ''.join(f"<a class='promo' href='{root}{u}' style='background:{c}'><span>기획전</span><b>{esc(t)}</b><em>{esc(d)}</em></a>" for k, t, d, c, u in PROMOS if k == 'game' or k in have)
+    home = (f"<div class='promos'>{promos}</div><!--PROGRID--><section class='sec'><div class='sec-h'><div><h2>유튜버·개발자가 실제로 쓰는 장비</h2><p>촬영·녹음 장비, 책상, 전자기기 · 출처 확인된 것만</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
+            f"<div class='fcards' style='margin-bottom:16px'><a class='fcard' href='{root}#games' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 6천여 명</span></a>{fcards}</div>"
             f"<div class='pgrid'>{''.join(item_card(it, root, p, fd) for p, fd, it in feat)}</div></section>")
+    for fd in ARCHIVED:
+        try:
+            d = json.load(open(os.path.join(HERE, 'data', 'pros_archive', fd + '.json'), encoding='utf-8'))
+        except Exception:
+            continue
+        for old in [f"{root}pro/{fd}/"] + [f"{root}pro/{fd}/{p['slug']}/" for p in d['people']]:
+            to = f"{root}pro/"
+            write(old, f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>프로장비노트</title><meta name="robots" content="noindex"><link rel="canonical" href="{origin}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">프로가 쓰는 것으로 이동</a></body></html>')
     return urls, rows, home
