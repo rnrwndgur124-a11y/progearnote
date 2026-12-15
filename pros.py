@@ -112,6 +112,18 @@ CSS = """
 """
 
 
+
+def _early_buys(body, buys, root):
+    """결론 표 바로 뒤에 구매 버튼 묶음을 한 번 더 (본문 맨 아래까지 안 내려가도 되게)"""
+    if not buys or '</table>' not in body:
+        return body
+    i = body.find('</table>') + len('</table>')
+    if i > len(body) * 0.6:
+        return body
+    blk = ("<div class='qbuy'><p class='qbuy-h'>이 글의 제품, 쿠팡에서 바로 가격 확인</p><div class='pgrid'>"
+           + ''.join(item_card(x, root) for x in buys[:4]) + "</div></div>")
+    return body[:i] + blk + body[i:]
+
 def pages(shell, write, root, origin):
     """페이지를 쓰고 (urls, search_rows, home_html) 반환"""
     fields = load_fields()
@@ -159,7 +171,7 @@ def pages(shell, write, root, origin):
             a, b = g['ko']
             others = ''.join(f"<a href='{root}compare/{o['slug']}/'>{esc(o['ko'][0])} vs {esc(o['ko'][1])}</a>" for o in GUIDES if o['field'] == 'game' and o is not g)
             body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}compare/'>장비 비교</a> › {esc(a)} vs {esc(b)}</div>"
-                    f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g['date']}</p>{g['body']}</article>"
+                    f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g['date']}</p>{_early_buys(g['body'], g['buys'], root)}</article>"
                     f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{''.join(item_card(x, root) for x in g['buys'])}</div></section>"
                     f"<section class='sec'><div class='chips'>{others}<a href='{root}compare/'>다른 장비 비교</a><a href='{root}best/{g['slot']}/'>프로 {'마우스' if g['slot'] == 'mouse' else '키보드' if g['slot'] == 'keyboard' else '모니터'} 순위</a></div></section><section class='sec'>{NOTICE}</section></main>")
             ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00",
@@ -183,7 +195,7 @@ def pages(shell, write, root, origin):
                         break
         path = f"{root}pro/{fd}/{g['slug']}/"
         body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(fname)}</a></div>"
-                f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g.get('date', '2026-12-15')}</p>{g['body']}</article>"
+                f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g.get('date', '2026-12-15')}</p>{_early_buys(g['body'], g.get('buys', []), root)}</article>"
                 + (f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>쿠팡에서 같은 종류의 제품을 비교해 보세요</p></div></div><div class='pgrid'>{''.join(item_card(b, root) for b in g.get('buys', []))}</div></section>" if g.get('buys') else '')
                 + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>본인 사이트·영상·인터뷰 출처</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
                 + f"<section class='sec'>{NOTICE}</section></main>")
