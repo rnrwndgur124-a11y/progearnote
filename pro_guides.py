@@ -2635,4 +2635,147 @@ GUIDES += [
 ]
 
 # 2026-12-16 검색어 기반(서치콘솔): 한국 오버워치 프로 감도
-GUIDES += [dict(**{"slug": "overwatch-korean-pro-sensitivity", "field": "game", "kind": "report", "games": ["overwatch"], "slot": "mouse", "date": "2026-12-16", "title": "한국 오버워치 프로 감도 모음 — 스큐드·쪼낙·선준·매그·립 DPI·eDPI", "desc": "한국 오버워치 프로 95명 감도를 직접 집계했습니다. eDPI 중앙값 4160, 800 DPI가 58%. 스큐드·선준·쪼낙·매그·립 등 선수별 DPI·감도·마우스와 기록 날짜.", "kw": "오버워치 프로 감도, 한국 오버워치 프로 감도, 스큐드 감도, 쪼낙 감도, 선준 감도, 매그 감도, 립 감도, 오버워치 감도 추천", "links": [["ow/sens/", "오버워치 프로 감도 모음(전 세계)"], ["ow/mouse/", "오버워치 프로 마우스 순위"], ["sens/", "감도 변환기"], ["edpi/", "내 감도는 프로 중 몇 %?"]], "buys": [["마우스", "로지텍 PRO X SUPERLIGHT 2", "60g · 한국 오버워치 프로가 가장 많이 써 온 지슈라의 2세대", "로지텍 PRO X SUPERLIGHT 2", "프로들이 오래 쓴 모양이 편한 사람"], ["마우스", "레이저 데스에더 V4 프로", "최근 한국 선수들이 많이 바꾼 오른손 인체공학 모델", "레이저 데스에더 V4 프로", "손바닥을 얹어 잡는 사람"], ["마우스", "로지텍 G403 HERO", "유선 · 스큐드 기록 마우스", "로지텍 G403 HERO", "유선에 무게감 있는 마우스를 원하는 사람"]], "body": "<h2>핵심 결론</h2>\n<p><b>한국 오버워치 프로 95명의 감도를 세어 보면 eDPI(DPI×감도) 중앙값은 4160입니다. 마우스를 약 33cm 움직이면 한 바퀴를 돕니다.</b> 전 세계 오버워치 프로 409명의 중앙값 4000와 거의 같습니다. DPI는 800을 쓰는 선수가 56명(58%)으로 가장 많고, 그다음이 1000(13명), 1600(11명)입니다.</p>\n<p>그래서 \"프로처럼\" 맞추고 싶다면 <b>800 DPI에 감도 5 안팎(eDPI 4000)</b>에서 시작해 손에 맞게 조금씩 바꾸는 것이 가장 무난합니다. 다만 같은 한국 프로 안에서도 가운데 80%가 eDPI 2800~8000로, 빠른 쪽과 느린 쪽이 두 배 넘게 차이 납니다. 정답 감도는 없다는 뜻입니다.</p>\n<h2>많이 찾는 한국 오버워치 프로 감도</h2>\n<p>이름을 누르면 그 선수의 마우스·키보드·모니터와 감도 기록 전체를 볼 수 있습니다. 날짜는 공개 기록 기준이라, 오래된 기록은 지금과 다를 수 있습니다.</p>\n<table class=\"gtab\"><tr><th>선수</th><th>DPI</th><th>감도</th><th>eDPI</th><th>한 바퀴</th><th>마우스</th><th>기록 날짜</th></tr>\n<tr><td><a href='/ow/skewed/'>김민석(skewed)</a></td><td>1600</td><td>2.25</td><td>3600</td><td>38.5cm</td><td>Logitech G403 HERO</td><td>2026-11-10</td></tr><tr><td><a href='/ow/seonjun/'>박선준(SeonJun)</a></td><td>2000</td><td>4.5</td><td>9000</td><td>15.4cm</td><td>Pulsar X2 CrazyLight Mini PRX Edition</td><td>2026-07-30</td></tr><tr><td><a href='/ow/jjonak/'>쪼낙(JJoNak)</a></td><td>1000</td><td>2</td><td>2000</td><td>69.3cm</td><td>Logitech G403</td><td>2019-08-04</td></tr><tr><td><a href='/ow/mag/'>김태성(Mag)</a></td><td>800</td><td>9</td><td>7200</td><td>19.2cm</td><td>Logitech G PRO Wireless</td><td>2018-01-19</td></tr><tr><td><a href='/ow/lip/'>립(LIP)</a></td><td>800</td><td>5.4</td><td>4320</td><td>32.1cm</td><td>Logitech G PRO X SUPERLIGHT</td><td>2024-09-05</td></tr><tr><td><a href='/ow/profit/'>프로핏(Profit)</a></td><td>800</td><td>8.25</td><td>6600</td><td>21.0cm</td><td>Logitech G PRO X SUPERLIGHT</td><td>2023-06-17</td></tr><tr><td><a href='/ow/shu/'>슈(shu)</a></td><td>800</td><td>5</td><td>4000</td><td>34.6cm</td><td>Razer DeathAdder V4 Pro</td><td>2026-03-06</td></tr><tr><td><a href='/ow/viol2t/'>바이올렛(Viol2t)</a></td><td>800</td><td>4</td><td>3200</td><td>43.3cm</td><td>Logitech G PRO X Superlight 2c</td><td>2025-12-23</td></tr><tr><td><a href='/ow/finn/'>오세진(FiNN)</a></td><td>800</td><td>5.2</td><td>4160</td><td>33.3cm</td><td>Razer Deathadder v4 Pro</td><td>2025-08-14</td></tr><tr><td><a href='/ow/jaewoo/'>김재우(JaeWoo)</a></td><td>800</td><td>6</td><td>4800</td><td>28.9cm</td><td>Logitech G Pro X Superlight 2</td><td>2026-03-28</td></tr><tr><td><a href='/ow/rexi/'>서재원(rexi)</a></td><td>800</td><td>5.2</td><td>4160</td><td>33.3cm</td><td>Razer Viper Mini</td><td>2026-06-30</td></tr><tr><td><a href='/ow/akie/'>박도윤(Akie)</a></td><td>1600</td><td>3</td><td>4800</td><td>28.9cm</td><td>Logitech PRO X SUPERLIGHT 2c</td><td>2026-07-10</td></tr><tr><td><a href='/ow/schwi/'>슈비(Schwi)</a></td><td>800</td><td>3.7</td><td>2960</td><td>46.8cm</td><td>ATK Dragonfly R1 ProMax</td><td>2026-02-18</td></tr><tr><td><a href='/ow/spectra/'>스펙트라(Spectra)</a></td><td>1000</td><td>8</td><td>8000</td><td>17.3cm</td><td>Razer Viper V3 Pro</td><td>2024-12-07</td></tr><tr><td><a href='/ow/vigilante/'>김준(vigilante)</a></td><td>800</td><td>5.5</td><td>4400</td><td>31.5cm</td><td>Razer Deathadder v3 Hyperspeed</td><td>2025-06-29</td></tr><tr><td><a href='/ow/fate/'>페이트(Fate)</a></td><td>1600</td><td>1.5</td><td>2400</td><td>57.7cm</td><td>Logitech G903</td><td>-</td></tr><tr><td><a href='/ow/carpe/'>카르페(Carpe)</a></td><td>900</td><td>3.12</td><td>2808</td><td>49.3cm</td><td>Logitech G PRO Wireless</td><td>2018-01-11</td></tr><tr><td><a href='/ow/gesture/'>제스처(Gesture)</a></td><td>800</td><td>7</td><td>5600</td><td>24.7cm</td><td>Logitech G PRO</td><td>2018-01-19</td></tr></table>\n<h2>최근 기록만 보면</h2>\n<p>2025년 이후 장비가 다시 확인된 한국 선수는 10명입니다. 이 중 마우스는 로지텍(지슈라2·2c, G403 HERO)과 레이저 데스에더 V4 프로·V3가 많고, 2023년까지 대부분이던 로지텍 지슈라(1세대)는 새 모델로 바뀌는 중입니다. 감도 중앙값은 4160로 예전과 같습니다. 마우스는 바뀌어도 손에 익은 감도는 잘 바꾸지 않는다는 뜻입니다.</p>\n<h2>내 감도와 비교하려면</h2>\n<p>다른 게임 감도를 오버워치로 옮기려면 <a href=\"/sens/\">감도 변환기</a>를, 내 감도가 프로 중 어디쯤인지 보려면 <a href=\"/edpi/\">eDPI 비교</a>를 쓰세요. 전 세계 프로 409명 표는 <a href=\"/ow/sens/\">오버워치 프로 감도 모음</a>에 있습니다.</p>\n<p class=\"mut\">자료: 프로장비노트가 <a href=\"https://liquipedia.net/\" rel=\"noopener nofollow\" target=\"_blank\">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 기준으로 직접 집계. 한 바퀴 거리는 오버워치 감도 계산식(감도 1 = 0.0066도)으로 계산한 값입니다.</p>"})]
+GUIDES += [dict(**{"slug": "overwatch-korean-pro-sensitivity", "field": "game", "kind": "report", "games": ["overwatch"], "slot": "mouse", "date": "2026-12-16", "title": "한국 오버워치 프로 감도 모음 — 스큐드·쪼낙·선준·매그·립 DPI·eDPI", "desc": "한국 오버워치 프로 95명 감도를 직접 집계했습니다. eDPI 중앙값 4160, 800 DPI가 58%. 스큐드·선준·쪼낙·매그·립 등 선수별 DPI·감도·마우스와 기록 날짜.", "kw": "오버워치 프로 감도, 한국 오버워치 프로 감도, 스큐드 감도, 쪼낙 감도, 선준 감도, 매그 감도, 립 감도, 오버워치 감도 추천", "links": [["ow/sens/", "오버워치 프로 감도 모음(전 세계)"], ["ow/mouse/", "오버워치 프로 마우스 순위"], ["sens/", "감도 변환기"], ["edpi/", "내 감도는 프로 중 몇 %?"]], "buys": [["마우스", "로지텍 PRO X SUPERLIGHT 2", "60g · 한국 오버워치 프로가 가장 많이 써 온 지슈라의 2세대", "로지텍 PRO X SUPERLIGHT 2", "프로들이 오래 쓴 모양이 편한 사람"], ["마우스", "레이저 데스에더 V4 프로", "56g · 슈(shu)·오세진(FiNN)이 쓰는 오른손 인체공학 모델", "레이저 데스에더 V4 프로", "손바닥을 얹어 잡는 사람"], ["마우스", "로지텍 G403 HERO", "유선 · 스큐드 기록 마우스", "로지텍 G403 HERO", "유선에 무게감 있는 마우스를 원하는 사람"]], "body": "<h2>핵심 결론</h2>\n<p><b>한국 오버워치 프로 95명의 감도를 세어 보면 eDPI(DPI×감도) 중앙값은 4160입니다. 마우스를 약 33cm 움직이면 한 바퀴를 돕니다.</b> 전 세계 오버워치 프로 409명의 중앙값 4000와 거의 같습니다. DPI는 800을 쓰는 선수가 56명(58%)으로 가장 많고, 그다음이 1000(13명), 1600(11명)입니다.</p>\n<p>그래서 \"프로처럼\" 맞추고 싶다면 <b>800 DPI에 감도 5 안팎(eDPI 4000)</b>에서 시작해 손에 맞게 조금씩 바꾸는 것이 가장 무난합니다. 다만 같은 한국 프로 안에서도 가운데 80%가 eDPI 2800~8000로, 빠른 쪽과 느린 쪽이 두 배 넘게 차이 납니다. 정답 감도는 없다는 뜻입니다.</p>\n<h2>많이 찾는 한국 오버워치 프로 감도</h2>\n<p>이름을 누르면 그 선수의 마우스·키보드·모니터와 감도 기록 전체를 볼 수 있습니다. 날짜는 공개 기록 기준이라, 오래된 기록은 지금과 다를 수 있습니다.</p>\n<table class=\"gtab\"><tr><th>선수</th><th>DPI</th><th>감도</th><th>eDPI</th><th>한 바퀴</th><th>마우스</th><th>기록 날짜</th></tr>\n<tr><td><a href='/ow/skewed/'>김민석(skewed)</a></td><td>1600</td><td>2.25</td><td>3600</td><td>38.5cm</td><td>Logitech G403 HERO</td><td>2026-11-10</td></tr><tr><td><a href='/ow/seonjun/'>박선준(SeonJun)</a></td><td>2000</td><td>4.5</td><td>9000</td><td>15.4cm</td><td>Pulsar X2 CrazyLight Mini PRX Edition</td><td>2026-07-30</td></tr><tr><td><a href='/ow/jjonak/'>쪼낙(JJoNak)</a></td><td>1000</td><td>2</td><td>2000</td><td>69.3cm</td><td>Logitech G403</td><td>2019-08-04</td></tr><tr><td><a href='/ow/mag/'>김태성(Mag)</a></td><td>800</td><td>9</td><td>7200</td><td>19.2cm</td><td>Logitech G PRO Wireless</td><td>2018-01-19</td></tr><tr><td><a href='/ow/lip/'>립(LIP)</a></td><td>800</td><td>5.4</td><td>4320</td><td>32.1cm</td><td>Logitech G PRO X SUPERLIGHT</td><td>2024-09-05</td></tr><tr><td><a href='/ow/profit/'>프로핏(Profit)</a></td><td>800</td><td>8.25</td><td>6600</td><td>21.0cm</td><td>Logitech G PRO X SUPERLIGHT</td><td>2023-06-17</td></tr><tr><td><a href='/ow/shu/'>슈(shu)</a></td><td>800</td><td>5</td><td>4000</td><td>34.6cm</td><td>Razer DeathAdder V4 Pro</td><td>2026-03-06</td></tr><tr><td><a href='/ow/viol2t/'>바이올렛(Viol2t)</a></td><td>800</td><td>4</td><td>3200</td><td>43.3cm</td><td>Logitech G PRO X Superlight 2c</td><td>2025-12-23</td></tr><tr><td><a href='/ow/finn/'>오세진(FiNN)</a></td><td>800</td><td>5.2</td><td>4160</td><td>33.3cm</td><td>Razer Deathadder v4 Pro</td><td>2025-08-14</td></tr><tr><td><a href='/ow/jaewoo/'>김재우(JaeWoo)</a></td><td>800</td><td>6</td><td>4800</td><td>28.9cm</td><td>Logitech G Pro X Superlight 2</td><td>2026-03-28</td></tr><tr><td><a href='/ow/rexi/'>서재원(rexi)</a></td><td>800</td><td>5.2</td><td>4160</td><td>33.3cm</td><td>Razer Viper Mini</td><td>2026-06-30</td></tr><tr><td><a href='/ow/akie/'>박도윤(Akie)</a></td><td>1600</td><td>3</td><td>4800</td><td>28.9cm</td><td>Logitech PRO X SUPERLIGHT 2c</td><td>2026-07-10</td></tr><tr><td><a href='/ow/schwi/'>슈비(Schwi)</a></td><td>800</td><td>3.7</td><td>2960</td><td>46.8cm</td><td>ATK Dragonfly R1 ProMax</td><td>2026-02-18</td></tr><tr><td><a href='/ow/spectra/'>스펙트라(Spectra)</a></td><td>1000</td><td>8</td><td>8000</td><td>17.3cm</td><td>Razer Viper V3 Pro</td><td>2024-12-07</td></tr><tr><td><a href='/ow/vigilante/'>김준(vigilante)</a></td><td>800</td><td>5.5</td><td>4400</td><td>31.5cm</td><td>Razer Deathadder v3 Hyperspeed</td><td>2025-06-29</td></tr><tr><td><a href='/ow/fate/'>페이트(Fate)</a></td><td>1600</td><td>1.5</td><td>2400</td><td>57.7cm</td><td>Logitech G903</td><td>-</td></tr><tr><td><a href='/ow/carpe/'>카르페(Carpe)</a></td><td>900</td><td>3.12</td><td>2808</td><td>49.3cm</td><td>Logitech G PRO Wireless</td><td>2018-01-11</td></tr><tr><td><a href='/ow/gesture/'>제스처(Gesture)</a></td><td>800</td><td>7</td><td>5600</td><td>24.7cm</td><td>Logitech G PRO</td><td>2018-01-19</td></tr></table>\n<h2>최근 기록만 보면</h2>\n<p>2025년 이후 장비가 다시 확인된 한국 선수는 10명입니다. 이 중 마우스는 로지텍(지슈라2·2c, G403 HERO)과 레이저 데스에더 V4 프로·V3가 많고, 2023년까지 대부분이던 로지텍 지슈라(1세대)는 새 모델로 바뀌는 중입니다. 감도 중앙값은 4160로 예전과 같습니다. 마우스는 바뀌어도 손에 익은 감도는 잘 바꾸지 않는다는 뜻입니다.</p>\n<h2>내 감도와 비교하려면</h2>\n<p>다른 게임 감도를 오버워치로 옮기려면 <a href=\"/sens/\">감도 변환기</a>를, 내 감도가 프로 중 어디쯤인지 보려면 <a href=\"/edpi/\">eDPI 비교</a>를 쓰세요. 전 세계 프로 409명 표는 <a href=\"/ow/sens/\">오버워치 프로 감도 모음</a>에 있습니다.</p>\n<p class=\"mut\">자료: 프로장비노트가 <a href=\"https://liquipedia.net/\" rel=\"noopener nofollow\" target=\"_blank\">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 기준으로 직접 집계. 한 바퀴 거리는 오버워치 감도 계산식(감도 1 = 0.0066도)으로 계산한 값입니다.</p>"})]
+
+# ── 검색어 기반 비교·스펙 글 (2026-12-16) ──
+GUIDES += [
+    dict(slug='razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro', field='game', kind='compare', date='2026-12-16', ko=('데스에더 V3 프로', '데스에더 V4 프로'), slot='mouse',
+         match=['razerdeathadderv3pro', 'razerdeathadderv4pro'],
+         title='데스에더 V3 Pro vs V4 Pro 차이 — 가격이 먼저면 V3, 8,000Hz를 쓸 거면 V4',
+         desc='무게 63g 대 56g(검정), 배터리 90시간 대 150시간, 휠·센서·수신기 차이와 국내 가격. V4 프로를 쓰는 프로 6명의 설정을 보니 8,000Hz를 켠 선수는 없었습니다.',
+         refs=[],
+         buys=[['마우스', '레이저 데스에더 V4 프로', '56g · 150시간 · 8,000Hz 수신기 포함 · 레이저 국내몰 정가 259,000원', '레이저 데스에더 V4 프로', '새로 사면서 높은 폴링과 긴 배터리를 원하는 사람'],
+               ['마우스', '레이저 데스에더 V3 프로', '63g · 90시간 · 1,000Hz 수신기 · 2026-12-16 가격비교 172,300원(검정)', '레이저 데스에더 V3 프로', '같은 모양을 더 싸게 쓰고 싶은 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 좌우 대칭형 · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '데스에더 모양에 꼭 매이지 않는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>모양과 크기는 같습니다. 달라진 것은 무게, 배터리, 휠, 그리고 상자에 든 수신기입니다.</b> 그래서 답은 "8,000Hz를 쓸 생각이 있는가"에서 갈립니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>1,000Hz면 되고 값이 중요한 사람</td><td><b>V3 프로</b></td><td>모양이 같고 오늘 확인한 값으로 8만 6천 원쯤 쌉니다</td></tr>
+<tr><td>8,000Hz를 쓸 사람</td><td><b>V4 프로</b></td><td>V3에 수신기를 더하면 24만 9천 원이라 값이 거의 같아집니다</td></tr>
+<tr><td>V3 프로가 멀쩡한 사람</td><td><b>그대로</b></td><td>리뷰 매체도 게임 결과가 달라지지는 않는다고 봤습니다</td></tr>
+<tr><td>휠이 말썽이거나 충전이 귀찮은 사람</td><td><b>V4 프로</b></td><td>휠이 광학식으로 바뀌고 1,000Hz에서 60시간 더 갑니다</td></tr></table>
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>V3 프로 (2022)</th><th>V4 프로 (2025)</th></tr>
+<tr><td><b>무게</b></td><td>검정 63g · 흰색 64g</td><td><b>검정 56g · 흰색 57g</b></td></tr>
+<tr><td><b>길이×너비×높이</b></td><td>128 × 68 × 44mm</td><td>128 × 68 × 44mm</td></tr>
+<tr><td><b>센서</b></td><td>Focus Pro 30K<br>750 IPS · 70G</td><td><b>Focus Pro 45K 2세대</b><br>900 IPS · 85G</td></tr>
+<tr><td><b>상자에 든 수신기</b></td><td>1,000Hz용<br>(8,000Hz 수신기는 별매)</td><td><b>8,000Hz용</b><br>(유선도 8,000Hz)</td></tr>
+<tr><td><b>배터리 1,000Hz</b></td><td>최대 90시간</td><td><b>최대 150시간</b></td></tr>
+<tr><td><b>배터리 8,000Hz</b></td><td>최대 17시간</td><td><b>최대 22시간</b></td></tr>
+<tr><td><b>스위치</b></td><td>광학 3세대 · 9천만 회</td><td>광학 4세대 · 1억 회</td></tr>
+<tr><td><b>휠</b></td><td>기계식</td><td><b>광학식</b></td></tr>
+<tr><td><b>옆 버튼</b></td><td>두 개가 붙어 있음</td><td>사이가 떨어져 있음</td></tr>
+<tr><td><b>본체 저장 프로필</b></td><td>1개</td><td>1개</td></tr></table>
+<p>숫자는 레이저 공식 자료, 휠과 옆 버튼 설명은 리뷰 매체 기준이고, 배터리는 제조사가 잰 최대 시간입니다. V4 프로는 출시 때 상자에 120시간으로 적혀 나왔다가 펌웨어 업데이트로 150시간이 되었습니다. 중고나 오래된 재고라면 업데이트부터 하세요. 인벤이 저울로 잰 값은 V3 프로 62g, V4 프로 56g으로 공식 표기와 거의 같았습니다. <b>7g은 500원짜리 동전(7.7g) 하나보다 조금 가벼운 무게입니다.</b></p>
+<h2>V4 프로를 쓰는 프로는 8,000Hz를 켤까</h2>
+<p>V4 프로의 가장 큰 자랑은 8,000Hz 수신기입니다. 그런데 프로장비노트 기록에서 V4 프로를 쓰는 선수 6명의 설정을 보면, 폴링 레이트가 적힌 5명 가운데 <b>3명이 1,000Hz, 2명이 2,000Hz</b>입니다. 4,000Hz나 8,000Hz를 쓰는 선수는 없습니다.</p>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>DPI</th><th>폴링</th><th>기록 날짜</th></tr>
+<tr><td><a href="/val/derke/">Derke</a></td><td>발로란트</td><td>400</td><td>2,000Hz</td><td>2025-08-20</td></tr>
+<tr><td><a href="/val/lar0k/">Lar0k</a></td><td>발로란트</td><td>400</td><td>1,000Hz</td><td>2026-01-29</td></tr>
+<tr><td><a href="/val/braso/">Braso</a></td><td>발로란트</td><td>400</td><td>1,000Hz</td><td>2026-03-26</td></tr>
+<tr><td><a href="/ow/shu/">슈(shu)</a></td><td>오버워치 2</td><td>800</td><td>기록 없음</td><td>2026-03-06</td></tr>
+<tr><td><a href="/ow/finn/">오세진(FiNN)</a></td><td>오버워치 2</td><td>800</td><td>1,000Hz</td><td>2025-08-14</td></tr>
+<tr><td><a href="/r6/sm1ss/">Sm1ss</a></td><td>레인보우 식스</td><td>1600</td><td>2,000Hz</td><td>2026-05-13</td></tr></table>
+<p>6명은 적은 숫자라 "프로는 다 이렇다"고 말할 수는 없습니다. 다만 <b>8,000Hz가 안 되면 손해라는 걱정은 내려놓아도 됩니다.</b> 폴링을 올리면 배터리가 150시간에서 22시간으로 줄고 컴퓨터 CPU도 더 씁니다.</p>
+<h2>데스에더 모양은 프로 사이에서 줄고 있다</h2>
+<p>살 때 알아 둘 흐름이 하나 있습니다. 발로란트와 CS2 프로 기록을 연도별로 세면 V3 프로의 자리를 V4 프로가 그대로 이어받지 못했습니다.</p>
+<table class="gtab"><tr><th>기록 연도 (발로란트+CS2)</th><th>V3 프로</th><th>V4 프로</th><th>바이퍼 V3 프로</th></tr>
+<tr><td>2023년 (524명)</td><td><b>40명 · 7.6%</b></td><td>-</td><td>0명</td></tr>
+<tr><td>2024년 (510명)</td><td>33명 · 6.5%</td><td>-</td><td>32명 · 6.3%</td></tr>
+<tr><td>2025년 (275명)</td><td>8명 · 2.9%</td><td>1명 · 0.4%</td><td><b>41명 · 14.9%</b></td></tr>
+<tr><td>2026년 (135명)</td><td>1명 · 0.7%</td><td>2명 · 1.5%</td><td><b>11명 · 8.1%</b></td></tr></table>
+<p>같은 회사의 좌우 대칭형 바이퍼 V3 프로가 나온 뒤 순서가 바뀌었습니다. 데스에더가 나쁜 마우스가 되었다는 뜻은 아닙니다. 오른손에 맞춰 기울고 등이 높은 모양이라, <b>손바닥을 얹어 잡는 사람에게는 여전히 맞고 손가락을 세우는 사람에게는 크다</b>는 취향의 문제입니다. 둘 사이에서 고민이면 <a href="/compare/razer-viper-v3-pro-vs-razer-deathadder-v4-pro/">바이퍼 V3 프로 vs 데스애더 V4 프로 스펙 비교</a>를 보세요.</p>
+<p class="mut">집계 방법: 선수마다 마지막으로 확인된 기록 하나만 셉니다. 같은 선수를 따라가며 센 것이 아니므로 V3 프로 사용자가 무엇으로 바꿨는지는 이 표로 알 수 없습니다. 예를 들어 <a href="/cs/niko/">NiKo</a>의 기록은 2025년 4월 V3 프로에 멈춰 있지만, 레이저는 NiKo가 그 무렵 대회에서 V4 시제품을 썼다고 밝혔습니다. 기록이 실제보다 늦을 수 있다는 뜻입니다.</p>
+<h2>가격: 수신기까지 더하면 이야기가 달라진다</h2>
+<table class="gtab"><tr><th>구성</th><th>확인한 가격</th></tr>
+<tr><td><b>V3 프로</b> (1,000Hz 수신기)</td><td>172,300원(검정) · 192,000원(흰색)</td></tr>
+<tr><td><b>V3 프로 + 하이퍼폴링 수신기 묶음</b></td><td>249,000원</td></tr>
+<tr><td><b>V4 프로</b> (8,000Hz 수신기 포함)</td><td>정가 259,000원 · 회원가 221,445원</td></tr>
+<tr><td>V4 프로 흰색 행사가</td><td>199,000원 (2026년 9월 G마켓, 쿠폰·카드 할인 포함)</td></tr></table>
+<p>V3 프로는 같은 이름이라도 8,000Hz 수신기를 함께 넣은 구성이 따로 팔립니다. <b>상품 이름에 '하이퍼폴링'이나 '8000Hz'가 있는지</b> 먼저 확인하고 값을 비교하세요.</p>
+<p class="mut">V3 프로는 가격비교 사이트 폴센트, V4 프로는 레이저 국내몰 화면을 2026-12-16에 확인했습니다. 레이저 국내몰의 V4 프로 검정은 이때 품절로 나왔습니다. 가격과 재고는 매일 바뀝니다.</p>
+<p>V4 프로는 이미 20만 원 아래로 내려온 적이 있습니다. 급하지 않으면 정가에 사기보다 <b>할인 행사를 기다리는 편</b>이 낫습니다. 사려는 날의 가격을 넣으면 어느 쪽이 싼지, 며칠마다 충전하는지 계산해 줍니다.</p>
+<div class="armchk"><label>V3 프로 가격(원) <input id="d3" type="number" min="0" step="1000" value="172300" inputmode="numeric" style="width:110px"></label><label>높은 폴링 수신기 추가금(원) <input id="dd" type="number" min="0" step="1000" value="76700" inputmode="numeric" style="width:110px"></label><label>V4 프로 가격(원) <input id="d4" type="number" min="0" step="1000" value="259000" inputmode="numeric" style="width:110px"></label><label>쓸 폴링 <select id="dz"><option value="1">1,000Hz</option><option value="8">8,000Hz</option></select></label><label>하루 사용 시간 <input id="dh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><div id="dr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};function k(){var a=+g('d3').value,x=+g('dd').value,b=+g('d4').value,z=g('dz').value,h=+g('dh').value;if(!(a>0&&b>0&&x>=0&&h>0&&h<=24)){g('dr').innerHTML='<p>가격과 사용 시간을 넣어 주세요.</p>';return}var t=z=='8'?a+x:a,p=z=='8'?[17,22]:[90,150],d=b-t,f=function(n){n=n/h;return n>=10?Math.round(n):Math.round(n*10)/10};g('dr').innerHTML='<table class="gtab"><tr><th></th><th>V3 프로</th><th>V4 프로</th></tr><tr><td>총비용</td><td>'+w(t)+'</td><td>'+w(b)+'</td></tr><tr><td>충전 간격</td><td>약 '+f(p[0])+'일</td><td>약 '+f(p[1])+'일</td></tr></table><p><b>'+(d<=0?'V4 프로가 '+(d<0?w(-d)+' 더 쌉니다. ':'같은 값입니다. ')+'V4를 고르세요.':d<=30000?'차이가 '+w(d)+'뿐입니다. 가볍고 오래 가는 V4 쪽이 낫습니다.':'V3 프로가 '+w(d)+' 쌉니다. 7g과 배터리에 그만큼 낼지 정하세요.')+'</b></p>'}['d3','dd','d4','dz','dh'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">충전 간격은 레이저 공식 최대 사용 시간을 하루 사용 시간으로 나눈 값입니다. 실제로는 더 짧을 수 있습니다.</p>
+<h2>써 본 사람들이 말한 차이</h2>
+<p><b>휠.</b> 독일 매체 하이제는 광학식 휠이 V3에서 나오던 반대로 굴러가거나 입력이 빠지는 문제를 줄이려는 변화라고 설명했습니다. 톰스하드웨어는 V3의 뻑뻑한 휠보다 가볍게 돈다고 적었습니다. 휠 클릭이나 무기 교체를 휠로 하는 사람에게는 무게보다 이 차이가 클 수 있습니다.</p>
+<p><b>겉면.</b> V3 프로는 살짝 거칠고, V4 프로는 더 매끈합니다. 인벤 리뷰어는 땀이 많은 손이면 착 달라붙는 느낌이 답답할 수 있다고 했고, 프로세팅스 리뷰어는 예전의 거친 쪽이 더 좋다고 했습니다. <b>사진으로는 알 수 없으니 매장에서 만져 볼 첫 번째 항목입니다.</b></p>
+<p><b>클릭 소리.</b> V4 프로가 더 또렷하고 높은 소리를 냅니다. PC게이머와 프로세팅스 모두 V3보다 크게 들린다고 했습니다.</p>
+<h2>두 제품의 단점</h2>
+<p><b>V3 프로.</b> 8,000Hz를 쓰려면 수신기를 따로 사야 하고, 그 값을 더하면 싸게 산 의미가 거의 없어집니다. 2022년 제품이라 오래된 재고일 수 있으니 제조일과 보증 기간을 확인하세요.</p>
+<p><b>V4 프로.</b> 비쌉니다. 톰스하드웨어는 편집자 추천을 주면서도 "V3 프로보다 아주 많이 좋지는 않다"는 점을 단점으로 적었습니다. 수신기가 지름 4.6cm쯤 되는 둥근 모양이라 노트북과 함께 들고 다니기도 번거롭습니다.</p>
+<p><b>공통.</b> 오른손 전용이고 블루투스가 없습니다. 너비 68mm로 큰 편이라 손이 작거나 손가락 끝으로만 잡으면 맞지 않습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 페이커 마우스는 어느 쪽인가요?</b> 레이저는 V4 프로를 페이커, NiKo와 함께 개발했다고 밝혔고, V3 프로에는 페이커 이름을 붙인 제품이 있습니다. 다만 페이커가 지금 대회에서 어떤 마우스를 쓰는지는 공개 자료로 확인되지 않아 단정하지 않습니다. 확인된 것만 <a href="/lol/">롤 프로 장비</a>에 모았습니다.</p>
+<p><b>Q. V3 프로에 V4 프로 수신기를 쓸 수 있나요?</b> 이 글을 쓰며 본 자료에서는 확인하지 못했습니다. 수신기만 따로 사기 전에 레이저 고객지원에 문의하세요.</p>
+<p><b>Q. 데스에더 V3 하이퍼스피드는 어떤가요?</b> 이름은 비슷하지만 다른 제품입니다. PC게이머는 높은 사양이 필요 없는 사람에게 V3 프로와 함께 값 대비 좋은 선택으로 꼽았습니다. 2025년 이후 기록에서도 프로 7명이 씁니다.</p>
+<p><b>Q. 매장에서 무엇을 보면 되나요?</b> 평소처럼 쥐고 새끼손가락이 바닥에 끌리지 않는지, 엄지로 옆 버튼 두 개를 따로 누를 수 있는지, 겉면이 미끄럽지 않은지 세 가지입니다. 손 크기부터 확인하려면 <a href="/mouse-size/">내 손에 맞는 마우스 찾기</a>를 쓰세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용자 수·설정: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/6130" rel="noopener nofollow" target="_blank">레이저 고객지원 V3 프로</a>, <a href="https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy" rel="noopener nofollow" target="_blank">레이저 V4 프로</a>. 리뷰: <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>, <a href="https://www.tomshardware.com/peripherals/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">PC게이머</a>, <a href="https://prosettings.net/reviews/razer-deathadder-v4-pro/" rel="noopener nofollow" target="_blank">프로세팅스</a>, <a href="https://heise.de/-10484147" rel="noopener nofollow" target="_blank">하이제</a>. 개발 과정: <a href="https://bbs.ruliweb.com/news/read/212847" rel="noopener nofollow" target="_blank">루리웹 미디어 브리핑 기사</a>. 가격: <a href="https://razerstore.co.kr/" rel="noopener nofollow" target="_blank">레이저 국내몰</a>, <a href="https://fallcent.com/" rel="noopener nofollow" target="_blank">폴센트</a>, <a href="https://bbs.ruliweb.com/market/board/600004/read/132132" rel="noopener nofollow" target="_blank">2026년 9월 행사</a>. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='superlight-2-weight-size', field='game', kind='report', games=['valorant', 'counterstrike'], slot='mouse', date='2026-12-16',
+         title='지슈라2 무게 60g, 리뷰 매체가 재니 58~60g — 지슈라1·슈퍼스트라이크·바이퍼와 크기 비교',
+         desc='지슈라2(G PRO X SUPERLIGHT 2) 무게는 공식 60g, 실측 58~60g. 크기는 125×63.5×40mm로 지슈라1·슈퍼스트라이크와 같습니다. 2026년 프로 177명의 마우스 무게와 비교해 보세요.',
+         kw='지슈라2 무게, 지슈라2 크기, 지슈라1 무게, 지슈라 무게, 슈퍼스트라이크 무게, 지슈라2c 무게, 바이퍼 V3 프로 무게, 게이밍 마우스 무게',
+         links=[['gear/logitech-g-pro-x-superlight-2/', '지슈라2를 쓰는 프로'], ['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['mouse-size/', '손 크기로 마우스 찾기'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 마우스 무게·감도']],
+         buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 125×63.5×40mm · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '가장 무난한 모양과 무게를 원하는 사람'],
+               ['마우스', '로지텍 PRO X SUPERLIGHT 2c', '51g · 118.4×61.2×38.6mm · 지슈라2보다 7mm쯤 짧음', '로지텍 PRO X SUPERLIGHT 2c', '지슈라2가 크거나 무겁게 느껴지는 사람'],
+               ['마우스', '레이저 바이퍼 V3 프로', '54g · 127.1×63.9×39.9mm · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '비슷한 크기에서 더 가벼운 쪽을 찾는 사람'],
+               ['마우스', '로지텍 PRO X2 SUPERSTRIKE', '61g · 지슈라2와 같은 크기 · 2026-12-16 쿠팡 259,000원', '로지텍 PRO X2 SUPERSTRIKE', '무게보다 클릭 속도를 바꾸고 싶은 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>지슈라2(로지텍 G PRO X SUPERLIGHT 2)의 무게는 공식 60g이고, 리뷰 매체가 저울로 재면 58~60g이 나옵니다. 크기는 길이 125mm, 너비 63.5mm, 높이 40mm입니다.</b> 지슈라1보다 3g 가볍고 크기는 같습니다.</p>
+<table class="gtab"><tr><th>궁금한 것</th><th>답</th></tr>
+<tr><td>지슈라1에서 바꾸면 가벼워진 게 느껴질까</td><td>3g 차이라 무게만 보고 바꿀 이유는 약합니다</td></tr>
+<tr><td>슈퍼스트라이크는 더 가벼운가</td><td>아닙니다. 61g으로 1g 무겁습니다</td></tr>
+<tr><td>확실히 더 가벼운 걸 원한다</td><td>지슈라2c(51g)나 바이퍼 V3 프로(54g)</td></tr>
+<tr><td>프로 기준으로 무거운 편인가</td><td>딱 가운데입니다. 2026년 프로 177명 중앙값도 60g입니다</td></tr></table>
+<h2>공식 무게와 저울로 잰 무게</h2>
+<p>같은 마우스인데 글마다 58g, 59g, 60g으로 다른 이유는 잰 제품과 저울이 달라서입니다. 테크파워업도 ±1g의 오차를 함께 적었습니다. 아래 값은 매체들이 공개한 것이며 저희가 잰 값이 아닙니다.</p>
+<table class="gtab"><tr><th>마우스</th><th>제조사 표기</th><th>매체 실측</th></tr>
+<tr><td><b>지슈라2</b></td><td><b>60g</b></td><td>테크파워업 약 58g · RTINGS 59.4g · LanOC 60g</td></tr>
+<tr><td>지슈라1</td><td>63g 미만</td><td>LanOC 62g</td></tr>
+<tr><td>바이퍼 V3 프로</td><td>54g (흰색 55g)</td><td>RTINGS 53.8g</td></tr>
+<tr><td>데스에더 V4 프로</td><td>56g (흰색 57g)</td><td>인벤 56g</td></tr>
+<tr><td>PRO X3 SUPERSTRIKE</td><td>61g</td><td>톰스하드웨어 59g</td></tr></table>
+<p>다섯 제품 모두 실측이 공식 표기와 2g 안쪽입니다. <b>상품 설명의 1~2g 차이로 마우스를 고르는 것은 의미가 없다</b>는 뜻입니다. 모두 충전선을 뺀 무게입니다.</p>
+<h2>크기 비교: 로지텍 세 제품은 겉 크기가 같다</h2>
+<table class="gtab"><tr><th>마우스</th><th>무게</th><th>길이×너비×높이(mm)</th><th>지슈라2와 차이</th></tr>
+<tr><td><b>지슈라2</b></td><td><b>60g</b></td><td><b>125 × 63.5 × 40</b></td><td>기준</td></tr>
+<tr><td>지슈라1</td><td>63g</td><td>125 × 63.5 × 40</td><td>크기 같음 · 3g 무거움</td></tr>
+<tr><td>PRO X2 SUPERSTRIKE</td><td>61g</td><td>125 × 63.5 × 40</td><td>크기 같음 · 1g 무거움</td></tr>
+<tr><td>지슈라2c</td><td>51g</td><td>118.4 × 61.2 × 38.6</td><td>9g 가벼움 · 7mm쯤 짧음</td></tr>
+<tr><td>지슈라2 DEX</td><td>60g</td><td>125.8 × 67.7 × 43.9</td><td>무게 같음 · 오른손 전용, 4mm쯤 넓고 높음</td></tr>
+<tr><td>바이퍼 V3 프로</td><td>54g</td><td>127.1 × 63.9 × 39.9</td><td>6g 가벼움 · 2mm 긺</td></tr>
+<tr><td>바이퍼 V4 프로</td><td>49g</td><td>V3 프로와 같은 모양</td><td>11g 가벼움</td></tr>
+<tr><td>데스에더 V4 프로</td><td>56g</td><td>128 × 68 × 44</td><td>4g 가벼움 · 오른손 전용, 더 넓고 높음</td></tr></table>
+<p class="mut">검정 기준입니다. 레이저 흰색은 1g 무겁습니다.</p>
+<p>지슈라1, 지슈라2, 슈퍼스트라이크는 세 변의 길이가 똑같습니다. RTINGS도 지슈라2와 슈퍼스트라이크는 모양과 크기가 같다고 정리했습니다. <b>지슈라1이 손에 맞았다면 뒤의 두 제품도 손에 맞는다</b>고 봐도 됩니다. 다만 무게가 실린 위치와 클릭 느낌은 다를 수 있습니다. 반대로 지슈라1이 컸다면 세대를 올려도 똑같이 큽니다. 그때는 2c를 보세요.</p>
+<h2>프로 3명 중 1명은 아직 이 모양을 쓴다</h2>
+<p>발로란트·CS2·에이펙스·오버워치 2·레인보우 식스 프로의 기록에서, 크기가 125×63.5×40mm로 같은 로지텍 네 제품(지슈라1·2, 슈퍼스트라이크 X2·X3)을 해마다 세었습니다.</p>
+<table class="gtab"><tr><th>기록 연도</th><th>지슈라1</th><th>지슈라2</th><th>슈퍼스트라이크<br>(X2+X3)</th><th>합계</th></tr>
+<tr><td>2023년 (675명)</td><td>309명</td><td>21명</td><td>0명</td><td><b>48.9%</b></td></tr>
+<tr><td>2024년 (617명)</td><td>151명</td><td>139명</td><td>1명</td><td><b>47.2%</b></td></tr>
+<tr><td>2025년 (401명)</td><td>58명</td><td>88명</td><td>1명</td><td><b>36.7%</b></td></tr>
+<tr><td>2026년 (252명)</td><td>22명</td><td>35명</td><td>31명</td><td><b>34.9%</b></td></tr></table>
+<p>2023년의 절반에서 줄었지만 2026년에도 3명 중 1명입니다. 그 안에서는 지슈라1이 빠지고 지슈라2와 슈퍼스트라이크가 비슷하게 나눠 가졌습니다. <b>1g 무거운 슈퍼스트라이크로 옮긴 선수가 이만큼 있다는 것은, 60g 근처에서는 프로도 1~2g보다 다른 것을 본다</b>는 신호로 읽을 수 있습니다.</p>
+<p class="mut">집계 방법: 선수마다 마지막으로 확인된 기록 하나만 셉니다. 해마다 새로 확인된 선수와 게임 비율이 달라 흐름으로만 읽어 주세요. 이름이 비슷한 2c와 DEX는 크기가 달라 뺐습니다.</p>
+<h2>내 마우스는 프로보다 무거울까</h2>
+<p>2026년에 장비가 확인된 프로 337명 가운데 마우스 무게를 확인할 수 있는 <b>177명</b>을 세면 112명(63%)이 56~63g에 모여 있습니다. 56g보다 가벼운 쪽은 50명, 70g이 넘는 쪽은 15명입니다. 지금 쓰는 마우스 무게를 넣어 보세요.</p>
+<div class="armchk"><label>내 마우스 무게(g) <input id="wg" type="number" min="20" max="200" step="1" value="63" inputmode="decimal" style="width:80px"></label><div id="wr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},D=[[47,14],[49,13],[51,5],[54,18],[56,4],[60,42],[61,35],[63,31],[74,1],[77,1],[80,4],[82,2],[83,2],[87.3,1],[90,1],[99,1],[121,2]],N=177;function k(){var v=+g('wg').value;if(!(v>=20&&v<=200)){g('wr').innerHTML='<p>20g에서 200g 사이로 넣어 주세요.</p>';return}var l=0,h=0,s=0;D.forEach(function(d){if(d[0]<v)l+=d[1];else if(d[0]>v)h+=d[1];else s+=d[1]});var d=Math.round((v-60)*10)/10;g('wr').innerHTML='<p>프로 177명 가운데 <b>더 가벼운 마우스 '+l+'명('+Math.round(l/N*100)+'%)</b>, 같은 무게 '+s+'명, 더 무거운 마우스 '+h+'명('+Math.round(h/N*100)+'%)입니다.</p><p>지슈라2(60g)와는 '+(d==0?'같은 무게입니다.':Math.abs(d)+'g 차이로 내 마우스가 '+(d>0?'무겁습니다.':'가볍습니다.'))+' '+(v>=75?'무게를 줄이면 차이가 느껴질 만한 구간입니다.':v>=56?'이미 프로 대부분과 같은 구간이라, 바꾼다면 무게보다 모양을 보세요.':'프로 중에서도 가벼운 쪽입니다.')+'</p>'}g('wg').addEventListener('input',k);k()})();</script>
+<p class="mut">무게는 제조사 표기값입니다. 무게를 확인하지 못한 제품을 쓰는 160명은 뺐으므로 프로 전체의 정확한 분포는 아닙니다.</p>
+<h2>무게로 고를 때 자주 하는 실수</h2>
+<p><b>작은 마우스와 가벼운 마우스를 헷갈리는 경우.</b> 지슈라2c는 가벼운 대신 작습니다. 손이 큰 사람이 무게만 보고 2c를 사면 손바닥이 뜹니다. 같은 크기에서 가볍게 가려면 바이퍼 V3 프로나 V4 프로 쪽입니다.</p>
+<p><b>가벼우면 무조건 잘 맞는다고 믿는 경우.</b> 가벼운 마우스는 움직이기 쉽지만 멈출 때 손이 더 일해야 합니다. 빠른 패드를 쓰는데 조준이 자꾸 지나친다면 마우스보다 패드나 감도를 먼저 바꾸는 편이 쌉니다. <a href="/sens/">감도 변환기</a>로 5~10%만 낮춰 보세요.</p>
+<p><b>붙이는 것의 무게를 빼먹는 경우.</b> 그립 테이프나 두꺼운 피트를 붙이면 무게가 늘어납니다. 60g과 58g을 놓고 고민했다면 테이프 한 장이 그 차이를 지울 수 있습니다. 저울이 있다면 붙인 뒤에 재 보세요.</p>
+<h2>지슈라2의 단점</h2>
+<p>무게는 이제 자랑이 아니라 평균입니다. 49~54g 제품이 늘면서 같은 값에 더 가벼운 선택지가 많아졌습니다. DPI 버튼이 없고, 지슈라1용으로 나온 피트는 아래쪽 모양이 바뀌어 맞지 않습니다. 손이 작으면 길이 125mm가 부담일 수 있습니다.</p>
+<h2>누구에게 맞을까</h2>
+<p><b>지슈라2가 맞는 사람</b>은 둥글고 낮은 모양을 편하게 느끼고, 프로 평균 무게면 충분한 사람입니다. <b>지슈라1을 쓰는 사람</b>은 배터리나 클릭에 문제가 없으면 그대로 쓰세요. 바꿀 이유는 3g이 아니라 USB-C 충전과 길어진 배터리입니다. <b>무게에 예민한 사람</b>은 지슈라2c, 바이퍼 V3 프로를 먼저 쥐어 보세요. 모양과 값까지 따지려면 <a href="/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/">지슈라2 vs 바이퍼 V3 프로</a> 글이 이어집니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 지슈라2 무게에 배터리가 포함되나요?</b> 네. 충전식 배터리가 안에 들어 있어 60g은 바로 쓰는 상태의 무게입니다. 충전선과 수신기는 빠져 있습니다.</p>
+<p><b>Q. 슈퍼스트라이크 X3는 몇 g인가요?</b> 로지텍 영국 페이지는 61g, 톰스하드웨어 실측은 59g입니다. 크기는 지슈라2와 같습니다. X2는 61g입니다.</p>
+<p><b>Q. 60g과 80g은 차이가 큰가요?</b> 20g이면 4분의 1입니다. 예전 지프로 무선(80g)에서 넘어온 사람이 "가볍다"고 느끼는 구간입니다. 60g과 63g의 차이와는 다릅니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">프로 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 기준으로 직접 집계. 공식 스펙: <a href="https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html" rel="noopener nofollow" target="_blank">로지텍 지슈라2</a>, <a href="https://www.logitechg.com/en-my/products/gaming-mice/pro-x2-superstrike-mouse.html" rel="noopener nofollow" target="_blank">PRO X2 SUPERSTRIKE</a>, <a href="https://www.logitechg.com/en-gb/shop/p/pro-x3-superstrike-mouse" rel="noopener nofollow" target="_blank">PRO X3 SUPERSTRIKE</a>, <a href="https://www.logitech.com/ko-kr/shop/p/pro-x-superlight-2c" rel="noopener nofollow" target="_blank">지슈라2c</a>(치수는 <a href="https://www.notebookcheck.net/Logitech-adds-a-compact-offering-to-its-Superlight-2-gaming-mouse-family.1118546.0.html" rel="noopener nofollow" target="_blank">노트북체크</a>), <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 바이퍼 V3 프로</a>. 실측: <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2/2.html" rel="noopener nofollow" target="_blank">테크파워업</a>, <a href="https://lanoc.org/review/input-devices/logitech-g-pro-x-superlight-2?showall=1" rel="noopener nofollow" target="_blank">LanOC</a>, <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/42437/59884" rel="noopener nofollow" target="_blank">RTINGS</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>. 가격은 2026-12-16 확인값이며 매일 바뀝니다. 프로장비노트가 직접 재거나 써 본 값은 아닙니다.</p>'''),
+]
