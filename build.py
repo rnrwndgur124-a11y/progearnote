@@ -703,7 +703,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {body}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=8" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -1048,7 +1048,7 @@ def static_pages():
 <h2>5. 이미지</h2><p>선수 사진, 팀 로고, 게임 공식 이미지는 쓰지 않습니다. 제품 사진은 판매처(쿠팡)가 제휴 파트너에게 제공하는 상품 이미지를 쓰고, 없는 경우 프로장비노트가 직접 그린 그림을 씁니다.</p>"""),
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
 <h2>브라우저에 저장되는 정보</h2><p>감도 변환기 값, 내 장비 찾기에서 고른 장비, 최근 본 선수 목록은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
-<h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 Google Firebase(Firestore)에 저장되며, 이름·IP 주소·기기 식별 정보는 저장하지 않습니다.</p>
+<h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 방문 수 집계 서비스(hitscounter.dev)와 Google 애널리틱스에 저장되며, 이 사이트는 이름·IP 주소·기기 식별 정보를 저장하지 않습니다.</p>
 <h2>Google 애널리틱스</h2><p>어떤 글이 도움이 되는지 알기 위해 Google 애널리틱스를 사용합니다. Google 애널리틱스는 쿠키로 방문 페이지, 머문 시간, 유입 경로, 대략적인 지역(시·도 수준), 기기·브라우저 종류, 외부 링크 클릭 같은 이용 정보를 수집하며, 이름·연락처는 수집하지 않습니다. 수집된 정보는 Google의 <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">개인정보처리방침</a>에 따라 처리되며, <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google 애널리틱스 차단 부가기능</a>이나 브라우저 쿠키 설정으로 수집을 거부할 수 있습니다.</p>
 <h2>광고와 쿠키</h2><p>이 사이트는 Google 애드센스 등 제3자 광고를 게재할 수 있습니다. Google을 포함한 제3자 공급업체는 쿠키를 사용해 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 게재할 수 있습니다. Google은 광고 쿠키를 사용해 이용자에게 맞춤 광고를 보여 줄 수 있으며, 이용자는 <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 제3자 공급업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>에서도 끌 수 있습니다.</p>
 <h2>제휴 링크</h2><p>"쿠팡 최저가 보기" 버튼은 쿠팡 파트너스 제휴 링크입니다. 이 링크를 통해 구매가 이루어지면 프로장비노트가 일정액의 수수료를 받으며, 구매자에게 추가 비용은 없습니다. 링크를 누르면 쿠팡의 개인정보처리방침이 적용됩니다.</p>
