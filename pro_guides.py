@@ -2202,3 +2202,92 @@ GUIDES += [
 <p class="mut">차이가 우연인지 보려고 같은 기록에서 무작위로 다시 뽑는 계산을 2,000번 했습니다. 늘어난 8개와 줄어든 8개는 제품마다 따로 본 95% 범위에 0이 들어 있지 않았습니다(예: XL2566X+ +9.5~+18.7, 지슈라 1세대 -21.3~-10.1). 다만 수백 가지 모델을 한꺼번에 비교해 차이가 큰 것만 골랐고, 여러 번 비교한 데 따른 보정은 하지 않았습니다. 그래서 일부는 우연히 커 보인 것일 수 있습니다. 특히 램주 마야 X(+1.2~+5.8)와 G640(-7.1~-0.4)은 0에 가까워 크기를 믿기는 어렵습니다. 표기만 다른 이름은 합쳤고, 아티산 제로는 소프트·엑스소프트·미드를 모두 더했습니다. 슈퍼스트라이크는 PRO X2만 셌고, 세대 없이 "G PRO X SUPERSTRIKE"로 적힌 3명과 PRO X3 4명은 뺐습니다. 제품이 나오기 전 날짜로 적힌 마우스 기록 4건(슈퍼스트라이크 3건, 바이퍼 V4 프로 1건)은 날짜가 잘못된 것으로 보고 뺐습니다. 은퇴했거나 쉬는 선수가 2026년 묶음에 12명 섞여 있습니다.</p>
 <p class="mut">제품 자료: <a href="https://www.tomshardware.com/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어 PRO X3(2026-11-04)</a>, <a href="https://www.techradar.com/computing/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 PRO X3(2026-10-14)</a>, <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>. 가격: <a href="https://prod.danawa.com/info/?pcode=104940059" rel="noopener nofollow" target="_blank">다나와 PRO X2</a>, <a href="https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0072110001" rel="noopener nofollow" target="_blank">하이마트 PRO X3</a>, <a href="https://www.lotteon.com/m/product/LO2618196585" rel="noopener nofollow" target="_blank">롯데ON 아티산 제로</a>, <a href="https://prod.danawa.com/info/?pcode=56059988" rel="noopener nofollow" target="_blank">다나와 우팅 80HE</a>.</p>'''),
 ]
+
+# ── 자체 데이터 리포트 5편: 주사율·화면 크기 ── 숫자는 tools/report_monitor.py 로 다시 셀 수 있다
+GUIDES += [
+    dict(slug='pro-monitor-refresh-rate-size', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='monitor', date='2026-12-16',
+         title='프로게이머 모니터 주사율·크기 — 2026년 기록 195명 중 55%가 360Hz 이상',
+         desc='다섯 게임 프로의 모니터 기록을 직접 집계했습니다. 360Hz 이상은 2024년 28.7%에서 2026년 54.9%로 늘었고, 27인치는 에이펙스 48%, 레식 35%입니다. 144Hz와 360Hz 실력 차이 실험, 내 프레임에 맞는 주사율 계산기 포함.',
+         kw='프로게이머 모니터 주사율, 프로게이머 모니터 크기, 발로란트 프로 주사율, CS2 프로 모니터, 360Hz 그래픽카드, 400Hz 모니터, 24인치 27인치 게이밍 모니터, QHD 게이밍 모니터 프로',
+         links=[('best/monitor/', '프로 모니터 순위'), ('setup/', '게임별 프로 해상도'), ('guide/240hz-vs-360hz/', '240Hz vs 360Hz 기초'), ('compare/zowie-xl2566k-vs-zowie-xl2546x/', 'XL2566K vs XL2546X'), ('guide/gaming-monitor-setup-checklist/', '새 모니터 설정 점검표'), ('report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'), ('pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트')],
+         buys=[['모니터', '델 에일리언웨어 AW2525HM', '24.5인치 FHD · 320Hz · 2026-12-16 델 공식몰 365,000원', '델 에일리언웨어 AW2525HM', '평균 프레임이 200~350쯤 나오는 사람'],
+               ['모니터', '벤큐 조위 XL2566X+', '24.1인치 FHD · 400Hz · DyAc 2 · 2026-12-16 쿠팡 1,087,000원', '벤큐 조위 XL2566X+', '발로란트·CS2에서 평균 400프레임을 넘기는 사람'],
+               ['모니터', '델 에일리언웨어 AW2726DM', '27인치급 QHD OLED · 240Hz · 2026-12-16 델 공식몰 목록 720,000원', '델 에일리언웨어 AW2726DM', '에이펙스·레식과 영화를 한 대로 즐길 사람'],
+               ['모니터', '델 에일리언웨어 AW2725D', '27인치급 QHD OLED · 280Hz · 2026-12-16 델 공식몰 목록 823,000원', '델 에일리언웨어 AW2725D', 'QHD에서도 240프레임을 넉넉히 넘기는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>올해 확인된 프로 195명 중 107명(54.9%)이 360Hz 이상을 씁니다. 2024년 기록에서는 28.7%였습니다. 크기는 게임마다 갈립니다.</b> 발로란트와 CS2는 거의 모두 24~25인치이고, 27인치는 에이펙스에서 절반 가까이, 레인보우 식스(레식)에서 3분의 1쯤 됩니다. </p>
+<p><b>그렇다고 360Hz를 사면 실력이 오르는 것은 아닙니다.</b> 2026년에 나온 101명 실험에서 144Hz와 360Hz의 성적은 뚜렷하게 다르지 않았습니다. 그래서 이 글은 내 컴퓨터가 내는 프레임만큼만 사는 쪽을 권합니다.</p>
+<table class="gtab"><tr><th>내 평균 프레임</th><th>고를 주사율</th><th>제품 예</th></tr>
+<tr><td>200 아래</td><td>지금 모니터 유지,<br>없다면 144~180Hz</td><td>모니터보다 게임 설정과 부품이 먼저</td></tr>
+<tr><td><b>200~359</b></td><td><b>240~320Hz</b></td><td>AW2525HM<br>(320Hz, 365,000원)</td></tr>
+<tr><td>360 이상</td><td>360~400Hz</td><td>XL2566X+<br>(400Hz, 1,087,000원)</td></tr>
+<tr><td>영화도 본다</td><td>QHD 240~280Hz</td><td>AW2726DM (720,000원)<br>AW2725D (823,000원)</td></tr></table>
+<h2>주사율: 240Hz에서 360·400Hz로</h2>
+<table class="gtab"><tr><th>확인된 해</th><th>200Hz<br>미만</th><th>200~<br>359Hz</th><th>360~<br>399Hz</th><th>400Hz<br>이상</th></tr>
+<tr><td><b>2021년</b><br>697명</td><td>16.9%</td><td><b>79.8%</b></td><td>3.3%</td><td>0명</td></tr>
+<tr><td><b>2023년</b><br>620명</td><td>9.8%</td><td><b>74.5%</b></td><td>15.3%</td><td>0.3%</td></tr>
+<tr><td><b>2024년</b><br>565명</td><td>6.0%</td><td><b>65.3%</b></td><td>26.0%</td><td>2.7%</td></tr>
+<tr><td><b>2025년</b><br>333명</td><td>4.5%</td><td><b>57.4%</b></td><td>27.6%</td><td>10.5%</td></tr>
+<tr><td><b>2026년</b><br>195명</td><td>3.6%</td><td>41.5%</td><td>26.7%</td><td><b>28.2%</b></td></tr></table>
+<p><b>최근 2년에 크게 늘어난 쪽은 360Hz가 아니라 400Hz 이상입니다.</b> 360~399Hz는 2024년부터 26~28%에 머물렀고, 400Hz 이상만 2.7%에서 28.2%로 뛰었습니다. 400Hz 모니터인 조위 XL2566X+가 올해 29명으로 모니터 1위에 오른 것과 맞물립니다.</p>
+<p><b>그래도 한 가지 숫자만 고르면 여전히 240Hz가 가장 많습니다.</b> 올해 195명 중 76명(39.0%)입니다. 240Hz를 쓰고 있다고 해서 뒤처진 장비라고 볼 이유는 없습니다.</p>
+<h2>게임별로 본 360Hz 이상 비율</h2>
+<table class="gtab"><tr><th>게임</th><th>2024년</th><th>2025년</th><th>2026년</th></tr>
+<tr><td><b>발로란트</b></td><td>28.1%</td><td>31.5%</td><td><b>62.3%</b><br>38/61명</td></tr>
+<tr><td><b>CS2</b></td><td>29.6%</td><td>48.4%</td><td><b>52.2%</b><br>35/67명</td></tr>
+<tr><td><b>레식</b></td><td>38.7%</td><td>28.3%</td><td><b>46.9%</b><br>15/32명</td></tr>
+<tr><td><b>오버워치 2</b></td><td>20.8%</td><td>7/15명</td><td><b>42.9%</b><br>9/21명</td></tr>
+<tr><td><b>에이펙스</b></td><td>1/15명</td><td>6/19명</td><td>10/14명</td></tr></table>
+<p class="mut">20명이 안 되는 칸은 퍼센트 대신 사람 수를 적었습니다. 레식은 해마다 30~40명대라 오르내림이 큽니다.</p>
+<h2>화면 크기: 게임이 다르면 답도 다르다</h2>
+<table class="gtab"><tr><th>최근 2년</th><th>27인치<br>모니터</th><th>QHD 이상<br>해상도</th></tr>
+<tr><td><b>CS2</b></td><td>2.1%<br>4/191명</td><td>0%<br>0/192명</td></tr>
+<tr><td><b>발로란트</b></td><td>9.8%<br>18/183명</td><td>0.5%<br>1/195명</td></tr>
+<tr><td><b>오버워치 2</b></td><td>28.1%<br>9/32명</td><td>25.0%<br>6/24명</td></tr>
+<tr><td><b>레식</b></td><td><b>35.3%</b><br>24/68명</td><td><b>27.0%</b><br>17/63명</td></tr>
+<tr><td><b>에이펙스</b></td><td><b>48.2%</b><br>27/56명</td><td>22.4%<br>11/49명</td></tr></table>
+<p>나머지는 거의 모두 24~25인치입니다. 크기가 확인된 선수와 해상도가 확인된 선수가 달라서 두 칸의 기준 인원도 다릅니다.</p>
+<p class="mut">2025~2026년 기록입니다. 크기는 모델 이름으로 판단했습니다. 이름만으로 크기를 알 수 없는 42명은 뺐습니다. 오버워치 2에는 32인치가 1명 있습니다. QHD는 게임 해상도의 세로가 1440 이상인 선수입니다.</p>
+<p><b>에이펙스는 올해 기록만 보면 27인치가 더 많습니다.</b> 2024년에는 24명 중 5명이었는데 2026년에는 28명 중 18명입니다. 레식도 28명 중 5명에서 27명 중 12명으로 늘었습니다.</p>
+<p><b>480Hz 이상을 쓰는 선수도 두 갈래입니다.</b> 올해 기록에서 레식의 480Hz 이상 7명은 모두 27인치 QHD를 씁니다. 발로란트 5명은 모두 FHD이고, CS2 4명은 24인치급 모니터에서 1280×960이나 1280×1024로 게임합니다. 같은 '최고 주사율'이라도 사야 할 제품이 전혀 다릅니다.</p>
+<h2>내 컴퓨터에는 몇 Hz가 맞을까</h2>
+<p>게임에서 프레임 표시를 켜고 한 판을 한 뒤 평균과 교전 중 가장 낮은 값을 넣어 보세요. 고른 게임의 프로가 어느 구간을 쓰는지도 같이 보여 줍니다.</p>
+<div class="armchk"><label>게임 <select id="mg"><option value="0">발로란트</option><option value="1">CS2</option><option value="2">레식</option><option value="3">오버워치 2</option><option value="4">에이펙스</option></select></label> <label>평균 프레임 <input id="ma" type="number" min="30" max="1000" step="10" value="300" inputmode="numeric" style="width:84px"></label> <label>교전 중 최저 <input id="ml" type="number" min="10" max="1000" step="10" value="210" inputmode="numeric" style="width:84px"></label><div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},N=['200Hz 미만','200~359Hz','360~399Hz','400Hz 이상'],P=[['발로란트',7,103,49,29],['CS2',3,94,59,37],['레식',4,46,17,11],['오버워치 2',6,14,10,6],['에이펙스',2,15,9,7]],T=['<b>새 모니터보다 프레임을 먼저 올리세요.</b> 그림자·효과 품질을 낮추고도 200이 안 나오면 부품을 볼 차례입니다. 60Hz를 쓰고 있다면 144~180Hz로 바꾸는 것만으로도 차이가 큽니다.','<b>240~320Hz가 알맞습니다.</b> 360Hz 이상을 사도 화면에 나오는 새 그림은 내 프레임만큼입니다.','<b>320Hz로도 충분하고, 400Hz는 여유분입니다.</b> 값 차이가 약 72만 원이니 먼저 320Hz를 보세요.','<b>400Hz를 살 만한 프레임입니다.</b> FHD 총 게임이 주력일 때만 권합니다.'];function k(){var a=+g('ma').value,l=+g('ml').value,p=P[+g('mg').value];if(!(a>=30&&a<=1000&&l>=10&&l<=1000)){g('mr').innerHTML='<p>평균은 30~1000, 최저는 10~1000 사이로 넣어 주세요.</p>';return}if(l>a){g('mr').innerHTML='<p>최저 프레임이 평균보다 높습니다. 두 값을 바꿔 넣었는지 확인해 주세요.</p>';return}var t=a<200?0:a<360?1:a<400?2:3,n=p[1]+p[2]+p[3]+p[4],s='<p>'+T[t]+'</p>';if(t>=2&&l<240)s+='<p>교전 중에 '+l+'프레임까지 떨어지면 그 순간 새 그림은 1초에 '+l+'장꼴입니다. 주사율을 더 올리기보다 최저 프레임을 먼저 잡는 편이 낫습니다.</p>';s+='<table class="gtab"><tr><th>'+p[0]+' 프로<br>(최근 2년 '+n+'명)</th><th>비율</th></tr>'+N.map(function(x,i){return '<tr><td>'+(i==t?'<b>'+x+' ← 내 프레임 구간</b>':x)+'</td><td>'+p[i+1]+'명 · '+(p[i+1]/n*100).toFixed(1)+'%</td></tr>'}).join('')+'</table>';g('mr').innerHTML=s}['mg','ma','ml'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">구간은 공식 기준이 아니라 우리가 정한 구매 기준입니다. 평균 프레임이 주사율보다 낮으면 남는 주사율이 많아진다는 단순한 원리입니다. 프레임이 주사율보다 높아도 입력 지연이 조금 줄어드는 효과는 있지만 여기서는 계산하지 않았습니다.</p>
+<h2>그래픽카드별로는 몇 프레임이 나올까</h2>
+<table class="gtab"><tr><th>CS2 예상 평균</th><th>FHD 낮음</th><th>QHD 낮음</th></tr>
+<tr><td><b>RTX 5060</b></td><td>380~460</td><td>310~360</td></tr>
+<tr><td><b>RX 9070 XT</b></td><td>540~620</td><td>440~500</td></tr>
+<tr><td><b>RTX 5070 Ti</b></td><td>580~680</td><td>500~550</td></tr>
+<tr><td><b>RTX 5080</b></td><td>650~750</td><td>580~660</td></tr></table>
+<p class="mut">프로세팅스가 2026년 5월에 고친 글의 <b>어림값</b>입니다. 직접 잰 기록이 아니고, 인텔 i7-14700K 이상의 CPU를 쓴다고 본 숫자입니다. CPU가 그보다 느리면 훨씬 낮게 나올 수 있습니다.</p>
+<p><b>낮은 옵션의 총 게임에서는 CPU가 먼저 막힐 때가 많습니다.</b> 테크스팟이 같은 RTX 5090에 CPU만 바꿔 레식을 FHD 중간 옵션으로 재 보니 라이젠 7600X는 평균 446프레임, 9800X3D는 575프레임이었습니다. 그래픽카드가 같은데 129프레임이 갈렸습니다. 반대로 4K 최고 옵션에서는 둘 다 238프레임으로 같았습니다.</p>
+<p><b>발로란트는 훨씬 가볍습니다.</b> 라이엇이 적어 둔 144프레임용 사양은 인텔 i5-9400F와 GTX 1050 Ti입니다. 몇 년 된 컴퓨터로도 144Hz는 채울 수 있다는 뜻입니다. 다만 라이엇은 360프레임용 사양을 따로 적어 두지 않았으니, 그 위는 직접 재 보는 수밖에 없습니다.</p>
+<p><b>부품을 사기 전에 해 볼 확인.</b> 게임 해상도를 확 낮춰 보세요. 프레임이 크게 오르면 그래픽카드가, 거의 그대로면 CPU가 막고 있을 가능성이 큽니다.</p>
+<h2>주사율을 올리면 정말 잘 맞을까</h2>
+<p><b>60Hz에서 벗어나는 효과는 확인됐지만, 144Hz 위로는 성적 차이가 실험에서 잘 보이지 않습니다.</b> 모니터를 파는 쪽 말만 듣지 않으려고 공개된 실험 세 편을 확인했습니다.</p>
+<table class="gtab"><tr><th>실험</th><th>비교</th><th>결과</th></tr>
+<tr><td><b>2026년</b><br>101명</td><td>60·144·<br>360Hz</td><td>60Hz보다는 좋아짐.<br><b>144와 360Hz는 성적도, 눈으로 구별하는 것도 뚜렷한 차이 없음</b></td></tr>
+<tr><td><b>2025년</b><br>44명</td><td>초당 7~<br>500프레임</td><td>점수는 60~120프레임 근처부터 거의 평평.<br>부드럽다는 느낌은 500까지 조금씩 오름</td></tr>
+<tr><td><b>2019년</b><br>숙련 선수 8명</td><td>주사율과<br>입력 지연</td><td>지연을 줄인 효과가 크고,<br>주사율 자체의 효과는 작음</td></tr></table>
+<p>세 편 모두 엔비디아 연구진이 참여했습니다. 고주사율 게임용 부품을 파는 회사가 낀 연구인데도 높은 주사율에 유리한 결론이 아니었다는 점이 눈에 띕니다. 다만 2025년 실험은 적이 하나뿐인 단순한 게임이었고, 2019년 실험은 8명뿐입니다. 평소 360Hz로 훈련한 프로만 따로 잰 결과는 아닙니다.</p>
+<p><b>그러면 프로는 왜 360·400Hz를 쓸까요?</b> 기록에는 이유가 적혀 있지 않습니다. 작은 차이라도 챙기려는 것일 수도, 후원이나 대회장 장비에 맞춘 것일 수도 있습니다. 분명한 것은 새 그림이 나오는 간격의 차이가 갈수록 작아진다는 점입니다. 144Hz에서 240Hz로 가면 2.78ms, 240Hz에서 360Hz는 1.39ms, 360Hz에서 400Hz는 0.28ms 줄어듭니다.</p>
+<p><b>크기와 해상도 실험도 하나 있습니다.</b> 엔비디아 직원 12명이 24.5인치 FHD와 27인치 QHD(둘 다 360Hz)에서 아주 작은 목표 네 개를 맞히는 데 걸린 시간은 평균 3.75초와 3.64초였습니다. 8명은 27인치에서 빨랐고 4명은 느렸습니다. 크기와 해상도를 함께 바꾼 실험이라 무엇 덕분인지는 알 수 없습니다.</p>
+<h2>제품별로 맞는 사람과 단점</h2>
+<p><b>델 AW2525HM(365,000원)은 이 글의 네 제품 중 값 대비 주사율이 가장 높습니다.</b> 24.5인치 FHD IPS에 320Hz입니다. 400Hz인 XL2566X+의 3분의 1 값입니다. 단점은 HDMI로 꽂으면 255Hz가 한계라 DP 단자를 써야 한다는 점, 그리고 최근 2년 프로 기록이 1명뿐이라는 점입니다. 프로가 검증한 모델이라고 부를 수는 없고, 사양과 값으로 고르는 제품입니다.</p>
+<p><b>조위 XL2566X+(1,087,000원)는 발로란트·CS2만 파는 사람용입니다.</b> 올해 프로 모니터 1위이고, 잔상을 줄이는 DyAc 2가 들어 있습니다. 단점은 값입니다. 백만 원이 넘는데 24.1인치 FHD TN이라 영화나 사진 작업에는 맞지 않습니다. 240Hz대에서 같은 기능을 원하면 79만 원인 <a href="/compare/zowie-xl2566k-vs-zowie-xl2546x/">XL2546X+</a>가 있습니다.</p>
+<p><b>델 AW2726DM(720,000원)과 AW2725D(823,000원)는 게임과 영화를 한 대로 하려는 사람용입니다.</b> 둘 다 27인치급 QHD OLED이고 주사율이 240Hz와 280Hz로 갈립니다. 10만 원 차이가 40Hz 값인 셈이라 QHD에서 240프레임을 넉넉히 못 넘기면 AW2726DM으로 충분합니다. 문서나 코딩을 오래 하는 사람은 글자가 또렷한지 매장에서 보고, IPS 제품도 함께 비교하세요. 가장 큰 단점은 OLED의 번인(같은 화면을 오래 띄우면 자국이 남는 현상)입니다. 미국 델 페이지에는 교환 서비스에 번인이 들어간다고 적혀 있지만, 우리가 본 국내 제품 페이지에는 그 말이 없었습니다. 사기 전에 국내 보증에 번인이 들어가는지와 재고를 물어보세요.</p>
+<h2>이럴 때는 급하지 않습니다</h2>
+<ul><li><b>배틀그라운드처럼 무거운 게임이 주력일 때.</b> 프레임이 주사율을 못 따라가기 쉽습니다.</li>
+<li><b>240Hz를 쓰고 있고 평균이 300프레임 아래일 때.</b> 모니터를 바꿔도 1초에 보는 새 그림은 많아야 60장 늘어납니다.</li>
+<li><b>게임기에 연결할 때.</b> 플레이스테이션 5와 엑스박스 시리즈 X는 120Hz까지입니다. 360Hz는 쓸 수 없습니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 24인치와 27인치 중에 뭘 사야 하나요?</b> 발로란트·CS2가 주력이면 24~25인치, 에이펙스·레식이나 영화를 함께 즐기면 27인치 QHD도 좋습니다. 에이펙스와 레식에서도 27인치가 다수는 아니라, 어느 쪽을 골라도 프로 기록과 어긋나지 않습니다.</p>
+<p><b>Q. 27인치 FHD는 어떤가요?</b> 최근 2년 기록에 27인치 모니터로 1440보다 낮은 해상도를 쓰는 프로가 34명 있습니다. 게임에는 문제가 없지만, 같은 해상도를 더 큰 화면에 늘리는 것이라 글자가 거칠어 보입니다. 새로 산다면 24.5인치 FHD나 27인치 QHD가 낫습니다.</p>
+<p><b>Q. 샀는데 차이를 못 느끼겠어요.</b> 윈도 디스플레이 설정이 60Hz로 남아 있는 경우가 많습니다. <a href="/guide/gaming-monitor-setup-checklist/">새 모니터 설정 점검표</a> 순서대로 확인하세요.</p>
+<p><b>Q. 한국 프로는 어떤가요?</b> 최근 2년에 주사율이 확인된 한국 선수는 8명뿐이라 비율을 내지 않았습니다. 240Hz가 6명, 360Hz와 480Hz가 1명씩입니다.</p>
+<h2>집계 방법과 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 대상은 발로란트·CS2·에이펙스·오버워치 2·레식입니다. <b>한 선수는 가장 최근 기록으로 한 번만 세어 그 해에 넣었습니다. 그래서 2024년 값은 그 뒤로 기록이 고쳐지지 않은 선수들이고, 같은 사람들을 해마다 따라간 조사가 아닙니다.</b> 장비를 새로 바꾼 선수의 기록이 더 자주 고쳐지므로 2026년 값은 실제보다 높을 수 있습니다. 해마다 게임별 인원도 달라서 2026년 비율에 맞춰 다시 계산해 봤는데, 360Hz 이상은 2024년 28.0%, 2025년 38.4%로 흐름이 같았습니다. 두 게임에 기록된 선수는 게임마다 한 번씩 셌습니다. 주사율이 1000으로 잘못 적힌 1명은 뺐습니다. 후원이나 대회장 모니터의 영향은 기록으로 가를 수 없습니다.</p>
+<p class="mut">프레임 자료: <a href="https://prosettings.net/guides/cs2-gpu/" rel="noopener nofollow" target="_blank">프로세팅스 CS2 그래픽카드(2026-05-12 수정)</a>, <a href="https://www.techspot.com/review/3017-ryzen-9800x3d-vs-7600x-cpu-scaling/" rel="noopener nofollow" target="_blank">테크스팟 9800X3D·7600X(2025-07-24)</a>, <a href="https://support.riotgames.com/ko-kr/valorant/support-tools/minimum-recommended-pc-specs" rel="noopener nofollow" target="_blank">라이엇 발로란트 사양(2026-05-21)</a>. 실험: <a href="https://research.nvidia.com/publication/2026-06_monitor-refresh-rate-impacts-fps-video-gamers-perceptions-display-smoothness" rel="noopener nofollow" target="_blank">60·144·360Hz 101명(2026-06-01)</a>, <a href="https://web.cs.wpi.edu/~claypool/papers/fps-500-25/paper.pdf" rel="noopener nofollow" target="_blank">500프레임까지 44명(2025)</a>, <a href="https://research.nvidia.com/publication/2019-11_Latency-of-30" rel="noopener nofollow" target="_blank">지연과 주사율 8명(2019-11-17)</a>, <a href="https://developer.nvidia.com/blog/improving-aiming-time-on-small-fps-targets-with-higher-resolutions-and-larger-screen-sizes/" rel="noopener nofollow" target="_blank">엔비디아 크기·해상도 실험(2022-01-04)</a>. 제품: <a href="https://www.dell.com/ko-kr/shop/gaming/sac/monitors/gaming-monitors" rel="noopener nofollow" target="_blank">델 코리아 게이밍 모니터 목록</a>, <a href="https://www.dell.com/en-us/shop/monitors/apd/alienware-27-280hz-qd-oled-gaming-monitor-aw2725d/aw2725d_monitor/-" rel="noopener nofollow" target="_blank">델 미국 AW2725D</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">조위 XL2566X+</a>. 가격은 2026년 12월 16일에 확인한 값이고 자주 바뀝니다. 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]

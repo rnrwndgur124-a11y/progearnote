@@ -1202,7 +1202,7 @@ def setup_page(all_ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 해상도·주사율</div><h1>프로게이머 <em>해상도·주사율</em></h1>
 <p class="lead">CS2 4:3 늘린 화면(1280x960), 발로란트 1920x1080 같은 프로 선수 화면 설정을 게임별로 모았습니다. 몇 %가 어떤 해상도와 주사율을 쓰는지 바로 볼 수 있습니다.</p>
-<div class="chips">{''.join(f"<a href='#{GAME_SHORT[g]}'>{esc(GAMES[g])}</a>" for g in GAMES)}</div></div></section><main class="wrap">{''.join(secs)}{fh}</main>"""
+<div class="chips">{''.join(f"<a href='#{GAME_SHORT[g]}'>{esc(GAMES[g])}</a>" for g in GAMES)}</div></div></section><main class="wrap">{report_sec('monitor')}{''.join(secs)}{fh}</main>"""
     write(path, shell(f"프로게이머 해상도·주사율 — CS2 4:3, 발로란트, 배그, 오버워치 프로 화면 설정 ({SITE})", "CS2 프로 해상도(4:3 1280x960 등), 발로란트·배그·오버워치·에이펙스·레식 프로 선수 해상도와 모니터 주사율(240Hz·360Hz) 비율.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 해상도·주사율", path)])], keywords="CS2 프로 해상도, 카스 4:3, CS2 4:3 해상도, 1280x960, 발로란트 프로 해상도, 배그 프로 해상도, 오버워치 프로 해상도, 프로게이머 해상도, 프로게이머 주사율, 240Hz, 360Hz, 늘린 해상도"))
     return path
