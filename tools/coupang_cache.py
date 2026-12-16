@@ -40,7 +40,8 @@ def match(key, name):
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower()
     if BAD.search(name): return False
-    if sum(1 for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'asus', 'wooting', 'glorious') if b in nl) >= 3: return False   # 여러 브랜드 나열 = 호환 부품
+    _own = key.lower()
+    if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
     ts = tokens(key)
     if not ts: return False
     pat = r'(?<![0-9a-z])' + r'[\s\-_]*'.join(re.escape(t) for t in ts) + r'(?![0-9a-z+])(?![\-_][0-9a-z])(?![\s\-]*\d(?![0-9.]))'
