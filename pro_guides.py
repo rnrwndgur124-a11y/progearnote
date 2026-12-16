@@ -3064,10 +3064,10 @@ GUIDES += [
 
 GUIDES += [
     dict(slug='pro-gamer-mousepad-guide', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='pad', date='2026-12-16',
-         title='프로게이머 마우스패드 고르는 법 — 1위는 아티산 제로, 에이펙스는 왜 유리를 많이 쓸까',
+         title='프로게이머 마우스패드 TOP 10과 고르는 법 — 1위는 아티산 제로, 에이펙스는 왜 유리를 많이 쓸까',
          desc='2025년 이후 장비가 확인된 프로 756명의 마우스패드를 직접 셌습니다. 게임별 순위, 컨트롤·스피드 차이, 감도를 넣으면 필요한 크기를 알려 주는 계산기까지.',
          kw='프로게이머 마우스패드, 발로란트 프로 마우스패드, CS2 프로 마우스패드, 오버워치 프로 마우스패드, 에이펙스 유리 마우스패드, 아티산 제로, 컨트롤 스피드 패드 차이, 마우스패드 크기',
-         links=[['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
+         links=[['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
          buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', '멈춤과 미끄러짐의 중간 · 2026-12-16 롯데ON 77,100원', '아티산 닌자 FX 제로 소프트', '지금 패드가 닳았고 무엇을 살지 모르겠는 사람'],
                ['마우스패드', '스틸시리즈 QcK Heavy L', '450×400×6mm · 멈추기 쉬운 쪽 · 2026-12-16 쿠팡 와우가 29,780원', '스틸시리즈 QcK Heavy', '3만 원 안에서 끝내고 싶은 사람'],
                ['마우스패드', '조위 G-SR-SE', '470×390×3.5mm · 2026-12-16 컴퓨존 58,500원(오렌지)', '조위 G-SR-SE', '국내 정식 제품으로 사고 싶은 CS2·발로란트 이용자'],
@@ -3333,3 +3333,73 @@ GUIDES += [dict(slug='rocket-league-pro-controller-binds', field='game', kind='r
 <h2>헤드셋·모니터는</h2>
 <p>같은 1,042명 가운데 장비 기록이 있는 프로의 헤드셋은 하이퍼엑스 클라우드 II(148명)가 압도적이고, 모니터는 조위(XL2411P·XL2540·XL2546)와 ASUS VG248QE 같은 144~240Hz 24인치가 많았습니다. 자세한 순위는 <a href="/rl/">로켓리그 프로 장비</a>에서 볼 수 있습니다.</p>
 <p class="mut">자료: 프로장비노트가 <a href="https://liquipedia.net/rocketleague/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 로켓리그 선수 기록 1,042명을 2026-12-16 기준으로 직접 집계. 기록 날짜가 남아 있는 선수는 대부분 2019~2022년 기록이라, 지금 설정과 다를 수 있습니다. 대·소문자 표기(L1/l1)는 같은 버튼으로 합쳐 셌습니다.</p>''')]
+GUIDES += [dict(slug='artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy', field='game', kind='compare', date='2026-12-17', ko=('아티산 제로', 'G-SR-SE·QcK Heavy'), slot='pad', match=['artisanninjafxzero', 'artisanfxzero', 'artisanzero', 'zowiegsrse', 'steelseriesqckheavy', 'steelseriesqck+heavy'], title='아티산 제로 vs 조위 G-SR-SE vs QcK Heavy 차이 — 무난한 건 제로, 3만 원 안쪽은 QcK', desc='프로가 많이 쓰는 컨트롤 쪽 천 패드 3종 비교. 발로란트 프로는 아티산 제로로 옮겼고 CS2는 QcK Heavy가 여전히 많습니다. 마찰·두께·크기·가격과 감도별 크기 계산기.', refs=[], buys=[['마우스패드', '아티산 닌자 FX 제로', '소프트 4mm · L 42×33 / XL 49×42cm · 크기·단단함을 상품 정보에서 꼭 확인', 'ARTISAN ZERO', '무난한 것 하나로 오래 쓸 사람, 손에 땀이 많은 사람'], ['마우스패드', '스틸시리즈 QcK Heavy', '6mm · 사진 상품이 M(32×27cm)일 수 있으니 L(45×40cm)인지 확인', 'SteelSeries QcK Heavy', '3만 원 안쪽에서 끝내고 싶은 CS2 이용자'], ['마우스패드', '조위 G-SR-SE (루즈 II 등)', '47×39cm · 3.5mm · 단단한 고무 바닥', 'ZOWIE G-SR-SE', '푹 들어가는 패드가 싫은 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>하나만 고르라면 아티산 제로, 3만 원 안에서 끝내려면 QcK Heavy L입니다.</b> 조위 G-SR-SE는 단단한 바닥에서 묵직하게 멈추는 느낌을 이미 좋아하는 사람에게 맞습니다. 셋 다 전문 매체가 '컨트롤 쪽'으로 분류한 천 패드라 성능 등급이 갈리지는 않습니다. 차이는 <b>처음 밀 때 걸리는 정도, 두께와 단단함, 고를 수 있는 크기</b>에서 납니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>발로란트·오버워치·레식을 한다</td><td><b>아티산 제로 소프트</b></td><td>미는 시작이 가볍고 멈추기도 쉬운 중간 성격</td></tr>
+<tr><td>CS2를 하고 값을 아끼고 싶다</td><td><b>QcK Heavy L</b></td><td>CS2 프로가 셋 중 가장 많이 쓰고, 값은 절반 아래</td></tr>
+<tr><td>푹 들어가는 패드가 싫다</td><td><b>조위 G-SR-SE</b> 또는 제로 미드</td><td>둘 다 3mm대의 단단한 바닥</td></tr>
+<tr><td>책상 면이 고르지 않다</td><td><b>QcK Heavy L</b></td><td>6mm 두께가 바닥 굴곡을 덮음</td></tr>
+<tr><td>손에 땀이 많다</td><td><b>아티산 제로</b></td><td>리뷰에서 땀·습기 영향이 아주 작다고 평가</td></tr></table>
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>아티산 제로</th><th>조위 G-SR-SE</th><th>QcK Heavy</th></tr>
+<tr><td><b>정지 마찰</b> (밀기 시작할 때)</td><td><b>중간</b></td><td>높음</td><td>높음</td></tr>
+<tr><td><b>운동 마찰</b> (밀고 있을 때)</td><td>높음</td><td>중간 또는 낮음*</td><td>중간</td></tr>
+<tr><td><b>두께</b></td><td>4mm (미드는 3mm)</td><td>3.5mm</td><td><b>6mm</b></td></tr>
+<tr><td><b>단단함</b></td><td>엑스소프트·소프트·미드 중 선택</td><td>단단함</td><td>단단함</td></tr>
+<tr><td><b>크기(가로×세로)</b></td><td>24×21 · 31×24 · 42×33 · 49×42 · 50×49cm</td><td>47×39cm</td><td>32×27(M) · 45×40(L)cm · XXL</td></tr>
+<tr><td><b>가장자리 박음질</b></td><td>있음</td><td>없음(공식 안내)</td><td>없음</td></tr>
+<tr><td><b>만든 곳·바닥</b></td><td>일본, 스펀지 바닥</td><td>중국, 고무 바닥</td><td>고무 바닥</td></tr></table>
+<p class="mut">마찰 표시는 ProSettings가 자기 시험으로 매긴 등급이고 측정 수치가 아닙니다. 제로는 이 매체에서 '컨트롤 쪽 만능형'이고, 우리 순위 글에서는 '중간 속도'로 묶었습니다. *G-SR-SE의 운동 마찰은 같은 매체의 루즈 리뷰가 '중간', 전체 목록표가 '낮음'으로 서로 다릅니다. 박음질도 목록표는 '있음'이지만 조위 공식 페이지와 리뷰 본문은 없다고 적어 '없음'으로 옮겼습니다.</p>
+<h2>마찰 두 가지가 조준에서 하는 일</h2>
+<p>패드를 "빠르다, 느리다" 하나로 설명하면 셋의 차이가 보이지 않습니다. 둘로 나눠 보세요.</p>
+<ul><li><b>정지 마찰</b>은 멈춰 있던 마우스를 움직이기 시작할 때 드는 힘입니다. 높으면 조준점을 1~2mm만 옮기려다 걸렸다가 툭 튀어 나갈 수 있습니다. 대신 가만히 겨눌 때는 덜 흔들립니다.</li>
+<li><b>운동 마찰</b>은 움직이는 동안 계속 드는 힘입니다. 높으면 크게 휘두른 뒤 힘을 빼도 빨리 섭니다. 대신 오래 따라가면 손이 무겁습니다.</li></ul>
+<p><b>아티산 제로가 널리 쓰이는 이유를 우리는 이 조합에서 찾습니다.</b> 시작은 셋 중 가볍고, 움직이는 동안의 저항은 높습니다. 작은 수정과 급정거를 둘 다 어느 정도 해 주는 셈입니다. 아티산도 이 패드를 "쉽게 출발하고 쉽게 멈춘다"고 소개합니다. 반대로 QcK Heavy와 G-SR-SE는 시작이 무거워 각을 잡고 기다리는 플레이에 어울립니다. 이 해석은 표의 등급을 풀어 쓴 것이고, 조준 실력이 오른다는 시험 결과는 아닙니다.</p>
+<h2>프로 기록: 발로란트는 떠났고, CS2는 남았습니다</h2>
+<p>셋 다 5년 전부터 있던 패드라 흐름을 비교하기 좋습니다. 같은 게임끼리만 셌고, 한 선수를 계속 따라간 것이 아니라 <b>시기별로 기록이 확인된 선수의 비율</b>입니다. 후원 변화나 기록이 새로 올라온 시점도 영향을 줍니다.</p>
+<table class="gtab"><tr><th>게임·시기 (인원)</th><th>아티산 제로</th><th>G-SR-SE</th><th>QcK Heavy</th></tr>
+<tr><td>발로란트 2020~21 (303명)</td><td>2.6%</td><td>9.2%</td><td><b>13.5%</b></td></tr>
+<tr><td>발로란트 2025~26 (203명)</td><td><b>27.1%</b></td><td>6.4%</td><td>3.0%</td></tr>
+<tr><td>CS2(CS:GO) 2020~21 (585명)</td><td>1.9%</td><td>7.7%</td><td><b>18.5%</b></td></tr>
+<tr><td>CS2 2025~26 (187명)</td><td>11.2%</td><td>7.5%</td><td><b>16.0%</b></td></tr></table>
+<p><b>발로란트에서는 QcK Heavy가 13.5%에서 3.0%로 줄고, 그사이 제로가 열 배 넘게 늘었습니다.</b> CS2에서는 제로가 크게 늘었는데도 QcK Heavy가 여전히 셋 중 1위입니다. 오버워치(66명)는 제로 19.7%·나머지 둘 각 3.0%, 레식(80명)은 제로 20.0%·G-SR-SE 1.2%·QcK Heavy 2.5%로 제로 쏠림이 뚜렷합니다.</p>
+<p>G-SR-SE는 최근 줄었습니다. 다섯 게임을 합친 비율이 2025년 6.8%(368명 중 25명)에서 2026년 2.2%(228명 중 5명)가 됐습니다. 5명이라는 작은 숫자이고 해마다 기록된 게임 비율도 달라서, "인기가 끝났다"가 아니라 "새로 고르는 프로가 적어 보인다" 정도로 읽어 주세요.</p>
+<h3>감도가 낮은 사람이 특정 패드를 쓰는 건 아닙니다</h3>
+<p>2024년 이후 CS2 선수가 한 바퀴 도는 데 미는 거리의 중앙값은 제로 52.0cm(48명), G-SR-SE 47.2cm(37명), QcK Heavy 49.5cm(93명)입니다. 5cm 안쪽에 모여 있습니다. 이 표본에서는 차이가 크지 않으니, 감도는 먼저 <b>크기</b>를 정할 때 쓰고 종류는 손에 맞는 느낌으로 고르세요.</p>
+<h2>값: 싼 QcK Heavy는 M일 때가 많습니다</h2>
+<p>2026년 12월 16일에 확인한 값입니다.</p>
+<table class="gtab"><tr><th>상품</th><th>확인한 값</th><th>넓이 100cm²당</th></tr>
+<tr><td>QcK Heavy <b>L</b> (45×40cm)</td><td>쿠팡 와우가 29,780원</td><td><b>약 1,650원</b></td></tr>
+<tr><td>QcK Heavy <b>M</b> (32×27cm)</td><td>쿠팡 21,860원</td><td>약 2,530원</td></tr>
+<tr><td>조위 G-SR-SE 오렌지 (47×39cm)</td><td>컴퓨존 58,500원</td><td>약 3,190원</td></tr>
+<tr><td>아티산 FX 제로</td><td>쿠팡 64,900원 (상품명에 크기 없음)</td><td>계산 안 함</td></tr></table>
+<p><b>QcK Heavy M은 8천 원쯤 싸지만 넓이는 L의 절반이 안 됩니다.</b> 가로가 32cm라 발로란트 프로 중앙값 감도로는 뒤를 한 번에 돌아보기에도 모자랍니다. 책상이 좁고 감도가 높다면 M으로 충분하지만, 검색 결과 맨 위의 싼 값이 M인지는 꼭 확인하세요.</p>
+<p>아티산은 본사 시작가가 5,000엔이고 크기와 단단함에 따라 올라갑니다. 국내 판매자 상품은 크기·단단함이 제목에서 빠진 경우가 있으니, 주문 전에 <b>제로 / 소프트 / L 또는 XL</b> 세 가지가 상품 정보에 모두 적혔는지 보세요. 본사 직구는 2026년 12월 29일부터 2027년 1월 5일까지 주문을 받지 않는다고 안내돼 있습니다.</p>
+<h2>내 감도와 조건으로 고르기</h2>
+<p>한쪽 끝에서 반대쪽 끝까지 밀어 뒤(180도)를 볼 때 필요한 가로 폭을 계산하고, 셋 중 맞는 크기를 알려 줍니다. 마우스 폭 6.5cm를 더한 최소값입니다.</p>
+<div class="armchk"><label>게임 <select id="tg" style="font-size:16px"><option value="0.07">발로란트</option><option value="0.022">CS2</option><option value="0.0066">오버워치</option><option value="0.022">에이펙스</option></select></label> <label>DPI <input id="td" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>게임 감도 <input id="ts" type="number" min="0.01" max="100" step="0.01" value="0.3" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>가장 중요한 것 <select id="tw" style="font-size:16px"><option value="z">무난한 것 하나</option><option value="p">3만 원 안쪽</option><option value="f">단단한 바닥</option><option value="h">땀·습기</option><option value="t">고르지 않은 책상</option></select></label><div id="tr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var y=+g('tg').value,d=+g('td').value,s=+g('ts').value,w=g('tw').value,o=g('tr');if(!(d>=100&&d<=6400&&s>0&&s<=100)){o.innerHTML='<p>DPI는 100~6400, 감도는 0보다 크고 100 이하로 넣어 주세요.</p>';return}var c=360*2.54/(d*s*y);if(c<3||c>250){o.innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. 게임을 잘못 골랐거나 감도 숫자가 틀린 것 같습니다.</p>';return}var f=c/2+6.5,z=f<=42?'아티산 제로 소프트 L(42cm)':f<=49?'아티산 제로 소프트 XL(49cm)':f<=50?'아티산 제로 소프트 XXL(50cm)':'',q=f<=45?'QcK Heavy L(45cm)':'QcK Heavy XXL',r;if(w=='p')r=f<=45?'<b>'+q+'</b>가 맞습니다. M(32cm)은 '+(f<=32?'폭은 되지만 여유가 거의 없습니다.':'폭이 모자랍니다.'):'L(45cm)로는 폭이 모자랍니다. <b>QcK Heavy XXL</b>을 찾거나 감도를 조금 올려 보세요.';else if(w=='t')r='<b>'+q+'</b>가 맞습니다. 6mm 두께가 굴곡을 덮어 줍니다.';else if(w=='f')r=f<=47?'<b>조위 G-SR-SE(47cm)</b>가 맞습니다.':'조위 G-SR-SE(47cm)로는 폭이 모자랍니다. '+(f<=49?'단단한 <b>아티산 제로 미드 XL(49cm)</b>을 보세요.':'감도를 조금 올리거나 <b>QcK Heavy XXL</b>을 보세요.');else r=z?'<b>'+z+'</b>가 맞습니다.'+(w=='h'?' 그래도 패드는 주기적으로 닦아 주세요.':''):'세 제품의 보통 크기로는 폭이 모자랍니다. <b>QcK Heavy XXL</b>처럼 긴 패드를 보거나 감도를 조금 올려 보세요.';o.innerHTML='<p>한 바퀴 <b>'+c.toFixed(1)+'cm</b> · 필요한 최소 폭 <b>'+f.toFixed(1)+'cm</b></p><p>'+r+'</p>'}['tg','td','ts','tw'].forEach(function(i){g(i).addEventListener('input',k)});k()})()</script>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>아티산 제로:</b> 표면이 까끌해 맨팔에 거슬릴 수 있고, 머리카락과 각질이 잘 끼어 자주 닦아야 한다고 리뷰어가 적었습니다. 엑스소프트는 조금만 눌러도 책상이 느껴질 만큼 물러서, 작은 점 모양 피트를 쓰는 마우스에는 권하지 않았습니다.</li>
+<li><b>조위 G-SR-SE:</b> 땀과 기름에 완벽하지 않고, 흔히 파는 크기가 47×39cm 하나입니다(50×50cm 판도 있다고 ProSettings가 적었습니다). 루즈 이후 모델은 표면이 매끈해져 옛 모델보다 살짝 빠르다는 평이라, 예전 것을 기억하고 다시 사면 느낌이 다를 수 있습니다.</li>
+<li><b>QcK Heavy:</b> 처음 며칠 고무 냄새가 강하고, 박음질이 없어 쓰다 보면 가장자리 올이 풀릴 수 있습니다. 6mm라 손목이 닿는 모서리가 거슬린다는 평도 있습니다. 이름과 달리 멈추는 힘이 가장 강한 패드는 아니라고 ProSettings는 적었습니다.</li></ul>
+<h2>한국 선수는 무엇을 쓰나</h2>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>패드</th><th>기록 날짜</th></tr>
+<tr><td><a href="/ow/hoya/">HOYA</a></td><td>오버워치</td><td>아티산 제로</td><td>2026-06-09</td></tr>
+<tr><td><a href="/ow/jaewoo/">재우</a></td><td>오버워치</td><td>QcK Heavy L</td><td>2026-03-28</td></tr>
+<tr><td><a href="/val/t3xture/">텍스처</a></td><td>발로란트</td><td>QcK Heavy</td><td>2026-01-09</td></tr>
+<tr><td><a href="/ow/viol2t/">바이올렛</a></td><td>오버워치</td><td>아티산 제로 미드</td><td>2025-12-23</td></tr>
+<tr><td><a href="/ow/finn/">핀</a></td><td>오버워치</td><td>아티산 제로 엑스소프트</td><td>2025-08-14</td></tr>
+<tr><td><a href="/val/mako/">마코</a></td><td>발로란트</td><td>QcK Heavy</td><td>2025-03-04</td></tr></table>
+<p>2025년 이후 기록에서 G-SR-SE를 쓰는 한국 선수는 찾지 못했습니다. 프로 밖에서는 FPS 유튜버 <a href="/pro/streamer/rezina/">레지나</a>가 같은 스틸시리즈의 QcK Pro 밸런스를, 발로란트 유튜버 <a href="/pro/streamer/jupyung/">주평</a>이 유리 패드를 쓴다고 본인 영상에서 밝혔습니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>QcK Heavy에서 아티산 제로로 바꾸면 차이가 느껴지나요?</h3>
+<p>두께가 6mm에서 4mm로 얇아지고 처음 미는 힘이 가벼워지는 쪽이라 첫날부터 다르게 느낄 가능성이 큽니다. 감도는 그대로 두고 며칠 써 본 뒤 판단하세요. 지금 패드가 특정 자리만 미끄럽거나 뻑뻑해서 불편한 것이라면, 같은 QcK Heavy를 새로 사는 것이 돈이 덜 듭니다.</p>
+<h3>G-SR-SE의 루즈·비·블루·오렌지는 성능이 다른가요?</h3>
+<p>ProSettings는 오렌지 II가 블루 II·루즈 II와 성능·미끄러짐이 같고 색만 다르다고 정리했습니다. 'II'가 붙은 것끼리는 마음에 드는 색이나 싼 것을 고르면 됩니다. 이름이 비슷한 G-SR은 다른 제품입니다.</p>
+<h3>셋 중 가장 빠른 것은요?</h3>
+<p>셋 다 빠른 패드가 아닙니다. 움직이는 적을 오래 따라가는 게임이 중심이라면 <a href="/report/pro-gamer-mousepad-guide/">게임별 프로 마우스패드 순위</a>에서 라이덴이나 유리 패드 쪽을 먼저 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있고, 팀 후원으로 쓰는 경우도 섞여 있습니다. 제품: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 FX 제로</a>, <a href="https://zowie.benq.com/en-in/mouse-pad/g-sr-se-bi.html" rel="noopener nofollow" target="_blank">조위 G-SR-SE</a>, <a href="https://steelseries.com/gaming-mousepads/qck-heavy" rel="noopener nofollow" target="_blank">스틸시리즈 QcK Heavy</a>, 크기는 <a href="https://ldlc.com/en/product/PB00337392.html" rel="noopener nofollow" target="_blank">QcK Heavy M(LDLC)</a>·<a href="https://www.dell.com/en-us/shop/p/APD/AD634047/" rel="noopener nofollow" target="_blank">QcK Heavy L(Dell)</a>. 리뷰: ProSettings <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">아티산 제로</a>·<a href="https://prosettings.net/reviews/zowie-g-sr-se-rouge/" rel="noopener nofollow" target="_blank">G-SR-SE 루즈</a>·<a href="https://prosettings.net/blog/the-zowie-g-sr-se-then-and-now/" rel="noopener nofollow" target="_blank">G-SR-SE 버전 정리</a>·<a href="https://prosettings.net/reviews/steelseries-qck-heavy/" rel="noopener nofollow" target="_blank">QcK Heavy</a>·<a href="https://prosettings.net/gear/lists/mousepads/" rel="noopener nofollow" target="_blank">패드 목록표</a>. 가격: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">컴퓨존</a>, 쿠팡 2026-12-16 조회가. 우리가 세 제품을 직접 시험한 것은 아닙니다.</p>''')]

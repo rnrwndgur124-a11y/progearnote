@@ -32,7 +32,7 @@ def load_fields():
     return [F[k] for k in sorted(F, key=lambda k: FIELD_ORDER.index(k) if k in FIELD_ORDER else 99)]
 
 
-LINKS = _load('pros_links.json')   # 검색어 -> link.coupang.com
+LINKS = {**{k: v for k, v in _load('coupang.json').items() if v}, **_load('pros_links.json')}   # 검색어 -> link.coupang.com (게임 장비 영문 키는 coupang.json)
 IMGS = _load('pros_img.json')      # 검색어 -> 상품 이미지
 try:   # 쿠팡 공식 API로 확인한 상품(사진·가격), 7일 넘은 건 안 씀
     _cut = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
@@ -108,7 +108,7 @@ CSS = """
 .pb .pw{font-size:12.5px;font-weight:800}.pcat{font-size:12px;color:var(--mut)}.pb b{font-size:14.5px;line-height:1.35}.pn2{font-size:12.5px;color:var(--mut)}
 .vb{font-size:11.5px;color:#0a6b3a;font-weight:700}
 .fit{font-size:12.5px;color:#0a6b3a;background:#eef8f2;border-radius:6px;padding:4px 7px;margin-top:3px}
-.pb .buy{align-self:flex-start}
+@keyframes buyPulseS{50%{transform:scale(1.025)}}.pcard .pb .buy{animation-name:buyPulseS;transform-origin:center}.pcard .pb .buy:hover{transform:none}.pb .buy{align-self:stretch;justify-content:center;max-width:100%;white-space:normal;text-align:center;line-height:1.3;word-break:keep-all}@media(max-width:640px){.pb .buy{padding:8px 6px;font-size:12.5px}.pb .buy span{display:none}}
 .phead{display:flex;gap:18px;align-items:center;margin-bottom:14px}.phead .nav0{width:72px;height:72px;font-size:28px}.phead h1{margin:0;font-size:clamp(28px,4vw,40px)}
 .rg{font-size:16px;margin:18px 0 10px}.rg span{font-size:13px;color:var(--mut);font-weight:500}
 .rbadge{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:6px;background:var(--s2);margin-left:8px;vertical-align:middle}
@@ -207,7 +207,7 @@ def pages(shell, write, root, origin):
             body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}compare/'>장비 비교</a> › {esc(a)} vs {esc(b)}</div>"
                     f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g['date']}</p>{_early_buys(g['body'], g['buys'], root)}</article>"
                     f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{''.join(item_card(x, root) for x in g['buys'])}</div></section>"
-                    f"<section class='sec'><div class='chips'>{others}<a href='{root}compare/'>다른 장비 비교</a><a href='{root}best/{g['slot']}/'>프로 {'마우스' if g['slot'] == 'mouse' else '키보드' if g['slot'] == 'keyboard' else '모니터'} 순위</a></div></section><section class='sec'>{NOTICE}</section></main>")
+                    f"<section class='sec'><div class='chips'>{others}<a href='{root}compare/'>다른 장비 비교</a><a href='{root}best/{g['slot']}/'>프로 {'마우스' if g['slot'] == 'mouse' else '키보드' if g['slot'] == 'keyboard' else '마우스패드' if g['slot'] == 'pad' else '모니터'} 순위</a></div></section><section class='sec'>{NOTICE}</section></main>")
             ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00",
                    "author": {"@type": "Organization", "name": "프로장비노트 편집팀", "url": f"{origin}{root}about/"}, "mainEntityOfPage": origin + path, "image": origin + root + "og.png"}]
             write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body, ld=ld, keywords=f"{a} vs {b}, {a} {b} 비교, {a} 차이, {b} 차이"))
