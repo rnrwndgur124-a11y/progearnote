@@ -58,6 +58,24 @@ try:
     LINKS = {norm(k): v for k, v in json.load(open(LINKS_FILE, encoding='utf-8')).items()}
 except FileNotFoundError:
     LINKS = {}
+# 쿠팡 공식 API로 받은 상품 사진·가격(tools/coupang_cache.py, 매일 새벽). 7일 넘은 가격은 쓰지 않는다.
+CAPI = {}
+try:
+    _cutoff = (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=7)).isoformat()
+    for _k, _v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang_api.json'), encoding='utf-8')).items():
+        if _v.get('ok') and _v.get('p') and _v.get('u') and _v.get('d', '') >= _cutoff:
+            CAPI[norm(_k)] = _v
+except Exception:
+    CAPI = {}
+
+def cp(full):
+    return CAPI.get(norm(full or ''))
+
+def won(x):
+    try:
+        return f"{int(float(x)):,}원"
+    except Exception:
+        return ''
 
 def clean(v):
     v = re.sub(r'<!--.*?-->', '', v or '', flags=re.S)
@@ -374,7 +392,26 @@ def buy(full, small=False):
     if not u or norm(full) in DISCONTINUED:
         return ''
     cls = 'buy sm' if small else 'buy'
+    c = cp(full)
+    if c:   # 쿠팡 API로 확인한 그 상품: 상품 페이지로 바로, 오늘 가격·로켓 표시
+        d = c['d'][5:].replace('-', '/')
+        if small:
+            return f'<a class="{cls}" href="{esc(c["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 {won(c["p"])} · 쿠팡<span aria-hidden="true">↗</span></a>'
+        return (f'<div class="cpp"><b>{won(c["p"])}</b>{"<span class=rk>🚀 로켓배송</span>" if c.get("r") else ""}<small>{d} 쿠팡 조회가 · 바뀔 수 있음</small></div>'
+                f'<a class="{cls}" href="{esc(c["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격·재고 확인<span aria-hidden="true">↗</span></a>')
     return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격 확인<span aria-hidden="true">↗</span></a>'
+
+def buy_card(full):
+    """제품 페이지 첫 화면용 큰 카드: 쿠팡 사진·상품명·오늘 가격·로켓·날짜. API 자료가 없으면 기존 버튼."""
+    c = cp(full)
+    if not c or norm(full) in DISCONTINUED:
+        return buy(full)
+    d = c['d'][5:].replace('-', '/')
+    return (f'<a class="cpc" href="{esc(c["u"])}" target="_blank" rel="sponsored nofollow noopener">'
+            f'<img src="{esc(c["i"])}" alt="{esc(c["n"])}" loading="lazy" referrerpolicy="no-referrer">'
+            f'<span class="cpt"><span class="cpn">{esc(c["n"])}</span><b>{won(c["p"])}</b>'
+            f'<span class="cpd">{"🚀 로켓배송 · " if c.get("r") else ""}{d} 쿠팡 조회가 · 바뀔 수 있음</span>'
+            f'<span class="cpb">쿠팡에서 가격·재고 확인 ↗</span></span></a>')
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
@@ -416,7 +453,7 @@ def _simple_key(full):
     return re.sub(r'[^a-z0-9+]', '', s)
 
 def img_for(full, slot, cls='pimg'):
-    u = IMGS.get(norm(full)) or IMGS.get(_simple_key(full))
+    u = (cp(full) or {}).get('i') or IMGS.get(norm(full)) or IMGS.get(_simple_key(full))
     if u:
         return f"<img class='{cls} real' src='{esc(u)}' alt='{esc(full)}' loading='lazy' referrerpolicy='no-referrer'>"
     return f"<img class='{cls}' src='{ROOT}img/{slot}.svg' alt='' loading='lazy'>"
@@ -614,6 +651,8 @@ h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:-.03em;margin:0;font-weight:7
 .gc .buy{margin-top:auto;align-self:flex-start}
 .gc.empty .m{color:var(--mut2);font-weight:500}
 a.buy{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:6px 12px;margin-top:8px;border-radius:9px;border:1px solid var(--ln2);background:var(--s2);color:var(--tx);font-size:13px;font-weight:600;white-space:nowrap;transition:.15s}
+.cpp{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin-top:8px}.cpp b{font-size:16px}.cpp .rk{font-size:12px;font-weight:700;color:#0073e9}.cpp small{flex-basis:100%;font-size:11.5px;color:var(--mut)}.cpp+.buy{margin-top:6px}
+.cpc{display:flex;gap:14px;align-items:center;margin:14px 0 4px;padding:12px;border:1px solid var(--ln2);border-radius:14px;background:var(--s1);color:var(--tx);max-width:520px}.cpc:hover{border-color:var(--tx)}.cpc img{width:96px;height:96px;object-fit:contain;background:#fff;border-radius:10px;flex:none}.cpt{display:flex;flex-direction:column;gap:3px;min-width:0}.cpn{font-size:13px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cpt b{font-size:20px}.cpd{font-size:12px;color:var(--mut)}.cpb{margin-top:4px;align-self:flex-start;padding:7px 12px;border-radius:9px;background:var(--tx);color:var(--bg);font-size:13.5px;font-weight:700}
 a.buy span{color:var(--ac2)}
 a.buy:hover{border-color:var(--ac);background:rgba(255,77,90,.1)}
 a.buy.sm{min-height:26px;padding:3px 9px;margin-top:6px;font-size:12px}
@@ -697,7 +736,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var d='';try{{d=new URL(a.href).hostname}}catch(_){{}}gtag('event','affiliate_click',{{link_domain:d,item:(a.getAttribute('data-n')||a.closest('[data-n]')&&a.closest('[data-n]').getAttribute('data-n')||a.textContent||'').trim().slice(0,90),page_type:location.pathname.split('/')[1]||'home'}})}},true);</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=13">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=14">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
 <div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
@@ -1201,7 +1240,7 @@ def product_page(x, pages_set, all_ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
-<p class="lead">{lead}</p>{buy(nm)}
+<p class="lead">{lead}</p>{buy_card(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>

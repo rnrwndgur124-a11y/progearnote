@@ -20,8 +20,8 @@ def tokens(key):
         if s.startswith(b + ' '): s = s[len(b) + 1:]; break
     return [t for t in re.split(r'[^a-z0-9+]+', s) if t and t not in ('gaming', 'mouse', 'headset', 'keyboard', 'the')]
 
-BAD = re.compile(r'어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
-VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v')
+BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\bcase\b|\bcover\b|\bskin\b|replacement|compatible|\bfor\b|마운트|mount|어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
+VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
 try:
@@ -40,6 +40,7 @@ def match(key, name):
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower()
     if BAD.search(name): return False
+    if sum(1 for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'asus', 'wooting', 'glorious') if b in nl) >= 3: return False   # 여러 브랜드 나열 = 호환 부품
     ts = tokens(key)
     if not ts: return False
     pat = r'(?<![0-9a-z])' + r'[\s\-_]*'.join(re.escape(t) for t in ts) + r'(?![0-9a-z+])(?![\-_][0-9a-z])(?![\s\-]*\d(?![0-9.]))'
@@ -59,6 +60,9 @@ def match(key, name):
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
     keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
+    for k, v in OUT.items():   # 저장된 것도 매번 새 기준으로 다시 확인(API 호출 없음)
+        if v.get('ok') and not match(k, v.get('n', '')):
+            v['ok'] = 0; print('제외', k, '→', v.get('n', '')[:50])
     done = 0
     for k in keys[:limit]:
         try:
