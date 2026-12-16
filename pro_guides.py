@@ -214,7 +214,7 @@ dict(slug='desk-size-guide', field='desk',
 <h2>깊이: 600mm vs 700mm 이상</h2>
 <p>깊이가 얕으면 모니터가 눈에 너무 가까워지고, 키보드를 놓으면 팔꿈치를 걸칠 자리가 없습니다. 모니터 스탠드는 생각보다 앞뒤로 자리를 많이 차지해서, 깊이 600mm 책상에 큰 모니터를 스탠드째 놓으면 화면이 가깝게 느껴지기 쉽습니다. 모니터암을 쓰면 스탠드가 차지하던 자리가 비어 같은 깊이에서도 거리를 더 확보할 수 있습니다. 화면까지 약 50~100cm 범위에서 글자가 편한 거리를 확보하는 것이 목표입니다.</p>
 <h2>높이와 스탠딩 책상</h2>
-<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요. 고정 책상과 전동 책상 네 가지의 값과 높이는 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 비교했습니다. 책상에 맞추면 발이 몇 cm 뜨는지는 <a href="/pro/desk/office-chair-guide/">사무용 의자 고르는 법</a>의 계산기로 알 수 있습니다.</p>
+<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요. 내 의자와 몸에 맞는 최저 높이는 <a href="/pro/desk/standing-desk-guide/">전동 책상 고르는 법</a>에서 계산할 수 있고, 고정 책상과 전동 책상 네 가지의 값은 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 비교했습니다. 책상에 맞추면 발이 몇 cm 뜨는지는 <a href="/pro/desk/office-chair-guide/">사무용 의자 고르는 법</a>의 계산기로 알 수 있습니다.</p>
 <h2>상판 재질과 두께</h2>
 <p>모니터암을 달 계획이라면 상판 두께와 단단함이 중요합니다. 클램프가 물 수 있는 두께 범위를 확인하고, 유리나 약한 상판은 제조사가 설치를 허용하는지 먼저 보세요. 원목이나 두꺼운 집성목 상판은 단단하지만 무겁습니다. 스탠딩 책상은 최대 하중에 상판 무게가 포함되는지 제조사마다 다르니 사양표에서 확인하세요.</p>
 <h2>자주 묻는 질문</h2>
@@ -909,7 +909,7 @@ dict(slug='developer-desk-setup-analysis', field='desk',
 <h2>공통점 2. 애플 키보드, 혹은 낮은 키보드</h2>
 <p>키보드 모델이 확인된 세 명 중 두 명(웨스 보스, 켄트 C. 도즈)이 애플 매직 키보드를 쓰고, DHH는 키 높이가 낮은 로우 프로파일 기계식 키보드를 씁니다. 세 명 모두 <b>키가 낮고 얇은 키보드</b>라는 점이 같고, 공개된 목록에는 게이밍 키보드가 없었습니다. 손목을 덜 꺾는 낮은 키보드는 오래 타이핑하는 사람이 많이 고르는 형태입니다.</p>
 <h2>공통점 3. 오래 앉는 몸을 위한 장비</h2>
-<p>니꼬는 높이를 바꾸는 전동 스탠딩 책상에 책상 아래 트레드밀까지 두고, 켄트 C. 도즈는 직접 맞춘 스탠딩 책상을, 웨스 보스는 허먼밀러 에어론 의자를 씁니다. 다섯 명 중 세 명이 <b>자세를 바꾸거나 오래 앉는 몸</b>을 고려한 장비를 밝혔습니다. 켄트 C. 도즈는 스탠딩 책상 높이에 맞는 의자를 찾기가 어렵다고도 적었습니다. 이런 구성을 예산에 맞춰 산다면 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>을 보세요.</p>
+<p>니꼬는 높이를 바꾸는 전동 스탠딩 책상에 책상 아래 트레드밀까지 두고, 켄트 C. 도즈는 직접 맞춘 스탠딩 책상을, 웨스 보스는 허먼밀러 에어론 의자를 씁니다. 다섯 명 중 세 명이 <b>자세를 바꾸거나 오래 앉는 몸</b>을 고려한 장비를 밝혔습니다. 켄트 C. 도즈는 스탠딩 책상 높이에 맞는 의자를 찾기가 어렵다고도 적었습니다. 전동 책상은 <a href="/pro/desk/standing-desk-guide/">최저 높이와 흔들림</a>부터 비교하세요. 이런 구성을 예산에 맞춰 산다면 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>을 보세요.</p>
 <h2>공통점 4. 강의하는 개발자는 책상이 작은 스튜디오</h2>
 <p>강의와 콘텐츠를 만드는 웨스 보스와 켄트 C. 도즈는 둘 다 책상 위에 <b>소니 시네마 카메라 FX3</b>와 조명, 방송용 마이크를 갖췄습니다. 니꼬도 얼굴을 밝히는 키 라이트를 씁니다. 개발에 꼭 필요한 장비는 아니지만, 화상 회의나 영상 강의를 자주 한다면 노트북 내장 카메라에 조명 하나만 더해도 화면이 크게 달라집니다.</p>
 <h2>차이점: 데스크톱 vs 맥북</h2>
@@ -1845,7 +1845,7 @@ GUIDES += [
 <tr><td><b>에이픽스 MD303D</b><br>1400, 듀얼 모터 3단</td><td>329,000원</td><td>60~65cm부터 125~128cm까지(글마다 다름)</td><td>모터 회사가 표기되지 않음. 공식몰에서는 349,000원에 품절 표시</td></tr>
 <tr><td><b>데스커 알파2.0</b><br>1390×700</td><td>612,000원</td><td>확인한 글에 없음</td><td>값. 대신 모터 5년, 조절 장치 3년 보증</td></tr></table>
 <p><b>고정 책상과 EJ2의 차이는 4만 1,000원뿐입니다.</b> 그럼 전동을 사는 게 이득처럼 보이지만, 조립이 문제입니다. 제조사에서 EJ2를 받아 오래 쓴 일본 블로거는 다리 약 30kg, 상판 약 20kg이라 세울 때 두 사람이 필요하고 전동 드라이버가 있어야 한다고 적었습니다. 사양표의 최저 높이는 69cm인데 표시창에는 71.5cm가 찍혔다고 합니다. 혼자 살고 공구가 없다면 고정 책상이 마음 편합니다.</p>
-<p><b>흔들림은 세웠을 때 나타납니다.</b> 데스커의 예전 전동 모델(지금은 단종)을 10개월 쓴 이용자는 높이 100cm 근처부터 모니터가 조금씩 흔들렸고 가장 높이면 쉽게 흔들렸다고 했습니다. 3단 다리로 30만 원짜리 책상을 직접 만든 이용자도 80cm 아래에서는 거의 흔들림이 없었지만 서서 쓸 때는 휘청이는 느낌이 있다고 했습니다. 주로 앉아서 쓸 사람에게는 큰 단점이 아닙니다.</p>
+<p><b>흔들림은 세웠을 때 나타납니다.</b> 데스커의 예전 전동 모델(지금은 단종)을 10개월 쓴 이용자는 높이 100cm 근처부터 모니터가 조금씩 흔들렸고 가장 높이면 쉽게 흔들렸다고 했습니다. 3단 다리로 30만 원짜리 책상을 직접 만든 이용자도 80cm 아래에서는 거의 흔들림이 없었지만 서서 쓸 때는 휘청이는 느낌이 있다고 했습니다. 주로 앉아서 쓸 사람에게는 큰 단점이 아닙니다. 높이별로 잰 흔들림 점수와 소비자원 시험 7종은 <a href="/pro/desk/standing-desk-guide/">전동 책상 고르는 법</a>에 정리했습니다.</p>
 <h2>모니터: 모니터암과 독을 안 사도 되는 쪽으로</h2>
 <p>48만 9,000원인 델 S2725QC를 고른 이유는 화질만이 아닙니다. 델 사양서를 보면 받침대가 <b>위아래로 130mm</b> 움직이고 세로로도 돌아갑니다. 그래서 모니터암이 꼭 필요하지 않습니다. USB-C로 화면 출력과 충전을 지원하는 노트북이라면 선 하나로 화면과 65W 충전이 함께 되고, 모니터에 USB-A 2개와 USB-C 1개가 더 있어 키보드와 마우스 수신기를 꽂을 독도 당장은 필요 없습니다.</p>
 <p>단점도 있습니다. <b>65W보다 큰 충전기를 쓰는 노트북</b>은 무거운 작업 중에 배터리가 줄 수 있습니다. 받침대가 앞뒤로 20cm를 차지해서 깊이 600mm 책상에서는 화면이 가깝습니다. 그래서 책상을 깊이 700mm로 골랐습니다. 유선 랜 단자도 사양서에 없습니다. 4K와 QHD에서 코드가 몇 줄 보이는지는 <a href="/pro/desk/developer-monitor-guide/">개발자 모니터 고르는 법</a>에서 계산해 볼 수 있습니다.</p>
@@ -2337,7 +2337,7 @@ GUIDES += [
 <table class="gtab"><tr><th></th><th>책상에 맞는 좌판</th><th>발이 닿는 좌판</th><th>발이 뜨는 높이</th></tr>
 <tr><td><b>남성 가운데 값</b></td><td>46cm</td><td>39.9cm</td><td><b>약 6cm</b></td></tr>
 <tr><td><b>여성 가운데 값</b></td><td>47cm</td><td>36.8cm</td><td><b>약 10cm</b></td></tr></table>
-<p>의자를 발에 맞추면 팔이 들리고, 팔에 맞추면 발이 뜹니다. <b>200만 원짜리 의자를 사도 이 차이는 사라지지 않습니다.</b> 푸는 방법은 두 가지, 발을 올리거나 책상을 내리는 것입니다. 안전보건공단 지침도 발바닥이 바닥에 닿지 않으면 발받침을 쓰라고 합니다. 책상을 내리는 쪽은 <a href="/pro/desk/developer-desk-1-5m-won-set/">낮게 내려가는 전동 책상</a>에서 다뤘습니다.</p>
+<p>의자를 발에 맞추면 팔이 들리고, 팔에 맞추면 발이 뜹니다. <b>200만 원짜리 의자를 사도 이 차이는 사라지지 않습니다.</b> 푸는 방법은 두 가지, 발을 올리거나 책상을 내리는 것입니다. 안전보건공단 지침도 발바닥이 바닥에 닿지 않으면 발받침을 쓰라고 합니다. 책상을 내리는 쪽은 <a href="/pro/desk/standing-desk-guide/">전동 책상 고르는 법</a>에서 다뤘습니다.</p>
 <p>발받침을 살 때는 <b>실제로 몇 cm까지 올라가는지</b>부터 보세요. 상품 제목에는 각도 조절만 적히고 높이는 빠진 경우가 많습니다. 이케아 다고타는 높이가 15cm로 나와 있는데, 영국 이케아 후기에는 발판이 많이 움직이고 플라스틱이 깨졌다는 불만이 있습니다. 사기 전에 두꺼운 책이나 택배 상자를 며칠 놓아 보면 필요한 높이를 공짜로 알 수 있습니다.</p>
 <h2>② 좌판 깊이: "슬라이드 된다"만 보면 속습니다</h2>
 <p>등을 등받이에 붙였을 때 좌판 앞 끝이 무릎 뒤를 누르면 안 됩니다. 미국 산업안전보건청(OSHA)도 허벅지를 대부분 받치되 무릎 뒤에는 닿지 않는 깊이를 권합니다. 무릎 뒤가 눌리면 사람은 엉덩이를 앞으로 빼고, 그러면 등이 등받이에서 떨어집니다. <b>허리가 안 받쳐진다고 느끼는 원인이 깊이일 수 있습니다.</b></p>
@@ -2373,4 +2373,94 @@ GUIDES += [
 <p><b>Q. 게임도 오래 하는데 게이밍 의자가 낫나요?</b> 고르는 순서는 같습니다. 프로팀이 쓰는 의자와 게이밍 의자의 차이는 <a href="/guide/gaming-chair-guide/">게이밍 의자 고르는 법</a>에 있습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">기준·연구: <a href="https://oshri.kosha.or.kr/kosha/info/koshaGuideData.do?mode=download&amp;articleNo=453895&amp;attachNo=261182" rel="noopener nofollow" target="_blank">안전보건공단 지침 E-G-3-2025(권고)</a>, <a href="https://www.jksoeh.org/data/issue/JKSOEH/J01901/J01901002.pdf" rel="noopener nofollow" target="_blank">사무용 의자·책상 인간공학 분석, 한국산업위생학회지(2009)</a>, <a href="https://www.osha.gov/etools/computer-workstations/components/chairs" rel="noopener nofollow" target="_blank">OSHA 의자 안내</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3552974" rel="noopener nofollow" target="_blank">의자 교체와 통증 체계적 검토(2012)</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10549919" rel="noopener nofollow" target="_blank">사무직 허리 통증 예방 검토(2022)</a>, <a href="https://www.ucsf.edu/news/2006/04/97843/forearm-supports-reduce-upper-body-pain-linked-computer-use" rel="noopener nofollow" target="_blank">UCSF 팔 받침 연구(2006)</a>. 제품: <a href="https://www.ikea.com/kr/en/p/markus-office-chair-vissle-dark-grey-80588794" rel="noopener nofollow" target="_blank">이케아 마르쿠스 소형</a>, <a href="https://www.ikea.com/kr/en/p/markus-office-chair-vissle-dark-grey-50261151" rel="noopener nofollow" target="_blank">마르쿠스 중형</a>, <a href="https://choicemon.com/office-chair-recommend/" rel="noopener nofollow" target="_blank">초이스몬 의자 비교(2026-12-14 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">시디즈 공식몰 회원가(2026-11-04)</a>, <a href="https://ittemlab.com/%EC%8B%9C%EB%94%94%EC%A6%88-t50/" rel="noopener nofollow" target="_blank">잇템랩 T50 세대 비교(2026-12-05 수정)</a>, <a href="https://www.chairlogic.app/chair-simulator/sidiz-t50-2nd/" rel="noopener nofollow" target="_blank">체어로직 T50 2세대 치수</a>, <a href="https://www.clien.net/service/board/chehum/19255174" rel="noopener nofollow" target="_blank">클리앙 2세대 후기(제품 제공, 2026-08-29)</a>, <a href="https://www.duoback.co.kr/goods/view?no=3175" rel="noopener nofollow" target="_blank">듀오백 공식몰</a>, <a href="https://tali.kr/office-chair" rel="noopener nofollow" target="_blank">탈리 의자 비교(2026-11-09 수정)</a>, <a href="https://www.desker.co.kr/product/detail/305" rel="noopener nofollow" target="_blank">데스커 반품 조건</a>, <a href="https://www.ikea.com/gb/en/p/dagotto-foot-rest-black-40240989/" rel="noopener nofollow" target="_blank">이케아 다고타 발받침(영국)</a>. 체어클럽, 호미네스트, 듀오백의 치수는 제조사가 아니라 비교 글에 적힌 값입니다. 가격은 매일 바뀝니다. 프로장비노트가 이 의자들에 직접 앉아 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='standing-desk-guide', field='desk', date='2026-12-16',
+         title='전동 책상 고르는 법 — 얼마나 낮게 내려가는지부터 보세요',
+         desc='전동 책상은 최저 높이, 흔들림, 하중, 보증 순서로 보세요. 2026년 12월 소비자원 시험 7종과 높이별 흔들림 측정값을 비교하고, 내 의자와 팔꿈치 높이로 맞는 책상을 계산해 드립니다.',
+         refs=[('nico-nomadcoders', 'Maidesite'), ('armin-ronacher', '이도센')],
+         buys=[['전동 책상', '플렉시스팟 E5', '듀얼 모터 3단 · 62.5~127.5cm · 2026-12-04 쿠팡 309,000원 · 직접 조립', '플렉시스팟 E5 전동 책상', '30만 원 안팎에서 낮은 높이와 선 높이를 다 원하는 사람'], ['전동 책상', '플렉시스팟 EJ2', '듀얼 모터 2단 · 70~119cm · 2026-12-04 쿠팡 248,000원 · 상판 크기 확인', '플렉시스팟 EJ2 전동 책상', '의자 최저가 44cm 안팎이고 발받침을 함께 쓸 사람'], ['전동 책상', '카멜 핏쳐 E2', '소비자원 1만 회 시험 이상 없음 · 67.2~106.9cm · 시험 때 339,000원', '카멜 핏쳐 E2 모션데스크', '서 있을 때 팔꿈치가 107cm 아래이고 시험을 거친 싼 제품을 찾는 사람'], ['전동 책상', '루나랩 듀얼모터', '소비자원 1만 회 시험 이상 없음 · 63.7~127.7cm · USB 충전 · 시험 때 598,000원', '루나랩 듀얼모터 모션데스크', '가족과 같이 쓰고 작동 소리가 신경 쓰이는 사람'], ['전동 책상', '데스커 프리미엄', '63~128cm · 권하는 무게 100kg · 모터 보증 5년 · 공식몰 894,000원(1400×700, 2026년 11월)', '데스커 모션데스크 프리미엄 1400', '장비가 무겁고 설치와 서비스를 맡기고 싶은 사람'], ['발받침', '높이 조절 발받침대', '몇 cm까지 올라가는지 확인 · 흔들림 후기도 보기', '높이조절 사무실 발받침대', '책상을 바꾸기 전에 싸게 시험해 볼 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>전동 책상은 "얼마나 높이 올라가나"보다 "얼마나 낮게 내려가나"를 먼저 보세요.</b> 서서 쓰는 높이는 대부분의 제품이 넉넉하게 넘깁니다. 모자라는 쪽은 앉았을 때입니다. 그런데 무조건 낮은 책상이 답도 아닙니다. <b>내 의자가 44cm까지만 내려간다면 최저 70cm인 25만 원짜리 책상과 최저 62cm인 50만 원짜리 책상은 앉은 자세에서 거의 똑같습니다.</b> 얇은 키보드를 쓰는 보통 체격 기준이고, 키보드가 두꺼우면 그만큼 낮은 책상이 유리합니다. 그러니 책상 사양표보다 의자의 최저 높이를 먼저 확인하세요.</p>
+<table class="gtab"><tr><th>내 상황</th><th>책상 최저 높이</th><th>먼저 볼 제품</th></tr>
+<tr><td>의자가 42cm 아래로 내려간다, 또는 두꺼운 키보드를 쓴다</td><td><b>65cm 안팎까지</b></td><td>이케아 밋손, 플렉시스팟 E5, 루나랩</td></tr>
+<tr><td>의자 최저가 44cm 안팎이고 발받침을 쓸 수 있다</td><td><b>70cm까지도 가능</b></td><td>플렉시스팟 EJ2, 핏쳐 E2</td></tr>
+<tr><td>키가 180cm를 넘고 서서 쓸 생각이다</td><td>최고 높이 115cm 이상도 확인</td><td>밋손, E5, 루나랩</td></tr>
+<tr><td>서서 쓸 생각이 없다</td><td>전동이 필요 없을 수 있음</td><td><a href="/pro/desk/office-chair-guide/">발받침부터</a> 놓아 보기</td></tr></table>
+<h2>내게 맞는 책상 높이 계산하기</h2>
+<p>신발을 신고 일하면 신은 채로, 집이면 맨발로 재세요. <b>서 있을 때 팔꿈치</b>는 어깨 힘을 빼고 팔을 직각으로 굽힌 뒤, 바닥에서 팔꿈치 아래까지 재면 됩니다.</p>
+<div class="armchk"><p>처음 숫자는 아래에서 설명할 한국 남성의 대표 값입니다. 내 치수로 바꿔 보세요.</p>
+<label>체격 예시 <select id="mp"><option value="39.9,26,105.5">남성 예시</option><option value="36.8,25,98">여성 예시</option></select></label>
+<label>바닥에서 무릎 뒤까지(cm) <input id="m1" type="number" value="39.9" step="0.1" min="28" max="60" inputmode="decimal" style="width:80px"></label>
+<label>앉은 면에서 팔꿈치까지(cm) <input id="m2" type="number" value="26" step="0.1" min="15" max="38" inputmode="decimal" style="width:80px"></label>
+<label>서 있을 때 바닥에서 팔꿈치까지(cm) <input id="m3" type="number" value="105.5" step="0.1" min="80" max="135" inputmode="decimal" style="width:80px"></label>
+<label>내 의자의 가장 낮은 좌판 높이(cm) <input id="m4" type="number" value="44" step="0.5" min="30" max="60" inputmode="decimal" style="width:80px"></label>
+<label>키보드 높이(cm, 책상에서 키 윗면까지) <input id="m5" type="number" value="0" step="0.5" min="0" max="6" inputmode="decimal" style="width:80px"></label>
+<div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},D=[['이케아 밋손',62.1,126.1],['플렉시스팟 E5',62.5,127.5],['데스커 프리미엄',63,128],['루나랩 듀얼모터',63.7,127.7],['에이픽스 MD303D',65,127.5],['핏쳐 E2',67.2,106.9],['데스커 알파(1세대)',68.3,113.3],['플렉시스팟 EJ2',70,119],['이케아 트로텐',71,118],['한샘 조이A',72.6,121.3]],R={m1:[28,60],m2:[15,38],m3:[80,135],m4:[30,60],m5:[0,6]};function f(n){return (Math.round(n*10)/10).toFixed(1).replace('.0','')}function k(){var v={},bad=0;Object.keys(R).forEach(function(i){var t=g(i).value,n=parseFloat(t);if(t===''||isNaN(n)||n<R[i][0]||n>R[i][1])bad=1;v[i]=n});if(bad){g('mr').innerHTML='<p>숫자를 다시 확인해 주세요. 나오기 어려운 값이 들어 있습니다.</p>';return}var seat=Math.max(v.m1,v.m4),sit=seat+v.m2-v.m5,st=v.m3-v.m5,ft=seat-v.m1,o='<p>앉을 때 책상 <b>약 '+f(sit)+'cm</b> · 설 때 책상 <b>약 '+f(st)+'cm</b></p>';o+=ft>1?'<p>의자가 다 내려가지 않아 발이 약 '+f(ft)+'cm 뜹니다. <b>그만큼 발받침이 필요</b>하고, 책상이 '+f(sit)+'cm보다 더 내려가도 이 의자로는 쓸 일이 없습니다.</p>':'<p>의자를 발에 맞출 수 있습니다. 책상도 '+f(sit)+'cm까지 내려오면 발받침 없이 앉습니다.</p>';o+='<table class="gtab"><tr><th>책상</th><th>앉을 때</th><th>설 때</th></tr>';D.forEach(function(d){var a=d[1]-sit,b=st-d[2];o+='<tr><td>'+d[0]+'<br>'+d[1]+'~'+d[2]+'cm</td><td>'+(a<=1?'맞음':'<b>'+f(a)+'cm 높음</b><br>발받침 약 '+f(ft+a)+'cm')+'</td><td>'+(b<=1?'맞음':'<b>'+f(b)+'cm 모자람</b>')+'</td></tr>'});g('mr').innerHTML=o+'</table>'}g('mp').addEventListener('change',function(){var p=this.value.split(',');g('m1').value=p[0];g('m2').value=p[1];g('m3').value=p[2];k()});Object.keys(R).forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">앉을 때 = (무릎 뒤 높이와 의자 최저 높이 중 큰 값) + 앉은 팔꿈치 높이 - 키보드 높이. 방석이 눌리는 깊이는 넣지 않았고, 1cm 안쪽 차이는 맞는 것으로 봤습니다. 이 기준은 프로장비노트가 정했습니다. 출발점으로 쓰고 어깨가 편한 높이로 조금씩 옮기세요.</p>
+<h2>① 높이 범위: 비싼 책상이 더 내려가지는 않습니다</h2>
+<p>한국소비자원이 2026년 12월 7일, 듀얼 모터 전동 책상 7종의 시험 결과를 발표했습니다. 가로 1,400~1,600mm에 100만 원이 안 되는 제품들입니다. 최저 높이까지 확인된 제품을 낮은 순서로 놓으면 이렇습니다.</p>
+<table class="gtab"><tr><th>제품</th><th>최저~최고</th><th>시험 때 가격</th><th>눈에 띄는 점</th></tr>
+<tr><td><b>이케아 밋손</b></td><td><b>62.1</b>~126.1cm</td><td>499,000원</td><td>가장 빠름, 소음은 큰 쪽</td></tr>
+<tr><td><b>루나랩 듀얼모터</b></td><td><b>63.7</b>~127.7cm</td><td>598,000원</td><td>기능 9개로 최다, USB 충전</td></tr>
+<tr><td><b>핏쳐 E2</b></td><td><b>67.2</b>~106.9cm</td><td>339,000원</td><td>조절 폭이 가장 좁고 가장 느림</td></tr>
+<tr><td><b>데스커 알파(1세대)</b></td><td><b>68.3</b>~113.3cm<br>(제조사 표기)</td><td>695,000원</td><td>지금 공식몰에는 알파2.0도 있음</td></tr>
+<tr><td><b>한샘 조이A</b></td><td><b>72.6</b>~121.3cm</td><td><b>749,000원</b></td><td>가장 비싼데 높이 기억 기능이 없음</td></tr></table>
+<p><b>가장 비싼 조이A가 25만 원 싼 밋손보다 10.5cm 덜 내려갑니다.</b> 흔한 고정 책상이 72cm 안팎이니, 앉아서 쓸 때는 고정 책상과 다를 것이 없습니다. 나머지 두 제품은 기사에 조절 폭만 나옵니다(롱코 듀얼플러스 49.9cm, 리바트 48.8cm). 롱코는 단종돼 재고만 팔고 있습니다. 가격은 2026년 5~6월 온라인 구입가이고 배송비와 설치비는 빠졌습니다.</p>
+<p>시험에 없던 제품도 사양으로 견줘 보겠습니다. 아래는 시험한 값이 아니라 회사나 비교 글에 적힌 값입니다.</p>
+<table class="gtab"><tr><th>제품</th><th>최저~최고</th><th>가격</th><th>걸리는 점</th></tr>
+<tr><td><b>플렉시스팟 EJ2</b></td><td>70~119cm</td><td>248,000원</td><td>2단 다리, 직접 조립</td></tr>
+<tr><td><b>플렉시스팟 E5</b></td><td><b>62.5</b>~127.5cm</td><td>309,000원</td><td>직접 조립, 높이 올리면 흔들린다는 평</td></tr>
+<tr><td><b>에이픽스 MD303D</b></td><td>62.5~65cm부터 약 128cm</td><td>329,000원</td><td>최저 높이가 글마다 다름</td></tr>
+<tr><td><b>이케아 트로텐</b></td><td>71~118cm</td><td>399,000원<br>(160×80cm)</td><td>모터 1개, 하중 50kg</td></tr>
+<tr><td><b>데스커 프리미엄</b></td><td>63~128cm</td><td>공식몰 894,000원<br>(1400×700)</td><td>값</td></tr></table>
+<p class="mut">플렉시스팟과 에이픽스는 2026년 12월 4일 쿠팡 가격, 데스커는 11월 기준, 이케아는 12월 초에 확인한 값입니다.</p>
+<p><b>상판을 뺀 숫자인지 꼭 보세요.</b> 핏쳐 E2는 다리만 재면 64.5cm, 상판을 얹으면 67cm로 나뉘어 적힌 글이 있고, 시험 기사의 값은 67.2cm입니다. 다리만 파는 제품이나 해외 사양표는 상판 두께(흔히 2.5cm)가 빠진 경우가 많습니다.</p>
+<h2>그런데 의자가 안 내려가면 소용없습니다</h2>
+<p>앉은 팔꿈치 높이는 <b>무릎 뒤 높이 + 앉은 면에서 팔꿈치까지</b>입니다. 국내 논문에 실린 2004년 치수의 가운데 값을 더하면 남성 약 66cm, 여성 약 62cm입니다. 두 치수를 그냥 더한 어림값이지만, 흔한 72cm 책상이 높은 이유는 이것으로 충분히 보입니다.</p>
+<p>여기까지만 보면 62cm까지 내려가는 책상이 정답 같습니다. 문제는 의자입니다. <a href="/pro/desk/office-chair-guide/">의자 고르는 법</a>에서 정리한 여섯 종은 좌판이 가장 낮을 때 41~48cm였습니다.</p>
+<table class="gtab"><tr><th></th><th>발에 맞춘 이상적인 높이</th><th>의자 최저 41cm</th><th>의자 최저 44cm</th><th>의자 최저 48cm</th></tr>
+<tr><td><b>남성 예시</b></td><td>65.9cm</td><td>67cm</td><td><b>70cm</b></td><td>74cm</td></tr>
+<tr><td><b>여성 예시</b></td><td>61.8cm</td><td>66cm</td><td><b>69cm</b></td><td>73cm</td></tr></table>
+<p>좌판이 44cm에서 멈추면 팔꿈치도 69~70cm에서 멈춥니다. 책상을 62cm로 내리면 이번에는 책상이 너무 낮습니다. <b>60cm대 초반 책상에 돈을 더 쓰는 것은 의자도 그만큼 내려갈 때만 의미가 있습니다.</b> 예외는 키보드입니다. 키 윗면이 책상에서 3cm 올라와 있다면 표의 숫자에서 3cm를 빼야 하니, 그때는 66~67cm까지 내려가는 책상이 편합니다.</p>
+<h2>최고 높이는 180cm 아래라면 걱정이 적습니다</h2>
+<p>사이즈코리아의 20대 남성 자료에서 서서 팔을 굽혔을 때 팔꿈치 높이는 체형별로 105.1~105.9cm입니다(키 173cm 안팎). 20~24세 여성은 2015년 조사 평균이 98cm입니다. 위 표의 책상은 모두 106cm를 넘습니다.</p>
+<p>빠듯한 것은 핏쳐 E2 하나입니다. 같은 비율로 계산하면 키 183cm인 사람의 팔꿈치는 약 111cm라 <b>106.9cm에서 4~5cm 모자랍니다.</b> 반대로 173cm 남성이 앉았다 서는 데 필요한 폭은 약 40cm라, 이 체격까지는 E2의 39.7cm로도 거의 맞습니다.</p>
+<h2>② 흔들림: 서서 쓰는 높이에서 두 배가 됩니다</h2>
+<p>"이 책상은 안 흔들려요"라는 말은 앉은 높이에서 한 말일 수 있습니다. 미국 사무가구 판매점 BTOD는 책상을 같은 힘으로 당겨 움직인 정도를 점수로 냅니다. <b>점수가 낮을수록 덜 흔들립니다.</b></p>
+<table class="gtab"><tr><th>책상 높이</th><th>이케아 이도센<br>좌우 / 앞뒤</th><th>풀리 자비스<br>좌우 / 앞뒤</th></tr>
+<tr><td>76cm (앉은 높이)</td><td>9 / 8</td><td>11 / 19</td></tr>
+<tr><td><b>107cm (남성이 선 높이)</b></td><td><b>24 / 20</b></td><td><b>25 / 31</b></td></tr>
+<tr><td>117cm</td><td>31 / 22</td><td>38 / 48</td></tr></table>
+<p>앉은 높이에서 선 높이로 올리면 좌우 흔들림 점수가 <b>2.3~2.7배</b>, 117cm까지 올리면 약 3.4배가 됩니다. BTOD는 책상을 파는 회사라 순위는 걸러 들어야 하지만, 이 둘의 높이별 변화는 참고할 만합니다. 두 제품의 결과라서 다른 책상도 같은 배수라고 말할 수는 없습니다.</p>
+<p>소비자원 시험에서는 45kg을 올리고 최고 높이에서 40분을 버티게 했고, 7종 모두 다리가 심하게 흔들리지 않았습니다. 다만 이 시험은 <b>안전한지</b>를 본 것입니다. 타자를 칠 때 모니터가 떨리는지를 점수로 매긴 것은 아닙니다. 밋손을 산 한 클리앙 이용자도 장비를 올린 뒤에는 모니터가 움직이는 것이 보였다고 적었습니다. 그때는 바닥 수평 발을 아직 맞추기 전이었습니다.</p>
+<p><b>흔들림을 줄이는 순서</b>는 이렇습니다.</p>
+<ol><li>책상을 놓을 자리에 놓고 <b>수평 발</b>을 돌려 네 귀퉁이를 바닥에 붙입니다.</li><li>한두 주 쓴 뒤 다리와 상판 나사를 <b>다시 조입니다.</b> 이케아도 필요할 때 나사를 다시 조이라고 안내합니다.</li><li>무거운 물건은 책상 끝이 아니라 다리 위쪽에 놓습니다.</li><li>모니터암을 길게 뻗지 않습니다. 팔이 길수록 작은 떨림이 크게 보입니다.</li><li>서 있을 때 꼭 필요한 만큼만 올립니다.</li></ol>
+<p>"3단 다리라 덜 흔들린다"는 설명을 자주 봅니다. 3단은 <b>더 낮게 내려가고 더 높게 올라가는</b> 구조입니다. 덜 흔들린다는 측정 자료는 이번에 찾지 못했습니다. 3단을 고르는 이유는 높이 범위로 충분합니다.</p>
+<h2>③ 모터: 개수보다 하중과 보증</h2>
+<p>모터가 하나면 축으로 양쪽 다리에 힘을 나눠 보내고, 둘이면 다리마다 모터가 있습니다. 사는 사람에게 차이가 나는 것은 주로 <b>올릴 수 있는 무게</b>입니다. 모터가 하나인 이케아 트로텐은 최대 50kg, 둘인 밋손은 80kg입니다. 모터가 하나인 데스커 스마트도 권하는 무게가 50kg입니다.</p>
+<p><b>"최대 하중"을 그대로 믿고 채우지 마세요.</b> 데스커 알파2.0은 고르게 올렸을 때 최대 120kg이지만, 권하는 무게는 상판을 빼고 70kg입니다. 회사마다 상판 무게를 넣었는지가 다를 수 있으니 숫자끼리 바로 견주지 마세요. 소비자원의 내구 시험도 45kg으로 했습니다. 모니터와 모니터암, 본체, 스피커 무게를 더해 45kg을 넘지 않으면 시험한 조건 안에서 쓰는 셈입니다.</p>
+<p>그 시험은 45kg을 올리고 1만 번을 오르내리는 것이었습니다. 하루 세 번씩 10년쯤 쓰는 횟수이고 KS 기준(5,000번)의 두 배입니다. <b>여섯 제품은 이상이 없었고</b>, 롱코 듀얼플러스만 1만 번이 되기 전에 내려가다 다시 올라가는 오작동이 가끔 나왔습니다. 5,000번까지는 롱코도 괜찮았습니다. 34만 원짜리 핏쳐와 75만 원짜리 한샘이 여기서는 같은 성적을 냈습니다. 정해진 조건의 시험이라 실제 수명을 보장하는 결과는 아닙니다.</p>
+<h2>값 차이만큼 중요하지 않은 것들</h2>
+<ul><li><b>속도:</b> 가장 빠른 밋손이 초당 38mm, 가장 느린 핏쳐 E2가 26mm입니다. 40cm를 올리는 데 약 11초와 15초, <b>5초 차이</b>입니다.</li><li><b>전기요금:</b> 하루 세 번 움직인다고 놓고 계산한 값이 1년에 약 500~1,750원입니다.</li><li><b>소음:</b> 다섯 종은 평균 52dB, 밋손과 롱코는 평균 56dB로 묶였습니다. 움직이는 10여 초 동안만 나는 소리입니다. 다만 밤에 가족이 옆에서 자거나 여럿이 쓰는 사무실이라면 조용한 쪽을 고를 이유가 됩니다.</li></ul>
+<p>반대로 <b>높이 기억 버튼은 확인하고 사세요.</b> 버튼을 누른 채 기다리고 눈금을 맞춰야 하면 귀찮아서 안 움직이게 됩니다. 시험한 7종 가운데 조이A에만 없었습니다. 이 사이트에 정리한 개발자 <a href="/pro/desk/armin-ronacher/">아르민 로나허</a>도 이케아 이도센이 높이를 기억하지 못하는 점이 아쉬워 블루투스로 조절하는 프로그램을 직접 만들었습니다.</p>
+<h2>예산별로 고르면</h2>
+<table class="gtab"><tr><th>예산</th><th>고를 것</th><th>이유와 단점</th></tr>
+<tr><td><b>25만 원 안팎</b></td><td>플렉시스팟 EJ2</td><td>의자 최저가 44cm 안팎이면 이것으로 충분. 발받침과 직접 조립이 필요</td></tr>
+<tr><td><b>30만 원대 초반</b></td><td>플렉시스팟 E5</td><td>62.5cm부터 127.5cm까지. 소비자원 시험 제품은 아님</td></tr>
+<tr><td><b>30만 원대</b></td><td>핏쳐 E2</td><td>시험을 통과한 가장 싼 현행 제품. 서서 잰 팔꿈치가 107cm를 넘으면(키 약 176cm부터) 서서 쓰기 낮음</td></tr>
+<tr><td><b>50만 원 안팎</b></td><td><b>이케아 밋손</b></td><td>시험에서 가장 낮게 내려갔고 보증 10년. 소리가 크고 조립이 오래 걸림</td></tr>
+<tr><td><b>60만 원 안팎</b></td><td>루나랩 듀얼모터</td><td>밋손과 높이 범위가 거의 같고 조용한 쪽. 10만 원을 기능과 소음에 더 내는 셈</td></tr></table>
+<p><b>한 대만 고르라면 이케아 밋손입니다.</b> 높이, 내구 시험, 보증을 값과 함께 보면 빠지는 곳이 적습니다. 140×80cm가 479,000원입니다. 쿠팡 버튼은 일부러 넣지 않았습니다. 이케아 보증과 반품을 그대로 받으려면 <b>이케아에서 직접 사는 편</b>이 낫기 때문입니다. 설치까지 맡기고 싶거나 브랜드 서비스가 중요하면 데스커 프리미엄이 있지만, 공식몰 값이 밋손의 두 배에 가깝습니다.</p>
+<p>보증 기간도 비교하세요. 이케아는 10년, 데스커는 모터 5년에 조절 장치 3년입니다. 비교 글에는 플렉시스팟 EJ2와 E5가 5년, 핏쳐 E2가 무상 1년에 유상 1년으로 나오니 주문 전에 판매 페이지에서 확인하세요.</p>
+<h2>주문 전 확인할 7가지</h2>
+<ol><li><b>상판을 얹은</b> 최저 높이가 위에서 계산한 숫자보다 낮은가</li><li>높이 기억 버튼이 있는가</li><li>권하는 무게(적정 하중)가 내 장비 무게보다 넉넉한가</li><li>상판 크기가 방에 맞는가(<a href="/pro/desk/desk-size-guide/">책상 크기 고르는 법</a>)</li><li>설치를 해 주는가. 시험한 제품은 41~51kg이었고 소비자원은 <b>혼자 조립하거나 옮기지 말라</b>고 했습니다</li><li>뒤쪽 프레임이 모니터암을 막지 않는가(<a href="/pro/desk/monitor-arm-guide/">모니터암 확인 도구</a>)</li><li>창틀, 선반, 서랍처럼 오르내릴 때 부딪힐 것이 없는가</li></ol>
+<p>받은 뒤에는 선부터 여유 있게 묶으세요. 오르내리는 만큼 선이 늘어나야 합니다. 방법은 <a href="/pro/desk/desk-cable-management-guide/">케이블 정리 글</a>에 있습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 서서 일하면 허리가 낫나요?</b> 그렇게 말할 근거는 약합니다. 앉는 시간이 줄어드는 효과와 그 한계는 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 연구로 정리했습니다. 전동 책상의 확실한 쓸모는 <b>앉은 높이를 내 몸에 맞추는 것</b>입니다.</p>
+<p><b>Q. 부부가 같이 쓰려면요?</b> 두 사람의 숫자를 위 계산기에 따로 넣고, 앉는 높이는 작은 쪽, 서는 높이는 큰 쪽에 맞추세요. 조절 폭이 64cm인 밋손이나 루나랩이 편하고, 높이 기억 버튼은 꼭 있어야 합니다.</p>
+<p><b>Q. 갑자기 안 움직이거나 한쪽이 기울었어요.</b> 먼저 설명서의 높이 초기화를 해 보세요. 데스커 베이직은 가장 낮게 내린 뒤 버튼에서 손을 뗐다가 아래 버튼을 8초 넘게 누르는 방식입니다. 2분 넘게 계속 움직이면 과열로 멈출 수 있어 20분쯤 쉬었다 쓰라고 안내합니다. 방법은 제품마다 다릅니다.</p>
+<p><b>Q. 다리만 사서 쓰던 상판을 올려도 되나요?</b> 됩니다. 다만 상판 두께만큼 최저 높이가 올라갑니다. 두께와 길이가 다리의 허용 범위에 드는지, 나사가 상판을 뚫지 않는지 먼저 확인하세요.</p>
+<p><b>Q. 아이가 있는데 괜찮을까요?</b> 시험한 7종은 모두 부딪히면 멈추거나 되돌아가는 기능을 갖췄고 끼임 문제도 나오지 않았습니다. 그래도 손이 닿는 곳에 버튼이 있으니 <b>버튼 잠금</b>이 있는 제품을 고르고, 책상 밑에 의자나 서랍이 걸리지 않게 두세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">소비자원 시험(2026-12-07 발표, 기사로 확인): <a href="https://industryjournal.co.kr/news/248404" rel="noopener nofollow" target="_blank">산업종합저널(2026-12-08)</a>, <a href="https://www.inews24.com/view/2034584" rel="noopener nofollow" target="_blank">아이뉴스24(2026-12-07)</a>, <a href="https://www.thereport.co.kr/news/articleView.html?idxno=94093" rel="noopener nofollow" target="_blank">더리포트(2026-12-07)</a>. 원문 보고서는 아직 직접 보지 못해 기사에 나온 숫자만 썼습니다. 치수: <a href="https://www.jksoeh.org/data/issue/JKSOEH/J01901/J01901002.pdf" rel="noopener nofollow" target="_blank">사무용 의자·책상 분석, 한국산업위생학회지(2009, 2004년 치수)</a>, <a href="https://sizekorea.kr/human-info/body-shape-class/age-gender-body?age=20&amp;gender=M" rel="noopener nofollow" target="_blank">사이즈코리아 20대 남성 체형별 치수</a>, <a href="https://jesk.or.kr/archive/detail/293" rel="noopener nofollow" target="_blank">한국·미국 인체 치수 비교(2022, 20~24세 여성 2015년 값)</a>. 흔들림: <a href="https://www.btod.com/blog/stability-test-ikea-idasen/" rel="noopener nofollow" target="_blank">BTOD 이도센 시험(2026-05-18 수정)</a>, <a href="https://www.btod.com/blog/stability-test-jarvis-fully/" rel="noopener nofollow" target="_blank">BTOD 자비스 시험(2026-05-18 수정)</a>, <a href="https://www.clien.net/service/board/use/19041319" rel="noopener nofollow" target="_blank">밋손 설치기(2025-08-11)</a>, <a href="https://www.remoteofficeguy.com/flexispot-e5-review/" rel="noopener nofollow" target="_blank">E5 리뷰(2026-07-29 수정)</a>. 제품: <a href="https://www.ikea.com/kr/ko/p/mittzon-desk-sit-stand-electric-white-s49528571/" rel="noopener nofollow" target="_blank">이케아 밋손</a>, <a href="https://www.ikea.com/kr/ko/p/trotten-desk-sit-stand-electric-white-s59621903/" rel="noopener nofollow" target="_blank">이케아 트로텐</a>, <a href="https://www.desker.co.kr/news/detail/131" rel="noopener nofollow" target="_blank">데스커 알파</a>, <a href="https://www.desker.co.kr/a/guide/motion-desk-budget-tier-ranking" rel="noopener nofollow" target="_blank">데스커 가격·보증</a>, <a href="https://cdn.desker.co.kr/_upload/manual/2211/F1667884175245SDYNUGVELPN.pdf" rel="noopener nofollow" target="_blank">데스커 베이직 설명서</a>, <a href="https://gola4u.com/dual-motor-motion-desk-comparison-guide/" rel="noopener nofollow" target="_blank">전동 책상 비교(쿠팡 가격 2026-12-04)</a>, <a href="https://dcreviewer.com/motion-desk/" rel="noopener nofollow" target="_blank">전동 책상 정리 글</a>, <a href="https://choicemon.com/motion-desk-recommend/" rel="noopener nofollow" target="_blank">핏쳐 E2 높이·보증</a>. 트로텐은 같은 이케아 페이지 안에서도 높이가 71~118cm와 69~116cm로 다르게 적혀 있어 사양표 값을 썼습니다. 가격은 자주 바뀌니 사기 전에 다시 확인하세요. 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
