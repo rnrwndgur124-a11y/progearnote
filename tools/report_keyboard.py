@@ -4,7 +4,7 @@ from collections import Counter
 game = sys.argv[1] if len(sys.argv) > 1 else 'counterstrike'
 sys.argv = ['x', '/tmp/_report']
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-import build as B
+import build as B, rtkb
 
 def full(p): return re.sub(r'[^a-z0-9+]', '', p['gear']['keyboard']['full'].lower())
 def brand(p):
@@ -12,12 +12,8 @@ def brand(p):
     if 'falchion' in full(p): return 'asusrog'   # 로지텍으로 잘못 적힌 기록 1건(Falchion Ace 75 HE)
     return {'logitechg': 'logitech', 'asus': 'asusrog', 'coolermaster': 'coolermaster', 'cmstorm': 'coolermaster'}.get(b, b)
 
-# 키가 눌린 깊이를 재는(자석·아날로그 광축) 키보드. 확인 못 한 모델은 None
-DEEP = r'wooting|nzxtfunctionelite|huntsmanv2analog|huntsmanv3|rapid$|rapidtkl|huntsmanv3(pro|tkl|mini|hemagnetic)|apexpro|falchionace(75)?h|pcmk2he|drunkdeer|atkrs|atk68|wlmouse|x82prohe|rainy75rt|mchose|polar75|kb65he|magnetic|aulahero68he|mad60he'
-UNKNOWN = r'raven68|nape|vgna75'
-def deep(p):
-    n = full(p)
-    return None if re.search(UNKNOWN, n) else bool(re.search(DEEP, n))
+# 키가 눌린 깊이를 재는(자석·아날로그 광축) 키보드인지: 사이트와 같은 기준(rtkb.py). 확인 못 한 모델은 None
+def deep(p): return rtkb.is_rt(p['gear']['keyboard']['full'])
 def family(p):
     n = full(p)
     for r, k in [(r'wooting80he', '우팅 80HE'), (r'wooting60he', '우팅 60HE 계열'), (r'wootingtwo', '우팅 Two HE'), (r'logitech.*rapid', '로지텍 PRO X TKL RAPID'), (r'huntsmanv3pro(tkl|tenkeyless|rgbtkl)', '헌츠맨 V3 프로 TKL'),

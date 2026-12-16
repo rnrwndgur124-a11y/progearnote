@@ -1,10 +1,10 @@
 # 최근 2년에 확인된 기록만 따로 센 순위(전체 누적 순위는 단종된 옛 제품이 위에 남는 문제가 있어 나눠 보여 준다).
 # 모든 숫자는 data/players.json 집계. B = build 모듈.
 import collections, datetime, re
+import rtkb
 
 MONTHS = 24
 MIN_N = 30          # 이보다 기록이 적으면 최근 순위를 보여 주지 않는다
-RT = re.compile(r'wooting|\bhe\b|apex pro|huntsman v3|analog|tkl rapid|magnetic|60he|80he|mchose|\bhe\d', re.I)
 
 
 def pdate(p):
@@ -128,7 +128,7 @@ def now_page(B, ps):
 
     def rt(L):
         kb = [p['gear']['keyboard']['full'] for p in L if 'keyboard' in p['gear']]
-        return _pct(sum(1 for x in kb if RT.search(x)), len(kb))
+        return _pct(sum(1 for x in kb if rtkb.is_rt(x)), len(kb))
     wn, wo = spec_avg(new), spec_avg(old)
     h360n, hn = hz(new, lambda x: x >= 360); h360o, ho = hz(old, lambda x: x >= 360)
     h240n, _ = hz(new, lambda x: x == 240); h144n, _ = hz(new, lambda x: x <= 165); h144o, _ = hz(old, lambda x: x <= 165)

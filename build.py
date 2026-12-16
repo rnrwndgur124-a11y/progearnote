@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
 import guides as GUIDES
 import recent as RECENT
+import rtkb
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else '_site'
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json')
@@ -1491,7 +1492,7 @@ def guide_stats(ps):
     yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
     S['recent_share'] = round(sum(v for y, v in yrs.items() if y >= 2024) / max(1, sum(yrs.values())) * 100)
     kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]
-    S['rt_share'] = round(sum(1 for x in kb if re.search(r'wooting|\bhe\b|apex pro|huntsman v3|analog|tkl rapid|magnetic|60he|80he|mchose', x)) / len(kb) * 100)
+    S['rt_share'] = round(sum(1 for x in kb if rtkb.is_rt(x)) / len(kb) * 100)
     S['wooting_rank'] = next((i for i, (n, _, _) in enumerate(S['keyboard'], 1) if 'wooting' in n.lower()), 0)
     def res(g, r):
         c = collections.Counter(p['res'] for p in ps if p['game'] == g and p['res']); t = sum(c.values()) or 1
@@ -1580,7 +1581,6 @@ def trend_page(ps):
         if y.isdigit() and 2018 <= int(y) <= int(TODAY[:4]): by[int(y)].append(p)
     yrs = [y for y in sorted(by) if len(by[y]) >= 100]
     if len(yrs) < 4: return None
-    RT = re.compile(r'wooting|\bhe\b|apex pro|huntsman v3|analog|tkl rapid|magnetic|60he|80he|mchose|\bhe\d', re.I)
     rows = []; series = {}
     best = {}
     for y in yrs:
@@ -1596,7 +1596,7 @@ def trend_page(ps):
         h240 = round(sum(1 for h in hz if h >= 240) / len(hz) * 100) if hz else 0
         h360 = round(sum(1 for h in hz if h >= 360) / len(hz) * 100) if hz else 0
         kb = [p['gear']['keyboard']['full'] for p in gp if 'keyboard' in p['gear']]
-        rt = round(sum(1 for x in kb if RT.search(x)) / len(kb) * 100) if kb else 0
+        rt = round(sum(1 for x in kb if rtkb.is_rt(x)) / len(kb) * 100) if kb else 0
         lg = round(sum(1 for p in gp if 'mouse' in p['gear'] and p['gear']['mouse']['full'].lower().startswith('logitech')) / max(1, mt) * 100)
         for f in fams:
             series.setdefault(f, []).append(round(sum(v for n, v in mc.items() if norm(n) == norm(f)) / mt * 100, 1) if mt else 0)
