@@ -1,0 +1,56 @@
+"""쿠팡 공식 API(상품 검색)로 인기 제품의 사진·가격·로켓 여부를 받아 data/coupang_api.json에 저장.
+지키는 것: 검색 API 1분 50회 제한 → 3.2초 간격(분당 약 18회), 한 번에 최대 N개. 오류(제한 경고)가 나면 즉시 멈춘다.
+가격은 받은 날짜와 함께 저장하고, 상품명이 우리 제품과 맞는지 단어로 확인한 것만 'ok'로 표시한다."""
+import json, os, re, sys, time, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import coupang_api as C
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LINKS = json.load(open(os.path.join(ROOT, 'data', 'coupang.json'), encoding='utf-8'))
+OUTP = os.path.join(ROOT, 'data', 'coupang_api.json')
+try: OUT = json.load(open(OUTP, encoding='utf-8'))
+except Exception: OUT = {}
+KST = datetime.datetime.utcnow() + datetime.timedelta(hours=9); TODAY = KST.strftime('%Y-%m-%d')
+BRANDS = ['logitech g', 'logitech', 'razer', 'zowie', 'benq', 'steelseries', 'hyperx', 'wooting', 'vaxee', 'artisan', 'lethal gaming gear', 'corsair', 'pulsar', 'lamzu', 'finalmouse', 'asus', 'rog', 'sony', 'bose', 'samsung', 'lg', 'xtrfy', 'endgame gear', 'glorious', 'ninjutso', 'g-wolves', 'zaopin', 'darmoshark', 'keychron', 'ducky', 'cherry', 'fnatic', 'roccat', 'turtle beach', 'audio-technica', 'sennheiser', 'beyerdynamic', 'shure', 'apple', 'meta', 'dxracer', 'secretlab', 'herman miller']
+KO = {'superlight': '슈퍼라이트', 'wireless': '무선', 'deathadder': '데스애더', 'viper': '바이퍼', 'cloud': '클라우드', 'blackshark': '블랙샤크', 'gigantus': '기간투스'}
+
+def tokens(key):
+    s = key.lower()
+    for b in sorted(BRANDS, key=len, reverse=True):
+        if s.startswith(b + ' '): s = s[len(b) + 1:]; break
+    return [t for t in re.split(r'[^a-z0-9+]+', s) if t and t not in ('gaming', 'mouse', 'headset', 'keyboard', 'the')]
+
+def match(key, name):
+    n = name.lower().replace(' ', '')
+    ts = tokens(key)
+    if not ts: return False
+    hit = sum(1 for t in ts if t in n or (KO.get(t) and KO[t] in name))
+    return hit >= max(1, round(len(ts) * 0.75))
+
+def run(limit):
+    keys = list(LINKS)
+    keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), keys.index(k)))   # 오래된 것부터(처음엔 인기순)
+    done = 0
+    for k in keys[:limit]:
+        try:
+            j = C.call('GET', '/products/search', {'keyword': k, 'limit': 5, 'imageSize': '320x320'})
+        except Exception as ex:
+            print('중단:', str(ex)[:160]); break
+        if str(j.get('rCode')) != '0':
+            print('중단 rCode', j.get('rCode'), str(j.get('rMessage'))[:120]); break
+        items = (j.get('data') or {}).get('productData') or []
+        best = next((it for it in items if match(k, it.get('productName', ''))), None)
+        if best:
+            OUT[k] = {'n': best['productName'][:80], 'p': best.get('productPrice'), 'i': best.get('productImage'),
+                      'r': bool(best.get('isRocket')), 'u': best.get('productUrl'), 'd': TODAY, 'ok': 1}
+        else:
+            OUT[k] = {'d': TODAY, 'ok': 0, 'top': (items[0]['productName'][:60] if items else '')}
+        done += 1
+        print(('O ' if best else 'x ') + k, '→', (OUT[k].get('n') or OUT[k].get('top', ''))[:50], OUT[k].get('p', ''))
+        time.sleep(3.2)
+    json.dump(OUT, open(OUTP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
+    ok = sum(1 for v in OUT.values() if v.get('ok'))
+    print(f'이번 {done}개 · 저장 {len(OUT)}개 · 맞는 상품 {ok}개')
+
+if __name__ == '__main__':
+    run(int(sys.argv[1]) if len(sys.argv) > 1 else 120)

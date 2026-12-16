@@ -1,0 +1,29 @@
+name: coupang-cache
+on:
+  schedule:
+    - cron: '17 20 * * *'   # 매일 새벽 5시 17분(한국 시간)
+  workflow_dispatch:
+    inputs:
+      limit: {description: '이번에 받을 제품 수', required: false, default: '120'}
+permissions:
+  contents: write
+concurrency:
+  group: coupang-api
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/coupang_cache.py "${{ inputs.limit || '120' }}"
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      - name: 저장
+        run: |
+          git config user.name "progearnote-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/coupang_api.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: 쿠팡 공식 API 상품 사진·가격 갱신"
+          git pull --rebase origin main && git push origin HEAD:main
