@@ -683,7 +683,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {body}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=7" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -924,7 +924,7 @@ def home(all_ps, pages):
 <section class="sec"><div class="sec-h"><div><h2>한국 선수 장비</h2><p>최근 정보 순</p></div><a class="more" href="{ROOT}val/#kr">더 보기 →</a></div><div class="grid">{''.join(pcard(p) for p in picks)}</div>
 <p class="note" style="margin-top:16px">리그 오브 레전드 선수 장비는 공식 자료로 확인하는 대로 추가합니다.</p></section></main>
 <script>
-(async()=>{{try{{const FS='https://firestore.googleapis.com/v1/projects/tempalnote/databases/(default)/documents/pg_hot/',K='?key=AIzaSyCDIjNyGscJBDEGk2r6dCKgC8d2xFibeiA',d=Math.floor((Date.now()+9*36e5)/864e5);
+// 오늘 많이 보는 페이지: 공용 Firestore 사용 중단(2026-12-16, 대장간노트와 분리)
 const get=async x=>{{const r=await fetch(FS+x+K);if(!r.ok)return {{}};const f=(await r.json()).fields||{{}};const m={{}};for(const k in f)m[k]=+f[k].integerValue;return m}};
 let M=await get(d),lbl='오늘';if(Object.keys(M).length<4){{M=await get(d-1);lbl='어제'}}const top=Object.entries(M).filter(x=>x[0].startsWith('p_')&&x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,8);if(top.length<3)return;
 const S=await (await fetch('{ROOT}search.json')).json();const N={{}};S.forEach(x=>N['p_'+x[0].replace(/[/]$/,'').replace(/[^a-z0-9]/gi,'_')]=[x[0],x[1],x[4]]);
