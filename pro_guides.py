@@ -3067,7 +3067,7 @@ GUIDES += [
          title='프로게이머 마우스패드 TOP 10과 고르는 법 — 1위는 아티산 제로, 에이펙스는 왜 유리를 많이 쓸까',
          desc='2025년 이후 장비가 확인된 프로 756명의 마우스패드를 직접 셌습니다. 게임별 순위, 컨트롤·스피드 차이, 감도를 넣으면 필요한 크기를 알려 주는 계산기까지.',
          kw='프로게이머 마우스패드, 발로란트 프로 마우스패드, CS2 프로 마우스패드, 오버워치 프로 마우스패드, 에이펙스 유리 마우스패드, 아티산 제로, 컨트롤 스피드 패드 차이, 마우스패드 크기',
-         links=[['report/valorant-mousepad-by-sensitivity/', '발로란트 마우스패드: 감도별 크기'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
+         links=[['report/valorant-mousepad-by-sensitivity/', '발로란트 마우스패드: 감도별 크기'], ['report/mousepad-by-budget/', '마우스패드 3만·5만·10만 원대 비교'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
          buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', '멈춤과 미끄러짐의 중간 · 2026-12-16 롯데ON 77,100원', '아티산 닌자 FX 제로 소프트', '지금 패드가 닳았고 무엇을 살지 모르겠는 사람'],
                ['마우스패드', '스틸시리즈 QcK Heavy L', '450×400×6mm · 멈추기 쉬운 쪽 · 2026-12-16 쿠팡 와우가 29,780원', '스틸시리즈 QcK Heavy', '3만 원 안에서 끝내고 싶은 사람'],
                ['마우스패드', '조위 G-SR-SE', '470×390×3.5mm · 2026-12-16 컴퓨존 58,500원(오렌지)', '조위 G-SR-SE', '국내 정식 제품으로 사고 싶은 CS2·발로란트 이용자'],
@@ -3407,7 +3407,7 @@ GUIDES += [dict(slug='valorant-mousepad-by-sensitivity', field='game', kind='rep
          title='발로란트 마우스패드 추천 — 내 감도에 맞는 크기부터 정하기',
          desc='발로란트 감도별로 필요한 마우스패드 가로 폭을 표와 계산기로 정리했습니다. 프로 203명의 패드와 165명의 감도를 직접 세어 크기, 종류, 예산 순서로 골라 드립니다.',
          kw='발로란트 마우스패드 추천, 발로란트 마우스패드 크기, 발로란트 감도 마우스패드, 발로란트 프로 마우스패드, 저감도 마우스패드, 아티산 제로 크기, 브레이킹 마우스패드',
-         links=[['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['val/sens/', '발로란트 프로 감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트 견적'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['sens/', '감도 변환기']],
+         links=[['report/mousepad-by-budget/', '마우스패드 3만·5만·10만 원대 비교'], ['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['val/sens/', '발로란트 프로 감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트 견적'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['sens/', '감도 변환기']],
          buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', 'L 42×33 / XL 49×42cm · 4mm · 주문 전 크기 확인', 'ARTISAN ZERO', '감도와 상관없이 무난한 하나를 찾는 사람'],
                ['마우스패드', '조위 G-SR-SE 루즈 II', '47×39cm · 3.5mm · 단단한 바닥', 'ZOWIE G-SR-SE ROUGE', '푹 들어가는 느낌이 싫고 로켓배송이 편한 사람'],
                ['마우스패드', '레이저 기간투스 V2 L', '45×40cm · 3mm', 'Razer Gigantus V2', '2만 원대로 크기부터 맞추고 싶은 사람'],
@@ -3471,7 +3471,7 @@ GUIDES += [dict(slug='valorant-mousepad-by-sensitivity', field='game', kind='rep
 <tr><td><b>3만 원</b></td><td>QcK Heavy L (45×40cm)</td><td>와우가 29,780원</td><td>두껍고 멈추기 쉬운 패드를 원하는 사람</td></tr>
 <tr><td><b>6만 원대</b></td><td>아티산 FX 제로</td><td>64,900원 (크기 표시 없음)</td><td>하나로 오래 쓸 사람</td></tr>
 <tr><td><b>6만 원대</b></td><td>조위 G-SR-SE 루즈 II (47×39cm)</td><td>64,000원</td><td>단단한 바닥, 빠른 배송</td></tr></table>
-<p><b>처음이라면 2~3만 원대 L로 시작해도 충분합니다.</b> 크기가 맞는 싼 패드가 크기가 모자란 비싼 패드보다 낫습니다. 같은 L이라도 아티산은 42cm, 레이저와 스틸시리즈는 45cm이니 글자 말고 숫자를 보세요. 새턴 프로는 펄사 미국 공식가가 L 39.95달러, XL 49.95달러이고, 12월 16일 조회에서는 쿠팡에서 같은 모델을 찾지 못했습니다.</p>
+<p><b>처음이라면 2~3만 원대 L로 시작해도 충분합니다.</b> 가격대별 차이는 <a href="/report/mousepad-by-budget/">마우스패드 예산별 비교</a>에 따로 정리했습니다. 크기가 맞는 싼 패드가 크기가 모자란 비싼 패드보다 낫습니다. 같은 L이라도 아티산은 42cm, 레이저와 스틸시리즈는 45cm이니 글자 말고 숫자를 보세요. 새턴 프로는 펄사 미국 공식가가 L 39.95달러, XL 49.95달러이고, 12월 16일 조회에서는 쿠팡에서 같은 모델을 찾지 못했습니다.</p>
 <h2>사기 전에 재 볼 것과 단점</h2>
 <ul><li><b>책상 자리:</b> 텐키리스 키보드는 가로가 36cm 안팎입니다. 옆에 49cm 패드를 놓으면 85cm가 필요하고, 숫자판 있는 키보드라면 95cm 가까이 됩니다. 모니터 받침이 패드 위로 나오는지도 보세요.</li>
 <li><b>아티산 제로:</b> 표면이 까끌하고 머리카락이 잘 낍니다. 국내 판매자 상품은 크기와 단단함이 빠진 경우가 있어 '소프트 / L 또는 XL'을 꼭 확인해야 합니다.</li>
@@ -3497,3 +3497,85 @@ GUIDES += [dict(slug='valorant-mousepad-by-sensitivity', field='game', kind='rep
 <p>그렇다고 말할 근거는 없습니다. 많이 쓴다는 것은 프로 환경에서 문제없이 쓰인다는 정도이고, 팀 후원으로 쓰는 장비도 섞여 있습니다. 크기가 모자라거나, 특정 자리만 미끄럽거나, 땀에 뻑뻑해질 때가 바꿀 때입니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록과 감도: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-17 직접 집계. 패드는 2025년 이후 203명, 감도는 그중 기록이 있는 165명이며 감도를 확인한 날짜는 더 오래됐을 수 있습니다. 필요한 폭은 발로란트 회전 값 0.07도로 우리가 계산했습니다. 크기: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 제로</a>·<a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>, <a href="https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft" rel="noopener nofollow" target="_blank">펄사 새턴 프로</a>, <a href="https://www.razer.com/gb-en/gaming-mouse-mats/razer-gigantus-v2" rel="noopener nofollow" target="_blank">레이저 기간투스 V2</a>, <a href="https://zowie.benq.com/en-in/mouse-pad/g-sr-se-bi.html" rel="noopener nofollow" target="_blank">조위 G-SR-SE</a>. 평가: ProSettings <a href="https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review" rel="noopener nofollow" target="_blank">새턴 프로</a>·<a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">아티산 제로</a>, <a href="https://www.setup.gg/reviews/mouse/best-mousepad-valorant/" rel="noopener nofollow" target="_blank">Setup.gg(2025-01)</a>. 우리가 제품을 직접 시험한 것은 아닙니다.</p>''')]
+
+GUIDES += [dict(slug='mousepad-by-budget', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='pad', date='2026-12-17',
+         title='마우스패드 추천 — 3만·5만·10만 원대 비교, 프로는 얼마짜리를 쓸까',
+         desc='예산별 마우스패드를 실제 판매가와 넓이당 가격으로 비교했습니다. 프로 393명의 패드를 가격대로 나눠 보니 절반이 6~7만 원대, CS2는 세 명 중 한 명이 3만 원 이하였습니다.',
+         kw='마우스패드 추천, 가성비 마우스패드, 게이밍 마우스패드 가격, 유리 마우스패드 단점, 3만원대 마우스패드, 레이저 기간투스 V2, 레이저 스트라이더, 레이저 아틀라스, 펄사 슈퍼글라이드3',
+         links=[['report/valorant-mousepad-by-sensitivity/', '감도별로 필요한 패드 크기'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['pro/streamer/bitnaram/', '유리 패드를 쓰는 스트리머 빛나람의 장비'], ['pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트']],
+         buys=[['마우스패드 · 3만 원', '레이저 기간투스 V2 L', '45×40cm · 3mm', 'Razer Gigantus V2', '첫 게이밍 패드, 크기부터 넓히고 싶은 사람'],
+               ['마우스패드 · 3만 원', '스틸시리즈 QcK Heavy', '6mm · 사진 상품은 M(32×27cm)일 수 있으니 L(45×40cm) 선택', 'SteelSeries QcK Heavy', '두껍고 잘 멈추는 패드를 원하는 사람'],
+               ['마우스패드 · 5만 원', '레이저 스트라이더 L', '45×40cm · 3mm · 물에 강한 표면, 박음질', 'Razer Strider', '책상에서 먹고 마시는 사람'],
+               ['마우스패드 · 6만 원', '아티산 FX 제로', 'L 42×33 / XL 49×42cm · 크기·단단함 확인', 'ARTISAN ZERO', '표면까지 골라 오래 쓸 사람'],
+               ['마우스패드 · 6만 원', '조위 G-SR-SE 루즈 II', '47×39cm · 3.5mm · 단단한 바닥', 'ZOWIE G-SR-SE ROUGE', '자꾸 목표를 지나치는 사람'],
+               ['마우스패드 · 10만 원대', '레이저 아틀라스 (유리)', '45×40cm · 5mm · 2kg · 팔토시 권장', 'Razer Atlas', '따라가는 게임 위주, 소리를 감수할 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>처음 사거나 지금 패드가 작아서 바꾼다면 2~3만 원대 L 크기로 충분합니다.</b> 5만 원 안팎부터는 크기가 아니라 표면과 마감에 돈을 더 내는 것이고, 10만 원대에서는 유리 패드가 선택지에 들어옵니다(큰 천 장패드도 이 값이 됩니다). 유리는 '더 좋은 천'이 아니라 미끄러지는 느낌이 다른 물건이라, 천 패드가 답답한 사람에게만 권합니다.</p>
+<p>다만 게임을 오래 했고 멈추는 느낌까지 고르고 싶다면 6만 원대가 중심입니다. 값을 확인한 패드를 쓰는 프로 393명 중 202명(51%)이 6~7만 원대 제품을 씁니다.</p>
+<table class="gtab"><tr><th>예산</th><th>먼저 볼 것</th><th>이 돈으로 얻는 것</th><th>포기하는 것</th></tr>
+<tr><td><b>3만 원</b></td><td>레이저 기간투스 V2 L<br>스틸시리즈 QcK Heavy L</td><td>45×40cm 넉넉한 크기</td><td>표면 종류 고르기, 가장자리 박음질</td></tr>
+<tr><td><b>5만 원</b></td><td>레이저 스트라이더 L<br>로지텍 G640</td><td>물에 강한 표면(스트라이더), 국내 정품 보증(G640)</td><td>단단함 고르기</td></tr>
+<tr><td><b>6~7만 원</b></td><td>아티산 FX 제로<br>조위 G-SR-SE</td><td>프로가 가장 많이 쓰는 표면</td><td>같은 값이면 크기가 작거나 배송이 느릴 수 있음</td></tr>
+<tr><td><b>10만 원대</b></td><td>레이저 아틀라스<br>펄사 슈퍼글라이드3</td><td>잘 닳지 않고 닦기 쉬운 유리</td><td>조용함, 휴대, 마우스 피트 수명</td></tr></table>
+<h2>프로는 얼마짜리를 쓸까</h2>
+<p>2025년 이후 장비가 확인된 프로 756명의 패드를 <b>지금 국내 판매가</b>로 나눠 봤습니다. 값을 확인한 제품을 쓰는 사람이 393명이고, 나머지 363명은 국내 값을 확인하지 못해 뺐습니다(아티산 하야테 오츠·라이덴, LGG 새턴 프로 등). 빠진 사람 중 98명이 아티산의 다른 모델을 쓰고 있어서, 실제로는 6만 원 이상 쪽이 더 많을 수 있습니다.</p>
+<table class="gtab"><tr><th>지금 가격대</th><th>2020~21년 (786명)</th><th>2025~26년 (319명)</th></tr>
+<tr><td>3만 원 이하</td><td>258명 (32.8%)</td><td>63명 (<b>19.7%</b>)</td></tr>
+<tr><td>4~5만 원대</td><td>249명 (31.7%)</td><td>51명 (16.0%)</td></tr>
+<tr><td>6~7만 원대</td><td>277명 (35.2%)</td><td>178명 (<b>55.8%</b>)</td></tr>
+<tr><td>10만 원대 (유리)</td><td>2명 (0.3%)</td><td>27명 (<b>8.5%</b>)</td></tr></table>
+<p>같은 다섯 게임(발로란트·CS2·에이펙스·오버워치·레인보우식스)끼리 비교했습니다. <b>예전 기록에도 지금 판매가를 적용한 것</b>이라, 프로가 그때 낸 돈이나 지출이 늘었다는 뜻은 아닙니다. 많이 쓰는 제품의 급이 어떻게 바뀌었는지로 읽어 주세요. 5년 전에는 세 가격대가 거의 3등분이었는데, 지금은 절반 넘게 6~7만 원대에 모여 있습니다. 그 안에서도 주인이 바뀌었습니다. 조위 G-SR·G-SR-SE는 239명에서 60명으로 줄었고, 아티산 제로는 38명에서 109명으로 늘었습니다.</p>
+<h3>그래도 3만 원짜리로 프로를 하는 사람이 있습니다</h3>
+<p>게임별로 보면 이야기가 달라집니다. 값을 확인한 선수만 셌습니다.</p>
+<table class="gtab"><tr><th>게임</th><th>3만 원 이하</th><th>6~7만 원대</th><th>유리</th></tr>
+<tr><td>발로란트 (108명)</td><td>12%</td><td><b>72%</b></td><td>1%</td></tr>
+<tr><td>CS2 (112명)</td><td><b>37%</b></td><td>52%</td><td>0%</td></tr>
+<tr><td>에이펙스 레전드 (29명)</td><td>3%</td><td>17%</td><td><b>69%</b></td></tr></table>
+<p><b>CS2 프로는 세 명 중 한 명 넘게 3만 원 이하 패드를 씁니다.</b> 대부분 QcK Heavy와 QcK입니다. 값이 실력을 정하지 않는다는 가장 좋은 증거입니다. 반대로 에이펙스는 유리가 많은데, 29명뿐이라 '대체로 그렇다' 정도로 읽어 주세요. 팀 후원으로 쓰는 장비도 섞여 있습니다.</p>
+<h2>같은 돈이라도 넓이가 다릅니다</h2>
+<p>패드는 좁으면 아무리 비싸도 불편합니다. 그래서 1㎠(손톱 하나 크기)에 얼마인지 계산했습니다.</p>
+<table class="gtab"><tr><th>제품</th><th>크기</th><th>확인한 값</th><th>1㎠당</th></tr>
+<tr><td><b>기간투스 V2 L</b></td><td>45×40cm · 3mm</td><td>22,410원</td><td><b>12원</b></td></tr>
+<tr><td>QcK Heavy <b>L</b></td><td>45×40cm · 6mm</td><td>29,780원(와우가)</td><td>17원</td></tr>
+<tr><td>G640</td><td>46×40cm · 3mm</td><td>40,400원(배송비 별도)</td><td>22원</td></tr>
+<tr><td>QcK Heavy <b>M</b></td><td>32×27cm · 6mm</td><td>21,860원</td><td>25원</td></tr>
+<tr><td>스트라이더 L</td><td>45×40cm · 3mm</td><td>46,800원</td><td>26원</td></tr>
+<tr><td>조위 G-SR-SE 오렌지</td><td>47×39cm · 3.5mm</td><td>58,500원</td><td>32원</td></tr>
+<tr><td>슈퍼글라이드3 XL(유리)</td><td>49×42cm · 2.5mm</td><td>119,000원</td><td>58원</td></tr>
+<tr><td>아틀라스(유리)</td><td>45×40cm · 5mm</td><td>119,000원</td><td>66원</td></tr></table>
+<p><b>QcK Heavy는 M보다 L이 이득입니다.</b> 8천 원을 더 내면 넓이가 두 배가 넘습니다. 책상이 좁거나 감도가 높아 손목만 쓰는 사람에게만 M이 맞습니다. 쿠팡에서 사진만 보고 2만 원대라고 고르면 M이 오기 쉬우니, 상품 이름의 MEDIUM·LARGE를 꼭 보세요. 아티산 제로는 국내 상품(64,900원)에 크기가 적혀 있지 않아 표에서 뺐습니다. 본사 기준 L은 42×33cm, XL은 49×42cm라서 어느 쪽이냐에 따라 1㎠당 47원과 32원으로 갈립니다.</p>
+<p>내게 필요한 가로 길이가 궁금하면 <a href="/report/valorant-mousepad-by-sensitivity/">감도별로 필요한 패드 크기</a>에서 먼저 계산해 보세요. 크기를 정하고 나서 예산을 보는 순서가 실패가 적습니다.</p>
+<h2>예산별로 자세히</h2>
+<h3>3만 원: 크기만 맞추면 성공</h3>
+<p><b>기간투스 V2 L</b>이 가장 무난합니다. 얇은(3mm) 천 패드라 책상 느낌이 조금 전해지는 편입니다. <b>QcK Heavy L</b>은 6mm로 두꺼워 손목이 편하고 책상이 고르지 않아도 덜 티가 납니다. 대신 푹 들어가는 느낌이 싫은 사람에게는 맞지 않습니다. QcK Heavy L은 판매처마다 값 차이가 큽니다. 같은 날 컴퓨존 표시가는 51,900원(품절)이었으니, 5만 원을 부르는 곳이라면 다른 데를 보세요.</p>
+<p><b>맞는 사람:</b> 첫 게이밍 패드, M 크기나 사은품 패드를 쓰는 사람, 1년에 한 번씩 새것으로 바꾸고 싶은 사람.</p>
+<h3>5만 원: 관리가 편해지는 구간</h3>
+<p><b>스트라이더 L</b>은 천과 단단한 패드의 중간입니다. 물을 튕기는 표면이라 음료를 쏟아도 닦아 내기 쉽고, 가장자리를 박음질해 올이 덜 풀립니다. 대신 표면이 꽤 거칠다는 구매자 평이 있습니다. 2025년 이후 프로 기록은 6명뿐이라 '프로 픽'이라고 부르기는 어렵습니다. <b>G640</b>은 2020~21년에 다섯 게임 프로 1,286명 중 223명이 쓰던 1위 패드였고, 지금은 596명 중 19명으로 줄었습니다. 나빠진 것이 아니라 고를 것이 많아진 쪽에 가깝습니다.</p>
+<p><b>맞는 사람:</b> 책상에서 먹고 마시는 사람, 국내 정품 보증이 중요한 사람.</p>
+<h3>6~7만 원: 표면을 고르는 구간</h3>
+<p>여기서부터는 '더 좋다'가 아니라 '나와 맞다'로 골라야 합니다. 시작은 가볍고 멈추기도 쉬운 <b>아티산 제로</b>, 바닥이 단단하고 잘 멈추는 <b>조위 G-SR-SE</b>가 대표입니다. 둘의 차이는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>에 정리해 두었습니다.</p>
+<p><b>맞는 사람:</b> 지금 패드의 크기는 맞는데 자꾸 목표를 지나치거나 처음 움직일 때 걸리는 사람.</p>
+<h3>10만 원대: 유리, 장점만큼 조건도 많습니다</h3>
+<p>유리 패드의 장점은 분명합니다. 먼지와 땀을 먹지 않아 천으로 쓱 닦으면 되고, 표면이 천처럼 닳지 않습니다. 단점은 실제로 쓴 사람들의 말이 비슷합니다.</p>
+<ul><li><b>소리:</b> 스트리머 <a href="/pro/streamer/bitnaram/">빛나람</a>은 유리 패드가 마음에 든다면서도 쓱쓱 나는 소리가 거슬릴 때가 있고, 무거워서 들고 다니지 못한다고 말했습니다.</li>
+<li><b>마우스 피트(바닥 발):</b> PC 게이머는 흔히 쓰는 PTFE 피트가 유리에서 아주 빨리 닳는다고 썼습니다. 그런데 레이저는 아틀라스에 레이저 정품 피트나 PTFE를 쓰라고 안내합니다. 패드 회사가 권하는 피트를 먼저 확인하고, 피트 값을 예산에 넣으세요. <b>유리 피트를 유리 패드에 쓰는 것은 피해야 합니다.</b> 서로 긁힙니다.</li>
+<li><b>팔에 붙는 느낌:</b> 땀이 나면 팔이 유리에 달라붙을 수 있어, 같은 매체의 사용기 두 편 모두 팔토시를 권했습니다. 피부가 건조하고 방이 서늘하면 없어도 됩니다.</li>
+<li><b>멈추기:</b> 같은 매체의 기자는 유리를 오래 써 본 뒤 CS2에서는 천이 각을 잡기 더 쉽다며 천으로 돌아갔습니다.</li></ul>
+<p>펄사 슈퍼글라이드3는 판매처마다 L 크기가 다르게 적혀 있습니다. 펄사 미국 공식몰은 L이 42×33cm, XL이 49×42cm이고, 10만 원이 넘는 물건이니 주문 전에 크기를 숫자로 물어보세요.</p>
+<p><b>맞는 사람:</b> 움직이는 적을 오래 따라가는 게임(에이펙스 등)을 주로 하고, 팔토시와 소리를 감수할 수 있는 사람.</p>
+<h2>내 조건으로 골라 보기</h2>
+<div class="armchk"><label>예산 <select id="pb" style="font-size:16px"><option value="3">3만 원까지</option><option value="5">5만 원까지</option><option value="7">7만 원까지</option><option value="12">12만 원까지</option></select></label> <label>주로 하는 게임 <select id="pg" style="font-size:16px"><option value="t">발로란트·CS2처럼 멈춰 쏘는 게임</option><option value="a">에이펙스·오버워치처럼 따라가는 게임</option><option value="l">롤·MMORPG·일반 사용</option></select></label> <label>가장 신경 쓰이는 것 <select id="pw" style="font-size:16px"><option value="s">지금 패드가 좁다</option><option value="d">음료·간식을 자주 흘린다</option><option value="n">조용해야 한다</option><option value="o">목표를 자꾸 지나친다</option><option value="f">움직임이 뻑뻑하다</option></select></label> <label>몇 달 쓸 생각인가요 <input id="pm" type="number" min="3" max="60" step="1" value="12" inputmode="numeric" style="width:80px;font-size:16px"></label><div id="pr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};var P={g:['레이저 기간투스 V2 L',22410],q:['스틸시리즈 QcK Heavy L',29780],s:['레이저 스트라이더 L',46800],z:['아티산 FX 제로',64900],w:['조위 G-SR-SE',58500],u:['레이저 아틀라스(유리)',119000]};function k(){var b=+g('pb').value,m=g('pg').value,w=g('pw').value,n=+g('pm').value,o=g('pr');if(!(n>=3&&n<=60)){o.innerHTML='<p>쓸 기간은 3~60개월로 넣어 주세요.</p>';return}var x,y;if(b==3){if(w=='o'||w=='n'){x='q';y='두껍고 멈추기 쉬운 쪽입니다. 꼭 L 크기로 사세요.'}else{x='g';y=w=='f'?'새 패드로 바꾸기 전에 지금 패드를 빨고 마우스 피트부터 확인하세요. 그래도 같으면 이쪽입니다.':'같은 값에서 가장 넓습니다.'}}else if(b==5){if(w=='d'){x='s';y='물에 강한 표면이라 닦기 쉽습니다.'}else if(w=='s'){x='g';y='크기가 고민이라면 5만 원까지 쓸 필요가 없습니다. 남는 돈은 아껴 두세요.'}else if(w=='o'){x='q';y='목표를 지나친다면 빠른 패드보다 잘 멈추는 쪽이 맞습니다.'}else if(w=='n'){x='q';y='두꺼운 천이라 조용한 편입니다. 예산을 다 쓰지 않아도 됩니다.'}else{x='s';y='천보다 미끄러지는 쪽입니다. 표면이 거칠다는 평이 있으니 팔 쓸림에 민감하면 피하세요.'}}else{if(b==12&&m=='a'&&(w=='f'||w=='d')){x='u';y='미끄러짐과 청소가 먼저라면 유리를 생각해 볼 만합니다. 팔토시와 소리를 감수할 수 있을 때만 고르세요.'}else if(w=='o'){x='w';y='바닥이 단단하고 멈추기 쉽습니다.'}else if(w=='d'){x='s';y='흘리는 일이 잦으면 비싼 천 패드보다 물에 강한 쪽이 오래갑니다.'}else if(m=='l'){x='g';y='정밀한 조준이 필요 없는 게임이라면 비싼 패드의 차이를 느끼기 어렵습니다.'}else if(w=='s'){x='z';y='반드시 XL(49×42cm)인지 확인하고 사세요. L은 42×33cm로 3만 원짜리보다 작습니다.'}else{x='z';y='가장 무난한 선택입니다. 크기와 단단함(소프트)을 확인하세요.'}}var p=P[x];o.innerHTML='<p><b>'+p[0]+'</b> · 확인한 값 '+p[1].toLocaleString()+'원</p><p>'+y+'</p><p>'+n+'개월 쓰면 한 달에 약 <b>'+Math.round(p[1]/n).toLocaleString()+'원</b>입니다. 넣은 기간으로 나눈 값이고 실제 수명은 사람마다 다릅니다.'+(x=='u'?' 피트와 팔토시 값은 따로입니다.':'')+'</p>'}['pb','pg','pw','pm'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<h2>돈을 더 쓰기 전에</h2>
+<ul><li><b>먼저 빨아 보세요.</b> 천 패드가 느려진 이유는 대개 기름과 먼지입니다. 미지근한 물에 중성세제로 씻고 그늘에서 완전히 말리면 돌아오는 경우가 많습니다.</li>
+<li><b>마우스 피트를 보세요.</b> 바닥 발이 납작하게 닳았다면 패드를 바꿔도 계속 걸립니다.</li>
+<li><b>새 패드는 처음 며칠이 다릅니다.</b> 감도를 바로 바꾸지 말고 일주일은 그대로 써 보세요.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>비싼 패드가 더 오래가나요?</h3>
+<p>천 패드끼리는 그렇게 말할 근거를 찾지 못했습니다. 천은 얼마짜리든 쓸수록 표면이 변합니다. 확실히 오래가는 것은 유리인데, 대신 마우스 피트를 더 자주 바꾸게 됩니다.</p>
+<h3>2만 원짜리를 쓰다가 6만 원짜리로 바꾸면 티가 나나요?</h3>
+<p>미끄러지고 멈추는 느낌은 달라집니다. 점수가 오른다고 말할 근거는 없습니다. 지금 패드에서 불편한 점을 한 가지도 말하기 어렵다면 아직 바꿀 때가 아닙니다.</p>
+<h3>22만 원짜리 유리 패드는 무엇이 다른가요?</h3>
+<p>레이저 아틀라스 프로(공식몰 219,800원)는 전체 두께가 1.9mm로 아주 얇습니다. 책상과 패드의 높이 차이가 거의 없다는 점에 돈을 더 내는 제품입니다. 첫 유리 패드로는 권하지 않습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">값은 2026년 12월 16일에 확인했고 바뀔 수 있습니다. 쿠팡 조회가: 기간투스 V2 L, QcK Heavy M·L, 스트라이더 L, 아티산 제로. 다른 판매처: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1150635" rel="noopener nofollow" target="_blank">G640(컴퓨존)</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">G-SR-SE 오렌지</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=574692" rel="noopener nofollow" target="_blank">QcK Heavy L</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1029620" rel="noopener nofollow" target="_blank">아틀라스</a>, <a href="https://www.ssg.com/item/itemView.ssg?itemId=1000768609584" rel="noopener nofollow" target="_blank">슈퍼글라이드 V3 XL(SSG)</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas-pro" rel="noopener nofollow" target="_blank">아틀라스 프로(레이저)</a>. 크기·표면: <a href="https://steelseries.com/ko-kr/gaming-mousepads" rel="noopener nofollow" target="_blank">스틸시리즈</a>, <a href="https://us.pulsar.gg/products/superglide3-glass-mousepad-type-s" rel="noopener nofollow" target="_blank">펄사</a>, <a href="https://www.razer.com/ca-en/gaming-mouse-mats/razer-strider" rel="noopener nofollow" target="_blank">레이저 스트라이더</a>·<a href="https://ldlc.com/en/product/PB00458385.html" rel="noopener nofollow" target="_blank">크기(LDLC)</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas" rel="noopener nofollow" target="_blank">아틀라스</a>. 유리 패드 사용기: PC Gamer <a href="https://www.pcgamer.com/hardware/gaming-mice/qpad-obsidian-glass-mouse-pad-review" rel="noopener nofollow" target="_blank">2026-02-17</a>·<a href="https://www.pcgamer.com/hardware/gaming-mice/glass-mouse-pads-havent-won-me-over-but-gamer-sleeves-are-a-different-story/" rel="noopener nofollow" target="_blank">2026-07-18</a>, 피트 주의: <a href="https://www.corsair.com/de/en/explorer/gamer/mouse-pads/glass-mouse-pad-vs-cloth-which-should-you-choose/" rel="noopener nofollow" target="_blank">커세어</a>. 프로 기록은 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계한 것으로, 크기·단단함·색만 다른 것은 한 제품으로 묶었습니다. 가격대는 그 선수가 살 때 값이 아니라 지금 국내 값입니다. 우리가 제품을 직접 시험한 것은 아닙니다.</p>''')]
