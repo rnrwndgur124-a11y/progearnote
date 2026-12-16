@@ -92,6 +92,53 @@
      "Steelcase Leap V2"
     ]
    ]
+  },
+  {
+   "slug": "kim-gyutae",
+   "name": "김규태",
+   "en": "Kim Gyutae",
+   "role": "한국 · 전 프로게이머 · 발로란트 스트리머(숲) · 구독자 약 13만 명",
+   "region": "kr",
+   "summary": "2025년 11월 29일 본인 영상 「김규태 스튜디오 장비소개」 설명란에 지금 쓰는 모니터·마우스·키보드·패드와 발로란트 감도(DPI 1600, 감도 0.1, 줌 1.1)를 직접 적었습니다.",
+   "src": {
+    "type": "본인 유튜브",
+    "outlet": "김규태 「오키나와가 극찬한 스튜디오 장비 최초공개 합니다」",
+    "url": "https://www.youtube.com/watch?v=q5XPylfkOfA",
+    "date": "2025-11-29"
+   },
+   "checked": "2026-12-16",
+   "items": [
+    [
+     "모니터",
+     "벤큐 조위 XL2586X (540Hz)",
+     "메인 모니터",
+     "ZOWIE XL2586X"
+    ],
+    [
+     "모니터",
+     "벤큐 조위 XL2540 (240Hz)",
+     "보조 모니터",
+     "ZOWIE XL2540"
+    ],
+    [
+     "마우스",
+     "파이널마우스 울트라라이트 X",
+     "발로란트 DPI 1600 · 감도 0.1",
+     "Finalmouse UltralightX"
+    ],
+    [
+     "키보드",
+     "스틸시리즈 Apex Pro TKL Gen 3",
+     "자석축 텐키리스",
+     "SteelSeries Apex Pro TKL"
+    ],
+    [
+     "마우스패드",
+     "스틸시리즈 QcK Pro Speed",
+     "속도형 천 패드",
+     "SteelSeries QcK Pro"
+    ]
+   ]
   }
  ]
 }
