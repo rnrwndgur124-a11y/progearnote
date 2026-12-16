@@ -3255,7 +3255,7 @@ GUIDES += [dict(slug='tekken-pro-arcade-stick-lever', field='game', kind='report
     title='철권 프로 스틱·레버·버튼 모음 — 무릎·로우하이·전띵 등 20명이 직접 밝힌 장비',
     desc='철권 프로·스트리머 20명이 2024년 11월 영상에서 직접 말한 스틱·레버·버튼. 버튼은 19명 중 16명이 게이머핑거, 스틱은 ASI VM6R·메이크스틱 프라임, 레버는 무릎 레버 계열이 가장 많았습니다.',
     kw='철권 프로 스틱, 철권 레버 추천, 무릎 레버, 무릎 스틱, 철권8 스틱 추천, 철권 프로 장비, 게이머핑거 버튼, 메이크스틱 프라임, VM6R',
-    links=[['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
+    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
     buys=[['스틱', '메이크스틱 프라임', '무릎·전띵·Infested가 쓰는 국산 스틱 본체', '메이크스틱 프라임', '프로와 같은 국산 스틱을 원하는 사람'],
           ['레버', '무릎 레버', '무릎이 만든 레버 · 영상 속 5명이 무릎 레버 계열', '무릎 레버', '레버만 바꿔 손맛을 맞추고 싶은 사람'],
           ['버튼', '게이머핑거 버튼', '버튼을 밝힌 19명 중 16명이 사용', '게이머핑거 버튼', '버튼 반응을 빠르게 바꾸고 싶은 사람'],
@@ -3298,7 +3298,7 @@ GUIDES += [dict(slug='tekken-pro-arcade-stick-lever', field='game', kind='report
 <h2>정리</h2>
 <p>프로를 따라가고 싶다면 순서는 <b>버튼(게이머핑거) → 레버 → 본체</b>입니다. 버튼은 값이 싸고 효과를 바로 느끼기 쉽고, 레버는 손맛이 맞는 것을 찾는 데 시간이 걸리며, 본체는 마지막에 바꿔도 늦지 않습니다.</p>
 <h2>레버리스는? — 협찬 영상 참고</h2>
-<p>2025년에는 레버 대신 버튼으로 방향을 넣는 레버리스 컨트롤러 영상이 늘었습니다. 철권 레전드 JDCR(잡다캐릭)은 2025년 11월 12일 영상에서 "오늘 컨트롤러 협찬을 받았다"고 직접 밝히고 커세어 노바블레이드 프로(무선 레버리스)로 플레이했고, 전띵도 같은 제품 협찬 영상을 올렸습니다. 광고 영상이라 대회에서 주력으로 쓰는지는 확인되지 않았습니다. 레버리스는 커맨드를 정확하게 넣기 쉽다는 장점이 있지만 손에 익히는 데 시간이 걸립니다.</p>
+<p>2025년에는 레버 대신 버튼으로 방향을 넣는 레버리스 컨트롤러 영상이 늘었습니다. 철권 레전드 JDCR(잡다캐릭)은 2025년 11월 12일 영상에서 "오늘 컨트롤러 협찬을 받았다"고 직접 밝히고 커세어 노바블레이드 프로(무선 레버리스)로 플레이했고, 전띵도 같은 제품 협찬 영상을 올렸습니다. 광고 영상이라 대회에서 주력으로 쓰는지는 확인되지 않았습니다. 레버리스는 커맨드를 정확하게 넣기 쉽다는 장점이 있지만 손에 익히는 데 시간이 걸립니다. 광고가 아닌 본인 채널 영상에서 레버리스를 쓴다고 밝힌 철권 프로는 랑추(2025년 2월)입니다. 무엇을 고를지는 <a href="/report/fighting-game-stick-vs-leverless-vs-pad/">레버 vs 레버리스 vs 패드</a>에서 비교했습니다.</p>
 <p class="mut">자료: 철권 프로 전띵 유튜브 「철권 프로들은 무슨 장비를 쓸까? 스틱,레버,버튼 뭐 사용중인지 물어봤습니다」(<a href="https://www.youtube.com/watch?v=IOdUATnNiX8" rel="noopener nofollow" target="_blank">2024-11-06</a>)에서 선수 본인이 직접 말한 내용을 프로장비노트가 정리했습니다(2026-12-16 확인). 영상 속 장비는 지금 바뀌었을 수 있습니다. 영상 제작자는 태그한 제품에 수수료를 받는다고 밝히고 있습니다.</p>''')]
 
 # 2026-12-16 게임별 조작기기: 로켓리그 프로 컨트롤러·버튼 배치(우리 Liquipedia 집계)
@@ -3662,3 +3662,102 @@ GUIDES += [dict(slug='mouse-feet-guide', field='game', kind='report', games=['va
 <p>원래 있던 모델이라면 붙이는 것이 기본입니다. 빼면 닿는 면이 줄어 느낌이 달라집니다. 단, 센서 구멍을 절대 가리면 안 됩니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">값과 두께는 2026년 12월 17일에 확인했고 바뀔 수 있습니다. 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1224564" rel="noopener nofollow" target="_blank">펄사 유리 피트(컴퓨존)</a>, <a href="https://wallhack.com/ko-kr/products/wallhack-pro-uhmw-pe-mouse-skates" rel="noopener nofollow" target="_blank">월핵 UPE 도트</a>, <a href="https://m.ssg.com/item/itemView.ssg?itemId=1000726765690" rel="noopener nofollow" target="_blank">X-raypad U9 AIR(SSG)</a>, <a href="https://www.maxgaming.com/en/mouse-skates/skatez-ctrl-for-logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">코어패드 CTRL 지슈라2용·호환 모델</a>. 두께·소재: <a href="https://www.corepad.de/en/Corepad-Skatez-Logitech-Teflon-Mousefeet-Mouse-Feet-Hyperglides-Hyperglide/Corepad-Skatez-AIR-Logitech-G-PRO-X-SUPERLIGHT-Wireless.html" rel="noopener nofollow" target="_blank">코어패드 AIR</a>, <a href="https://techpowerup.com/review/corepad-skatez/2.html" rel="noopener nofollow" target="_blank">테크파워업 코어패드 리뷰</a>, <a href="https://akiba-pc.watch.impress.co.jp/docs/news/news/1655581.html" rel="noopener nofollow" target="_blank">X-raypad(아키바 PC 핫라인 2025-01-22)</a>, <a href="https://wallhack.com/blogs/posts/uhmwpe-vs-ptfe-mouse-skates-differences" rel="noopener nofollow" target="_blank">UPE와 PTFE 차이(월핵)</a>. 유리 패드·주의: PC 게이머 <a href="https://www.pcgamer.com/hardware/gaming-mice/qpad-obsidian-glass-mouse-pad-review/" rel="noopener nofollow" target="_blank">2026-02-17</a>·<a href="https://www.pcgamer.com/hardware/gaming-mice/replacing-the-viper-v4-pros-skates-gave-one-reviewer-some-razer-warranty-trouble-after-glass-pad-sensor-issues/" rel="noopener nofollow" target="_blank">2026-05-22(보증)</a>, <a href="https://techpowerup.com/review/razer-atlas/4.html" rel="noopener nofollow" target="_blank">테크파워업 아틀라스</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas" rel="noopener nofollow" target="_blank">레이저</a>, <a href="https://zerkgamingmods.co.uk/wp-content/uploads/2022/01/Superglide-warning-and-manual.pdf" rel="noopener nofollow" target="_blank">펄사 유리 피트 설명서</a>, <a href="https://www.corsair.com/de/en/explorer/gamer/mouse-pads/glass-mouse-pad-vs-cloth-which-should-you-choose/" rel="noopener nofollow" target="_blank">커세어</a>, <a href="https://fantechworld.com/blogs/fantech-tips/glass-skates-vs-ptfe-skates-gaming-mouse-why" rel="noopener nofollow" target="_blank">판테크</a>, <a href="https://us.maxgaming.com/us/mouse-skates/x-raypad-obsidian-air-mouse-skates-universal-dots-d60mm" rel="noopener nofollow" target="_blank">X-raypad 옵시디언 에어(코팅 패드 금지)</a>. 도트 개수: <a href="https://www.inven.co.kr/board/it/2630/18651" rel="noopener nofollow" target="_blank">인벤 사용기 2026-07-10(제품 대여)</a>. 교체법: <a href="https://www.ifixit.com/Guide/Logitech+G+Pro+X+Superlight+Feet+Replacement/170073" rel="noopener nofollow" target="_blank">iFixit</a>, <a href="https://zowie.benq.eu/en-uk/knowledge/mouse/replace-skatez.html" rel="noopener nofollow" target="_blank">조위</a>, <a href="https://lethal.gg/products/corepad-skatez-ctrl-logitech-g-pro-x-superlight-2-dex" rel="noopener nofollow" target="_blank">두 겹 제거 안내</a>. 피트를 파는 회사의 설명이 많이 섞여 있어, 서로 다른 말을 하는 부분은 그대로 나란히 적었습니다. 프로 기록은 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0)를 직접 집계한 것이고, 제품을 직접 시험한 것은 아닙니다.</p>''')]
+
+# 2026-12-17 게임별 조작기기: 철권·스파6 레버 vs 레버리스 vs 패드 (숫자는 tools/report_sf6.py)
+GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', kind='report', games=['fighters'], slot='controller', date='2026-12-17',
+    title='철권·스파6 레버 vs 레버리스 vs 패드 — 프로는 뭘 쓰고, 처음엔 뭘 살까',
+    desc='스트리트 파이터6 세계대회 본선 48명은 레버 17·레버리스 17·패드 14명. 철권은 아직 레버가 많습니다. 레샤·NL·랑추 장비, 2026년 대회 규정, 돈 안 쓰고 시험하는 법과 고르기 도구까지 정리했습니다.',
+    kw='레버리스, 히트박스 컨트롤러, 철권 레버리스, 스파6 레버리스, 철권8 컨트롤러 추천, 스파6 컨트롤러 추천, 격투게임 패드, 조이스틱 추천, 레샤 컨트롤러, 랑추 레버리스, SOCD',
+    links=[['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
+    buys=[['패드 · 버튼 6개', '호리 파이팅 커맨더 OCTA', '앞면 버튼 6개 · PS5·PS4·PC · 옥타(유선)와 옥타 프로(무선 겸용)는 다른 제품', '호리 파이팅 커맨더 OCTA', '돈을 적게 쓰고 약·중·강 버튼을 나란히 두고 싶은 사람'],
+          ['패드', '소니 듀얼센스', '스파6 세계대회 본선에서 4명이 사용', '소니 듀얼센스', 'PS5가 있거나 다른 게임도 패드로 하는 사람'],
+          ['레버리스', '커세어 노바블레이드 프로', '본체 1,432g · PC·PS4·PS5 · 2026-12-17 확인가 319,900원', '커세어 노바블레이드 프로', '키보드 시험을 통과했고 무선까지 원하는 사람'],
+          ['레버리스', '레이저 키츠네', 'PS5·PC · 레이저코리아 공식 448,000원(2026-12-17)', 'Razer Kitsune', '얇은 본체로 대회에 자주 다니는 사람'],
+          ['레버(스틱)', '호리 파이팅 스틱', '이름에 PS5·PC·스위치 중 내 기기가 있는지 확인', '호리 파이팅 스틱', '오락실 레버가 이미 손에 익은 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>처음이라면 지금 집에 있는 패드나 키보드로 시작하세요.</b> 스트리트 파이터6 세계대회 캡콤컵 12(2026년 3월) 본선 48명이 쓴 기기는 레버 17명, 레버리스 17명, 패드 14명으로 거의 똑같이 갈렸습니다. 상위 네 명도 레버리스·패드·패드·레버였습니다. 어느 하나가 이기는 기기는 아니라는 뜻입니다.</p>
+<table class="gtab"><tr><th>나는</th><th>먼저</th><th>이유</th></tr>
+<tr><td><b>격투게임이 처음</b></td><td>가진 패드 또는 키보드</td><td>0원. 한 달 해 보고 남으면 그때 삽니다</td></tr>
+<tr><td><b>오락실 세대</b></td><td>레버(스틱)</td><td>손이 이미 압니다. 바꾸는 시간이 더 비쌉니다</td></tr>
+<tr><td><b>키보드가 편하고 오래 할 사람</b></td><td>레버리스</td><td>방향을 버튼으로 눌러 정확하고 가볍습니다</td></tr>
+<tr><td><b>스파6 모던 조작</b></td><td>패드</td><td>버튼 수가 적어 패드와 잘 맞습니다</td></tr>
+<tr><td><b>장기에프처럼 한 바퀴 돌리는 캐릭터</b></td><td>레버 또는 패드</td><td>돌리는 커맨드는 레버가 편하다는 의견이 많습니다</td></tr></table>
+<h2>세 가지, 무엇이 다른가</h2>
+<table class="gtab"><tr><th></th><th>레버(스틱)</th><th>레버리스(히트박스형)</th><th>패드</th></tr>
+<tr><td><b>방향 넣기</b></td><td>손목으로 레버를 민다</td><td>방향마다 버튼 1개. <b>점프는 엄지</b></td><td>왼손 엄지 하나</td></tr>
+<tr><td><b>좋은 점</b></td><td>돌리는 커맨드, 부품 교체, 보고 따라 할 영상이 많음</td><td>빠른 대시와 가드 전환, 정확한 대각선, 가벼움</td><td>싸고 조용하고 가방에 들어감</td></tr>
+<tr><td><b>나쁜 점</b></td><td>무겁고 시끄럽고 비쌈</td><td>엄지 점프와 약지에 익숙해질 때까지 오래 걸림</td><td>엄지가 아프고 여러 버튼을 같이 누르기 어려움</td></tr>
+<tr><td><b>무게</b></td><td>가벼운 것도 3~4kg(랑추 말)</td><td>휴대폰 정도부터 2kg까지(랑추 말)</td><td>셋 중 가장 가벼운 편</td></tr></table>
+<p>히트박스는 원래 회사 이름(Hit Box)인데 한국에서는 레버리스 전체를 부르는 말로도 씁니다. 쇼핑할 때는 두 말을 모두 검색해야 빠짐없이 나옵니다.</p>
+<h2>스파6: 세계대회 본선 48명 집계</h2>
+<p>일본 매체 GameWith가 정리한 캡콤컵 12 출전 선수 표를 프로장비노트가 다시 세고, 일본 선수와 나머지로 나눴습니다.</p>
+<table class="gtab"><tr><th></th><th>전체 48명</th><th>일본 14명</th><th>일본 밖 34명</th><th>쓰는 제품 종류</th></tr>
+<tr><td>레버(스틱)</td><td>17명(35%)</td><td>7명</td><td>10명</td><td>11가지</td></tr>
+<tr><td>레버리스</td><td>17명(35%)</td><td>6명</td><td>11명</td><td><b>14가지</b></td></tr>
+<tr><td>패드</td><td>14명(29%)</td><td><b>1명</b></td><td><b>13명</b></td><td><b>4가지</b></td></tr></table>
+<p>여기서 두 가지가 보입니다.</p>
+<ul><li><b>패드는 지역 차이가 큽니다.</b> 일본 선수는 14명 중 1명, 나머지는 34명 중 13명이 패드입니다. 오락실에서 레버로 배운 사람이 많은 곳과 집에서 게임기로 배운 곳의 차이로 보이지만, 이 표만으로 이유까지 증명할 수는 없습니다.</li>
+<li><b>패드 선수는 특별한 장비를 쓰지 않습니다.</b> 14명 중 13명이 소니 듀얼센스(4명), 듀얼센스 엣지(5명), 엑스박스 패드(4명)입니다. 반대로 레버리스는 17명이 14가지를 씁니다. 그래서 "프로가 쓰는 레버리스"를 하나만 찍어 따라 사는 것은 의미가 작습니다.</li></ul>
+<h3>상위 네 명은 세 종류를 모두 썼습니다</h3>
+<table class="gtab"><tr><th>순위</th><th>선수</th><th>종류</th><th>기기</th></tr>
+<tr><td>우승</td><td>사하라(일본)</td><td>레버리스</td><td>위저드룸 GlimPearl</td></tr>
+<tr><td>2위</td><td>Kilzyou</td><td>패드</td><td>듀얼센스 개조품(Void Gaming)</td></tr>
+<tr><td>3위</td><td>Blaz</td><td>패드</td><td>소니 듀얼센스 엣지</td></tr>
+<tr><td>4위</td><td>히구치(일본)</td><td>레버</td><td>AFG 주문 제작</td></tr></table>
+<p>일본 리그 SFL 2026 선수 48명도 레버 21명, 레버리스 20명, 패드 7명으로 레버와 레버리스가 비슷합니다(2026년 9월 20일 기준, 모델까지 확인된 선수는 23명).</p>
+<h2>한국 선수는?</h2>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>기기</th><th>근거</th></tr>
+<tr><td><b>레샤(LeShar, 신문섭)</b></td><td>스파6</td><td>Make Keyboard Pro<br>(레버리스로 분류)</td><td>캡콤컵 12 선수 표. 2025년 EVO 프랑스 우승자</td></tr>
+<tr><td><b>NL</b></td><td>스파6</td><td>ASI VM6R · 버튼 배열(S24)</td><td>캡콤컵 12 선수 표</td></tr>
+<tr><td><b>랑추</b></td><td>철권8</td><td>레버리스(모델은 안 밝힘)</td><td>본인 유튜브 2025-02-02. 무거운 스틱을 들고 다니기 싫어 바꿨다고 말함</td></tr>
+<tr><td><b>무릎·로우하이 등</b></td><td>철권8</td><td>레버</td><td><a href="/report/tekken-pro-arcade-stick-lever/">선수 20명 정리</a>(2024-11)</td></tr></table>
+<p>재미있는 점은 NL의 본체입니다. ASI VM6R은 로우하이 같은 철권 프로가 <b>레버</b>를 달아 쓰는 그 본체인데, NL은 같은 이름의 본체를 <b>버튼 배열</b>로 씁니다. 본체보다 무엇을 다느냐가 손맛을 정합니다.</p>
+<h3>철권은 아직 레버, 하지만 움직이는 중</h3>
+<p>2024년 11월 영상에서 장비를 밝힌 철권 선수·스트리머 20명 중 레버가 19명, 패드가 1명, 레버리스는 0명이었습니다. 그 영상에 나온 사람만 센 것이라 철권 프로 전체 비율은 아닙니다. 1년 뒤인 2025년 11월, 같은 영상을 만든 프로 전띵은 IMusician·SHINE·랑추가 레버리스로 바꿨고 Edge도 연습 중이라고 말했습니다. 정작 전띵 본인은 "바꾸고 싶지만 아직 너무 어렵다"고 했습니다. 이 영상은 커세어 제품을 받은 유료 광고라 제품 칭찬은 걸러 듣되, 선수 이야기는 참고할 만합니다.</p>
+<h2>사기 전에: 0원으로 레버리스 시험하기</h2>
+<p>철권 프로 랑추와 스파6 스트리머 준팔이 따로 올린 영상에서 똑같은 방법을 권했습니다. <b>키보드로 먼저 해 보는 것</b>입니다.</p>
+<ol><li>게임 설정에서 왼쪽·아래·오른쪽을 <b>A·S·D</b>로 둡니다.</li>
+<li>위(점프)를 W가 아니라 <b>스페이스바</b>로 바꿉니다. 이러면 엄지로 점프하는 레버리스와 손 모양이 비슷해집니다.</li>
+<li>공격 버튼은 오른손 자리에 모으고, 여러 개를 같이 눌러도 빠지는 입력이 없는지 봅니다.</li>
+<li>1~2주 해 봅니다. 엄지 점프가 끝까지 싫으면 레버리스를 사지 않는 것이 맞습니다.</li></ol>
+<p>오래된 키보드는 키를 네 개 넘게 누르면 일부가 안 들어갈 수 있습니다. 잡기나 동시 버튼이 가끔 안 나간다면 실력이 아니라 키보드 때문일 수 있으니 이것부터 확인하세요.</p>
+<h2>값은 얼마나 드나</h2>
+<table class="gtab"><tr><th>방법</th><th>드는 돈</th><th>확인한 곳</th></tr>
+<tr><td>집에 있는 키보드·패드</td><td><b>0원</b></td><td>-</td></tr>
+<tr><td>호리 옥타(버튼 6개 패드, 유선)</td><td>56,800원(정가 60,000원)</td><td><a href="https://playswitch.kr/product/hori-%ED%98%B8%EB%A6%AC-%ED%8C%8C%EC%9D%B4%ED%8C%85-%EC%BB%A4%EB%A7%A8%EB%8D%94-octa-%EC%98%A5%ED%83%80-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC-ps5-ps4-pc-spf-023/457/" rel="noopener nofollow" target="_blank">플레이스위치</a>, 확인 당시 품절</td></tr>
+<tr><td>저가 레버리스</td><td>5만~15만 원대</td><td>준팔·랑추가 영상에서 말한 값</td></tr>
+<tr><td>쓸 만한 레버 스틱</td><td>25만 원 안팎부터</td><td>랑추가 영상에서 말한 값(2025-02)</td></tr>
+<tr><td>커세어 노바블레이드 프로</td><td>319,900원</td><td><a href="https://game-pays.com/product/%EC%BB%A4%EC%84%B8%EC%96%B4-%EB%85%B8%EB%B0%94%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C-pro-%EB%AC%B4%EC%84%A0-rgb-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%8A%A4-%ED%9E%88%ED%8A%B8%EB%B0%95%EC%8A%A4-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC/2611/" rel="noopener nofollow" target="_blank">게임페이즈</a>, 확인 당시 품절</td></tr>
+<tr><td>레이저 키츠네</td><td>448,000원</td><td>레이저코리아 공식</td></tr></table>
+<p>스틱은 레버나 버튼을 바꾸는 재미가 있는 만큼 돈도 더 듭니다. 전띵은 버튼이 하나에 1만 원쯤이라 8개면 8만 원이라고 했습니다. <b>PS5에서 할 거라면 'PS5 지원'이 적힌 제품인지</b>가 값보다 먼저입니다. PC 전용 저가 레버리스는 PS5에 꽂아도 안 되는 경우가 있습니다. 25만 원이라는 선도 랑추 개인의 기준이니, 처음이라면 중고나 더 싼 입문용도 후보에 넣으세요.</p>
+<h3>결제 전에 볼 다섯 가지</h3>
+<ol><li><b>내 기기 지원:</b> PS5·PC·엑스박스 중 무엇이 적혀 있나. 변환기(컨버터)가 필요하면 그 값도 더합니다. 엑스박스까지 되는 레버리스는 드뭅니다.</li>
+<li><b>버튼 간격:</b> 손이 작으면 방향 버튼 네 개와 점프 버튼 사이가 넓은 제품이 힘듭니다.</li>
+<li><b>손목 놓을 자리:</b> 얇고 작은 레버리스는 책상에서 편하지만 무릎 위에서는 흔들릴 수 있습니다.</li>
+<li><b>부품 교체:</b> 버튼이나 스위치를 집에서 바꿀 수 있나. 고장 났을 때 값이 크게 달라집니다.</li>
+<li><b>SOCD 설정 변경:</b> 대회에 나갈 생각이 있다면 방식을 바꿀 수 있어야 합니다.</li></ol>
+<h2>내 상황으로 골라 보기</h2>
+<div class="armchk"><label>주로 하는 게임 <select id="sg" style="font-size:16px"><option value="t">철권8</option><option value="s">스파6 (클래식)</option><option value="m">스파6 (모던)</option></select></label> <label>어디서 하나요 <select id="sp" style="font-size:16px"><option value="pc">PC</option><option value="ps">PS5</option></select></label> <label>손에 익은 것 <select id="sh" style="font-size:16px"><option value="n">없음 / 처음</option><option value="p">패드</option><option value="k">키보드</option><option value="l">오락실 레버</option></select></label> <label>새로 쓸 수 있는 돈 <select id="sb" style="font-size:16px"><option value="0">아직 안 쓴다</option><option value="1">10만 원 이하</option><option value="2">10만~30만 원</option><option value="3">30만 원 이상</option></select></label> <label>밤에 조용해야 하나요 <select id="sq" style="font-size:16px"><option value="n">상관없다</option><option value="y">조용해야 한다</option></select></label> <label>오프라인 대회 <select id="so" style="font-size:16px"><option value="n">안 나간다</option><option value="y">나갈 생각이다</option></select></label><div id="sr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var t=g('sg').value,p=g('sp').value,h=g('sh').value,b=+g('sb').value,q=g('sq').value,o=g('so').value,a,w=[];if(h=='l'){if(b<2){a='지금은 가진 패드·키보드로 즐기고, 스틱 값을 모으기';w.push('레버가 손에 익었다면 다른 기기에 적응하는 것보다 쓸 만한 스틱(25만 원 안팎부터)을 기다리는 편이 낫습니다. 중고도 살펴보세요.')}else{a='레버(스틱)';w.push('이미 손이 아는 기기입니다. 부품은 불편한 점이 생긴 뒤에 바꾸세요.')}if(q=='y')w.push('스틱은 소리가 큽니다. 저소음 버튼이 달렸거나 바꿀 수 있는 제품을 고르세요.')}else if(h=='k'){if(b<2){a=p=='pc'?'지금 키보드 그대로, 점프만 스페이스바로':'가진 PS5 패드로 시작';w.push(p=='pc'?'돈을 쓰지 않고 레버리스 손 모양을 익힐 수 있습니다.':'PC가 있다면 키보드로 레버리스 연습을 따로 해 보고 결정하세요.')}else{a='레버리스';w.push('스페이스바 점프로 1~2주 시험해 보고 괜찮을 때만 사세요.');if(b==2)w.push('이 예산이면 저가 제품이 대부분입니다. 내 기기 지원 여부와 반품 조건을 먼저 보세요.')}}else if(h=='p'||t=='m'||p=='ps'){a=b>=1&&t!='m'?'가진 패드로 시작, 버튼이 헷갈리면 앞면 버튼 6개 패드':'가진 패드 그대로';w.push(t=='m'?'모던 조작은 버튼이 적어 일반 패드로 충분합니다.':'세계대회 본선 선수 13명이 시중에 파는 일반 패드를 씁니다.')}else{a='가진 키보드로 시작, 점프는 스페이스바로';w.push('한 달 해 보고 계속할 마음이 생기면 그때 레버리스나 패드를 고르세요.')}if(o=='y'){w.push('PC용 키보드는 금지하는 대회가 있습니다(EVO 재팬 2027 스파6). 내 기기를 유선으로 연결할 선도 챙기세요.');if(a.indexOf('레버리스')>=0)w.push(t=='t'?'철권 대회용으로는 왼쪽+오른쪽=중립으로 맞추세요.':'위+아래 처리 방식을 대회 규정과 같게 맞추세요.')}g('sr').innerHTML='<p><b>추천: '+a+'</b></p><ul><li>'+w.join('</li><li>')+'</li></ul>'}['sg','sp','sh','sb','sq','so'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
+<h2>대회에 나갈 사람만: SOCD 규정</h2>
+<p>레버는 왼쪽과 오른쪽을 같이 넣을 수 없지만 버튼은 됩니다. 이렇게 반대 방향이 동시에 눌렸을 때 어떻게 처리할지 정한 것이 <b>SOCD</b>입니다. 집에서 온라인으로 할 때는 손에 맞는 설정을 쓰면 되지만, 대회는 저마다 다릅니다.</p>
+<table class="gtab"><tr><th>대회 규정</th><th>왼쪽+오른쪽</th><th>위+아래</th><th>그 밖에</th></tr>
+<tr><td><b>e스포츠 월드컵 2026 철권8</b><br>(v1.4.2, 9.2.2~9.2.3항)</td><td>반드시 중립</td><td>반드시 위</td><td>버튼 하나로 반대 방향을 동시에 넣는 기능 금지, 경기 중 유선 연결</td></tr>
+<tr><td><b>e스포츠 월드컵 2026 스파6</b><br>(v1.4.2, 8.2.2항)</td><td colspan="2">결과값은 따로 적혀 있지 않음. 버튼 하나로 반대 방향을 동시에 넣는 기능 금지</td><td>매크로·연사 금지, 경기 중 유선 연결</td></tr>
+<tr><td><b>EVO 공통 규정</b></td><td colspan="2">반대 방향이 함께 나가면 안 됨. 중립·먼저 누른 쪽·나중에 누른 쪽 방식은 허용(게임별 규정이 우선)</td><td>브룩 컨버터 허용, 크로너스 맥스 플러스·타이탄 원 금지</td></tr>
+<tr><td><b>EVO 재팬 2027 스파6</b><br>(잠정)</td><td>안내 없음</td><td>둘 다 유지하거나 둘 다 취소</td><td><b>키보드 금지</b>, 자작 컨트롤러 허용</td></tr></table>
+<p>레버리스 자체를 막은 곳은 네 곳 중 없었습니다. e스포츠 월드컵은 쓸 수 있는 기기 목록에 패드·스틱과 함께 버튼식 박스(Mix box·Fight box)를 적어 두었습니다. 다만 위 표처럼 같은 해 같은 대회도 게임마다 세부 규칙이 다릅니다. 특히 전띵이 "철권은 뭐든 괜찮다"고 말한 것은 2025년 이야기이고, 2026년 e스포츠 월드컵 철권은 왼쪽+오른쪽을 중립으로 못 박았습니다. 나중에 누른 쪽이 나가는 설정으로 연습했다면 대회장에서 백대시와 가드가 달라집니다. <b>나갈 대회 규정에 맞춘 설정으로 연습하세요.</b></p>
+<p class="mut">캡콤 프로 투어 2026 공식 규정 원문은 이번에 열어 보지 못해 표에 넣지 않았습니다. 참가할 분은 캡콤 공식 규정을 직접 확인하세요.</p>
+<h2>이런 사람은 사지 마세요</h2>
+<ul><li><b>게임을 산 지 한 달이 안 됐다면</b> 레버리스도 스틱도 이릅니다. 캐릭터를 정하고 나서 사도 늦지 않습니다.</li>
+<li><b>"레버리스가 무조건 유리하다"는 말만 듣고 바꾸려는 사람.</b> 본선 48명 중 레버리스는 세 명 중 한 명입니다. 랑추도 여러 나라 선수를 보니 큰 차이는 없었다고 말했습니다.</li>
+<li><b>레버로 이미 높은 단계인 사람.</b> 바꾸는 동안 한동안 못합니다. 손목이 아프거나 짐이 부담스럽다는 분명한 이유가 있을 때만 바꾸세요.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>레버리스로 바꾸면 얼마나 걸려 익숙해지나요?</h3>
+<p>사람마다 다릅니다. 전띵은 IMusician이 한 달 만에 적응했다고 전했지만, 랑추는 엄지 점프 단계에서 포기하는 사람이 많다고 했습니다. 처음에는 약지가 저리기 쉬우니 짧게 나눠 연습하세요.</p>
+<h3>래피드 트리거가 있는 레버리스가 더 좋은가요?</h3>
+<p>버튼을 조금만 떼도 다시 눌리는 기능입니다. 같은 버튼을 빠르게 여러 번 누를 때 편합니다. 다만 전띵도 취향에 따라 켜고 끄면 된다고 했으니, 이것 하나 때문에 비싼 제품으로 갈 필요는 없습니다. 누르는 깊이에 따라 값이 변하는 입력은 e스포츠 월드컵 규정에서 금지하니, 자석 스위치 제품으로 대회에 나간다면 미리 문의하세요.</p>
+<h3>키보드로도 높은 단계까지 갈 수 있나요?</h3>
+<p>온라인에서는 문제없습니다. 다만 오프라인 대회는 일반 PC 키보드를 막는 곳이 있어, 나갈 생각이면 게임 컨트롤러로 만든 제품이 필요합니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 선수 기기: <a href="https://gamewith.jp/gaming-pc/556489" rel="noopener nofollow" target="_blank">GameWith 캡콤컵 12 선수 48명 표(2026-09-14 갱신)</a>, <a href="https://gamewith.jp/gaming-pc/577932" rel="noopener nofollow" target="_blank">GameWith SFL 2026(2026-09-20 갱신)</a>. 편집부가 모은 표라 틀리거나 바뀐 기기가 있을 수 있다고 적혀 있고, 일본·일본 밖 구분과 제품 종류 수는 프로장비노트가 셌습니다. 결승 순위: <a href="https://saiganak.com/event/capcomcup-12-photo-report/" rel="noopener nofollow" target="_blank">SAIGA NAK(2026-04-11)</a>. 레샤: <a href="https://www.gamemeca.com/en/view.php?gid=1767045" rel="noopener nofollow" target="_blank">게임메카(2025-10-13)</a>. 영상: <a href="https://www.youtube.com/watch?v=-vWWs2Vz2P0" rel="noopener nofollow" target="_blank">랑추(2025-02-02)</a>, <a href="https://www.youtube.com/watch?v=JO1ao0srD18" rel="noopener nofollow" target="_blank">전띵(2025-11-17, 유료 광고)</a>, <a href="https://www.youtube.com/watch?v=KfMSwmD7zrg" rel="noopener nofollow" target="_blank">준팔튜브(2026-07-17)</a>. 규정(e스포츠 월드컵 두 건은 2026-06-19 개정판): <a href="https://cdn.esportsworldcup.com/resources/uploads/TEKKEN_8_at_2026_Esports_World_Cup_Rulebook_96eb65d7f9.pdf" rel="noopener nofollow" target="_blank">EWC 철권8</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/Street_Fighter_6_at_2026_Esports_World_Cup_Rulebook_7681407d17.pdf" rel="noopener nofollow" target="_blank">EWC 스파6</a>, <a href="https://evo.gg/rules" rel="noopener nofollow" target="_blank">EVO</a>, <a href="https://evojapan.gg/en/rules/sf6" rel="noopener nofollow" target="_blank">EVO 재팬 스파6</a>. 제품: <a href="https://www.razer.com/kr-kr/console-controllers/razer-kitsune/RZ06-05020100-R3A1" rel="noopener nofollow" target="_blank">레이저코리아</a>, <a href="https://www.ilovepc.co.kr/news/articleView.html?idxno=57867" rel="noopener nofollow" target="_blank">PC사랑 노바블레이드 프로(2026-01-27)</a>. 값은 바뀔 수 있습니다.</p>''')]
