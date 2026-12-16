@@ -214,7 +214,7 @@ dict(slug='desk-size-guide', field='desk',
 <h2>깊이: 600mm vs 700mm 이상</h2>
 <p>깊이가 얕으면 모니터가 눈에 너무 가까워지고, 키보드를 놓으면 팔꿈치를 걸칠 자리가 없습니다. 모니터 스탠드는 생각보다 앞뒤로 자리를 많이 차지해서, 깊이 600mm 책상에 큰 모니터를 스탠드째 놓으면 화면이 가깝게 느껴지기 쉽습니다. 모니터암을 쓰면 스탠드가 차지하던 자리가 비어 같은 깊이에서도 거리를 더 확보할 수 있습니다. 화면까지 약 50~100cm 범위에서 글자가 편한 거리를 확보하는 것이 목표입니다.</p>
 <h2>높이와 스탠딩 책상</h2>
-<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요. 고정 책상과 전동 책상 네 가지의 값과 높이는 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 비교했습니다.</p>
+<p>일반 책상 높이는 약 720~740mm 안팎이 흔하지만, 사람 키와 의자에 따라 맞는 높이가 다릅니다. 어깨를 편하게 내린 상태에서 팔꿈치를 약 90~120도로 유지할 수 있는 높이가 편합니다. 높이를 바꿀 수 있는 전동 스탠딩 책상은 앉았다 섰다 자세를 바꿀 수 있어 오래 일하는 사람에게 인기가 많습니다. 이 사이트에 정리한 노마드코더의 니꼬, 테크 유튜버 MKBHD도 높이 조절 책상을 씁니다. 스탠딩 책상을 고를 때는 최대 하중(모니터·모니터암·PC 무게의 합), 다리 모양(서랍·모니터암 클램프 간섭), 높이 범위를 확인하세요. 고정 책상과 전동 책상 네 가지의 값과 높이는 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에서 비교했습니다. 책상에 맞추면 발이 몇 cm 뜨는지는 <a href="/pro/desk/office-chair-guide/">사무용 의자 고르는 법</a>의 계산기로 알 수 있습니다.</p>
 <h2>상판 재질과 두께</h2>
 <p>모니터암을 달 계획이라면 상판 두께와 단단함이 중요합니다. 클램프가 물 수 있는 두께 범위를 확인하고, 유리나 약한 상판은 제조사가 설치를 허용하는지 먼저 보세요. 원목이나 두꺼운 집성목 상판은 단단하지만 무겁습니다. 스탠딩 책상은 최대 하중에 상판 무게가 포함되는지 제조사마다 다르니 사양표에서 확인하세요.</p>
 <h2>자주 묻는 질문</h2>
@@ -915,7 +915,7 @@ dict(slug='developer-desk-setup-analysis', field='desk',
 <h2>차이점: 데스크톱 vs 맥북</h2>
 <p>리누스 토르발스는 리눅스 커널 빌드를 위해 코어가 많은 스레드리퍼 데스크톱을 쓰고, 2025년 12월 Linus Tech Tips 영상에서 새로 맞춘 PC도 스레드리퍼 9960X에 오류를 잡아 주는 ECC 메모리를 고집했습니다. DHH도 회사 서비스의 테스트를 빠르게 돌리려고 작은 프레임워크 데스크톱을 쓴다고 본인 블로그에 적었습니다. 반면 켄트 C. 도즈는 고성능 맥북 프로 하나로 일합니다. <b>빌드·테스트를 매일 무겁게 돌리는지</b>가 데스크톱과 노트북을 가르는 기준이라는 걸 알 수 있습니다.</p>
 <h2>나에게 적용하기</h2>
-<p>① 모니터부터: 글자 작업이 많다면 27인치 4K 이상. 노트북을 쓴다면 USB-C 한 줄 연결이 편합니다. ② 키보드는 높이가 낮은 것부터 써 보기. ③ 오래 앉는다면 의자나 스탠딩 책상 중 하나에 먼저 투자(의자는 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs 시디즈 T50 비교</a> 참고). ④ 화상 회의가 많다면 카메라보다 조명 하나가 먼저. ⑤ 빌드가 무겁지 않다면 노트북 + 도킹스테이션으로 충분합니다.</p>
+<p>① 모니터부터: 글자 작업이 많다면 27인치 4K 이상. 노트북을 쓴다면 USB-C 한 줄 연결이 편합니다. ② 키보드는 높이가 낮은 것부터 써 보기. ③ 오래 앉는다면 의자나 스탠딩 책상 중 하나에 먼저 투자(의자는 <a href="/pro/desk/office-chair-guide/">내 치수로 의자 고르는 법</a> 참고). ④ 화상 회의가 많다면 카메라보다 조명 하나가 먼저. ⑤ 빌드가 무겁지 않다면 노트북 + 도킹스테이션으로 충분합니다.</p>
 <p class="mut">표의 "출처에 없음"은 그 사람이 쓰지 않는다는 뜻이 아니라, 우리가 확인한 출처에 나오지 않았다는 뜻입니다. 각 장비의 출처와 확인 날짜는 아래 카드에 있습니다.</p>'''),
 ]
 
@@ -1590,7 +1590,7 @@ GUIDES += [
 <h2>자주 묻는 질문</h2>
 <p><b>Q. 에어론을 사면 허리가 안 아픈가요?</b> 그렇게 말할 근거는 찾지 못했습니다. 어떤 의자든 한 자세로 오래 있으면 불편합니다. 30분에서 1시간마다 일어나는 습관이 먼저이고, 통증이 이어지면 의자를 바꾸기 전에 진료를 받으세요.</p>
 <p><b>Q. 게임용으로는 어느 쪽인가요?</b> 화면 쪽으로 몸을 숙이고 집중하면 앞으로 기울이는 기능이 있는 의자가 편합니다. 뒤로 눕듯이 쉬는 시간이 길면 헤드레스트가 있는 T50이 맞습니다. 프로팀이 쓰는 의자는 <a href="/chair/">프로게이머 의자·책상</a>에 정리했습니다.</p>
-<p><b>Q. 남는 216만 원은 어디에 쓰면 좋을까요?</b> 팔꿈치 높이가 안 맞으면 좋은 의자도 소용이 없습니다. <a href="/pro/desk/desk-size-guide/">책상 크기와 높이</a>, <a href="/pro/desk/monitor-arm-guide/">모니터암</a>부터 맞추는 편이 체감이 큽니다. 모니터와 책상까지 한 번에 맞춘 예산은 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에 있습니다.</p>
+<p><b>Q. 남는 216만 원은 어디에 쓰면 좋을까요?</b> 팔꿈치 높이가 안 맞으면 좋은 의자도 소용이 없습니다. <a href="/pro/desk/office-chair-guide/">내 치수에 맞는 좌판 높이와 발받침 계산</a>을 먼저 해 보세요. <a href="/pro/desk/desk-size-guide/">책상 크기와 높이</a>, <a href="/pro/desk/monitor-arm-guide/">모니터암</a>부터 맞추는 편이 체감이 큽니다. 모니터와 책상까지 한 번에 맞춘 예산은 <a href="/pro/desk/developer-desk-1-5m-won-set/">150만 원 개발자 책상</a>에 있습니다.</p>
 <p><b>Q. 중고 에어론은 어떤가요?</b> 2016년에 크게 바뀌었으니 신형(리마스터드)인지부터 확인하세요. 남은 보증이 새 주인에게 넘어오는지도 판매자 말만 믿지 말고 공식 딜러에 물어봐야 합니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">에어론: <a href="https://krgaming.hermanmiller.com/products/aeron-chair" rel="noopener nofollow" target="_blank">허먼밀러 게이밍 한국(가격·보증·크기)</a>, <a href="https://hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/emea/aeron_chairs_product_sheet_en-gb.pdf" rel="noopener nofollow" target="_blank">허먼밀러 제품 자료(좌판 깊이)</a>, <a href="https://www.29cm.co.kr/products/4107813" rel="noopener nofollow" target="_blank">29CM 공식수입원 판매가</a>, <a href="https://choicemon.com/herman-miller-chair-comparison/" rel="noopener nofollow" target="_blank">초이스몬 비교(2026-11-06)</a>, <a href="https://eunminlog.site/reviews/lifestyle/aeron-b-graphite-review" rel="noopener nofollow" target="_blank">B 사이즈 사용기(2026-05-25)</a>. T50: <a href="https://ittemlab.com/%EC%8B%9C%EB%94%94%EC%A6%88-t50/" rel="noopener nofollow" target="_blank">잇템랩 세대 비교(2026-12-05 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">초이스몬 시디즈 정리(2026-11-07)</a>, <a href="https://kr.sidiz.com/blogs/service-faq-new?page=3" rel="noopener nofollow" target="_blank">시디즈 서비스 안내(보증·수리비)</a>, <a href="https://prod.danawa.com/info/?pcode=123845104" rel="noopener nofollow" target="_blank">다나와 T50 AIR 2세대</a>, <a href="https://www.clien.net/service/board/use/15794527" rel="noopener nofollow" target="_blank">클리앙 6년 사용기(2021-01-13)</a>, <a href="https://www.clien.net/service/board/use/11033060" rel="noopener nofollow" target="_blank">클리앙 T55·T50 사용기(2017-08-01)</a>, <a href="https://arielle.com.au/sidiz-t50-review" rel="noopener nofollow" target="_blank">아리엘(2026-01-22 수정)</a>, <a href="https://www.inven.co.kr/board/it/2630/18778" rel="noopener nofollow" target="_blank">인벤 2세대 후기(제품 제공, 2026-08-29)</a>. 가격은 매일 바뀝니다. 프로장비노트가 두 의자에 직접 앉아 보고 쓴 글은 아닙니다.</p>'''),
@@ -1851,7 +1851,7 @@ GUIDES += [
 <p>단점도 있습니다. <b>65W보다 큰 충전기를 쓰는 노트북</b>은 무거운 작업 중에 배터리가 줄 수 있습니다. 받침대가 앞뒤로 20cm를 차지해서 깊이 600mm 책상에서는 화면이 가깝습니다. 그래서 책상을 깊이 700mm로 골랐습니다. 유선 랜 단자도 사양서에 없습니다. 4K와 QHD에서 코드가 몇 줄 보이는지는 <a href="/pro/desk/developer-monitor-guide/">개발자 모니터 고르는 법</a>에서 계산해 볼 수 있습니다.</p>
 <h2>의자: 여기서 22만 원을 아낄까</h2>
 <p>마르쿠스는 199,000원, T50 2세대는 419,000원입니다. 마르쿠스는 좌판 높이와 등판 기울기를 바꿀 수 있지만, 허리 받침은 등판에 붙어 있습니다. 5년쯤 쓴 클리앙 이용자는 머리와 허리 받침, 튼튼한 뼈대를 칭찬했지만, 댓글에는 <b>키가 작으면 좌판이 높고 팔걸이가 허벅지에 닿는다</b>는 불만이 있었습니다. 이케아가 적은 최저 좌판 높이는 46cm입니다.</p>
-<p>T50 2세대는 팔걸이와 허리 받침, 좌판 깊이를 조절합니다. 하루 6시간 넘게 앉거나 가족이 함께 쓴다면 22만 원을 더 낼 만합니다. <b>T50 HF(309,000원)는 이름만 비슷하고</b> 팔걸이가 고정에 허리 받침이 없으니, 그 돈이면 마르쿠스와 먼저 비교하세요. LG 홈스타일에서는 같은 2세대가 408,200원이었습니다(12월 15일 확인). 자세한 조건은 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs T50</a>에 있습니다.</p>
+<p>T50 2세대는 팔걸이와 허리 받침, 좌판 깊이를 조절합니다. 하루 6시간 넘게 앉거나 가족이 함께 쓴다면 22만 원을 더 낼 만합니다. <b>T50 HF(309,000원)는 이름만 비슷하고</b> 팔걸이가 고정에 허리 받침이 없으니, 그 돈이면 마르쿠스와 먼저 비교하세요. LG 홈스타일에서는 같은 2세대가 408,200원이었습니다(12월 15일 확인). 자세한 조건은 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs T50</a>에, 내 몸 치수로 고르는 순서는 <a href="/pro/desk/office-chair-guide/">사무용 의자 고르는 법</a>에 있습니다.</p>
 <h2>키보드와 마우스는 왜 뺐나</h2>
 <p>로지텍 MX Keys S(141,700원)와 MX Master 3S(133,900원)를 함께 사면 275,600원입니다. 추천 세트에 넣으면 139만 600원이라 예산 안에 들어오지만, 에이픽스 전동 책상 세트에 넣으면 151만 2,600원으로 넘칩니다.</p>
 <p>키보드와 마우스는 하나씩 바꾸기 쉽고 되팔기도 쉽습니다. 책상과 의자는 한번 들이면 바꾸기가 번거롭습니다. <b>큰 물건을 먼저 제대로 사고 작은 물건은 나중에</b> 사세요. 우리 기록에서 키보드를 밝힌 개발자 네 명 가운데 세 명(웨스 보스, 켄트 C. 도즈, 아르민 로나허)이 애플 매직 키보드를 씁니다. 기계식 키보드가 개발자의 필수품은 아니라는 뜻입니다.</p>
@@ -2290,4 +2290,87 @@ GUIDES += [
 <h2>집계 방법과 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 대상은 발로란트·CS2·에이펙스·오버워치 2·레식입니다. <b>한 선수는 가장 최근 기록으로 한 번만 세어 그 해에 넣었습니다. 그래서 2024년 값은 그 뒤로 기록이 고쳐지지 않은 선수들이고, 같은 사람들을 해마다 따라간 조사가 아닙니다.</b> 장비를 새로 바꾼 선수의 기록이 더 자주 고쳐지므로 2026년 값은 실제보다 높을 수 있습니다. 해마다 게임별 인원도 달라서 2026년 비율에 맞춰 다시 계산해 봤는데, 360Hz 이상은 2024년 28.0%, 2025년 38.4%로 흐름이 같았습니다. 두 게임에 기록된 선수는 게임마다 한 번씩 셌습니다. 주사율이 1000으로 잘못 적힌 1명은 뺐습니다. 후원이나 대회장 모니터의 영향은 기록으로 가를 수 없습니다.</p>
 <p class="mut">프레임 자료: <a href="https://prosettings.net/guides/cs2-gpu/" rel="noopener nofollow" target="_blank">프로세팅스 CS2 그래픽카드(2026-05-12 수정)</a>, <a href="https://www.techspot.com/review/3017-ryzen-9800x3d-vs-7600x-cpu-scaling/" rel="noopener nofollow" target="_blank">테크스팟 9800X3D·7600X(2025-07-24)</a>, <a href="https://support.riotgames.com/ko-kr/valorant/support-tools/minimum-recommended-pc-specs" rel="noopener nofollow" target="_blank">라이엇 발로란트 사양(2026-05-21)</a>. 실험: <a href="https://research.nvidia.com/publication/2026-06_monitor-refresh-rate-impacts-fps-video-gamers-perceptions-display-smoothness" rel="noopener nofollow" target="_blank">60·144·360Hz 101명(2026-06-01)</a>, <a href="https://web.cs.wpi.edu/~claypool/papers/fps-500-25/paper.pdf" rel="noopener nofollow" target="_blank">500프레임까지 44명(2025)</a>, <a href="https://research.nvidia.com/publication/2019-11_Latency-of-30" rel="noopener nofollow" target="_blank">지연과 주사율 8명(2019-11-17)</a>, <a href="https://developer.nvidia.com/blog/improving-aiming-time-on-small-fps-targets-with-higher-resolutions-and-larger-screen-sizes/" rel="noopener nofollow" target="_blank">엔비디아 크기·해상도 실험(2022-01-04)</a>. 제품: <a href="https://www.dell.com/ko-kr/shop/gaming/sac/monitors/gaming-monitors" rel="noopener nofollow" target="_blank">델 코리아 게이밍 모니터 목록</a>, <a href="https://www.dell.com/en-us/shop/monitors/apd/alienware-27-280hz-qd-oled-gaming-monitor-aw2725d/aw2725d_monitor/-" rel="noopener nofollow" target="_blank">델 미국 AW2725D</a>, <a href="https://zowie.benq.com/en-me/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">조위 XL2566X+</a>. 가격은 2026년 12월 16일에 확인한 값이고 자주 바뀝니다. 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='office-chair-guide', field='desk', date='2026-12-16',
+         title='사무용 의자 고르는 법 — 가격보다 좌판 높이와 깊이가 먼저입니다',
+         desc='사무용 의자는 좌판 높이, 좌판 깊이, 팔걸이, 허리 받침 순서로 보세요. 한국인 다리 길이 자료와 의자 6종 수치를 맞대 보고, 내 몸 치수로 발받침이 필요한지 계산해 드립니다.',
+         refs=[('wes-bos', 'Herman Miller Aeron'), ('armin-ronacher', '이케아 마르쿠스')],
+         buys=[['의자', '시디즈 T50', '공식몰 2세대 419,000원(2026-11-04) · 상품명에서 HF인지 2세대인지 꼭 확인', '시디즈 T50', '하루 6시간 넘게 앉고 팔걸이와 허리 받침을 맞추고 싶은 사람'],
+               ['발받침', '높이 조절 발받침대', '높이가 몇 cm까지 올라가는지 확인 · 흔들림 후기도 보기', '높이조절 사무실 발받침대', '책상에 맞추면 발이 뜨는 사람'],
+               ['의자', '이케아 마르쿠스', '이케아 199,000원 · 쿠팡은 10월 조사에서 5만 원쯤 비쌌음 · 좌판 43cm 소형과 46cm 중형', '이케아 마르쿠스 의자', '20만 원 안에서 긴 보증이 필요한 사람'],
+               ['의자', '듀오백 Q1 에어로', '공식몰 289,000원(2026-12-16) · 전체 메쉬 · 허리 받침은 따로 없음', '듀오백 Q1 에어로 의자', '땀이 많고 30만 원 아래로 사려는 사람'],
+               ['의자', '호미네스트 노블레스', '약 11만~15만 원대 · 좌판 최저 48cm라 높은 편', '호미네스트 노블레스 의자', '다리가 길고 10만 원대에서 허리 받침 조절이 필요한 사람'],
+               ['의자', '체어클럽 M2 헤더형', '약 4만~5만 원대 · 팔걸이와 좌판 깊이 고정', '체어클럽 M2 헤더형 의자', '하루 한두 시간만 앉는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>의자는 ① 좌판 높이 ② 좌판 깊이 ③ 팔걸이 ④ 허리 받침 순서로 보세요.</b> 앞의 두 개가 몸에 안 맞으면 비싼 허리 받침도 제자리에 닿지 않습니다. 그리고 높이가 고정된 책상을 쓴다면, 의자를 바꾸기 전에 지금 의자를 책상 높이에 맞춰 올리고, 발이 뜨면 <b>발받침부터</b> 놓아 보세요. 가운데 체격으로 계산하면 이때 발이 6~10cm쯤 뜹니다. 좌판이 너무 깊은 문제는 발받침으로 풀리지 않으니 그때가 의자를 바꿀 때입니다.</p>
+<table class="gtab"><tr><th>내 상황</th><th>먼저 할 일</th><th>의자를 산다면</th></tr>
+<tr><td>일할 때 어깨가 올라간다</td><td>의자를 올리고 <b>발받침</b></td><td>지금 의자로 해결될 수 있음</td></tr>
+<tr><td>무릎 뒤가 좌판에 눌린다</td><td>등 뒤에 쿠션을 넣어 보기</td><td>표기 깊이 47cm 이하부터 앉아 보기</td></tr>
+<tr><td>허벅지가 길어 좌판이 짧다</td><td>앉아서 확인</td><td><b>좌판이 앞으로 나오는 의자</b>(T50 2세대)</td></tr>
+<tr><td>하루 6시간 넘게 앉는다</td><td>매장에서 10분 앉아 보기</td><td>팔걸이와 허리 받침이 움직이는 <b>40만 원대</b>(T50 2세대)</td></tr>
+<tr><td>하루 한두 시간</td><td>높이만 맞추기</td><td>5만~20만 원대로 충분</td></tr></table>
+<h2>내 몸 치수로 계산하기</h2>
+<p>줄자 하나면 됩니다. 딱딱한 의자에 엉덩이를 끝까지 넣고 앉아, 발바닥을 바닥에 붙이고 무릎을 직각으로 굽힌 채 세 군데를 재세요.</p>
+<ul><li><b>오금 높이</b>: 바닥에서 무릎 뒤 접히는 곳까지</li><li><b>허벅지 길이</b>: 엉덩이 뒤(등받이)에서 무릎 뒤까지</li><li><b>팔꿈치 높이</b>: 앉은 면에서 직각으로 굽힌 팔꿈치 아래까지</li></ul>
+<div class="armchk"><p>처음 숫자는 아래에서 설명할 한국 남성의 가운데 값입니다. 내 치수로 바꿔 보세요.</p>
+<label>체격 예시 <select id="op"><option value="39.9,46.6,26">남성 가운데 값</option><option value="36.8,44.4,25">여성 가운데 값</option></select></label>
+<label>오금 높이(cm) <input id="o1" type="number" value="39.9" step="0.1" min="28" max="55" inputmode="decimal" style="width:80px"></label>
+<label>허벅지 길이(cm) <input id="o2" type="number" value="46.6" step="0.1" min="35" max="62" inputmode="decimal" style="width:80px"></label>
+<label>앉은 면에서 팔꿈치까지(cm) <input id="o3" type="number" value="26" step="0.1" min="15" max="38" inputmode="decimal" style="width:80px"></label>
+<label>책상 높이(cm) <input id="o4" type="number" value="72" step="0.5" min="55" max="90" inputmode="decimal" style="width:80px"></label>
+<label>신발·슬리퍼 굽(cm) <input id="o5" type="number" value="0" step="0.5" min="0" max="8" inputmode="decimal" style="width:80px"></label>
+<div id="or" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},C=[['체어클럽 M2',41,51,47],['이케아 마르쿠스 소형',43,54,47],['이케아 마르쿠스 중형',46,57,47],['시디즈 T50 HF',44,50.5,48],['시디즈 T50 2세대',44,51,0],['듀오백 Q1 에어로',44,54.6,47.8],['호미네스트 노블레스',48,57,49]],R={o1:[28,55],o2:[35,62],o3:[15,38],o4:[55,90],o5:[0,8]};function f(n){return (Math.round(n*10)/10).toFixed(1).replace('.0','')}function k(){var v={},bad=0;Object.keys(R).forEach(function(i){var t=g(i).value,n=parseFloat(t);if(t===''||isNaN(n)||n<R[i][0]||n>R[i][1])bad=1;v[i]=n});if(bad){g('or').innerHTML='<p>숫자를 다시 확인해 주세요. 사람 몸에서 나오기 어려운 값이 들어 있습니다.</p>';return}var foot=v.o1+v.o5,seat=v.o4-v.o3,d=seat-foot,dep=v.o2-3,o='<p>발이 바닥에 닿는 좌판 높이 <b>약 '+f(foot)+'cm</b> · 책상에 맞는 좌판 높이 <b>약 '+f(seat)+'cm</b></p>';o+=d>1.5?'<p>책상에 맞추면 발이 약 '+f(d)+'cm 뜹니다. <b>'+f(d)+'cm 안팎의 발받침</b>을 놓거나 책상을 그만큼 낮추세요.</p>':d<-1.5?'<p>책상이 약 '+f(-d)+'cm 낮습니다. 의자를 바꿔도 해결되지 않으니 책상 다리 밑을 받치거나 높이 조절 책상을 보세요.</p>':'<p>발과 책상이 거의 맞습니다. 발받침 없이 쓸 수 있습니다.</p>';o+='<p>좌판 깊이는 <b>약 '+f(dep)+'cm 이하</b>(무릎 뒤 3cm를 남긴 값), 팔걸이는 앉은 면에서 <b>약 '+f(v.o3)+'cm</b>가 기준입니다.</p><table class="gtab"><tr><th>의자</th><th>가장 낮출 때 발</th><th>책상 높이에 맞추기</th><th>표기 깊이</th></tr>';C.forEach(function(c){var a=c[1]-foot;o+='<tr><td>'+c[0]+'</td><td>'+(a<=0?'닿음':f(a)+'cm 높음')+'</td><td>'+(seat<c[1]?'최저도 '+f(c[1]-seat)+'cm 높음':seat>c[2]?'최고도 '+f(seat-c[2])+'cm 모자람':'가능')+'</td><td>'+(c[3]?(c[3]>dep?'기준보다 '+f(c[3]-dep)+'cm 깊음':'기준 안'):'재는 자리가 달라 제외')+'</td></tr>'});g('or').innerHTML=o+'</table>'}g('op').addEventListener('change',function(){var p=this.value.split(',');g('o1').value=p[0];g('o2').value=p[1];g('o3').value=p[2];k()});Object.keys(R).forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">키보드 두께와 방석이 눌리는 깊이는 넣지 않았습니다. 앉으면 좌판이 조금 내려가니 1~2cm 차이는 직접 앉아 보면 맞을 수 있습니다. 3cm 여유와 1.5cm 판정선은 프로장비노트가 정했습니다.</p>
+<h2>① 좌판 높이: 흔한 의자가 한국인 다리보다 높습니다</h2>
+<p>2009년 한국산업위생학회지 논문은 사무용 의자 24종을 직접 재서 기술표준원의 2004년 인체 치수(20~50세)와 비교했습니다. 이 자료에서 앉은 오금 높이의 가운데 값은 <b>남성 39.9cm, 여성 36.8cm</b>입니다. 요즘 파는 의자의 가장 낮은 좌판 높이와 나란히 놓아 보면 이렇습니다.</p>
+<table class="gtab"><tr><th>의자</th><th>좌판 높이</th><th>표기 깊이</th><th>팔걸이</th><th>허리 받침</th><th>가격</th></tr>
+<tr><td><b>체어클럽 M2 헤더형</b></td><td><b>41</b>~51cm</td><td>47cm 고정</td><td>고정</td><td>고정</td><td>약 4만~5만 원대</td></tr>
+<tr><td><b>호미네스트 노블레스</b></td><td><b>48</b>~57cm</td><td>49cm 고정</td><td>높이·앞뒤·각도</td><td>높이 6cm, 깊이 3cm</td><td>약 11만~15만 원대</td></tr>
+<tr><td><b>이케아 마르쿠스</b></td><td>소형 <b>43</b>~54cm<br>중형 <b>46</b>~57cm</td><td>47cm 고정</td><td>고정</td><td>고정</td><td>199,000원</td></tr>
+<tr><td><b>듀오백 Q1 에어로</b></td><td><b>44</b>~54.6cm</td><td>47.8cm, 앞뒤 이동</td><td>높이만</td><td>없음</td><td>289,000원</td></tr>
+<tr><td><b>시디즈 T50 HF</b></td><td><b>44</b>~50.5cm</td><td>48cm 고정</td><td>고정</td><td>없음</td><td>309,000원</td></tr>
+<tr><td><b>시디즈 T50 2세대</b></td><td><b>44</b>~51cm</td><td>51.5~57cm(다른 기준)</td><td>높이·앞뒤·좌우·각도</td><td>높이 5cm, 깊이 1cm</td><td>419,000원</td></tr></table>
+<p>T50의 최저 높이 44cm는 같은 자료에서 <b>남성 100명 중 다리가 95번째로 긴 사람의 오금(43.6cm)보다도 0.4cm 높습니다.</b> 맨발로 잰 몸과 아무도 앉지 않은 의자를 견준 숫자입니다. 의자 회사 잘못만은 아닙니다. 사무실에서 신발을 신으면 굽만큼 다리가 길어지고, 방석도 앉으면 눌립니다. 하지만 한국 집에서는 맨발이니 차이가 그대로 남습니다. 2004년 치수라 지금 젊은 층은 이보다 길 수 있다는 점은 감안하세요.</p>
+<p>안전보건공단의 2025년 지침은 컴퓨터 작업용 의자의 좌판이 <b>35~52cm</b> 사이에서 조절되기를 권합니다. 위 표에서 아래쪽 35cm까지 내려가는 의자는 하나도 없습니다.</p>
+<h2>그래서 발받침이 먼저입니다</h2>
+<p>책상 높이를 72cm, 팔꿈치 높이를 가운데 값으로 놓고 어림해 봤습니다. 키보드 두께와 방석 눌림은 뺐습니다.</p>
+<table class="gtab"><tr><th></th><th>책상에 맞는 좌판</th><th>발이 닿는 좌판</th><th>발이 뜨는 높이</th></tr>
+<tr><td><b>남성 가운데 값</b></td><td>46cm</td><td>39.9cm</td><td><b>약 6cm</b></td></tr>
+<tr><td><b>여성 가운데 값</b></td><td>47cm</td><td>36.8cm</td><td><b>약 10cm</b></td></tr></table>
+<p>의자를 발에 맞추면 팔이 들리고, 팔에 맞추면 발이 뜹니다. <b>200만 원짜리 의자를 사도 이 차이는 사라지지 않습니다.</b> 푸는 방법은 두 가지, 발을 올리거나 책상을 내리는 것입니다. 안전보건공단 지침도 발바닥이 바닥에 닿지 않으면 발받침을 쓰라고 합니다. 책상을 내리는 쪽은 <a href="/pro/desk/developer-desk-1-5m-won-set/">낮게 내려가는 전동 책상</a>에서 다뤘습니다.</p>
+<p>발받침을 살 때는 <b>실제로 몇 cm까지 올라가는지</b>부터 보세요. 상품 제목에는 각도 조절만 적히고 높이는 빠진 경우가 많습니다. 이케아 다고타는 높이가 15cm로 나와 있는데, 영국 이케아 후기에는 발판이 많이 움직이고 플라스틱이 깨졌다는 불만이 있습니다. 사기 전에 두꺼운 책이나 택배 상자를 며칠 놓아 보면 필요한 높이를 공짜로 알 수 있습니다.</p>
+<h2>② 좌판 깊이: "슬라이드 된다"만 보면 속습니다</h2>
+<p>등을 등받이에 붙였을 때 좌판 앞 끝이 무릎 뒤를 누르면 안 됩니다. 미국 산업안전보건청(OSHA)도 허벅지를 대부분 받치되 무릎 뒤에는 닿지 않는 깊이를 권합니다. 무릎 뒤가 눌리면 사람은 엉덩이를 앞으로 빼고, 그러면 등이 등받이에서 떨어집니다. <b>허리가 안 받쳐진다고 느끼는 원인이 깊이일 수 있습니다.</b></p>
+<p>안전보건공단이 권하는 깊이는 38~42cm입니다. 논문 자료에서 허벅지 길이의 가운데 값은 남성 46.6cm, 여성 44.4cm이니 여기서 3cm를 빼면 <b>남성 약 44cm, 여성 약 41cm</b>가 어림한 상한입니다. 그런데 위 표의 의자는 모두 47cm 이상으로 적혀 있습니다.</p>
+<p>여기서 많이 놓치는 것이 있습니다. 시디즈 T50 1세대를 보면 깊이가 고정된 HF가 48cm, 좌판이 움직이는 HLDA가 48.2~55.2cm입니다. <b>움직여도 더 깊어질 뿐, 48cm보다 얕아지지는 않습니다.</b> 적어도 이 의자의 슬라이드는 다리가 긴 사람을 위한 기능입니다. 체구가 작다면 "좌판 깊이 조절"이라는 말보다 <b>가장 얕을 때 몇 cm인지</b>를 물어보세요.</p>
+<p>다만 깊이 숫자는 회사마다 재는 자리가 다릅니다. 같은 T50인데 2세대는 51.5cm부터로 적혀 있어 1세대와 바로 비교하면 안 됩니다. 앞의 논문이 같은 방법으로 24종을 재 보니 실제 깊이는 38.3~46.2cm였습니다. <b>표기 숫자는 후보를 줄이는 데만 쓰고, 마지막 판단은 앉아서 손가락으로</b> 하세요. 무릎 뒤에 손가락 두세 개가 들어가면 됩니다.</p>
+<h2>③ 팔걸이: 높이보다 책상 밑에 들어가는지</h2>
+<p>팔꿈치가 가볍게 닿는 높이가 기준입니다. 어깨가 올라가면 높은 것입니다. 앉은 면에서 팔꿈치까지의 가운데 값은 남성 26cm, 여성 25cm이고, T50 2세대의 팔걸이는 19.5~25cm 사이에서 움직입니다. 가운데 체격이라면 거의 끝까지 올려 쓰게 됩니다.</p>
+<p>문제는 그다음입니다. 좌판을 46cm에 놓고 팔걸이를 25cm로 올리면 바닥에서 71cm입니다. 72cm 책상의 상판 두께가 3cm라면 아래 공간은 69cm라 <b>팔걸이가 책상에 걸립니다.</b> 그러면 의자가 안 들어가고 몸이 멀어져 팔을 뻗게 됩니다. 그래서 팔걸이는 높이뿐 아니라 <b>뒤로 밀리는지</b>가 중요합니다. 팔걸이가 고정된 의자라면 사기 전에 책상 밑 높이부터 재세요.</p>
+<p>팔을 받치는 것 자체는 근거가 있습니다. 콜센터 직원 182명을 1년 동안 지켜본 무작위 연구에서 <b>팔뚝 받침판</b>을 쓴 쪽은 목과 어깨 질환 위험이 거의 절반으로 줄었습니다. 다만 의자 팔걸이가 아니라 따로 다는 받침판을 시험한 결과이니, 팔걸이도 똑같다고 말할 수는 없습니다.</p>
+<h2>④ 허리 받침: 있느냐보다 내 허리에 오느냐</h2>
+<p>앞의 논문에 실린 KS 기준은 좌판에서 20~25cm 위입니다. 그런데 시중 의자를 재 보니 <b>허리 받침이 대체로 이보다 낮게</b> 달려 있었습니다. 2009년 조사라 지금 제품과는 다를 수 있지만, 확인하는 법은 같습니다. 허리띠 바로 위 오목한 곳에 받침의 볼록한 부분이 오는지 보세요.</p>
+<p>T50 HF와 Q1 에어로는 따로 움직이는 허리 받침이 없습니다. 이름이 비슷한 T50 2세대와 HF의 가장 큰 차이도 여기와 팔걸이입니다.</p>
+<h2>좋은 의자를 사면 허리가 안 아플까</h2>
+<p>기대를 낮추는 편이 좋습니다. 의자를 바꿔 통증이 줄었는지 본 연구를 모은 2012년 검토에서 <b>다섯 편 모두 통증이나 불편이 줄었다</b>고 나왔습니다. 하지만 사무실에서 한 연구는 한 편뿐이고, 세 편은 봉제 공장이었습니다. 참가자가 4명인 연구도 있었고, 연구진은 강하게 권할 수준은 아니라고 적었습니다. 사무직 허리 통증 예방법(인체공학 개선, 운동, 교육 등)을 다룬 연구 24편을 모은 2022년 검토에서도 <b>효과는 대체로 작았고 근거도 약한 편</b>이었습니다. 의자만 따로 본 검토는 아닙니다. 의자는 도움이 될 수 있는 도구이지 치료가 아닙니다. 통증이 이어지면 의자보다 진료가 먼저입니다.</p>
+<h2>가격대별로 무엇이 달라지나</h2>
+<table class="gtab"><tr><th>예산</th><th>얻는 것</th><th>포기하는 것</th></tr>
+<tr><td><b>5만 원 안팎</b><br>체어클럽 M2</td><td>이 표에서 가장 낮은 좌판(41cm)</td><td>팔걸이·깊이 조절, 얇은 방석, 보증 1년</td></tr>
+<tr><td><b>10만 원대</b><br>호미네스트 노블레스</td><td>허리 받침과 팔걸이 조절</td><td>좌판이 48cm부터라 발받침이 거의 필수</td></tr>
+<tr><td><b>20만 원</b><br>이케아 마르쿠스</td><td>보증 10년, 365일 안 반품</td><td>팔걸이·깊이·허리 받침이 모두 고정</td></tr>
+<tr><td><b>30만 원 안쪽</b><br>듀오백 Q1 에어로</td><td>전체 메쉬, 좌판 앞뒤 이동</td><td>허리 받침 없음, 팔걸이는 높이만</td></tr>
+<tr><td><b>40만 원대</b><br>시디즈 T50 2세대</td><td>팔걸이 4방향, 허리 받침, 보증 5년(정품 등록)</td><td>키 작은 사람에게 맞는 얕은 좌판</td></tr></table>
+<p><b>가장 애매한 자리는 T50 HF(309,000원)입니다.</b> 팔걸이와 깊이가 고정이고 허리 받침도 없어, 조절되는 부분만 보면 11만 원 싼 마르쿠스와 크게 다르지 않습니다. 시디즈에서 고른다면 11만 원을 더해 2세대로 가거나, 아예 마르쿠스로 내려가는 쪽이 분명합니다. 100만 원이 넘는 의자는 <a href="/pro/desk/herman-miller-aeron-vs-sidiz-t50/">에어론 vs T50</a>에서 하루 비용까지 계산했습니다.</p>
+<p><b>마르쿠스는 이케아에서 사세요.</b> 2026년 10월 조사에서 쿠팡 판매가는 24만 원대로 매장보다 5만 원쯤 비쌌습니다. 또 같은 이름에 소형(43cm부터)과 중형(46cm부터)이 있습니다. 이름만 보고 주문하면 3cm 높은 의자가 올 수 있습니다.</p>
+<h2>매장에서 3분 확인 순서</h2>
+<ol><li>신발 굽만큼 낮게 생각하고 좌판을 <b>가장 낮게</b> 내립니다. 뒤꿈치가 뜨면 집에서는 더 뜹니다.</li><li>엉덩이를 끝까지 넣고 무릎 뒤에 손가락 두세 개를 넣어 봅니다.</li><li>그대로 등을 기대 허리 받침이 오목한 곳에 닿는지 봅니다.</li><li>팔걸이를 팔꿈치에 맞춘 뒤 <b>바닥에서 팔걸이까지</b> 재서 우리 집 책상 밑 높이와 비교합니다.</li><li>몸을 젖혔다가 돌아와 봅니다. 덜컥거리거나 튕기면 강도 조절이 되는지 물어보세요.</li></ol>
+<p>앉아 보지 못하고 산다면 <b>반품 조건</b>이 사양보다 중요합니다. 데스커와 듀오백 공식몰은 조립한 의자를 단순 변심으로 돌려받지 않는다고 안내합니다. 이케아는 365일 안 반품을 내걸고 있지만 제품 상태와 영수증 같은 조건은 따로 확인해야 합니다. 어느 쪽이든 상자를 뜯기 전에 조건을 다시 읽어 보세요.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 키가 160cm 안팎인데 무엇을 사야 하나요?</b> 키보다 다리 길이가 중요하니 먼저 재 보세요. 오금 높이가 37cm 안팎이라면 이 글의 여섯 종은 모두 표기상 높고 깊습니다. 숫자만 보면 마르쿠스 소형(43cm, 깊이 47cm)이 그나마 가깝고, 발받침과 등 쿠션을 함께 쓰는 것을 생각하세요. 팔걸이 조절이 꼭 필요하면 T50 2세대를 매장에서 앉아 보고 정하세요.</p>
+<p><b>Q. 메쉬와 천 방석 중 무엇이 나은가요?</b> 더위를 타면 메쉬, 엉덩이가 배기는 느낌이 싫으면 천입니다. 자세에 주는 차이를 비교한 자료는 이번에 찾지 못해 우열을 말하지 않겠습니다.</p>
+<p><b>Q. 헤드레스트가 꼭 있어야 하나요?</b> 똑바로 앉아 타자를 칠 때는 머리가 닿지 않습니다. 뒤로 기대 영상을 보거나 통화하는 시간이 길면 값을 합니다.</p>
+<p><b>Q. 개발자들은 무엇을 쓰나요?</b> 이 사이트에 의자를 밝힌 개발자는 두 명입니다. 웨스 보스는 허먼밀러 에어론, 아르민 로나허는 이케아 마르쿠스를 씁니다. 값이 열 배 넘게 차이 나는 두 의자로 둘 다 일하고 있으니, 유명한 사람의 의자보다 <b>내 치수</b>가 먼저입니다.</p>
+<p><b>Q. 게임도 오래 하는데 게이밍 의자가 낫나요?</b> 고르는 순서는 같습니다. 프로팀이 쓰는 의자와 게이밍 의자의 차이는 <a href="/guide/gaming-chair-guide/">게이밍 의자 고르는 법</a>에 있습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">기준·연구: <a href="https://oshri.kosha.or.kr/kosha/info/koshaGuideData.do?mode=download&amp;articleNo=453895&amp;attachNo=261182" rel="noopener nofollow" target="_blank">안전보건공단 지침 E-G-3-2025(권고)</a>, <a href="https://www.jksoeh.org/data/issue/JKSOEH/J01901/J01901002.pdf" rel="noopener nofollow" target="_blank">사무용 의자·책상 인간공학 분석, 한국산업위생학회지(2009)</a>, <a href="https://www.osha.gov/etools/computer-workstations/components/chairs" rel="noopener nofollow" target="_blank">OSHA 의자 안내</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3552974" rel="noopener nofollow" target="_blank">의자 교체와 통증 체계적 검토(2012)</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10549919" rel="noopener nofollow" target="_blank">사무직 허리 통증 예방 검토(2022)</a>, <a href="https://www.ucsf.edu/news/2006/04/97843/forearm-supports-reduce-upper-body-pain-linked-computer-use" rel="noopener nofollow" target="_blank">UCSF 팔 받침 연구(2006)</a>. 제품: <a href="https://www.ikea.com/kr/en/p/markus-office-chair-vissle-dark-grey-80588794" rel="noopener nofollow" target="_blank">이케아 마르쿠스 소형</a>, <a href="https://www.ikea.com/kr/en/p/markus-office-chair-vissle-dark-grey-50261151" rel="noopener nofollow" target="_blank">마르쿠스 중형</a>, <a href="https://choicemon.com/office-chair-recommend/" rel="noopener nofollow" target="_blank">초이스몬 의자 비교(2026-12-14 수정)</a>, <a href="https://choicemon.com/sidiz-chair-types/" rel="noopener nofollow" target="_blank">시디즈 공식몰 회원가(2026-11-04)</a>, <a href="https://ittemlab.com/%EC%8B%9C%EB%94%94%EC%A6%88-t50/" rel="noopener nofollow" target="_blank">잇템랩 T50 세대 비교(2026-12-05 수정)</a>, <a href="https://www.chairlogic.app/chair-simulator/sidiz-t50-2nd/" rel="noopener nofollow" target="_blank">체어로직 T50 2세대 치수</a>, <a href="https://www.clien.net/service/board/chehum/19255174" rel="noopener nofollow" target="_blank">클리앙 2세대 후기(제품 제공, 2026-08-29)</a>, <a href="https://www.duoback.co.kr/goods/view?no=3175" rel="noopener nofollow" target="_blank">듀오백 공식몰</a>, <a href="https://tali.kr/office-chair" rel="noopener nofollow" target="_blank">탈리 의자 비교(2026-11-09 수정)</a>, <a href="https://www.desker.co.kr/product/detail/305" rel="noopener nofollow" target="_blank">데스커 반품 조건</a>, <a href="https://www.ikea.com/gb/en/p/dagotto-foot-rest-black-40240989/" rel="noopener nofollow" target="_blank">이케아 다고타 발받침(영국)</a>. 체어클럽, 호미네스트, 듀오백의 치수는 제조사가 아니라 비교 글에 적힌 값입니다. 가격은 매일 바뀝니다. 프로장비노트가 이 의자들에 직접 앉아 보고 쓴 글은 아닙니다.</p>'''),
 ]
