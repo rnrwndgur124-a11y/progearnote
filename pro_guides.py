@@ -2864,4 +2864,117 @@ GUIDES += [
 <p>크기가 함께 적힌 기록은 4명뿐인데 모두 XL입니다. 헤븐처럼 한 바퀴에 65cm를 움직이는 감도라면 폭이 넓은 패드가 편합니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">선수 기록: <a href="https://liquipedia.net/pubg/Heaven" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0)를 프로장비노트가 2026-12-16 직접 집계. 2022~2023년 기록 18명과 날짜가 없는 선수 12명은 비교에서 뺐습니다. 다나와 선수: <a href="https://www.gamemeca.com/view.php?gid=1747664" rel="noopener nofollow" target="_blank">게임메카·다나와(2024-04-12)</a>. 한국 선수 감도: specs.gg <a href="https://specs.gg/Salute" rel="noopener nofollow" target="_blank">살루트</a>·<a href="https://specs.gg/gyumin" rel="noopener nofollow" target="_blank">규민</a>·<a href="https://specs.gg/Pio" rel="noopener nofollow" target="_blank">피오</a>·<a href="https://specs.gg/Heatherxx" rel="noopener nofollow" target="_blank">헤더</a>·<a href="https://specs.gg/Type" rel="noopener nofollow" target="_blank">타입</a>·<a href="https://specs.gg/Inonix" rel="noopener nofollow" target="_blank">이노닉스</a>·<a href="https://specs.gg/Under" rel="noopener nofollow" target="_blank">언더</a>(DPI 800 환산과 한 바퀴 거리는 우리가 계산). 헤븐 예전 설정: <a href="https://specs.gg/KDF_Heaven" rel="noopener nofollow" target="_blank">specs.gg(2024-06-28 표시)</a>, <a href="https://www.gamingcfg.com/config/Heaven-pubg" rel="noopener nofollow" target="_blank">gamingcfg(2025-08-03 표시)</a>. 다른 집계: <a href="https://prosettings.net/guides/pubg-mouse/" rel="noopener nofollow" target="_blank">ProSettings(2026-12-14 갱신)</a>. 감도 계산: <a href="https://steamdb.com/en/tools/sens-converter/pubg" rel="noopener nofollow" target="_blank">배그 감도 변환기 설명(50마다 10배, DPI 800·감도 40 = 40.8cm)</a>과 맞춰 본 계산값. 소라 V2: <a href="https://micemod.gg/en/products/ninjutso-sora-v2" rel="noopener nofollow" target="_blank">마이스모드</a>, <a href="https://weekly.ascii.jp/elem/000/004/191/4191173/" rel="noopener nofollow" target="_blank">주간 아스키(2024-03-28)</a>. XQ2566X: <a href="https://zowie.benq.com/en-us/monitor/xq2566x.html" rel="noopener nofollow" target="_blank">조위 사양</a>, <a href="https://www.zowie.co.kr/goods/goods_view.php?goodsNo=1000000453" rel="noopener nofollow" target="_blank">조위 공식몰 가격</a>. QC20 단종: <a href="https://en.wikipedia.org/wiki/List_of_discontinued_Bose_headphones" rel="noopener nofollow" target="_blank">위키백과</a>. 값은 자주 바뀌니 사기 전에 다시 확인하세요. 우리가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='lck-pro-headset-mouse', field='game', kind='report', games=['lol'], slot='headset', slots=['headset', 'mouse'], date='2026-12-16',
+         title='LCK 선수 헤드셋·마우스 모음 — 페이커·쵸비·제우스 등 25명과 10개 팀 후원 장비',
+         desc='페이커·쵸비·제우스·쇼메이커 등 2027 LCK 선수 25명의 헤드셋·마우스·DPI와 10개 팀 후원 브랜드. 경기용 헤드셋은 LCK가 제공하고 마우스는 선수가 준비하며, 25명 중 20명이 로지텍 마우스입니다.',
+         kw='LCK 헤드셋, LCK 마우스, 롤 프로게이머 헤드셋, 페이커 마우스, 페이커 헤드셋, 쵸비 마우스, 제우스 마우스, 구마유시 마우스, 케리아 마우스, 쇼메이커 마우스, T1 헤드셋, 젠지 마우스',
+         links=[['lol/', '롤 팀별 공식 장비'], ['best/headset/', '프로 헤드셋 순위'], ['best/mouse/', '프로 마우스 순위'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['chair/', '젠지·T1 의자'], ['mouse-size/', '손 크기로 마우스 찾기']],
+         buys=[['헤드셋', '로지텍 PRO X 2 LIGHTSPEED', '345g · 배터리 50시간 · 2026-12-16 로지텍 게이밍 스토어 299,000원', '로지텍 PRO X 2 LIGHTSPEED', '무선·블루투스·유선을 다 쓰고 싶은 사람'],
+               ['헤드셋', '레이저 블랙샤크 V3 프로', '367g · 주변 소음 제거 · 2025년 7월 출시가 399,000원', '레이저 블랙샤크 V3 프로', '주변이 시끄러운 방에서 하는 사람'],
+               ['헤드셋', '로지텍 G733', '278g · 배터리 29시간(조명 끔)', '로지텍 G733', '가벼운 헤드셋을 오래 쓰려는 사람'],
+               ['마우스', '로지텍 PRO X2 SUPERSTRIKE', '61g · LCK 선수 5명 · 2026-12-16 쿠팡 259,000원', '로지텍 PRO X2 SUPERSTRIKE', '클릭 감각까지 맞추고 싶은 사람'],
+               ['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 무난한 크기 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '처음 사는 고급 무선 마우스'],
+               ['마우스', '로지텍 PRO X SUPERLIGHT 2c', '51g · 작은 크기 · 2026-12-16 로지텍 게이밍 스토어 219,000원', '로지텍 PRO X SUPERLIGHT 2c', '손이 작은 사람'],
+               ['마우스', '레이저 데스에더 V3 프로', '63g · 오른손용 · 페이커 에디션의 바탕 모델', '레이저 데스에더 V3 프로', '손이 크고 손바닥을 붙여 잡는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>LCK 경기에서 쓰는 헤드셋은 선수가 고른 것이 아닙니다.</b> 2026년 LCK 공식 규정집 4.1조를 보면 헤드셋은 리그 사무국이 주고, 선수는 그 장비만 쓸 수 있습니다. 반대로 <b>마우스·키보드·마우스패드는 선수나 팀이 직접 준비합니다</b>(4.2조). 리그가 주는 헤드셋의 제품명은 규정집에 나오지 않습니다.</p>
+<p>그러니 아래 선수별 헤드셋은 경기장이 아니라 <b>연습이나 방송에서 쓴 것으로 봐야 합니다.</b> 이 헤드셋 기록은 팀 후원 브랜드와 많이 겹칩니다. 2026년 레이저가 후원한 한화생명 주전 5명은 공개 기록에서 다섯 명 모두 레이저 헤드셋입니다. 그런데 마우스까지 레이저인 선수는 제우스와 제카 2명뿐입니다. 카나비와 딜라이트는 로지텍, 구마유시는 커세어를 씁니다.</p>
+<p>살 때도 다르게 보는 것이 좋습니다. <b>마우스는 프로의 선택을 참고할 만하지만, 헤드셋은 "프로가 쓴다"보다 무게와 착용감으로 고르세요.</b></p>
+<ul><li><b>헤드셋</b>: 기록이 있는 21명 중 레이저 9명, 로지텍 7명. 한 모델로는 레이저 블랙샤크 V3 프로가 5명으로 가장 많습니다.</li>
+<li><b>마우스</b>: 25명 중 20명이 로지텍. 오래된 기록을 빼도 11명 중 8명입니다.</li>
+<li><b>페이커</b>: 레이저 페이커 에디션 마우스. 데스에더와 바이퍼로 자료가 갈립니다(아래 설명).</li></ul>
+<table class="gtab"><tr><th>LCK 경기 장비</th><th>누가 준비하나</th></tr><tr><td><b>헤드셋</b> · PC · 모니터</td><td>리그 사무국이 제공. 선수는 그 장비만 사용</td></tr><tr><td><b>마우스</b> · 키보드 · 마우스패드</td><td>선수 또는 팀이 직접 준비</td></tr></table>
+<p class="mut">먼저 알아 둘 점: 선수 장비는 해외 장비 집계 사이트 ProSettings의 롤 목록을 2026-12-16에 읽은 것입니다. 이 목록에는 선수별 확인 날짜가 없고, 2026년 기록과 몇 년 전 기록이 섞여 있습니다. 2027년 LCK 로스터 선수 가운데 장비가 한 가지라도 확인되는 25명만 실었습니다. 팀 공식 장비는 구단과 후원사 발표 기사로 따로 확인했습니다.</p>
+<h2>LCK 10개 팀 공식 헤드셋·마우스 후원사 (2026 시즌)</h2>
+<table class="gtab"><tr><th>팀</th><th>후원 브랜드</th><th>발표에 나온 장비</th></tr>
+<tr><td><b>T1</b></td><td>스틸시리즈</td><td>헤드셋 공식 파트너. 2026년 6월 다년 계약으로 연장</td></tr>
+<tr><td><b>젠지</b></td><td>로지텍 G</td><td>지슈라2 마우스, PRO X 2 LIGHTSPEED 헤드셋</td></tr>
+<tr><td><b>한화생명</b></td><td>레이저</td><td>키보드·마우스·마우스패드·헤드셋·가방. 2021년부터 6년째</td></tr>
+<tr><td><b>디플러스 기아</b></td><td>로지텍 G</td><td>마우스·키보드·마우스패드·헤드셋. 8년째</td></tr>
+<tr><td><b>KT</b></td><td>로지텍 G</td><td>7년째. 제품명은 확인하지 못했습니다</td></tr>
+<tr><td><b>농심</b></td><td>로지텍 G</td><td>지슈라 2c 마우스, PRO X TKL RAPID 키보드</td></tr>
+<tr><td><b>키움 DRX</b></td><td>에이수스 ROG</td><td>하피 2 에이스 마우스, 팔키온 에이스 75 HE 키보드. 2026년 1월부터 2년</td></tr>
+<tr><td><b>BNK 피어엑스</b></td><td>커세어</td><td>세이버 V2 프로 마우스, 보이드 V2 헤드셋, K70 프로 TKL·뱅가드 96 키보드</td></tr>
+<tr><td><b>DN SOOPers</b></td><td>로지텍 G</td><td>키보드·마우스·헤드셋·마우스패드. 5년째</td></tr>
+<tr><td><b>한진 브리온</b></td><td>확인 안 됨</td><td>모니터만 큐닉스(2026년 6월 발표)</td></tr></table>
+<p>10개 팀 중 5개 팀이 로지텍 G입니다. 로지텍은 LCK 리그 자체의 공식 파트너이기도 합니다(2018년 서머부터 9년째). 모두 2026 시즌 기준이고, 2027년 계약은 아직 대부분 발표되지 않았습니다.</p>
+<h2>후원 브랜드와 실제 기록은 얼마나 겹칠까</h2>
+<p>2026년 같은 팀에서 뛴 선수끼리 묶으면 헤드셋과 마우스의 차이가 보입니다. 확인된 선수만 셌습니다.</p>
+<table class="gtab"><tr><th>2026년 팀</th><th>헤드셋</th><th>마우스</th></tr>
+<tr><td><b>한화생명</b><br><span class="mut">레이저 후원</span></td><td><b>5명 중 5명 레이저</b><br>제우스·카나비·구마유시·딜라이트는 블랙샤크 V3 프로, 제카는 크라켄 V3 프로</td><td><b>5명 중 2명만 레이저</b><br>제우스·제카. 나머지는 로지텍 2명, 커세어 1명</td></tr>
+<tr><td><b>디플러스 기아</b><br><span class="mut">로지텍 후원</span></td><td><b>3명 중 3명 로지텍</b><br>시우는 PRO X 2, 쇼메이커·루시드는 G733</td><td><b>3명 중 3명 로지텍</b><br>셋 다 PRO X2 SUPERSTRIKE</td></tr></table>
+<p>블랙샤크 V3 프로가 1위로 보이는 이유도 여기 있습니다. 쓰는 5명 중 4명이 2026년 한화생명 선수입니다. 나머지 한 명은 바이퍼입니다. <b>제품이 나빠서가 아니라, 숫자만으로 "프로가 골랐다"고 말할 수 없다</b>는 뜻입니다. 반대로 카나비와 딜라이트가 레이저 후원 팀에 있으면서도 로지텍 마우스로 기록된 것은 후원사 제품이 있어도 다른 마우스를 쓰는 선수가 있다는 뜻입니다. 이유까지는 알 수 없습니다. 기록 날짜가 없어 팀에 오기 전 장비일 가능성도 있습니다.</p>
+<h2>페이커 마우스·헤드셋은 무엇인가</h2>
+<p>결론부터 말하면 <b>레이저 페이커 에디션이라는 점은 자료가 일치하고, 모델은 갈립니다.</b></p>
+<table class="gtab"><tr><th>자료</th><th>마우스</th><th>설정</th><th>헤드셋</th></tr>
+<tr><td><b>ProSettings</b><br><span class="mut">2026-02-23 갱신</span></td><td>데스에더 V3 프로 페이커 에디션</td><td>DPI 1600 · 마우스 65 · 카메라 65</td><td>블랙샤크 V2 프로</td></tr>
+<tr><td><b>specs.gg</b><br><span class="mut">2026년 12월 표시</span></td><td>바이퍼 V3 프로 페이커 에디션</td><td>DPI 1800 · 마우스 80 · 카메라 50</td><td>젠하이저 HMD 300 PRO, 로지텍 G333 이어폰</td></tr>
+<tr><td><b>Strafe</b><br><span class="mut">2026-12-11 기사</span></td><td>바이퍼 V3 프로 페이커 에디션<br><span class="mut">2026 월즈에서 썼다고 보도</span></td><td>1800은 제품 기본값이고 본인 설정은 미확인이라고 설명</td><td>블랙샤크 V2 프로</td></tr></table>
+<p>ProSettings의 변경 기록을 보면 이유가 짐작됩니다. 페이커는 2024년 10월 바이퍼 V3 프로, 2025년 1월 데스에더, 3월 바이퍼, 6월 다시 데스에더로 <b>두 모델을 오갔습니다</b>. 2026년 2월에는 바이퍼 V4 프로로 2주 남짓 기록됐다가 데스에더로 돌아왔습니다. 지금 어느 쪽을 쓰는지는 확인되지 않았습니다.</p>
+<p>데스에더는 손바닥을 받쳐 주는 오른손용, 바이퍼는 낮은 대칭형입니다. 손이 크고 손바닥을 붙여 잡으면 데스에더, 손끝으로 잡으면 바이퍼부터 쥐어 보세요. HMD 300 PRO는 방송용 유선 헤드셋입니다. specs.gg에는 "월즈 파트너"라고 적혀 있지만 라이엇의 공식 발표는 찾지 못했으니, 대회 지급품이라고 단정하지 마세요.</p>
+<h2>LCK 선수 25명 마우스·헤드셋·감도</h2>
+<p>팀은 2027년 로스터 기준입니다. <b>굵은 글씨 마우스는 비교적 최근 기록</b>입니다. 2023년 9월 이후 나온 제품이거나(그 전에는 쓸 수 없었으니까요) 페이커처럼 확인 날짜가 있는 경우입니다. 굵지 않은 것은 몇 년 전 장비일 수 있습니다.</p>
+<div class="armchk"><label>팀 고르기 <select id="lt" style="font-size:16px"><option value="">전체 25명</option><option>T1</option><option>젠지</option><option>한화생명</option><option>디플러스 기아</option><option>KT</option><option>농심</option><option>키움 DRX</option><option>DN SOOPers</option></select></label><div id="lr" aria-live="polite"></div></div>
+<table class="gtab" id="lk"><tr><th>선수 · 2027 팀</th><th>마우스</th><th>헤드셋</th><th>DPI / 감도</th></tr>
+<tr data-t="T1"><td><b>제우스</b><br><span class="mut">T1</span></td><td>레이저 데스에더 V2 프로</td><td>레이저 블랙샤크 V3 프로</td><td>800 / 55</td></tr>
+<tr data-t="T1"><td><b>오너</b><br><span class="mut">T1</span></td><td>로지텍 G PRO 무선</td><td><span class="mut">기록 없음</span></td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="T1"><td><b>페이커</b><br><span class="mut">T1</span></td><td><b>레이저 데스에더 V3 프로 (페이커 에디션)</b></td><td>레이저 블랙샤크 V2 프로</td><td>1600 / 65</td></tr>
+<tr data-t="T1"><td><b>케리아</b><br><span class="mut">T1</span></td><td><b>로지텍 PRO X2 SUPERSTRIKE</b></td><td><span class="mut">기록 없음</span></td><td>800 / 40</td></tr>
+<tr data-t="젠지"><td><b>시우</b><br><span class="mut">젠지</span></td><td><b>로지텍 PRO X2 SUPERSTRIKE</b></td><td>로지텍 PRO X 2</td><td>1200 / 50</td></tr>
+<tr data-t="젠지"><td><b>쵸비</b><br><span class="mut">젠지</span></td><td>로지텍 G PRO 무선</td><td><span class="mut">기록 없음</span></td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="젠지"><td><b>룰러</b><br><span class="mut">젠지</span></td><td>로지텍 G305</td><td>아스트로 A50</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="한화생명"><td><b>캐니언</b><br><span class="mut">한화생명</span></td><td>로지텍 G PRO (유선)</td><td>아스트로 A50</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="한화생명"><td><b>제카</b><br><span class="mut">한화생명</span></td><td><b>레이저 바이퍼 V3 프로</b></td><td>레이저 크라켄 V3 프로</td><td>650 / 30</td></tr>
+<tr data-t="한화생명"><td><b>구마유시</b><br><span class="mut">한화생명</span></td><td><b>커세어 세이버 V2 프로 CF</b></td><td>레이저 블랙샤크 V3 프로</td><td>900 / 30</td></tr>
+<tr data-t="디플러스 기아"><td><b>카나비</b><br><span class="mut">디플러스 기아</span></td><td><b>로지텍 PRO X2 SUPERSTRIKE</b></td><td>레이저 블랙샤크 V3 프로</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="디플러스 기아"><td><b>쇼메이커</b><br><span class="mut">디플러스 기아</span></td><td><b>로지텍 PRO X2 SUPERSTRIKE</b></td><td>로지텍 G733</td><td>2500 / 60</td></tr>
+<tr data-t="디플러스 기아"><td><b>딜라이트</b><br><span class="mut">디플러스 기아</span></td><td>로지텍 G PRO 무선</td><td>레이저 블랙샤크 V3 프로</td><td>750 / 50</td></tr>
+<tr data-t="KT"><td><b>퍼펙트</b><br><span class="mut">KT</span></td><td>로지텍 지슈라 1세대</td><td>로지텍 G733</td><td>1600</td></tr>
+<tr data-t="KT"><td><b>비디디</b><br><span class="mut">KT</span></td><td>로지텍 G PRO 무선</td><td>아스트로 A50</td><td>1650 / 35</td></tr>
+<tr data-t="KT"><td><b>태윤</b><br><span class="mut">KT</span></td><td>로지텍 G PRO 무선</td><td>하이퍼엑스 클라우드 플라이트 S</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="농심"><td><b>킹겐</b><br><span class="mut">농심</span></td><td>로지텍 G703</td><td>하이퍼엑스 클라우드 플라이트 S</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="농심"><td><b>표식</b><br><span class="mut">농심</span></td><td>로지텍 G PRO 무선</td><td>로지텍 PRO X 2</td><td>800 / 100</td></tr>
+<tr data-t="농심"><td><b>안딜</b><br><span class="mut">농심</span></td><td><b>로지텍 지슈라2</b></td><td>로지텍 PRO X 2</td><td>800 / 55</td></tr>
+<tr data-t="키움 DRX"><td><b>루시드</b><br><span class="mut">키움 DRX</span></td><td><b>로지텍 PRO X2 SUPERSTRIKE</b></td><td>로지텍 G733</td><td>800 / 50</td></tr>
+<tr data-t="키움 DRX"><td><b>스카웃</b><br><span class="mut">키움 DRX</span></td><td>레이저 바이퍼 8KHz</td><td>레이저 블랙샤크 V2</td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="키움 DRX"><td><b>바이퍼</b><br><span class="mut">키움 DRX</span></td><td><b>로지텍 PRO X3 SUPERSTRIKE</b></td><td>레이저 블랙샤크 V3 프로</td><td>1200 / 50</td></tr>
+<tr data-t="키움 DRX"><td><b>듀로</b><br><span class="mut">키움 DRX</span></td><td>로지텍 G903</td><td><span class="mut">기록 없음</span></td><td><span class="mut">기록 없음</span></td></tr>
+<tr data-t="DN SOOPers"><td><b>두두</b><br><span class="mut">DN SOOPers</span></td><td>로지텍 지슈라 1세대</td><td>로지텍 G PRO X 무선</td><td>1050 / 60</td></tr>
+<tr data-t="DN SOOPers"><td><b>유칼</b><br><span class="mut">DN SOOPers</span></td><td><b>로지텍 지슈라2</b></td><td>레이저 블랙샤크 V2 프로</td><td>800 / 50</td></tr>
+</table>
+<script>(function(){var s=document.getElementById('lt'),o=document.getElementById('lr'),R=[].slice.call(document.querySelectorAll('#lk tr[data-t]'));function k(){var n=0,l=0,h=0,z=0;R.forEach(function(r){var v=!s.value||r.getAttribute('data-t')===s.value;r.style.display=v?'':'none';if(v){n++;if(/로지텍/.test(r.cells[1].textContent))l++;if(!/기록 없음/.test(r.cells[2].textContent)){h++;if(/레이저/.test(r.cells[2].textContent))z++}}});o.innerHTML='<p>'+(s.value||'전체')+' '+n+'명 중 로지텍 마우스 <b>'+l+'명</b>. 헤드셋 기록 '+h+'명 중 레이저 <b>'+z+'명</b>.</p>'}s.addEventListener('change',k);k()})();</script>
+<p>표에 없는 선수는 자료가 없어서 뺐습니다. 기인은 이 목록에 마우스와 헤드셋이 비어 있고, 페이즈·도란·스매쉬·데프트·BNK와 브리온 선수는 목록에서 찾지 못했습니다. 쵸비는 specs.gg에 지슈라2·DPI 1750으로 나와 위 표와 다릅니다. 표 쪽이 더 오래된 기록으로 보입니다.</p>
+<h3>마우스: 새 기록일수록 SUPERSTRIKE</h3>
+<p>최근 기록으로 볼 수 있는 11명은 로지텍 8명, 레이저 2명, 커세어 1명입니다. 이 가운데 <b>클릭 깊이를 조절하는 SUPERSTRIKE 시리즈가 6명</b>입니다(X2 5명, X3 1명). 클릭이 많은 롤에서 눈여겨볼 변화지만, 6명 중 3명은 로지텍이 후원한 2026년 디플러스 기아 선수라는 점을 감안해야 합니다.</p>
+<h3>감도: DPI 800이 가장 많다</h3>
+<p>DPI가 적힌 16명 중 6명이 800이고, 12명이 1200 이하입니다. 가장 낮은 값은 제카 650, 가장 높은 값은 쇼메이커 2500입니다. 게임 안 마우스 속도가 선수마다 30에서 100까지 달라서 <b>DPI만 따라 하면 같은 속도가 되지 않습니다.</b> 처음이라면 DPI 800에 게임 안 마우스 속도 50으로 시작해, 미니맵 끝에서 챔피언까지 한 번에 닿는지 보고 5씩 조절하세요.</p>
+<h2>롤용 헤드셋, 무엇을 살까</h2>
+<table class="gtab"><tr><th>제품</th><th>무게</th><th>특징</th><th>가격</th></tr>
+<tr><td><b>로지텍 PRO X 2 LIGHTSPEED</b></td><td>345g</td><td>무선·블루투스·3.5mm 유선. 배터리 50시간. 주변 소음 제거(ANC) 없음</td><td>299,000원<br><span class="mut">2026-12-16 로지텍 게이밍 스토어</span></td></tr>
+<tr><td><b>레이저 블랙샤크 V3 프로</b></td><td>367g</td><td>무선·블루투스·USB·3.5mm. ANC 있음. 배터리 최대 70시간</td><td>399,000원<br><span class="mut">2025년 7월 출시가</span></td></tr>
+<tr><td><b>로지텍 G733</b></td><td>278g</td><td>머리띠가 천 밴드. 배터리 29시간(조명 끔). 블루투스 없음</td><td>판매처 확인<br><span class="mut">공식 가격을 확인하지 못함</span></td></tr></table>
+<ul><li><b>오래 쓰고 안경을 쓴다</b> → G733. 셋 중 가장 가볍습니다.</li>
+<li><b>가족이나 컴퓨터 소리가 시끄럽다</b> → 블랙샤크 V3 프로. 셋 중 유일하게 주변 소음을 줄여 줍니다.</li>
+<li><b>휴대폰 통화도 같이 쓰고 무난한 것을 원한다</b> → PRO X 2. 젠지 후원 발표에 나온 그 모델입니다.</li>
+<li><b>예산이 10만 원 안팎이다</b> → 지금 쓰는 헤드셋을 유지하고 마우스부터 바꾸세요. 롤은 발소리 방향을 들어야 하는 FPS보다 헤드셋의 영향이 작다고 봅니다.</li></ul>
+<h3>단점도 알고 사세요</h3>
+<ul><li><b>블랙샤크 V3 프로는 비싸고 무겁습니다.</b> 인벤 리뷰도 40만 원이 넘는 공식몰 가격(2025년 7월 429,880원)과 367g을 걸리는 점으로 꼽았습니다.</li>
+<li><b>PRO X 2는 특별히 튀는 장점이 적습니다.</b> 톰스하드웨어는 마이크 품질이 평범하고 소리가 펼쳐지는 느낌이 좁다고 평가했습니다.</li>
+<li><b>G733은 2020년에 나온 오래된 모델입니다.</b> 블루투스와 주변 소음 제거가 없고, 톰스하드웨어는 마이크 품질과 튼튼함을 아쉬운 점으로 적었습니다.</li></ul>
+<h2>롤용 마우스, 무엇을 살까</h2>
+<table class="gtab"><tr><th>이런 사람</th><th>추천</th><th>주의할 점</th></tr>
+<tr><td>손이 보통이고 무난한 것</td><td><b>로지텍 지슈라2</b> · 60g</td><td>옆 버튼이 2개뿐입니다</td></tr>
+<tr><td>손이 작다</td><td><b>로지텍 지슈라 2c</b> · 51g · 219,000원</td><td>농심 발표에 나온 작은 모델. 큰 손에는 불편합니다</td></tr>
+<tr><td>클릭을 가볍고 빠르게</td><td><b>로지텍 PRO X2 SUPERSTRIKE</b> · 61g · 259,000원</td><td>비싸고, 클릭감이 일반 마우스와 달라 적응이 필요합니다</td></tr>
+<tr><td>손이 크고 손바닥을 붙인다</td><td><b>레이저 데스에더 V3 프로</b> · 63g</td><td>오른손 전용입니다. <a href="/compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/">V4 프로와 차이</a>를 먼저 보세요</td></tr></table>
+<p>지슈라 2c 가격은 2026-12-16 로지텍 게이밍 스토어, SUPERSTRIKE 가격은 같은 날 쿠팡 기준입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>T1 선수들은 왜 스틸시리즈가 아니라 레이저 헤드셋으로 나오나요?</h3>
+<p>T1의 공식 헤드셋 파트너는 스틸시리즈입니다. 반면 ProSettings 기록에서 제우스는 블랙샤크 V3 프로, 페이커는 블랙샤크 V2 프로입니다. 제우스는 2026년까지 레이저 후원 팀인 한화생명에 있다가 2027년 T1으로 돌아왔습니다. 페이커는 레이저가 따로 페이커 에디션을 낼 만큼 개인 협업이 있습니다. LCK 경기에서는 어차피 리그가 준 헤드셋을 쓰므로, 이 기록은 연습이나 방송용으로 보세요. 새 시즌 기록이 쌓이면 고치겠습니다.</p>
+<h3>LCK 경기장 헤드셋은 무슨 제품인가요?</h3>
+<p>공식 자료에 제품명이 없어 미확인입니다. 규정집(2026-08-19 개정)에는 리그 사무국이 헤드셋을 제공한다고만 나옵니다. 키보드와 마우스를 뺀 무선 전자기기도 금지돼 있어(5.2.4조), 집에서 쓰는 무선 헤드셋과는 조건이 다릅니다. 로지텍이 LCK 파트너 발표에서 PRO X 2를 소개했지만 무대용이라고 밝힌 것은 아닙니다.</p>
+<h3>쵸비 마우스는 무엇인가요?</h3>
+<p>로지텍입니다. 모델은 ProSettings가 G PRO 무선, specs.gg가 지슈라2로 다릅니다. 지슈라2는 2026년 젠지 후원 발표에 나온 모델이기도 합니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">선수 장비: <a href="https://prosettings.net/lists/league-of-legends/" rel="noopener nofollow" target="_blank">ProSettings 롤 선수 목록</a>(2026-12-16 확인, 집계는 프로장비노트), <a href="https://prosettings.net/players/faker" rel="noopener nofollow" target="_blank">페이커</a>, <a href="https://specs.gg/Faker" rel="noopener nofollow" target="_blank">specs.gg 페이커</a>, <a href="https://specs.gg/Chovy" rel="noopener nofollow" target="_blank">specs.gg 쵸비</a>(이용자가 고칠 수 있는 자료), <a href="https://www.strafe.com/articles/read/faker-lol-setup-gear/" rel="noopener nofollow" target="_blank">Strafe</a>. 2027 로스터: <a href="https://www.etoday.co.kr/news/view/2658735" rel="noopener nofollow" target="_blank">이투데이(2026-12-09)</a>, <a href="https://www.jnilbo.com/news/articleView.html?idxno=90000090570" rel="noopener nofollow" target="_blank">전남일보(2026-12-07)</a>. 2026년 소속: <a href="https://en.wikipedia.org/wiki/2026_LCK_season" rel="noopener nofollow" target="_blank">위키백과 2026 LCK</a>. 팀 후원: <a href="https://www.cnet.co.kr/view/?no=20260605165134" rel="noopener nofollow" target="_blank">T1</a>, <a href="https://www.xportsnews.com/article/2103559" rel="noopener nofollow" target="_blank">젠지</a>, <a href="https://www.khgames.co.kr/news/articleView.html?idxno=303324" rel="noopener nofollow" target="_blank">한화생명</a>, <a href="https://www.xportsnews.com/article/2098831" rel="noopener nofollow" target="_blank">디플러스 기아</a>, <a href="http://www.ilovepcbang.com/news/articleView.html?idxno=125156" rel="noopener nofollow" target="_blank">KT(기사 제목으로만 확인)</a>, <a href="https://www.cnet.co.kr/view/?no=20260127145309" rel="noopener nofollow" target="_blank">농심</a>, <a href="https://www.xportsnews.com/article/2104770" rel="noopener nofollow" target="_blank">DRX</a>, <a href="https://www.cnet.co.kr/view/?no=20260313114348" rel="noopener nofollow" target="_blank">BNK 피어엑스</a>, <a href="https://www.thisisgame.com/articles/412229?newsId=225" rel="noopener nofollow" target="_blank">DN SOOPers</a>, <a href="https://www.fnnews.com/news/202606261705477680" rel="noopener nofollow" target="_blank">한진 브리온</a>, <a href="https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/8c9ad280285258393a7117e58a663446938ad063.pdf?accountingTag=lol_esports" rel="noopener nofollow" target="_blank">LCK 공식 규정집 PDF(2026-08-19 개정, 4.1·4.2·5.2.4조)</a>, <a href="https://www.invenglobal.com/articles/20085/logitech-signs-official-partnership-with-lck-for-2026-league-of-legends-esports-season" rel="noopener nofollow" target="_blank">LCK 리그</a>. 제품: <a href="https://support.logi.com/hc/ko/articles/11491199246615-%EC%82%AC%EC%96%91-Logitech-G-PRO-X-2" rel="noopener nofollow" target="_blank">PRO X 2 사양</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=283" rel="noopener nofollow" target="_blank">PRO X 2 가격</a>, <a href="https://www.tomshardware.com/peripherals/gaming-headsets/logitech-g-pro-x-2-lightspeed-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.cnet.co.kr/view/?no=20250728151248" rel="noopener nofollow" target="_blank">블랙샤크 V3 프로 출시가</a>, <a href="https://www.inven.co.kr/webzine/news/?news=307969" rel="noopener nofollow" target="_blank">인벤 리뷰</a>, <a href="https://www.logitechg.com/ko-kr/shop/p/g733-rgb-wireless-headset.981-000894" rel="noopener nofollow" target="_blank">G733</a>, <a href="https://www.tomshardware.com/reviews/logitech-g733-lightspeed-review-athleisure-audio" rel="noopener nofollow" target="_blank">G733 리뷰</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=92" rel="noopener nofollow" target="_blank">지슈라 2c 가격</a>. 가격은 자주 바뀌니 사기 전에 다시 확인하세요. 우리가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]

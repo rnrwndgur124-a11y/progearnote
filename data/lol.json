@@ -19,26 +19,26 @@
   {
    "team": "T1",
    "brand": "스틸시리즈 (헤드셋 등)",
-   "since": "2021~, 다년 연장",
+   "since": "2021~, 2026년 6월 다년 연장",
    "p": "SteelSeries Arctis Nova Pro",
-   "note": "T1의 롤·발로란트 등 주요 팀 선수들에게 공식 헤드셋을 비롯한 게이밍 기어를 제공하고, 선수들이 제품 테스트·개발에 참여합니다. 의자는 시크릿랩입니다.",
-   "src": "https://steelseries.com/ko-kr/blog/t1-joins-steelseries-family-585"
+   "note": "T1의 롤·발로란트 팀 공식 헤드셋 파트너입니다. 2026년 6월 다년 계약으로 연장했습니다. 의자는 시크릿랩입니다.",
+   "src": "https://www.cnet.co.kr/view/?no=20260605165134"
   },
   {
    "team": "젠지 (Gen.G)",
    "brand": "로지텍 G",
-   "since": "2025 (2020에 이어 재협력)",
-   "p": "Logitech PRO X SUPERLIGHT 2c",
-   "note": "젠지 LCK 팀을 포함한 조직 전체와 공식 파트너십. 의자는 시디즈 GC PRO입니다.",
-   "src": "https://prnewswire.com/news-releases/logitech-g-establishes-official-partnership-with-geng-to-develop-an-optimal-gaming-environment-for-professional-play-302352586.html"
+   "since": "2026 시즌",
+   "p": "Logitech G PRO X SUPERLIGHT 2",
+   "note": "2026년 1월 발표에서 지슈라2 마우스와 PRO X 2 LIGHTSPEED 헤드셋을 제공한다고 밝혔습니다. 의자는 시디즈 GC PRO입니다.",
+   "src": "https://www.xportsnews.com/article/2103559"
   },
   {
    "team": "한화생명e스포츠",
    "brand": "레이저",
-   "since": "2021~, 2025년 5년 연속",
+   "since": "2021~, 2026년 6년 연속",
    "p": "Razer 게이밍 기어",
-   "note": "선수들이 연습과 경기에서 쓰는 키보드, 마우스, 마우스패드, 헤드셋, 가방을 지원받습니다.",
-   "src": "https://www.kukinews.com/article/view/kuk202502250065"
+   "note": "연습과 경기를 위한 키보드, 마우스, 마우스패드, 헤드셋, 가방을 지원받는다고 발표했습니다.",
+   "src": "https://www.khgames.co.kr/news/articleView.html?idxno=303324"
   },
   {
    "team": "DN SOOPers (전 DN 프릭스·광동 프릭스)",
@@ -51,33 +51,50 @@
   {
    "team": "디플러스 기아",
    "brand": "로지텍 G",
-   "since": "2025~",
+   "since": "2026년 8년 연속",
    "p": "Logitech PRO X SUPERLIGHT 2c",
-   "note": "로지텍 G 파트너 팀입니다. 의자는 앤다시트(2026년 3월 발표)입니다.",
-   "src": "https://news.white.market/latest/endemic-brands-esports-hardware-deals/"
+   "note": "로지텍 G 마우스, 키보드, 마우스패드, 헤드셋을 지원받습니다. 의자는 앤다시트(2026년 3월 발표)입니다.",
+   "src": "https://www.xportsnews.com/article/2098831"
   },
   {
-   "team": "DRX",
-   "brand": "로지텍 G",
-   "since": "2025 기준",
-   "p": "Logitech PRO X SUPERLIGHT 2c",
-   "note": "로지텍 G의 e스포츠 파트너 팀으로 소개됩니다.",
-   "src": "https://twogpedia.com/News/G2_Esports_Partners_with_Logitech"
+   "team": "키움 DRX",
+   "brand": "에이수스 ROG",
+   "since": "2026년 1월부터 2년",
+   "p": "ASUS ROG Harpe II Ace",
+   "note": "하피 2 에이스 마우스와 팔키온 에이스 75 HE 키보드를 훈련과 실전 경기에서 씁니다. 2025년까지는 로지텍 G였습니다.",
+   "src": "https://www.xportsnews.com/article/2104770"
   },
   {
    "team": "KT 롤스터",
-   "brand": "(의자) 시디즈",
-   "since": "2023",
-   "p": "SIDIZ GC PRO",
-   "note": "게이밍 의자는 시디즈 GC PRO를 공식으로 씁니다. 마우스·키보드 후원사는 확인되는 공식 발표가 없어 비워 둡니다.",
-   "src": "https://www.newswire.co.kr/newsRead.php?no=976524"
+   "brand": "로지텍 G",
+   "since": "2026년 7년 연속",
+   "p": "Logitech PRO X 2 LIGHTSPEED",
+   "note": "로지텍 G가 2026년 1월 7년 연속 파트너십을 발표했습니다. 선수별 제품명은 확인되지 않습니다. 의자는 시디즈 GC PRO입니다.",
+   "src": "http://www.ilovepcbang.com/news/articleView.html?idxno=125156"
+  },
+  {
+   "team": "농심 레드포스",
+   "brand": "로지텍 G",
+   "since": "2026 (2년 연속)",
+   "p": "Logitech PRO X SUPERLIGHT 2c",
+   "note": "2026년 1월 발표에 지슈라 2c 마우스와 PRO X TKL RAPID 키보드가 나옵니다.",
+   "src": "https://www.cnet.co.kr/view/?no=20260127145309"
+  },
+  {
+   "team": "BNK 피어엑스",
+   "brand": "커세어",
+   "since": "2026 시즌",
+   "p": "Corsair Void v2",
+   "note": "세이버 V2 프로 마우스, 보이드 V2 헤드셋, K70 프로 TKL·뱅가드 96 키보드를 지원받습니다.",
+   "src": "https://www.cnet.co.kr/view/?no=20260313114348"
   }
  ],
  "faker": {
   "title": "페이커 에디션 마우스",
   "p": "Razer DeathAdder V3 Pro",
-  "note": "레이저는 데스애더 V3 프로와 바이퍼 V3 프로에 '페이커 에디션' 색상을 공식 출시했고, 데스애더 V3 프로 공식 페이지에서 페이커(이상혁)를 소개하고 있습니다. 다만 대회에서 페이커가 실제로 어떤 마우스를 쓰는지는 공식 확인 자료가 없어 따로 적지 않습니다.",
+  "note": "ProSettings는 2026년 2월 23일 기록으로 데스애더 V3 프로 페이커 에디션(DPI 1600), specs.gg는 2026년 12월 표시로 바이퍼 V3 프로 페이커 에디션을 적고 있습니다. 변경 기록을 보면 2024년 10월부터 두 모델을 번갈아 썼습니다. 레이저가 낸 공식 페이커 에디션도 이 두 모델입니다.",
   "src": "https://mysupport.razer.com/app/answers/detail/a_id/6130",
-  "src2": "https://mysupport.razer.com/app/answers/detail/a_id/14045"
+  "src2": "https://mysupport.razer.com/app/answers/detail/a_id/14045",
+  "src3": "https://prosettings.net/players/faker"
  }
 }
