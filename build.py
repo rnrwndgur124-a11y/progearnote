@@ -2092,11 +2092,17 @@ def game_sens_page(gk, ps):
     qas = [(f"{g} 프로 평균 감도는 얼마인가요?", f"프로장비노트가 모은 {g} 프로 {len(L):,}명의 eDPI(DPI×감도) 중앙값은 {med:g}이고, 가운데 50%는 {q1:g}~{q3:g} 사이입니다. 평균은 극단값에 흔들리기 쉬워 중앙값을 기준으로 봅니다."),
            (f"{g} 프로들은 DPI를 몇으로 쓰나요?", f"가장 많이 쓰는 DPI는 {dc.most_common(1)[0][0]}으로 {round(dc.most_common(1)[0][1] / dt * 100)}%입니다. DPI 자체보다 DPI×감도인 eDPI가 실제 감도를 결정합니다."),
            ("프로 감도를 그대로 따라 해도 되나요?", "출발점으로는 좋지만, 마우스패드 크기와 팔 움직임 습관에 따라 맞는 감도가 다릅니다. 프로 중앙값 근처에서 시작해 며칠씩 써 보며 조금씩 조절하세요.")]
+    ow_html, title_ = '', f"{g} 프로 감도 모음 {TODAY[:4]} — 선수 {len(L):,}명 DPI·eDPI 표, 중앙값 {med:g} ({SITE})"
+    if gk == 'overwatch' and rc:   # 감도 추천 본문(sens_ow.py)
+        import sens_ow
+        near = [p for p in sp if sens_year(p) >= rc['y'] and 8 <= sens_cm(p) <= 150]
+        ow_html = sens_ow.html(sp, rc, near, ROOT); title_ = f"{sens_ow.TITLE(len(L), rc['med'])} ({SITE})"
+        qas.insert(0, ("오버워치 감도 추천 값은 얼마인가요?", f"DPI 800에 게임 감도 {rc['med'] / 800:g}에서 시작하세요. {rc['y']}년 이후 설정이 확인된 프로 {rc['n']}명의 중앙값입니다. 절반은 {rc['q1'] / 800:.2f}~{rc['q3'] / 800:.2f} 사이를 씁니다."))
     fh, fld = faq(qas)
-    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em></h1>
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em>{' · 감도 추천' if ow_html else ''}</h1>
 <p class="lead on">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.{f" {rc['y']}년 이후 기록 {rc['n']}명만 보면 중앙값 <b>{rc['med']:g}</b>, 한 바퀴 {rc['cm']:.0f}cm이고, 가장 많이 쓰는 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다." if rc else ''}</p>
 <div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a><a href="{ROOT}report/pro-mouse-weight-sensitivity/">📊 게임별 프로 감도·무게 비교</a></div></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
+<main class="wrap">{ow_html}<section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
 <section class="sec"><div class="sec-h"><div><h2>DPI 순위</h2></div></div><div class="tw"><table class="tbl"><tbody>{dpi_rows}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(g)} 프로 감도·장비 전체 표</h2><p>{len(show):,}명 · 유명·한국 선수 먼저 · 머리글을 누르면 정렬</p></div></div>
 <input id="sq" type="search" placeholder="선수·팀·마우스 검색" style="width:100%;max-width:420px;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2;margin-bottom:10px">
@@ -2105,7 +2111,7 @@ def game_sens_page(gk, ps):
 [].forEach.call(document.querySelectorAll('#st th[data-s]'),function(th){{th.onclick=function(){{var k=th.dataset.s;dir[k]=!dir[k];rows.sort(function(a,b){{return (parseFloat(a.dataset[k])-parseFloat(b.dataset[k]))*(dir[k]?1:-1)}});rows.forEach(function(r){{tb.appendChild(r)}})}}}})}})()</script>
 <p class="note">출처: Liquipedia 선수 문서의 마우스 설정(CC BY-SA 3.0). 선수마다 확인 날짜가 다르며 지금 설정과 다를 수 있습니다.</p></section>
 {fh}</main>"""
-    write(path, shell(f"{g} 프로 감도 모음 {TODAY[:4]} — 선수 {len(L):,}명 DPI·eDPI 표, 중앙값 {med:g} ({SITE})", f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}.{f" {rc['y']}년 이후 기록 중앙값 {rc['med']:g}." if rc else ''} {'·'.join(nick(p) or p['id'] for p in ((lambda W: sens_people(W, True, 4) + sens_people(W, False, 4))([p for p in sp if page_worthy(p)]) or show)[:5])} 등 선수별 DPI·감도·마우스 표.", path, body,
+    write(path, shell(title_, f"{g} 프로 {len(L):,}명 감도 분석. eDPI 중앙값 {med:g}, 가장 많이 쓰는 DPI {dc.most_common(1)[0][0]}.{f" {rc['y']}년 이후 기록 중앙값 {rc['med']:g}." if rc else ''} {'·'.join(nick(p) or p['id'] for p in ((lambda W: sens_people(W, True, 4) + sens_people(W, False, 4))([p for p in sp if page_worthy(p)]) or show)[:5])} 등 선수별 DPI·감도·마우스 표.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), ("프로 감도", path)])], keywords=f"{g} 감도 추천, {g} 프로 감도, {g} 감도 설정, {g} 프로 DPI, {g} eDPI, {g} 세팅, " + ', '.join(f"{a} 감도" for a in GAME_ALIAS[gk].split(', ')[:3])))
     return path
 

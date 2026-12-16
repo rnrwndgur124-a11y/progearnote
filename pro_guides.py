@@ -4068,3 +4068,104 @@ GUIDES += [dict(slug='apex-pro-controller-settings', field='game', kind='report'
 <p>단정할 수 없습니다. 보정은 2024년 이후 두 차례 약해졌고, 새 조작에 적응하는 동안에는 오히려 떨어지기 쉽습니다. 마우스로 계속할 생각이라면 패드보다 <a href="/apex/sens/">에이펙스 프로 마우스 감도</a>부터 맞춰 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 선수 숫자는 프로장비노트가 <a href="https://liquipedia.net/apexlegends/" rel="noopener nofollow" target="_blank">Liquipedia 에이펙스</a>(CC BY-SA 3.0)의 선수 기록 710명을 직접 센 것입니다. 패드와 마우스 설정이 둘 다 있으면 날짜가 늦은 쪽으로 나눴고, 기록 뒤에 설정을 바꿨을 수 있습니다. 조준 보정: <a href="https://www.thegamer.com/apex-legends-season-20-nerfed-aim-assist/" rel="noopener nofollow" target="_blank">더게이머(2024-02)</a>, <a href="https://dotesports.com/apex-legends/news/apex-legends-season-22-patch-notes" rel="noopener nofollow" target="_blank">닷이스포츠 시즌 22(2024-08)</a>, <a href="https://mygamepadtester.com/blogs/apex-best-controller-settings" rel="noopener nofollow" target="_blank">마이게임패드테스터(2026-11)</a>, <a href="https://gameriv.com/apex-legends-controller-aim-assist-nerfed-as-accuracy-drops-2-4/" rel="noopener nofollow" target="_blank">게임리브(2026-08-18)</a>. 제재: <a href="https://happygamer.com/apex-legends-controller-cheating-bans-all-platforms-173404/" rel="noopener nofollow" target="_blank">해피게이머(2026-11-12 공지 인용)</a>, <a href="https://senseos.gg/guides/apex-legends/cheating-and-bans/" rel="noopener nofollow" target="_blank">SenseOS 제재 정리</a>, <a href="https://gameriv.com/apex-legends-anti-cheat-enforcement-update-december-2026/" rel="noopener nofollow" target="_blank">게임리브(2026-12)</a>, <a href="https://forums.ea.com/discussions/apex-legends-general-discussion-en/which-controllers-are-allowed-following-the-111226-apexlivecomms-post-on-x/13890911" rel="noopener nofollow" target="_blank">EA 포럼 질문</a>. 대회: <a href="https://media.contentapi.ea.com/content/dam/apex-legends/compete/official-rules-updated/algs-year-4-dec-3-2024/final-algs-year-4-official-rules-v7.pdf" rel="noopener nofollow" target="_blank">ALGS 4년 차 공식 규정</a>, <a href="https://insider-gaming.com/imperialhal-controller-ban-algs-championship/" rel="noopener nofollow" target="_blank">인사이더 게이밍(2026-01-14)</a>. 설정: <a href="https://prosettings.net/players/imperialhal/" rel="noopener nofollow" target="_blank">프로세팅스(2026-06-08)</a>, <a href="https://esports.gg/news/apex-legends/imperialhal-controller-settings/" rel="noopener nofollow" target="_blank">esports.gg(2025-04)</a>, <a href="https://www.setup.gg/game/apex-legends/best-controller-settings/" rel="noopener nofollow" target="_blank">setup.gg(2026-10)</a>, <a href="https://note.com/alto0510/n/nda4be30e61cb" rel="noopener nofollow" target="_blank">4-1 설정 글(2024-07, 개인)</a>. 제품: <a href="https://www.inven.co.kr/webzine/news/?news=281309&amp;site=console" rel="noopener nofollow" target="_blank">인벤 듀얼센스 엣지</a>, <a href="https://bbs.ruliweb.com/news/read/177256" rel="noopener nofollow" target="_blank">루리웹</a>, <a href="https://gamesir.com/products/gamesir-g7-pro-8k-pc/buy" rel="noopener nofollow" target="_blank">게임서</a>, <a href="https://www.notebookcheck.net/GameSir-G7-Pro-8K-Aimlabs-Edition-controller-review-8K-polling-on-a-budget.1361019.0.html" rel="noopener nofollow" target="_blank">노트북체크</a>, <a href="https://www.razer.com/kr-kr/gaming-controllers/razer-wolverine-v3-pro-8k-pc/buy" rel="noopener nofollow" target="_blank">레이저</a>, <a href="https://www.gamespot.com/articles/razer-wolverine-v3-pro-8k-pc-wireless-controller/1100-6533877/" rel="noopener nofollow" target="_blank">게임스팟 울버린</a>, <a href="https://basic-tutorials.com/reviews/peripherals/razer-wolverine-v3-pro-8k-pc-review/" rel="noopener nofollow" target="_blank">베이직 튜토리얼스</a>, <a href="https://www.windowscentral.com/gaming/razer-wolverine-v3-pro-8k-pc-review" rel="noopener nofollow" target="_blank">윈도우센트럴</a>, <a href="https://www.setup.gg/reviews/controller/best-apex-legends-controller/" rel="noopener nofollow" target="_blank">setup.gg 패드 평가</a>. 값과 재고는 바뀔 수 있습니다.</p>''')]
+
+# ---- LGG(펄사) 새턴 프로 vs 아티산 제로 (2026-12-17, 노릴 말: lgg saturn pro, 새턴 프로) 숫자: tools/report_saturn.py ----
+GUIDES += [dict(slug='lgg-saturn-pro-vs-artisan-zero', field='game', kind='compare', date='2026-12-17', ko=('LGG 새턴 프로', '아티산 제로'), slot='pad',
+    match=['lethalgaminggearsaturn', 'pulsaressaturnpro', 'pulsarsaturnpro', 'saturnpro', 'artisanninjafxzero', 'artisanfxzero', 'artisanzero'],
+    title='LGG 새턴 프로 vs 아티산 제로 차이 — 이제 이름은 펄사 eS 새턴 프로',
+    desc='LGG 새턴 프로는 펄사 인수 뒤 eS 새턴 프로로 이름이 바뀌었습니다. 아티산 제로와 마찰·크기·단단함·국내 가격 비교, 발로란트 프로 203명의 사용 비율, 감도별 크기 계산기까지 정리했습니다.', refs=[],
+    buys=[['마우스패드', '펄사 eS 새턴 프로', '옛 LGG 새턴 프로의 후속 · 엑스소프트·소프트 4mm, 펌 3mm · XL 49×42cm', '펄사 eS 새턴 프로', '표면이 덜 거친 패드로 천천히 멈추고 싶은 사람'],
+          ['마우스패드', '아티산 닌자 FX 제로', '소프트 4mm · L 42×33 / XL 49×42cm · 크기가 상품명에 없으면 꼭 확인', 'ARTISAN ZERO', '어느 쪽인지 모르겠고 하나로 오래 쓸 사람'],
+          ['마우스패드', '아티산 제로 텐즈 에디션', '제로 소프트와 같은 바닥에 빨간색·서명 인쇄 · 성능 차이를 보고 살 물건은 아님', 'Artisan Zero Soft', '텐즈 팬이고 빨간 패드를 원하는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>둘은 아주 비슷한 패드라, 재고가 있는 쪽을 사도 크게 후회할 조합이 아닙니다.</b> 그래도 하나를 고르라면 처음 쓰는 사람에게는 프로 기록이 훨씬 많고 크기 선택이 넓은 <b>아티산 제로 소프트</b>를, 까끌한 천이 싫은 사람에게는 <b>새턴 프로</b>를 권합니다.</p>
+<p><b>먼저 이름부터 확인하세요.</b> 'LGG 새턴 프로'를 검색해서 왔다면 지금 새로 만들어 파는 제품은 <b>'펄사 eS 새턴 프로'</b>입니다. 이름이 바뀐 것을 모르면 남은 재고나 다른 LGG 패드를 잘못 사기 쉽습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>컨트롤 패드가 처음</td><td><b>제로 소프트</b></td><td>쓰는 프로와 후기가 많아 비교하기 쉬움</td></tr>
+<tr><td>맨팔에 까끌한 천이 싫다</td><td><b>새턴 프로</b></td><td>리뷰에서 일반 컨트롤 패드보다 매끈하다고 평가. 제로는 거친 표면이 단점으로 꼽힘</td></tr>
+<tr><td>감도가 낮아 크게 민다</td><td><b>둘 중 XL 이상</b></td><td>종류보다 폭 49cm가 먼저</td></tr>
+<tr><td>정사각형 패드를 원한다</td><td><b>새턴 프로 XLSQ</b> 또는 제로 XXL</td><td>50×50cm, 50×49cm</td></tr>
+<tr><td>5만 원 안쪽</td><td><b>새턴 프로(펄사 공식몰)</b></td><td>공식가 49,000원. 단, 품절이 잦음</td></tr></table>
+<h2>LGG 새턴 프로는 어디로 갔나</h2>
+<ul><li><b>2025년 7월 9일:</b> 한국의 펄사가 미국 마우스패드 회사 LGG(리썰 게이밍 기어) 인수를 발표했습니다. LGG 이름이 붙은 패드는 남은 재고까지만 팔고, 다음 생산분부터 펄사 이름으로 나온다고 했습니다.</li>
+<li><b>2025년 11월 13일:</b> 펄사가 'eS' 패드를 공개하며 LGG 패드를 다듬은 후속이라고 소개했습니다. 새턴 프로가 첫 출시 제품에 들어갔고 한국과 일본에서 먼저 나왔습니다.</li>
+<li><b>만든 사람:</b> LGG를 세운 사람이 펄사에서 패드 개발을 계속 맡습니다.</li></ul>
+<p>바닥 스펀지 이름도 포론에서 '슬림플렉스'로 바뀌었습니다. 펄사는 개선이라고 설명하지만, <b>옛 LGG 제품과 나란히 놓고 잰 시험은 찾지 못했습니다.</b> 그래서 이 글의 리뷰 평가 중 2022년에 나온 것은 옛 LGG 제품 기준이라는 점을 감안해 주세요. 예전 것을 쓰다가 다시 산다면 느낌이 조금 다를 수 있습니다.</p>
+<h2>한눈에 비교</h2>
+<table class="gtab"><tr><th></th><th>펄사 eS 새턴 프로</th><th>아티산 제로</th></tr>
+<tr><td><b>성격</b></td><td>컨트롤(천천히 미끄러짐)</td><td>컨트롤 쪽에 가까운 만능형</td></tr>
+<tr><td><b>표면</b></td><td>둥글게 짠 폴리에스터 천, 매끈한 편</td><td>결이 느껴지는 폴리에스터 천</td></tr>
+<tr><td><b>단단함과 두께</b></td><td>엑스소프트 4mm · 소프트 4mm · 펌 3mm</td><td>엑스소프트 4mm · 소프트 4mm · 미드 3mm</td></tr>
+<tr><td><b>크기(가로×세로)</b></td><td>L 42×33 · XL 49×42 · XLSQ 50×50 · XXL 100×50cm</td><td>S 24×21 · M 31×24 · L 42×33 · XL 49×42 · XXL 50×49cm</td></tr>
+<tr><td><b>가장자리</b></td><td>낮은 박음질</td><td>촘촘한 박음질</td></tr>
+<tr><td><b>땀·습기</b></td><td>매우 좋다는 평(LGG 때)</td><td>거친 천인데도 좋다는 평<br>(둘을 직접 견준 시험은 없음)</td></tr>
+<tr><td><b>주의할 점</b></td><td>처음에 염료 냄새, 개봉하면 단순 변심 반품 불가</td><td>머리카락·각질이 잘 낌, 크기 표시가 없는 상품 있음</td></tr></table>
+<p class="mut">'XXL'이 서로 다릅니다. 새턴 프로 XXL은 키보드까지 올라가는 100cm 장패드이고, 제로 XXL은 50cm 정사각형에 가깝습니다. 글자만 보고 주문하면 전혀 다른 크기가 옵니다. '펌'과 '미드'는 두 회사에서 각각 가장 단단한 3mm 판입니다. 펄사 유럽 공식몰의 펌에는 L·XL·XLSQ만 있고 100cm가 없으니, <b>단단함을 먼저 고르고 그 안에서 크기를 확인</b>하세요.</p>
+<h2>그래서 어느 쪽이 더 느린가: 평가가 엇갈립니다</h2>
+<p>한 줄로 답하기 어려운 질문입니다. 같은 매체(프로세팅스) 안에서도 이렇게 다릅니다.</p>
+<table class="gtab"><tr><th>자료</th><th>하는 말</th></tr>
+<tr><td>제로 리뷰 본문 (2025-03)</td><td>새턴 프로와 아주 비슷하고, <b>새턴 프로가 조금 더 느리다</b></td></tr>
+<tr><td>새턴 프로 리뷰 본문 (2022-12)</td><td>멈춘 상태에서 크게 밀기 시작할 때 힘이 든다</td></tr>
+<tr><td>같은 매체의 마찰 등급표</td><td>새턴 프로는 시작·이동 모두 '매우 낮음', 제로는 '중간·높음'. <b>표만 보면 제로가 더 느리다</b></td></tr>
+<tr><td>독자 댓글</td><td>제로가 더 느리다는 사람도 있음</td></tr></table>
+<p><b>그래서 이 글은 어느 쪽이 더 느린지 정하지 않습니다.</b> 평가가 엇갈린다고 차이가 없다는 뜻도 아닙니다. 새턴 프로 리뷰는 2022년 LGG 제품, 제로 리뷰는 2025년 제품이고, 누르는 힘과 마우스 바닥 피트에 따라서도 느낌이 달라집니다. 지금 파는 펄사 제품과 제로를 같은 조건에서 잰 자료가 나오면 고치겠습니다. 확실하게 느리게 또는 빠르게 하고 싶다면 두 제품을 놓고 고민하기보다 <b>단단함</b>을 바꾸는 편이 낫습니다. 펄사는 새턴 프로 안에서 엑스소프트가 가장 잘 멈추고 느리며, 펌이 가장 빠르다고 설명합니다.</p>
+<ul><li><b>목표를 자꾸 지나친다:</b> 엑스소프트. 힘을 주면 마우스가 천에 파묻혀 멈춥니다. 작은 점 모양 피트를 쓰는 마우스라면 피하세요(제로 리뷰의 조언).</li>
+<li><b>잘 모르겠다:</b> 소프트. 두 회사 모두 가운데 성격입니다.</li>
+<li><b>푹 들어가는 느낌이 싫다:</b> 펌 또는 미드.</li></ul>
+<h2>프로 기록: 새턴 프로는 '발로란트 패드'에 가깝다</h2>
+<p>저희가 모은 선수 기록에서 같은 게임끼리만 비교했습니다. LGG 이름과 펄사 이름을 합쳤고, 일반 새턴은 뺐습니다.</p>
+<table class="gtab"><tr><th>게임·시기 (인원)</th><th>새턴 프로</th><th>아티산 제로</th></tr>
+<tr><td>발로란트 2023 (174명)</td><td>2.9%</td><td>19.5%</td></tr>
+<tr><td>발로란트 2024 (163명)</td><td>3.7%</td><td>22.7%</td></tr>
+<tr><td><b>발로란트 2025~26 (203명)</b></td><td><b>8.9%</b> (18명)</td><td><b>27.1%</b> (55명)</td></tr>
+<tr><td>CS2 2025~26 (188명)</td><td>1.1% (2명)</td><td>11.2% (21명)</td></tr>
+<tr><td>오버워치 2025~26 (66명)</td><td>6.1% (4명)</td><td>19.7% (13명)</td></tr>
+<tr><td>레식 2025~26 (80명)</td><td>1.2% (1명)</td><td>20.0% (16명)</td></tr></table>
+<p><b>제로가 어느 게임에서나 몇 배 많습니다.</b> 다만 발로란트에서는 새턴 프로도 2024년 3.7%에서 8.9%로 올라와 패드 순위 2위입니다. 최근 새턴 프로 사용자 27명 중 18명이 발로란트 선수입니다. 펄사 이름으로 기록된 선수는 아직 4명뿐이라, 새 이름의 제품이 얼마나 쓰이는지는 더 지켜봐야 합니다.</p>
+<h3>새턴 프로를 쓰는 선수는 감도가 더 낮았다</h3>
+<p>2025년 이후 발로란트 선수의 한 바퀴 거리 중앙값은 <b>새턴 프로 69.8cm(15명), 제로 55.4cm(42명)</b>입니다. 14cm쯤 더 크게 미는 사람들이 새턴 프로를 쓰고 있었습니다. 다만 15명은 적은 숫자라 우연일 가능성도 남아 있고, 새턴 프로를 쓰면 감도를 낮춰야 한다는 뜻은 아닙니다.</p>
+<p>이 차이가 실제로 중요한 곳은 <b>크기</b>입니다. 새턴 프로를 쓰는 15명 중 한 번에 밀어 뒤를 돌아볼 수 있는 폭이 L(42cm)로 충분한 사람은 8명, XL(49cm)이면 12명입니다. 제로 쪽은 42명 중 L로 31명, XL로 40명입니다.</p>
+<h3>텐즈는 새턴 프로를 쓰다가 아티산과 손잡았다</h3>
+<p><a href="/val/tenz/">텐즈(TenZ)</a>의 2024년 10월 기록에는 새턴 프로가 적혀 있습니다. 그런데 2026년 5월, 아티산이 텐즈 서명이 들어간 빨간색 제로 소프트를 내놨습니다. 후원과 협업이 바뀌면 선수 패드도 바뀔 수 있다는 예입니다. '텐즈 패드'를 검색하면 두 제품이 섞여 나오는 이유이기도 합니다. 아티산 협업은 공식 발표로 확인했지만, 그 뒤 방송에서 어떤 패드를 쓰는지까지는 확인하지 못했습니다.</p>
+<h3>한국 선수</h3>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>패드</th><th>기록 날짜</th></tr>
+<tr><td><a href="/ow/akie/">Akie</a></td><td>오버워치</td><td>새턴 프로 엑스소프트</td><td>2026-07-10</td></tr>
+<tr><td><a href="/ow/hoya/">HOYA</a></td><td>오버워치</td><td>아티산 제로</td><td>2026-06-09</td></tr>
+<tr><td><a href="/ow/schwi/">Schwi</a></td><td>오버워치</td><td>펄사 새턴 프로</td><td>2026-02-18</td></tr>
+<tr><td><a href="/ow/viol2t/">바이올렛</a></td><td>오버워치</td><td>아티산 제로 미드</td><td>2025-12-23</td></tr></table>
+<h2>국내에서 살 때 값과 재고</h2>
+<p>2026년 12월 16~17일에 확인한 값입니다.</p>
+<table class="gtab"><tr><th>상품</th><th>값</th><th>상태</th></tr>
+<tr><td>펄사 공식몰 eS 새턴 프로</td><td><b>49,000원</b></td><td>한국 공식몰 한 곳은 전체 품절. 다른 공식 사이트 목록에서는 엑스소프트만 판매 중으로 보임</td></tr>
+<tr><td>무신사 새턴 프로 XL 엑스소프트</td><td>59,000원</td><td>주문 가능</td></tr>
+<tr><td>컴퓨존 새턴 프로 소프트 (빨강)</td><td>XL 59,000원 · XLSQ 64,000원</td><td>품절, 입고 미정</td></tr>
+<tr><td>아티산 FX 제로 (쿠팡)</td><td>64,900원</td><td>상품명에 크기·단단함 없음 → 위 값과 바로 비교 불가</td></tr>
+<tr><td>아티산 제로 소프트 텐즈 (쿠팡)</td><td>74,900원</td><td>상품명에 크기 없음</td></tr></table>
+<p><b>새턴 프로의 약점은 값이 아니라 재고입니다.</b> 크기를 맞춰 비교할 수 있는 해외 매장에서는 XL 소프트가 새턴 프로 49.99달러, 제로 59.99~69.99달러였습니다. 대신 원하는 색과 단단함이 없을 때가 많습니다. 펄사 공식 상품 화면에는 크기와 상관없이 한 값만 보이는데, 100cm 장패드까지 같은 값인지는 확인하지 못했으니 옵션을 고른 뒤 최종 금액을 보세요.</p>
+<p>제로는 반대로 파는 곳이 많지만 <b>크기를 숨긴 상품</b>이 문제입니다. 상품 정보에 '소프트', '49×42cm'처럼 두 가지가 다 적혀 있는지 보고, 없으면 문의한 뒤 사세요. 일본 본사는 12월 29일부터 1월 5일까지 주문을 받지 않습니다.</p>
+<h3>쿠팡에서 새턴 프로를 찾을 때</h3>
+<p>'LGG 새턴 프로'로 조회했을 때 저희가 받은 첫 상품은 <b>LGG 주피터 프로</b>였습니다. 이름은 비슷하지만 프로세팅스가 써 본 컨트롤 패드 중 가장 느리다고 평가한, 성격이 훨씬 센 패드입니다. 상품명에 <b>새턴(Saturn)</b>과 <b>프로(Pro)</b>가 모두 있는지 확인하세요.</p>
+<h2>내 감도에 맞는 크기 찾기</h2>
+<div class="armchk"><label>게임 <select id="sg" style="font-size:16px"><option value="0.07">발로란트</option><option value="0.022">CS2</option><option value="0.0066">오버워치</option><option value="0.022">에이펙스</option></select></label> <label>DPI <input id="sd" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>게임 감도 <input id="ss" type="number" min="0.01" max="100" step="0.01" value="0.25" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>조준할 때 <select id="sw" style="font-size:16px"><option value="s">잘 모르겠다</option><option value="x">자꾸 지나친다</option><option value="f">푹 들어가는 게 싫다</option></select></label> <label>천의 느낌 <select id="st" style="font-size:16px"><option value="n">상관없다</option><option value="m">매끈한 쪽</option></select></label><div id="sr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var y=+g('sg').value,d=+g('sd').value,s=+g('ss').value,w=g('sw').value,t=g('st').value,o=g('sr');if(!(d>=100&&d<=6400&&s>0&&s<=100)){o.innerHTML='<p>DPI는 100~6400, 감도는 0보다 크고 100 이하로 넣어 주세요.</p>';return}var c=360*2.54/(d*s*y);if(c<3||c>250){o.innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. 게임을 잘못 골랐거나 감도 숫자가 틀린 것 같습니다.</p>';return}var f=c/2+6.5,m=t=='m',h=w=='x'?'엑스소프트':w=='f'?(m?'펌':'미드'):'소프트',n=m?'펄사 eS 새턴 프로':'아티산 제로',z=f<=42?'L(42cm)':f<=49?'XL(49cm)':f<=50?(m?'XLSQ(50cm)':'XXL(50cm)'):'';var r=z?'<b>'+n+' '+h+' '+z+'</b>부터 보세요.':m?'50cm로도 모자랍니다. '+(h=='펌'?'펌에는 100cm가 없을 수 있으니 <b>새턴 프로 소프트 XXL(100cm)</b>을 보거나 감도를 조금 올려 보세요.':'<b>펄사 eS 새턴 프로 XXL(100cm)</b>에 '+h+'가 있는지 확인하세요.'):'제로는 가장 큰 것이 50cm라 모자랍니다. <b>새턴 프로 XXL(100cm)</b>을 보거나 감도를 조금 올려 보세요.';o.innerHTML='<p>한 바퀴 <b>'+c.toFixed(1)+'cm</b>, 한 번에 뒤를 돌아보려면 가로 <b>'+f.toFixed(1)+'cm</b> 이상이 필요합니다.</p><p>'+r+'</p>'+(f<=42?'<p>책상이 넓다면 XL로 가도 손해는 없습니다. 값 차이가 작거나 없을 때가 많습니다.</p>':'')}['sg','sd','ss','sw','st'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<p class="mut">필요한 가로 폭 = 반 바퀴 거리 + 마우스 폭 6.5cm. 중간에 마우스를 들었다 놓는 습관이 있으면 더 작아도 됩니다.</p>
+<h2>주문하기 전에 볼 네 가지</h2>
+<ul><li><b>마우스 피트:</b> 작은 점 모양 피트는 무른 엑스소프트에서 파묻혀 걸리기 쉽습니다. 넓은 피트나 소프트·펌 쪽이 편합니다. 자세한 조합은 <a href="/report/mouse-feet-guide/">마우스 피트 고르는 법</a>에 있습니다.</li>
+<li><b>누르는 힘:</b> 긴장하면 마우스를 꽉 누르는 사람은 무른 패드일수록 같은 감도라도 더 빨리 멈춥니다. 평소와 긴장했을 때 차이가 크다면 소프트보다 단단한 쪽이 일정합니다.</li>
+<li><b>책상 면:</b> 두 제품 모두 바닥이 책상에 붙는 방식이라 먼지가 있으면 밀립니다. 깔기 전에 책상부터 닦으세요.</li>
+<li><b>세척:</b> 새턴 프로 공식 화면에서는 세척 방법을 찾지 못했습니다. 물에 담그기보다 젖은 천으로 닦고 완전히 말린 뒤 쓰는 정도가 안전합니다.</li></ul>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>새턴 프로:</b> 처음에 염료 냄새가 강할 수 있습니다. 펄사는 냄새가 시간이 지나면 빠지고 환불 사유는 아니라고 적어 두었습니다. 공식몰 후기는 한 건뿐인데, 새 제품에 0.5cm쯤 짜임 불량이 있었다는 별 1개였습니다. 받자마자 표면부터 살펴보세요. 초기 불량은 영업일 10일 안에 교환을 받습니다.</li>
+<li><b>아티산 제로:</b> 거친 천이 맨팔에 거슬린다는 지적이 있고 머리카락이 잘 낍니다. 값도 더 나갑니다.</li>
+<li><b>둘 다:</b> 천 패드는 닳는 물건입니다. 유리처럼 몇 년씩 같은 느낌을 기대하지 마세요.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>지금 LGG 새턴 프로를 쓰는데 펄사로 다시 사도 되나요?</h3>
+<p>크기와 단단함 이름이 이어지므로 가장 가까운 선택입니다. 다만 바닥 재료 이름이 바뀌었고 비교 시험이 없으니, 대회 직전이 아니라 여유가 있을 때 바꾸세요.</p>
+<h3>새턴과 새턴 프로는 같은 건가요?</h3>
+<p>다른 제품입니다. 우리 기록에도 일반 새턴 21명, 새턴 프로 63명으로 따로 적혀 있습니다. 이 글의 평가는 전부 '프로' 기준입니다.</p>
+<h3>V2라고 적힌 것은 뭔가요?</h3>
+<p>선수 기록 몇 건에 '새턴 프로 V2'라고 적혀 있지만, 무엇이 달라졌는지 공식 설명은 찾지 못했습니다. 중고로 V2를 웃돈 주고 살 근거는 없습니다.</p>
+<h3>QcK Heavy에서 넘어가려면 어느 쪽이 좋나요?</h3>
+<p>두 제품 모두 4mm로 더 얇습니다. QcK Heavy와의 차이는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>에 자세히 적었습니다. 3만 원 안쪽에서 찾는다면 <a href="/report/mousepad-by-budget/">예산별 마우스패드 비교</a>를, 크기부터 정하려면 <a href="/report/valorant-mousepad-by-sensitivity/">발로란트 감도별 마우스패드</a>를 먼저 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 사용 비율과 감도: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있습니다. 인수와 이름 변경: <a href="https://www.pulsar.gg/blogs/news/pulsar-lgg-acquisition" rel="noopener nofollow" target="_blank">펄사 인수 발표(2025-07-09)</a>, <a href="https://www.pulsar.gg/blogs/news/pulsar-es-mousepad" rel="noopener nofollow" target="_blank">eS 패드 발표(2025-11-13)</a>. 사양과 값: <a href="https://pulsargg.kr/product/detail.html?product_no=1850" rel="noopener nofollow" target="_blank">펄사 한국 공식몰</a>, <a href="https://kr.pulsar.gg/collections/mouse-pad" rel="noopener nofollow" target="_blank">펄사 마우스패드 목록</a>, <a href="https://eu.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm" rel="noopener nofollow" target="_blank">펄사 유럽</a>, <a href="https://us.maxgaming.com/us/mousepads/artisan-fx-zero-soft-xl-tenz-red" rel="noopener nofollow" target="_blank">맥스게이밍(달러 값)</a>, <a href="https://www.musinsa.com/products/5728490" rel="noopener nofollow" target="_blank">무신사</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1298701" rel="noopener nofollow" target="_blank">컴퓨존</a>, <a href="https://artisan-jp.com/global/ninja-fx-zero-tenz-red" rel="noopener nofollow" target="_blank">아티산 텐즈 레드</a>, <a href="https://www.gdm.or.jp/crew/2026/0522/635551" rel="noopener nofollow" target="_blank">엘미타주 아키하바라(2026-05-22)</a>. 평가: 프로세팅스 <a href="https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review" rel="noopener nofollow" target="_blank">새턴 프로</a> · <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">제로</a> · <a href="https://prosettings.net/reviews/pulsar-es-jupiter-pro/" rel="noopener nofollow" target="_blank">주피터 프로</a>. 쿠팡 값은 파트너스 공식 조회 결과(12월 16일)입니다. 직접 만져 보고 쓴 사용기가 아니라 자료를 모아 비교한 글입니다.</p>''')]
