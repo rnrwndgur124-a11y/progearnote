@@ -1126,6 +1126,10 @@ def product_page(x, pages_set, all_ps):
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
     _hasspec = bool(MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or KBSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())))
     title = f"{nm} 쓰는 프로게이머 {len(users)}명{f' — {alias.split(chr(44))[0]}' if alias else (f' — {ko}' if ko != nm else '')}{' · 스펙' if _hasspec else ''} ({SITE})"
+    _ms = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    if _ms and _ms.get('g'):   # "지슈라2 무게" 같은 스펙 검색용: 무게를 제목 앞에
+        _kn = alias.split(chr(44))[0].strip() if alias else (ko if ko != nm else nm)
+        title = f"{_kn} 무게 {_ms['g']:g}g" + (f"·크기 {_ms['l']:g}×{_ms['w']:g}mm" if _ms.get('l') and _ms.get('w') else '') + f" — 프로 {len(users)}명 사용 ({nm})"
     desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
