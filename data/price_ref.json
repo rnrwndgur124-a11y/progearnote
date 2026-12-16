@@ -1,0 +1,493 @@
+{
+ "_note": "선수 페이지 '장비 전체 견적'에 쓰는 확인 가격. 쿠팡 가격은 넣지 않는다. d(확인일)에서 90일이 지나면 견적에서 자동으로 빠지므로 다시 확인해 d를 고친다. rel: same=같은 제품, next=지금 파는 후속·같은 계열 제품. match는 cost.py의 이름 정규화(영문 소문자·숫자·+) 기준 정규식.",
+ "items": [
+  {
+   "slot": "mouse",
+   "match": "logitech(gpro|pro|g)?xsuperlight2|logitechsuperlight2",
+   "rel": "same",
+   "name": "로지텍 PRO X SUPERLIGHT 2",
+   "krw": 168110,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074047",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "mouse",
+   "match": "logitechgproxsuperlight(wireless)?",
+   "rel": "next",
+   "name": "로지텍 PRO X SUPERLIGHT 2",
+   "why": "지슈라1의 후속 모델. 크기는 같고 3g 가벼움",
+   "krw": 168110,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074047",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "mouse",
+   "match": "logitechgprowireless",
+   "rel": "next",
+   "name": "로지텍 PRO X SUPERLIGHT 2",
+   "why": "지금 파는 같은 PRO 계열. 크기는 같고 20g 가벼움",
+   "krw": 168110,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074047",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "mouse",
+   "match": "razerviperv3pro",
+   "rel": "same",
+   "name": "레이저 바이퍼 V3 프로",
+   "krw": 149000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1139077",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "mouse",
+   "match": "razerviperv2pro",
+   "rel": "next",
+   "name": "레이저 바이퍼 V3 프로",
+   "why": "V2 프로의 다음 세대",
+   "krw": 149000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1139077",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "mouse",
+   "match": "razerviperv4pro",
+   "rel": "same",
+   "name": "레이저 바이퍼 V4 프로",
+   "krw": 249900,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1331406",
+   "d": "2026-12-12"
+  },
+  {
+   "slot": "mouse",
+   "match": "razerdeathadderv4pro",
+   "rel": "same",
+   "name": "레이저 데스에더 V4 프로",
+   "krw": 268880,
+   "shop": "레이저 공식몰",
+   "url": "https://www.razer.com/kr-kr/gaming-mice/razer-deathadder-v4-pro/buy",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "mouse",
+   "match": "razerdeathadderv3pro",
+   "rel": "next",
+   "name": "레이저 데스에더 V4 프로",
+   "why": "V3 프로의 다음 세대. V3 프로를 찾으면 더 쌀 수 있음",
+   "krw": 268880,
+   "shop": "레이저 공식몰",
+   "url": "https://www.razer.com/kr-kr/gaming-mice/razer-deathadder-v4-pro/buy",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "mouse",
+   "match": "logitech(gpro|pro)x3superstrike",
+   "rel": "same",
+   "name": "로지텍 PRO X3 SUPERSTRIKE",
+   "krw": 279000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1387302",
+   "d": "2026-12-14"
+  },
+  {
+   "slot": "mouse",
+   "match": "logitech(gpro|pro)x2superstrike",
+   "rel": "next",
+   "name": "로지텍 PRO X3 SUPERSTRIKE",
+   "why": "X2의 다음 세대",
+   "krw": 279000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1387302",
+   "d": "2026-12-14"
+  },
+  {
+   "slot": "mouse",
+   "match": "logitechg30[45]",
+   "rel": "same",
+   "name": "로지텍 G304",
+   "krw": 34900,
+   "shop": "로지텍 게이밍 스토어",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "keyboard",
+   "match": "logitechgproxtkl(lightspeed)?",
+   "rel": "same",
+   "name": "로지텍 PRO X TKL LIGHTSPEED",
+   "krw": 299000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074045",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "keyboard",
+   "match": "logitechgproxtklrapid",
+   "rel": "same",
+   "name": "로지텍 PRO X TKL RAPID",
+   "krw": 239000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1193208",
+   "d": "2026-11-25"
+  },
+  {
+   "slot": "keyboard",
+   "match": "logitechgpro(tkl|keyboard)?",
+   "rel": "next",
+   "name": "로지텍 G PRO TKL (청축)",
+   "why": "지금 파는 같은 계열. 스위치는 선수와 다를 수 있음",
+   "krw": 149000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=915064",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "keyboard",
+   "match": "logitechgprox(keyboard)?",
+   "rel": "next",
+   "name": "로지텍 PRO X TKL LIGHTSPEED",
+   "why": "지금 파는 같은 계열. 무선이고 스위치 교체는 안 됨",
+   "krw": 299000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074045",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "keyboard",
+   "match": "logitechg915(x)?tkl(lightspeed)?",
+   "rel": "next",
+   "name": "로지텍 G915 X TKL",
+   "why": "G915 TKL을 잇는 모델",
+   "krw": 278000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1178656",
+   "d": "2026-12-10"
+  },
+  {
+   "slot": "keyboard",
+   "match": "steelseriesapexprotkl(2023)?",
+   "rel": "next",
+   "name": "스틸시리즈 Apex Pro TKL 2023 (영문)",
+   "why": "같은 이름의 2023년형",
+   "krw": 174000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=967035",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "keyboard",
+   "match": "razerhuntsmanv3promini",
+   "rel": "same",
+   "name": "레이저 헌츠맨 V3 프로 미니 (한글)",
+   "krw": 269000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1153778",
+   "d": "2026-12-08"
+  },
+  {
+   "slot": "keyboard",
+   "match": "razerhuntsmanv3pro(tkl|tenkeyless)",
+   "rel": "same",
+   "name": "레이저 헌츠맨 V3 프로 TKL",
+   "krw": 329000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1081681",
+   "d": "2026-11-27"
+  },
+  {
+   "slot": "pad",
+   "match": "steelseriesqckheavy(l|large)?",
+   "rel": "same",
+   "name": "스틸시리즈 QcK Heavy L",
+   "krw": 55900,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=574692",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "logitechg640",
+   "rel": "same",
+   "name": "로지텍 G640",
+   "krw": 44900,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1150635",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "logitechg240",
+   "rel": "same",
+   "name": "로지텍 G240",
+   "krw": 19900,
+   "shop": "로지텍 게이밍 스토어",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=40",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "zowiegsrse",
+   "rel": "same",
+   "name": "조위 G-SR-SE L",
+   "krw": 64000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "zowiegsriii",
+   "rel": "same",
+   "name": "조위 G-SR III L",
+   "why": "12월 16일 컴퓨존 품절, 12월 31일 입고 예정으로 표시",
+   "krw": 64000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1220554",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "zowiegsr(ii)?",
+   "rel": "next",
+   "name": "조위 G-SR III L",
+   "why": "G-SR의 최신판. 12월 16일 컴퓨존 품절, 12월 31일 입고 예정으로 표시",
+   "krw": 64000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1220554",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "pad",
+   "match": "artisan(ninja)?(fx)?zero(soft|xsoft|mid)?",
+   "rel": "same",
+   "name": "아티산 닌자 FX 제로 소프트",
+   "why": "단단함과 크기는 선수와 다를 수 있음",
+   "krw": 77100,
+   "shop": "롯데ON",
+   "url": "https://www.lotteon.com/m/product/LO2618196585",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "hyperxcloudiii",
+   "rel": "same",
+   "name": "하이퍼엑스 클라우드 3 유선",
+   "krw": 119000,
+   "shop": "HP 공식몰",
+   "url": "https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "hyperxcloudii",
+   "rel": "next",
+   "name": "하이퍼엑스 클라우드 3 유선",
+   "why": "클라우드 2의 후속 모델",
+   "krw": 119000,
+   "shop": "HP 공식몰",
+   "url": "https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "hyperxcloudiiis(wireless)?",
+   "rel": "same",
+   "name": "하이퍼엑스 클라우드 3 S 무선 (라벤더)",
+   "krw": 139000,
+   "shop": "HP 공식몰",
+   "url": "https://www.hp.com/kr-ko/shop/accessories/speakers-audio/headphones.html",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "hyperxcloud(ii|iii)wireless",
+   "rel": "next",
+   "name": "하이퍼엑스 클라우드 3 S 무선 (라벤더)",
+   "why": "지금 파는 무선 클라우드. 다른 색은 값이 다를 수 있음",
+   "krw": 139000,
+   "shop": "HP 공식몰",
+   "url": "https://www.hp.com/kr-ko/shop/accessories/speakers-audio/headphones.html",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "hyperxcloudalphawireless",
+   "rel": "same",
+   "name": "하이퍼엑스 클라우드 알파 무선",
+   "krw": 229000,
+   "shop": "HP 공식몰",
+   "url": "https://www.hp.com/kr-ko/shop/hyperx-cloud-alpha-wireless-gaming-headset-black-red-4p5d4aa.html",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "logitechgprox(headset)?",
+   "rel": "same",
+   "name": "로지텍 PRO X 유선 (2세대)",
+   "krw": 199000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=590454",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "logitech(gpro|pro)x2(lightspeed)?",
+   "rel": "same",
+   "name": "로지텍 PRO X 2 LIGHTSPEED",
+   "krw": 299000,
+   "shop": "로지텍 게이밍 스토어",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=283",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "logitechgproxwireless",
+   "rel": "next",
+   "name": "로지텍 PRO X 2 LIGHTSPEED",
+   "why": "PRO X 무선의 후속 모델",
+   "krw": 299000,
+   "shop": "로지텍 게이밍 스토어",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=283",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "headset",
+   "match": "razerblacksharkv2pro(2023)?",
+   "rel": "same",
+   "name": "레이저 블랙샤크 V2 프로 (2023)",
+   "krw": 274000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1029663",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2546x\\+",
+   "rel": "same",
+   "name": "벤큐 조위 XL2546X+",
+   "krw": 790000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1182740",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2546[ksx]?",
+   "rel": "next",
+   "name": "벤큐 조위 XL2546X+",
+   "why": "XL2546 계열의 지금 모델(280Hz)",
+   "krw": 790000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1182740",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2566x\\+",
+   "rel": "same",
+   "name": "벤큐 조위 XL2566X+",
+   "krw": 1090000,
+   "shop": "조위 공식몰",
+   "url": "https://www.zowie.co.kr/main/index.php?pcView=y",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2566k",
+   "rel": "next",
+   "name": "벤큐 조위 XL2566X+",
+   "why": "XL2566K의 후속 모델(400Hz)",
+   "krw": 1090000,
+   "shop": "조위 공식몰",
+   "url": "https://www.zowie.co.kr/main/index.php?pcView=y",
+   "d": "2026-12-15"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2540x\\+",
+   "rel": "same",
+   "name": "벤큐 조위 XL2540X+",
+   "krw": 570000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1274477",
+   "d": "2026-12-16"
+  },
+  {
+   "slot": "monitor",
+   "match": "zowiexl2540k?",
+   "rel": "next",
+   "name": "벤큐 조위 XL2540X+",
+   "why": "XL2540 계열의 지금 모델(280Hz)",
+   "krw": 570000,
+   "shop": "컴퓨존",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1274477",
+   "d": "2026-12-16"
+  }
+ ],
+ "save": {
+  "mouse": {
+   "name": "로지텍 G304",
+   "krw": 34900,
+   "d": "2026-12-16",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=20",
+   "shop": "로지텍 게이밍 스토어",
+   "con": "건전지를 넣으면 99g이라 요즘 프로 마우스보다 30g 넘게 무겁습니다"
+  },
+  "keyboard": {
+   "name": "한성 TFG Magnetox 2XL",
+   "krw": 74000,
+   "d": "2026-12-16",
+   "url": "https://www.superstore.co.kr/item/item.html?pn=220563",
+   "shop": "한성 공식몰",
+   "con": "래피드 트리거는 되지만 타건 소리가 큽니다"
+  },
+  "pad": {
+   "name": "로지텍 G240",
+   "krw": 19900,
+   "d": "2026-12-16",
+   "url": "https://www.logitech-gamingstore.com/shop/list/item/index?no=40",
+   "shop": "로지텍 게이밍 스토어",
+   "con": "작은 편이라 감도가 낮으면 자리가 모자랍니다"
+  },
+  "headset": {
+   "name": "하이퍼엑스 클라우드 3 유선",
+   "krw": 119000,
+   "d": "2026-12-16",
+   "url": "https://www.hp.com/kr-ko/shop/hyperx-cloud-iii-gaming-headset-black-red-727a9aa.html",
+   "shop": "HP 공식몰",
+   "con": "유선이고 선이 1.2m입니다"
+  },
+  "monitor": {
+   "name": "한성 TFG24F24P (240Hz)",
+   "krw": 139000,
+   "d": "2026-12-16",
+   "url": "https://www.superstore.co.kr/item/item.html?pn=203440",
+   "shop": "한성 공식몰",
+   "con": "240Hz는 되지만 높이 조절이 없습니다"
+  }
+ },
+ "memo": [
+  {
+   "slot": "keyboard",
+   "match": "(wooting)?wooting60(he)(\\+|plus|v2|arm)?",
+   "text": "국내 정식 판매처를 확인하지 못해 합계에서 뺐습니다. 새 버전 60HE V2는 우팅 공식몰에서 179.99달러부터이고 배송비와 세금은 따로입니다.",
+   "d": "2026-12-16",
+   "a": "/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/",
+   "at": "국내 제품과 비교"
+  },
+  {
+   "slot": "keyboard",
+   "match": "wooting80he\\+?",
+   "text": "국내 정식 판매처를 확인하지 못해 합계에서 뺐습니다. 배송비와 세금까지 넣은 값을 직접 적어 보세요.",
+   "d": "2026-12-16",
+   "a": "/report/pro-rapid-trigger-keyboard-usage/",
+   "at": "래피드 트리거가 필요한지 보기"
+  }
+ ]
+}
