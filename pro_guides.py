@@ -3770,6 +3770,7 @@ GUIDES += [dict(slug='osu-tablet-area-keyboard', field='game', kind='report', ga
     links=[['osu/', 'osu! 선수 장비 전체'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['best/keyboard/', '프로 키보드 순위'], ['compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'], ['report/fighting-game-stick-vs-leverless-vs-pad/', '격투게임 레버·레버리스·패드']],
     buys=[['태블릿 · 소형', '원 바이 와콤 소형 CTL-472', '작업 영역 152×95mm · 250g · 상품 이름에 CTL-472가 있는지 확인(와콤 원 CTC-4110WL은 다른 제품)', '와콤 CTL-472', '태블릿으로 osu!를 처음 하는 사람'],
           ['태블릿 · 고급', '와콤 인튜어스 프로 소형 2025 (PTK-470)', '작업 영역 187×105mm · 240g · 와콤 공식몰 359,000원(2026-12-17)', '와콤 PTK-470', '그림도 그리고 초당 300번 신호까지 원하는 사람'],
+          ['태블릿 · 저가', '가오몬 S620', '태블릿 구매 안내서(개인 평가)에서 추천 10점 · 주변기기 설정을 직접 만질 수 있는 사람용', '가오몬 S620', '가장 적은 돈으로 태블릿을 시험해 볼 사람'],
           ['키패드 · 3키', 'SayoDevice O3C', '자석축 3키 + 다이얼 · 키보드 옆에 두는 osu! 전용', 'SayoDevice O3C', '지금 키보드는 두고 osu!용 키만 따로 사고 싶은 사람'],
           ['키보드 · 75% 배열', '드렁크디어 A75', '자석축 · 방향키 있음 · 최근 선수 96명 중 드렁크디어 11명', '드렁크디어 A75', '다른 게임과 문서 작업도 같은 키보드로 할 사람'],
           ['키보드 · 60% 배열', '우팅 60HE+', '자석축 · 방향키 없음 · 최근 선수 96명 중 60HE 계열 19명', '우팅 60HE 플러스', '선수가 가장 많이 쓰는 키보드 모양을 원하는 사람']],
@@ -3882,3 +3883,90 @@ GUIDES += [dict(slug='osu-tablet-area-keyboard', field='game', kind='report', ga
 <p>2025년 이후 주사율이 적힌 선수 77명 중 240Hz 이상이 42명(55%)이고, 144Hz도 16명 있습니다. 144Hz가 이미 있다면 태블릿과 키보드를 먼저 챙겨도 됩니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 선수 숫자는 프로장비노트가 <a href="https://liquipedia.net/osu/" rel="noopener nofollow" target="_blank">Liquipedia osu!</a>(CC BY-SA 3.0)의 선수 기록 275명을 직접 센 것입니다. 이 사이트에 실린 선수만 센 값이라 osu! 이용자 전체 비율은 아니고, 기록 날짜 뒤에 장비를 바꿨을 수 있습니다. 나이를 확인할 수 없는 선수가 많아 이 글에는 개인 이름을 적지 않았습니다. 크기·무게: <a href="https://wacom.com/en-us/products/one-by-wacom" rel="noopener nofollow" target="_blank">와콤 원 바이 와콤</a>, <a href="https://estore.wacom.kr/ko-kr/wacom-intuos-pro-small-ptk470k0c.html" rel="noopener nofollow" target="_blank">와콤 한국 공식몰 PTK-470</a>. 초당 신호와 보정 평가: <a href="https://kuuuube.github.io/kuuube's_tablet_buying_guide.pdf" rel="noopener nofollow" target="_blank">Kuuube 태블릿 구매 안내서</a>(개인 평가). 와콤 글: <a href="https://community.wacom.com/en-us/there-are-so-many-wacom-tablet-options-for-osu-now-which-one-is-the-best/" rel="noopener nofollow" target="_blank">와콤 커뮤니티(2026-02-13)</a>. 규칙: <a href="https://osu.ppy.sh/wiki/en/Rules" rel="noopener nofollow" target="_blank">osu! 공식 규칙</a>, <a href="https://t.me/r_osugame/37331" rel="noopener nofollow" target="_blank">규칙 개정 정리 글(비공식)</a>. 키패드: <a href="https://sayodevices.com/product/o3c/" rel="noopener nofollow" target="_blank">SayoDevice</a>. 값: <a href="https://www.musinsa.com/products/3630285" rel="noopener nofollow" target="_blank">무신사</a>, <a href="https://price.enuri.com/catalog/132984222" rel="noopener nofollow" target="_blank">에누리 PTK-470</a>, G마켓. 값과 재고는 바뀔 수 있습니다.</p>''')]
+
+# 2026-12-17 게임별 조작기기: MMORPG 다버튼 마우스 (선수 기록 집계는 tools/report_mmo.py)
+GUIDES += [dict(slug='mmo-mouse-guide', field='game', kind='report', games=['mmo'], slot='mouse', date='2026-12-17', refs=[('guimagae', ''), ('ida', ''), ('doru', '')],
+    title='MMO 마우스 추천 — 12버튼이 필요한 사람, 8버튼이면 되는 사람',
+    desc='와우는 12버튼이 쓸모 있지만 로스트아크는 적은 버튼으로 충분하고, 메이플은 키보드가 먼저입니다. 나가 V3 프로·시미터 SE·나가 V2 하이퍼스피드 무게와 값, 게임사 매크로 규정, 필요한 버튼 수 계산기까지 정리했습니다.',
+    kw='MMO 마우스 추천, 버튼 많은 마우스, 12버튼 마우스, 와우 마우스 추천, 로스트아크 마우스, 레이저 나가 V3 프로, 커세어 시미터 엘리트 무선 SE, 나가 V2 하이퍼스피드, G600 대체, 귀마개 마우스, MMORPG 마우스',
+    links=[['guide/mmorpg-gear-guide/', 'MMORPG 장비 전체 가이드'], ['pro/streamer/guimagae/', '와우 스트리머 귀마개 장비'], ['pro/streamer/ida/', '로스트아크 스트리머 이다 장비'], ['pro/streamer/doru/', '메이플 유튜버 도루 장비'], ['mouse-size/', '마우스 크기·무게 비교표'], ['report/pro-mouse-weight-sensitivity/', '프로 마우스 무게·감도'], ['pro/desk/office-chair-guide/', '오래 앉는 사람의 의자 고르기']],
+    buys=[['마우스 · 12버튼', '커세어 시미터 엘리트 무선 SE', '114g · 엄지 버튼판을 앞뒤로 옮겨 고정 · 상품 이름에 SE가 있는지 확인', '커세어 시미터 엘리트 무선 SE', '와우처럼 쓸 기술이 많고 손바닥을 올려 잡는 사람'],
+          ['마우스 · 12버튼', '레이저 나가 V2 하이퍼스피드', '배터리 빼고 95g · 건전지식 · 레이저 공식 126,640원(2026-12-17)', '레이저 나가 V2 하이퍼스피드', '12버튼을 덜 비싸게 써 보고 싶은 사람'],
+          ['마우스 · 12/6/2버튼 교체', '레이저 나가 V3 프로', '12버튼판을 달면 117g · 레이저 공식 285,800원(2026-12-17)', '레이저 나가 V3 프로', 'MMORPG와 다른 게임을 한 마우스로 다 하는 사람'],
+          ['마우스 · 8버튼', '커세어 나이트소드 V2 무선', '공식 89g · 스트림덱 실행 버튼 · 유튜버 귀마개의 주력(협찬)', '커세어 나이트소드 V2 무선', '스트림덱을 이미 쓰고 12버튼은 많다고 느끼는 사람'],
+          ['마우스 · 12버튼 없는 다버튼', '로지텍 G502 X', '유선 · 89g · 버튼 11개', '로지텍 G502 X', '로스트아크처럼 몇 개만 더 있으면 되는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>MMO 마우스는 게임보다 '손이 모자란 개수'로 고르세요.</b> 왼손으로 편하게 누르는 키를 다 쓰고도 기술이 7개 이상 남으면 엄지 버튼 12개짜리가 값을 합니다. 남는 것이 몇 개뿐이면 버튼이 조금 많은 일반 마우스로 충분합니다.</p>
+<table class="gtab"><tr><th>주로 하는 게임</th><th>12버튼이 필요한가</th><th>이유</th></tr>
+<tr><td><b>월드 오브 워크래프트</b></td><td><b>쓸모가 큼</b></td><td>레이드·쐐기돌에서 자주 누르는 기술만 20개쯤(유튜버 귀마개 설명). 움직이면서 눌러야 합니다</td></tr>
+<tr><td><b>로스트아크</b></td><td>대개 과함</td><td>기본 기술이 Q·W·E·R·A·S·D·F에 모여 있어 왼손으로 거의 다 됩니다. 물약·배틀 아이템용 몇 개면 됩니다</td></tr>
+<tr><td><b>메이플스토리</b></td><td>대개 필요 없음</td><td>전투를 키보드로 합니다. 창 열기 같은 보조 용도로는 쓸 수 있지만 같은 돈이면 키보드가 먼저입니다</td></tr>
+<tr><td><b>FPS도 같이</b></td><td>따로 사기</td><td>114~117g은 프로가 많이 쓰는 지슈라2(60g)의 두 배에 가깝습니다</td></tr></table>
+<h2>와우를 17년 한 유튜버의 주력도 8버튼</h2>
+<p>월드 오브 워크래프트 유튜버 <a href="/pro/streamer/guimagae/">귀마개</a>는 단축키에 자부심이 있다며 설정법만 따로 영상으로 만든 사람입니다. 그런데 2026년 8월에 바꾼 주력 마우스는 엄지 12버튼이 아니라 <b>클릭과 휠까지 합쳐 설정할 수 있는 버튼이 8개</b>인 커세어 나이트소드 V2입니다. 모자란 개수는 이렇게 채웁니다.</p>
+<ul><li><b>컨트롤 키:</b> 컨트롤에 손을 살짝 얹는 것만으로 같은 키가 두 배가 됩니다. Q와 컨트롤+Q를 다른 기술로 쓰는 방식입니다.</li>
+<li><b>휠 위·아래:</b> 생명석과 치유 물약처럼 다른 기술을 쓰는 도중에 바로 눌러야 하는 것을 여기에 둡니다. 다른 키를 누르던 손가락을 떼지 않고 쓸 수 있습니다.</li>
+<li><b>많이 쓰는 것부터:</b> 처음부터 모든 기술에 단축키를 주지 말고, 자주 쓰는 것부터 조금씩 늘리라고 권했습니다.</li></ul>
+<p>단, 이 마우스는 <b>커세어가 보내 준 제품이고 영상도 커세어의 제작 지원</b>을 받았습니다. 제품 칭찬은 걸러 듣되, 단축키 배치법은 2025년 3월에 따로 올린 영상의 내용이라 어떤 마우스에도 쓸 수 있습니다. 돈을 쓰기 전에 <b>컨트롤과 휠부터 1주일</b> 써 보세요. 0원입니다.</p>
+<h3>로스트아크·메이플 스트리머는?</h3>
+<p>프로장비노트가 본인 영상으로 확인한 세 명 가운데 엄지 12버튼 마우스를 쓰는 사람은 없었습니다. 세 명뿐이라 전체를 대표하지는 않지만, 게임마다 이유가 다르다는 점은 분명합니다.</p>
+<table class="gtab"><tr><th>사람</th><th>게임</th><th>마우스</th><th>본인이 말한 것</th></tr>
+<tr><td><a href="/pro/streamer/guimagae/">귀마개</a></td><td>와우</td><td>커세어 나이트소드 V2(협찬)</td><td>가벼운 마우스를 꽉 쥐는 버릇 때문에 무게 있는 쪽으로 바꿈</td></tr>
+<tr><td><a href="/pro/streamer/ida/">이다</a></td><td>로스트아크 등</td><td>레이저 데스에더 V3 프로</td><td>더 새 제품인 바이퍼 V4 프로도 있지만 게임에는 손에 익은 것을 씀</td></tr>
+<tr><td><a href="/pro/streamer/doru/">도루</a></td><td>메이플스토리</td><td>로지텍 G102</td><td>더 비싼 마우스를 써 보고도 돌아옴</td></tr></table>
+<h2>게이머 5,670명 기록에서 12버튼 마우스는 6명</h2>
+<p>프로장비노트가 가진 선수 기록 중 마우스 모델이 적힌 5,670명을 세어 봤습니다. 나가 시리즈나 로지텍 G600처럼 엄지 12버튼으로 알려진 계열은 <b>6명(0.1%)</b>, 엄지 쪽 버튼이 많은 G604까지 넣어도 8명입니다.</p>
+<table class="gtab"><tr><th>게임</th><th>선수</th><th>마우스</th><th>기록 시점</th></tr>
+<tr><td>워크래프트 3</td><td>RazerMoon</td><td>나가 V2 프로</td><td>2025-03</td></tr>
+<tr><td>발로란트</td><td>tdawgg</td><td>나가 프로</td><td>2023-01</td></tr>
+<tr><td>에이지 오브 엠파이어</td><td>FeAge · Noisick</td><td>나가 · 나가 크로마</td><td>2021-03</td></tr>
+<tr><td>로켓리그</td><td>OSM · Iration</td><td>나가 트리니티 · G600</td><td>날짜 없음</td></tr></table>
+<p>이 자료는 FPS 선수가 대부분이고 <b>MMORPG 선수 기록은 없습니다.</b> 그래서 "MMORPG 고수도 안 쓴다"는 뜻으로 읽으면 안 됩니다. 다만 "프로가 쓴다"는 문구로 12버튼 마우스를 파는 광고가 있다면, 어느 게임 이야기인지 확인할 이유는 됩니다.</p>
+<h2>다섯 제품 비교</h2>
+<p>상품 설명의 '버튼 16개', '23개'는 왼쪽·오른쪽 클릭과 휠까지 합친 수입니다. 기술을 놓을 자리는 <b>엄지 쪽 버튼 수</b>로 비교하세요.</p>
+<table class="gtab"><tr><th></th><th>엄지 쪽</th><th>무게</th><th>가로 폭</th><th>전원</th><th>값(확인한 곳)</th></tr>
+<tr><td><b>커세어 시미터 엘리트 무선 SE</b></td><td>12버튼, 판을 앞뒤로 이동<br>(설정 가능 전체 16)</td><td>114g</td><td>73.5mm</td><td>충전 · 2.4GHz 최대 150시간</td><td>199,900원(오늘의집). 10월 다나와 최저는 107,900원</td></tr>
+<tr><td><b>레이저 나가 V2 하이퍼스피드</b></td><td>12버튼 고정<br>(전체 19)</td><td>95g(건전지 빼고)<br>약 113g(넣고)</td><td>-</td><td>건전지</td><td>126,640원(레이저 공식, 정가 149,000원)</td></tr>
+<tr><td><b>레이저 나가 V3 프로</b></td><td>12·6·2버튼 판 교체<br>(전체 최대 23)</td><td>117g(12버튼판)<br>112g(2버튼판)</td><td>75.5mm</td><td>충전 · 2.4GHz 최대 155시간</td><td>24만~25만 원대(컴퓨존), 285,800원(레이저 공식)</td></tr>
+<tr><td><b>커세어 나이트소드 V2 무선 SD</b></td><td>12버튼판 없음<br>(설정 가능 전체 8)</td><td>89g(공식)<br>92g(리뷰 매체 측정)</td><td>78mm</td><td>충전 · 2.4GHz 최대 170시간</td><td>국내 값 확인 못 함(미국 129.99달러)</td></tr>
+<tr><td><b>로지텍 G502 X (유선)</b></td><td>12버튼판 없음<br>(전체 11, 휠 좌우까지 13)</td><td>89g</td><td>79.2mm</td><td>선</td><td>-</td></tr></table>
+<p class="mut">비교용: 지슈라2는 60g, 폭 63.5mm입니다. 건전지를 넣은 무게는 어떤 AA 건전지를 쓰느냐에 따라 달라집니다. 배터리 시간은 조명을 끈 제조사 최대치이고, 나이트소드는 1,000Hz 기준입니다.</p>
+<h3>나가 V3 프로 무게, 왜 글마다 다를까</h3>
+<p>112g, 117g, 132g이 섞여 있습니다. 톰스하드웨어조차 112g을 '판을 뺀 무게'라고 적었습니다. 그런데 테크레이더는 판을 뗀 본체를 <b>97g</b>, 12버튼판을 단 상태를 <b>117g</b>으로 적었습니다. 톰스하드웨어가 적은 판 무게는 12버튼 20g, 6버튼 17g, 2버튼 15g입니다. 97g에 더하면 각각 117g, 114g, 112g으로 맞아떨어집니다. PC 게이머의 "가장 가벼울 때 112g, 무거울 때 117g"과도 같습니다. 132g은 이미 판이 포함된 112g에 판을 한 번 더 더한 값으로 보입니다. 저희가 직접 잰 것은 아니고, 저울과 제품에 따라 1~2g은 다를 수 있습니다.</p>
+<h3>시미터 SE: 버튼판 위치를 내 엄지에 맞춘다</h3>
+<p><b>좋은 점.</b> 바닥의 잠금을 육각 렌치로 풀고 12버튼판을 앞뒤로 옮겨 고정합니다. 엄지가 짧거나 길어서 앞줄이나 뒷줄이 안 닿는 문제를 줄여 줍니다. PC 게이머와 프로세팅스가 2026년에도 MMO 마우스 첫 추천으로 꼽았습니다. 엄지 버튼은 처음부터 숫자 줄 1~9, 0, -, =로 나가서 프로그램 없이도 바로 쓸 수 있습니다.</p>
+<p><b>나쁜 점.</b> 넓고 네모난 모양이라 손끝으로 잡는 사람과 손이 작은 사람에게는 맞지 않습니다. 설정 프로그램(iCUE)이 무겁다는 불만도 많습니다. 값이 크게 출렁이니 20만 원 가까운 값에 서둘러 살 필요는 없습니다.</p>
+<h3>나가 V2 하이퍼스피드: 12버튼을 시험해 보기 좋은 값</h3>
+<p><b>좋은 점.</b> 이번에 확인한 12월 국내 값이 12버튼 세 제품 중 가장 낮고, 충전을 기다릴 필요가 없습니다. <b>나쁜 점.</b> 버튼판을 바꾸거나 옮길 수 없습니다. 엄지 위치가 안 맞으면 방법이 없으니 반품 조건을 먼저 보세요. 여분 건전지도 있어야 합니다.</p>
+<h3>나가 V3 프로: 한 마우스로 여러 게임을 하는 사람만</h3>
+<p><b>좋은 점.</b> MMORPG는 12버튼, 롤은 6버튼, 다른 게임은 2버튼으로, 자석으로 붙는 판을 바꿔 답니다. <b>나쁜 점.</b> 비쌉니다. 8,000Hz를 쓰려면 별도 장치를 더 사야 하고, 톰스하드웨어는 왼쪽 가장자리 버튼이 멀고 물렁하다고, 휠의 자유 회전이 너무 쉽게 켜진다고 지적했습니다. PC 게이머는 <b>V2 프로를 이미 갖고 있다면 사지 말라</b>고 했습니다. 판을 바꿔 낄 생각이 없다면 시미터 쪽이 낫습니다.</p>
+<h3>로지텍 G600을 찾고 있다면</h3>
+<p>2012년에 나온 G600은 로지텍이 더 만들지 않는다고 안내했다는 2024년 보도가 있습니다. 남은 새 제품이나 중고는 값이 들쭉날쭉하고 보증도 확실하지 않아 이 글에서는 구매 버튼을 달지 않았습니다. 엄지 12버튼이 필요하면 위 세 제품 중에서 고르세요. 다만 G600처럼 약지로 누르는 시프트 버튼까지 똑같이 갖춘 제품은 확인하지 못했습니다.</p>
+<h2>나는 버튼이 몇 개 모자랄까</h2>
+<div class="armchk"><label>주로 하는 게임 <select id="mg" style="font-size:16px"><option value="20">월드 오브 워크래프트 (자주 쓰는 기술 20개쯤)</option><option value="14">로스트아크 (기술 8 + 아이템·각성기 등)</option><option value="-1">메이플스토리</option><option value="0">다른 MMORPG</option></select></label> <label>자주 누르는 기술·아이템 수 <input id="mn" type="number" min="1" max="60" value="20" style="font-size:16px;width:5em"></label> <label>왼손으로 편하게 누르는 키 수(이동 키 제외) <input id="mk" type="number" min="1" max="30" value="10" style="font-size:16px;width:5em"></label> <label>컨트롤·시프트 조합 <select id="mm" style="font-size:16px"><option value="0">안 쓴다</option><option value="0.5">자주 쓰는 키 절반만</option><option value="1">한 가지를 모든 키에</option></select></label> <label>마우스 잡는 법 <select id="mp" style="font-size:16px"><option value="p">손바닥을 올려 잡는다</option><option value="c">손끝·손가락을 세워 잡는다</option></select></label> <label>FPS도 자주 하나요 <select id="mf" style="font-size:16px"><option value="n">거의 안 한다</option><option value="y">자주 한다</option></select></label><div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var G=+g('mg').value;if(G==-1){g('mr').innerHTML='<p><b>마우스보다 키보드가 먼저입니다.</b> 메이플은 전투를 키보드로 하니 지금 마우스를 그대로 쓰세요.</p>';return}var n=+g('mn').value||0,c=+g('mk').value||0,m=+g('mm').value,h=Math.floor(c*(1+m)),r=Math.max(0,n-h),a,w=[];if(r==0)a='지금 마우스 그대로';else if(r<=2)a='지금 마우스의 옆 버튼 2개로 해결';else if(r<=6)a='버튼이 조금 많은 마우스(G502 X·나이트소드 V2급)';else a='엄지 12버튼 마우스';w.push('키보드로 누를 수 있는 것 '+h+'개, 모자란 것 <b>'+r+'개</b>입니다.');if(r>2&&m<1)w.push('한 가지 조합 키를 모든 키에 쓰면 모자란 수가 '+Math.max(0,n-2*c)+'개로 줄어듭니다. 사기 전에 먼저 해 보세요.');if(r>6&&g('mp').value=='c')w.push('12버튼 제품은 손바닥을 올려 잡는 사람에게 맞습니다. 매장에서 꼭 잡아 보고 고르세요.');if(r>6&&g('mf').value=='y')w.push('FPS용 가벼운 마우스는 따로 두는 편이 낫습니다.');if(r>6&&g('mf').value=='n'&&g('mp').value=='p')w.push('엄지 길이가 걱정이면 판을 옮길 수 있는 시미터 SE, 값이 먼저면 나가 V2 하이퍼스피드부터 보세요.');g('mr').innerHTML='<p><b>추천: '+a+'</b></p><ul><li>'+w.join('</li><li>')+'</li></ul>'}g('mg').addEventListener('change',function(){var v=+this.value;if(v>0)g('mn').value=v;k()});['mn','mk','mm','mp','mf'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<p class="mut">기술 수는 직업과 세팅에 따라 다르니 내 단축키 창을 보고 고쳐 넣으세요. 기준(2개·6개)은 프로장비노트가 정한 것이고 실험 결과가 아닙니다.</p>
+<h2>매크로, 어디까지 괜찮을까</h2>
+<p>버튼 하나에 키 하나를 넣는 것과, 버튼 한 번으로 여러 동작이 이어지게 하는 것은 다릅니다. 두 번째가 문제입니다. 직접 확인한 문서는 이렇습니다.</p>
+<table class="gtab"><tr><th>게임</th><th>문서</th><th>내용</th></tr>
+<tr><td>메이플스토리</td><td>운영정책 변경 안내(2025-06-19, 7월 21일 시행)</td><td>같은 조작을 반복해 주는 <b>프로그램뿐 아니라 하드웨어</b>를 만들고 퍼뜨리는 것도 제재 대상. 사람이 직접 하기 어려운 수준의 기록도 따로 제재</td></tr>
+<tr><td>로스트아크</td><td>2022 로열 로더스 대회 규정</td><td>하드웨어 매크로 기능이 없는 키보드·마우스만 허용. 소프트웨어 매크로 제품은 그 프로그램을 깔지 않아야 사용 가능(대회 규정이며 일반 이용 규정은 아님)</td></tr>
+<tr><td>월드 오브 워크래프트</td><td>입력 동시 전송 프로그램 정책</td><td>키 한 번을 여러 게임 창에 동시에 보내는 방식을 제재. 마우스 버튼 배치나 게임 안 매크로 기능은 이 공지에서 다루지 않음</td></tr></table>
+<p>세 문서 모두 "버튼 하나에 키 하나"를 허용한다고 적어 둔 것은 아닙니다. 안전하게 쓰려면 <b>버튼 하나에 키 하나만</b> 넣고, 반복 입력과 연속 입력 기능은 켜지 마세요. 애매하면 게임 고객센터에 물어보는 것이 가장 확실합니다. 로스트아크 일반 운영정책의 매크로 조항은 이번에 원문을 열지 못해 적지 않았습니다.</p>
+<h2>12버튼, 이렇게 익히세요</h2>
+<ol><li><b>가운데 줄 3개부터.</b> 엄지가 저절로 놓이는 4·5·6번에 매 전투마다 쓰는 기술을 넣습니다.</li>
+<li><b>이틀쯤 지나 3개씩 추가.</b> 한꺼번에 12개를 채우면 급할 때 옆 버튼을 누릅니다. 첫 주에 잘못 누르는 것은 흔한 일입니다.</li>
+<li><b>끝 줄에는 급하지 않은 것.</b> 탈것, 음식, 가방처럼 잘못 눌러도 괜찮은 기능을 둡니다.</li>
+<li><b>생존기는 엄지에 두지 않기.</b> 마우스를 꽉 쥐는 순간 잘못 눌릴 수 있습니다. 귀마개처럼 휠이나 키보드 쪽이 안전합니다.</li></ol>
+<p>숫자 줄이 이미 다른 기능에 쓰이고 있다면, 게임 안에서 그 기능을 먼저 옮기세요. 12버튼 마우스는 대개 숫자 1~0과 -, =를 그대로 내보내기 때문입니다.</p>
+<h2>이런 사람은 사지 마세요</h2>
+<ul><li><b>손이 작거나 손끝으로 잡는 사람.</b> 앞줄 버튼에 엄지가 안 닿는데 본체는 더 무겁습니다.</li>
+<li><b>왼손잡이.</b> 이 글의 다섯 제품은 모두 오른손용입니다. 레이저에 왼손용 나가가 따로 있지만 국내 값과 재고는 확인하지 못했습니다.</li>
+<li><b>자동 사냥 위주의 게임만 하는 사람.</b> 누를 일이 적으면 버튼도 필요 없습니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>무거운 마우스가 손목에 나쁜가요?</h3>
+<p>무게 하나로 정해지지는 않습니다. 귀마개는 가벼운 마우스를 너무 꽉 쥐는 버릇이 생겨 오히려 89g 제품으로 옮겼고, 리뷰 매체 키트구루는 같은 제품을 경쟁 게임용으로는 무겁고 피곤하다고 평했습니다. MMORPG는 마우스를 들어 옮기는 일이 FPS보다 적어 무게 부담도 덜한 편입니다. 아프다면 장비보다 쉬는 시간이 먼저입니다.</p>
+<h3>스트림덱을 사면 MMO 마우스가 필요 없나요?</h3>
+<p>역할이 다릅니다. 스트림덱은 마우스나 키보드에서 손을 떼고 눌러야 해서 전투 기술보다는 방송 전환, 창 열기에 맞습니다. 전투 중에 누를 것은 엄지 버튼이 빠릅니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 선수 수는 프로장비노트 선수 기록(공개 위키 기반)을 센 값입니다. 영상: <a href="https://www.youtube.com/watch?v=qO71HfBwur4" rel="noopener nofollow" target="_blank">귀마개 마우스 세팅(2026-08-19, 커세어 제작 지원)</a>, <a href="https://www.youtube.com/watch?v=d3O0VAwirvc" rel="noopener nofollow" target="_blank">귀마개 단축키 설정(2025-03-13)</a>. 시미터 SE: <a href="https://www.corsair.com/kr/ko/explorer/gamer/mice/scimitar-elite-wireless-se/" rel="noopener nofollow" target="_blank">커세어 설명서</a>, <a href="https://store.ohou.se/goods/3537516" rel="noopener nofollow" target="_blank">오늘의집</a>, <a href="https://prod.danawa.com/info/?pcode=91039475" rel="noopener nofollow" target="_blank">다나와(2026-10-18 값)</a>, <a href="https://prosettings.net/guides/the-best-mmo-gear-setup/" rel="noopener nofollow" target="_blank">프로세팅스</a>. 나가: <a href="https://www.razer.com/kr-kr/gaming-mice/razer-naga-v3-pro/buy" rel="noopener nofollow" target="_blank">레이저 V3 프로</a>, <a href="https://www.razer.com/kr-kr/gaming-mice/razer-naga-v2-hyperspeed/buy" rel="noopener nofollow" target="_blank">레이저 V2 하이퍼스피드</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1374549" rel="noopener nofollow" target="_blank">컴퓨존</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/razer-naga-v3-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어(2026-08-11)</a>, <a href="https://pcgamer.com/hardware/gaming-mice/razer-naga-v3-pro-review" rel="noopener nofollow" target="_blank">PC 게이머(2026-08-18)</a>, <a href="https://techradar.com/computing/mice/razer-naga-v3-pro" rel="noopener nofollow" target="_blank">테크레이더(2026-08-29)</a>. V2 하이퍼스피드 무게: <a href="https://raids.com/best-gaming-mice-mmos-2026/" rel="noopener nofollow" target="_blank">Raids</a>, <a href="https://mmochronicles.com/en/hardware/best-mmo-mice-in-2026-top-12-button-gaming-mice-for-raids-and-rotations" rel="noopener nofollow" target="_blank">MMO Chronicles</a>(익히는 순서도 참고). 시미터 단점: <a href="https://gamepadsquire.com/mice/corsair-scimitar-elite-wireless-se/" rel="noopener nofollow" target="_blank">GamePadSquire</a>(여러 리뷰와 구매자 의견을 모은 글). 나이트소드 V2: <a href="https://www.corsair.com/kr/ko/explorer/gamer/mice/corsair-nightsword-v2-wireless-sd-stream-deck-gaming-mouse-everything-you-need-to-know/" rel="noopener nofollow" target="_blank">커세어</a>, <a href="https://www.kitguru.net/peripherals/carlosribeiro/corsair-nightsword-v2-wireless/" rel="noopener nofollow" target="_blank">키트구루(2026-08-06)</a>. <a href="https://support.logi.com/hc/ko/articles/7638880729367-Specification-G502-X-Gaming-Mouse" rel="noopener nofollow" target="_blank">G502 X 사양</a>, <a href="https://www.slashgear.com/1625874/logitech-g600-discontinued-when-did-come-out" rel="noopener nofollow" target="_blank">G600 보도(2024-07-25)</a>. 규정: <a href="https://maplestory.nexon.com/News/Notice/147036" rel="noopener nofollow" target="_blank">메이플스토리 운영정책</a>, <a href="https://cdn-lostark.game.onstove.com/2022/event/220112_esports_EPrgDJcp/LOST_ARK_2022_ROYAL_ROADERS_REGULATIONS_v2.pdf" rel="noopener nofollow" target="_blank">로스트아크 2022 대회 규정</a>, <a href="https://news.blizzard.com/en-us/article/23558957/policy-update-for-input-broadcasting-software" rel="noopener nofollow" target="_blank">블리자드</a>. 값과 재고는 바뀔 수 있습니다.</p>''')]

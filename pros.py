@@ -137,11 +137,11 @@ def _early_buys(body, buys, root):
 
 def guide_cards(slug, root):
     """이 사람의 장비를 근거로 쓴 가이드·비교 글 (GUIDES 의 refs) → 인물 페이지에서 연결"""
-    L = [g for g in GUIDES if g['field'] in FIELD_ORDER and any(r[0] == slug for r in g.get('refs', []))]
+    L = [g for g in GUIDES if (g['field'] in FIELD_ORDER or g.get('kind') == 'report') and any(r[0] == slug for r in g.get('refs', []))]
     if not L:
         return ''
     L = sorted(L, key=lambda g: g.get('date', '2026-12-15'), reverse=True)[:6]
-    cards = ''.join(f"<a class='fcard' href='{root}pro/{g['field']}/{g['slug']}/' style='--fc:{FIELD_COLOR[g['field']]}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in L)
+    cards = ''.join(f"<a class='fcard' href='{root}{'report/' if g.get('kind') == 'report' else 'pro/' + g['field'] + '/'}{g['slug']}/' style='--fc:{FIELD_COLOR.get(g['field'], '#ff4d5a')}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in L)
     return f"<section class='sec'><div class='sec-h'><div><h2>이 장비를 다룬 가이드</h2><p>비슷한 장비를 살 때 볼 기준과 가격 비교</p></div></div><div class='fcards'>{cards}</div></section>"
 
 
