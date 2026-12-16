@@ -3558,7 +3558,7 @@ GUIDES += [dict(slug='mousepad-by-budget', field='game', kind='report', games=['
 <h3>10만 원대: 유리, 장점만큼 조건도 많습니다</h3>
 <p>유리 패드의 장점은 분명합니다. 먼지와 땀을 먹지 않아 천으로 쓱 닦으면 되고, 표면이 천처럼 닳지 않습니다. 단점은 실제로 쓴 사람들의 말이 비슷합니다.</p>
 <ul><li><b>소리:</b> 스트리머 <a href="/pro/streamer/bitnaram/">빛나람</a>은 유리 패드가 마음에 든다면서도 쓱쓱 나는 소리가 거슬릴 때가 있고, 무거워서 들고 다니지 못한다고 말했습니다.</li>
-<li><b>마우스 피트(바닥 발):</b> PC 게이머는 흔히 쓰는 PTFE 피트가 유리에서 아주 빨리 닳는다고 썼습니다. 그런데 레이저는 아틀라스에 레이저 정품 피트나 PTFE를 쓰라고 안내합니다. 패드 회사가 권하는 피트를 먼저 확인하고, 피트 값을 예산에 넣으세요. <b>유리 피트를 유리 패드에 쓰는 것은 피해야 합니다.</b> 서로 긁힙니다.</li>
+<li><b>마우스 피트(바닥 발):</b> PC 게이머는 흔히 쓰는 PTFE 피트가 유리에서 아주 빨리 닳는다고 썼습니다. 그런데 레이저는 아틀라스에 레이저 정품 피트나 PTFE를 쓰라고 안내합니다. 패드 회사가 권하는 피트를 먼저 확인하고, 피트 값을 예산에 넣으세요. 고르는 순서는 <a href="/report/mouse-feet-guide/">마우스 피트 고르는 법</a>에 있습니다. <b>유리 피트를 유리 패드에 쓰는 것은 피해야 합니다.</b> 서로 긁힙니다.</li>
 <li><b>팔에 붙는 느낌:</b> 땀이 나면 팔이 유리에 달라붙을 수 있어, 같은 매체의 사용기 두 편 모두 팔토시를 권했습니다. 피부가 건조하고 방이 서늘하면 없어도 됩니다.</li>
 <li><b>멈추기:</b> 같은 매체의 기자는 유리를 오래 써 본 뒤 CS2에서는 천이 각을 잡기 더 쉽다며 천으로 돌아갔습니다.</li></ul>
 <p>펄사 슈퍼글라이드3는 판매처마다 L 크기가 다르게 적혀 있습니다. 펄사 미국 공식몰은 L이 42×33cm, XL이 49×42cm이고, 10만 원이 넘는 물건이니 주문 전에 크기를 숫자로 물어보세요.</p>
@@ -3579,3 +3579,86 @@ GUIDES += [dict(slug='mousepad-by-budget', field='game', kind='report', games=['
 <p>레이저 아틀라스 프로(공식몰 219,800원)는 전체 두께가 1.9mm로 아주 얇습니다. 책상과 패드의 높이 차이가 거의 없다는 점에 돈을 더 내는 제품입니다. 첫 유리 패드로는 권하지 않습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">값은 2026년 12월 16일에 확인했고 바뀔 수 있습니다. 쿠팡 조회가: 기간투스 V2 L, QcK Heavy M·L, 스트라이더 L, 아티산 제로. 다른 판매처: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1150635" rel="noopener nofollow" target="_blank">G640(컴퓨존)</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">G-SR-SE 오렌지</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=574692" rel="noopener nofollow" target="_blank">QcK Heavy L</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1029620" rel="noopener nofollow" target="_blank">아틀라스</a>, <a href="https://www.ssg.com/item/itemView.ssg?itemId=1000768609584" rel="noopener nofollow" target="_blank">슈퍼글라이드 V3 XL(SSG)</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas-pro" rel="noopener nofollow" target="_blank">아틀라스 프로(레이저)</a>. 크기·표면: <a href="https://steelseries.com/ko-kr/gaming-mousepads" rel="noopener nofollow" target="_blank">스틸시리즈</a>, <a href="https://us.pulsar.gg/products/superglide3-glass-mousepad-type-s" rel="noopener nofollow" target="_blank">펄사</a>, <a href="https://www.razer.com/ca-en/gaming-mouse-mats/razer-strider" rel="noopener nofollow" target="_blank">레이저 스트라이더</a>·<a href="https://ldlc.com/en/product/PB00458385.html" rel="noopener nofollow" target="_blank">크기(LDLC)</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas" rel="noopener nofollow" target="_blank">아틀라스</a>. 유리 패드 사용기: PC Gamer <a href="https://www.pcgamer.com/hardware/gaming-mice/qpad-obsidian-glass-mouse-pad-review" rel="noopener nofollow" target="_blank">2026-02-17</a>·<a href="https://www.pcgamer.com/hardware/gaming-mice/glass-mouse-pads-havent-won-me-over-but-gamer-sleeves-are-a-different-story/" rel="noopener nofollow" target="_blank">2026-07-18</a>, 피트 주의: <a href="https://www.corsair.com/de/en/explorer/gamer/mouse-pads/glass-mouse-pad-vs-cloth-which-should-you-choose/" rel="noopener nofollow" target="_blank">커세어</a>. 프로 기록은 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계한 것으로, 크기·단단함·색만 다른 것은 한 제품으로 묶었습니다. 가격대는 그 선수가 살 때 값이 아니라 지금 국내 값입니다. 우리가 제품을 직접 시험한 것은 아닙니다.</p>''')]
+
+GUIDES += [dict(slug='mouse-feet-guide', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='mouse', slots=['mouse', 'pad'], date='2026-12-17',
+         title='마우스 피트 고르는 법 — 유리 vs PTFE, 천·유리 패드별 추천',
+         desc='천 패드는 전용 PTFE, 유리 패드는 패드 회사 권장 피트나 UPE 도트가 먼저입니다. 유리 패드에 유리 피트는 금물. 두께와 한 번 붙이는 값, 교체 방법, 보증 거절 사례까지 정리했습니다.',
+         kw='마우스 피트, 마우스 피트 추천, 유리 피트, PTFE 피트, UHMWPE 피트, 도트 피트, 지슈라2 피트, 바이퍼 V3 프로 피트, 마우스 피트 교체, 유리 마우스패드 피트',
+         links=[['report/mousepad-by-budget/', '마우스패드 3·5·10만 원대 비교'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['report/valorant-mousepad-by-sensitivity/', '감도별 마우스패드 크기'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['guide/gear-cleaning-care/', '게이밍 장비 청소·관리법'], ['best/mouse/', '프로 마우스 순위']],
+         buys=[['마우스 피트 · 천 패드', '지슈라2 전용 피트', '2 · 2 SE · X2 슈퍼스트라이크용인지 확인 (덱스·2c·1세대는 다른 제품)', '지슈라2 마우스 피트', '지슈라2가 처음보다 걸리는 사람'],
+               ['마우스 피트 · 천 패드', '바이퍼 V3 프로 전용 피트', '소재(PTFE·유리)를 상품 이름에서 확인', '바이퍼 V3 프로 마우스 피트', '바이퍼 V3 프로를 오래 쓴 사람'],
+               ['마우스 피트 · 유리 패드', 'UPE(UHMWPE) 도트 피트', '지름 6~8mm · 개수로 속도 조절', 'UHMWPE 도트 마우스 피트', '유리 패드에서 피트가 빨리 닳는 사람'],
+               ['마우스 피트 · 천 패드', '코어패드 전용 피트', 'PRO 일반 · CTRL 조금 느림 · AIR 빠름(유리 패드용) · 내 모델용인지 확인', '코어패드 마우스 피트', '속도를 골라서 사고 싶은 사람'],
+               ['마우스 피트 · 천 패드만', '펄사 슈퍼글라이드 유리 피트', '유리 패드에는 쓰면 안 됨 · 모델 전용', '펄사 슈퍼글라이드 유리 피트', '천 패드에서 가장 빠른 느낌을 원하는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>천 패드를 쓴다면 내 마우스 모델 전용 PTFE 피트를 사세요.</b> 처음 달려 있던 피트와 같은 계열이라 실패가 적습니다. 유리 패드라면 <b>패드 회사가 권하는 소재가 먼저</b>이고, 따로 안내가 없으면 작은 점처럼 생긴 도트 피트 중 단단한 UPE(UHMWPE)를 봅니다. <b>유리 피트는 천 패드에서 아주 빠르게 미끄러지고 싶은 사람만</b> 고르고, 유리 패드에는 절대 붙이지 마세요.</p>
+<table class="gtab"><tr><th>지금 쓰는 패드</th><th>먼저 살 것</th><th>생각해 볼 것</th><th>피할 것</th></tr>
+<tr><td><b>천 패드</b></td><td>모델 전용 PTFE 피트</td><td>더 빠르게: 유리 피트<br>더 잘 멈추게: 컨트롤형 PTFE</td><td>작은 도트 몇 개만 붙이기(천에 파묻힘)</td></tr>
+<tr><td><b>유리 패드</b></td><td>패드 회사 권장 피트<br>안내가 없으면 UPE 도트</td><td>유리용이라고 적힌 PTFE 피트</td><td><b>유리 피트</b></td></tr>
+<tr><td><b>코팅된 하드 패드</b></td><td>패드 회사 권장 피트<br>안내가 없으면 순수 PTFE</td><td>-</td><td>코팅 패드 금지라고 적힌 단단한 도트</td></tr></table>
+<p>그리고 하나 더. <b>새 마우스라면 아직 사지 마세요.</b> 피트를 뗀 뒤 무상 교환을 거절당한 사례가 있습니다. 모두 거절되는 것은 아니지만, 먼저 보증 조건을 확인하세요. 자세한 내용은 아래에 적었습니다.</p>
+<h2>소재 세 가지, 무엇이 다른가</h2>
+<table class="gtab"><tr><th>소재</th><th>느낌</th><th>수명</th><th>맞는 패드</th><th>확인한 값</th></tr>
+<tr><td><b>PTFE</b><br>(테프론)</td><td>부드럽고 무난함</td><td>거친 천·유리에서 먼저 닳음</td><td>천, 하드, 일부 유리용</td><td>코어패드 지슈라용 9.49유로(2벌)</td></tr>
+<tr><td><b>UPE</b><br>(UHMWPE)</td><td>PTFE보다 조금 덜 미끄럽고 단단함</td><td>PTFE보다 오래가도록 만든 소재. 그래도 닳음</td><td>유리</td><td>월핵 40개 9,000원(할인가, 정가 18,000원)</td></tr>
+<tr><td><b>유리</b></td><td>셋 중 가장 빠른 쪽, 그만큼 멈추기는 어려운 편</td><td>천에서는 잘 닳지 않음. 대신 깨질 수 있음</td><td>천만</td><td>펄사 바이퍼 V3 프로용 21,800원</td></tr></table>
+<p>수명을 '몇 달'로 적지 않은 이유가 있습니다. 판매사와 리뷰 매체를 열 곳 넘게 확인했지만 사용 시간을 재서 수명을 숫자로 밝힌 곳을 찾지 못했습니다. 패드 표면, 누르는 힘, 하루 사용 시간에 따라 달라지니 날짜가 아니라 <b>상태</b>로 판단하는 것이 맞습니다.</p>
+<h2>프로는 대부분 천 패드를 씁니다</h2>
+<p>피트를 고르기 전에 내 패드부터 봐야 하는 이유입니다. 2025년 이후 패드가 확인된 프로 756명을 세어 보니 유리 패드는 <b>40명(5.3%)</b>뿐이었습니다. 유튜브에서 유리 패드와 도트 피트 이야기가 많이 보여도, 프로 대부분에게는 해당하지 않는 조합입니다.</p>
+<table class="gtab"><tr><th>게임</th><th>패드가 확인된 프로</th><th>유리 패드</th><th>비율</th></tr>
+<tr><td>에이펙스 레전드</td><td>60명</td><td><b>20명</b></td><td><b>33%</b></td></tr>
+<tr><td>오버워치</td><td>66명</td><td>4명</td><td>6%</td></tr>
+<tr><td>레인보우식스 시즈</td><td>80명</td><td>2명</td><td>3%</td></tr>
+<tr><td>발로란트</td><td>203명</td><td>1명</td><td>0.5%</td></tr>
+<tr><td>CS2</td><td>187명</td><td>0명</td><td>0%</td></tr>
+<tr><td>마블 라이벌즈 · 더 파이널스 · 워크래프트 3</td><td>14 · 26 · 42명</td><td>5 · 5 · 3명</td><td>사람이 적어 참고만</td></tr></table>
+<p>다섯 게임만 보면 움직이는 적을 오래 따라가는 에이펙스만 세 명 중 한 명이 유리입니다. 발로란트나 CS2처럼 멈춰서 쏘는 게임을 한다면 빠른 피트보다 <b>새 순정급 PTFE</b>가 먼저입니다. 참고로 선수가 어떤 피트를 붙였는지는 공개 기록에 거의 없어서, '프로가 쓰는 피트 순위'는 만들지 않았습니다.</p>
+<h2>유리 패드에는 무엇을 붙이나: 회사마다 말이 다릅니다</h2>
+<p>가장 헷갈리는 부분이라 나란히 놓았습니다.</p>
+<table class="gtab"><tr><th>누가</th><th>유리 패드에 권하는 피트</th></tr>
+<tr><td>PC 게이머 (2026-02)</td><td>PTFE는 아주 빨리 닳으니 더 단단한 UPE. 다만 UPE도 결국 닳는다</td></tr>
+<tr><td>레이저 (아틀라스)</td><td>레이저 정품 피트 또는 PTFE</td></tr>
+<tr><td>월핵</td><td>자사 유리 패드에 UPE 도트</td></tr>
+<tr><td>코어패드</td><td>PTFE지만 빠른 쪽으로 만든 AIR</td></tr>
+<tr><td>테크파워업 (2024-11)</td><td>PTFE를 쓰면 패드는 안 닳지만 피트가 더 닳는다</td></tr>
+<tr><td>펄사·커세어·판테크</td><td><b>유리 피트는 쓰지 말 것</b></td></tr></table>
+<p>정리하면 다툼은 'PTFE냐 UPE냐'이고, <b>유리끼리는 안 된다</b>는 점은 모두 같습니다. 판테크는 되돌릴 수 없는 손상이 생길 수 있다고까지 적었습니다. 자주 갈아도 부드러운 쪽이 좋으면 PTFE, 덜 자주 갈고 싶으면 UPE로 나누면 됩니다.</p>
+<h2>전용 피트와 도트 피트</h2>
+<p><b>전용 피트</b>는 마우스 바닥 홈에 꼭 맞게 잘린 제품입니다. 닿는 면이 넓어 천에서 안정적입니다. 단점은 모델마다 따로 사야 한다는 것입니다. 지슈라2용은 지슈라2·2 SE·X2 슈퍼스트라이크에 같이 맞지만, <b>지슈라1, 지슈라2 덱스, 지슈라2c는 각각 다른 제품</b>입니다. 상품 이름에서 숫자와 뒤에 붙은 글자까지 확인하세요.</p>
+<p><b>도트 피트</b>는 지름 6~8mm짜리 점 스티커입니다. 어느 마우스에나 붙고, 개수로 느낌을 바꿉니다. 적게 붙이면 더 미끄럽고 많이 붙이면 더 잘 멈춥니다. 유리에서는 이 방식이 잘 맞지만, 천에서는 작은 점이 파묻혀 오히려 뻑뻑해질 수 있다고 PC 게이머가 적었습니다.</p>
+<h3>한 번 붙이는 데 얼마일까</h3>
+<p>도트는 한 봉지 값만 보면 비싸 보이는데, 나눠 보면 다릅니다. 월핵이 권하는 위 3개·아래 3개(6개)로 계산했고, 40개를 6번 쓰고 남는 4개는 버리는 것으로 쳤습니다. 마우스가 크거나 더 잘 멈추게 하려면 더 많이 붙이니 횟수는 줄어듭니다.</p>
+<table class="gtab"><tr><th>제품</th><th>값</th><th>몇 번 쓰나</th><th>한 번에</th></tr>
+<tr><td>월핵 UPE 도트 40개</td><td>9,000원(할인) / 18,000원(정가)</td><td>6번</td><td><b>1,500원 / 3,000원</b></td></tr>
+<tr><td>X-raypad U9 AIR 도트 40개</td><td>16,000원</td><td>6번</td><td>약 2,700원</td></tr>
+<tr><td>펄사 유리 피트(전용)</td><td>21,800원</td><td>1번</td><td>21,800원</td></tr></table>
+<p>전용 PTFE는 대개 2벌이 들어 있으니 값을 반으로 나눠 비교하면 됩니다. 배송비는 넣지 않았습니다.</p>
+<h2>두께를 꼭 보세요: 커서가 이상해지는 이유</h2>
+<p>피트가 두꺼워지면 마우스가 그만큼 바닥에서 뜹니다. 확인한 두께는 코어패드 일반형 0.6mm, 코어패드 AIR와 월핵 도트 0.8mm, X-raypad 제이드 에어 도트 약 0.93mm, 같은 회사 유리 피트 약 0.99mm였습니다. <b>얇은 것과 두꺼운 것의 차이가 0.4mm 가까이 됩니다.</b></p>
+<p>붙인 뒤 커서가 끊기거나 조금만 들어도 멈춘다면 순서대로 보세요. ① 예전 피트나 풀이 남아 새 피트가 떠 있지 않은지 ② 새 피트가 원래보다 두껍지 않은지 ③ 센서가 그 패드(특히 유리)를 지원하는지. 그래도 같으면 전용 프로그램에 <b>'들어 올림 거리(LOD)'</b> 설정이 있는 마우스는 한 단계 높여 봅니다. 예전 피트 위에 새 피트를 겹쳐 붙이는 것은 조위도 하지 말라고 안내합니다.</p>
+<h2>내 조건으로 골라 보기</h2>
+<div class="armchk"><label>지금 패드 <select id="fp" style="font-size:16px"><option value="c">천 패드</option><option value="g">유리 패드</option><option value="h">코팅된 하드 패드</option></select></label> <label>원하는 것 <select id="fw" style="font-size:16px"><option value="n">처음 느낌으로 되돌리기</option><option value="f">더 빠르게</option><option value="s">더 잘 멈추게</option><option value="l">덜 자주 갈기</option></select></label> <label>마우스 보증이 남았나요 <select id="fg" style="font-size:16px"><option value="y">남았다 / 모르겠다</option><option value="n">끝났다</option></select></label> <label>사려는 피트 한 봉지 값(원) <input id="fc" type="number" min="1000" max="100000" step="500" value="15000" inputmode="numeric" style="width:100px;font-size:16px"></label> <label>그 봉지로 몇 번 붙이나요 <input id="fn" type="number" min="1" max="20" step="1" value="2" inputmode="numeric" style="width:70px;font-size:16px"></label> <label>1년에 몇 번 갈 생각인가요 <input id="fy" type="number" min="1" max="24" step="1" value="2" inputmode="numeric" style="width:70px;font-size:16px"></label><div id="fr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var p=g('fp').value,w=g('fw').value,y=g('fg').value,c=+g('fc').value,n=+g('fn').value,t=+g('fy').value,o=g('fr');if(!(c>=1000&&c<=100000&&n>=1&&n<=20&&t>=1&&t<=24)){o.innerHTML='<p>값은 1,000~100,000원, 횟수는 1 이상으로 넣어 주세요.</p>';return}var a,b;if(p=='g'){if(w=='f'){a='유리 패드용 도트 피트를 적게(위 2~3개·아래 3개)';b='개수를 줄이면 더 미끄러집니다. 빠르게 하려고 유리 피트를 붙이면 안 됩니다.'}else if(w=='s'){a='UPE 도트 피트를 많이(위 4개·아래 4개 이상)';b='점을 하나씩 늘리며 맞추세요.'}else if(w=='l'){a='UPE 도트 피트';b='PTFE보다 단단해 오래 버티도록 만든 소재입니다. 그래도 소모품입니다.'}else{a='패드 회사가 권하는 피트';b='레이저 아틀라스라면 레이저 정품이나 PTFE, 월핵이라면 UPE 도트를 권합니다.'}}else if(p=='h'){a='패드 회사 권장 피트 (안내가 없으면 전용 순수 PTFE)';b='단단하게 만든 도트 중에는 코팅 패드에 쓰지 말라고 적힌 제품이 있습니다. 상품 설명을 먼저 보세요.'}else{if(w=='f'){a='전용 유리 피트, 또는 빠른 쪽 PTFE';b='유리 피트는 멈추기 어려워집니다. 발로란트·CS2 위주라면 빠른 PTFE부터 써 보세요.'}else if(w=='s'){a='컨트롤형 PTFE (코어패드 CTRL 등)';b='같은 회사 일반형보다 조금 느리게 만든 제품입니다. 그래도 지나치면 피트보다 패드를 바꾸는 편이 효과가 큽니다.'}else if(w=='l'){a='모델 전용 PTFE 2벌 구성';b='한 벌은 남겨 두면 됩니다. 천을 자주 빨면 모래·먼지 때문에 닳는 것을 줄일 수 있습니다.'}else{a='모델 전용 PTFE 피트';b='가장 실패가 적습니다. 며칠은 길들이는 시간이 필요합니다.'}}o.innerHTML='<p><b>'+a+'</b></p><p>'+b+'</p><p>한 번 붙이는 데 <b>'+Math.round(c/n).toLocaleString()+'원</b>, 1년에 '+t+'번 갈면 약 <b>'+Math.round(c/n*t).toLocaleString()+'원</b>입니다.</p>'+(y=='y'?'<p><b>보증이 남았다면</b> 피트를 떼기 전에 제조사에 먼저 물어보세요.</p>':'')}['fp','fw','fg','fc','fn','fy'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<h2>언제 바꾸나</h2>
+<ul><li><b>움직임:</b> 패드를 빨았는데도 처음보다 걸리거나, 방향에 따라 느낌이 다를 때</li>
+<li><b>눈으로:</b> 둥글던 가장자리가 납작하고 날카로워졌을 때. 모래알이 박힌 자국이 보일 때</li>
+<li><b>소리:</b> 플라스틱 바닥이 긁히는 소리가 날 때. 이때는 바로 멈추세요</li></ul>
+<p>새 피트는 처음 며칠 느낌이 다릅니다. 코어패드는 길들이는 데 보통 며칠 걸린다고 안내합니다. 붙인 날 바로 감도를 바꾸지 마세요.</p>
+<h2>붙이는 법 (10~20분)</h2>
+<ol><li>마우스를 끄고 뒤집습니다.</li>
+<li>드라이어를 <b>약한 바람</b>으로 몇 초씩 끊어 쐽니다. 오래 쐬면 플라스틱이 휩니다.</li>
+<li>얇은 플라스틱 도구로 홈 끝을 들어 올립니다. 아래 접착층까지 모두 떼세요. 지슈라2 덱스처럼 <b>두 겹</b>인 모델은 한 겹이 남기 쉽고, 그러면 새 피트가 떠서 흔들립니다.</li>
+<li>남은 풀은 소독용 알코올로 닦고 완전히 말립니다. 조위는 이 단계가 가장 중요하다고 적었습니다.</li>
+<li>새 피트를 한 번에 맞춰 놓고, 평평한 책상에 마우스를 올려 고르게 누릅니다. 떼었다 다시 붙이면 접착력이 떨어집니다.</li></ol>
+<p>유리 피트는 떨어뜨리면 깨질 수 있습니다. 펄사는 금이 가면 그 마우스를 바로 쓰지 말라고 경고합니다. 접착제 제거제는 유리 피트의 접착층을 망가뜨리니 쓰지 마세요.</p>
+<h2>보증이 남았다면 먼저 물어보세요</h2>
+<p>2026년 5월 PC 게이머 보도입니다. 한 리뷰어가 레이저 바이퍼 V4 프로의 피트를 다른 회사 도트로 바꿨다가 유리 패드 몇 개에서 센서 문제를 겪었고, 레이저는 <b>원래 피트를 뗐다는 이유로 교환을 거절</b>했습니다. 통화 끝에 교환받기로 했고 레이저도 보증 기준을 더 분명히 하겠다고 했지만, 다음 사람도 같은 결과일지는 알 수 없습니다. 피트를 바꾼다고 보증이 모두 없어지는 것은 아니니, 떼기 전에 조건을 물어보면 됩니다. 기자가 가진 같은 마우스에서는 문제가 없어 원인도 밝혀지지 않았습니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>피트를 바꾸면 조준이 좋아지나요?</h3>
+<p>닳은 피트를 새것으로 바꾸면 걸림이 사라져 움직임이 고르게 됩니다. 멀쩡한 피트를 비싼 것으로 바꿔 실력이 는다는 근거는 찾지 못했습니다.</p>
+<h3>패드와 피트 중 무엇을 먼저 바꿔야 하나요?</h3>
+<p>패드를 빨아 보고, 그래도 걸리면 피트입니다. PTFE 피트는 새 패드보다 대체로 싸기 때문입니다. 천이 얼룩지고 일부만 반들거린다면 패드 차례입니다.</p>
+<h3>동그란 센서 주변 피트도 꼭 붙여야 하나요?</h3>
+<p>원래 있던 모델이라면 붙이는 것이 기본입니다. 빼면 닿는 면이 줄어 느낌이 달라집니다. 단, 센서 구멍을 절대 가리면 안 됩니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">값과 두께는 2026년 12월 17일에 확인했고 바뀔 수 있습니다. 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1224564" rel="noopener nofollow" target="_blank">펄사 유리 피트(컴퓨존)</a>, <a href="https://wallhack.com/ko-kr/products/wallhack-pro-uhmw-pe-mouse-skates" rel="noopener nofollow" target="_blank">월핵 UPE 도트</a>, <a href="https://m.ssg.com/item/itemView.ssg?itemId=1000726765690" rel="noopener nofollow" target="_blank">X-raypad U9 AIR(SSG)</a>, <a href="https://www.maxgaming.com/en/mouse-skates/skatez-ctrl-for-logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">코어패드 CTRL 지슈라2용·호환 모델</a>. 두께·소재: <a href="https://www.corepad.de/en/Corepad-Skatez-Logitech-Teflon-Mousefeet-Mouse-Feet-Hyperglides-Hyperglide/Corepad-Skatez-AIR-Logitech-G-PRO-X-SUPERLIGHT-Wireless.html" rel="noopener nofollow" target="_blank">코어패드 AIR</a>, <a href="https://techpowerup.com/review/corepad-skatez/2.html" rel="noopener nofollow" target="_blank">테크파워업 코어패드 리뷰</a>, <a href="https://akiba-pc.watch.impress.co.jp/docs/news/news/1655581.html" rel="noopener nofollow" target="_blank">X-raypad(아키바 PC 핫라인 2025-01-22)</a>, <a href="https://wallhack.com/blogs/posts/uhmwpe-vs-ptfe-mouse-skates-differences" rel="noopener nofollow" target="_blank">UPE와 PTFE 차이(월핵)</a>. 유리 패드·주의: PC 게이머 <a href="https://www.pcgamer.com/hardware/gaming-mice/qpad-obsidian-glass-mouse-pad-review/" rel="noopener nofollow" target="_blank">2026-02-17</a>·<a href="https://www.pcgamer.com/hardware/gaming-mice/replacing-the-viper-v4-pros-skates-gave-one-reviewer-some-razer-warranty-trouble-after-glass-pad-sensor-issues/" rel="noopener nofollow" target="_blank">2026-05-22(보증)</a>, <a href="https://techpowerup.com/review/razer-atlas/4.html" rel="noopener nofollow" target="_blank">테크파워업 아틀라스</a>, <a href="https://www.razer.com/kr-kr/gaming-mouse-mats/razer-atlas" rel="noopener nofollow" target="_blank">레이저</a>, <a href="https://zerkgamingmods.co.uk/wp-content/uploads/2022/01/Superglide-warning-and-manual.pdf" rel="noopener nofollow" target="_blank">펄사 유리 피트 설명서</a>, <a href="https://www.corsair.com/de/en/explorer/gamer/mouse-pads/glass-mouse-pad-vs-cloth-which-should-you-choose/" rel="noopener nofollow" target="_blank">커세어</a>, <a href="https://fantechworld.com/blogs/fantech-tips/glass-skates-vs-ptfe-skates-gaming-mouse-why" rel="noopener nofollow" target="_blank">판테크</a>, <a href="https://us.maxgaming.com/us/mouse-skates/x-raypad-obsidian-air-mouse-skates-universal-dots-d60mm" rel="noopener nofollow" target="_blank">X-raypad 옵시디언 에어(코팅 패드 금지)</a>. 도트 개수: <a href="https://www.inven.co.kr/board/it/2630/18651" rel="noopener nofollow" target="_blank">인벤 사용기 2026-07-10(제품 대여)</a>. 교체법: <a href="https://www.ifixit.com/Guide/Logitech+G+Pro+X+Superlight+Feet+Replacement/170073" rel="noopener nofollow" target="_blank">iFixit</a>, <a href="https://zowie.benq.eu/en-uk/knowledge/mouse/replace-skatez.html" rel="noopener nofollow" target="_blank">조위</a>, <a href="https://lethal.gg/products/corepad-skatez-ctrl-logitech-g-pro-x-superlight-2-dex" rel="noopener nofollow" target="_blank">두 겹 제거 안내</a>. 피트를 파는 회사의 설명이 많이 섞여 있어, 서로 다른 말을 하는 부분은 그대로 나란히 적었습니다. 프로 기록은 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0)를 직접 집계한 것이고, 제품을 직접 시험한 것은 아닙니다.</p>''')]
