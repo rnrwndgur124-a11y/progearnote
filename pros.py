@@ -8,9 +8,9 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 import datetime as _dt
 TODAY_G = (_dt.datetime.utcnow() + _dt.timedelta(hours=9)).strftime('%Y-%m-%d')
-FIELD_ORDER = ['creator', 'desk', 'tech']
+FIELD_ORDER = ['streamer', 'creator', 'desk', 'tech']
 ARCHIVED = ['golf', 'books', 'sports', 'beauty', 'fashion', 'study', 'work', 'music']  # 2026-12-15 사이트에서 내림, data/pros_archive/
-FIELD_COLOR = {'desk': '#2b59c3', 'tech': '#6b3fd6', 'golf': '#1f8a4c', 'books': '#7a4ce0', 'sports': '#e05a1f', 'beauty': '#e0467a', 'fashion': '#222', 'study': '#1f6fe0', 'creator': '#e0a21f', 'work': '#0f8f9a', 'music': '#b8325a'}
+FIELD_COLOR = {'streamer': '#9146ff', 'desk': '#2b59c3', 'tech': '#6b3fd6', 'golf': '#1f8a4c', 'books': '#7a4ce0', 'sports': '#e05a1f', 'beauty': '#e0467a', 'fashion': '#222', 'study': '#1f6fe0', 'creator': '#e0a21f', 'work': '#0f8f9a', 'music': '#b8325a'}
 
 
 def esc(s):
@@ -34,6 +34,11 @@ def load_fields():
 
 LINKS = _load('pros_links.json')   # 검색어 -> link.coupang.com
 IMGS = _load('pros_img.json')      # 검색어 -> 상품 이미지
+try:   # 쿠팡 공식 API로 확인한 상품(사진·가격), 7일 넘은 건 안 씀
+    _cut = (_dt.date.today() - _dt.timedelta(days=7)).isoformat()
+    CAPI = {k: v for k, v in json.load(open(os.path.join(HERE, 'data', 'coupang_api.json'), encoding='utf-8')).items() if v.get('ok') and v.get('p') and v.get('u') and v.get('d', '') >= _cut}
+except Exception:
+    CAPI = {}
 
 
 def ga(name):
@@ -48,6 +53,12 @@ def initial(p):
 
 
 def buy_btn(q):
+    c = CAPI.get(q)
+    if c:
+        try: pr = f"{int(float(c['p'])):,}원"
+        except Exception: pr = ''
+        return (f"<div class='cpp'><b>{pr}</b>{'<span class=rk>🚀 로켓배송</span>' if c.get('r') else ''}<small>{c['d'][5:].replace('-', '/')} 쿠팡 조회가 · 바뀔 수 있음</small></div>"
+                f'<a class="buy" href="{html.escape(c["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격·재고 확인<span aria-hidden="true">↗</span></a>')
     u = LINKS.get(q)
     if not u:
         return ''
@@ -56,7 +67,7 @@ def buy_btn(q):
 
 def item_card(it, root, person=None, field=None):
     cat, name, note, q, fit = (it + ['', '', '', '', ''])[:5]
-    img = IMGS.get(q)
+    img = (CAPI.get(q) or {}).get('i') or IMGS.get(q)
     pic = f"<img class='pi' src='{esc(img)}' alt='{esc(name)}' loading='lazy' referrerpolicy='no-referrer'>" if img else f"<div class='pi ph'>{esc(cat)}</div>"
     who = (f"<a class='pw' href='{root}pro/{field}/{person['slug']}/'>{esc(person['name'])}</a><span class='vb'>✔ 실사용 출처 · {esc(person['src']['date'][:7])}</span>") if person else ''
     return f"<div class='pcard'>{pic}<div class='pb'>{who}<span class='pcat'>{esc(cat)}</span><b>{esc(name)}</b>{f'<span class=pn2>{esc(note)}</span>' if note else ''}{f'<span class=fit>👤 {esc(fit)}</span>' if fit else ''}{buy_btn(q)}</div></div>"
@@ -152,7 +163,7 @@ def pages(shell, write, root, origin):
                     f"<p class='psum'>{esc(p['summary'])}</p>{src_badge(p['src'])}<p class='mut'>정리 · 프로장비노트 편집팀 · 출처 확인일 {esc(p.get('checked', '2026-12-15'))} · 쿠팡 링크는 같은 모델 검색 결과로 연결되며 판매 상품의 세부 사양·세대는 다를 수 있습니다.</p>"
                     f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} 쓴 장비 {len(p['items'])}가지</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{cards}</div></section>"
                     f"{guide_cards(p['slug'], root)}<section class='sec'>{NOTICE}</section></main>")
-            kind = {'creator': '촬영·녹음 장비', 'desk': '책상·PC 장비', 'tech': '태블릿·전자기기'}.get(fd, '쓰는 장비')
+            kind = {'streamer': '게이밍 장비', 'creator': '촬영·녹음 장비', 'desk': '책상·PC 장비', 'tech': '태블릿·전자기기'}.get(fd, '쓰는 장비')
             title = f"{p['name']}({p['en']}) {kind} — {', '.join(it[1] for it in p['items'][:2])} | 프로장비노트"
             desc = f"{p['name']} {p['role']}. {names} 등 {len(p['items'])}가지. 출처: {p['src']['outlet']} ({p['src']['date']})."
             write(path, shell(title, desc, path, body))

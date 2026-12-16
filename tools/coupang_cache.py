@@ -7,6 +7,13 @@ import coupang_api as C
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LINKS = json.load(open(os.path.join(ROOT, 'data', 'coupang.json'), encoding='utf-8'))
+import glob as _glob
+for _f in sorted(_glob.glob(os.path.join(ROOT, 'data', 'pros', '*.json'))):   # 인물(스트리머·유튜버 등) 장비도 같이
+    for _p in json.load(open(_f, encoding='utf-8')).get('people', []):
+        for _it in _p.get('items', []):
+            _q = (_it + ['', '', '', ''])[3]
+            if _q and len(re.findall(r'[A-Za-z]', _q)) >= 3 and _q not in LINKS:
+                LINKS[_q] = ''
 OUTP = os.path.join(ROOT, 'data', 'coupang_api.json')
 try: OUT = json.load(open(OUTP, encoding='utf-8'))
 except Exception: OUT = {}
