@@ -9,7 +9,7 @@ import build as B
 def model(p):
     n = re.sub(r'^(logitech)(gpro|pro|g)+', r'logitechgpro', B.norm(p['gear']['mouse']['full']))
     if re.search(r'x2superstrike', n): return '슈퍼스트라이크'
-    if 'x3superstrike' in n: return 'PRO X3 SUPERSTRIKE(미확인)'
+    if 'x3superstrike' in n: return '슈퍼스트라이크 3(PRO X3)'
     if 'superlight' in n and n.startswith('logitech'):
         if 'dex' in n: return '지슈라2 DEX'
         if '2c' in n: return '지슈라 2c'

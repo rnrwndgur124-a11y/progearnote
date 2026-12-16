@@ -1929,7 +1929,7 @@ GUIDES += [
 <tr><td>가장 가벼운 바이퍼</td><td>바이퍼 V4 프로</td><td>239,000원(3월 공식가)</td></tr>
 <tr><td>클릭 깊이를 직접 정하고 싶다</td><td>슈퍼스트라이크</td><td>259,000원(2월 출시가)</td></tr></table>
 <p class="mut">표는 출발점일 뿐이고, 손 크기와 잡는 법에 맞는지가 먼저입니다. 위 세 개는 2026년 12월 16일 쿠팡 표시가입니다. 아래 두 개는 출시 무렵 가격이라 지금은 다를 수 있습니다.</p>
-<p><b>슈퍼스트라이크</b>는 버튼이 눌리는 깊이를 조절하고 진동으로 클릭 느낌을 만드는 마우스입니다. 테크레이더는 발상을 높이 사면서도 이 진동 클릭에는 아직 완전히 설득되지 않았다고 했고, 왼손용이 없다는 점과 비싼 값을 단점으로 꼽았습니다. 톰스가이드도 가볍게 즐기는 사람은 이득을 못 볼 수 있다고 봤습니다.</p>
+<p><b>슈퍼스트라이크</b>는 버튼이 눌리는 깊이를 조절하고 진동으로 클릭 느낌을 만드는 마우스입니다. 2026년 9월에 59g짜리 <b>PRO X3</b>도 나왔는데, 무엇이 달라졌는지는 <a href="/report/pro-gear-generation-shift-2026/">프로 장비 세대교체</a>에 적었습니다. 테크레이더는 발상을 높이 사면서도 이 진동 클릭에는 아직 완전히 설득되지 않았다고 했고, 왼손용이 없다는 점과 비싼 값을 단점으로 꼽았습니다. 톰스가이드도 가볍게 즐기는 사람은 이득을 못 볼 수 있다고 봤습니다.</p>
 <p><b>바이퍼 V4 프로</b>는 49g이고 1,000Hz에서 180시간을 쓴다고 안내됩니다. 인벤과 퀘이사존 모두 비싼 값을 지적했고, 톰스가이드 리뷰를 소개한 기사에는 클릭 소리가 크다는 내용도 있습니다. <b>바이퍼 V3 프로 SE와 11만 원 넘게 차이가 나는데, 프로 기록만으로는 그만큼 더 잘 맞는다고 말할 근거가 없습니다.</b></p>
 <h2>자주 묻는 질문</h2>
 <p><b>Q. 한국 발로란트 선수는 무엇을 쓰나요?</b> 2025년 이후 확인된 한국 선수는 9명뿐이라 순위를 내기에는 적습니다. 다섯 명이 바이퍼 V3 프로, <a href="/val/hyunmin/">HYUNMIN</a>이 바이퍼 V4 프로, <a href="/val/t3xture/">t3xture</a>가 지슈라2, <a href="/val/mako/">MaKo</a>가 데스애더 V3 프로, Kaoru가 램주 마야입니다.</p>
@@ -1937,7 +1937,7 @@ GUIDES += [
 <p><b>Q. 지슈라 1세대를 지금 새로 사도 되나요?</b> 2020년 제품이라 같은 크기의 지슈라2를 먼저 보세요. 이미 쓰고 있다면 바꿀 필요는 없습니다.</p>
 <p><b>Q. 손이 작으면요?</b> 무게보다 길이와 폭을 먼저 보세요. <a href="/mouse-size/">손 크기로 마우스 찾기</a>에 손 길이를 넣으면 크기가 맞는 모델을 추려 줍니다.</p>
 <h2>집계 방법과 자료</h2>
-<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-03~2026-12-14 확인분). "G Pro X Superlight"와 "G PRO SUPERLIGHT"처럼 표기만 다른 이름은 합쳤고, 수신기만 다른 4K·8K 표기도 합쳤고, 지슈라2 DEX처럼 모양이 다른 모델은 따로 셌습니다. 프로나 하이퍼스피드 표시 없이 "Viper V3"로만 적힌 2명은 어느 모델인지 알 수 없어 1위에 넣지 않았습니다. 이름이 PRO X3 SUPERSTRIKE로 적힌 2명은 제품을 확인하지 못해 슈퍼스트라이크에 넣지 않았습니다. 은퇴·휴식 중인 선수 8명 안팎이 섞여 있습니다. 무게는 제조사 표기이며 V4 프로는 인벤·퀘이사존 확인값입니다. 제품 자료: <a href="https://www.techradar.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 슈퍼스트라이크(2026-05-30)</a>, <a href="https://www.tomsguide.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">톰스가이드 슈퍼스트라이크(2026-02-10)</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">슈퍼스트라이크 국내 출시가(2026-02-12)</a>, <a href="https://www.inven.co.kr/webzine/news/?news=314723" rel="noopener nofollow" target="_blank">인벤 바이퍼 V4 프로(2026-03-25)</a>, <a href="https://quasarzone.com/bbs/qc_qsz/views/2097957" rel="noopener nofollow" target="_blank">퀘이사존 바이퍼 V4 프로</a>, <a href="https://www.autodaily.co.kr/news/articleView.html?idxno=545564" rel="noopener nofollow" target="_blank">엠투데이(2026-07-08)</a>. 프로장비노트가 마우스를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 발로란트 선수 기록을 직접 집계했습니다(2026-12-16 수집, 2025-01-03~2026-12-14 확인분). "G Pro X Superlight"와 "G PRO SUPERLIGHT"처럼 표기만 다른 이름은 합쳤고, 수신기만 다른 4K·8K 표기도 합쳤고, 지슈라2 DEX처럼 모양이 다른 모델은 따로 셌습니다. 프로나 하이퍼스피드 표시 없이 "Viper V3"로만 적힌 2명은 어느 모델인지 알 수 없어 1위에 넣지 않았습니다. PRO X3 SUPERSTRIKE를 쓰는 2명은 2026년 9월에 나온 다음 세대 제품이라 슈퍼스트라이크(PRO X2)에 넣지 않았습니다. 은퇴·휴식 중인 선수 8명 안팎이 섞여 있습니다. 무게는 제조사 표기이며 V4 프로는 인벤·퀘이사존 확인값입니다. 제품 자료: <a href="https://www.techradar.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 슈퍼스트라이크(2026-05-30)</a>, <a href="https://www.tomsguide.com/computing/mice/logitech-g-pro-x2-superstrike-review" rel="noopener nofollow" target="_blank">톰스가이드 슈퍼스트라이크(2026-02-10)</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">슈퍼스트라이크 국내 출시가(2026-02-12)</a>, <a href="https://www.inven.co.kr/webzine/news/?news=314723" rel="noopener nofollow" target="_blank">인벤 바이퍼 V4 프로(2026-03-25)</a>, <a href="https://quasarzone.com/bbs/qc_qsz/views/2097957" rel="noopener nofollow" target="_blank">퀘이사존 바이퍼 V4 프로</a>, <a href="https://www.autodaily.co.kr/news/articleView.html?idxno=545564" rel="noopener nofollow" target="_blank">엠투데이(2026-07-08)</a>. 프로장비노트가 마우스를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
 
 GUIDES += [
@@ -2100,4 +2100,105 @@ GUIDES += [
 <h2>집계 방법과 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 감도는 감도 확인일, 무게는 장비 확인일을 기준으로 했습니다. 한 선수는 가장 최근 기록으로 한 번만 셌습니다. 거리 계산식은 360×2.54÷(DPI×감도×게임별 회전 값)이고, 회전 값은 발로란트 0.07, CS2·에이펙스 0.022, 오버워치 2 0.0066입니다(<a href="https://miniwebtool.com/game-sensitivity-converter/" rel="noopener nofollow" target="_blank">미니웹툴</a>). 한 바퀴 8cm보다 짧거나 150cm보다 긴 기록은 잘못 적힌 것으로 보고 발로란트 1명, CS2 4명을 뺐습니다. 레인보우 식스의 eDPI는 같은 방법으로 17명을 뺀 61명 값이라 참고만 하세요. 감도 배율: <a href="https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/6kY6b5JByBY3P6vQWWinla/fov-and-input-sensitivity" rel="noopener nofollow" target="_blank">유비소프트 안내</a>.</p>
 <p class="mut">무게는 마우스가 확인된 651명 중 453명(69.6%)만 알아냈습니다. 나머지 198명은 제품이 너무 다양하거나 수치를 확인하지 못해 뺐고, 그중에는 아주 가벼운 소량 생산 마우스가 많아 실제 평균은 조금 더 낮을 수 있습니다. 에이펙스는 67명 중 29명만 확인돼 특히 그렇습니다. 무게는 제조사 표기이고, 램주 쏜·아틀란티스·아틀란티스 미니와 엔드게임기어 OP1 8K는 <a href="https://techpowerup.com/review/lamzu-thorn/2.html" rel="noopener nofollow" target="_blank">테크파워업</a> 실측값입니다. 앞서 낸 발로란트 마우스 리포트(143명, 중앙값 60g)보다 17명을 더 확인해 중앙값이 58g으로 바뀌었습니다. 은퇴하거나 쉬는 선수도 조금 섞여 있습니다. 실험: <a href="https://ar5iv.labs.arxiv.org/html/2203.12050" rel="noopener nofollow" target="_blank">엔비디아 연구진 논문(2022)</a>. 다른 의견: <a href="https://dotesports.com/valorant/news/best-valorant-sensitivity-settings-dpi" rel="noopener nofollow" target="_blank">닷이스포츠(2025-12)</a>. 가격: <a href="https://fallcent.com/product/?product_id=200660649&amp;item_id=583605884" rel="noopener nofollow" target="_blank">폴센트 QcK Heavy(2026-12-16)</a>, 크기: <a href="https://prod.danawa.com/info/?pcode=2123376" rel="noopener nofollow" target="_blank">다나와</a>. 프로장비노트가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]
+
+GUIDES += [
+    dict(slug='pro-gear-generation-shift-2026', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='monitor', slots=['mouse', 'keyboard', 'headset', 'pad', 'monitor'], date='2026-12-16',
+         title='프로 장비 세대교체 — 2년 새 비중이 크게 늘어난 제품 8개, 줄어든 제품 8개',
+         desc='다섯 게임 프로의 2024년 기록(618명)과 2026년 기록(259명)을 직접 비교했습니다. 늘어난 1위는 조위 XL2566X+, 줄어든 1위는 지슈라 1세대. 지금 쓰는 장비를 바꿔야 할지도 정리했습니다.',
+         kw='프로게이머 장비 변화, 프로 장비 교체, 프로게이머 마우스 2026, XL2566X+ 프로, 슈퍼스트라이크 프로, 아티산 제로 프로, 우팅 80HE 프로, 지슈라 1세대 바꿔야 하나',
+         links=[('now/', '최근 2년 프로 장비 순위'), ('trend/', '연도별 장비 트렌드'), ('report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'), ('report/cs2-pro-keyboard-brand-share/', 'CS2 프로 키보드 순위'), ('report/pro-mouse-weight-sensitivity/', '게임별 프로 무게·감도'), ('compare/zowie-xl2566k-vs-zowie-xl2546x/', 'XL2566K vs XL2546X'), ('pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트')],
+         buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', '2026-12-16 롯데ON 77,100원', '아티산 닌자 FX 제로 소프트', '적은 돈으로 요즘 프로 쪽에 맞춰 보고 싶은 사람'],
+               ['모니터', '벤큐 조위 XL2566X+', '400Hz · DyAc 2 · 2026-12-16 쿠팡 1,087,000원', '벤큐 조위 XL2566X+', '발로란트·CS2에서 프레임이 400 가까이 나오는 사람'],
+               ['키보드', '로지텍 PRO X TKL RAPID', '자석축 · 방향키 있음 · 2026-12-16 쿠팡 199,500원(화이트)', '로지텍 PRO X TKL RAPID', '방향키 있는 자석축을 국내 정식 제품으로 사고 싶은 사람'],
+               ['마우스', '로지텍 PRO X2 SUPERSTRIKE', '61g · 클릭 깊이 조절 · 2026-10-22 다나와 최저 259,000원', '로지텍 PRO X2 SUPERSTRIKE', '지슈라 모양 그대로 클릭 방식만 바꾸고 싶은 사람'],
+               ['마우스', '로지텍 PRO X3 SUPERSTRIKE', '59g · 배터리 135시간 표기 · 2026-12-16 하이마트 279,000원', '로지텍 PRO X3 SUPERSTRIKE', '슈퍼스트라이크를 새로 사면서 배터리가 걱정인 사람'],
+               ['키보드', '우팅 80HE', '방향키 있음 · 8,000Hz · 해외구매 348,000원(2026-09-27 다나와, 배송비 포함)', '우팅 80HE', '키마다 세밀하게 맞추며 오래 쓸 사람'],
+               ['헤드셋', '하이퍼엑스 클라우드 3 (유선)', '2026-12-16 HP 공식몰 119,000원', '하이퍼엑스 클라우드 3', '쓰던 클라우드 2가 고장 난 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>2024년과 2026년에 확인된 프로 기록을 비교하면, 비중이 가장 크게 늘어난 제품은 조위 XL2566X+ 모니터이고 가장 크게 줄어든 제품은 로지텍 지슈라 1세대입니다.</b> 그런데 늘어난 제품을 게임별로 나눠 보면 이야기가 달라집니다. XL2566X+는 발로란트와 CS2에서만 크게 늘었고, 에이펙스와 오버워치 2에서는 한 명도 없습니다. <b>내가 하는 게임에서도 늘었는지부터 보세요.</b></p>
+<table class="gtab"><tr><th>늘어난 제품</th><th>2024년</th><th>2026년</th><th>차이</th></tr>
+<tr><td><b>조위 XL2566X+</b> (모니터)</td><td>0.1%</td><td><b>13.9%</b><br>29명</td><td><b>+13.8</b></td></tr>
+<tr><td><b>아티산 제로</b> (패드)</td><td>11.4%</td><td><b>22.1%</b><br>49명</td><td><b>+10.7</b></td></tr>
+<tr><td><b>슈퍼스트라이크</b> (마우스)</td><td>출시 전</td><td><b>10.7%</b><br>27명</td><td><b>+10.7</b></td></tr>
+<tr><td><b>우팅 80HE</b> (키보드)</td><td>1.5%</td><td><b>10.3%</b><br>24명</td><td><b>+8.9</b></td></tr>
+<tr><td>로지텍 PRO X TKL RAPID (키보드)</td><td>0%</td><td>5.6%<br>13명</td><td>+5.6</td></tr>
+<tr><td>레이저 바이퍼 V4 프로 (마우스)</td><td>0%</td><td>4.8%<br>12명</td><td>+4.8</td></tr>
+<tr><td>조위 XL2586X 계열 (모니터)</td><td>0.5%</td><td>4.8%<br>10명</td><td>+4.3</td></tr>
+<tr><td>램주 마야 X (마우스)</td><td>0.2%</td><td>3.6%<br>9명</td><td>+3.4</td></tr></table>
+<table class="gtab"><tr><th>줄어든 제품</th><th>2024년</th><th>2026년</th><th>차이</th></tr>
+<tr><td><b>로지텍 지슈라 1세대</b> (마우스)</td><td>24.5%</td><td>8.7%<br>22명</td><td><b>-15.8</b></td></tr>
+<tr><td><b>하이퍼엑스 클라우드 2 유선</b> (헤드셋)</td><td>23.6%</td><td>11.2%<br>24명</td><td><b>-12.4</b></td></tr>
+<tr><td><b>조위 XL2546K</b> (모니터)</td><td>20.3%</td><td>10.6%<br>22명</td><td><b>-9.8</b></td></tr>
+<tr><td>조위 XL2546 (모니터)</td><td>12.2%</td><td>2.9%<br>6명</td><td>-9.3</td></tr>
+<tr><td>하이퍼엑스 클라우드 2 무선 (헤드셋)</td><td>5.9%</td><td>0.5%<br>1명</td><td>-5.5</td></tr>
+<tr><td>로지텍 G640 (패드)</td><td>7.0%</td><td>3.2%<br>7명</td><td>-3.8</td></tr>
+<tr><td>하이퍼엑스 얼로이 오리진 (키보드)</td><td>4.9%</td><td>1.3%<br>3명</td><td>-3.6</td></tr>
+<tr><td>로지텍 G740 (패드)</td><td>4.3%</td><td>0.9%<br>2명</td><td>-3.4</td></tr></table>
+<p class="mut">발로란트·CS2·에이펙스·오버워치 2·레인보우 식스 프로의 사용률(%)이고, 차이는 퍼센트포인트입니다. 해마다 게임별 인원이 달라서 2024년 값은 2026년의 게임 비율에 맞춰 다시 계산했습니다. 줄어든 폭만 보면 지슈라2(-5.4)와 XL2566K(-5.3)도 크지만, 우연일 수 있는 범위라 아래에 따로 적었습니다. 반올림 때문에 차이가 0.1쯤 어긋나 보이는 줄이 있습니다. 부위마다 이름이 적힌 선수 수가 달라 2026년은 모니터 208명, 헤드셋 214명, 패드 222명, 키보드 232명, 마우스 252명이 기준입니다.</p>
+<p><b>표를 읽을 때 주의할 점.</b> 선수 기록은 장비를 바꿨을 때 고쳐지는 경우가 많습니다. 그래서 2026년 값에는 새 제품이 실제보다 많이 잡혔을 수 있고, 게임 비율을 맞춰도 이 치우침은 사라지지 않습니다. 사용률이 올랐다는 것이 성능이 더 좋다거나 살 값어치가 있다는 뜻도 아닙니다.</p>
+<h2>같은 '유행'이 아니다: 게임마다 다르게 늘었다</h2>
+<table class="gtab"><tr><th>2026년 사용</th><th>발로<br>란트</th><th>CS2</th><th>에이<br>펙스</th><th>오버<br>워치 2</th><th>레식</th></tr>
+<tr><td>XL2566X+</td><td><b>15</b>/64</td><td><b>12</b>/68</td><td>0/29</td><td>0/19</td><td>2/28</td></tr>
+<tr><td>슈퍼스트라이크</td><td><b>12</b>/67</td><td>7/68</td><td>0/33</td><td>1/41</td><td><b>7</b>/43</td></tr>
+<tr><td>아티산 제로</td><td><b>18</b>/60</td><td>7/63</td><td>4/29</td><td><b>8</b>/36</td><td><b>12</b>/34</td></tr>
+<tr><td>우팅 80HE</td><td><b>9</b>/66</td><td>5/66</td><td>2/27</td><td>4/34</td><td>4/39</td></tr>
+<tr><td>PRO X TKL RAPID</td><td>0/66</td><td><b>11</b>/66</td><td>0/27</td><td>1/34</td><td>1/39</td></tr></table>
+<p class="mut">그 장비를 쓰는 선수 / 그 부위가 적힌 선수.</p>
+<ul><li><b>PRO X TKL RAPID를 쓰는 선수는 CS2에 몰려 있습니다.</b> 13명 중 11명이 CS2이고, 발로란트는 66명 중 한 명도 없습니다. CS2에 더 잘 맞는 키보드라는 뜻은 아닙니다.</li>
+<li><b>아티산 제로는 CS2에서 약합니다.</b> 2024년 8.8%에서 11.1%로 조금 늘었을 뿐입니다. 레식은 30명 중 4명에서 34명 중 12명, 오버워치 2는 43명 중 0명에서 36명 중 8명이 됐습니다.</li>
+<li><b>다섯 게임 모두에서 쓰는 선수가 나온 것은 이 표에서 우팅 80HE와 아티산 제로뿐입니다.</b> 나머지는 두세 게임에 몰려 있습니다.</li></ul>
+<h2>바뀌었다고 말하기 어려운 제품</h2>
+<p>새 제품 소식만 보면 다 바뀐 것 같지만, 자리를 지킨 장비도 많습니다. 아래는 2년 차이가 우연히 생길 수 있는 범위 안에 있는 제품입니다. "하나도 안 변했다"가 아니라 "변했다고 말할 만큼 뚜렷하지 않다"는 뜻입니다.</p>
+<table class="gtab"><tr><th>제품</th><th>2024년</th><th>2025년</th><th>2026년</th></tr>
+<tr><td><b>우팅 60HE 계열</b></td><td>26.7%</td><td>26.9%</td><td><b>23.7%</b></td></tr>
+<tr><td>지슈라2</td><td>19.3%</td><td>21.6%</td><td>13.9%</td></tr>
+<tr><td>조위 XL2566K</td><td>18.3%</td><td>16.7%</td><td>13.0%</td></tr>
+<tr><td>바이퍼 V3 프로</td><td>6.1%</td><td><b>10.0%</b></td><td>5.6%</td></tr>
+<tr><td>조위 G-SR 패드 계열</td><td>10.7%</td><td>9.6%</td><td>10.4%</td></tr>
+<tr><td>스틸시리즈 QcK Heavy</td><td>7.7%</td><td>5.2%</td><td>7.7%</td></tr>
+<tr><td>로지텍 PRO X 헤드셋(1세대)</td><td>8.2%</td><td>7.5%</td><td>8.9%</td></tr></table>
+<p><b>우팅 60HE는 80HE가 늘었는데도 여전히 키보드 1위입니다.</b> 지슈라2는 5.4포인트 줄었지만 2026년에도 35명으로 마우스 1위이고, CS2에서는 68명 중 21명이 씁니다. <b>바이퍼 V3 프로는 2025년에 올랐다가 2026년에 내려왔습니다.</b> 1년 반짝한 숫자만 보고 "대세"라고 부르면 틀리기 쉽습니다.</p>
+<h2>옛 제품군과 새 제품군의 비중</h2>
+<p>서로 다른 선수들의 비율이라, 한 제품이 다른 제품을 직접 대신했는지는 알 수 없습니다. 묶음으로 볼 때 비중이 어떻게 달라졌는지만 보세요.</p>
+<p><b>마우스: 같은 크기 안에서 세대가 바뀌었습니다.</b> 지슈라 1세대·지슈라2·슈퍼스트라이크(PRO X2)·슈퍼스트라이크 3(PRO X3)은 로지텍이 밝힌 크기가 모두 125×63.5×40mm입니다. 이 네 모델을 합치면 43.8%에서 34.9%로 줄었습니다. 1세대가 15.8포인트 빠진 것에 비하면 묶음 전체는 덜 줄었습니다.</p>
+<p><b>모니터: 조위의 K 모델이 줄고 X 모델이 늘었습니다.</b> 이름에 K가 붙은 세 모델(XL2566K·XL2546K·XL2540K)은 45.1%에서 28.4%로 줄었고, X가 붙은 새 모델들은 1.7%에서 22.1%로 늘었습니다. 조위 전체는 66.8%에서 57.7%가 됐습니다.</p>
+<p><b>헤드셋: 클라우드 2가 줄어든 만큼 클라우드 3이 늘지는 않았습니다.</b> 클라우드 2 계열은 29.5%에서 11.7%로 17.8포인트 줄었는데, 클라우드 3 계열은 8.0%에서 13.6%로 5.6포인트만 늘었습니다. 나머지는 여러 브랜드로 흩어졌습니다.</p>
+<h2>12월에 장비 기록이 바뀐 발로란트 선수 8명</h2>
+<p>위 표는 그해에 확인된 서로 다른 선수들을 비교한 값입니다. 한 사람이 무엇에서 무엇으로 바꿨는지는 우리가 12월 1일부터 매일 저장한 기록에서만 볼 수 있습니다. 12월 15일까지 발로란트 선수 8명의 기록이 바뀌었습니다.</p>
+<table class="gtab"><tr><th>선수<br>(예전 기록)</th><th>마우스</th><th>모니터</th></tr>
+<tr><td><a href="/val/zander/">Zander</a><br>(2021-10)</td><td>지슈라 → <b>슈퍼스트라이크</b></td><td>XL2546K → <b>XL2566X+</b></td></tr>
+<tr><td><a href="/val/marteen/">marteen</a><br>(2024-01)</td><td>지슈라 → <b>슈퍼스트라이크</b></td><td>예전 기록 없음</td></tr>
+<tr><td><a href="/val/kingg/">kiNgg</a><br>(2022-07)</td><td>지슈라 → 바이퍼 V3 프로</td><td>그대로(ASUS VG259QM)</td></tr>
+<tr><td><a href="/val/cryocells/">Cryocells</a><br>(2022-08)</td><td>지슈라 → WL마우스 비스트 X V2</td><td>XL2546 → XL2566X</td></tr>
+<tr><td><a href="/val/hyunmin/">HYUNMIN</a><br>(2025-03)</td><td>바이퍼 V3 프로 → 바이퍼 V4 프로</td><td>예전 기록 없음</td></tr>
+<tr><td><a href="/val/cloud/">Cloud</a><br>(2021-07)</td><td>G PRO 무선 → 지슈라2</td><td>XL2540 → <b>XL2566X+</b></td></tr>
+<tr><td><a href="/val/d4v41/">d4v41</a><br>(2026-03)</td><td>지슈라2 → 백시 NP-01S V2 무선</td><td>XL2566K → <b>XL2566X+</b></td></tr>
+<tr><td><a href="/val/valyn/">valyn</a><br>(2024-12)</td><td>그대로(지슈라2)</td><td>그대로(XL2566K)</td></tr></table>
+<ul><li><b>마우스가 달라진 7명 중 4명은 예전 기록이 지슈라 1세대였습니다.</b> 새 기록은 세 제품으로 갈렸습니다.</li>
+<li><b>마우스패드는 8명 모두 예전 기록과 다르고, 그중 5명의 새 기록이 펄사 제품입니다.</b> 다섯 게임 전체에서도 펄사 패드는 0.5%에서 5.4%로 늘었습니다.</li>
+<li><b>키보드는 7명이 달라졌는데 새 모델이 여섯 가지입니다.</b> 우팅 80HE만 두 명입니다.</li></ul>
+<p class="mut">조심할 점: 예전 기록이 2021~2022년인 선수가 절반입니다. 12월에 한꺼번에 샀다는 뜻이 아니라, 몇 년 사이 바뀐 것이 12월에 기록으로 올라온 것입니다. 실제로 언제 바꿨는지는 확인되지 않습니다.</p>
+<h2>내 장비, 바꿔야 할까</h2>
+<div class="armchk"><label>지금 쓰는 장비 <select id="gs"></select></label><div id="gr" aria-live="polite"></div></div>
+<script>(function(){var D=[['지슈라 1세대','24.5','15.2','8.7','22명','고장이 없으면 그대로 쓰세요. 많이 줄었어도 올해 확인된 프로 22명이 씁니다. 클릭이 두 번 눌리거나 배터리가 하루를 못 버틸 때가 바꿀 때입니다.'],['지슈라2','19.3','21.6','13.9','35명','바꿀 이유가 없습니다. 2026년에도 마우스 1위입니다.'],['바이퍼 V3 프로','6.1','10.0','5.6','14명','그대로 쓰세요. V4 프로는 같은 계열에서 5g 가벼운 모델입니다.'],['우팅 60HE 계열','26.7','26.9','23.7','55명','바꿀 이유가 없습니다. 키보드 1위입니다. 방향키가 꼭 필요할 때만 80HE를 보세요.'],['하이퍼엑스 얼로이 오리진','4.9','1.9','1.3','3명','키가 눌린 깊이를 재지 못하는 키보드입니다. 멈춰 쏘기가 중요한 게임을 한다면 자석축으로 바꿀 때 차이를 느끼기 쉽습니다.'],['클라우드 2','23.6','17.8','11.2','24명','소리와 마이크가 멀쩡하면 그대로 쓰세요. 헤드셋 중에는 2026년에도 가장 많습니다.'],['XL2546K','20.3','12.6','10.6','22명','240Hz 모니터입니다. 지금 화면에 불만이 없으면 그대로 쓰세요. 게임 프레임이 240을 한참 넘을 때만 360~400Hz를 볼 이유가 생깁니다.'],['XL2566K','18.3','16.7','13.0','27명','그대로 쓰세요. 프로세팅스도 XL2566K 사용자는 급히 바꿀 필요가 없다고 봤습니다.'],['144Hz 모니터','집계 안 함','','','','프로 기록에서 거의 사라진 주사율입니다. 그래도 1백만 원짜리까지 갈 필요는 없습니다. 컴퓨터가 200프레임을 넘긴다면 240Hz대부터 보세요.'],['로지텍 G640','7.0','3.2','3.2','7명','천 패드는 닳습니다. 가운데가 반들거리면 바꿀 때입니다. 같은 걸 다시 사도 되고, 요즘 프로 쪽을 따르려면 아티산 제로입니다.']],s=document.getElementById('gs'),r=document.getElementById('gr');s.innerHTML=D.map(function(d,i){return '<option value="'+i+'">'+d[0]+'</option>'}).join('');function k(){var d=D[+s.value];r.innerHTML=(d[2]?'<p>사용률 2024년 <b>'+d[1]+'%</b> → 2025년 <b>'+d[2]+'%</b> → 2026년 <b>'+d[3]+'%</b> ('+d[4]+')</p>':'')+'<p>'+d[5]+'</p>'}s.addEventListener('change',k);k()})()</script>
+<h2>새로 산다면: 돈 쓰는 순서</h2>
+<table class="gtab"><tr><th>이런 상황</th><th>고를 것</th><th>값</th></tr>
+<tr><td><b>1.</b> 패드가 닳았거나 사은품 패드를 쓴다</td><td><b>아티산 제로 소프트</b></td><td>77,100원</td></tr>
+<tr><td><b>2.</b> 일반 키보드로 발로란트·CS2를 한다</td><td><b>PRO X TKL RAPID</b></td><td>199,500원</td></tr>
+<tr><td><b>3.</b> 마우스가 고장 났고 지슈라 모양이 좋다</td><td>슈퍼스트라이크(X2·X3)</td><td>259,000~<br>279,000원</td></tr>
+<tr><td><b>4.</b> 프레임이 400 가까이 나온다</td><td>조위 XL2566X+</td><td>1,087,000원</td></tr></table>
+<p class="mut">아티산·XL2566X+·TKL RAPID는 2026년 12월 16일, 슈퍼스트라이크는 X2가 10월 22일 다나와 최저가, X3가 12월 16일 하이마트 표시가입니다. X3는 그날 하이마트에 일시 품절 문구가 함께 떠 있었습니다.</p>
+<p><b>아티산 제로</b>가 첫 번째인 이유는 값 때문입니다. 이 표에서 유일하게 10만 원 아래이고, 다섯 게임 모두에서 쓰는 선수가 있습니다. 단점은 판매자마다 값이 크게 다르고, 천 패드라 언젠가 다시 사야 한다는 점입니다.</p>
+<p><b>슈퍼스트라이크</b>는 버튼을 실제로 딸깍 누르는 대신 눌린 깊이를 재고 진동으로 클릭 느낌을 냅니다. 2026년 9월에 나온 다음 세대(PRO X3)는 59g으로 2g 가볍고, 배터리 표기가 90시간에서 135시간으로 늘었습니다. 다만 톰스하드웨어는 진동 클릭이 X2보다 약해졌고, 8,000Hz로 쓰면 배터리가 40시간에 못 미친다며 <b>대부분의 사람에게는 그 값을 할 물건이 아니라고 했습니다.</b> 테크레이더도 이름을 3으로 올릴 만큼 달라지지는 않았다고 봤습니다. 프로 기록에서도 X3는 아직 4명입니다.</p>
+<p><b>XL2566X+</b>는 400Hz이고, 화면 번짐을 줄이는 기능이 새 방식(DyAc 2)으로 바뀌었습니다. 프로세팅스는 화질이 XL2566K보다 확실히 낫지만 게임할 때 느낌은 아주 비슷하다고 했고, 주사율을 올리면 작은 고주파 소리가 들렸다고 적었습니다(조위는 그런 제품은 불량일 수 있다고 답했습니다). <b>1백만 원이 넘는 1080p 모니터라, 영화나 사진까지 볼 화면으로는 맞지 않습니다.</b></p>
+<p><b>우팅 80HE</b>는 국내 정식 판매처를 확인하지 못했습니다. 9월 다나와에는 해외구매 상품 하나가 배송비를 더해 348,000원에 올라 있었습니다. 새 모델 80HE+도 나왔으니 사기 전에 어느 쪽인지 확인하세요. 우팅 60HE와 레이저의 차이는 <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/">우팅 60HE vs 헌츠맨 V3 프로 미니</a>에 적었습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 많이 줄어든 제품은 나쁜 제품인가요?</b> 아닙니다. 지슈라 1세대는 2020년, 클라우드 2는 그보다 먼저 나온 제품입니다. 오래된 제품이 새 제품으로 바뀌는 것은 자연스럽고, 두 제품 모두 2026년에도 20명 넘게 씁니다.</p>
+<p><b>Q. 늘어난 제품을 쓰면 실력이 오르나요?</b> 이 기록으로는 알 수 없습니다. 후원 때문에 쓰는 선수가 있을 수 있는데, 후원 여부는 기록에 없습니다.</p>
+<p><b>Q. 왜 한국 선수 이야기가 적나요?</b> 2026년에 확인된 259명 중 한국 선수는 12명뿐이라 따로 순위를 내지 않았습니다. 한국 선수 장비는 <a href="/kr/">한국 선수 모음</a>에서 볼 수 있습니다.</p>
+<h2>집계 방법과 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 장비 확인일이 2024년인 618명, 2025년 412명, 2026년 259명입니다. <b>한 선수는 가장 최근 기록으로 한 번만 셉니다. 그래서 2024년 묶음은 그 뒤로 기록이 고쳐지지 않은 선수들이고, 2026년 묶음은 올해 기록이 고쳐진 선수들입니다.</b> 장비를 바꾼 선수의 기록이 더 자주 고쳐질 수 있어, 새 제품의 비율은 실제보다 높게 나올 수 있습니다. "프로의 몇 %가 갈아탔다"로 읽으면 안 됩니다.</p>
+<p class="mut">차이가 우연인지 보려고 같은 기록에서 무작위로 다시 뽑는 계산을 2,000번 했습니다. 늘어난 8개와 줄어든 8개는 제품마다 따로 본 95% 범위에 0이 들어 있지 않았습니다(예: XL2566X+ +9.5~+18.7, 지슈라 1세대 -21.3~-10.1). 다만 수백 가지 모델을 한꺼번에 비교해 차이가 큰 것만 골랐고, 여러 번 비교한 데 따른 보정은 하지 않았습니다. 그래서 일부는 우연히 커 보인 것일 수 있습니다. 특히 램주 마야 X(+1.2~+5.8)와 G640(-7.1~-0.4)은 0에 가까워 크기를 믿기는 어렵습니다. 표기만 다른 이름은 합쳤고, 아티산 제로는 소프트·엑스소프트·미드를 모두 더했습니다. 슈퍼스트라이크는 PRO X2만 셌고, 세대 없이 "G PRO X SUPERSTRIKE"로 적힌 3명과 PRO X3 4명은 뺐습니다. 제품이 나오기 전 날짜로 적힌 마우스 기록 4건(슈퍼스트라이크 3건, 바이퍼 V4 프로 1건)은 날짜가 잘못된 것으로 보고 뺐습니다. 은퇴했거나 쉬는 선수가 2026년 묶음에 12명 섞여 있습니다.</p>
+<p class="mut">제품 자료: <a href="https://www.tomshardware.com/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어 PRO X3(2026-11-04)</a>, <a href="https://www.techradar.com/computing/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">테크레이더 PRO X3(2026-10-14)</a>, <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>. 가격: <a href="https://prod.danawa.com/info/?pcode=104940059" rel="noopener nofollow" target="_blank">다나와 PRO X2</a>, <a href="https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0072110001" rel="noopener nofollow" target="_blank">하이마트 PRO X3</a>, <a href="https://www.lotteon.com/m/product/LO2618196585" rel="noopener nofollow" target="_blank">롯데ON 아티산 제로</a>, <a href="https://prod.danawa.com/info/?pcode=56059988" rel="noopener nofollow" target="_blank">다나와 우팅 80HE</a>.</p>'''),
 ]

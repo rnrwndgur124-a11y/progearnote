@@ -192,7 +192,7 @@ def now_page(B, ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{B.ROOT}">홈</a> / 최근 2년 순위</div><h1>{y} 프로게이머 장비 순위 <em>최근 2년 기록만</em></h1>
 <p class="lead">오래된 기록까지 합친 순위에는 이제 구하기 어려운 제품이 위에 남습니다. 그래서 {since_txt(B)} 이후에 확인된 프로 {len(new):,}명만 따로 세고, 그 전 {len(old):,}명과 비교했습니다.</p><div class="chips">{nav}</div></div></section>
 <main class="wrap"><section class="sec"><div class="sec-h"><div><h2>숫자로 본 세대교체</h2><p>이전 기록 → 최근 2년</p></div></div><div class="gear" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))">{ch}</div></section>
-{secs}{gt}{fh}<section class="sec"><div class="chips"><a href="{B.ROOT}trend/">연도별 장비 트렌드</a><a href="{B.ROOT}setup/">게임별 해상도·주사율</a><a href="{B.ROOT}match/">내 장비와 같은 프로 찾기</a><a href="{B.ROOT}guide/how-we-collect-pro-gear-data/">자료를 모으는 방법</a></div></section>
+{secs}{gt}{B.report_sec()}{fh}<section class="sec"><div class="chips"><a href="{B.ROOT}trend/">연도별 장비 트렌드</a><a href="{B.ROOT}setup/">게임별 해상도·주사율</a><a href="{B.ROOT}match/">내 장비와 같은 프로 찾기</a><a href="{B.ROOT}guide/how-we-collect-pro-gear-data/">자료를 모으는 방법</a></div></section>
 <p class="note">선수 장비 기록 출처: Liquipedia (CC BY-SA 3.0). 집계와 해설은 프로장비노트가 직접 했습니다.</p></main>"""
     B.write(path, B.shell(f"{y} 프로게이머 장비 순위 — 최근 2년 기록으로 본 마우스·키보드·모니터 ({B.SITE})",
                           f"최근 2년에 확인된 프로 {len(new):,}명 장비만 센 순위. 마우스 {t1['mouse'][0]}, 키보드 {t1['keyboard'][0]}, 모니터 {t1['monitor'][0]} 1위. 이전 기록과 비교해 뜬 제품과 진 제품 정리.",

@@ -210,7 +210,11 @@ def sens_rep(g):
     return f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
 
 def report_cards(gk=None, k=None):
-    return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or d['slot'] == k))
+    return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or k in d.get('slots', [d['slot']])))
+
+def report_sec(k=None):
+    c = report_cards(k=k)
+    return f"<section class='sec'><div class='sec-h'><div><h2>직접 집계한 데이터 리포트</h2><p>프로 선수 기록을 세어 본 결과와 해석</p></div></div><div class='gposts'>{c}</div></section>" if c else ''
 
 def game_guides(ps):
     """게임 페이지용: 이 게임에서 많이 쓰는 장비의 비교 글과 세트 견적"""
@@ -1059,6 +1063,26 @@ def build_products(all_ps):
         SLOT_OF.setdefault(nk, k)
 
 _RK = {}  # 부위별 전체 순위(제품 페이지마다 다시 세지 않게 보관)
+_RV = {}
+def rivals_html(nm, k, users, all_ps):
+    """장비 페이지용: 이 장비를 가장 많이 쓰는 게임에서 최근 2년에 같이 겨루는 제품 TOP 10 + 그 게임 글"""
+    l = SLOT_KO[k]
+    for g, _ in collections.Counter(p['game'] for p in users).most_common():
+        if (g, k) not in _RV:
+            new = [p for p in RECENT.split(sys.modules[__name__], [p for p in all_ps if p['game'] == g])[0] if k in p['gear']]
+            _RV[g, k] = (gear_counts(new, k), len(new)) if len(new) >= 30 else None
+        if _RV[g, k]: break
+    else: return ''
+    c, n = _RV[g, k]
+    top = [(a, v) for a, v in c.most_common(30) if RECENT.model_like(a) and v >= 2][:10]
+    if len(top) < 3: return ''
+    me = norm(nm); rows = ''.join(f"<tr{' style=font-weight:800' if norm(a) == me else ''}><td class='n'>{i}</td><td>{esc(a) + ' ← 지금 보는 제품' if norm(a) == me else glink(a)}</td><td>{v}명 · {v / n * 100:.1f}%</td></tr>" for i, (a, v) in enumerate(top, 1))
+    mine = next((v for a, v in c.items() if norm(a) == me), 0)
+    note = f"이 제품은 {mine}명입니다." if mine else "이 제품은 최근 2년에 확인된 선수가 없습니다. 지금 새로 산다면 아래 제품과 비교해 보세요."
+    more = f"<div class='chips' style='margin-top:12px'>{f'<a href={ROOT}{GAME_SHORT[g]}/{k}/>{esc(GAMES[g])} 프로 {l} 전체 순위 →</a>' if gsp_ok(g, k) else ''}<a href='{ROOT}now/'>최근 2년 장비 순위 →</a></div>"
+    rc = report_cards(g, k)
+    return (f"<section class='sec'><div class='sec-h'><div><h2>요즘 {esc(GAMES[g])} 프로가 많이 쓰는 {l} TOP {len(top)}</h2><p>최근 2년에 확인된 {n}명 기준 · {note}</p></div></div><div class='tw'><table class='tbl'><tbody>{rows}</tbody></table></div>{more}{f'<div class=gposts style=margin-top:12px>{rc}</div>' if rc else ''}</section>")
+
 def product_page(x, pages_set, all_ps):
     nm, k, users = x['name'], x['slot'], x['users']
     l = SLOT_KO[k]; ko = prod_ko(nm); alias = PRODUCT_KO.get(norm(nm), '')
@@ -1089,7 +1113,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
@@ -1119,7 +1143,7 @@ def best_page(k, all_ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
 <main class="wrap">{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
-<section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{fh}</main>"""
+<section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머 사용률 1위는? ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
@@ -1352,7 +1376,7 @@ def new_page(pages):
     items = recent_people(pages, 80)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 최근 장비 소식</div><h1>프로들 <em>최근 장비</em> 소식</h1>
 <p class="lead">장비를 바꾼 선수와 최근 장비 정보가 확인된 선수입니다. 매일 새벽 새로 확인해서 바뀐 게 있으면 맨 위에 올립니다.</p></div></section>
-<main class="wrap"><section class="sec">{feed_html(items)}</section></main>"""
+<main class="wrap"><section class="sec">{feed_html(items)}</section>{report_sec()}</main>"""
     write(path, shell(f"프로게이머 최근 장비 변경 소식 — 누가 마우스를 바꿨나 ({SITE})", "프로게이머가 최근 바꾼 마우스·키보드·모니터와 최근 확인된 장비 정보를 날짜순으로. 매일 갱신.", path, body,
         ld=crumbs_ld([(SITE, ROOT), ("최근 장비 소식", path)]), keywords="프로게이머 장비 변경, 프로 마우스 바꿈, 프로게이머 최근 장비, 장비 교체"))
     return path
@@ -1605,7 +1629,7 @@ def trend_page(ps):
 <div class="gc"><div class="mut">자석·아날로그축 키보드</div><div class="m" style="font-size:28px">{f[5]}% → {l[5]}%</div><p class="mut"><a href="{ROOT}guide/rapid-trigger-keyboard/">래피드 트리거가 뭐예요?</a></p></div>
 <div class="gc"><div class="mut">로지텍 마우스 비율</div><div class="m" style="font-size:28px">{f[6]}% → {l[6]}%</div><p class="mut">마우스 1위 브랜드의 흐름</p></div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>연도별 표</h2><p>최근 3년 사이 가장 크게 오른 마우스는 {glink(rise[0])}입니다</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>연도</th><th>선수</th><th>마우스 TOP 3</th><th>240Hz+</th><th>360Hz+</th><th>자석축 키보드</th><th>로지텍</th></tr></thead><tbody>{tr}</tbody></table></div></section>
-{dpi_trend_html(ps)}{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
+{dpi_trend_html(ps)}{report_sec()}{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
     write(path, shell(f"프로게이머 장비 트렌드 {yrs[0]}–{yrs[-1]} — 연도별 마우스 1위·360Hz·래피드 트리거 변화 ({SITE})",
         f"프로 선수 장비 기록을 연도별로 나눈 트렌드. 해마다 1위 마우스, 240Hz·360Hz 모니터 비율, 래피드 트리거 키보드 비율 변화를 {yrs[-1]}년까지 정리.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 트렌드", path)])], keywords="프로게이머 장비 트렌드, 게이밍 마우스 트렌드, 360Hz 모니터 비율, 래피드 트리거 유행, 지슈라 점유율, 프로 마우스 변화"))
