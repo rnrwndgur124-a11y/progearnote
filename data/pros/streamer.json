@@ -1,0 +1,97 @@
+{
+ "field": "streamer",
+ "name": "스트리머·인플루언서",
+ "title": "게임 스트리머·인플루언서가 실제로 쓰는 게이밍 장비",
+ "intro": "게임 유튜버·스트리머·격투게임·MMORPG 고수가 본인 영상(장비 소개·셋업 공개)에서 직접 밝힌 마우스·키보드·모니터·마이크입니다. 영상 설명란과 자막으로 본인이 말한 모델명만 옮겼고, 협찬·광고 영상은 따로 표시합니다. 여러 대를 돌려 쓰는 사람이 많아, 집·방송용 등 어디에 쓰는지도 같이 적었습니다.",
+ "people": [
+  {
+   "slug": "nunjaengi",
+   "name": "눈쟁이",
+   "en": "Nunjaengi",
+   "role": "한국 · 게임·PC 하드웨어 유튜버 · 구독자 약 82만 명",
+   "region": "kr",
+   "summary": "2025년 12월 16일 본인 영상 「눈쟁전자 2025년 장비 공개합니다」에서 집·사무실(눈쟁PC방)·촬영 스튜디오 장비를 설명란에 모델명까지 모두 공개했습니다. 아래는 집 게임 PC 자리 기준이고, 마우스는 여러 개를 번갈아 씁니다.",
+   "src": {
+    "type": "본인 유튜브",
+    "outlet": "눈쟁이 「눈쟁전자 2025년 장비 공개합니다」",
+    "url": "https://www.youtube.com/watch?v=matD0V8wG34",
+    "date": "2025-12-16"
+   },
+   "checked": "2026-12-16",
+   "items": [
+    [
+     "모니터",
+     "ASUS ROG Swift PG27AQWP-W",
+     "집 게임 PC 모니터",
+     "ASUS PG27AQWP-W"
+    ],
+    [
+     "마우스",
+     "Pulsar Susanto-X",
+     "집 게임 PC에서 번갈아 쓰는 마우스",
+     "Pulsar Susanto-X"
+    ],
+    [
+     "마우스",
+     "로지텍 G PRO X SUPERLIGHT 2c",
+     "집 게임 PC에서 번갈아 쓰는 마우스",
+     "Logitech G PRO X SUPERLIGHT 2c"
+    ],
+    [
+     "마우스",
+     "VAXEE ZYGEN NP-01S V2",
+     "집 게임 PC에서 번갈아 쓰는 마우스",
+     "VAXEE ZYGEN NP-01S V2"
+    ],
+    [
+     "마우스",
+     "엔드게임기어 OP1 8k v2",
+     "집 게임 PC에서 번갈아 쓰는 마우스",
+     "Endgame Gear OP1 8k"
+    ],
+    [
+     "키보드",
+     "Venom 87HE (자석축 커스텀)",
+     "Geonworks TIGER80 LITE 하우징 + Gateron 자석축 · 같은 모델 구하기 어려워 자석축 키보드 검색",
+     "자석축 키보드"
+    ],
+    [
+     "마이크",
+     "EarthWorks ETHOS",
+     "집 방송 마이크",
+     "EarthWorks ETHOS"
+    ],
+    [
+     "헤드폰",
+     "젠하이저 HD 490 PRO",
+     "집에서 쓰는 헤드폰",
+     "Sennheiser HD 490 PRO"
+    ],
+    [
+     "웹캠",
+     "Insta360 Link 2C",
+     "집 방송 웹캠",
+     "Insta360 Link 2C"
+    ],
+    [
+     "방송 스위처",
+     "엘가토 스트림덱+",
+     "방송 화면 전환용",
+     "Elgato Stream Deck+"
+    ],
+    [
+     "캡처보드",
+     "AVerMedia Live Gamer ULTRA 2.1 GC553G2",
+     "집 방송 캡처보드",
+     "AVerMedia GC553G2"
+    ],
+    [
+     "의자",
+     "스틸케이스 리프 V2",
+     "사무실(눈쟁PC방) 의자",
+     "Steelcase Leap V2"
+    ]
+   ]
+  }
+ ]
+}
