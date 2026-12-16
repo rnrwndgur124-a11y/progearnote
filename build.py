@@ -207,8 +207,11 @@ except Exception:
 def set_cards():
     return ''.join(f"<a class='gpost' href='{ROOT}pro/{d['field']}/{d['slug']}/'><span class='tagx'>세트 견적</span><b>{esc(d['title'])}</b></a>" for d in SETS)
 
-def sens_rep(g):
-    return f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
+def sens_rep(g, kr=False):
+    out = f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
+    if kr and g == 'overwatch' and any(d['slug'] == 'overwatch-korean-pro-sensitivity' for d in REPORTS):
+        out = f"<a href='{ROOT}report/overwatch-korean-pro-sensitivity/'>한국 오버워치 프로 감도 모음 →</a> " + out
+    return out
 
 def report_cards(gk=None, k=None):
     return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or k in d.get('slots', [d['slot']])))
@@ -789,7 +792,7 @@ def player_page(p, by_mouse, teammates):
         near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · eDPI {q['set']['edpi']:g}</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
-                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'])}</div>{near_html}</section>")
+                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'], p['kr'])}</div>{near_html}</section>")
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
         cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
         RF = [('fov', '시야각(FOV)', cam_), ('height', '카메라 높이', cam_), ('angle', '카메라 각도', cam_), ('distance', '카메라 거리', cam_), ('stiffness', '강성', cam_), ('swivelspeed', '회전 속도', cam_), ('transitionspeed', '전환 속도', cam_),
