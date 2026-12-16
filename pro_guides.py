@@ -2978,3 +2978,105 @@ GUIDES += [
 <h2>확인한 자료</h2>
 <p class="mut">선수 장비: <a href="https://prosettings.net/lists/league-of-legends/" rel="noopener nofollow" target="_blank">ProSettings 롤 선수 목록</a>(2026-12-16 확인, 집계는 프로장비노트), <a href="https://prosettings.net/players/faker" rel="noopener nofollow" target="_blank">페이커</a>, <a href="https://specs.gg/Faker" rel="noopener nofollow" target="_blank">specs.gg 페이커</a>, <a href="https://specs.gg/Chovy" rel="noopener nofollow" target="_blank">specs.gg 쵸비</a>(이용자가 고칠 수 있는 자료), <a href="https://www.strafe.com/articles/read/faker-lol-setup-gear/" rel="noopener nofollow" target="_blank">Strafe</a>. 2027 로스터: <a href="https://www.etoday.co.kr/news/view/2658735" rel="noopener nofollow" target="_blank">이투데이(2026-12-09)</a>, <a href="https://www.jnilbo.com/news/articleView.html?idxno=90000090570" rel="noopener nofollow" target="_blank">전남일보(2026-12-07)</a>. 2026년 소속: <a href="https://en.wikipedia.org/wiki/2026_LCK_season" rel="noopener nofollow" target="_blank">위키백과 2026 LCK</a>. 팀 후원: <a href="https://www.cnet.co.kr/view/?no=20260605165134" rel="noopener nofollow" target="_blank">T1</a>, <a href="https://www.xportsnews.com/article/2103559" rel="noopener nofollow" target="_blank">젠지</a>, <a href="https://www.khgames.co.kr/news/articleView.html?idxno=303324" rel="noopener nofollow" target="_blank">한화생명</a>, <a href="https://www.xportsnews.com/article/2098831" rel="noopener nofollow" target="_blank">디플러스 기아</a>, <a href="http://www.ilovepcbang.com/news/articleView.html?idxno=125156" rel="noopener nofollow" target="_blank">KT(기사 제목으로만 확인)</a>, <a href="https://www.cnet.co.kr/view/?no=20260127145309" rel="noopener nofollow" target="_blank">농심</a>, <a href="https://www.xportsnews.com/article/2104770" rel="noopener nofollow" target="_blank">DRX</a>, <a href="https://www.cnet.co.kr/view/?no=20260313114348" rel="noopener nofollow" target="_blank">BNK 피어엑스</a>, <a href="https://www.thisisgame.com/articles/412229?newsId=225" rel="noopener nofollow" target="_blank">DN SOOPers</a>, <a href="https://www.fnnews.com/news/202606261705477680" rel="noopener nofollow" target="_blank">한진 브리온</a>, <a href="https://cmsassets.rgpub.io/sanity/files/dsfx7636/news_live/8c9ad280285258393a7117e58a663446938ad063.pdf?accountingTag=lol_esports" rel="noopener nofollow" target="_blank">LCK 공식 규정집 PDF(2026-08-19 개정, 4.1·4.2·5.2.4조)</a>, <a href="https://www.invenglobal.com/articles/20085/logitech-signs-official-partnership-with-lck-for-2026-league-of-legends-esports-season" rel="noopener nofollow" target="_blank">LCK 리그</a>. 제품: <a href="https://support.logi.com/hc/ko/articles/11491199246615-%EC%82%AC%EC%96%91-Logitech-G-PRO-X-2" rel="noopener nofollow" target="_blank">PRO X 2 사양</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=283" rel="noopener nofollow" target="_blank">PRO X 2 가격</a>, <a href="https://www.tomshardware.com/peripherals/gaming-headsets/logitech-g-pro-x-2-lightspeed-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.cnet.co.kr/view/?no=20250728151248" rel="noopener nofollow" target="_blank">블랙샤크 V3 프로 출시가</a>, <a href="https://www.inven.co.kr/webzine/news/?news=307969" rel="noopener nofollow" target="_blank">인벤 리뷰</a>, <a href="https://www.logitechg.com/ko-kr/shop/p/g733-rgb-wireless-headset.981-000894" rel="noopener nofollow" target="_blank">G733</a>, <a href="https://www.tomshardware.com/reviews/logitech-g733-lightspeed-review-athleisure-audio" rel="noopener nofollow" target="_blank">G733 리뷰</a>, <a href="https://www.logitech-gamingstore.com/shop/list/item/index?no=92" rel="noopener nofollow" target="_blank">지슈라 2c 가격</a>. 가격은 자주 바뀌니 사기 전에 다시 확인하세요. 우리가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
 ]
+
+GUIDES += [
+    dict(slug='pro-gamer-mousepad-guide', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='pad', date='2026-12-16',
+         title='프로게이머 마우스패드 고르는 법 — 1위는 아티산 제로, 에이펙스는 왜 유리를 많이 쓸까',
+         desc='2025년 이후 장비가 확인된 프로 756명의 마우스패드를 직접 셌습니다. 게임별 순위, 컨트롤·스피드 차이, 감도를 넣으면 필요한 크기를 알려 주는 계산기까지.',
+         kw='프로게이머 마우스패드, 발로란트 프로 마우스패드, CS2 프로 마우스패드, 오버워치 프로 마우스패드, 에이펙스 유리 마우스패드, 아티산 제로, 컨트롤 스피드 패드 차이, 마우스패드 크기',
+         links=[['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
+         buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', '멈춤과 미끄러짐의 중간 · 2026-12-16 롯데ON 77,100원', '아티산 닌자 FX 제로 소프트', '지금 패드가 닳았고 무엇을 살지 모르겠는 사람'],
+               ['마우스패드', '스틸시리즈 QcK Heavy L', '450×400×6mm · 멈추기 쉬운 쪽 · 2026-12-16 쿠팡 와우가 29,780원', '스틸시리즈 QcK Heavy', '3만 원 안에서 끝내고 싶은 사람'],
+               ['마우스패드', '조위 G-SR-SE', '470×390×3.5mm · 2026-12-16 컴퓨존 58,500원(오렌지)', '조위 G-SR-SE', '국내 정식 제품으로 사고 싶은 CS2·발로란트 이용자'],
+               ['마우스패드', 'LGG·펄사 새턴 프로', '느리게 미끄러지는 천 · XL 490×420×4mm · 미국 공식가 49.95달러', 'LGG 새턴 프로', '자꾸 목표를 지나쳐 버리는 사람'],
+               ['마우스패드', '아티산 라이덴', '아티산 천 패드 중 가장 빠름 · 본사 4,400엔부터', '아티산 라이덴', '움직이는 적을 따라가는 게임을 주로 하는 사람'],
+               ['마우스패드', '로지텍 G640', '460×400×3mm · 2026-12-16 컴퓨존 40,400원', '로지텍 G640', '구하기 쉬운 중간 속도 패드가 필요한 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>요즘 프로게이머가 가장 많이 쓰는 마우스패드는 아티산 제로입니다.</b> 2025년 이후 장비가 확인된 프로 756명 중 128명(16.9%)이 씁니다. 다만 1위를 그대로 사기 전에 내가 하는 게임부터 보세요. 게임마다 많이 쓰는 속도가 다릅니다.</p>
+<table class="gtab"><tr><th>주로 하는 게임</th><th>프로가 많이 쓰는 쪽</th><th>처음 산다면</th></tr>
+<tr><td><b>발로란트</b></td><td>중간~멈추기 쉬운 천</td><td>아티산 제로 소프트</td></tr>
+<tr><td><b>CS2</b></td><td>멈추기 쉬운 천</td><td>QcK Heavy 또는 조위 G-SR-SE</td></tr>
+<tr><td><b>오버워치·레식</b></td><td>중간 속도 천</td><td>아티산 제로 소프트</td></tr>
+<tr><td><b>에이펙스</b></td><td>유리와 빠른 천</td><td>유리로 바로 가지 말고 라이덴이나 하야테 오츠부터</td></tr></table>
+<p>크기는 취향보다 감도로 정하면 됩니다. 아래 계산기에 DPI와 감도를 넣으면 필요한 가로 폭이 나옵니다. 지금 패드에 불만이 없고 표면도 멀쩡하다면 새로 살 필요는 없습니다.</p>
+<h2>2025~2026년 프로 마우스패드 순위</h2>
+<p>같은 제품인데 크기·단단함·색만 다르게 적힌 기록은 하나로 묶었습니다.</p>
+<table class="gtab"><tr><th>순위</th><th>마우스패드</th><th>756명 중</th><th>2020~21년(1,459명)</th></tr>
+<tr><td>1</td><td><b>아티산 제로</b></td><td>128명 (16.9%)</td><td>2.8%</td></tr>
+<tr><td>2</td><td><b>스틸시리즈 QcK Heavy</b></td><td>43명 (5.7%)</td><td>12.1%</td></tr>
+<tr><td>3</td><td>스틸시리즈 QcK</td><td>39명 (5.2%)</td><td>3.4%</td></tr>
+<tr><td>4</td><td>조위 G-SR-SE</td><td>35명 (4.6%)</td><td>8.0%</td></tr>
+<tr><td>5</td><td>아티산 하야테 오츠</td><td>32명 (4.2%)</td><td>1.0%</td></tr>
+<tr><td>6</td><td>아티산 히엔</td><td>31명 (4.1%)</td><td>2.2%</td></tr>
+<tr><td>7</td><td>조위 G-SR</td><td>30명 (4.0%)</td><td>10.1%</td></tr>
+<tr><td>8</td><td>아티산 라이덴</td><td>28명 (3.7%)</td><td>0.3%</td></tr>
+<tr><td>9</td><td>LGG·펄사 새턴 프로</td><td>27명 (3.6%)</td><td>기록 없음</td></tr>
+<tr><td>10</td><td>로지텍 G640</td><td>19명 (2.5%)</td><td>16.2%</td></tr></table>
+<p>3위 QcK는 조심해서 읽어야 합니다. 39명 중 18명이 크로스파이어 선수라 다른 게임에서는 순위가 훨씬 낮습니다. G640은 5년 전 1위였다가 10위로 내려왔습니다.</p>
+<p><b>브랜드로 보면 아티산 쏠림이 더 뚜렷합니다.</b> 기록에 섞인 게임이 해마다 달라서, 같은 게임 안에서만 비교했습니다. 한 선수를 계속 따라간 것이 아니라 시기별로 기록된 선수를 센 숫자입니다.</p>
+<table class="gtab"><tr><th>아티산 사용 비율</th><th>2020~21년</th><th>2025~26년</th></tr>
+<tr><td>발로란트</td><td>6.6% (303명 중 20명)</td><td><b>44.3%</b> (203명 중 90명)</td></tr>
+<tr><td>레인보우식스 시즈</td><td>3.6% (195명 중 7명)</td><td><b>45.0%</b> (80명 중 36명)</td></tr>
+<tr><td>오버워치</td><td>11.1% (54명 중 6명)</td><td><b>42.4%</b> (66명 중 28명)</td></tr>
+<tr><td>에이펙스 레전드</td><td>21.5% (149명 중 32명)</td><td><b>31.7%</b> (60명 중 19명)</td></tr>
+<tr><td>CS2</td><td>3.4% (585명 중 20명)</td><td><b>20.9%</b> (187명 중 39명)</td></tr></table>
+<p>CS2는 유독 덜 바뀌었습니다. QcK 계열이 지금도 25.1%(47명)로, 아티산 전체보다 많습니다.</p>
+<h2>게임마다 고르는 속도가 다릅니다</h2>
+<p>제조사 설명과 전문 매체 분류를 확인할 수 있는 제품만 네 묶음으로 나눠 게임별로 셌습니다. 다섯 게임 596명 중 397명이 여기에 들어갑니다.</p>
+<table class="gtab"><tr><th>게임 (분류된 인원)</th><th>멈추기 쉬운 천</th><th>중간 천</th><th>빠른 천</th><th>유리</th></tr>
+<tr><td>CS2 (125명)</td><td><b>61%</b></td><td>38%</td><td>1%</td><td>0%</td></tr>
+<tr><td>발로란트 (141명)</td><td>41%</td><td><b>57%</b></td><td>1%</td><td>1%</td></tr>
+<tr><td>오버워치 (47명)</td><td>32%</td><td><b>49%</b></td><td>11%</td><td>9%</td></tr>
+<tr><td>레식 (43명)</td><td>16%</td><td><b>70%</b></td><td>9%</td><td>5%</td></tr>
+<tr><td>에이펙스 (41명)</td><td>2%</td><td>32%</td><td>17%</td><td><b>49%</b></td></tr></table>
+<p class="mut">멈추기 쉬운 천: QcK Heavy·조위 G-SR·G-SR-SE·새턴 프로·백시 PA·아티산 타입99. 중간: 아티산 제로·히엔·하야테 오츠·키83, G640, 레이저 기간투스. 빠른 천: 아티산 라이덴. 유리: 월핵 SP-004·스카이패드·레이저 아틀라스 등. 반올림 때문에 합이 100%가 아닐 수 있습니다. </p>
+<p><b>에이펙스의 49%는 분류된 41명 중 20명이라는 뜻입니다.</b> 분류하지 못한 패드까지 넣으면 60명 중 20명, 33%입니다. 그래도 다섯 게임 중 가장 높습니다. 다른 게임도 빠진 기록이 3분의 1쯤 있으니 1~2%포인트 차이보다 큰 방향을 보세요.</p>
+<p><b>에이펙스는 왜 다를까요?</b> 우리 해석은 이렇습니다. CS2와 발로란트는 적이 나올 자리에 조준점을 미리 대고 짧게 멈춰 쏩니다. 그래서 손을 세우기 쉬운 표면을 고르는 듯합니다. 에이펙스는 적을 오래 따라가며 쏘는 일이 많아 끊김 없이 미끄러지는 표면이 편할 수 있습니다. 기록에 이유가 적혀 있지는 않으니 추정으로 읽어 주세요. 이 패드로 성적이 올랐다는 근거도 아닙니다.</p>
+<h2>감도가 낮으면 빠른 패드? 기록은 다르게 말합니다</h2>
+<p>"감도가 낮으면 빠른 패드, 높으면 느린 패드"라는 말을 많이 합니다. 그래서 2024년 이후 감도까지 적힌 선수를 나눠 봤습니다. 숫자는 한 바퀴 도는 데 마우스를 미는 거리의 중앙값이고, 길수록 낮은 감도입니다.</p>
+<table class="gtab"><tr><th>게임</th><th>멈추기 쉬운 천</th><th>중간 천</th></tr>
+<tr><td>CS2</td><td>51cm (219명)</td><td>52cm (136명)</td></tr>
+<tr><td>발로란트</td><td>58cm (78명)</td><td>55cm (118명)</td></tr>
+<tr><td>오버워치</td><td>35cm (22명)</td><td>33cm (28명)</td></tr></table>
+<p><b>같은 게임 안에서는 거의 차이가 없습니다.</b> 가운데 값만 비교한 것이라 둘이 완전히 무관하다고까지 말할 수는 없지만, "감도가 이 정도니 이 속도"라는 공식은 보이지 않습니다. 감도는 속도보다 <b>크기</b>를 고를 때 쓰는 편이 낫습니다.</p>
+<h2>내 감도에 필요한 크기 계산기</h2>
+<p>패드 한쪽 끝에서 반대쪽 끝까지 한 번 밀어 뒤(180도)를 볼 수 있는 폭을 계산합니다. 마우스 폭 6.5cm를 더했습니다. 최소로 필요한 폭이라, 가운데에서 시작해 어느 쪽으로든 뒤를 보려면 훨씬 넓어야 합니다. 그 값도 함께 보여 줍니다.</p>
+<div class="armchk"><label>게임 <select id="mg" style="font-size:16px"><option value="0.07,56,v">발로란트</option><option value="0.022,52,c">CS2</option><option value="0.022,38,a">에이펙스</option><option value="0.0066,35,o">오버워치</option><option value="0.00572958,33,o">레식(기본 배율)</option></select></label> <label>DPI <input id="md" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px"></label> <label>게임 감도 <input id="ms" type="number" min="0.01" max="100" step="0.01" value="0.3" inputmode="decimal" style="width:90px"></label> <label>지금 불편한 점 <select id="mw" style="font-size:16px"><option value="n">딱히 없다</option><option value="o">목표를 지나쳐 버린다</option><option value="s">따라가다 뻑뻑하게 걸린다</option></select></label><div id="mr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var a=g('mg').value.split(','),y=+a[0],m=+a[1],t=a[2],d=+g('md').value,s=+g('ms').value,w=g('mw').value,n=g('mg').options[g('mg').selectedIndex].text;if(!(d>=100&&d<=6400&&s>0&&s<=100)){g('mr').innerHTML='<p>DPI는 100~6400, 감도는 0보다 크고 100 이하로 넣어 주세요.</p>';return}var c=360*2.54/(d*s*y);if(c<3||c>250){g('mr').innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. 게임을 잘못 골랐거나 감도 숫자가 틀린 것 같습니다.</p>';return}var f=c/2+6.5,z=f<=42?'가로 <b>42cm(아티산 L)</b>면 됩니다. QcK Heavy L(45cm), G640(46cm), 조위 G-SR-SE(47cm)도 모두 맞습니다.':f<=45?'가로 <b>45cm 이상</b>을 고르세요. QcK Heavy L(45cm), G640(46cm), 조위 G-SR-SE(47cm)가 맞습니다.':f<=49?'가로 <b>49cm(아티산 XL·새턴 프로 XL)</b>가 안전합니다.':'일반 크기로는 모자랍니다. <b>가로 '+Math.ceil(f)+'cm 이상</b> 장패드를 쓰거나, 마우스를 한 번 들어 옮기는 습관이 필요합니다.',v=w=='n'?'속도는 지금 쓰는 패드와 비슷한 것으로 두세요. 바꿀 이유가 없습니다.':w=='o'?(t=='a'?'유리에서 지나친다면 천으로, 천이라면 제로처럼 중간 속도로 내려 보세요.':'한 단계 느린 쪽(새턴 프로·G-SR-SE·QcK Heavy)을 보세요.'):'먼저 패드를 씻고 마우스 발을 확인하세요. 그래도 걸리면 '+(t=='a'?'라이덴이나 유리':'제로나 하야테 오츠')+' 쪽입니다.';g('mr').innerHTML='<p>한 바퀴에 <b>약 '+c.toFixed(1)+'cm</b>, '+n+' 프로 중앙값은 약 '+m+'cm입니다. 뒤를 한 번에 보는 데 필요한 폭은 <b>약 '+f.toFixed(1)+'cm</b>입니다. 가운데에서 시작해 양쪽 모두 뒤를 보려면 약 '+(c+6.5).toFixed(0)+'cm가 필요합니다.</p><p>'+z+'</p><p>'+v+'</p>'}['mg','md','ms','mw'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p>프로 감도로 같은 계산을 하면 발로란트는 165명 중 122명(74%)이 42cm로 충분하고, 나머지 26%는 더 큰 패드가 필요합니다. CS2는 93%, 오버워치와 레식은 98%가 42cm 안에 들어옵니다. 다만 이건 최소 기준입니다. <b>감도가 낮거나, 팔을 크게 쓰거나, 마우스를 들어 옮기기 싫다면 게임과 상관없이 XL이 편합니다.</b> 아티산을 파는 호주 매장도 소프트에 XL 조합을 가장 무난하다고 안내합니다. 책상에서 키보드가 차지하는 자리는 따로 재 보세요.</p>
+<h2>아티산은 이름이 같아도 세 가지입니다</h2>
+<p>아티산 패드는 표면(제로·라이덴 등) 말고 <b>속 스펀지 단단함</b>도 골라야 합니다. 단단함까지 적힌 프로 153명을 세면 소프트 90명(59%), 미드 33명(22%), 엑스소프트 30명(20%)입니다(반올림해서 합이 101%).</p>
+<table class="gtab"><tr><th>단단함</th><th>속도</th><th>멈춤</th><th>이런 사람</th></tr>
+<tr><td>엑스소프트 (4mm)</td><td>보통</td><td>아주 좋음</td><td>꾹 눌러 세우는 사람. 대신 푹 들어갑니다</td></tr>
+<tr><td><b>소프트 (4mm)</b></td><td>좋음</td><td>좋음</td><td>처음 사는 사람</td></tr>
+<tr><td>미드 (3mm)</td><td>아주 좋음</td><td>보통</td><td>움직이는 적을 오래 따라가는 사람</td></tr></table>
+<p class="mut">속도·멈춤은 아티산이 자기 제품끼리 비교해 적은 표현입니다. 다른 브랜드와 비교한 점수가 아닙니다.</p>
+<p>표면은 느린 쪽부터 타입99 → 제로 → 히엔·하야테 오츠 → 라이덴 순으로 생각하면 쉽습니다. 타입99는 아티산이 직접 "낮은 감도용 저속 모델"이라고 설명하고, 라이덴은 자사 천 패드 중 가장 빠르다고 밝혔습니다.</p>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>아티산 제로: 값이 들쭉날쭉합니다.</b> 일본 브랜드라 판매자마다 차이가 커서, 같은 L 소프트가 7만 원대와 18만 원대에 함께 올라온 적도 있습니다. 표면이 까끌하고 머리카락이 잘 낀다는 평도 있습니다.</li>
+<li><b>QcK Heavy: L은 두께가 6mm입니다.</b> 손목 높이가 달라져 얇은 패드를 쓰던 사람은 어색할 수 있고, 가장자리 박음질이 없습니다.</li>
+<li><b>조위 G-SR-SE: 습기를 탑니다.</b> 프로세팅스는 이전 모델보다 나아졌지만 땀과 기름에는 완벽하지 않다고 적었습니다.</li>
+<li><b>G640: 빨리 닳는다는 평이 있습니다.</b> 이스포츠테일즈는 미끄러운 느낌이 오래가지 않는 쪽으로 분류했습니다.</li>
+<li><b>유리 패드: 되돌리기 어려운 지출입니다.</b> PC게이머는 시험한 유리 제품의 단점으로 마우스 발이 닳는 것, 소리가 큰 것, 팔 토시가 필요한 것을 꼽았습니다. 맨팔이 달라붙지 않으면 토시는 없어도 됩니다. 멈추는 힘을 손으로 직접 내야 해서 적응 기간도 필요합니다.</li></ul>
+<h2>한국 프로는 무엇을 쓰나</h2>
+<p>2025년 이후 기록이 있는 한국 선수 중 일부입니다. 이름을 누르면 전체 장비를 볼 수 있습니다.</p>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>마우스패드</th><th>기록 날짜</th></tr>
+<tr><td><a href="/ow/skewed/">스큐드</a></td><td>오버워치</td><td>조위 G-SR III</td><td>2026-11-10</td></tr>
+<tr><td><a href="/pubg/heaven/">헤븐</a></td><td>배그</td><td>아티산 하야테 오츠 미드</td><td>2026-11-16</td></tr>
+<tr><td><a href="/ow/seonjun/">선준</a></td><td>오버워치</td><td>월핵 SP-005 (유리)</td><td>2026-07-30</td></tr>
+<tr><td><a href="/ow/shu/">슈</a></td><td>오버워치</td><td>아티산 하야테 오츠 소프트</td><td>2026-03-06</td></tr>
+<tr><td><a href="/ow/viol2t/">바이올렛</a></td><td>오버워치</td><td>아티산 제로 미드</td><td>2025-12-23</td></tr>
+<tr><td><a href="/val/t3xture/">텍스처</a></td><td>발로란트</td><td>QcK Heavy</td><td>2026-01-09</td></tr>
+<tr><td><a href="/val/mako/">마코</a></td><td>발로란트</td><td>QcK Heavy</td><td>2025-03-04</td></tr>
+<tr><td><a href="/val/zynx/">ZynX</a></td><td>발로란트</td><td>아티산 제로 소프트</td><td>2025-08-19</td></tr></table>
+<p>유리 패드를 쓰는 선준은 한 바퀴에 약 15cm만 움직이는 아주 빠른 감도이고, 조위를 쓰는 스큐드는 약 39cm입니다. 같은 오버워치 프로인데 패드도 감도도 반대편에 있습니다. 한 명을 그대로 베끼기보다 게임 전체 경향에서 시작하는 편이 안전한 이유입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>만 원짜리 장패드를 쓰면 안 되나요?</h3>
+<p>됩니다. 크기가 넉넉하고 표면이 고르면 시작용으로 충분합니다. 특정 자리만 미끄럽거나 뻑뻑해졌을 때가 바꿀 때입니다.</p>
+<h3>마우스와 마우스패드 중 무엇부터 바꿀까요?</h3>
+<p>마우스가 무거워 손이 지치거나 신호가 자꾸 끊기면 마우스가 먼저입니다. 이미 편한 무선 마우스라면 패드가 적은 돈으로 느낌을 크게 바꿉니다. 무게 기준은 <a href="/report/pro-mouse-weight-sensitivity/">게임별 프로 마우스 무게</a>에 있습니다.</p>
+<h3>순위가 높으면 성능이 좋은 건가요?</h3>
+<p>그렇게 단정할 수는 없습니다. 팀 후원으로 쓰는 장비도 섞여 있고, 공개 기록에 후원 여부가 적히지 않은 경우가 많습니다. 많이 쓰인다는 것은 "프로 환경에서 문제없이 쓰인다" 정도로 보면 됩니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있습니다. 한 바퀴 거리는 게임별 감도 계산식으로 우리가 환산했습니다. 제품 설명과 크기: 아티산 <a href="https://www.artisan-jp.com/fx-zero-eng.html" rel="noopener nofollow" target="_blank">제로</a>·<a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>·<a href="https://artisan-jp.com/global/fx-hien" rel="noopener nofollow" target="_blank">히엔</a>·<a href="https://artisan-jp.com/global/fx-rd" rel="noopener nofollow" target="_blank">라이덴</a>, <a href="https://steelseries.com/ko-kr/gaming-mousepads?in_stock=on" rel="noopener nofollow" target="_blank">스틸시리즈</a>, <a href="https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft" rel="noopener nofollow" target="_blank">펄사 새턴 프로</a>. 속도 분류와 평가: <a href="https://prosettings.net/gear/lists/mousepads/" rel="noopener nofollow" target="_blank">ProSettings 목록</a>·<a href="https://prosettings.net/guides/gaming-mousepad/" rel="noopener nofollow" target="_blank">가이드</a>, <a href="https://ausmodshop.com/pages/artisan-mouse-pad-buying-guide" rel="noopener nofollow" target="_blank">Ausmodshop 아티산 안내</a>, <a href="https://www.esportstales.com/tech-tips/mousepad-tier-list-best-speed-control-durable-mousepads" rel="noopener nofollow" target="_blank">Esports Tales(2024-07)</a>, <a href="https://www.pcgamer.com/best-mouse-pad-for-gaming/" rel="noopener nofollow" target="_blank">PC Gamer(2026-05)</a>. 아티산 제로는 매체에 따라 컨트롤 쪽으로도 분류하지만, 제조사가 "움직이기도 멈추기도 쉽다"고 설명해 중간으로 넣었습니다. 가격: 컴퓨존 <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">G-SR-SE</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1150635" rel="noopener nofollow" target="_blank">G640</a>. 값과 재고는 바뀔 수 있습니다.</p>'''),
+]
