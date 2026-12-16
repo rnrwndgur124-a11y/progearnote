@@ -16,8 +16,8 @@
   function count(){var d=kst(),pd=g('pg_vd');if(pd===d)return;s('pg_vd',d);
     hit('day-'+d).catch(function(){});hit('total').catch(function(){});hit((pd?'ret-':'new-')+d).catch(function(){});
     var rk=refKey();if(rk)hit('r'+rk+'-'+d).catch(function(){})}
-  /* 운영자가 읽을 때마다 숫자가 1씩 오르므로, 이 브라우저가 읽은 횟수를 따로 세어 빼 준다 */
-  async function read(key){var rd=JSON.parse(g('pg_or2')||'{}');var v=await hit(key).catch(function(){return null});if(v==null)return null;rd[key]=(rd[key]||0)+1;s('pg_or2',JSON.stringify(rd));return Math.max(0,v-rd[key])}
+  /* 예전 패널(pg_or)이 읽은 횟수도 함께 뺀다. 운영자가 읽을 때마다 숫자가 1씩 오르므로, 이 브라우저가 읽은 횟수를 따로 세어 빼 준다 */
+  async function read(key){var rd=JSON.parse(g('pg_or2')||'{}');var v=await hit(key).catch(function(){return null});if(v==null)return null;rd[key]=(rd[key]||0)+1;s('pg_or2',JSON.stringify(rd));var od={};try{od=JSON.parse(g('pg_or')||'{}')}catch(e){}var ex=key==='total'?(od.all||0):key.indexOf('day-')===0?(od[key.slice(4)]||0):0;return Math.max(0,v-rd[key]-ex)}
   var RN=[['google','구글'],['naver','네이버'],['daum','다음'],['bing','빙'],['youtube','유튜브'],['direct','직접'],['other','기타']];
   async function draw(){
     var el=document.getElementById('ownerStat');
