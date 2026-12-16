@@ -2865,7 +2865,7 @@ GUIDES += [
 
 # 2026-12-16 검색어 기반: 배그 프로 장비 모음 (숫자는 tools/report_pubg.py 로 다시 셀 수 있음)
 GUIDES += [
-    dict(slug='pubg-pro-gear-list', field='game', kind='report', games=['pubg'], slot='mouse', slots=['mouse', 'keyboard', 'pad', 'headset', 'monitor'], date='2026-12-16',
+    dict(slug='pubg-pro-gear-list', refs=[('taemin98', '')], field='game', kind='report', games=['pubg'], slot='mouse', slots=['mouse', 'keyboard', 'pad', 'headset', 'monitor'], date='2026-12-16',
          title='배그 프로 장비·감도 모음 — 헤븐·살루트·이노닉스 등 한국 8명과 최근 19명 집계',
          desc='헤븐은 소라 V2에 DPI 400·감도 45. 살루트·피오·이노닉스 등 한국 배그 프로 8명의 감도를 DPI 800 기준으로 환산하고, 2024년 이후 프로 19명의 마우스·키보드·마우스패드를 집계했습니다.',
          kw='배그 프로 장비, 배그 프로 마우스, 배그 프로 키보드, 배그 프로 마우스패드, 배그 헤븐 감도, 헤븐 마우스, 살루트 감도, 이노닉스 감도, 피오 감도, 배그 감도 변환, 배그 DPI 감도',
@@ -3970,3 +3970,101 @@ GUIDES += [dict(slug='mmo-mouse-guide', field='game', kind='report', games=['mmo
 <p>역할이 다릅니다. 스트림덱은 마우스나 키보드에서 손을 떼고 눌러야 해서 전투 기술보다는 방송 전환, 창 열기에 맞습니다. 전투 중에 누를 것은 엄지 버튼이 빠릅니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 선수 수는 프로장비노트 선수 기록(공개 위키 기반)을 센 값입니다. 영상: <a href="https://www.youtube.com/watch?v=qO71HfBwur4" rel="noopener nofollow" target="_blank">귀마개 마우스 세팅(2026-08-19, 커세어 제작 지원)</a>, <a href="https://www.youtube.com/watch?v=d3O0VAwirvc" rel="noopener nofollow" target="_blank">귀마개 단축키 설정(2025-03-13)</a>. 시미터 SE: <a href="https://www.corsair.com/kr/ko/explorer/gamer/mice/scimitar-elite-wireless-se/" rel="noopener nofollow" target="_blank">커세어 설명서</a>, <a href="https://store.ohou.se/goods/3537516" rel="noopener nofollow" target="_blank">오늘의집</a>, <a href="https://prod.danawa.com/info/?pcode=91039475" rel="noopener nofollow" target="_blank">다나와(2026-10-18 값)</a>, <a href="https://prosettings.net/guides/the-best-mmo-gear-setup/" rel="noopener nofollow" target="_blank">프로세팅스</a>. 나가: <a href="https://www.razer.com/kr-kr/gaming-mice/razer-naga-v3-pro/buy" rel="noopener nofollow" target="_blank">레이저 V3 프로</a>, <a href="https://www.razer.com/kr-kr/gaming-mice/razer-naga-v2-hyperspeed/buy" rel="noopener nofollow" target="_blank">레이저 V2 하이퍼스피드</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1374549" rel="noopener nofollow" target="_blank">컴퓨존</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/razer-naga-v3-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어(2026-08-11)</a>, <a href="https://pcgamer.com/hardware/gaming-mice/razer-naga-v3-pro-review" rel="noopener nofollow" target="_blank">PC 게이머(2026-08-18)</a>, <a href="https://techradar.com/computing/mice/razer-naga-v3-pro" rel="noopener nofollow" target="_blank">테크레이더(2026-08-29)</a>. V2 하이퍼스피드 무게: <a href="https://raids.com/best-gaming-mice-mmos-2026/" rel="noopener nofollow" target="_blank">Raids</a>, <a href="https://mmochronicles.com/en/hardware/best-mmo-mice-in-2026-top-12-button-gaming-mice-for-raids-and-rotations" rel="noopener nofollow" target="_blank">MMO Chronicles</a>(익히는 순서도 참고). 시미터 단점: <a href="https://gamepadsquire.com/mice/corsair-scimitar-elite-wireless-se/" rel="noopener nofollow" target="_blank">GamePadSquire</a>(여러 리뷰와 구매자 의견을 모은 글). 나이트소드 V2: <a href="https://www.corsair.com/kr/ko/explorer/gamer/mice/corsair-nightsword-v2-wireless-sd-stream-deck-gaming-mouse-everything-you-need-to-know/" rel="noopener nofollow" target="_blank">커세어</a>, <a href="https://www.kitguru.net/peripherals/carlosribeiro/corsair-nightsword-v2-wireless/" rel="noopener nofollow" target="_blank">키트구루(2026-08-06)</a>. <a href="https://support.logi.com/hc/ko/articles/7638880729367-Specification-G502-X-Gaming-Mouse" rel="noopener nofollow" target="_blank">G502 X 사양</a>, <a href="https://www.slashgear.com/1625874/logitech-g600-discontinued-when-did-come-out" rel="noopener nofollow" target="_blank">G600 보도(2024-07-25)</a>. 규정: <a href="https://maplestory.nexon.com/News/Notice/147036" rel="noopener nofollow" target="_blank">메이플스토리 운영정책</a>, <a href="https://cdn-lostark.game.onstove.com/2022/event/220112_esports_EPrgDJcp/LOST_ARK_2022_ROYAL_ROADERS_REGULATIONS_v2.pdf" rel="noopener nofollow" target="_blank">로스트아크 2022 대회 규정</a>, <a href="https://news.blizzard.com/en-us/article/23558957/policy-update-for-input-broadcasting-software" rel="noopener nofollow" target="_blank">블리자드</a>. 값과 재고는 바뀔 수 있습니다.</p>''')]
+
+# 2026-12-17 게임별 조작기기: 에이펙스 컨트롤러 설정 (숫자는 tools/report_apexpad.py)
+GUIDES += [dict(slug='apex-pro-controller-settings', field='game', kind='report', games=['apexlegends'], slot='controller', date='2026-12-17',
+    title='에이펙스 프로 컨트롤러 설정 153명 분석 — 최근 66명은 전원 리니어, 감도는 4-3이 대세',
+    desc='에이펙스 패드 선수 153명의 감도·반응 곡선·데드존을 직접 집계했습니다. 최근 66명은 전원 리니어, 64명이 시야 감도 4입니다. 늘어난 4-1의 함정, 컨트롤러 부정행위 제재, 패드 고르는 법까지 정리했습니다.',
+    kw='에이펙스 컨트롤러 설정, 에이펙스 패드 감도, 에이펙스 프로 컨트롤러, 에이펙스 4-3 리니어, 에이펙스 4-1, 에이펙스 데드존, 에이펙스 컨트롤러 추천, 임페리얼할 컨트롤러, 듀얼센스 엣지, 게임서 G7 프로',
+    links=[['apex/', '에이펙스 프로 장비 전체'], ['apex/sens/', '에이펙스 마우스 프로 감도(eDPI)'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/fighting-game-stick-vs-leverless-vs-pad/', '격투게임 레버·레버리스·패드'], ['report/pro-monitor-refresh-rate-size/', '프로 모니터 주사율·크기'], ['compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '마우스로 할 사람의 래피드 트리거 키보드 비교']],
+    buys=[['패드 · 기본', '플레이스테이션 듀얼센스', '뒷버튼 없음 · 280g · 설정부터 익힐 사람에게 충분', '듀얼센스 무선 컨트롤러', '패드로 처음 시작하는 사람'],
+          ['패드 · 뒷버튼 2개', '플레이스테이션 듀얼센스 엣지', '스틱이 닳으면 스틱 모듈만 교체 · 기록에 기종이 적힌 12명 중 4명이 사용', '듀얼센스 엣지', 'PS5와 PC를 오가며 오래 쓸 사람'],
+          ['패드 · PC 전용', '게임서 G7 프로 8K', 'TMR 스틱 · 뒷버튼 2개와 미니 범퍼 2개 · 392g · 콘솔에서는 못 쓴다고 생각할 것', 'GameSir G7 Pro 8K', 'PC로만 하고 상위 패드 값은 부담스러운 사람'],
+          ['패드 · 뒷버튼 4개', '레이저 울버린 V3 프로 8K PC', 'TMR 스틱 · 220g · 진동 없음 · 레이저 공식 289,000원 · PC 전용(Xbox용은 8K가 안 붙은 제품)', 'Razer Wolverine V3 Pro 8K PC', '점프·슬라이딩·무기 교체를 전부 뒤로 옮길 사람'],
+          ['패드 · 엑스박스', '엑스박스 무선 컨트롤러', '건전지식 · 뒷버튼 없음 · PC와 Xbox 모두 연결', '엑스박스 무선 컨트롤러', '엑스박스 모양이 손에 맞는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>시야 감도 4, 조준 감도 3, 반응 곡선 리니어에서 시작하세요.</b> 2025~2026년에 설정이 확인된 패드 선수 66명 가운데 44명(67%)이 <b>세 값을 모두 이렇게</b> 씁니다(따로 센 1위를 합친 것이 아니라 한 사람의 조합으로 셌습니다). 스틱이 저절로 움직이지 않으면 시점 데드존은 '없음', 조금이라도 흐르면 '작게'로 둡니다.</p>
+<table class="gtab"><tr><th>설정</th><th>최근 66명이 고른 값</th><th>처음에는</th></tr>
+<tr><td><b>시야 감도</b> (Look Sensitivity)</td><td><b>4가 64명(97%)</b> · 5가 1명 · 3이 1명</td><td>4</td></tr>
+<tr><td><b>조준 감도</b> (Look Sensitivity ADS)</td><td><b>3이 44명(67%)</b> · 1이 19명 · 2가 2명 · 4가 1명</td><td>3 (1은 아래 설명을 먼저)</td></tr>
+<tr><td><b>반응 곡선</b> (Response Curve)</td><td><b>리니어 66명(100%)</b></td><td>리니어. 손이 떨리면 클래식으로 연습</td></tr>
+<tr><td><b>시점 데드존</b> (Look Deadzone)</td><td><b>없음 62명</b> · 작게 1명 · 기록 없음 3명</td><td>스틱 상태에 맞춰</td></tr>
+<tr><td><b>이동 데드존</b> (Movement Deadzone)</td><td><b>작게 62명</b> · 없음 2명 · 기록 없음 2명</td><td>작게</td></tr></table>
+<p>'4-3'은 앞이 평소 화면을 돌리는 감도, 뒤가 조준했을 때 감도입니다. 게임 화면의 우리말 이름은 판에 따라 조금 다를 수 있어 영어 이름을 같이 적었습니다.</p>
+<h2>나와 같은 설정을 쓰는 선수는 몇 명일까</h2>
+<div class="armchk"><label>시야 감도 <select id="ak" style="font-size:16px"><option>3</option><option selected>4</option><option>5</option><option value="9">그 밖</option></select></label> <label>조준 감도 <select id="aa" style="font-size:16px"><option>1</option><option>2</option><option selected>3</option><option>4</option><option value="9">그 밖</option></select></label> <label>반응 곡선 <select id="ac" style="font-size:16px"><option value="L">리니어</option><option value="C">클래식</option><option value="E">그 밖·ALC</option></select></label> <label>스틱에서 손을 떼면 화면이 <select id="ad" style="font-size:16px"><option value="n">가만히 있다</option><option value="s">천천히 흐른다</option><option value="x">모르겠다</option></select></label> <label>주로 하는 기기 <select id="ap" style="font-size:16px"><option value="pc">PC</option><option value="ps">PS5</option><option value="xb">Xbox</option></select></label> <label>뒷버튼 <select id="ab" style="font-size:16px"><option value="0">없어도 된다</option><option value="2">2개면 된다</option><option value="4">4개 이상</option></select></label><div id="ar" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},N={'4-3':44,'4-1':18,'4-2':2,'5-4':1,'3-1':1};function k(){var a=g('ak').value,b=g('aa').value,c=g('ac').value,d=g('ad').value,p=g('ap').value,w=g('ab').value,n=c=='L'?(N[a+'-'+b]||0):0,o=[];o.push('최근 66명 중 같은 감도·곡선은 <b>'+n+'명('+Math.round(n/66*100)+'%)</b>입니다.');if(c=='C')o.push('클래식은 2021~2022년 기록에서는 가장 많았지만 2024년 이후에는 82명 중 한 명도 없습니다. 지금 잘 맞고 있다면 바꿀 의무는 없습니다.');if(b=='1')o.push('조준 감도 1은 화면에 보이는 숫자만 옮기면 선수와 다르게 움직일 수 있습니다. 아래 4-1 설명을 먼저 읽으세요.');if(a=='9'||+a>=5)o.push('시야 감도 5 이상은 최근 66명 중 1명뿐입니다. 근접전에서 자주 지나친다면 4로 내려 보세요.');o.push(d=='n'?'데드존: 없음으로 두세요.':d=='s'?'데드존: 작게로 바꾸고, 그래도 흐르면 스틱이나 패드를 바꿀 때입니다.':'데드존: 사격장에서 스틱을 놓고 10초만 보세요. 화면이 움직이면 작게, 아니면 없음입니다.');var r=w=='0'?(p=='xb'?'엑스박스 무선 컨트롤러':'듀얼센스'):w=='2'?(p=='ps'?'듀얼센스 엣지':p=='pc'?'게임서 G7 프로 8K(PC 전용) 또는 듀얼센스 엣지':'뒷버튼 2개짜리 Xbox 정식 지원 패드. 이 글의 G7 프로 8K는 Xbox용이 아닙니다'):(p=='pc'?'레이저 울버린 V3 프로 8K PC':p=='xb'?'레이저 울버린 V3 프로(8K가 안 붙은 Xbox용)':'이 글에는 PS5에서 쓰는 4버튼 패드가 없습니다. PS5 정식 지원 표시를 꼭 확인하세요');o.push('패드: '+r+'.');g('ar').innerHTML='<ul><li>'+o.join('</li><li>')+'</li></ul>'}['ak','aa','ac','ad','ap','ab'].forEach(function(i){g(i).addEventListener('change',k)});k()})()</script>
+<p class="mut">인원은 기록된 설정을 센 값이고, 실력이 좋아진다는 보장은 아닙니다. 패드 추천은 기기 호환과 뒷버튼 수만 보고 고른 것입니다.</p>
+<h2>클래식은 왜 안 보이나: 5년치 변화</h2>
+<p>예전 글을 보면 '4-3 클래식'이 정답처럼 적혀 있습니다. 선수 기록을 해마다 나눠 보면 그 말은 2022년까지 맞았습니다.</p>
+<table class="gtab"><tr><th>설정이 기록된 해</th><th>클래식</th><th>리니어</th><th>기록 수</th></tr>
+<tr><td>2021</td><td><b>9명(75%)</b></td><td>3명</td><td>12명</td></tr>
+<tr><td>2022</td><td><b>22명(61%)</b></td><td>12명</td><td>36명</td></tr>
+<tr><td>2023</td><td>6명(26%)</td><td><b>17명(74%)</b></td><td>23명</td></tr>
+<tr><td>2024</td><td>0명</td><td><b>16명</b></td><td>16명</td></tr>
+<tr><td>2025</td><td>0명</td><td><b>30명</b></td><td>30명</td></tr>
+<tr><td>2026</td><td>0명</td><td><b>36명</b></td><td>36명</td></tr></table>
+<p>2022년의 나머지 2명은 스테디 1명과 빈칸 1명입니다. 시점 데드존도 같은 방향입니다. 2021~2023년에는 71명 중 16명이 '작게'였는데, 2025~2026년에는 66명 중 1명입니다.</p>
+<ul><li><b>리니어:</b> 스틱을 민 만큼 바로 움직입니다. 빠르고 예측하기 쉬운 대신 손떨림과 스틱 쏠림이 그대로 화면에 나옵니다.</li>
+<li><b>클래식:</b> 스틱 가운데 부근이 둔해 작은 떨림을 가려 줍니다. 대신 미세하게 따라가는 느낌이 한 박자 늦습니다.</li></ul>
+<p>그래서 리니어와 데드존 없음은 <b>스틱이 멀쩡할 때만</b> 좋은 조합입니다. 3년 쓴 패드에 그대로 옮기면 화면이 혼자 흐릅니다. 선수 설정을 따라 했는데 이상하다면 감도보다 패드부터 의심하세요.</p>
+<h2>4-1이 늘었다, 그런데 그대로 베끼면 안 된다</h2>
+<p>이번 집계에서 가장 크게 움직인 것은 조준 감도입니다. 2025년 1월부터 2026년 6월까지 기록된 44명 중에는 '1'이 5명이었는데, <b>2026년 7월 이후 기록된 22명 중에는 14명</b>입니다. 숫자만 보면 조준할 때 아주 느리게 쓰는 것처럼 보입니다.</p>
+<p>하지만 일본의 한 패드 이용자가 2024년 7월에 올린 설정 글을 보면 다른 가능성이 있습니다. 메뉴에는 조준 감도 1로 보이지만, 배율별 고급 감도에 3점대 값을 먼저 넣어 두는 방식이라고 설명합니다. 글쓴이는 이렇게 하면 조준 보정이 강해지는 느낌이라고 했고, 2025년 3월 업데이트로 원래 방법이 막혀 순서를 고쳤다고도 적었습니다. 개인 글이고 시험 자료는 없습니다.</p>
+<p>그러니 기록에 '1'이라고 적힌 선수가 <b>정말 느리게 쓰는지, 이런 방식인지는 저희 자료로 구별할 수 없습니다.</b> 실제로 1을 그대로 쓰는 선수도 있을 수 있으니, 숫자만 보고 편법을 썼다고 볼 일은 아닙니다. 저희는 이 방식을 권하지 않습니다.</p>
+<ul><li>평범하게 조준 감도만 1로 내리면 선수와 전혀 다른, 매우 느린 조준이 됩니다.</li>
+<li>리스폰은 2026년 7월 10일에 조준 보정을 비정상으로 쓰는 조작을 막는 변경을 넣었다고 8월 17일에 밝혔습니다. 메뉴 순서를 이용한 4-1이 여기에 들어가는지는 확인하지 못했습니다.</li>
+<li>조준이 빠르다고 느끼면 4-3에서 <b>4-2</b>로 한 칸만 내려 보세요. 최근 66명 중 2명이 이렇게 씁니다.</li></ul>
+<h2>PC 패드의 조준 보정은 얼마나 줄었나</h2>
+<table class="gtab"><tr><th>때</th><th>바뀐 것</th></tr>
+<tr><td>2024년 2월</td><td>시즌 20 무렵 보도 기준 PC 0.4, 콘솔 0.6</td></tr>
+<tr><td>2024년 8월 6일</td><td>시즌 22에서 PC 패드의 조준 보정이 25% 줄었다고 보도됨(0.4 → 0.3). 콘솔끼리 하는 방은 그대로, PC 방에 들어온 콘솔 이용자는 줄어듦</td></tr>
+<tr><td>2026년 7월 10일</td><td>RC 필터 같은 악용을 막는 변경. 리스폰은 패드 명중률이 약 2~4% 내려갔다고 8월에 밝힘. 전체 이용자를 본 내부 자료이고, 보정 세기 자체를 그만큼 줄였거나 한 사람마다 그만큼 떨어진다는 뜻은 아님</td></tr></table>
+<p>두 해 사이에 두 번 약해졌는데도 우리 기록에서 패드는 줄지 않았습니다. 올해 설정이 적힌 선수는 <b>패드 36명, 마우스 29명</b>입니다. 2020년에는 84명 전원이 마우스였습니다. 단, 이것은 위키에 설정이 올라온 선수만 센 값이라 <b>전체 프로의 비율은 아닙니다.</b></p>
+<h3>한국 선수는 기록이 전부 마우스</h3>
+<p>한국 국적으로 적힌 에이펙스 선수 16명 중 설정이 남은 12명은 모두 마우스입니다. 올해 기록된 Obly와 ashiax도 마우스입니다. 12명뿐이고 대부분 2019~2023년 기록이라 <b>마우스가 더 유리하다는 증거는 아닙니다.</b> 다만 마우스가 이미 손에 익었다면 설정값만 보고 패드로 갈아탈 이유도 없습니다. 조준 보정은 근거리에서 도움이 되지만, 아이템 줍기와 먼 거리 사격은 마우스가 편합니다.</p>
+<h2>선수들은 어떤 패드를 쓰나</h2>
+<p>153명 중 기종까지 적힌 선수는 12명뿐입니다. 순위를 매기기에는 적어서 있는 그대로 적습니다.</p>
+<table class="gtab"><tr><th>계열</th><th>선수(기록 시점)</th></tr>
+<tr><td><b>듀얼센스 엣지</b> 4명</td><td>Juh1s(2026-04) · Rxgve(2026-05, 스틱을 TMR로 바꾼 것) · Ozie(2024-01) · Sanya(2024-01)</td></tr>
+<tr><td><b>배틀비버</b>(주문 제작) 3명</td><td>Viizay(2023-10) · ImperialHal(2021-09) · Solstice(2021-09)</td></tr>
+<tr><td><b>스커프</b> 3명</td><td>Janey 인스팅트(2024-01) · GURAN34 리플렉스 프로(2023-02) · Mike 인피니티 4PS 프로(2023-02)</td></tr>
+<tr><td><b>게임서 G7 프로 8K</b> 1명</td><td>MobiuS(2026-07)</td></tr>
+<tr><td>듀얼센스 계열로 적힘 1명</td><td>JoJo3y(2023-08)</td></tr></table>
+<p>ImperialHal은 프로세팅스의 2026년 6월 자료에도 배틀비버의 엑스박스 주문품으로 올라 있습니다. 눈에 띄는 것은 기본 패드보다 <b>주문 제작품이나 뒷버튼이 달린 상위 제품</b>이 많다는 점입니다. 뒷버튼이 있으면 오른손 엄지를 스틱에서 떼지 않고 점프와 슬라이딩을 할 수 있습니다.</p>
+<h2>사기 전에: 어떤 패드가 제재를 받나</h2>
+<p>리스폰은 2026년 11월 12일에 모든 기기에서 컨트롤러 부정행위 탐지를 강화했다고 알렸습니다. <b>허가되지 않은 컨트롤러 하드웨어·개조·프로그램</b>을 쓰면 영구 정지까지 될 수 있습니다. 12월 16일에는 콘솔 상위권 이용자 366명을 하드웨어 차단했다는 보도도 나왔습니다.</p>
+<p>문제는 <b>어떤 모델이 괜찮은지 공식 목록이 없다</b>는 점입니다. EA 포럼에서 이용자가 레이저와 나콘 제품을 콕 집어 물었지만, 확인한 시점에는 공식 답이 없었습니다. 확인된 사실만 나누면 이렇습니다.</p>
+<table class="gtab"><tr><th>구분</th><th>내용</th></tr>
+<tr><td><b>하면 안 되는 것</b></td><td>크로누스·XIM·스트라이크팩처럼 입력을 바꾸거나 자동으로 넣는 장치, 조준 보정 악용이나 반동 제거를 노린 RC 필터·지터</td></tr>
+<tr><td><b>조심할 것</b></td><td>매크로·연사·입력 보정이 들어 있는 패드. 기능이 있다는 것만으로 제재된다는 공지는 못 찾았지만, 끄고 쓰세요</td></tr>
+<tr><td><b>대회</b></td><td>ALGS 4년 차 규정은 자기 패드를 가져올 수 있지만 쓰기 전에 심판의 승인을 받게 합니다. 한 경기 동안 입력 장치를 바꿀 수 없습니다. 지금은 6년 차 규정이 따로 나와 있으니(algs.ea.com) 참가한다면 최신 문서를 확인하세요</td></tr>
+<tr><td><b>실제 사례</b></td><td>2026년 1월 ALGS 챔피언십 직전 ImperialHal의 ZD 얼티밋 패드가 금지됐습니다. 본인은 무선으로 바꿀 수 있는 기능과 끌 수 없는 매크로 기능이 이유라고 설명했습니다. 그 대회에서 못 쓰게 한 것이지, 일반 게임에서 그 패드를 쓰면 정지된다는 발표는 아닙니다</td></tr></table>
+<p>이 글의 제품도 '제재되지 않는다'고 보장할 수는 없습니다. 특히 게임서·레이저처럼 설정 프로그램이 있는 패드는 <b>버튼 하나에 동작 하나만</b> 넣고, 연사와 매크로 칸은 비워 두세요.</p>
+<h2>패드 다섯 가지 비교</h2>
+<table class="gtab"><tr><th></th><th>스틱 · 왼쪽 위치</th><th>추가 버튼</th><th>무게</th><th>연결 · 배터리</th><th>되는 기기</th><th>확인한 값</th></tr>
+<tr><td><b>듀얼센스</b></td><td>일반 · 좌우 나란히</td><td>없음</td><td>280g</td><td>무선 · 충전</td><td>PS5 · PC</td><td>-</td></tr>
+<tr><td><b>듀얼센스 엣지</b></td><td>모듈 교체식 · 좌우 나란히</td><td>뒤 2</td><td>322~335g<br>(매체마다 다름)</td><td>무선 · 충전</td><td>PS5 · PC</td><td>2023년 출시가 308,000원, 스틱 모듈 30,800원</td></tr>
+<tr><td><b>게임서 G7 프로 8K</b></td><td>TMR · 엇갈림</td><td>뒤 2 + 위 2</td><td>392g</td><td>2.4GHz·유선·블루투스 · 약 8~10시간(테크레이더)</td><td>PC(블루투스로 안드로이드)</td><td>미국 89.99달러</td></tr>
+<tr><td><b>울버린 V3 프로 8K PC</b></td><td>TMR · 엇갈림</td><td>뒤 4 + 위 2</td><td>220g</td><td>2.4GHz·유선, 블루투스 없음 · 8K로 13~15시간, 1,000Hz로 약 20시간(리뷰 측정)</td><td>PC</td><td>289,000원(레이저 공식)</td></tr>
+<tr><td><b>엑스박스 무선</b></td><td>일반 · 엇갈림</td><td>없음</td><td>확인 못 함</td><td>무선 · AA 건전지</td><td>Xbox · PC</td><td>-</td></tr></table>
+<p><b>TMR과 홀 효과</b>는 자석으로 위치를 읽는 스틱입니다. 닳는 접점이 없어 쏠림이 늦게 옵니다. 데드존을 '없음'으로 쓰려는 사람에게 의미가 있는 차이입니다. 다만 새 일반 스틱도 처음에는 멀쩡하니, 이것 때문에 잘 되는 패드를 버릴 필요는 없습니다. TMR이나 8,000Hz가 명중률을 올려 준다는 근거도 찾지 못했습니다.</p>
+<h3>고르는 순서</h3>
+<ol><li><b>내 기기에서 되는가.</b> PC 전용 패드를 PS5나 Xbox에 꽂으면 안 됩니다.</li><li><b>왼쪽 스틱 위치.</b> 플스식은 좌우 나란히, 엑스박스식은 엇갈려 있습니다. 쓰던 모양이 적응이 빠릅니다.</li><li><b>뒷버튼 수.</b> 점프와 앉기만 옮기면 2개로 충분합니다.</li><li><b>스틱의 뻣뻣함.</b> 리니어는 작은 움직임이 바로 나와서 너무 헐거우면 지나칩니다. 사양표에 잘 안 나오니 매장에서 밀어 보거나 반품 조건을 확인하세요.</li><li><b>무게와 배터리.</b> 같은 TMR이라도 220g과 392g으로 차이가 큽니다.</li></ol>
+<ul><li><b>듀얼센스 엣지의 단점:</b> 비싸고 뒷버튼이 2개뿐이며 배터리가 짧다는 평이 있습니다.</li>
+<li><b>G7 프로 8K의 단점:</b> 콘솔을 쓰면 후보에서 빼야 합니다. 테크레이더는 8,000Hz로 쓸 때 오래된 PC에서 게임이 끊겼고 전용 앱이 패드를 못 찾았다고 했습니다. 1,000Hz로 쓰면 됩니다.</li>
+<li><b>울버린 8K의 단점:</b> 진동이 없고 블루투스와 이어폰 단자도 없습니다. 값에 비해 속이 빈 느낌이라는 평과 손잡이가 짧다는 평이 있습니다. 이름이 같은 제품이 여럿입니다. Xbox용(홀 효과), PC 전용 8K(TMR), 유선 토너먼트 에디션을 상품 이름에서 꼭 구분하세요.</li></ul>
+<h2>30분이면 끝나는 설정 순서</h2>
+<ol><li><b>쏠림 검사.</b> 사격장에서 데드존을 '없음'으로 두고 스틱을 튕긴 뒤 손을 뗍니다. 10초 동안 화면이 안 움직이면 통과입니다.</li>
+<li><b>4-3 리니어로 10분.</b> 가까운 표적을 좌우로 움직이며 따라갑니다. 표적보다 앞서 나가면 조준 감도를 2로, 계속 뒤처지면 그대로 두고 더 연습합니다.</li>
+<li><b>진동 끄기.</b> 프로세팅스와 esports.gg 자료에서 ImperialHal도 꺼 둡니다.</li>
+<li><b>일주일 고정.</b> 하루 못 맞혔다고 바꾸면 손이 기준을 못 잡습니다.</li></ol>
+<h2>자주 묻는 질문</h2>
+<h3>고급 감도(ALC)를 쓰는 선수가 더 잘하지 않나요?</h3>
+<p>저희 자료는 기본 설정 칸만 있는 기록이라 ALC 이용자를 따로 세지 못합니다. 쏠림을 1% 단위로 맞추고 싶을 때 쓸모가 있지만, 처음이라면 기본 4-3에서 무엇이 불편한지 먼저 알아야 고칠 곳이 보입니다.</p>
+<h3>듀얼센스와 엑스박스 패드 중 뭐가 유리한가요?</h3>
+<p>기록으로는 한쪽이 유리하다는 근거가 없습니다. 왼쪽 스틱 위치가 다르니 지금 손에 익은 쪽을 고르세요.</p>
+<h3>마우스에서 패드로 바꾸면 순위가 오를까요?</h3>
+<p>단정할 수 없습니다. 보정은 2024년 이후 두 차례 약해졌고, 새 조작에 적응하는 동안에는 오히려 떨어지기 쉽습니다. 마우스로 계속할 생각이라면 패드보다 <a href="/apex/sens/">에이펙스 프로 마우스 감도</a>부터 맞춰 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 선수 숫자는 프로장비노트가 <a href="https://liquipedia.net/apexlegends/" rel="noopener nofollow" target="_blank">Liquipedia 에이펙스</a>(CC BY-SA 3.0)의 선수 기록 710명을 직접 센 것입니다. 패드와 마우스 설정이 둘 다 있으면 날짜가 늦은 쪽으로 나눴고, 기록 뒤에 설정을 바꿨을 수 있습니다. 조준 보정: <a href="https://www.thegamer.com/apex-legends-season-20-nerfed-aim-assist/" rel="noopener nofollow" target="_blank">더게이머(2024-02)</a>, <a href="https://dotesports.com/apex-legends/news/apex-legends-season-22-patch-notes" rel="noopener nofollow" target="_blank">닷이스포츠 시즌 22(2024-08)</a>, <a href="https://mygamepadtester.com/blogs/apex-best-controller-settings" rel="noopener nofollow" target="_blank">마이게임패드테스터(2026-11)</a>, <a href="https://gameriv.com/apex-legends-controller-aim-assist-nerfed-as-accuracy-drops-2-4/" rel="noopener nofollow" target="_blank">게임리브(2026-08-18)</a>. 제재: <a href="https://happygamer.com/apex-legends-controller-cheating-bans-all-platforms-173404/" rel="noopener nofollow" target="_blank">해피게이머(2026-11-12 공지 인용)</a>, <a href="https://senseos.gg/guides/apex-legends/cheating-and-bans/" rel="noopener nofollow" target="_blank">SenseOS 제재 정리</a>, <a href="https://gameriv.com/apex-legends-anti-cheat-enforcement-update-december-2026/" rel="noopener nofollow" target="_blank">게임리브(2026-12)</a>, <a href="https://forums.ea.com/discussions/apex-legends-general-discussion-en/which-controllers-are-allowed-following-the-111226-apexlivecomms-post-on-x/13890911" rel="noopener nofollow" target="_blank">EA 포럼 질문</a>. 대회: <a href="https://media.contentapi.ea.com/content/dam/apex-legends/compete/official-rules-updated/algs-year-4-dec-3-2024/final-algs-year-4-official-rules-v7.pdf" rel="noopener nofollow" target="_blank">ALGS 4년 차 공식 규정</a>, <a href="https://insider-gaming.com/imperialhal-controller-ban-algs-championship/" rel="noopener nofollow" target="_blank">인사이더 게이밍(2026-01-14)</a>. 설정: <a href="https://prosettings.net/players/imperialhal/" rel="noopener nofollow" target="_blank">프로세팅스(2026-06-08)</a>, <a href="https://esports.gg/news/apex-legends/imperialhal-controller-settings/" rel="noopener nofollow" target="_blank">esports.gg(2025-04)</a>, <a href="https://www.setup.gg/game/apex-legends/best-controller-settings/" rel="noopener nofollow" target="_blank">setup.gg(2026-10)</a>, <a href="https://note.com/alto0510/n/nda4be30e61cb" rel="noopener nofollow" target="_blank">4-1 설정 글(2024-07, 개인)</a>. 제품: <a href="https://www.inven.co.kr/webzine/news/?news=281309&amp;site=console" rel="noopener nofollow" target="_blank">인벤 듀얼센스 엣지</a>, <a href="https://bbs.ruliweb.com/news/read/177256" rel="noopener nofollow" target="_blank">루리웹</a>, <a href="https://gamesir.com/products/gamesir-g7-pro-8k-pc/buy" rel="noopener nofollow" target="_blank">게임서</a>, <a href="https://www.notebookcheck.net/GameSir-G7-Pro-8K-Aimlabs-Edition-controller-review-8K-polling-on-a-budget.1361019.0.html" rel="noopener nofollow" target="_blank">노트북체크</a>, <a href="https://www.razer.com/kr-kr/gaming-controllers/razer-wolverine-v3-pro-8k-pc/buy" rel="noopener nofollow" target="_blank">레이저</a>, <a href="https://www.gamespot.com/articles/razer-wolverine-v3-pro-8k-pc-wireless-controller/1100-6533877/" rel="noopener nofollow" target="_blank">게임스팟 울버린</a>, <a href="https://basic-tutorials.com/reviews/peripherals/razer-wolverine-v3-pro-8k-pc-review/" rel="noopener nofollow" target="_blank">베이직 튜토리얼스</a>, <a href="https://www.windowscentral.com/gaming/razer-wolverine-v3-pro-8k-pc-review" rel="noopener nofollow" target="_blank">윈도우센트럴</a>, <a href="https://www.setup.gg/reviews/controller/best-apex-legends-controller/" rel="noopener nofollow" target="_blank">setup.gg 패드 평가</a>. 값과 재고는 바뀔 수 있습니다.</p>''')]

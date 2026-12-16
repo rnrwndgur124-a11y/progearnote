@@ -243,6 +243,8 @@ def sens_rep(g, kr=False):
     out = f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
     if kr and g == 'overwatch' and any(d['slug'] == 'overwatch-korean-pro-sensitivity' for d in REPORTS):
         out = f"<a href='{ROOT}report/overwatch-korean-pro-sensitivity/'>한국 오버워치 프로 감도 모음 →</a> " + out
+    if g == 'apexlegends' and any(d['slug'] == 'apex-pro-controller-settings' for d in REPORTS):
+        out = f"<a href='{ROOT}report/apex-pro-controller-settings/'>에이펙스 패드 선수 153명 설정 모음 →</a> " + out
     if g == 'pubg' and any(d['slug'] == 'pubg-pro-gear-list' for d in REPORTS):
         out = f"<a href='{ROOT}report/pubg-pro-gear-list/'>배그 프로 장비·감도 모음(DPI별 감도 환산) →</a> " + out
     return out
