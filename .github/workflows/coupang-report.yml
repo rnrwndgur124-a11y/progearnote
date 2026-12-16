@@ -1,0 +1,15 @@
+name: coupang-report
+on:
+  workflow_dispatch:
+    inputs:
+      start: {description: 'YYYYMMDD', required: true}
+      end: {description: 'YYYYMMDD', required: true}
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/coupang_api.py "${{ inputs.start }}" "${{ inputs.end }}"
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
