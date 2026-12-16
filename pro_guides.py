@@ -150,13 +150,14 @@ dict(slug='vr-headset-guide', field='tech',
 <p>요즘 단독형 기기 상당수는 PC와 케이블이나 무선으로 연결해 PC VR 게임도 할 수 있어서, 단독형으로 시작해 나중에 PC로 넓히는 길도 열려 있습니다.</p>
 <h2>구매 기준 5가지</h2>
 <p><b>1. 렌즈와 화질.</b> 같은 회사 제품이라도 렌즈 방식에 따라 선명함이 다릅니다. 퀘스트 3은 화면 가장자리까지 선명한 편인 팬케이크 렌즈를, 퀘스트 3S는 프레넬 렌즈를 씁니다. 영상 감상이나 글자를 많이 보는 용도라면 이 차이가 크게 느껴집니다.</p>
-<p><b>2. 무게와 착용감.</b> VR은 얼굴에 쓰는 기기라 무게가 곧 사용 시간입니다. 앞쪽이 무거우면 광대와 콧등이 눌려 30분도 버티기 힘듭니다. 뒤쪽에 배터리가 달린 스트랩으로 무게를 나누면 훨씬 편해집니다.</p>
+<p><b>2. 무게와 착용감.</b> VR은 얼굴에 쓰는 기기라 무게가 곧 사용 시간입니다. 앞쪽이 무거우면 광대와 콧등이 눌려 30분도 버티기 힘듭니다. 뒤통수를 받치는 스트랩을 쓰면 앞쏠림이 줄어듭니다. 다만 배터리가 달린 제품은 전체 무게가 1.5배에서 두 배 가까이 되니 <a href="/pro/tech/quest-3-accessories-strap-lens-battery/">스트랩·렌즈·배터리 순서</a>를 보고 고르세요.</p>
 <p><b>3. 저장 용량.</b> 단독형은 게임을 기기에 직접 받기 때문에 용량이 작으면 금방 찹니다. 게임을 여러 개 설치할 계획이라면 한 단계 큰 용량을 고려하세요.</p>
 <p><b>4. 안경 착용 여부와 눈 사이 거리(IPD).</b> 안경을 쓴다면 안경이 들어가는지, 혹은 도수 렌즈 삽입물을 쓸 수 있는지 확인하세요. 눈 사이 거리를 기기에 맞추지 않으면 화면이 흐리고 어지러울 수 있습니다.</p>
 <p><b>5. 쓸 공간.</b> 서서 몸을 움직이는 게임은 팔을 뻗어도 부딪히지 않는 빈 공간이 필요합니다. 공간이 좁다면 앉아서 하는 게임과 영상 위주로 계획하는 편이 안전합니다.</p>
 <h2>본체 말고 드는 돈</h2>
 <table class="gtab"><tr><th>항목</th><th>필요한 사람</th></tr>
-<tr><td>배터리 헤드 스트랩</td><td>30분 넘게 쓰는 사람, 무게가 앞으로 쏠려 불편한 사람</td></tr>
+<tr><td>배터리 없는 헤드 스트랩</td><td>무게가 앞으로 쏠려 불편한 사람</td></tr>
+<tr><td>배터리 헤드 스트랩</td><td>한 번에 두 시간 넘게 쓰는 사람</td></tr>
 <tr><td>도수 렌즈 삽입물</td><td>안경을 쓰는 사람</td></tr>
 <tr><td>링크 케이블 또는 빠른 공유기</td><td>PC VR을 같이 할 사람</td></tr>
 <tr><td>휴대용 케이스</td><td>들고 다니는 사람</td></tr></table>
@@ -1503,7 +1504,7 @@ GUIDES += [
 <h2>액세서리까지 더한 총비용</h2>
 <div class="armchk"><p>필요한 것만 골라 보세요. 2026-12-16 메타 공식 스토어 정상가입니다(3S 256GB만 4월 인상 기사 기준).</p><label><input type="checkbox" id="qa"> 배터리 있는 엘리트 스트랩 (189,000원)</label><label><input type="checkbox" id="qb"> 휴대용 케이스 (109,000원)</label><label><input type="checkbox" id="qc"> PC 연결용 링크 케이블 (111,580원)</label><div id="qr" aria-live="polite"></div></div>
 <script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return n.toLocaleString('ko-KR')+'원'};function k(){var a=(g('qa').checked?189000:0)+(g('qb').checked?109000:0)+(g('qc').checked?111580:0);g('qr').innerHTML='<table class="gtab"><tr><th></th><th>본체</th><th>액세서리 포함</th></tr>'+[['3S 128GB',550000],['3S 256GB',715000],['퀘스트 3 512GB',957000]].map(function(x){return '<tr><td><b>'+x[0]+'</b></td><td>'+w(x[1])+'</td><td><b>'+w(x[1]+a)+'</b></td></tr>'}).join('')+'</table>'}['qa','qb','qc'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
-<p>처음부터 다 살 필요는 없습니다. 기본 스트랩으로 일주일 써 보고, 얼굴이 눌리면 스트랩을, PC 게임을 할 때 케이블을 사도 늦지 않습니다. PC 연결은 무선으로도 되니 <a href="/pro/tech/pc-vr-connection-gpu-guide/">PC VR 연결 방법 4가지</a>를 먼저 보세요.</p>
+<p>처음부터 다 살 필요는 없습니다. 기본 스트랩으로 일주일 써 보고, 얼굴이 눌리면 스트랩을, PC 게임을 할 때 케이블을 사도 늦지 않습니다. 안경을 쓰는 사람과 오래 쓰는 사람의 순서는 <a href="/pro/tech/quest-3-accessories-strap-lens-battery/">퀘스트3 액세서리 뭐부터 살까</a>에서 계산해 보세요. PC 연결은 무선으로도 되니 <a href="/pro/tech/pc-vr-connection-gpu-guide/">PC VR 연결 방법 4가지</a>를 먼저 보세요.</p>
 <h2>저장 공간: 128GB로 될까</h2>
 <p>3S는 128GB와 256GB, 퀘스트 3은 512GB만 팝니다. 나중에 카드를 꽂아 늘릴 수 없으니 살 때 정해야 합니다. 게임 서너 개를 돌려 가며 하고, 안 하는 게임은 지우는 사람이면 128GB로 지낼 수 있습니다. 산 게임은 지워도 다시 받을 수 있습니다. 큰 게임을 여러 개 깔아 두거나 영화를 저장해 들고 다닐 사람은 256GB부터 보세요.</p>
 <p>3S를 128GB에서 256GB로 올리는 값은 16만 5,000원입니다. 거기서 24만 2,000원을 더 내면 512GB와 팬케이크 렌즈가 함께 옵니다. <b>256GB가 꼭 필요한 사람일수록 퀘스트 3과 나란히 놓고 볼 만합니다.</b></p>
@@ -3079,4 +3080,90 @@ GUIDES += [
 <p>그렇게 단정할 수는 없습니다. 팀 후원으로 쓰는 장비도 섞여 있고, 공개 기록에 후원 여부가 적히지 않은 경우가 많습니다. 많이 쓰인다는 것은 "프로 환경에서 문제없이 쓰인다" 정도로 보면 됩니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있습니다. 한 바퀴 거리는 게임별 감도 계산식으로 우리가 환산했습니다. 제품 설명과 크기: 아티산 <a href="https://www.artisan-jp.com/fx-zero-eng.html" rel="noopener nofollow" target="_blank">제로</a>·<a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>·<a href="https://artisan-jp.com/global/fx-hien" rel="noopener nofollow" target="_blank">히엔</a>·<a href="https://artisan-jp.com/global/fx-rd" rel="noopener nofollow" target="_blank">라이덴</a>, <a href="https://steelseries.com/ko-kr/gaming-mousepads?in_stock=on" rel="noopener nofollow" target="_blank">스틸시리즈</a>, <a href="https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft" rel="noopener nofollow" target="_blank">펄사 새턴 프로</a>. 속도 분류와 평가: <a href="https://prosettings.net/gear/lists/mousepads/" rel="noopener nofollow" target="_blank">ProSettings 목록</a>·<a href="https://prosettings.net/guides/gaming-mousepad/" rel="noopener nofollow" target="_blank">가이드</a>, <a href="https://ausmodshop.com/pages/artisan-mouse-pad-buying-guide" rel="noopener nofollow" target="_blank">Ausmodshop 아티산 안내</a>, <a href="https://www.esportstales.com/tech-tips/mousepad-tier-list-best-speed-control-durable-mousepads" rel="noopener nofollow" target="_blank">Esports Tales(2024-07)</a>, <a href="https://www.pcgamer.com/best-mouse-pad-for-gaming/" rel="noopener nofollow" target="_blank">PC Gamer(2026-05)</a>. 아티산 제로는 매체에 따라 컨트롤 쪽으로도 분류하지만, 제조사가 "움직이기도 멈추기도 쉽다"고 설명해 중간으로 넣었습니다. 가격: 컴퓨존 <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">G-SR-SE</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1150635" rel="noopener nofollow" target="_blank">G640</a>. 값과 재고는 바뀔 수 있습니다.</p>'''),
+]
+
+# 2026-12-16 GUIDE_PLAN 27: VR 액세서리 순서
+GUIDES += [
+    dict(slug='quest-3-accessories-strap-lens-battery', field='tech', date='2026-12-16',
+         title='퀘스트3 액세서리 뭐부터 살까 — 스트랩·도수렌즈·배터리 순서와 가격',
+         desc='메타 퀘스트 3·3S를 샀다면 안경이 렌즈에 닿으면 도수 렌즈, 앞으로 쏠리면 배터리 없는 스트랩이 먼저입니다. 스트랩 4종의 무게와 늘어나는 시간을 계산하고, 메타 인증 여부와 안 사도 되는 사람까지 정리했습니다.',
+         refs=[],
+         buys=[['안경 쓰는 사람', '퀘스트 3용 도수 렌즈가이드', 'SSG 표시가 38,800원(2026-12-16) · 안경알은 안경원에서 따로 · 3S와 안 맞음', '퀘스트3 도수 렌즈가이드', '퀘스트 3을 쓰고 안경이 렌즈에 닿는 사람'],
+               ['안경 쓰는 사람', '퀘스트 3S용 도수 렌즈가이드', '3S 호환 표시를 꼭 확인 · 안경알은 따로인지 확인', '퀘스트3S 도수 렌즈가이드', '퀘스트 3S를 쓰고 안경이 불편한 사람'],
+               ['스트랩', '메타 퀘스트 엘리트 스트랩', '183g · 배터리 없음 · 메타 공식 99,000원', '메타 퀘스트 엘리트 스트랩 퀘스트3', '두 시간 안쪽으로 쓰고 앞쏠림이 싫은 사람'],
+               ['배터리 스트랩', 'BOBOVR E3 Pro', '445g · 10,000mAh · 메타 인증 · 해외 정가 79.99달러', 'BOBOVR E3 Pro 퀘스트3 스트랩', '두 시간 넘게 쓰고 몸을 많이 움직이는 사람'],
+               ['배터리 스트랩', 'BOBOVR S3 Pro', '547g · 10,000mAh · 이마 선풍기 · 2026-09-18 다나와 139,800원 · 메타 인증 목록에는 없음', 'BOBOVR S3 Pro 퀘스트3 스트랩', '광대가 눌려 아프고 앉아서 오래 쓰는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>안경이 기기 렌즈에 닿거나 걸리면 도수 렌즈, 그렇지 않은데 기기가 쏠리면 배터리 없는 스트랩이 먼저입니다. 배터리는 한 번에 두 시간을 자주 넘길 때만 삽니다.</b> 불편한 곳이 없다면 아무것도 안 사도 됩니다. 배터리 스트랩은 사용 시간을 늘려 주지만 머리에 얹는 무게도 1.5배에서 두 배 가까이로 늘립니다. 처음부터 살 물건이 아닙니다. 그리고 셋 다 사기 전에, 들어 있는 끈부터 다시 조여 보세요. 돈이 안 듭니다.</p>
+<table class="gtab"><tr><th>내 상황</th><th>먼저 살 것</th><th>확인한 값</th></tr>
+<tr><td><b>안경이 닿거나 걸린다</b></td><td>도수 렌즈가이드</td><td>틀 38,800원 + 안경알 값</td></tr>
+<tr><td><b>앞으로 쏠리고 흔들린다</b></td><td>배터리 없는 엘리트 스트랩</td><td>99,000원</td></tr>
+<tr><td><b>한 번에 두 시간을 자주 넘긴다</b></td><td>배터리 스트랩(E3 Pro)</td><td>해외 79.99달러</td></tr>
+<tr><td><b>누워서 영상만 본다</b></td><td>사지 않기</td><td>0원</td></tr></table>
+<p class="mut">메타 값은 2026년 12월 16일 한국 공식 스토어, 렌즈가이드 값은 같은 날 SSG 표시가입니다(그 판매자는 품절). E3 Pro의 국내 판매가는 확인하지 못했습니다.</p>
+<h2>내 순서 계산하기</h2>
+<div class="armchk"><p>네 가지만 고르면 살 순서와 머리에 얹는 무게, 예상 사용 시간이 나옵니다.</p>
+<label>기기 <select id="va"><option value="3">퀘스트 3</option><option value="s">퀘스트 3S</option></select></label>
+<label>안경 <select id="vb"><option value="0">안 씀</option><option value="1">씀 · 기기 안에 들어감</option><option value="2">씀 · 닿거나 안 들어감</option></select></label>
+<label>한 번에 쓰는 시간 <select id="vc"><option value="1">1시간 안쪽</option><option value="2">1~2시간</option><option value="3">2~4시간</option><option value="5">4시간 넘게</option></select></label>
+<label>주로 하는 것 <select id="vd"><option value="g">몸을 움직이는 게임</option><option value="s">앉아서 게임·영상</option><option value="l">누워서 영상</option></select></label>
+<div id="vr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},H={3:515,s:514},B={3:2.2,s:2.5};function n(x){return Math.round(x).toLocaleString('ko-KR')}function k(){var a=g('va').value,b=+g('vb').value,c=+g('vc').value,d=g('vd').value,L=[],no=[],w=0,lo=0,hi=0,nm='기본 끈',s=a==='3'?'퀘스트 3용':'퀘스트 3S용';if(b===2)L.push('<b>도수 렌즈가이드('+s+')</b>: 안경이 렌즈에 닿으면 기기 렌즈가 긁힐 수 있습니다.');if(d==='l'){no.push('스트랩은 뒤통수에 딱딱한 부품이 생겨 누우면 배깁니다. 기본 끈이 낫습니다.')}else if(c>=3){if(d==='g'){L.push('<b>E3 Pro 같은 가벼운 쪽 배터리 스트랩</b>: 움직임이 크면 100g 차이도 흔들림으로 옵니다.');w=445;nm='E3 Pro'}else{L.push('<b>배터리 스트랩</b>: 가벼운 E3 Pro부터 보고, 얼굴 눌림이 문제라면 이마로 받치는 S3 Pro를 보세요.');w=445;nm='E3 Pro'}lo=3;hi=4;if(c===5)L.push('<b>갈아 끼울 배터리 한 개 더</b>(B100, 해외 39.99달러): 4시간을 넘기는 날이 잦을 때만.')}else if(c===2||d==='g'){L.push('<b>배터리 없는 엘리트 스트랩</b>(99,000원): 이 시간이면 본체 배터리로 대체로 됩니다.');w=183;nm='엘리트 스트랩';no.push('배터리 스트랩: 무게만 늘어납니다.')}else no.push('스트랩: 1시간 안쪽으로 앉아서 쓴다면 끈 조절만 해 보고 정하세요.');if(b===1)L.push('<b>도수 렌즈가이드('+s+')</b>: 안경을 쓰고 벗을 때 걸리면 그때 사세요. 급하지 않습니다.');var t=w?H[a]-56.5+w:H[a],o='<p>살 순서</p>';o+=L.length?'<ol><li>'+L.join('</li><li>')+'</li></ol>':'<p><b>지금은 살 것이 없습니다.</b></p>';if(no.length)o+='<p>지금 안 사도 되는 것 · '+no.join(' ')+'</p>';o+='<p>'+nm+' 기준 머리에 얹는 무게 <b>약 '+n(t)+'g</b>'+(w?'(기본 끈보다 '+n(t-H[a])+'g 무거움)':'')+' · 예상 사용 시간 <b>약 '+(hi?(B[a]+lo).toFixed(1)+'~'+(B[a]+hi).toFixed(1):B[a].toFixed(1))+'시간</b></p>';if(c===5)o+='<p>오래 쓰더라도 중간에 벗고 쉬세요. 어지럽거나 목이 아프면 바로 멈추세요.</p>';g('vr').innerHTML=o}['va','vb','vc','vd'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">무게는 기본 무게(퀘스트 3 515g, 3S 514g)에서 기본 끈 56.5g을 빼고 제조사가 적은 스트랩 무게를 더한 값입니다. 시간은 메타가 밝힌 평균(2.2시간·2.5시간)에 제조사가 말하는 추가 시간을 더했습니다. 어떤 게임을 하느냐에 따라 달라지고, 계속 쓰고 있으라는 시간도 아닙니다.</p>
+<h2>안경이 닿거나 걸린다면: 렌즈가 1순위</h2>
+<p>안경이 기기 안에 들어가기는 합니다. 메타 도움말은 안경테가 <b>폭 142mm, 높이 50mm 이하</b>인지 먼저 재 보라고 합니다. 들어 있는 간격 띄우개를 끼울 때의 기준입니다. 자로 안경 양 끝과 알의 위아래를 재면 됩니다. 문제는 그다음입니다. 기기를 벗을 때 안경이 같이 딸려 나오고, 안경알이 기기 렌즈에 닿으면 긁힐 수 있습니다. 액세서리는 다시 사면 되지만 기기 렌즈는 그렇지 않습니다.</p>
+<p><b>돈 안 드는 방법부터 하세요.</b> 퀘스트 3은 본체에서 얼굴과 렌즈 사이 간격을 늘릴 수 있고, 3S는 들어 있는 간격 띄우개를 끼웁니다. 그래도 닿거나 불편하면 도수 렌즈가이드를 삽니다. 기기 렌즈 위에 끼우는 작은 안경이라고 생각하면 됩니다.</p>
+<table class="gtab"><tr><th>방법</th><th>드는 돈</th><th>좋은 점</th><th>불편한 점</th></tr>
+<tr><td><b>간격만 늘리기</b></td><td>0원</td><td>바로 된다</td><td>화면이 조금 좁아 보이고 쓰고 벗기 번거롭다</td></tr>
+<tr><td><b>렌즈가이드 + 안경원</b></td><td>틀 38,800원<br>+ 안경알·가공비</td><td>안경 없이 쓰고 기기 렌즈도 지킨다</td><td>가공해 주는 안경원을 찾아야 한다</td></tr>
+<tr><td><b>VR 렌즈를 맞추는 안경원</b></td><td>매장 문의</td><td>검사부터 끼우기까지 한 번에</td><td>매장이 드물고 예약이 필요할 수 있다</td></tr></table>
+<p>살 때 세 가지를 확인하세요.</p>
+<ul><li><b>3용인지 3S용인지.</b> 메타와 함께 렌즈를 파는 제니옵티컬은 두 제품이 서로 맞지 않는다고 못 박습니다. 제니의 3S용은 오히려 예전 퀘스트 2와 같이 씁니다. 다른 회사 제품은 호환 표시를 따로 확인하세요.</li><li><b>안경알이 들어 있는지.</b> '안경 착용자용'은 대개 빈 틀입니다. SSG에서 파는 틀도 안경 쓰는 사람용에는 렌즈가 없다고 적혀 있습니다.</li><li><b>안경원에 먼저 전화.</b> "VR 렌즈가이드에 맞춰 깎아 주시나요, 얼마인가요"라고 물어보세요. 틀을 먼저 사면 돌려보내기 어렵습니다.</li></ul>
+<p>가족이 함께 쓰는 기기라면 자석으로 붙였다 떼는 제품을 고르세요. 안 쓰는 사람이 떼고 쓸 수 있습니다.</p>
+<h2>앞으로 쏠리고 흔들린다면: 스트랩이 1순위</h2>
+<p>기본 끈은 기기를 뒤에서 당겨 얼굴에 붙이는 방식입니다. 무게는 거의 앞에 있습니다. 스트랩은 뒤통수를 받쳐 이 쏠림을 줄입니다. 대신 전체 무게는 늘어납니다. 이 부분을 말하지 않는 추천 글이 많아 표로 계산했습니다.</p>
+<table class="gtab"><tr><th>스트랩</th><th>스트랩 무게</th><th>머리에 얹는 무게</th><th>늘어나는 시간</th><th>가격</th></tr>
+<tr><td>기본 끈</td><td>56.5g</td><td><b>515g</b></td><td>-</td><td>포함</td></tr>
+<tr><td><b>메타 엘리트</b></td><td>183g</td><td><b>약 642g</b></td><td>없음</td><td>99,000원</td></tr>
+<tr><td><b>메타 엘리트 + 배터리</b></td><td>331g</td><td><b>약 790g</b></td><td>2시간</td><td>189,000원</td></tr>
+<tr><td><b>BOBOVR E3 Pro</b></td><td>445g</td><td><b>약 904g</b></td><td>3~4시간</td><td>79.99달러</td></tr>
+<tr><td><b>BOBOVR S3 Pro</b></td><td>547g</td><td><b>약 1,006g</b></td><td>3~4시간</td><td>139,800원(9월 다나와)</td></tr></table>
+<p class="mut">퀘스트 3 기준이고 3S는 1g 가볍습니다. 무게와 시간은 제조사 표기입니다. S3 Pro 무게는 판매처마다 722g, 835g으로도 적혀 있어 제조사 값을 썼습니다.</p>
+<p><b>그럼 무거워져도 괜찮은 걸까요?</b> 일본 연구팀이 188명에게 무게와 균형을 바꾼 VR 기기를 씌워 본 실험이 있습니다. 피로를 가른 것은 무게 하나가 아니라 <b>무게와 쏠린 거리를 곱한 값</b>이었습니다. 뒤에 추를 달아 균형을 맞추면 피로가 줄었습니다. 같은 논문은 무게 자체를 줄이는 것이 어떤 상황에서든 이롭다고도 썼습니다. 다만 2분쯤 하는 게임이었고 기기도 퀘스트가 아니었습니다. 쏠림이 줄어도 늘어난 무게를 목이 버티는 부담은 남으니, 몇 시간씩 1kg을 얹어도 괜찮다는 뜻은 아닙니다.</p>
+<p>그래서 두 시간 안쪽으로 쓴다면 균형은 나아지고 무게는 덜 느는 <b>배터리 없는 스트랩</b>을 권합니다.</p>
+<h2>배터리는 언제 사나</h2>
+<p>메타가 밝힌 평균 사용 시간은 퀘스트 3이 약 2.2시간, 3S가 약 2.5시간입니다. 안드로이드 센트럴도 게임을 할 때 퀘스트 3이 약 두 시간 갔다고 적었습니다. 하루 한 시간 즐기는 사람은 벗어 놓고 충전하면 됩니다.</p>
+<p>두 시간을 자주 넘긴다면 실제로 길어집니다. VR 리뷰어 토머스 볼런드는 S3 Pro로 <b>약 두 시간이던 사용 시간이 거의 다섯 시간 반</b>이 됐다고 측정했습니다. 배터리는 자석으로 붙어 있어 쓰던 중에 갈아 끼울 수 있습니다.</p>
+<h3>E3 Pro와 S3 Pro, 무엇이 다른가</h3>
+<table class="gtab"><tr><th></th><th>E3 Pro</th><th>S3 Pro</th></tr>
+<tr><td><b>받치는 곳</b></td><td>얼굴</td><td><b>이마</b></td></tr>
+<tr><td><b>무게(배터리 포함)</b></td><td><b>445g</b></td><td>547g</td></tr>
+<tr><td><b>배터리</b></td><td colspan="2">같은 B100, 10,000mAh</td></tr>
+<tr><td><b>더 있는 것</b></td><td>3.5mm 이어폰 단자</td><td>이마 선풍기</td></tr>
+<tr><td><b>메타 인증(Made for Meta)</b></td><td><b>있음</b></td><td>메타 목록에서 찾지 못함</td></tr>
+<tr><td><b>맞는 사람</b></td><td>몸을 움직이는 게임, 3S에서 유선 이어폰을 쓸 사람</td><td>광대가 눌려 아픈 사람, 앉아서 오래 쓰는 사람</td></tr></table>
+<p><b>인증 줄을 가볍게 넘기지 마세요.</b> 메타의 퀘스트 3 안전 안내는 메타가 승인하지 않은 외부 배터리나 전원을 쓰지 말라고 적고 있습니다. 메타의 인증 제품 페이지에 올라 있는 10,000mAh 배터리 스트랩은 E3 Pro입니다. 리뷰 매체가 많이 추천하는 S3 Pro는 2026년 12월 16일 그 페이지에서 찾지 못했습니다. 그래서 배터리 스트랩을 하나만 고르라면 E3 Pro를 먼저 권합니다.</p>
+<p><b>메타 순정 배터리 스트랩은 왜 앞에 안 뒀나.</b> 189,000원인데 늘어나는 시간은 두 시간으로 짧습니다. 2023년 출시 직후에는 일부 제품이 충전을 멈추는 문제로 메타가 판매를 잠시 중단한 적도 있습니다. 지금은 다시 팝니다. 순정만 쓰고 싶고 조금이라도 가벼운 쪽을 찾는다면 고를 만합니다.</p>
+<h3>보조배터리를 주머니에 넣으면 안 되나</h3>
+<p>가장 싼 방법처럼 보이지만 권하지 않습니다. 위의 안전 안내에 걸리고, 약한 제품은 효과도 작습니다. 믹스드뉴스가 18W 보조배터리를 꽂고 써 보니 출력이 10~15W로 떨어져 꽂은 채로도 배터리가 줄었습니다. 선이 목과 팔에 걸리는 것도 문제입니다.</p>
+<h2>세 가지를 다 사면 얼마인가</h2>
+<table class="gtab"><tr><th>조합</th><th>구성</th><th>합계</th></tr>
+<tr><td><b>안경 없음 · 하루 1시간</b></td><td>끈 조절, 필요하면 엘리트 스트랩</td><td><b>0~99,000원</b></td></tr>
+<tr><td><b>안경 있음 · 하루 1시간</b></td><td>렌즈가이드 틀 + 안경알</td><td><b>38,800원 + 안경원 비용</b></td></tr>
+<tr><td><b>안경 있음 · 2시간 안쪽 게임</b></td><td>렌즈가이드 틀 + 엘리트 스트랩</td><td><b>137,800원 + 안경원 비용</b></td></tr>
+<tr><td><b>안경 있음 · 3시간 넘게</b></td><td>렌즈가이드 틀 + 메타 순정 배터리 스트랩</td><td><b>227,800원 + 안경원 비용</b></td></tr></table>
+<p>마지막 줄은 국내 가격이 확인되고 메타가 직접 파는 순정으로 더했습니다. E3 Pro를 고르면 이보다 싸질 수 있습니다. 해외 정가가 79.99달러이니, 배송비와 국내 A/S를 누가 맡는지까지 보고 순정 189,000원과 견주세요. 엘리트 스트랩을 샀다가 다시 배터리 스트랩을 사면 99,000원이 그대로 낭비됩니다. 두 시간을 자주 넘기는 사람은 바로 배터리 스트랩으로 가세요.</p>
+<h2>사기 전에 끈부터 다시 조이기</h2>
+<ol><li>뒤쪽 끈을 뒤통수가 튀어나온 곳보다 <b>아래</b>로 내립니다. 위에 걸리면 기기가 흘러내립니다.</li><li>옆 끈은 흔들리지 않을 만큼만 조입니다. 세게 당기면 광대가 눌립니다.</li><li><b>위쪽 끈</b>을 당겨 기기 앞쪽을 살짝 들어 줍니다. 얼굴로 가던 무게가 정수리로 나뉩니다.</li><li>화면 글자가 가장 또렷한 높이를 찾고 일주일 써 봅니다.</li></ol>
+<p>이렇게 해도 30분 안에 얼굴이 아프면 그때 스트랩을 사세요.</p>
+<h2>이런 사람은 안 사도 됩니다</h2>
+<ul><li><b>누워서 영상만 보는 사람.</b> 여러 스트랩을 써 본 리뷰어도 누울 때는 기본 끈이 가장 낫다고 했습니다. S3 Pro를 측정한 볼런드도 누우면 편하지 않다고 적었습니다.</li><li><b>한 달에 몇 번만 쓰는 사람.</b> 배터리 스트랩은 안 쓰는 동안에도 충전 상태를 챙겨야 합니다. 제조사는 60~80%로 충전해 따로 빼 두라고 안내합니다.</li><li><b>작은 케이스에 넣어 다니는 사람.</b> 엘리트 스트랩은 메타 소형 케이스에 들어가지 않습니다. 큰 케이스까지 사면 돈이 더 듭니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 퀘스트 2 스트랩을 3이나 3S에 쓸 수 있나요?</b> 메타 스토어도 2용과 3·3S용을 따로 팝니다. 도수 렌즈와 헷갈리기 쉬운데, 3S와 2가 같이 쓰는 것은 제니옵티컬 기준으로 렌즈 쪽입니다.</p>
+<p><b>Q. 엘리트 스트랩 포장에 퀘스트 3용이라고만 적혀 있어요.</b> 메타는 일부 포장에 3용으로만 적혀 있지만 3S에도 맞는다고 안내합니다.</p>
+<p><b>Q. 쓰는 동안 본체 배터리가 80%에서 멈춰요.</b> 고장이 아닙니다. BOBOVR 설명으로는 머리에 쓰고 있을 때 본체 충전이 80%쯤에서 멈추고, 그 뒤에는 스트랩 배터리로 움직입니다. 벗어 두면 100%까지 찹니다.</p>
+<p><b>Q. 렌즈 보호는 어떻게 하나요?</b> 안 쓸 때 햇빛이 닿지 않게 하세요. 메타는 렌즈에 직사광선이 닿으면 광학 부품과 화면이 상할 수 있다고 경고합니다. 창가에 렌즈가 위로 가게 두는 것이 가장 나쁩니다. 천 하나 덮어 두는 것으로 충분합니다.</p>
+<p>아직 기기를 고르는 중이라면 <a href="/pro/tech/meta-quest-3-vs-quest-3s/">메타 퀘스트 3 vs 3S</a>를, PC 게임까지 할 생각이라면 <a href="/pro/tech/pc-vr-connection-gpu-guide/">PC VR 연결 방법과 그래픽카드 사양</a>을 먼저 보세요. 케이블은 이 세 가지보다 뒤에 사도 됩니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">가격: <a href="https://www.meta.com/kr/en/quest/shop-all/accessories/" rel="noopener nofollow" target="_blank">메타 한국 스토어 액세서리(2026-12-16)</a>, <a href="https://www.ssg.com/item/itemView.ssg?itemId=1000577541650" rel="noopener nofollow" target="_blank">SSG 퀘스트3 렌즈가이드(2026-12-16, 품절)</a>, <a href="https://prod.danawa.com/info/?pcode=71974073" rel="noopener nofollow" target="_blank">다나와 S3 Pro(2026-09-18 저장본)</a>. 무게·시간: <a href="https://www.meta.com/gb/quest/accessories/quest-3-elite-strap/" rel="noopener nofollow" target="_blank">메타 엘리트 스트랩 사양</a>, BOBOVR <a href="https://www.bobovr.com/products/e3-pro" rel="noopener nofollow" target="_blank">E3 Pro</a>·<a href="https://www.bobovr.com/products/s3-pro" rel="noopener nofollow" target="_blank">S3 Pro</a>·<a href="https://www.bobovr.com/products/b100" rel="noopener nofollow" target="_blank">B100</a>. 인증·안전: <a href="https://www.meta.com/made-for-meta/" rel="noopener nofollow" target="_blank">메타 인증 제품 목록(미국)</a>, <a href="https://www.meta.com/ie/legal/quest/health-and-safety-warnings/quest-3/" rel="noopener nofollow" target="_blank">퀘스트 3 안전 안내</a>. 안경: <a href="https://www.meta.com/ja-jp/help/quest/3920738394639999/" rel="noopener nofollow" target="_blank">메타 도움말(일본어판)</a>, <a href="https://www.zennioptical.com/help/accessories-care/meta-quest-vr-lenses" rel="noopener nofollow" target="_blank">제니옵티컬</a>, <a href="https://cight.co.kr/vr-prescription-lens-quest3-heek-insert/" rel="noopener nofollow" target="_blank">국내 VR 렌즈 안경원 안내</a>. 실험·리뷰: <a href="https://www.mdpi.com/2076-3417/11/15/6802" rel="noopener nofollow" target="_blank">VR 기기 무게와 균형 실험(2021)</a>, <a href="https://xr.thomasvoland.com/reviews/bobovr-s3-pro/" rel="noopener nofollow" target="_blank">토머스 볼런드 S3 Pro 측정</a>, <a href="https://truenorthvr.com/bobovr-s3-pro-vs-m3-pro/" rel="noopener nofollow" target="_blank">트루노스VR 스트랩 비교</a>, <a href="https://www.androidcentral.com/gaming/virtual-reality/how-long-does-the-quest-3-battery-last" rel="noopener nofollow" target="_blank">안드로이드 센트럴 배터리</a>, <a href="https://tech.yahoo.com/general/articles/again-quest-3-elite-strap-190932696.html" rel="noopener nofollow" target="_blank">엘리트 스트랩 판매 중단 기사</a>, <a href="https://mixed-news.com/en/quest-3-how-to-extend-battery-life-reliably/" rel="noopener nofollow" target="_blank">믹스드뉴스 보조배터리 시험(2024)</a>. 프로장비노트가 제품을 직접 써 보고 잰 값은 없습니다. 끈 조이는 순서는 일반적인 착용 요령을 정리한 것입니다.</p>'''),
 ]
