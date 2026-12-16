@@ -17,7 +17,7 @@ dict(slug='youtube-mic-guide', field='creator',
 <h2>4. 마이크만큼 중요한 것: 거리와 붐암</h2>
 <p>같은 마이크라도 입과의 거리에 따라 소리가 크게 달라집니다. 다이내믹 마이크는 주먹 하나(약 5~10cm) 거리, 콘덴서는 그보다 조금 멀리 두는 것이 일반적입니다. 책상 위에 스탠드로 세우면 키보드 진동이 그대로 전달되기 쉬워서, 많은 유튜버가 책상 모서리에 고정하는 <b>붐암</b>을 씁니다. 웨스 보스도 PR 40을 붐암에 달아 씁니다. 3만 원대와 16만 원대 암이 무엇이 다른지는 <a href="/pro/creator/elgato-wave-mic-arm-vs-budget-boom-arm/">엘가토 웨이브 암 vs 일반 붐암 비교</a>에 정리했습니다.</p>
 <h2>정리: 이렇게 고르세요</h2>
-<p>① 방이 울리고 소음이 있다면 다이내믹, 조용한 방에서 노래·내레이션이라면 콘덴서. ② 간단하게 시작하려면 USB, 나중에 넓힐 생각이면 XLR + 오디오 인터페이스. ③ 얼굴 앞에 마이크를 두기 싫다면 초지향성 마이크를 위에서. ④ 어떤 마이크든 붐암과 적당한 거리가 소리의 절반을 결정합니다. USB와 XLR이 둘 다 되는 제품이 궁금하면 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 보세요. 아래는 실제로 이 마이크들을 쓰는 사람과 출처입니다.</p>'''),
+<p>① 방이 울리고 소음이 있다면 다이내믹, 조용한 방에서 노래·내레이션이라면 콘덴서. ② 간단하게 시작하려면 USB, 나중에 넓힐 생각이면 XLR + 오디오 인터페이스. ③ 얼굴 앞에 마이크를 두기 싫다면 초지향성 마이크를 위에서. ④ 어떤 마이크든 붐암과 적당한 거리가 소리의 절반을 결정합니다. USB와 XLR이 둘 다 되는 제품이 궁금하면 <a href="/pro/creator/shure-mv7-plus-vs-rode-podmic-usb/">슈어 MV7+ vs 로데 PodMic USB 비교</a>를 보세요. 녹음한 소리를 무엇으로 들으며 다듬을지는 <a href="/pro/creator/editing-headphones-vs-monitor-speakers/">편집용 헤드폰과 스피커</a>에 정리했습니다. 아래는 실제로 이 마이크들을 쓰는 사람과 출처입니다.</p>'''),
 
 dict(slug='dual-vertical-monitor-guide', field='desk',
  title='개발자 듀얼 모니터·세로 모니터 배치법 — 실제로 쓰는 사람들의 책상',
@@ -187,7 +187,7 @@ dict(slug='audio-interface-guide', field='creator',
 <p><b>2. 게인(소리 키우는 힘).</b> 출력이 작은 다이내믹 마이크는 인터페이스가 소리를 충분히 키워 줘야 합니다. 게인이 부족하면 볼륨을 끝까지 올려도 작고, 잡음까지 같이 커집니다. 출력이 작은 마이크를 쓸 계획이라면 게인 수치를 꼭 확인하거나 소리를 키워 주는 보조 장치(인라인 프리앰프)를 함께 고려하세요.</p>
 <p><b>3. 팬텀 파워(48V).</b> 많은 콘덴서 마이크는 인터페이스에서 전기(팬텀 파워)를 받아야 작동합니다. 내 마이크가 팬텀 파워가 필요한지, 인터페이스가 지원하는지 제조사 안내를 확인하세요.</p>
 <p><b>4. 연결 방식과 호환성.</b> 요즘은 대부분 USB-C로 연결합니다. 단자 모양만 맞는다고 되는 것은 아니어서, 내 운영체제(윈도우·맥)에서 별도 드라이버가 필요한지, 아이패드 같은 태블릿에서 쓸 때 전원 공급이 충분한지까지 확인하세요.</p>
-<p><b>5. 헤드폰·스피커 출력.</b> 녹음하면서 내 목소리를 지연 없이 듣는 기능(다이렉트 모니터링)과, 스튜디오 스피커를 연결할 출력 단자가 있는지 봅니다.</p>
+<p><b>5. 헤드폰·스피커 출력.</b> 녹음하면서 내 목소리를 지연 없이 듣는 기능(다이렉트 모니터링)과, 스튜디오 스피커를 연결할 출력 단자가 있는지 봅니다. 무엇을 꽂을지는 <a href="/pro/creator/editing-headphones-vs-monitor-speakers/">편집용 헤드폰과 모니터 스피커</a>에서 비교했습니다.</p>
 <h2>구성 예시</h2>
 <table class="gtab"><tr><th>상황</th><th>구성</th></tr>
 <tr><td>혼자 말하는 영상</td><td>USB 마이크 하나 (인터페이스 불필요)</td></tr>
@@ -469,7 +469,7 @@ dict(slug='youtube-gear-budget-guide', field='creator', date='2026-12-15',
 <p><b>① 조명은 가깝게.</b> 빛의 세기는 거리의 제곱에 반비례합니다. 조명을 2m에서 1m로 당기면 얼굴에 닿는 빛이 약 4배가 됩니다(점광원으로 계산한 값이라 큰 소프트박스는 이보다 덜 변합니다). 더 비싼 조명을 사기 전에 화면에 안 잡히는 선까지 당겨 보세요.</p>
 <p><b>② 벽에서 떨어져 앉기.</b> 등을 벽에 붙이면 그림자가 벽에 그대로 찍히고 배경도 답답해 보입니다. 책상을 방 가운데 쪽으로 돌려 등 뒤에 1m라도 비우세요. <b>③ 마이크는 입에서 한 뼘.</b> 무선 마이크는 가슴 위쪽에, 방송용 마이크는 주먹 하나 거리에 둡니다. 마이크가 멀면 방 울림이 커지고, 이건 편집으로 되돌리기 어렵습니다. <b>④ 스마트폰은 눈높이, 뒤쪽 카메라로.</b> 대개 뒤쪽 카메라가 화질이 더 좋습니다. 화면이 안 보이니 30초만 시험으로 찍어 구도와 소리를 확인하고 시작하세요.</p>
 <h2>50만 원 중 남은 돈은 언제 쓸까</h2>
-<p>바로 쓰지 말고 다섯 편을 올린 뒤에 정하세요. 편집하다 같은 문제가 세 번 나오면 그것이 다음에 살 물건입니다. 소리가 자꾸 울리면 마이크 거리와 커튼, 얼굴이 어두우면 두 번째 조명, 걸을 때 흔들리면 짐벌입니다. 세 번이 안 나오면 아직 살 때가 아닙니다.</p>
+<p>바로 쓰지 말고 다섯 편을 올린 뒤에 정하세요. 편집하다 같은 문제가 세 번 나오면 그것이 다음에 살 물건입니다. 소리가 자꾸 울리면 마이크 거리와 커튼, 얼굴이 어두우면 두 번째 조명, 걸을 때 흔들리면 짐벌입니다. 세 번이 안 나오면 아직 살 때가 아닙니다. 배경음악이 말을 덮는다는 댓글이 달리면 <a href="/pro/creator/editing-headphones-vs-monitor-speakers/">편집용 헤드폰과 음악 크기 점검기</a>를 보세요.</p>
 <h2>100만 원인데 왜 미러리스가 아닐까</h2>
 <p>많이 찾는 소니 ZV-E10 II는 같은 날 쿠팡에서 본체만 1,340,000원, 기본 렌즈 포함이 1,359,000원이었습니다. <b>카메라 하나로 이미 100만 원을 넘고</b> 마이크와 조명을 살 돈이 남지 않습니다. 이전 모델인 ZV-E10은 본체가 680,000원으로 보였지만 렌즈가 따로 필요합니다. 배경이 크게 흐려지는 화면이 꼭 필요하다면 예산을 160만 원 이상으로 잡거나 중고 본체를 알아보는 편이 현실적입니다.</p>
 <p>오즈모 포켓 3는 DJI 공식 사양 기준으로 1인치 센서에 4K 60프레임(슬로모션 120프레임)까지 찍고, 무게는 179g, 흔들림을 잡는 짐벌이 들어 있습니다. 배터리는 1080p 24프레임 시험 조건에서 166분입니다. 후속 제품도 나와 있어 값이 내려온 지금이 100만 원 구성에 넣기 좋은 가격대입니다. 대신 렌즈를 바꿀 수 없고 저장공간이 없어 microSD를 꼭 함께 사야 합니다.</p>
@@ -2549,4 +2549,87 @@ GUIDES += [
 <p><b>Q. 쓰면 정지당하나요?</b> 래피드 트리거 자체를 막는다는 공식 규정은 찾지 못했습니다. 문제가 된 것은 스냅 탭처럼 입력을 대신해 주는 기능입니다.</p>
 <h2>집계 방법과 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계했습니다(2026-12-16 수집). 선수마다 가장 최근 기록을 한 번만 세고, 장비가 확인된 해로 나눴습니다. 같은 선수를 해마다 따라간 것이 아니며, 장비를 바꿨을 때 기록이 고쳐지는 일이 많아 새 제품이 실제보다 많아 보일 수 있습니다. 2026년은 게임마다 27~66명이라 몇 명만 바뀌어도 비율이 크게 움직입니다. 워크래프트 3 기록은 절반 이상이 2025년 1월 것입니다. 다섯 게임 2025년 이후 624명에는 은퇴·휴식 선수 35명이 섞여 있습니다. 방식은 모델 이름과 제품 자료로 나눴고, 확인하지 못한 13명은 쓰는 쪽에 넣지 않고 전체 인원에는 넣었습니다. 기능을 실제로 켜고 쓰는지는 기록에 없습니다. 2021~2022년의 자석축 제품 가운데는 당시 래피드 트리거가 없던 것도 있습니다. 시험: <a href="https://www.rtings.com/keyboard/learn/research/rapid-trigger" rel="noopener nofollow" target="_blank">RTINGS 래피드 트리거 지연 시험(2025-07-31)</a>. 게임: <a href="https://devtrackers.gg/valorant/p/f29d0021-walking-running-accuracy-too-high" rel="noopener nofollow" target="_blank">라이엇 개발자의 이동 사격 설명(2020)</a>, <a href="https://wooting.io/post/wooting-valorant-guide-in-game-benefits-settings-and-pro-profiles" rel="noopener nofollow" target="_blank">우팅 발로란트 안내(2026-06-04)</a>, <a href="https://wooting.io/post/wooting-cs2-guide-in-game-benefits-rapid-trigger-settings-and-pro-profiles" rel="noopener nofollow" target="_blank">우팅 CS2 안내(2026-04-09)</a>, <a href="https://liquipedia.net/commons/images/b/b2/VCT_Pacific_-_SEA_Opens_2027_Competition_Ruleset.pdf" rel="noopener nofollow" target="_blank">VCT 퍼시픽 동남아 오픈 2027 규정 10.15.3(2026-11-18)</a>, <a href="https://www.dust2.us/news/51933/cs2-8-19-update-null-binds-snap-tap-and-jump-binds-banned-in-latest-update" rel="noopener nofollow" target="_blank">Dust2.us 밸브 발표(2024-08-19)</a>. 가격: <a href="https://www.superstore.co.kr/item/item.html?pn=220563" rel="noopener nofollow" target="_blank">한성 공식몰</a>, <a href="https://prod.danawa.com/info/?pcode=60235238" rel="noopener nofollow" target="_blank">다나와 앱코 AM61</a>, <a href="https://brand.danawa.com/brand.php?id=ABKO&amp;listSeq=5860634&amp;menu_seq=50988&amp;method=boardView" rel="noopener nofollow" target="_blank">앱코 가격 인하 발표(2025-08-04)</a>, <a href="https://fallcent.com/product/?product_id=8497541045&amp;item_id=24595503549" rel="noopener nofollow" target="_blank">폴센트 로지텍</a>. 우팅은 키보드를 파는 회사라 설정값은 참고로만 보세요. 프로장비노트가 키보드를 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='editing-headphones-vs-monitor-speakers', field='creator', date='2026-12-16',
+         title='영상 편집용 헤드폰과 모니터 스피커 — 13만 원 헤드폰부터 사야 하는 이유',
+         desc='영상 편집 소리는 헤드폰과 스피커 중 무엇으로 들어야 할까요. 소니 MDR-7506, 에디파이어 MR3, 야마하 HS5 가격과 단점을 비교하고, 배경음악을 얼마나 낮출지와 스피커를 벽에서 얼마나 띄울지 계산해 드립니다.',
+         refs=[('mkbhd', '야마하 HS8'), ('finneas', '야마하 HS5'), ('charlie-puth', '젠하이저 HD650')],
+         buys=[['모니터링 헤드폰', '소니 MDR-7506', '밀폐형 · 230g · 2026-12-16 헤드폰 전문점 128,000원 · 케이블 분리 안 됨', '소니 MDR-7506', '말하는 영상을 편집하고 첫 장비 하나만 살 사람'],
+               ['모니터 스피커', '에디파이어 MR3', '두 개 한 세트 · 폭 12.6cm · 2026-03-16 쿠팡 102,900원', '에디파이어 MR3 모니터 스피커', '헤드폰은 있고 책상에 둘 첫 스피커를 찾는 사람'],
+               ['모니터 스피커', '에디파이어 MR4', '두 개 한 세트 · 앞면 헤드폰 단자 · 2026-12-16 에누리 114,000원', '에디파이어 MR4 모니터 스피커', 'MR3가 더 비싸거나 품절일 때'],
+               ['모니터링 헤드폰', '오디오테크니카 ATH-M50x', '밀폐형 · 285g · 케이블 3종 교체 · 정가 231,000원', '오디오테크니카 ATH-M50x', '케이블이 자주 망가져 갈아 끼우고 싶은 사람'],
+               ['모니터링 헤드폰', '젠하이저 HD650', '오픈형 · 260g · 300Ω · 2026-09-24 최저 329,800원', '젠하이저 HD650', '혼자 있는 조용한 방에서 음악까지 만지는 사람'],
+               ['모니터 스피커', '야마하 HS5', '한 통씩 팔기도 함 · 2026-10-08 정품 613,990원 · 오디오 인터페이스 필요', '야마하 HS5', '스피커를 둘 자리와 인터페이스가 이미 있는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>말이 중심인 영상을 만들고 하나만 산다면, 밀폐형 유선 헤드폰입니다.</b> 이미 쓸 만한 유선 헤드폰이 있다면 새로 사지 않아도 됩니다. 말하는 영상에서 놓치면 안 되는 것은 숨소리, 에어컨 소리, 잘린 말끝처럼 작은 소리입니다. 밀폐형 헤드폰은 방이 울려도 이것을 들려주고, 밤에도 쓸 수 있습니다. 스피커는 <b>배경음악이 목소리를 덮는지</b> 확인할 때 두 번째로 삽니다.</p>
+<table class="gtab"><tr><th>내 상황</th><th>살 것</th><th>확인한 값</th></tr>
+<tr><td><b>처음이고 하나만</b></td><td>소니 MDR-7506</td><td>128,000원</td></tr>
+<tr><td><b>헤드폰이 이미 있다</b></td><td>에디파이어 MR3</td><td>102,900원(두 개, 3월 값)</td></tr>
+<tr><td><b>둘 다 갖추고 싶다</b></td><td>MDR-7506 + MR3</td><td><b>약 23만 원</b></td></tr>
+<tr><td><b>음악도 직접 만든다</b></td><td>야마하 HS5 + 오디오 인터페이스</td><td>613,990원부터<br>(인터페이스·케이블 별도)</td></tr></table>
+<p class="mut">헤드폰 값은 2026년 12월 16일, HS5 값은 10월 8일에 저장된 가격입니다. MR3가 비싸졌다면 오늘 114,000원인 MR4를 대신 고르세요.</p>
+<p>HS5 두 개 값이면 위 조합을 두 번 사고도 남습니다. 말이 중심인 유튜브라면 그 돈은 <a href="/pro/creator/youtube-mic-guide/">마이크</a>에 먼저 쓰는 편이 낫습니다. 편집 장비는 이미 녹음된 소리를 들려줄 뿐, 나쁜 녹음을 좋게 만들지는 못합니다.</p>
+<h2>시청자가 힘들어하는 것은 저음이 아니라 안 들리는 말입니다</h2>
+<p>스웨덴 공영방송 SVT는 다시보기 서비스에 말소리를 키우고 배경 소리를 줄인 음성을 넣었습니다. 그러자 소리에 대한 불만이 <b>일주일 104건에서 9건으로</b> 줄었습니다(2021년 4월 12일~6월 27일). 장비가 아니라 <b>소리 크기의 비율</b>을 바꾼 결과입니다.</p>
+<p>그럼 얼마나 낮춰야 할까요? 참고할 자료가 두 가지 있습니다. 유튜브가 요구하는 의무 기준은 아닙니다.</p>
+<table class="gtab"><tr><th>배경 소리</th><th>목소리보다 낮출 폭</th><th>근거</th></tr>
+<tr><td><b>해설 뒤의 음악</b></td><td><b>10 LU 이상</b></td><td>청취자 22명 실험(2019)</td></tr>
+<tr><td><b>해설 뒤의 현장음</b><br>(거리, 관중 소리)</td><td><b>15 LU 이상</b></td><td>같은 실험</td></tr>
+<tr><td><b>듣기 어려운 사람까지 고려</b></td><td>20dB 이상</td><td>웹 접근성 지침 기술 문서 G56</td></tr></table>
+<p class="mut">LU는 사람이 느끼는 크기에 맞춘 소리 단위입니다. 1 LU는 1dB만큼의 차이입니다. 접근성 문서는 재는 방법이 조금 달라 같은 줄에 놓고 어림으로만 보세요.</p>
+<p><b>이 실험에서 더 쓸모 있는 숫자는 4 LU입니다.</b> 일반인은 소리 전문가보다 배경을 4 LU 더 작게 트는 쪽을 좋아했습니다. 여기서부터는 우리 해석입니다. 편집하는 사람은 대본을 외우고 있어 음악이 커도 말이 들립니다. <b>"딱 좋다" 싶을 때 음악을 조금 더 내리세요.</b></p>
+<h2>내 영상과 책상 점검하기</h2>
+<div class="armchk"><p>편집 프로그램의 라우드니스 미터로 <b>목소리와 음악이 같이 나오는 같은 구간</b>을 두 번 재세요. 목소리 트랙만 켜고 한 번, 음악 트랙만 켜고 한 번입니다. 영상 전체 평균으로 재면 음악이 말을 덮는 장면을 놓칩니다.</p>
+<label>목소리만 켰을 때(LUFS) <input id="sv" type="number" value="-16" step="0.5" min="-50" max="0" style="width:80px"></label>
+<label>배경 소리만 켰을 때(LUFS) <input id="sm" type="number" value="-24" step="0.5" min="-80" max="0" style="width:80px"></label>
+<label>배경 종류 <select id="sk"><option value="10">음악</option><option value="15">현장음</option></select></label>
+<label>스피커 앞면에서 뒤쪽 벽까지(cm) <input id="sd" type="number" value="35" step="1" min="10" max="300" inputmode="decimal" style="width:80px"></label>
+<div id="sr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},f=function(n){return (Math.round(n*10)/10).toString()};function k(){var v=parseFloat(g('sv').value),m=parseFloat(g('sm').value),t=+g('sk').value,d=parseFloat(g('sd').value),o='';if(isNaN(v)||isNaN(m)||v>0||m>0||v<-50||m<-80){o+='<p>소리 크기는 -16처럼 0보다 작은 숫자로 넣어 주세요.</p>'}else{var x=v-m,n=t===10?'음악':'현장음';o+='<p>목소리가 배경보다 <b>'+f(x)+' LU</b> '+(x>=0?'큽니다.':'차이로 오히려 작습니다.')+' ';if(x<t)o+=n+'을 <b>'+f(t-x)+' LU(dB) 더 내리면</b> 실험에서 권한 최소 폭이 됩니다.';else if(x<20)o+=n+' 기준 '+t+' LU를 넘었습니다. 듣기 어려운 사람까지 생각하면 '+f(20-x)+' 더 내리면 됩니다.';else o+='접근성 문서의 20dB 기준도 넘습니다. 배경이 너무 안 들리지 않는지만 확인하세요.';o+='</p>'}if(isNaN(d)||d<10||d>300){o+='<p>벽까지 거리는 10~300cm로 넣어 주세요.</p>'}else{var h=Math.round(8600/d);o+='<p>벽까지 '+f(d)+'cm면 반사음 때문에 <b>약 '+h+'Hz</b> 근처가 약하게 들릴 수 있습니다. ';o+=d<20?'제네렉이 저음이 거의 그대로라고 한 20cm 안쪽입니다. 뒤에 구멍이 있는 스피커라면 5cm는 띄우세요.':d<60?'제네렉이 보통 권하는 60cm 안쪽입니다. 가능하면 더 붙이는 편이 낫습니다.':'제네렉이 보통 권하는 60cm보다 멉니다. 벽 쪽으로 당겨 보세요.';o+='</p>'}g('sr').innerHTML=o}['sv','sm','sk','sd'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">벽 계산은 제네렉이 공개한 식(소리 속도 344m/s ÷ 거리의 4배)입니다. 뒤쪽 벽 하나만 본 값이라 책상, 옆벽, 방 크기의 영향은 빠져 있습니다. 실제로 약해지는 높이와 정도는 방마다 다릅니다.</p>
+<h2>헤드폰: 13만 원이면 충분한가</h2>
+<table class="gtab"><tr><th></th><th>소니<br>MDR-7506</th><th>오디오<br>테크니카<br>M50x</th><th>젠하이저<br>HD650</th></tr>
+<tr><td><b>값</b></td><td><b>128,000원</b></td><td>231,000원<br>(정가)</td><td>329,800원<br>(9월 24일)</td></tr>
+<tr><td><b>구조</b></td><td>밀폐형</td><td>밀폐형</td><td><b>오픈형</b></td></tr>
+<tr><td><b>무게</b></td><td><b>230g</b></td><td>285g</td><td>260g</td></tr>
+<tr><td><b>케이블</b></td><td>분리 안 됨<br>1.2~3m 꼬인 선</td><td><b>분리됨</b><br>3종 포함</td><td>분리됨</td></tr>
+<tr><td><b>저항</b></td><td>63Ω</td><td>38Ω</td><td>300Ω</td></tr></table>
+<p><b>MDR-7506: 말소리를 다듬는 일에 맞습니다.</b> 영상 편집 매체 더 포스트 플로는 M50x와 비교해 편집용으로 7506을 골랐습니다. 말이 또렷해지는 2.5~5kHz가 올라와 있어 대사의 흠을 찾기 좋다는 이유입니다. 1991년부터 팔린 제품입니다. 단점도 분명합니다. <b>선이 고정이라 끊어지면 수리해야 하고</b>, 귀 패드가 얇습니다. 같은 글은 교체 패드 값을 16달러로 적었습니다.</p>
+<p><b>ATH-M50x: 103,000원 더 내고 얻는 것은 주로 선과 패드입니다.</b> 선을 갈아 끼울 수 있고 패드가 두껍습니다. 저음이 올라간 소리라 음악은 신나지만, 저음이 강조된 헤드폰으로 맞추면 저음을 너무 줄이게 되어, 다른 기기에서 소리가 얇게 들릴 수 있습니다. 수입사가 198,000원에 할인한 적도 있으니 급하지 않다면 기다려 보세요.</p>
+<p><b>HD650: 좋은 헤드폰이지만 첫 편집용은 아닙니다.</b> 가수 <a href="/pro/creator/charlie-puth/">찰리 푸스</a>가 믹스를 확인할 때 씁니다. 오픈형은 소리가 밖으로 새고 바깥 소리도 들어옵니다. 마이크 옆에서 쓰면 녹음에 들어가고, 가족이 있는 방에서도 불편합니다. 300Ω이라 노트북에 바로 꽂으면 소리가 작을 수 있습니다.</p>
+<p>찰리 푸스에게서 배울 점은 따로 있습니다. 그는 보통 사람이 듣는 소리에 가깝다며 <b>보스 QuietComfort로도 다시 듣습니다.</b> 비싼 장비 하나보다 서로 다른 장비 두 개가 실수를 잘 잡습니다.</p>
+<h2>스피커: 사양표의 저음 숫자를 그대로 믿지 마세요</h2>
+<table class="gtab"><tr><th>제품</th><th>두 개 값</th><th>회사가 적은 저음</th><th>연결</th></tr>
+<tr><td><b>에디파이어 MR3</b></td><td>102,900원<br>(3월 16일)</td><td>52Hz부터</td><td>RCA·TRS·3.5mm·블루투스</td></tr>
+<tr><td><b>에디파이어 MR4</b></td><td><b>114,000원</b></td><td>60Hz부터</td><td>RCA·TRS·3.5mm</td></tr>
+<tr><td><b>야마하 HS5</b></td><td>613,990원<br>(10월 8일)</td><td><b>74Hz</b>(-3dB)<br>54Hz(-10dB)</td><td>XLR·TRS</td></tr>
+<tr><td><b>JBL 305P MKII</b></td><td>620,000원</td><td>49Hz(±3dB)</td><td>살 때 확인</td></tr></table>
+<p>표만 보면 10만 원짜리 MR3가 61만 원짜리 HS5보다 저음이 좋아 보입니다. <b>적는 기준이 달라서 숫자만으로는 비교할 수 없습니다.</b> 야마하는 소리가 3dB 줄어든 지점과 10dB 줄어든 지점을 따로 적었습니다. 에디파이어 숫자에는 이 기준이 보이지 않습니다. 음향 잡지 사운드 온 사운드도 다른 소형 스피커를 시험하며, 기준이 빠진 저음 숫자는 쓸모 있는 정보가 아니라고 했습니다.</p>
+<p><b>직접 잰 결과를 보세요.</b> 스피커를 측정하는 에린스 오디오 코너의 평가입니다.</p>
+<ul><li><b>MR3(2025년 1월):</b> 이 가격대에서 가장 좋은 스피커라며 예산이 적은 사람에게 강하게 추천했습니다. 같은 값대의 MR4보다 낫다고도 했습니다. 대신 큰 소리는 약 86dB가 한계이고 80cm 거리에서 듣는 제품입니다.</li>
+<li><b>MR4.5(2026년 9월):</b> 저음은 약 60Hz까지 내려가지만, 말소리와 겹치는 2~3kHz가 눈에 띄게 꺼진다고 했습니다. 해외 정가가 249달러인 새 모델이라고 무조건 낫지는 않습니다.</li>
+<li><b>프리소너스 에리스 3.5 2세대(2023년 10월):</b> 중간 소리가 높은 소리보다 7~10dB 작아 평평한 소리와 거리가 멀다고 혹평했습니다. 뮤직레이더는 1세대를 값에 비해 훌륭하다고 추천합니다. 평가가 이렇게 갈려서 이 글의 추천에서는 뺐습니다.</li></ul>
+<p><b>그래서 첫 스피커는 MR3입니다.</b> 측정한 사람이 MR4보다 높게 평가했고, 폭이 12.6cm라 모니터 옆에 놓기 쉽습니다. 걸리는 점은 값입니다. 우리가 확인한 102,900원은 9개월 전 가격입니다. <b>MR3가 MR4보다 뚜렷하게 비싸면 MR4를 고르세요.</b> 오늘 정품이 114,000원입니다. MR4는 우퍼가 4인치로 더 크지만 테크레이더는 부족한 저음을 단점으로 꼽았습니다. 두 제품 모두 앞면에 헤드폰 단자가 있습니다.</p>
+<p><b>HS5는 케이블 하나로 안 끝납니다.</b> 입력이 XLR과 TRS라 보통 <a href="/pro/creator/audio-interface-guide/">오디오 인터페이스</a>를 거쳐 연결합니다. 한 통씩 팔기도 하니(10월 8일 319,990원) 장바구니에 두 개가 담겼는지 꼭 확인하세요. 프로듀서 <a href="/pro/creator/finneas/">피니어스</a>는 침실 작업실에서 HS5에 서브우퍼를 따로 붙여 썼습니다. 저음까지 제대로 들으려면 돈이 더 든다는 뜻이기도 합니다.</p>
+<h2>놓는 자리가 스피커 값보다 중요할 때</h2>
+<p>스피커 뒤에서 튕겨 나온 소리는 앞에서 나온 소리를 지웁니다. 어느 높이의 소리가 지워지는지는 <b>스피커 앞면과 벽 사이 거리</b>로 정해집니다.</p>
+<table class="gtab"><tr><th>앞면에서 벽까지</th><th>약해질 수 있는 소리<br>(계산값)</th><th>판단</th></tr>
+<tr><td><b>20cm</b></td><td>430Hz</td><td>저음은 거의 그대로</td></tr>
+<tr><td><b>35cm</b></td><td>약 246Hz</td><td>책상에서 흔한 거리</td></tr>
+<tr><td><b>60cm</b></td><td>약 143Hz</td><td>제네렉이 보통 권하는 한계</td></tr>
+<tr><td><b>86cm</b></td><td>100Hz</td><td>낮은 저음이 비기 시작</td></tr></table>
+<p><b>"스피커는 벽에서 멀리 띄우라"는 말은 작은 방에서 거꾸로일 수 있습니다.</b> 어중간하게 1m쯤 띄우면 낮은 저음이 사라집니다. 스피커 회사 제네렉은 앞면이 벽에서 60cm를 넘지 않게 두고, 뒤는 최소 5cm를 비우라고 안내합니다. 자기 회사 제품을 기준으로 한 말이니, 산 스피커의 설명서에 다른 거리가 있으면 그쪽을 따르세요. 벽에 붙이면 저음이 부풀 수 있으니, 스피커에 저음 조절이나 룸 컨트롤이 있으면 조금 줄이세요.</p>
+<ol><li>두 스피커와 내 머리가 <b>정삼각형</b>이 되게 놓습니다. 스피커 사이가 80cm면 귀까지도 80cm입니다.</li><li>높은 소리가 나오는 작은 유닛을 귀 쪽으로 향하게 합니다. 책상 위라면 받침으로 살짝 기울이세요.</li><li>양쪽 벽까지 거리를 같게 합니다.</li><li>방 한가운데나 벽에 바짝 붙은 자리에는 앉지 않습니다. 제네렉은 듣는 자리를 벽에서 1m 이상 떼라고 합니다.</li></ol>
+<p>MR3는 깊이가 18.5cm, HS5는 22.2cm입니다. 뒤를 5cm 비우면 앞면은 각각 약 24cm, 27cm에 옵니다. 모니터까지 놓을 책상 크기는 <a href="/pro/desk/desk-size-guide/">책상 크기 고르는 법</a>에서 확인하세요.</p>
+<h2>올리기 전 5분 점검</h2>
+<ol><li><b>헤드폰으로 처음부터 1분.</b> 잘린 말끝, 숨소리, 웅 하는 소음을 찾습니다.</li><li><b>스피커를 작게 틀고 1분.</b> 작은 소리에서도 모든 단어가 들려야 합니다. 안 들리면 음악을 내립니다.</li><li><b>휴대폰 스피커로 1분.</b> 저음 효과음이 사라져도 내용이 통하는지 봅니다.</li><li><b>숫자 확인.</b> 위 점검기에서 10 LU를 넘는지 봅니다.</li><li><b>올린 뒤 확인.</b> PC 유튜브 영상에서 오른쪽 단추를 눌러 "전문 통계"를 열고 content loudness를 봅니다.</li></ol>
+<p><b>content loudness가 양수면 유튜브가 그만큼 소리를 줄여서 틉니다.</b> 6dB라면 기준보다 6dB 큰 영상입니다. 음수면 기준보다 작은 영상인데, 유튜브가 알아서 키워 주지는 않는다고 알려져 있습니다(2017년 글, 2022년 수정). 시청자가 '안정적인 볼륨' 기능을 켜면 들리는 크기가 또 달라질 수 있습니다. 유튜브가 공식 숫자를 밝힌 자료는 찾지 못했습니다. 편집 협업 서비스 프레임아이오는 <b>-12~-14 LUFS</b> 사이를 안내합니다. 꼭 맞춰야 하는 규칙이 아니라 참고값이니, 숫자를 맞추려다 소리가 찌그러지지 않는지 먼저 들으세요.</p>
+<h2>이런 사람은 안 사도 됩니다</h2>
+<ul><li><b>자막 위주 쇼츠만 올리는 사람.</b> 쓰던 유선 이어폰과 휴대폰 두 가지로 먼저 점검하세요.</li><li><b>마이크가 노트북 내장인 사람.</b> 편집 장비보다 마이크가 먼저입니다. <a href="/pro/creator/youtube-gear-budget-guide/">예산별 유튜브 장비 구성</a>에서 순서를 확인하세요.</li><li><b>밤에만 편집하는 원룸 거주자.</b> 스피커는 사 두고 못 틀 가능성이 큽니다. 헤드폰만으로 충분합니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 에어팟으로 편집하면 안 되나요?</b> 소리를 확인하는 두 번째 장비로는 좋습니다. 컷을 맞출 때는 유선을 쓰세요. 블루투스는 소리가 늦게 도착하고, 늦는 정도가 기기마다 다릅니다. 0.1초만 늦어도 30프레임 영상에서 3프레임이 밀립니다. 내 이어폰이 궁금하면 손뼉 치는 장면을 재생해 화면과 소리가 맞는지 보세요. MR3의 블루투스도 편집할 때는 쓰지 말고 선을 꽂으세요.</p>
+<p><b>Q. 게이밍 헤드셋으로 해도 되나요?</b> 됩니다. 다만 저음을 키우는 설정과 가상 7.1채널은 끄세요. 배경음악이 실제와 다르게 들립니다. 휴대폰으로 한 번 더 들으면 큰 실수는 막을 수 있습니다.</p>
+<p><b>Q. 얼마나 크게 들어야 하나요?</b> 옆 사람과 편하게 말할 수 있을 정도로 낮게 시작하세요. 세계보건기구는 80dB로는 일주일에 40시간, 90dB로는 4시간까지를 안전한 시간으로 봅니다. 10dB 차이로 열 배가 줄어듭니다. 음량은 최대의 60%를 넘기지 않는 것이 좋습니다.</p>
+<p><b>Q. 흡음재를 먼저 사야 하나요?</b> 스피커를 벽과 귀에 맞게 놓는 일이 먼저입니다. 돈이 안 듭니다. 그래도 손뼉을 쳤을 때 '땡' 하고 울리면 커튼, 카펫, 책장부터 놓아 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">소리 비율: <a href="https://cris.fau.de/publications/234640600" rel="noopener nofollow" target="_blank">해설과 배경 소리 크기 실험, 미국음향학회지 AES(2019)</a>, <a href="https://arxiv.org/pdf/2208.08960.pdf" rel="noopener nofollow" target="_blank">SVT 다시보기 말소리 강화 기능(2022)</a>, <a href="https://www.w3.org/TR/2008/NOTE-WCAG20-TECHS-20081211/G56" rel="noopener nofollow" target="_blank">W3C 기술 문서 G56</a>. 유튜브 음량: <a href="https://productionadvice.co.uk/stats-for-nerds/" rel="noopener nofollow" target="_blank">프로덕션 어드바이스(2022-11-17 수정)</a>, <a href="https://workflow.frame.io/guide/loudness-for-youtube" rel="noopener nofollow" target="_blank">프레임아이오</a>. 배치: <a href="https://support.genelec.com/hc/en-us/articles/360013434539-I-am-not-getting-enough-bass-do-I-have-a-backwall-cancellation" rel="noopener nofollow" target="_blank">제네렉 벽 거리</a>, <a href="https://www.genelec.com/monitor-placement" rel="noopener nofollow" target="_blank">제네렉 배치 안내</a>. 측정·리뷰: 에린스 오디오 코너 <a href="https://erinsaudiocorner.com/loudspeakers/edifier_mr3/" rel="noopener nofollow" target="_blank">MR3</a>·<a href="https://erinsaudiocorner.com/loudspeakers/edifier_mr4_5/" rel="noopener nofollow" target="_blank">MR4.5</a>·<a href="https://www.erinsaudiocorner.com/loudspeakers/presonus_eris3.5_mk2/" rel="noopener nofollow" target="_blank">에리스 3.5</a>, <a href="https://www.techradar.com/reviews/edifier-mr4-studio-monitors-review-full-sound-on-the-cheap" rel="noopener nofollow" target="_blank">테크레이더 MR4(2023-03-13)</a>, <a href="https://routenote.com/blog/edifier-mr3-review/" rel="noopener nofollow" target="_blank">루트노트 MR3(2024-12-19)</a>, <a href="https://www.soundonsound.com/reviews/presonus-eris-35-bt" rel="noopener nofollow" target="_blank">사운드 온 사운드(2023-12)</a>, <a href="https://musicradar.com/news/best-budget-studio-monitors" rel="noopener nofollow" target="_blank">뮤직레이더(2026-11-17)</a>, <a href="https://thepostflow.com/post-production/audio-post-production/sony-mdr-7506-vs-audio-technica-ath-m50x/" rel="noopener nofollow" target="_blank">더 포스트 플로(2026-10-22 수정)</a>. 사양·값: <a href="https://my.yamaha.com/en/products/proaudio/speakers/hs_series/" rel="noopener nofollow" target="_blank">야마하 HS 시리즈</a>, <a href="https://prod.danawa.com/info/?pcode=6369919" rel="noopener nofollow" target="_blank">HS5 다나와(2026-10-08)</a>, <a href="https://price.enuri.com/catalog/131320472" rel="noopener nofollow" target="_blank">MR4 에누리(2026-12-16)</a>, <a href="https://price.enuri.com/catalog/28792634" rel="noopener nofollow" target="_blank">305P MKII 에누리(2026-12-16)</a>, <a href="https://hotdeal.zip/%EC%97%90%EB%94%94%ED%8C%8C%EC%9D%B4%EC%96%B4-MR3-%EC%8A%A4%ED%94%BC%EC%BB%A4-92ab" rel="noopener nofollow" target="_blank">MR3 값(2026-03-16)</a>, <a href="https://hp.all4sound.com/product/product_detail.asp?product_num=20253&amp;code1=24&amp;code2=413&amp;code3=" rel="noopener nofollow" target="_blank">MDR-7506 국제헤드폰몰(2026-12-16)</a>, <a href="https://namu.wiki/w/%EC%98%A4%EB%94%94%EC%98%A4%ED%85%8C%ED%81%AC%EB%8B%88%EC%B9%B4%20ATH-M50x" rel="noopener nofollow" target="_blank">M50x 정가·할인가(나무위키, 2026-11-09)</a>, <a href="https://prod.danawa.com/info/?pcode=19786772" rel="noopener nofollow" target="_blank">HD650 다나와(2026-09-24)</a>. 귀 건강: <a href="https://who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening" rel="noopener nofollow" target="_blank">세계보건기구(2026-03-06)</a>. 값은 자주 바뀌니 사기 전에 다시 확인하세요. 측정값은 각 매체의 결과이고, 우리가 제품을 직접 들어 보고 쓴 글은 아닙니다.</p>'''),
 ]
