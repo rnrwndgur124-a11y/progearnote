@@ -712,9 +712,13 @@ def player_page(p, by_mouse, teammates):
     alt = '·'.join(dict.fromkeys(x for x in [nk, _kl, kn] if x))
     dup_ = sum(1 for q in PAGES_LIST if q['game'] == p['game'] and q['id'] == p['id']) > 1
     _lead = nk or _kl
-    title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스·키보드·모니터 장비 세팅 — {g} 프로 ({SITE})"
-    desc = f"{g} 선수 {nm}" + (f"({p['team']})" if p['team'] else '') + " 장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:150] + f". 확인 날짜 {p['date'] or '미상'}."
-    if alt: desc = f"{alt} " + desc
+    _yr = (p.get('date') or '')[:4]
+    _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 else ''
+    title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스 장비 세팅 — {g} 프로{_oldtag} ({SITE})"
+    _who = (f"{_lead}({p['id']})" if p['kr'] and _lead else nm)
+    desc = (f"{_who}의 {g} " + ('마우스 감도·DPI·eDPI와 ' if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
+            + f". {p['date'] or '날짜 미상'} 공개 기록 기준, 출처 Liquipedia.")
+    if alt and not (p['kr'] and _lead): desc = f"{alt} " + desc
     keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅', '감도')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
     cards = []
     for k, l in SLOTS:
@@ -828,9 +832,9 @@ def player_page(p, by_mouse, teammates):
     if st_ and (st_.get('edpi') or st_.get('dpi')):
         _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']}" if st_.get('sens') else '', f"eDPI {st_['edpi']:g}" if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
-    quick_html = (f"<div class='qk'>{''.join(_qc)}</div><p class='qsrc'>출처 Liquipedia · 확인 날짜 {esc(p['date'] or '미상')}</p>") if _qc else ''
+    quick_html = (f"<div class='qk'>{''.join(_qc)}</div><p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>") if _qc else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
-<div class="ph">{avatar(p)}<div><h1>{esc(p['id'])}{f' <small class=ak>{esc(alt)}</small>' if alt else ''}</h1></div></div>
+<div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
