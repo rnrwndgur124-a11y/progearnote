@@ -3067,7 +3067,7 @@ GUIDES += [
          title='프로게이머 마우스패드 TOP 10과 고르는 법 — 1위는 아티산 제로, 에이펙스는 왜 유리를 많이 쓸까',
          desc='2025년 이후 장비가 확인된 프로 756명의 마우스패드를 직접 셌습니다. 게임별 순위, 컨트롤·스피드 차이, 감도를 넣으면 필요한 크기를 알려 주는 계산기까지.',
          kw='프로게이머 마우스패드, 발로란트 프로 마우스패드, CS2 프로 마우스패드, 오버워치 프로 마우스패드, 에이펙스 유리 마우스패드, 아티산 제로, 컨트롤 스피드 패드 차이, 마우스패드 크기',
-         links=[['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
+         links=[['report/valorant-mousepad-by-sensitivity/', '발로란트 마우스패드: 감도별 크기'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['best/pad/', '마우스패드 전체 순위(전 기간)'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 감도·마우스 무게'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체'], ['report/pubg-pro-gear-list/', '배그 프로 장비·감도'], ['report/overwatch-korean-pro-sensitivity/', '한국 오버워치 프로 감도'], ['sens/', '감도 변환기']],
          buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', '멈춤과 미끄러짐의 중간 · 2026-12-16 롯데ON 77,100원', '아티산 닌자 FX 제로 소프트', '지금 패드가 닳았고 무엇을 살지 모르겠는 사람'],
                ['마우스패드', '스틸시리즈 QcK Heavy L', '450×400×6mm · 멈추기 쉬운 쪽 · 2026-12-16 쿠팡 와우가 29,780원', '스틸시리즈 QcK Heavy', '3만 원 안에서 끝내고 싶은 사람'],
                ['마우스패드', '조위 G-SR-SE', '470×390×3.5mm · 2026-12-16 컴퓨존 58,500원(오렌지)', '조위 G-SR-SE', '국내 정식 제품으로 사고 싶은 CS2·발로란트 이용자'],
@@ -3400,6 +3400,100 @@ GUIDES += [dict(slug='artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy', field='game',
 <h3>G-SR-SE의 루즈·비·블루·오렌지는 성능이 다른가요?</h3>
 <p>ProSettings는 오렌지 II가 블루 II·루즈 II와 성능·미끄러짐이 같고 색만 다르다고 정리했습니다. 'II'가 붙은 것끼리는 마음에 드는 색이나 싼 것을 고르면 됩니다. 이름이 비슷한 G-SR은 다른 제품입니다.</p>
 <h3>셋 중 가장 빠른 것은요?</h3>
-<p>셋 다 빠른 패드가 아닙니다. 움직이는 적을 오래 따라가는 게임이 중심이라면 <a href="/report/pro-gamer-mousepad-guide/">게임별 프로 마우스패드 순위</a>에서 라이덴이나 유리 패드 쪽을 먼저 보세요.</p>
+<p>셋 다 빠른 패드가 아닙니다. 발로란트라면 <a href="/report/valorant-mousepad-by-sensitivity/">감도별로 필요한 패드 크기</a>부터 보세요. 움직이는 적을 오래 따라가는 게임이 중심이라면 <a href="/report/pro-gamer-mousepad-guide/">게임별 프로 마우스패드 순위</a>에서 라이덴이나 유리 패드 쪽을 먼저 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있고, 팀 후원으로 쓰는 경우도 섞여 있습니다. 제품: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 FX 제로</a>, <a href="https://zowie.benq.com/en-in/mouse-pad/g-sr-se-bi.html" rel="noopener nofollow" target="_blank">조위 G-SR-SE</a>, <a href="https://steelseries.com/gaming-mousepads/qck-heavy" rel="noopener nofollow" target="_blank">스틸시리즈 QcK Heavy</a>, 크기는 <a href="https://ldlc.com/en/product/PB00337392.html" rel="noopener nofollow" target="_blank">QcK Heavy M(LDLC)</a>·<a href="https://www.dell.com/en-us/shop/p/APD/AD634047/" rel="noopener nofollow" target="_blank">QcK Heavy L(Dell)</a>. 리뷰: ProSettings <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">아티산 제로</a>·<a href="https://prosettings.net/reviews/zowie-g-sr-se-rouge/" rel="noopener nofollow" target="_blank">G-SR-SE 루즈</a>·<a href="https://prosettings.net/blog/the-zowie-g-sr-se-then-and-now/" rel="noopener nofollow" target="_blank">G-SR-SE 버전 정리</a>·<a href="https://prosettings.net/reviews/steelseries-qck-heavy/" rel="noopener nofollow" target="_blank">QcK Heavy</a>·<a href="https://prosettings.net/gear/lists/mousepads/" rel="noopener nofollow" target="_blank">패드 목록표</a>. 가격: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">컴퓨존</a>, 쿠팡 2026-12-16 조회가. 우리가 세 제품을 직접 시험한 것은 아닙니다.</p>''')]
+GUIDES += [dict(slug='valorant-mousepad-by-sensitivity', field='game', kind='report', games=['valorant'], slot='pad', date='2026-12-17',
+         title='발로란트 마우스패드 추천 — 내 감도에 맞는 크기부터 정하기',
+         desc='발로란트 감도별로 필요한 마우스패드 가로 폭을 표와 계산기로 정리했습니다. 프로 203명의 패드와 165명의 감도를 직접 세어 크기, 종류, 예산 순서로 골라 드립니다.',
+         kw='발로란트 마우스패드 추천, 발로란트 마우스패드 크기, 발로란트 감도 마우스패드, 발로란트 프로 마우스패드, 저감도 마우스패드, 아티산 제로 크기, 브레이킹 마우스패드',
+         links=[['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['val/sens/', '발로란트 프로 감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트 견적'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['sens/', '감도 변환기']],
+         buys=[['마우스패드', '아티산 닌자 FX 제로 소프트', 'L 42×33 / XL 49×42cm · 4mm · 주문 전 크기 확인', 'ARTISAN ZERO', '감도와 상관없이 무난한 하나를 찾는 사람'],
+               ['마우스패드', '조위 G-SR-SE 루즈 II', '47×39cm · 3.5mm · 단단한 바닥', 'ZOWIE G-SR-SE ROUGE', '푹 들어가는 느낌이 싫고 로켓배송이 편한 사람'],
+               ['마우스패드', '레이저 기간투스 V2 L', '45×40cm · 3mm', 'Razer Gigantus V2', '2만 원대로 크기부터 맞추고 싶은 사람'],
+               ['마우스패드', '아티산 타입99', '아티산 천 패드 중 느린 쪽 · 크기·단단함 확인', 'ARTISAN FX TYPE-99', '감도가 아주 낮고 자꾸 목표를 지나치는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>발로란트 마우스패드는 크기를 먼저, 종류를 나중에 고르세요.</b> 감도(DPI×게임 감도)가 <b>184 이상이면 가로 42cm</b>로 뒤를 한 번에 돌아볼 수 있고, <b>154~183이면 49cm</b>, 그보다 낮으면 50cm 이상이 필요합니다. 패드 끝에서 끝까지 다 쓸 때의 최소 폭입니다. 종류를 모르겠다면 아티산 제로 소프트가 출발점입니다. 프로 203명 중 55명(27.1%)이 제로를 쓰고, 감도가 낮은 선수와 높은 선수 모두에서 1위였습니다.</p>
+<p>아래 표는 DPI 800 기준입니다. DPI가 1600이면 감도를 절반으로 바꿔 보세요. 800에 0.24와 1600에 0.12는 같은 속도입니다.</p>
+<table class="gtab"><tr><th>내 상황</th><th>크기</th><th>먼저 볼 것</th></tr>
+<tr><td>DPI 800에 감도 0.23 이상</td><td>가로 42~45cm</td><td><b>아티산 제로 L</b>, 예산이 적으면 기간투스 V2 L</td></tr>
+<tr><td>DPI 800에 감도 0.20~0.22</td><td>가로 49cm</td><td><b>아티산 제로 XL</b>, 새턴 프로 XL</td></tr>
+<tr><td>DPI 800에 감도 0.19 이하</td><td>50cm 이상</td><td>아티산 XXL(50cm)로 되는지 계산해 보고, 모자라면 90cm대 장패드</td></tr>
+<tr><td>지금 패드가 멀쩡하고 크기도 맞음</td><td>그대로</td><td>안 사도 됩니다</td></tr></table>
+<h2>감도별로 필요한 가로 폭</h2>
+<p>발로란트에서 조준점이 한 바퀴 도는 데 마우스를 미는 거리를 계산했습니다. 뒤(180도)를 보려면 그 절반을 밀어야 하고, 마우스 자체의 폭 6.5cm가 더 필요합니다. 그 합이 '최소 폭'입니다.</p>
+<table class="gtab"><tr><th>감도 (DPI 800)</th><th>한 바퀴</th><th>옆(90도) 볼 때 미는 거리</th><th>뒤(180도) 보는 최소 폭</th></tr>
+<tr><td>0.15</td><td>108.9cm</td><td>27.2cm</td><td><b>60.9cm</b></td></tr>
+<tr><td>0.20</td><td>81.6cm</td><td>20.4cm</td><td><b>47.3cm</b></td></tr>
+<tr><td>0.25</td><td>65.3cm</td><td>16.3cm</td><td><b>39.2cm</b></td></tr>
+<tr><td>0.30</td><td>54.4cm</td><td>13.6cm</td><td><b>33.7cm</b></td></tr>
+<tr><td>0.35</td><td>46.7cm</td><td>11.7cm</td><td><b>29.8cm</b></td></tr>
+<tr><td>0.40</td><td>40.8cm</td><td>10.2cm</td><td><b>26.9cm</b></td></tr>
+<tr><td>0.50</td><td>32.7cm</td><td>8.2cm</td><td><b>22.8cm</b></td></tr></table>
+<p>감도 0.30과 0.20은 숫자로 0.1 차이지만 필요한 폭은 13cm 넘게 벌어집니다. <b>감도가 낮을수록 조금만 더 낮춰도 패드가 훨씬 커져야 합니다.</b> 감도를 내릴 생각이라면 패드를 먼저 재 보세요.</p>
+<h3>이 패드로 어디까지 낮출 수 있나</h3>
+<p>거꾸로 계산하면 크기마다 버틸 수 있는 가장 낮은 감도가 나옵니다. 오른쪽은 2025년 이후 장비가 확인되고 감도 기록도 있는 프로 165명 중 180도 회전에 필요한 최소 폭이 그 안에 들어오는 비율입니다.</p>
+<table class="gtab"><tr><th>가로 폭</th><th>예</th><th>가장 낮은 eDPI</th><th>프로 165명 중</th></tr>
+<tr><td>32cm</td><td>QcK Heavy M</td><td>257</td><td>27%</td></tr>
+<tr><td>36cm</td><td>기간투스 V2 M</td><td>222</td><td>52%</td></tr>
+<tr><td><b>42cm</b></td><td>아티산 L, 새턴 프로 L</td><td>184</td><td><b>74%</b></td></tr>
+<tr><td>45cm</td><td>QcK Heavy L, 기간투스 V2 L</td><td>170</td><td>80%</td></tr>
+<tr><td>47cm</td><td>조위 G-SR-SE</td><td>162</td><td>83%</td></tr>
+<tr><td><b>49cm</b></td><td>아티산 XL, 새턴 프로 XL</td><td>154</td><td><b>93%</b></td></tr>
+<tr><td>94cm</td><td>기간투스 V2 XXL</td><td>75</td><td>100%</td></tr></table>
+<p><b>32~36cm짜리 M은 발로란트에서 자주 모자랍니다.</b> 프로 중앙값 eDPI 224로는 36cm에 겨우 들어맞습니다. 검색 결과에서 유난히 싼 상품은 M이나 S인 경우가 있으니 가로 길이를 숫자로 확인하세요.</p>
+<h3>최소 폭은 말 그대로 최소입니다</h3>
+<p>위 숫자는 패드 한쪽 끝에서 반대쪽 끝까지 다 쓸 때입니다. 가운데에서 시작해 양쪽 모두 뒤를 보려면 거의 두 배가 필요합니다. 그렇게까지 큰 패드를 살 필요는 없습니다. 발로란트는 각을 미리 잡고 작은 움직임으로 쏘는 장면이 많아서, 뒤를 볼 때 마우스를 한 번 들어 옮겨도 됩니다. 다만 결과가 패드 폭과 2~3cm 차이라면 한 단계 큰 쪽을 권합니다.</p>
+<h2>내 감도로 계산하기</h2>
+<div class="armchk"><label>DPI <input id="vd" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>발로란트 감도 <input id="vs" type="number" min="0.01" max="10" step="0.01" value="0.28" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>패드 놓을 자리(가로 cm) <input id="vw" type="number" min="20" max="200" step="1" value="60" inputmode="numeric" style="width:80px;font-size:16px"></label> <label>지금 불편한 점 <select id="vp" style="font-size:16px"><option value="n">딱히 없다</option><option value="o">목표를 지나친다</option><option value="s">처음 움직일 때 걸린다</option><option value="h">땀 나면 뻑뻑하다</option></select></label><div id="vr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var d=+g('vd').value,s=+g('vs').value,w=+g('vw').value,p=g('vp').value,o=g('vr');if(!(d>=100&&d<=6400&&s>0&&s<=10&&w>=20&&w<=200)){o.innerHTML='<p>DPI는 100~6400, 감도는 10 이하, 자리는 20~200cm로 넣어 주세요.</p>';return}var e=d*s,c=360*2.54/(e*.07);if(c<8||c>250){o.innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. DPI나 감도 숫자를 다시 확인해 주세요.</p>';return}var f=c/2+6.5,z=f<=42?[42,'아티산 L, 새턴 프로 L']:f<=45?[45,'QcK Heavy L, 기간투스 V2 L']:f<=47?[47,'조위 G-SR-SE']:f<=49?[49,'아티산 XL, 새턴 프로 XL']:f<=50?[50,'아티산 XXL, 새턴 프로 XL SQ']:[94,'기간투스 V2 XXL 같은 장패드'],t=e<160?'프로 하위 10%보다도 낮은 감도':e<180?'프로 중에서도 낮은 편':e<=264?'프로 절반이 모여 있는 구간(180~264)':e<=320?'프로 중에서는 높은 편':'프로 상위 10%보다 높은 감도',r=w>=z[0]?'가로 <b>'+z[0]+'cm</b>('+z[1]+')를 고르면 됩니다.':w>=f?'필요한 폭은 나오지만 흔한 크기('+z[0]+'cm)는 자리보다 큽니다. 가로 '+Math.ceil(f)+'~'+w+'cm 제품을 찾아보세요.':'자리가 '+(f-w).toFixed(1)+'cm 모자랍니다. 키보드를 비스듬히 놓거나 작은 키보드로 바꿔 자리를 만들거나, 마우스를 들어 옮기며 쓰세요.',q={n:'표면은 지금 쓰는 것과 비슷한 종류로 두세요.',o:'한 단계 느린 쪽(새턴 프로·타입99·G-SR-SE)을 보세요.',s:'패드를 씻고 마우스 발부터 확인하세요. 그래도 걸리면 시작이 가벼운 아티산 제로 쪽입니다.',h:'먼저 패드를 씻어 보세요. 그래도 같으면 리뷰에서 습기에 강하다고 한 아티산 제로나 새턴 프로를 보세요.'}[p];o.innerHTML='<p>eDPI <b>'+(Math.round(e*10)/10)+'</b>, '+t+'입니다. 한 바퀴 <b>'+c.toFixed(1)+'cm</b>, 최소 폭 <b>'+f.toFixed(1)+'cm</b>.</p><p>'+r+'</p><p>'+q+'</p>'}['vd','vs','vw','vp'].forEach(function(i){g(i).addEventListener('input',k)});k()})()</script>
+<h2>종류: 발로란트 프로 203명이 쓰는 패드</h2>
+<p>2025년 이후 기록을 크기·단단함·색만 다른 것끼리 묶어 셌습니다.</p>
+<table class="gtab"><tr><th>순위</th><th>마우스패드</th><th>203명 중</th><th>성격</th></tr>
+<tr><td>1</td><td><b>아티산 제로</b></td><td>55명 (27.1%)</td><td>시작은 가볍고 멈추기도 쉬움</td></tr>
+<tr><td>2</td><td><b>LGG·펄사 새턴 프로</b></td><td>18명 (8.9%)</td><td>느리게 미끄러지는 천</td></tr>
+<tr><td>3</td><td>조위 G-SR-SE</td><td>13명 (6.4%)</td><td>단단한 바닥, 멈추기 쉬움</td></tr>
+<tr><td>4</td><td>아티산 히엔</td><td>11명 (5.4%)</td><td>제로보다 빠른 천</td></tr>
+<tr><td>5</td><td>아티산 타입99</td><td>10명 (4.9%)</td><td>아티산이 낮은 감도용으로 소개</td></tr>
+<tr><td>6</td><td>아티산 하야테 오츠</td><td>8명 (3.9%)</td><td>제로보다 빠른 천</td></tr></table>
+<p>속도를 분류할 수 있는 141명으로 보면 중간 속도 천이 81명(57%), 멈추기 쉬운 천이 58명(41%)입니다. <b>빠른 천과 유리는 한 명씩뿐입니다.</b> 유리 패드가 화제여도 발로란트 프로 기록에서는 아직 드뭅니다.</p>
+<p>아티산 제로는 속 스펀지도 골라야 합니다. 단단함이 적힌 46명 중 <b>37명(80%)이 소프트</b>였고, 엑스소프트 5명, 미드 4명이었습니다.</p>
+<h3>감도가 낮은 선수는 느린 패드를 조금 더 씁니다</h3>
+<p>감도 기록이 있고 패드 속도도 분류되는 선수만 둘로 나눴습니다.</p>
+<table class="gtab"><tr><th>eDPI</th><th>분류된 선수</th><th>멈추기 쉬운 천</th><th>중간 천</th></tr>
+<tr><td>180 미만</td><td>29명</td><td><b>16명 (55%)</b></td><td>13명 (45%)</td></tr>
+<tr><td>180 이상</td><td>85명</td><td>32명 (38%)</td><td><b>52명 (61%)</b></td></tr></table>
+<p>감도가 낮으면 손을 크고 빠르게 휘두르게 되니 멈추는 힘이 더 필요했을 수 있습니다. 다만 29명은 작은 표본이고, 이유가 기록에 적혀 있지도 않습니다. 180 이상의 나머지 1명은 유리입니다. <b>아티산 제로는 180 미만 41명 중 11명, 180 이상 124명 중 31명으로 양쪽에서 모두 1위</b>였으니, 감도 때문에 제로를 피할 이유는 없습니다.</p>
+<h2>예산별로 고르기</h2>
+<p>가격은 2026년 12월 16일 쿠팡 조회가입니다.</p>
+<table class="gtab"><tr><th>예산</th><th>상품</th><th>확인한 값</th><th>맞는 사람</th></tr>
+<tr><td><b>2만 원대</b></td><td>레이저 기간투스 V2 L (45×40cm)</td><td>22,410원</td><td>크기부터 맞추고 싶은 입문자. eDPI 170까지</td></tr>
+<tr><td><b>3만 원</b></td><td>QcK Heavy L (45×40cm)</td><td>와우가 29,780원</td><td>두껍고 멈추기 쉬운 패드를 원하는 사람</td></tr>
+<tr><td><b>6만 원대</b></td><td>아티산 FX 제로</td><td>64,900원 (크기 표시 없음)</td><td>하나로 오래 쓸 사람</td></tr>
+<tr><td><b>6만 원대</b></td><td>조위 G-SR-SE 루즈 II (47×39cm)</td><td>64,000원</td><td>단단한 바닥, 빠른 배송</td></tr></table>
+<p><b>처음이라면 2~3만 원대 L로 시작해도 충분합니다.</b> 크기가 맞는 싼 패드가 크기가 모자란 비싼 패드보다 낫습니다. 같은 L이라도 아티산은 42cm, 레이저와 스틸시리즈는 45cm이니 글자 말고 숫자를 보세요. 새턴 프로는 펄사 미국 공식가가 L 39.95달러, XL 49.95달러이고, 12월 16일 조회에서는 쿠팡에서 같은 모델을 찾지 못했습니다.</p>
+<h2>사기 전에 재 볼 것과 단점</h2>
+<ul><li><b>책상 자리:</b> 텐키리스 키보드는 가로가 36cm 안팎입니다. 옆에 49cm 패드를 놓으면 85cm가 필요하고, 숫자판 있는 키보드라면 95cm 가까이 됩니다. 모니터 받침이 패드 위로 나오는지도 보세요.</li>
+<li><b>아티산 제로:</b> 표면이 까끌하고 머리카락이 잘 낍니다. 국내 판매자 상품은 크기와 단단함이 빠진 경우가 있어 '소프트 / L 또는 XL'을 꼭 확인해야 합니다.</li>
+<li><b>새턴 프로:</b> 처음에 염료 냄새가 날 수 있고 냄새는 환불 사유가 아니라고 펄사가 적어 두었습니다. ProSettings는 크게 밀기 시작할 때 힘이 꽤 든다고 평했습니다.</li>
+<li><b>조위 G-SR-SE·QcK Heavy:</b> 가장자리 박음질이 없어 오래 쓰면 올이 풀릴 수 있습니다.</li>
+<li><b>장패드:</b> 아주 낮은 감도에 편하지만, 닳으면 통째로 바꿔야 하고 빨기도 번거롭습니다.</li></ul>
+<h2>한국 선수에게 필요한 폭은</h2>
+<p>2024년에 감도와 패드가 함께 기록된 한국 선수의 최소 폭을 계산했습니다. 지금 설정과 다를 수 있습니다.</p>
+<table class="gtab"><tr><th>선수</th><th>eDPI</th><th>최소 폭</th><th>그때 쓰던 패드</th></tr>
+<tr><td><a href="/val/flashback/">플래시백</a></td><td>148</td><td><b>50.6cm</b></td><td>아티산 히엔 엑스소프트</td></tr>
+<tr><td><a href="/val/rap1d/">Rap1d</a></td><td>160</td><td>47.3cm</td><td>조위 G-SR-SE 루즈</td></tr>
+<tr><td><a href="/val/xross/">Xross</a></td><td>184</td><td>42.0cm</td><td>아티산 제로 엑스소프트</td></tr>
+<tr><td><a href="/val/foxar/">Foxar</a></td><td>200</td><td>39.2cm</td><td>QcK Heavy</td></tr>
+<tr><td><a href="/val/redlight/">RedLight</a></td><td>256</td><td>32.0cm</td><td>아티산 제로 소프트</td></tr>
+<tr><td><a href="/val/aru/">Aru</a></td><td>320</td><td>26.9cm</td><td>조위 G-SR-SE 그리</td></tr></table>
+<p>감도가 두 배 차이 나는 Rap1d와 Aru는 같은 조위 패드를 씁니다. 패드 종류가 감도로 정해지지 않는다는 좋은 예입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>장패드 하나면 크기 고민이 없지 않나요?</h3>
+<p>맞습니다. 키보드까지 올리는 장패드는 감도와 상관없이 폭이 충분합니다. 대신 좋은 천일수록 값이 크게 오릅니다. 새턴 프로는 XL이 49.95달러, 100×50cm가 99.95달러로 두 배입니다.</p>
+<h3>감도를 패드에 맞춰 올려도 되나요?</h3>
+<p>지금 감도가 편하다면 패드를 바꾸는 쪽을 권합니다. 손이 이미 익힌 거리를 다시 배우는 것이 더 번거롭습니다. 프로 감도는 <a href="/val/sens/">발로란트 프로 감도</a>에서 비교해 보세요.</p>
+<h3>비싼 패드로 바꾸면 에임이 좋아지나요?</h3>
+<p>그렇다고 말할 근거는 없습니다. 많이 쓴다는 것은 프로 환경에서 문제없이 쓰인다는 정도이고, 팀 후원으로 쓰는 장비도 섞여 있습니다. 크기가 모자라거나, 특정 자리만 미끄럽거나, 땀에 뻑뻑해질 때가 바꿀 때입니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록과 감도: 프로장비노트가 <a href="https://liquipedia.net/valorant/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-17 직접 집계. 패드는 2025년 이후 203명, 감도는 그중 기록이 있는 165명이며 감도를 확인한 날짜는 더 오래됐을 수 있습니다. 필요한 폭은 발로란트 회전 값 0.07도로 우리가 계산했습니다. 크기: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 제로</a>·<a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>, <a href="https://us.pulsar.gg/products/es-saturn-pro-gaming-mousepad-soft" rel="noopener nofollow" target="_blank">펄사 새턴 프로</a>, <a href="https://www.razer.com/gb-en/gaming-mouse-mats/razer-gigantus-v2" rel="noopener nofollow" target="_blank">레이저 기간투스 V2</a>, <a href="https://zowie.benq.com/en-in/mouse-pad/g-sr-se-bi.html" rel="noopener nofollow" target="_blank">조위 G-SR-SE</a>. 평가: ProSettings <a href="https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review" rel="noopener nofollow" target="_blank">새턴 프로</a>·<a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">아티산 제로</a>, <a href="https://www.setup.gg/reviews/mouse/best-mousepad-valorant/" rel="noopener nofollow" target="_blank">Setup.gg(2025-01)</a>. 우리가 제품을 직접 시험한 것은 아닙니다.</p>''')]
