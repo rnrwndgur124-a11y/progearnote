@@ -2472,7 +2472,7 @@ GUIDES += [
          title='래피드 트리거 키보드, 나도 필요할까 — 발로란트 프로 91%, 워크래프트 3는 8%',
          desc='프로 키보드 기록을 게임별로 직접 셌습니다. 래피드 트리거를 쓸 수 있는 키보드는 2026년 발로란트 60/66명, CS2 41/66명인데 워크래프트 3는 79명 중 6명뿐입니다. 필요한 사람·필요 없는 사람, 7만 원대와 25만 원대의 차이, 내 상황 점검표.',
          kw='래피드 트리거 필요한가, 래피드 트리거 키보드 추천, 발로란트 프로 키보드, 자석축 키보드 추천, 프로게이머 래피드 트리거, 우팅 사용률, 래피드 트리거 체감, 가성비 래피드 트리거',
-         links=[('best/keyboard/', '프로 키보드 순위'), ('guide/rapid-trigger-keyboard/', '래피드 트리거 원리 설명'), ('compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'), ('report/cs2-pro-keyboard-brand-share/', 'CS2 프로 키보드 브랜드 순위'), ('report/pro-monitor-refresh-rate-size/', '프로 모니터 주사율·크기'), ('pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트')],
+         links=[('best/keyboard/', '프로 키보드 순위'), ('guide/rapid-trigger-keyboard/', '래피드 트리거 원리 설명'), ('compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'), ('report/cs2-pro-keyboard-brand-share/', 'CS2 프로 키보드 브랜드 순위'), ('report/osu-tablet-area-keyboard/', 'osu! 태블릿 영역·키보드'), ('report/pro-monitor-refresh-rate-size/', '프로 모니터 주사율·크기'), ('pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트')],
          buys=[['키보드', '한성 TFG Magnetox 2XL', '87키 텐키리스 · 8,000Hz · 2026-12-16 한성 공식몰 74,000원', '한성 TFG Magnetox 2XL', '방향키를 그대로 두고 기능부터 써 볼 사람'],
                ['키보드', '앱코 AM61', '61키 · 한글 각인 · 8,000Hz · 다나와 최저 48,940원(2026-09-21 확인)', '앱코 AM61 자석축 키보드', '작은 키보드가 괜찮고 돈을 가장 아끼고 싶은 사람'],
                ['키보드', '로지텍 PRO X TKL RAPID', '자석축 · 방향키 있음 · 2026-12-16 쿠팡 199,500원(화이트)', '로지텍 PRO X TKL RAPID', 'CS2 프로가 가장 많이 쓰는 자석축 모델이 필요한 사람'],
@@ -3588,6 +3588,7 @@ GUIDES += [dict(slug='mouse-feet-guide', field='game', kind='report', games=['va
          buys=[['마우스 피트 · 천 패드', '지슈라2 전용 피트', '2 · 2 SE · X2 슈퍼스트라이크용인지 확인 (덱스·2c·1세대는 다른 제품)', '지슈라2 마우스 피트', '지슈라2가 처음보다 걸리는 사람'],
                ['마우스 피트 · 천 패드', '바이퍼 V3 프로 전용 피트', '소재(PTFE·유리)를 상품 이름에서 확인', '바이퍼 V3 프로 마우스 피트', '바이퍼 V3 프로를 오래 쓴 사람'],
                ['마우스 피트 · 유리 패드', 'UPE(UHMWPE) 도트 피트', '지름 6~8mm · 개수로 속도 조절', 'UHMWPE 도트 마우스 피트', '유리 패드에서 피트가 빨리 닳는 사람'],
+               ['마우스 피트 · 도트', 'X-raypad U9 AIR 도트 피트', '40개입 · 2026-12-17 확인가 16,000원', 'X-raypad U9 AIR', '전용 피트를 구하기 어려운 마우스를 쓰는 사람'],
                ['마우스 피트 · 천 패드', '코어패드 전용 피트', 'PRO 일반 · CTRL 조금 느림 · AIR 빠름(유리 패드용) · 내 모델용인지 확인', '코어패드 마우스 피트', '속도를 골라서 사고 싶은 사람'],
                ['마우스 피트 · 천 패드만', '펄사 슈퍼글라이드 유리 피트', '유리 패드에는 쓰면 안 됨 · 모델 전용', '펄사 슈퍼글라이드 유리 피트', '천 패드에서 가장 빠른 느낌을 원하는 사람']],
          body='''<h2>핵심 결론</h2>
@@ -3761,3 +3762,123 @@ GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', ki
 <p>온라인에서는 문제없습니다. 다만 오프라인 대회는 일반 PC 키보드를 막는 곳이 있어, 나갈 생각이면 게임 컨트롤러로 만든 제품이 필요합니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 선수 기기: <a href="https://gamewith.jp/gaming-pc/556489" rel="noopener nofollow" target="_blank">GameWith 캡콤컵 12 선수 48명 표(2026-09-14 갱신)</a>, <a href="https://gamewith.jp/gaming-pc/577932" rel="noopener nofollow" target="_blank">GameWith SFL 2026(2026-09-20 갱신)</a>. 편집부가 모은 표라 틀리거나 바뀐 기기가 있을 수 있다고 적혀 있고, 일본·일본 밖 구분과 제품 종류 수는 프로장비노트가 셌습니다. 결승 순위: <a href="https://saiganak.com/event/capcomcup-12-photo-report/" rel="noopener nofollow" target="_blank">SAIGA NAK(2026-04-11)</a>. 레샤: <a href="https://www.gamemeca.com/en/view.php?gid=1767045" rel="noopener nofollow" target="_blank">게임메카(2025-10-13)</a>. 영상: <a href="https://www.youtube.com/watch?v=-vWWs2Vz2P0" rel="noopener nofollow" target="_blank">랑추(2025-02-02)</a>, <a href="https://www.youtube.com/watch?v=JO1ao0srD18" rel="noopener nofollow" target="_blank">전띵(2025-11-17, 유료 광고)</a>, <a href="https://www.youtube.com/watch?v=KfMSwmD7zrg" rel="noopener nofollow" target="_blank">준팔튜브(2026-07-17)</a>. 규정(e스포츠 월드컵 두 건은 2026-06-19 개정판): <a href="https://cdn.esportsworldcup.com/resources/uploads/TEKKEN_8_at_2026_Esports_World_Cup_Rulebook_96eb65d7f9.pdf" rel="noopener nofollow" target="_blank">EWC 철권8</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/Street_Fighter_6_at_2026_Esports_World_Cup_Rulebook_7681407d17.pdf" rel="noopener nofollow" target="_blank">EWC 스파6</a>, <a href="https://evo.gg/rules" rel="noopener nofollow" target="_blank">EVO</a>, <a href="https://evojapan.gg/en/rules/sf6" rel="noopener nofollow" target="_blank">EVO 재팬 스파6</a>. 제품: <a href="https://www.razer.com/kr-kr/console-controllers/razer-kitsune/RZ06-05020100-R3A1" rel="noopener nofollow" target="_blank">레이저코리아</a>, <a href="https://www.ilovepc.co.kr/news/articleView.html?idxno=57867" rel="noopener nofollow" target="_blank">PC사랑 노바블레이드 프로(2026-01-27)</a>. 값은 바뀔 수 있습니다.</p>''')]
+
+GUIDES += [dict(slug='osu-tablet-area-keyboard', field='game', kind='report', games=['osu'], slot='keyboard', date='2026-12-17',
+    title='osu! 타블렛 추천 — 선수 123명의 태블릿·영역 크기·키보드',
+    desc='osu! 선수 123명의 태블릿과 영역을 세어 봤습니다. 원 바이 와콤 소형(CTL-472)이 가장 많고, 최근 선수 절반 이상은 신용카드보다 작은 영역을 씁니다. 중형이 필요한지 확인하는 계산기 포함.',
+    kw='osu 타블렛 추천, 오스 타블렛, osu 태블릿 영역, CTL-472, 원 바이 와콤, osu 키보드, osu 키패드, 우팅 osu, SayoDevice O3C, osu 마우스 감도, 태고 키보드',
+    links=[['osu/', 'osu! 선수 장비 전체'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['best/keyboard/', '프로 키보드 순위'], ['compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'], ['report/fighting-game-stick-vs-leverless-vs-pad/', '격투게임 레버·레버리스·패드']],
+    buys=[['태블릿 · 소형', '원 바이 와콤 소형 CTL-472', '작업 영역 152×95mm · 250g · 상품 이름에 CTL-472가 있는지 확인(와콤 원 CTC-4110WL은 다른 제품)', '와콤 CTL-472', '태블릿으로 osu!를 처음 하는 사람'],
+          ['태블릿 · 고급', '와콤 인튜어스 프로 소형 2025 (PTK-470)', '작업 영역 187×105mm · 240g · 와콤 공식몰 359,000원(2026-12-17)', '와콤 PTK-470', '그림도 그리고 초당 300번 신호까지 원하는 사람'],
+          ['키패드 · 3키', 'SayoDevice O3C', '자석축 3키 + 다이얼 · 키보드 옆에 두는 osu! 전용', 'SayoDevice O3C', '지금 키보드는 두고 osu!용 키만 따로 사고 싶은 사람'],
+          ['키보드 · 75% 배열', '드렁크디어 A75', '자석축 · 방향키 있음 · 최근 선수 96명 중 드렁크디어 11명', '드렁크디어 A75', '다른 게임과 문서 작업도 같은 키보드로 할 사람'],
+          ['키보드 · 60% 배열', '우팅 60HE+', '자석축 · 방향키 없음 · 최근 선수 96명 중 60HE 계열 19명', '우팅 60HE 플러스', '선수가 가장 많이 쓰는 키보드 모양을 원하는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>osu! 하나만 보고 산다면 작은 태블릿이면 됩니다.</b> 프로장비노트가 가진 osu! 선수 275명 기록 중 태블릿이 적힌 123명을 세어 보니 <b>원 바이 와콤 소형(CTL-472 계열)이 45명(37%)</b>으로 가장 많았습니다. 2025년 이후 기록만 보면 51명 중 22명(43%)으로 비율이 더 높아집니다.</p>
+<p>더 중요한 것은 크기입니다. 영역 값을 적은 최근 선수 50명의 가운데 값은 <b>폭 73.8mm, 높이 50.5mm</b>였습니다. 신용카드(85.6×54mm)보다 작습니다. 큰 태블릿을 사도 대부분은 카드 한 장만큼만 쓴다는 뜻입니다.</p>
+<table class="gtab"><tr><th>나는</th><th>살 것</th><th>이유</th></tr>
+<tr><td><b>osu!를 막 시작했다</b></td><td>아무것도 사지 않기</td><td>집에 있는 마우스와 키보드로 한 달. 재미가 붙은 뒤에 사도 늦지 않습니다</td></tr>
+<tr><td><b>태블릿으로 넘어간다</b></td><td>원 바이 와콤 소형</td><td>선수들이 가장 많이 쓰고, 최근 50명 중 47명의 설정 영역이 이 크기 안에 들어갑니다</td></tr>
+<tr><td><b>그림도 그린다</b></td><td>원 바이 와콤 중형 또는 인튜어스 프로</td><td>osu!가 아니라 그림 때문에 큰 판이 필요합니다</td></tr>
+<tr><td><b>연타가 자꾸 빠진다</b></td><td>자석축 키보드나 3키 키패드</td><td>태블릿보다 키 쪽이 문제일 수 있습니다</td></tr></table>
+<h2>선수 123명이 쓰는 태블릿</h2>
+<table class="gtab"><tr><th>태블릿</th><th>전체 123명</th><th>2025년 이후 51명</th><th>2026년 26명</th></tr>
+<tr><td><b>원 바이 와콤 소형</b> (CTL-472·471)</td><td><b>45명 · 37%</b></td><td><b>22명 · 43%</b></td><td><b>11명 · 42%</b></td></tr>
+<tr><td>구형 인튜오스 소형 (CTL-480·CTH-480)</td><td>30명 · 24%</td><td>8명 · 16%</td><td>1명 · 4%</td></tr>
+<tr><td>원 바이 와콤 중형 계열 (CTL-672·671 등)</td><td>14명 · 11%</td><td>6명 · 12%</td><td>2명 · 8%</td></tr>
+<tr><td>인튜어스 프로 2025 (PTK-470·870)</td><td>5명 · 4%</td><td>4명 · 8%</td><td>3명 · 12%</td></tr>
+<tr><td>인튜어스 프로 2017 (PTH-460)</td><td>4명 · 3%</td><td>2명 · 4%</td><td>2명 · 8%</td></tr>
+<tr><td>그 밖의 와콤</td><td>11명 · 9%</td><td>3명 · 6%</td><td>2명 · 8%</td></tr>
+<tr><td>와콤이 아닌 것 (XP-Pen·휴이온·가오몬 등)</td><td>14명 · 11%</td><td>6명 · 12%</td><td>5명 · 19%</td></tr></table>
+<p>세 가지가 보입니다.</p>
+<ul><li><b>예전 명기 480은 빠지는 중입니다.</b> 2024년까지는 72명 중 22명이 CTL-480이나 CTH-480을 썼지만 2026년 기록에서는 26명 중 1명입니다. 생산이 끝나 중고로만 구할 수 있는 제품이라, 지금 일부러 찾을 이유는 작습니다.</li>
+<li><b>비싼 인튜어스 프로로 몰려가지는 않았습니다.</b> 2025년에 새 모델이 나와 조금 늘었지만, 가장 많은 것은 여전히 값싼 472입니다.</li>
+<li><b>와콤이 아닌 제품도 있습니다.</b> 2026년 기록에서는 다섯 명 중 한 명꼴입니다. 와콤이 아니면 안 되는 게임은 아닙니다.</li></ul>
+<h2>영역은 얼마나 쓰나: 신용카드보다 작다</h2>
+<p>osu!에서는 태블릿 판 전체를 쓰지 않고 화면과 연결되는 <b>영역(area)</b>을 따로 정합니다. 영역이 작으면 손을 조금만 움직여도 커서가 멀리 가고, 크면 많이 움직이는 대신 조준이 섬세해집니다. 마우스 감도와 같은 이야기입니다.</p>
+<table class="gtab"><tr><th>영역 폭</th><th>2025년 이후 50명</th><th>느낌</th></tr>
+<tr><td>50mm 이하</td><td>3명 · 6%</td><td>손가락만 까딱. 빠르지만 조금만 떨려도 크게 흔들림</td></tr>
+<tr><td><b>50~70mm</b></td><td><b>19명 · 38%</b></td><td>손가락과 손목. 가장 많은 구간</td></tr>
+<tr><td><b>70~90mm</b></td><td><b>18명 · 36%</b></td><td>손목 중심. 처음 시작하기 좋은 구간</td></tr>
+<tr><td>90~130mm</td><td>7명 · 14%</td><td>손목과 팔을 함께 씀</td></tr>
+<tr><td>130mm 초과</td><td>3명 · 6%</td><td>팔로 크게. 세 명 모두 181mm 이상이라 소형으로는 안 됨</td></tr></table>
+<p>가운데 절반은 <b>폭 62~90mm, 높이 43~57mm</b> 사이에 있습니다. 50명 중 28명(56%)은 폭과 높이가 모두 신용카드보다 작았습니다. 예전(2024년까지) 기록의 가운데 폭은 80mm였으니 조금 작아졌지만, 2026년 기록 26명만 따로 보면 80.8mm라서 "점점 작아지는 유행"이라고 말할 만큼 분명하지는 않습니다.</p>
+<h3>중형을 산 선수도 소형만큼만 씁니다</h3>
+<p>원 바이 와콤 중형 계열을 쓰는 14명의 영역을 하나씩 확인했습니다. <b>14명 중 13명이 소형(152×95mm) 안에 들어가는 크기</b>였습니다. 판 전체를 쓰는 사람은 1명뿐이었습니다. 그렇다고 중형이 쓸모없는 것은 아닙니다. 중형의 장점은 더 넓은 영역이 아니라 손목과 팔을 판 위에 올려놓을 자리가 넓다는 것에 가깝습니다. 소형은 팔이 판 모서리에 걸치는 것이 불편할 수 있습니다.</p>
+<h3>비율은 꼭 4:3이어야 할까?</h3>
+<p>"osu! 화면은 4:3이니 영역도 4:3으로 맞추라"는 조언이 많습니다. 그런데 최근 선수 50명 중 4:3에 가까운 사람은 <b>4명</b>이었습니다. 16:9에 가까운 사람이 16명, 그 사이 값이 21명, 4:3보다 더 정사각형에 가까운 사람이 9명입니다. 남을 따라 하기보다 이렇게 정하는 편이 낫습니다.</p>
+<ul><li><b>동그란 움직임을 그대로 옮기고 싶다면</b> 게임 화면 비율과 같게. 1920×1080이면 16:9입니다. 비율이 다르면 동그라미를 그려도 커서는 찌그러진 타원으로 움직입니다.</li>
+<li><b>위아래가 자꾸 지나친다면</b> 높이만 2~3mm씩 키워 봅니다. 높이가 커질수록 위아래 움직임이 느려집니다.</li></ul>
+<h2>내 영역 계산기: 소형으로 충분할까</h2>
+<div class="armchk"><label>쓰고 싶은 영역 폭(mm) <input type="number" id="ow" value="80" min="20" max="350" step="0.5" inputmode="decimal" style="font-size:16px;width:90px"></label> <label>비율 <select id="or" style="font-size:16px"><option value="1.7778">16:9 (1920×1080)</option><option value="1.6">16:10</option><option value="1.3333">4:3</option><option value="0">높이를 직접 넣기</option></select></label> <label>높이(mm) <input type="number" id="oh" value="45" min="10" max="250" step="0.5" inputmode="decimal" style="font-size:16px;width:90px"></label> <label>지금 게임 화면 <select id="os" style="font-size:16px"><option value="1920">1920×1080</option><option value="2560">2560×1440</option><option value="1600">1600×900</option></select></label><div id="oo" aria-live="polite"></div></div>
+<script>(function(){var W=[40,49,50,57,57,58.8,59.2,60,60,60,60,60,62,62,64,65,66,66.2,66.4,69,70,70,71,72,72.5,75,79.3,80,80,81,81.5,83.5,85,85,85,85,88,90,90,90,94.4,95.5,100,100,100,122,123,181,216,216],T=[['원 바이 와콤 소형 (CTL-472)',152,95],['인튜어스 프로 소형 2025 (PTK-470)',187,105],['원 바이 와콤 중형 (CTL-672)',216,135]],g=function(i){return document.getElementById(i)};function k(){var w=+g('ow').value,r=+g('or').value,o=g('oo'),h;if(!(w>=20&&w<=350)){o.innerHTML='<p>폭을 20~350mm 사이로 넣어 주세요.</p>';return}g('oh').disabled=!!r;if(r){h=Math.round(w/r*10)/10;g('oh').value=h}else h=+g('oh').value;if(!(h>=10&&h<=250)){o.innerHTML='<p>높이를 10~250mm 사이로 넣어 주세요.</p>';return}var n=W.filter(function(x){return x<w}).length,f=T.filter(function(t){return w<=t[1]&&h<=t[2]}),s=+g('os').value,y=s*9/16,px=s/w,py=y/h,d=Math.abs(px/py-1);var L=['최근 선수 50명 중 이보다 폭이 좁은 사람 <b>'+n+'명</b> (가운데 값은 73.8mm)',w<=85.6&&h<=54?'신용카드(85.6×54mm)보다 <b>작은</b> 영역입니다.':'신용카드(85.6×54mm)를 벗어나는 크기입니다.','손을 가로로 1mm 움직이면 커서가 약 <b>'+px.toFixed(1)+'픽셀</b> 움직입니다.'];if(d>0.03)L.push('화면과 비율이 달라 '+(px>py?'가로':'세로')+' 방향이 약 '+Math.round((Math.max(px/py,py/px)-1)*100)+'% 더 빠릅니다. 원이 타원으로 그려집니다.');o.innerHTML='<p><b>'+w+'×'+h+'mm → '+(f.length?f[0][0]+'이면 됩니다':'세 제품 모두 이 영역보다 작습니다. 영역을 줄이거나 더 큰 태블릿을 찾아야 합니다')+'</b></p><ul><li>'+L.join('</li><li>')+'</li></ul>'}['ow','or','oh','os'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">커서 거리는 게임을 전체 화면으로 하고 영역을 화면 전체에 연결했을 때의 값입니다. 게임 안 감도를 1이 아닌 값으로 쓰거나 화면 일부에만 연결했다면 달라집니다. 처음이라면 폭 80mm에서 시작해, 커서가 원을 지나치면 5mm 키우고 못 미치면 5mm 줄여 보세요. 한 번 바꾸면 며칠은 그대로 두는 것이 좋습니다.</p>
+<h2>제품별로 다른 점</h2>
+<table class="gtab"><tr><th></th><th>원 바이 와콤 소형<br>CTL-472</th><th>원 바이 와콤 중형<br>CTL-672</th><th>인튜어스 프로 소형 2025<br>PTK-470</th></tr>
+<tr><td><b>작업 영역</b></td><td>152×95mm</td><td>216×135mm</td><td>187×105mm</td></tr>
+<tr><td><b>본체 크기</b></td><td>210×146×8.7mm</td><td>277×189×8.7mm</td><td>215×163×4~7mm</td></tr>
+<tr><td><b>무게</b></td><td>250g</td><td>432g</td><td>240g</td></tr>
+<tr><td><b>초당 신호</b></td><td>약 133번</td><td>약 133번</td><td><b>약 300번</b></td></tr>
+<tr><td><b>연결</b></td><td>USB 선(마이크로 USB)</td><td>USB 선(마이크로 USB)</td><td>USB 선 또는 블루투스</td></tr>
+<tr><td><b>값</b></td><td>아래 설명</td><td>확인 못 함</td><td>공식몰 359,000원<br>가격 비교 최저 316,010원</td></tr>
+<tr><td><b>osu! 선수</b></td><td><b>44명</b></td><td>11명</td><td>4명</td></tr></table>
+<p>초당 신호는 펜 위치를 1초에 몇 번 보내는지입니다. 300번이라고 해서 손의 반응이 두 배 빨라지는 것은 아니고, 실제 지연은 보정과 드라이버, 게임 설정에도 달려 있습니다.</p>
+<p>와콤은 2026년 2월 글에서 상위 선수 KoiFishu의 말을 빌려, 472를 대부분의 osu! 선수에게 가장 좋은 태블릿으로 소개하고 인튜어스 프로는 가장 높은 신호 횟수를 원하는 상위 선수용으로 나눴습니다. 파는 회사가 쓴 글이지만 비싼 쪽이 아니라 싼 쪽을 권했고, 우리 집계와도 방향이 같습니다. 반대로 태블릿 구매 안내서를 쓰는 Kuuube는 인튜어스 프로 소형에 10점 만점에 6점을 줬습니다. 성능이 나빠서가 아니라 값에 비해 얻는 것이 적다는 평가입니다.</p>
+<h3>한국에서 472를 살 때 조심할 것</h3>
+<ol><li><b>이름이 비슷한 '와콤 원'은 다른 제품입니다.</b> 2023년 이후 나온 와콤 원(CTC-4110WL·CTC-6110WL)과 원 바이 와콤(CTL-472·672)은 이름만 비슷합니다. 최근 국내 쇼핑몰에는 와콤 원이 더 잘 보입니다. 주문 전에 <b>모델 번호 CTL-472</b>를 확인하세요.</li>
+<li><b>값 차이가 큽니다.</b> 2026년 12월 17일 확인했을 때 무신사는 51,210원이었지만 품절, G마켓 오픈마켓 판매자는 91,100원이었습니다. 무신사에 적힌 정가가 54,900원이니 9만 원이 넘으면 며칠 더 찾아보는 것이 낫습니다.</li>
+<li><b>펜심도 같이 생각하세요.</b> 표면이 까끌한 편이라 펜심이 닳습니다. 상자 안에 여분 펜심 3개와 빼는 도구가 들어 있습니다. 펜을 대고 끄는 사람은 5개들이 펜심 값까지 더해 계산하세요.</li></ol>
+<h2>싼 태블릿이라고 다 같지 않다: 보정 문제</h2>
+<p>그림용 태블릿 중에는 선이 매끄럽게 보이도록 펜 위치를 <b>일부러 평균 내는(스무딩) 제품</b>이 있습니다. 그림에는 좋지만 osu!에서는 커서가 손보다 늦게 따라옵니다. 설정으로 끌 수 없는 경우도 있습니다. Kuuube 안내서는 제품마다 이 보정이 얼마나 강한지 적어 두었습니다. 점수는 성능만이 아니라 <b>값 대비</b> 점수입니다.</p>
+<table class="gtab"><tr><th>태블릿</th><th>보정</th><th>안내서 평가</th></tr>
+<tr><td>와콤 CTL-472 · CTL-672 · CTL/CTH-480</td><td>없음</td><td>추천 (10점 · 9점 · 9점)</td></tr>
+<tr><td>가오몬 S620</td><td>아주 약함</td><td>추천 (10점)</td></tr>
+<tr><td>와콤 인튜오스 CTL-4100</td><td>펜을 띄우면 강함, 대면 없음</td><td>펜을 대고 끄는 사람에게만 (띄우면 2점, 끌면 9점)</td></tr>
+<tr><td>XP-Pen G640S · G640 개정판(Rev B)</td><td>강함</td><td>추천 안 함 (1점)</td></tr>
+<tr><td>휴이온 H640P · HS64</td><td>강함~아주 강함</td><td>추천 안 함 (0점)</td></tr></table>
+<p>여기서 하나 더 볼 것이 있습니다. 이 안내서는 472를 <b>중고 30~40달러</b>일 때 10점으로 봤습니다. 한국에서 9만 원 넘게 주면 같은 점수가 아닙니다. 새 제품을 싸게 사고 싶다면 안내서가 25~35달러에 10점을 준 <b>가오몬 S620</b>도 후보입니다. 2026년 기록에서도 1명이 씁니다. 대신 펜 옆 버튼을 누를 때 입력이 끊길 수 있다고 적혀 있으니, 옆 버튼은 쓰지 않는 편이 좋습니다.</p>
+<p>한 사람이 값까지 따져 매긴 점수라 절대 기준은 아닙니다. 실제로 2026년 선수 기록에도 G640S를 쓰는 사람이 2명 있습니다. 다만 새로 사는 사람이 굳이 불리한 제품에서 시작할 이유는 없습니다. <b>집에 이미 있는 태블릿이라면</b> 먼저 써 보고, 커서가 고무줄처럼 늦게 따라올 때만 바꾸세요.</p>
+<h3>드라이버는 OpenTabletDriver가 가장 많음</h3>
+<p>드라이버를 적은 선수 기록에서는 무료 프로그램 <b>OpenTabletDriver</b>가 31명으로 가장 많았습니다. 영역을 소수점까지 넣고 회사가 다른 태블릿도 같은 방식으로 맞출 수 있습니다. 와콤 공식 드라이버로 문제없이 하고 있다면 꼭 바꿀 필요는 없습니다. 바꿀 때는 와콤 드라이버를 먼저 지워야 서로 부딪치지 않습니다.</p>
+<h2>키보드: 우팅이 절반, 커세어는 거의 사라졌다</h2>
+<p>osu!는 두 키를 번갈아 빠르게 누르는 게임이라 키보드가 태블릿만큼 중요합니다. 태고 모드 설정이 적힌 선수를 빼고 키보드 기록을 두 시기로 나눴습니다. 나머지 선수는 모드가 따로 적혀 있지 않아, 키를 여러 개 쓰는 매니아 선수가 섞여 있을 수 있습니다.</p>
+<table class="gtab"><tr><th>키보드</th><th>2023~2024년 148명</th><th>2025년 이후 96명</th></tr>
+<tr><td><b>우팅 전체</b></td><td>57명 · 39%</td><td><b>49명 · 51%</b></td></tr>
+<tr><td>└ 60HE 계열</td><td>30명</td><td>19명</td></tr>
+<tr><td>└ 80HE</td><td>3명</td><td><b>12명</b></td></tr>
+<tr><td>└ UwU (3키 키패드)</td><td>13명</td><td>11명</td></tr>
+<tr><td>드렁크디어</td><td>12명 · 8%</td><td>11명 · 11%</td></tr>
+<tr><td>SayoDevice O3C (3키 키패드)</td><td>7명 · 5%</td><td>4명 · 4%</td></tr>
+<tr><td><b>커세어</b></td><td>22명 · 15%</td><td><b>1명 · 1%</b></td></tr>
+<tr><td>하이퍼엑스</td><td>12명 · 8%</td><td>0명</td></tr></table>
+<p>예전에는 커세어 K70 같은 일반 기계식 키보드가 많았지만 지금은 <b>키를 조금만 떼도 다시 눌리는 자석축(래피드 트리거)</b>으로 넘어갔습니다. 우팅은 39%에서 51%로 늘었고, 특히 방향키가 있는 80HE가 3명에서 12명이 됐습니다.</p>
+<h3>전용 키패드는 꼭 필요할까?</h3>
+<p>3키짜리 키패드(UwU·O3C)를 쓰는 최근 선수는 96명 중 15명(16%)입니다. 나머지는 보통 키보드를 씁니다. 키패드는 값이 싸고 책상 자리를 덜 차지한다는 것이 장점이지, 실력을 올려 주는 필수품은 아닙니다. O3C는 자석축 키 3개와 다이얼이 달렸고, 눌리는 깊이를 0.1mm부터 정할 수 있습니다. 제조사 직판 값은 38.89~41.89달러(배송비 별도)입니다.</p>
+<h3>래피드 트리거는 되고, 이 기능은 안 됩니다</h3>
+<p>osu! 공식 규칙은 <b>키를 한 번 누른 것이 게임 안에서도 한 번</b>이어야 한다고 적고 있습니다. 키 하나가 누르기·떼기를 두 번 이상 만들면 금지입니다. 키를 다른 자리로 바꾸는 것은 괜찮습니다.</p>
+<table class="gtab"><tr><th>기능</th><th>써도 되나</th></tr>
+<tr><td>래피드 트리거(조금만 떼도 다시 눌림)</td><td>가능. 공식 규칙에 이름이 나오지는 않지만, 커뮤니티가 규칙 개정을 정리한 글에서 허용으로 안내</td></tr>
+<tr><td>스냅탭·SOCD(한 키를 누르면 다른 키가 자동으로 떨어짐)</td><td><b>끄기.</b> 같은 정리 글에서 금지로 안내</td></tr>
+<tr><td>DKS(한 번 눌러 여러 번 입력)·매크로</td><td><b>금지</b></td></tr></table>
+<p>우팅, 드렁크디어, O3C 같은 제품은 금지되는 기능도 설정에 함께 들어 있을 수 있습니다. 다른 게임에서 켜 둔 채로 osu!를 실행하지 않도록 <b>osu! 전용 프로필을 따로</b> 만드세요.</p>
+<h3>태고 모드는 전혀 다른 키보드</h3>
+<p>북을 치는 태고 모드 선수 21명은 따로 봐야 합니다. 8명이 <b>bit Ferrous BFKB113PBK</b>를 썼고, 키 배치는 바깥-안-안-바깥 순서(KDDK)가 12명으로 가장 많았습니다. 네 손가락을 고르게 쓰는 모드라 앞의 표와 섞어 보면 안 됩니다.</p>
+<h2>마우스로 해도 될까?</h2>
+<p>됩니다. 2025년 이후 조작 기록이 있는 선수 67명 중 태블릿은 51명, 마우스는 19명이었습니다(3명은 둘 다 적음). 마우스 선수 19명의 DPI와 감도를 곱한 값은 400~1,500 사이, 가운데 값은 832입니다. 예를 들면 <b>800 DPI에 감도 1.04</b> 정도입니다. 1920×1080 화면이라면 손을 6cm쯤 움직였을 때 커서가 화면 끝에서 끝까지 가는 빠르기입니다. FPS 게임의 감도 숫자와는 단위가 달라 그대로 옮기면 안 됩니다.</p>
+<p>태블릿 선수가 더 많은 것은 사실이지만, 태블릿을 산다고 바로 점수가 오르지는 않습니다. 마우스에 익숙한 사람은 새로 적응하는 동안 오히려 점수가 떨어질 수 있습니다.</p>
+<h2>한국 선수는?</h2>
+<p>태블릿이 기록된 한국 선수는 8명입니다. 4명이 원 바이 와콤 소형, 1명이 중형, 2명이 구형 480 시리즈, 1명이 가오몬 S620이었습니다. 영역 폭은 49~96mm가 7명이고 가오몬을 쓰는 1명만 150mm로 거의 전체를 썼습니다. 키보드는 8명 중 6명이 우팅입니다. 수가 적어 "한국은 이렇다"고 말할 정도는 아니지만, 전체 선수와 거의 같은 모습입니다.</p>
+<h2>이런 사람은 사지 마세요</h2>
+<ul><li><b>osu!를 시작한 지 한 달이 안 된 사람.</b> 마우스로도 노래와 박자에 익숙해지는 데 충분합니다.</li>
+<li><b>osu!만 할 건데 인튜어스 프로를 고민하는 사람.</b> 472를 9만 원대에 사도 세 배가 넘는 값입니다. 선수 대부분이 초당 133번 신호로 하고 있습니다.</li>
+<li><b>FPS 게임에도 태블릿을 쓰려는 사람.</b> 펜은 위치를 그대로 찍는 방식이라 시점을 계속 돌리는 게임에는 맞지 않습니다.</li>
+<li><b>손목이나 손가락이 이미 아픈 사람.</b> 장비보다 쉬는 것이 먼저입니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>다른 태블릿으로 바꾸면 영역을 다시 찾아야 하나요?</h3>
+<p>영역은 mm 단위라 같은 숫자를 넣으면 손이 움직이는 거리는 같습니다. 판 위의 위치만 손에 맞게 옮기세요. 표면의 미끄러움과 펜 무게가 달라 적응 시간은 조금 필요합니다.</p>
+<h3>펜을 띄워서 하나요, 대고 하나요?</h3>
+<p>둘 다 있습니다. 띄우면 마찰이 없어 빠르고 펜심이 닳지 않지만 손이 떨리기 쉽습니다. 대고 하면 안정적이지만 판과 펜심이 닳습니다. 위 표처럼 CTL-4100은 띄웠을 때만 보정이 강하게 걸리니 이 차이가 큽니다.</p>
+<h3>모니터는 몇 Hz가 좋나요?</h3>
+<p>2025년 이후 주사율이 적힌 선수 77명 중 240Hz 이상이 42명(55%)이고, 144Hz도 16명 있습니다. 144Hz가 이미 있다면 태블릿과 키보드를 먼저 챙겨도 됩니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 선수 숫자는 프로장비노트가 <a href="https://liquipedia.net/osu/" rel="noopener nofollow" target="_blank">Liquipedia osu!</a>(CC BY-SA 3.0)의 선수 기록 275명을 직접 센 것입니다. 이 사이트에 실린 선수만 센 값이라 osu! 이용자 전체 비율은 아니고, 기록 날짜 뒤에 장비를 바꿨을 수 있습니다. 나이를 확인할 수 없는 선수가 많아 이 글에는 개인 이름을 적지 않았습니다. 크기·무게: <a href="https://wacom.com/en-us/products/one-by-wacom" rel="noopener nofollow" target="_blank">와콤 원 바이 와콤</a>, <a href="https://estore.wacom.kr/ko-kr/wacom-intuos-pro-small-ptk470k0c.html" rel="noopener nofollow" target="_blank">와콤 한국 공식몰 PTK-470</a>. 초당 신호와 보정 평가: <a href="https://kuuuube.github.io/kuuube's_tablet_buying_guide.pdf" rel="noopener nofollow" target="_blank">Kuuube 태블릿 구매 안내서</a>(개인 평가). 와콤 글: <a href="https://community.wacom.com/en-us/there-are-so-many-wacom-tablet-options-for-osu-now-which-one-is-the-best/" rel="noopener nofollow" target="_blank">와콤 커뮤니티(2026-02-13)</a>. 규칙: <a href="https://osu.ppy.sh/wiki/en/Rules" rel="noopener nofollow" target="_blank">osu! 공식 규칙</a>, <a href="https://t.me/r_osugame/37331" rel="noopener nofollow" target="_blank">규칙 개정 정리 글(비공식)</a>. 키패드: <a href="https://sayodevices.com/product/o3c/" rel="noopener nofollow" target="_blank">SayoDevice</a>. 값: <a href="https://www.musinsa.com/products/3630285" rel="noopener nofollow" target="_blank">무신사</a>, <a href="https://price.enuri.com/catalog/132984222" rel="noopener nofollow" target="_blank">에누리 PTK-470</a>, G마켓. 값과 재고는 바뀔 수 있습니다.</p>''')]
