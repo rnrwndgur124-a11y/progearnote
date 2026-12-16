@@ -2779,3 +2779,89 @@ GUIDES += [
 <h2>확인한 자료</h2>
 <p class="mut">프로 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 기준으로 직접 집계. 공식 스펙: <a href="https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html" rel="noopener nofollow" target="_blank">로지텍 지슈라2</a>, <a href="https://www.logitechg.com/en-my/products/gaming-mice/pro-x2-superstrike-mouse.html" rel="noopener nofollow" target="_blank">PRO X2 SUPERSTRIKE</a>, <a href="https://www.logitechg.com/en-gb/shop/p/pro-x3-superstrike-mouse" rel="noopener nofollow" target="_blank">PRO X3 SUPERSTRIKE</a>, <a href="https://www.logitech.com/ko-kr/shop/p/pro-x-superlight-2c" rel="noopener nofollow" target="_blank">지슈라2c</a>(치수는 <a href="https://www.notebookcheck.net/Logitech-adds-a-compact-offering-to-its-Superlight-2-gaming-mouse-family.1118546.0.html" rel="noopener nofollow" target="_blank">노트북체크</a>), <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 바이퍼 V3 프로</a>. 실측: <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2/2.html" rel="noopener nofollow" target="_blank">테크파워업</a>, <a href="https://lanoc.org/review/input-devices/logitech-g-pro-x-superlight-2?showall=1" rel="noopener nofollow" target="_blank">LanOC</a>, <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/42437/59884" rel="noopener nofollow" target="_blank">RTINGS</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>. 가격은 2026-12-16 확인값이며 매일 바뀝니다. 프로장비노트가 직접 재거나 써 본 값은 아닙니다.</p>'''),
 ]
+
+# 2026-12-16 검색어 기반: 배그 프로 장비 모음 (숫자는 tools/report_pubg.py 로 다시 셀 수 있음)
+GUIDES += [
+    dict(slug='pubg-pro-gear-list', field='game', kind='report', games=['pubg'], slot='mouse', slots=['mouse', 'keyboard', 'pad', 'headset', 'monitor'], date='2026-12-16',
+         title='배그 프로 장비·감도 모음 — 헤븐·살루트·이노닉스 등 한국 8명과 최근 19명 집계',
+         desc='헤븐은 소라 V2에 DPI 400·감도 45. 살루트·피오·이노닉스 등 한국 배그 프로 8명의 감도를 DPI 800 기준으로 환산하고, 2024년 이후 프로 19명의 마우스·키보드·마우스패드를 집계했습니다.',
+         kw='배그 프로 장비, 배그 프로 마우스, 배그 프로 키보드, 배그 프로 마우스패드, 배그 헤븐 감도, 헤븐 마우스, 살루트 감도, 이노닉스 감도, 피오 감도, 배그 감도 변환, 배그 DPI 감도',
+         links=[['pubg/heaven/', '헤븐 장비·감도'], ['pubg/mouse/', '배그 프로 마우스 순위'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-rapid-trigger-keyboard-usage/', '프로 래피드 트리거 사용률'], ['mouse-size/', '손 크기로 마우스 찾기']],
+         buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 최근 배그 프로 19명 중 6명 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '무난한 모양으로 오래 쓸 사람'],
+               ['마우스', '닌주초 소라 V2', '39g · 헤븐 기록 마우스 · 색상과 재고는 판매처마다 다름', '닌주초 소라 V2', '손이 작거나 손끝으로 잡는 사람'],
+               ['키보드', '우팅 80HE', '입력 깊이 조절 · 최근 배그 프로 18명 중 3명(헤븐 포함)', '우팅 80HE', 'F키와 방향키가 필요한 사람'],
+               ['마우스패드', '아티산 하야테 오츠', '최근 배그 프로 18명 중 4명(헤븐 포함) · 단단함은 선수마다 다름', '아티산 하야테 오츠', '천 패드를 써 봤고 다음 단계를 찾는 사람'],
+               ['모니터', '벤큐 조위 XL2546X+', '24.1인치 FHD · 280Hz · 2026-12-15 조위 공식몰 790,000원', '벤큐 조위 XL2546X+', '배그에서 200프레임 안팎이 나오는 사람'],
+               ['모니터', '벤큐 조위 XQ2566X', '24.1인치 QHD · 360Hz · 2026-12-16 조위 공식몰 1,590,000원', '벤큐 조위 XQ2566X', '그래픽카드가 넉넉하고 먼 적을 또렷하게 보고 싶은 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>최근 배그 프로 장비에서 거의 공통인 것은 240Hz 이상 모니터 하나입니다.</b> 2024년 이후 장비 기록이 있는 프로 19명 중 18명이 씁니다. 마우스는 로지텍 지슈라2가 6명으로 가장 많고, 키보드와 마우스패드는 선수마다 갈립니다. 무엇부터 바꿀지는 지금 컴퓨터가 배그에서 내는 프레임에 달렸습니다. 아래에 상황별로 정리했습니다.</p>
+<p>많이 찾는 <b>헤븐(김태성)의 감도는 2026-11-16 기록으로 DPI 400, 일반 감도 45</b>입니다. DPI 800을 쓴다면 45가 아니라 <b>30</b>으로 맞춰야 같은 속도가 됩니다. 배그 감도는 숫자를 반으로 나누는 방식이 통하지 않기 때문입니다. 이유와 계산기는 아래에 있습니다.</p>
+<p class="mut">먼저 알아 둘 점: 우리 자료(리퀴피디아)에 있는 배그 선수는 195명이지만, 2024년 이후 기록은 19명뿐이고 한국 선수는 헤븐 1명입니다. 나머지는 태국·브라질·러시아 등의 선수입니다. 그래서 "한국 프로 순위"가 아니라 "최근 기록이 있는 프로의 경향"으로 읽어 주세요. 한국 선수 감도와 다나와 선수 장비는 다른 공개 자료로 보충하고 출처를 따로 적었습니다.</p>
+<h2>헤븐(Heaven) 장비와 감도</h2>
+<table class="gtab"><tr><th>부위</th><th>장비</th><th>메모</th></tr>
+<tr><td><b>마우스</b></td><td>닌주초 소라 V2 (PAINT)</td><td>39g(발 포함 41g) · 119.2 × 59 × 37.3mm</td></tr>
+<tr><td><b>마우스패드</b></td><td>아티산 하야테 오츠 미드</td><td>같은 패드의 소프트·엑스소프트를 쓰는 프로도 3명</td></tr>
+<tr><td><b>키보드</b></td><td>우팅 80HE</td><td>누르는 깊이를 조절하는 자석 축 키보드</td></tr>
+<tr><td><b>모니터</b></td><td>벤큐 조위 XQ2566X</td><td>24.1인치 360Hz. 제품 해상도는 2560×1440인데 2304×1440으로 낮춰 쓴 기록</td></tr>
+<tr><td><b>감도</b></td><td>DPI 400 · 일반 45 · 수직 1 · 조준 45 · ADS 35 · 배율 40</td><td>마우스를 약 65cm 움직이면 한 바퀴(계산값)</td></tr></table>
+<p>2026-11-16 기록입니다. 원문에는 감도가 이름 없이 "45 1 45 35 40"으로만 적혀 있습니다. 예전 자료 두 곳의 항목 순서(일반·수직·조준·ADS·배율)와 맞아떨어져 그대로 풀었지만, 일반 감도 외에는 우리의 해석입니다. 헤드셋은 기록에 없습니다.</p>
+<p><b>헤븐은 감도를 낮추고 마우스도 바꿨습니다.</b> 예전 자료에는 일반 감도가 50이었습니다. 50에서 45로 5를 내리면 실제 속도는 약 21% 느려집니다. 마우스는 로지텍 G703(2024-06 표시) → 지슈라(2025-08 표시) → 소라 V2(2026-11)로, 기록에 남은 순서대로 점점 가벼워졌습니다. 전체 기록은 <a href="/pubg/heaven/">헤븐 선수 페이지</a>에 있습니다.</p>
+<h2>한국 배그 프로 8명 감도 비교</h2>
+<p>선수마다 DPI가 달라 감도 숫자만 보면 헷갈립니다. 그래서 <b>모두 DPI 800을 쓴다면 감도가 몇인지</b>로 다시 계산했습니다. 위쪽이 느린 감도입니다.</p>
+<table class="gtab"><tr><th>선수 · 마우스</th><th>DPI</th><th>일반 감도</th><th>DPI 800이면</th><th>한 바퀴</th></tr>
+<tr><td>살루트<br><span class="mut">지슈라</span></td><td>400</td><td>33</td><td><b>18</b></td><td>약 113cm</td></tr>
+<tr><td><a href="/pubg/heaven/">헤븐</a><br><span class="mut">닌주초 소라 V2</span></td><td>400</td><td>45</td><td><b>30</b></td><td>약 65cm</td></tr>
+<tr><td>피오<br><span class="mut">지슈라2</span></td><td>400</td><td>45</td><td><b>30</b></td><td>약 65cm</td></tr>
+<tr><td>규민<br><span class="mut">지슈라</span></td><td>400</td><td>45</td><td><b>30</b></td><td>약 65cm</td></tr>
+<tr><td>이노닉스<br><span class="mut">로캣 콘 퓨어 울트라</span></td><td>1600</td><td>16</td><td><b>31</b></td><td>약 62cm</td></tr>
+<tr><td>타입<br><span class="mut">로지텍 G703</span></td><td>800</td><td>38</td><td><b>38</b></td><td>약 45cm</td></tr>
+<tr><td>언더<br><span class="mut">조위 FK2-B</span></td><td>1600</td><td>31</td><td><b>46</b></td><td>약 31cm</td></tr>
+<tr><td>헤더<br><span class="mut">로지텍 G703</span></td><td>400</td><td>65</td><td><b>50</b></td><td>약 26cm</td></tr>
+</table>
+<p>감도 숫자가 65인 헤더와 31인 언더는 실제로는 한 바퀴 26cm와 31cm로 비슷한 빠른 편이고, 숫자가 16인 이노닉스는 헤븐과 거의 같습니다. <b>감도 숫자만 베끼면 전혀 다른 속도가 됩니다.</b> 헤븐을 뺀 일곱 명은 specs.gg 자료이고 확인 날짜가 표시돼 있지 않습니다. 예전 설정이 섞였을 수 있으니 범위를 보는 용도로 쓰세요.</p>
+<h2>내 DPI에서는 감도를 몇으로 할까</h2>
+<p>배그 감도 막대는 <b>50을 올릴 때마다 실제 속도가 10배</b>가 됩니다. 그래서 DPI×감도로 계산하는 eDPI로 배그 선수끼리 비교하면 틀립니다. 크래프톤이 공개한 공식은 아니고, 이용자들이 설정 파일을 분석해 찾아낸 계산법입니다. 선수를 고르고 내 값을 넣으면 같은 속도가 되는 감도를 알려 줍니다.</p>
+<div class="armchk"><label>선수 <select id="pp" style="font-size:16px"><option value="400,45">헤븐</option><option value="400,33">살루트</option><option value="400,45">규민</option><option value="400,45">피오</option><option value="400,65">헤더</option><option value="800,38">타입</option><option value="1600,16">이노닉스</option><option value="1600,31">언더</option></select></label> <label>내 DPI <input id="pd" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px"></label> <label>게임 감도 <input id="ps" type="number" min="1" max="100" step="1" value="40" inputmode="decimal" style="width:80px"></label><div id="pr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},cm=function(d,s){return 360/(0.0044444*Math.pow(10,s/50))/d*2.54};function k(){var d=+g('pd').value,s=+g('ps').value,p=g('pp').value.split(',').map(Number),n=g('pp').options[g('pp').selectedIndex].text;if(!(d>=100&&d<=6400&&s>=1&&s<=100)){g('pr').innerHTML='<p>DPI는 100~6400, 감도는 1~100 사이로 넣어 주세요.</p>';return}var m=cm(d,s),h=cm(p[0],p[1]),t=Math.round(p[1]+50*Math.log(p[0]/d)/Math.LN10),r=h/m;g('pr').innerHTML='<p>내 설정은 한 바퀴에 <b>약 '+m.toFixed(1)+'cm</b>, '+n+' 선수는 약 '+h.toFixed(1)+'cm입니다. '+(Math.abs(r-1)<0.05?'거의 같은 속도입니다.':r>1?'내 쪽이 '+r.toFixed(1)+'배 빠릅니다.':'내 쪽이 '+(1/r).toFixed(1)+'배 느립니다.')+'</p><p>DPI '+d+'에서 '+n+' 선수와 같은 속도로 맞추려면 '+(t>=1&&t<=100?'일반 감도를 <b>'+t+'</b>(으)로 하세요.':'감도 막대 범위를 벗어납니다. DPI를 바꿔 보세요.')+'</p>'}['pd','ps','pp'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p>한 번에 따라가지 말고 지금 감도에서 3~5씩 옮기며 확인하세요. 계산은 조준하지 않은 기본 시야의 일반 감도 기준이고, 1인칭 시야각 설정에 따라 체감은 다를 수 있습니다. 수직 감도나 조준경 감도를 따로 바꿨다면 그 값은 직접 맞춰야 합니다.</p>
+<h2>최근 프로 19명은 무엇을 쓰나</h2>
+<table class="gtab"><tr><th>부위</th><th>2024년 이후 기록</th><th>2018~2021년 기록(146명)</th></tr>
+<tr><td><b>마우스</b></td><td>지슈라2 6명 · 지슈라 1세대 3명 · 램주 4명 (19명 중)</td><td>로지텍 75명 · 조위 27명 · 레이저 15명</td></tr>
+<tr><td><b>키보드</b></td><td>우팅 5명 · 로가 4명 · 나머지 9명은 모두 다른 브랜드 (18명 중)</td><td>커세어 29명 · 하이퍼엑스 27명 · 로지텍 21명</td></tr>
+<tr><td><b>마우스패드</b></td><td>아티산 8명 · 조위 4명 · 백시 3명 (18명 중)</td><td>조위 25명 · 스틸시리즈 25명 · 하이퍼엑스 23명 · 아티산 8명</td></tr>
+<tr><td><b>헤드셋·이어폰</b></td><td>보스 QC20 7명 · 하이퍼엑스 클라우드 2 4명 (18명 중)</td><td>하이퍼엑스 35명 · 보스 33명</td></tr>
+<tr><td><b>모니터</b></td><td>조위 17명, 그중 XL2546K 11명 (19명 중)</td><td>144Hz가 86명으로 대부분</td></tr></table>
+<p>눈에 띄는 변화는 세 가지입니다.</p>
+<ul><li><b>144Hz에서 240Hz로.</b> 예전에는 주사율이 적힌 133명 중 240Hz 이상이 42명(32%)이었는데, 최근 기록은 19명 중 18명입니다.</li>
+<li><b>마우스패드는 아티산으로.</b> 예전 기록 134명 중 8명(6%), 최근 기록 18명 중 8명(44%)입니다. 같은 선수를 따라간 숫자가 아니라 시기별로 센 것입니다. 최근 8명 중 4명이 하야테 오츠를 씁니다.</li>
+<li><b>헤드셋 대신 이어폰.</b> 18명 중 12명이 귀에 꽂는 이어폰을 씁니다. 가장 많은 보스 QC20은 주변 소음을 줄여 주는 유선 이어폰인데 <b>이미 단종된 제품</b>이라 새로 사라고 권하지 않습니다.</li></ul>
+<p>표본이 19명이라 한두 명만 바뀌어도 비율이 크게 움직입니다. 방향만 참고하세요. 따로 집계하는 프로세팅스(ProSettings)도 배그 프로 66명 중 20명(30.3%)이 지슈라 1세대를 써서 1위라고 적고 있습니다. 모델 세대는 달라도 로지텍 지슈라 계열이 가장 많다는 결론은 같습니다.</p>
+<h2>한국 팀은? 2024년 다나와 선수 5명</h2>
+<p>2024년 4월 게임메카에 실린 다나와 기사에 다나와 e스포츠 선수 5명의 장비가 나옵니다. 2년 8개월 전 자료이고 이후 팀을 옮긴 선수도 있으니 지금 장비로 보면 안 됩니다.</p>
+<table class="gtab"><tr><th>선수</th><th>마우스</th><th>키보드</th><th>마우스패드</th></tr>
+<tr><td>이노닉스</td><td>지슈라2</td><td>로지텍 G PRO X TKL</td><td>백시 PA</td></tr>
+<tr><td>로키</td><td>지슈라2</td><td>로지텍 G PRO X TKL</td><td>백시 PA</td></tr>
+<tr><td>히카리</td><td>지슈라</td><td>로지텍 G PRO (청축)</td><td>백시 PA</td></tr>
+<tr><td>태민</td><td>지슈라</td><td>로지텍 G PRO X TKL</td><td>하이퍼엑스 퓨리 S 프로</td></tr>
+<tr><td>디엘</td><td>지슈라</td><td>로지텍 G PRO X TKL</td><td>LGG 새턴 프로</td></tr></table>
+<p>마우스와 키보드는 다섯 명 모두 로지텍인데 마우스패드는 세 종류로 갈립니다. 팀 단위로 지급받은 장비일 가능성도 있어, 같은 제품이 많다는 것만으로 "선수가 골랐다"고 보기는 어렵습니다. 기사에는 후원 여부가 나오지 않습니다.</p>
+<h2>그래서 무엇부터 살까</h2>
+<table class="gtab"><tr><th>지금 상황</th><th>먼저 살 것</th><th>미뤄도 되는 것</th></tr>
+<tr><td>60~144Hz 모니터</td><td><b>240Hz 이상 모니터</b>. 단, 배그에서 그만한 프레임이 나오는지 먼저 확인</td><td>키보드, 패드</td></tr>
+<tr><td>80g 넘는 마우스</td><td><b>지슈라2</b>처럼 무난한 60g대 무선</td><td>39g 초경량. 작고 낮아서 큰 손에는 불편할 수 있습니다</td></tr>
+<tr><td>둘 다 갖춤</td><td><b>마우스패드</b>. 감도가 낮으면 가로 45cm 넘는 크기부터</td><td>8,000Hz 수신기</td></tr>
+<tr><td>키보드 교체</td><td>입력 깊이를 조절하는 키보드</td><td>일반 기계식에 불만이 없다면 그대로</td></tr></table>
+<h3>단점도 알고 사세요</h3>
+<ul><li><b>XQ2566X는 조위 공식몰에서 159만 원입니다.</b> 배틀로얄 게임용으로 나온 QHD 모델이지만, 해상도가 높아진 만큼 그래픽카드 부담이 큽니다. 헤븐도 가로를 2304로 줄여 씁니다. 배그에서 200프레임 안팎이면 79만 원인 XL2546X+가 현실적입니다.</li>
+<li><b>소라 V2의 8,000Hz는 수신기를 따로 사야 합니다.</b> 기본 수신기는 1,000Hz입니다. 8,000Hz 수신기가 든 묶음도 있으니 상품 구성을 확인하세요. 헤븐 기록에는 폴링 값이 없습니다.</li>
+<li><b>아티산 패드는 같은 이름에도 단단함이 나뉩니다.</b> 최근 프로 4명도 미드 1명, 소프트 2명, 엑스소프트 1명으로 갈립니다. 정답이 없으니 첫 장은 소프트나 미드가 무난합니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>헤븐 마우스는 무엇인가요?</h3>
+<p>2026년 11월 16일 기록으로 닌주초 소라 V2 PAINT입니다. 39g짜리 초경량 무선 마우스입니다.</p>
+<h3>배그 프로 키보드는 무엇이 많나요?</h3>
+<p>최근 기록 18명 중 우팅이 5명(80HE 3명, 60HE 2명)으로 가장 많습니다. 스틸시리즈 에이펙스 프로와 레이저 헌츠맨 V3 프로까지 합치면 입력 깊이를 조절하는 키보드가 최소 7명입니다.</p>
+<h3>배그 프로 마우스패드는 크기가 어떤가요?</h3>
+<p>크기가 함께 적힌 기록은 4명뿐인데 모두 XL입니다. 헤븐처럼 한 바퀴에 65cm를 움직이는 감도라면 폭이 넓은 패드가 편합니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">선수 기록: <a href="https://liquipedia.net/pubg/Heaven" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0)를 프로장비노트가 2026-12-16 직접 집계. 2022~2023년 기록 18명과 날짜가 없는 선수 12명은 비교에서 뺐습니다. 다나와 선수: <a href="https://www.gamemeca.com/view.php?gid=1747664" rel="noopener nofollow" target="_blank">게임메카·다나와(2024-04-12)</a>. 한국 선수 감도: specs.gg <a href="https://specs.gg/Salute" rel="noopener nofollow" target="_blank">살루트</a>·<a href="https://specs.gg/gyumin" rel="noopener nofollow" target="_blank">규민</a>·<a href="https://specs.gg/Pio" rel="noopener nofollow" target="_blank">피오</a>·<a href="https://specs.gg/Heatherxx" rel="noopener nofollow" target="_blank">헤더</a>·<a href="https://specs.gg/Type" rel="noopener nofollow" target="_blank">타입</a>·<a href="https://specs.gg/Inonix" rel="noopener nofollow" target="_blank">이노닉스</a>·<a href="https://specs.gg/Under" rel="noopener nofollow" target="_blank">언더</a>(DPI 800 환산과 한 바퀴 거리는 우리가 계산). 헤븐 예전 설정: <a href="https://specs.gg/KDF_Heaven" rel="noopener nofollow" target="_blank">specs.gg(2024-06-28 표시)</a>, <a href="https://www.gamingcfg.com/config/Heaven-pubg" rel="noopener nofollow" target="_blank">gamingcfg(2025-08-03 표시)</a>. 다른 집계: <a href="https://prosettings.net/guides/pubg-mouse/" rel="noopener nofollow" target="_blank">ProSettings(2026-12-14 갱신)</a>. 감도 계산: <a href="https://steamdb.com/en/tools/sens-converter/pubg" rel="noopener nofollow" target="_blank">배그 감도 변환기 설명(50마다 10배, DPI 800·감도 40 = 40.8cm)</a>과 맞춰 본 계산값. 소라 V2: <a href="https://micemod.gg/en/products/ninjutso-sora-v2" rel="noopener nofollow" target="_blank">마이스모드</a>, <a href="https://weekly.ascii.jp/elem/000/004/191/4191173/" rel="noopener nofollow" target="_blank">주간 아스키(2024-03-28)</a>. XQ2566X: <a href="https://zowie.benq.com/en-us/monitor/xq2566x.html" rel="noopener nofollow" target="_blank">조위 사양</a>, <a href="https://www.zowie.co.kr/goods/goods_view.php?goodsNo=1000000453" rel="noopener nofollow" target="_blank">조위 공식몰 가격</a>. QC20 단종: <a href="https://en.wikipedia.org/wiki/List_of_discontinued_Bose_headphones" rel="noopener nofollow" target="_blank">위키백과</a>. 값은 자주 바뀌니 사기 전에 다시 확인하세요. 우리가 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+]

@@ -88,6 +88,14 @@ def load():
                 b, m, d = clean(hw.get(f'{k}-brand')), clean(hw.get(f'{k}-model')), clean(hw.get(f'{k}-desc'))
                 if m or b:
                     gear[k] = {'brand': b, 'model': m, 'desc': d, 'full': f'{b} {m}'.strip()}
+            # 장비 표에 마우스·패드가 비어 있고 마우스 설정 표에만 적힌 선수(예: 배그 헤븐)는 설정 표 값을 쓴다
+            for tn, d in (r.get('set') or {}).items():
+                if 'mouse' not in tn.lower(): continue
+                for k, bk, mk in (('mouse', 'brand', 'model'), ('pad', 'pad-brand', 'pad-model')):
+                    b, m = clean(d.get(bk)).replace('Razor', 'Razer'), clean(d.get(mk)).replace('Hyate', 'Hayate')
+                    if k not in gear and m:
+                        if b and m.lower().startswith(b.lower()): m = m[len(b):].strip()
+                        gear[k] = {'brand': b, 'model': m, 'desc': '', 'full': f'{b} {m}'.strip()}
             if len(gear) < 2:
                 continue
             rr = clean(hw.get('refresh-rate'))
@@ -211,6 +219,8 @@ def sens_rep(g, kr=False):
     out = f"<a href='{ROOT}report/pro-mouse-weight-sensitivity/'>게임별 프로 감도·무게 비교 →</a>" if any(d['slug'] == 'pro-mouse-weight-sensitivity' and g in d['games'] for d in REPORTS) else ''
     if kr and g == 'overwatch' and any(d['slug'] == 'overwatch-korean-pro-sensitivity' for d in REPORTS):
         out = f"<a href='{ROOT}report/overwatch-korean-pro-sensitivity/'>한국 오버워치 프로 감도 모음 →</a> " + out
+    if g == 'pubg' and any(d['slug'] == 'pubg-pro-gear-list' for d in REPORTS):
+        out = f"<a href='{ROOT}report/pubg-pro-gear-list/'>배그 프로 장비·감도 모음(DPI별 감도 환산) →</a> " + out
     return out
 
 def report_cards(gk=None, k=None):
@@ -352,9 +362,11 @@ def gear_counts(ps, slot):
             nm.setdefault(k, collections.Counter())[g['full']] += 1
     return collections.Counter({nm[k].most_common(1)[0][0]: v for k, v in c.items()})
 
+DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20')}   # 단종품: 구매 버튼을 달지 않는다
+
 def buy(full, small=False):
     u = LINKS.get(norm(full))
-    if not u:
+    if not u or norm(full) in DISCONTINUED:
         return ''
     cls = 'buy sm' if small else 'buy'
     return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격 확인<span aria-hidden="true">↗</span></a>'
