@@ -3249,3 +3249,52 @@ GUIDES += [
 <h2>확인한 자료</h2>
 <p class="mut">가격: <a href="https://www.meta.com/kr/en/quest/shop-all/accessories/" rel="noopener nofollow" target="_blank">메타 한국 스토어 액세서리(2026-12-16)</a>, <a href="https://www.ssg.com/item/itemView.ssg?itemId=1000577541650" rel="noopener nofollow" target="_blank">SSG 퀘스트3 렌즈가이드(2026-12-16, 품절)</a>, <a href="https://prod.danawa.com/info/?pcode=71974073" rel="noopener nofollow" target="_blank">다나와 S3 Pro(2026-09-18 저장본)</a>. 무게·시간: <a href="https://www.meta.com/gb/quest/accessories/quest-3-elite-strap/" rel="noopener nofollow" target="_blank">메타 엘리트 스트랩 사양</a>, BOBOVR <a href="https://www.bobovr.com/products/e3-pro" rel="noopener nofollow" target="_blank">E3 Pro</a>·<a href="https://www.bobovr.com/products/s3-pro" rel="noopener nofollow" target="_blank">S3 Pro</a>·<a href="https://www.bobovr.com/products/b100" rel="noopener nofollow" target="_blank">B100</a>. 인증·안전: <a href="https://www.meta.com/made-for-meta/" rel="noopener nofollow" target="_blank">메타 인증 제품 목록(미국)</a>, <a href="https://www.meta.com/ie/legal/quest/health-and-safety-warnings/quest-3/" rel="noopener nofollow" target="_blank">퀘스트 3 안전 안내</a>. 안경: <a href="https://www.meta.com/ja-jp/help/quest/3920738394639999/" rel="noopener nofollow" target="_blank">메타 도움말(일본어판)</a>, <a href="https://www.zennioptical.com/help/accessories-care/meta-quest-vr-lenses" rel="noopener nofollow" target="_blank">제니옵티컬</a>, <a href="https://cight.co.kr/vr-prescription-lens-quest3-heek-insert/" rel="noopener nofollow" target="_blank">국내 VR 렌즈 안경원 안내</a>. 실험·리뷰: <a href="https://www.mdpi.com/2076-3417/11/15/6802" rel="noopener nofollow" target="_blank">VR 기기 무게와 균형 실험(2021)</a>, <a href="https://xr.thomasvoland.com/reviews/bobovr-s3-pro/" rel="noopener nofollow" target="_blank">토머스 볼런드 S3 Pro 측정</a>, <a href="https://truenorthvr.com/bobovr-s3-pro-vs-m3-pro/" rel="noopener nofollow" target="_blank">트루노스VR 스트랩 비교</a>, <a href="https://www.androidcentral.com/gaming/virtual-reality/how-long-does-the-quest-3-battery-last" rel="noopener nofollow" target="_blank">안드로이드 센트럴 배터리</a>, <a href="https://tech.yahoo.com/general/articles/again-quest-3-elite-strap-190932696.html" rel="noopener nofollow" target="_blank">엘리트 스트랩 판매 중단 기사</a>, <a href="https://mixed-news.com/en/quest-3-how-to-extend-battery-life-reliably/" rel="noopener nofollow" target="_blank">믹스드뉴스 보조배터리 시험(2024)</a>. 프로장비노트가 제품을 직접 써 보고 잰 값은 없습니다. 끈 조이는 순서는 일반적인 착용 요령을 정리한 것입니다.</p>'''),
 ]
+
+# 2026-12-16 회장님: "유튜브를 봐야지" — 선수 본인이 영상에서 직접 밝힌 조작기기
+GUIDES += [dict(slug='tekken-pro-arcade-stick-lever', field='game', kind='report', games=['fighters'], slot='controller', date='2026-12-16',
+    title='철권 프로 스틱·레버·버튼 모음 — 무릎·로우하이·전띵 등 20명이 직접 밝힌 장비',
+    desc='철권 프로·스트리머 20명이 2024년 11월 영상에서 직접 말한 스틱·레버·버튼. 버튼은 19명 중 16명이 게이머핑거, 스틱은 ASI VM6R·메이크스틱 프라임, 레버는 무릎 레버 계열이 가장 많았습니다.',
+    kw='철권 프로 스틱, 철권 레버 추천, 무릎 레버, 무릎 스틱, 철권8 스틱 추천, 철권 프로 장비, 게이머핑거 버튼, 메이크스틱 프라임, VM6R',
+    links=[['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
+    buys=[['스틱', '메이크스틱 프라임', '무릎·전띵·Infested가 쓰는 국산 스틱 본체', '메이크스틱 프라임', '프로와 같은 국산 스틱을 원하는 사람'],
+          ['레버', '무릎 레버', '무릎이 만든 레버 · 영상 속 5명이 무릎 레버 계열', '무릎 레버', '레버만 바꿔 손맛을 맞추고 싶은 사람'],
+          ['버튼', '게이머핑거 버튼', '버튼을 밝힌 19명 중 16명이 사용', '게이머핑거 버튼', '버튼 반응을 빠르게 바꾸고 싶은 사람'],
+          ['스틱', '호리 파이팅 스틱', '노비·저스티스가 쓰는 계열 · 입문용으로 구하기 쉬움', '호리 파이팅 스틱', '처음 스틱을 사는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>철권 프로들은 거의 모두 버튼을 "게이머핑거"로 바꿔 씁니다.</b> 2024년 11월 6일 철권 프로 전띵(Team Vitality)이 올린 영상에서 한국·일본 프로와 스트리머 20명이 자기 스틱을 들고 나와 본체·레버·버튼을 직접 말했는데, 버튼을 밝힌 19명 중 16명이 게이머핑거(1명은 산와 저소음과 섞어서)였습니다.</p>
+<p>스틱 본체는 <b>ASI VM6R</b>(4명, 케이스만 쓰는 1명 포함 5명)과 국산 <b>메이크스틱 프라임</b>(3명)이 가장 많았고, 레버는 <b>무릎 레버 계열</b>(무릎 네오·레오·무릎 레버 2 네오, 5명)이 가장 많았습니다. 그다음이 노비 레버·알파 레버(각 3명), 산와 레버·골든 레버(각 2명)입니다. 패드를 쓰는 선수는 1명(호리 옥타 패드)이었습니다.</p>
+<h2>선수별 장비 (본인이 영상에서 직접 말한 것)</h2>
+<table class="gtab"><tr><th>선수</th><th>팀(영상 당시)</th><th>스틱 본체</th><th>레버</th><th>버튼</th></tr>
+<tr><td>무릎(Knee, 배재민)</td><td>DRX</td><td>메이크스틱 프라임 무릎 에디션</td><td>무릎 네오 레버</td><td>게이머핑거(빨강)</td></tr>
+<tr><td>로우하이(LowHigh)</td><td>DRX</td><td>ASI VM6R</td><td>알파 N 레버</td><td>게이머핑거</td></tr>
+<tr><td>Infested</td><td>DRX</td><td>메이크스틱 프라임</td><td>무릎 네오 레버</td><td>게이머핑거</td></tr>
+<tr><td>전띵(JeonDDing)</td><td>Team Vitality</td><td>메이크스틱 프라임</td><td>무릎 레오 레버</td><td>게이머핑거</td></tr>
+<tr><td>Edge</td><td>T1</td><td>ASI VM6R(구버전)</td><td>골든 레버</td><td>게이머핑거</td></tr>
+<tr><td>Mulgold</td><td>KDF</td><td>ASI VM6R</td><td>무릎 레버 2 네오</td><td>게이머핑거</td></tr>
+<tr><td>Meo-IL</td><td>KDF</td><td>Ideally 원목 스틱</td><td>SB 레버 2</td><td>게이머핑거</td></tr>
+<tr><td>Kkokkoma</td><td>NAVI</td><td>ASI VM6R</td><td>풍신 레버</td><td>SiTong 버튼</td></tr>
+<tr><td>Poltan</td><td>성남 스피릿제로</td><td>빅트릭스</td><td>알파 레버 49S</td><td>게이머핑거</td></tr>
+<tr><td>CBM</td><td>-</td><td>빅트릭스 진 한정판</td><td>골든 레버</td><td>게이머핑거</td></tr>
+<tr><td>Mangja</td><td>-</td><td>판테라</td><td>노비 레버</td><td>게이머핑거</td></tr>
+<tr><td>JUSTICE(스트리머)</td><td>-</td><td>호리 파이팅 엣지</td><td>알파 레버</td><td>게이머핑거</td></tr>
+<tr><td>Nobi</td><td>YAMASA(일본)</td><td>호리 파이팅 스틱</td><td>노비 레버(본인 레버)</td><td>산와 저소음 + 게이머핑거</td></tr>
+<tr><td>TAKE</td><td>YAMASA(일본)</td><td>옵시디언 2</td><td>노비 레버</td><td>산와(저소음)</td></tr>
+<tr><td>Double</td><td>ZETA(일본)</td><td>옵시디언 펄 화이트</td><td>산와 레버</td><td>게이머핑거</td></tr>
+<tr><td>PINYA</td><td>VARREL(일본)</td><td>ASI VM6R 케이스</td><td>무릎 레버</td><td>게이머핑거</td></tr>
+<tr><td>AO</td><td>일본</td><td>매드캣츠 EGO</td><td>호리 레버</td><td>게이머핑거</td></tr>
+<tr><td>KEISUKE</td><td>일본</td><td>나콘 스틱</td><td>산와 레버</td><td>게이머핑거</td></tr>
+<tr><td>B-KUN</td><td>일본</td><td>드론 2(손대지 않은 기본품)</td><td>드론 2 기본</td><td>드론 2 기본</td></tr>
+<tr><td>WATANABE</td><td>일본</td><td colspan="3">호리 옥타 패드(패드 사용)</td></tr>
+</table>
+<p class="mut">무릎·로우하이·전띵 외 선수 이름은 영상의 영어 자막 표기를 그대로 적었습니다. 팀은 2024년 11월 영상 당시 기준이라 지금과 다를 수 있습니다.</p>
+<h2>왜 버튼은 다들 게이머핑거일까</h2>
+<p>게이머핑거 버튼은 누르는 거리가 짧고 마이크로 스위치를 써서 반응이 빠르다는 평이 많습니다. 철권은 한 프레임 차이로 딜레이 캐치가 갈리는 게임이라, 프로들은 본체가 달라도 버튼만은 같은 것으로 맞추는 경우가 많습니다. 다만 소리가 커서, 영상 속 일부 선수(Nobi·TAKE)는 산와 저소음 버튼을 섞어 씁니다. 집에서 밤에 하는 사람이라면 저소음 버튼도 같이 보는 것이 좋습니다.</p>
+<h2>레버는 손맛이 전부</h2>
+<p>레버는 선수마다 가장 많이 갈립니다. 무릎 레버 계열이 가장 많았지만, 노비·산와·알파·골든·풍신·SB 레버까지 고루 나왔습니다. 레버는 스프링 세기와 움직이는 거리(유격)가 달라 같은 커맨드도 손에 느껴지는 속도가 달라집니다. 무릎은 백대시 같은 빠른 입력이 잘 들어가는 레버를, 다른 선수들은 손에 익은 레버를 그대로 쓰는 경우가 많습니다. 처음 산다면 기본 레버로 시작해, 불편한 점이 생겼을 때 레버만 바꾸는 방법이 돈이 덜 듭니다.</p>
+<h2>스틱 본체는 무게와 크기</h2>
+<p>본체는 입력 지연이 낮은 기판과 무게(책상이나 무릎 위에서 밀리지 않는지)를 봅니다. ASI VM6R과 메이크스틱 프라임처럼 프로가 많이 쓰는 본체는 레버·버튼을 바꾸기 쉽게 만들어져 있습니다. 빅트릭스·호리·매드캣츠·나콘 같은 해외 제품은 매장에서 구하기 쉽고, 호리 제품은 입문용으로 많이 삽니다.</p>
+<h2>스틱 말고 패드나 레버리스는?</h2>
+<p>이 영상 20명 중 패드를 쓰는 선수는 1명(호리 옥타 패드)이었고, 레버 대신 버튼으로 방향을 넣는 레버리스(히트박스형)를 쓰는 선수는 없었습니다. 철권은 레버로 하는 선수가 압도적으로 많지만, 손목이 아프거나 패드에 익숙하다면 패드로도 충분히 높은 단계까지 갈 수 있습니다.</p>
+<h2>정리</h2>
+<p>프로를 따라가고 싶다면 순서는 <b>버튼(게이머핑거) → 레버 → 본체</b>입니다. 버튼은 값이 싸고 효과를 바로 느끼기 쉽고, 레버는 손맛이 맞는 것을 찾는 데 시간이 걸리며, 본체는 마지막에 바꿔도 늦지 않습니다.</p>
+<p class="mut">자료: 철권 프로 전띵 유튜브 「철권 프로들은 무슨 장비를 쓸까? 스틱,레버,버튼 뭐 사용중인지 물어봤습니다」(<a href="https://www.youtube.com/watch?v=IOdUATnNiX8" rel="noopener nofollow" target="_blank">2024-11-06</a>)에서 선수 본인이 직접 말한 내용을 프로장비노트가 정리했습니다(2026-12-16 확인). 영상 속 장비는 지금 바뀌었을 수 있습니다. 영상 제작자는 태그한 제품에 수수료를 받는다고 밝히고 있습니다.</p>''')]
