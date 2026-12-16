@@ -20,12 +20,35 @@ def tokens(key):
         if s.startswith(b + ' '): s = s[len(b) + 1:]; break
     return [t for t in re.split(r'[^a-z0-9+]+', s) if t and t not in ('gaming', 'mouse', 'headset', 'keyboard', 'the')]
 
+BAD = re.compile(r'정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
+SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
+SLOT = {}
+try:
+    for _g, _ps in json.load(open(os.path.join(ROOT, 'data', 'players.json'), encoding='utf-8')).items():
+        for _p in _ps:
+            _h = _p.get('hw') or {}
+            for _sl in ('mouse', 'keyboard', 'headset', 'monitor', 'pad'):
+                _b, _m = _h.get(_sl + '-brand', ''), _h.get(_sl + '-model', '')
+                if _m:
+                    SLOT.setdefault(re.sub(r'\s+', ' ', (_b + ' ' + _m).strip()).lower(), set()).add(_sl)
+except Exception:
+    pass
+
 def match(key, name):
-    n = name.lower().replace(' ', '')
+    """우리 제품명 단어가 순서대로 붙어 있고, 뒤에 다른 모델 번호(예: SUPERLIGHT 2)가 이어지지 않으며,
+    부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
+    nl = name.lower()
+    if BAD.search(name): return False
     ts = tokens(key)
     if not ts: return False
-    hit = sum(1 for t in ts if t in n or (KO.get(t) and KO[t] in name))
-    return hit >= max(1, round(len(ts) * 0.75))
+    pat = r'(?<![0-9a-z])' + r'[\s\-_]*'.join(re.escape(t) for t in ts) + r'(?![0-9a-z+])(?![\-_][0-9a-z])(?![\s\-]*\d(?![0-9.]))'
+    if not re.search(pat, nl): return False
+    if len(''.join(ts)) < 3: return False            # 'G PRO'처럼 너무 짧은 이름은 엉뚱한 상품이 걸려서 건너뜀
+    sls = SLOT.get(key.lower(), set())
+    if len(sls) > 1: return False                     # 같은 이름이 키보드·헤드셋 둘 다 있으면(G PRO X) 건너뜀
+    for sl in sls:
+        if not re.search(SLOTW[sl], nl): return False
+    return True
 
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
@@ -33,7 +56,7 @@ def run(limit):
     done = 0
     for k in keys[:limit]:
         try:
-            j = C.call('GET', '/products/search', {'keyword': k, 'limit': 5, 'imageSize': '320x320'})
+            j = C.call('GET', '/products/search', {'keyword': k, 'limit': 10, 'imageSize': '320x320'})
         except Exception as ex:
             print('중단:', str(ex)[:160]); break
         if str(j.get('rCode')) != '0':
