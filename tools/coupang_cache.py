@@ -20,7 +20,8 @@ def tokens(key):
         if s.startswith(b + ' '): s = s[len(b) + 1:]; break
     return [t for t in re.split(r'[^a-z0-9+]+', s) if t and t not in ('gaming', 'mouse', 'headset', 'keyboard', 'the')]
 
-BAD = re.compile(r'정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
+BAD = re.compile(r'어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
+VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
 try:
@@ -42,7 +43,12 @@ def match(key, name):
     ts = tokens(key)
     if not ts: return False
     pat = r'(?<![0-9a-z])' + r'[\s\-_]*'.join(re.escape(t) for t in ts) + r'(?![0-9a-z+])(?![\-_][0-9a-z])(?![\s\-]*\d(?![0-9.]))'
-    if not re.search(pat, nl): return False
+    m = re.search(pat, nl)
+    if not m: return False
+    rest = nl[m.end():].lstrip(' -_')
+    w = re.match(r'(\+|[a-z]+\d*|[가-힣]+)', rest)
+    if w and VAR.fullmatch(w.group(1)) and w.group(1) not in ts: return False   # 60HE '플러스', V2 'HyperSpeed' 같은 다른 모델
+
     if len(''.join(ts)) < 3: return False            # 'G PRO'처럼 너무 짧은 이름은 엉뚱한 상품이 걸려서 건너뜀
     sls = SLOT.get(key.lower(), set())
     if len(sls) > 1: return False                     # 같은 이름이 키보드·헤드셋 둘 다 있으면(G PRO X) 건너뜀
