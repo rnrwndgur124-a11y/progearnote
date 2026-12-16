@@ -40,7 +40,7 @@ def match(key, name):
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower()
     if BAD.search(name): return False
-    _own = key.lower()
+    _own = key.lower() + (' zowie' if 'benq' in key.lower() else '')
     if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
     ts = tokens(key)
     if not ts: return False
