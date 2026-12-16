@@ -28,8 +28,8 @@ def match(key, name):
     return hit >= max(1, round(len(ts) * 0.75))
 
 def run(limit):
-    keys = list(LINKS)
-    keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), keys.index(k)))   # 오래된 것부터(처음엔 인기순)
+    keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
+    keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
     done = 0
     for k in keys[:limit]:
         try:
