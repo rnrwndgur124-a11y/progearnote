@@ -136,7 +136,8 @@
   "conn": "무선",
   "shape": "좌우 대칭(오른손)",
   "year": 2022,
-  "src": "https://mysupport.razer.com/app/answers/detail/a_id/6047"
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/6047",
+  "wn": 1
  },
  {
   "name": "Razer Viper Ultimate",
@@ -163,7 +164,8 @@
   "conn": "유선",
   "shape": "양손 대칭",
   "year": 2020,
-  "src": "https://www.razer.com/eu-en/gaming-mice/razer-viper"
+  "src": "https://www.razer.com/eu-en/gaming-mice/razer-viper",
+  "wn": 1
  },
  {
   "name": "ZOWIE EC2-A",
@@ -230,7 +232,10 @@
   "conn": "무선",
   "shape": "좌우 대칭(컴팩트)",
   "size": "지슈라2보다 약 5% 작음",
-  "src": "https://www.logitech.com/ko-kr/shop/p/pro-x-superlight-2c"
+  "src": "https://www.logitech.com/ko-kr/shop/p/pro-x-superlight-2c",
+  "l": 118.4,
+  "w": 61.2,
+  "h": 38.6
  },
  {
   "name": "Lamzu Maya X",
@@ -336,7 +341,8 @@
   "sensor": "Focus+ 20K",
   "conn": "유선",
   "shape": "오른손 인체공학",
-  "src": "https://mysupport.razer.com/app/answers/detail/a_id/2061/kw/deathadder%20v2"
+  "src": "https://mysupport.razer.com/app/answers/detail/a_id/2061/kw/deathadder%20v2",
+  "wn": 1
  },
  {
   "name": "ZOWIE S2",

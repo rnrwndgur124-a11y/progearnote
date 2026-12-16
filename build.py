@@ -104,6 +104,7 @@ def load():
             continue
         for r in rows:
             hw = r.get('hw') or {}
+            st_ok, st_old = set_for(game, r.get('set'), norm_date(clean(hw.get('date'))))
             gear = {}
             for k, _ in SLOTS:
                 b, m, d = clean(hw.get(f'{k}-brand')), clean(hw.get(f'{k}-model')), clean(hw.get(f'{k}-desc'))
@@ -137,7 +138,7 @@ def load():
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
-                'date': norm_date(clean(hw.get('date'))), 'set': norm_set(r.get('set')), 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
+                'date': norm_date(clean(hw.get('date'))), 'set': st_ok, 'set_old': st_old, 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
     return players
@@ -305,6 +306,13 @@ def edpi_pct(g, e):
 def edpi_med(g):
     L = GEDPI.get(g) or []
     return L[len(L) // 2] if len(L) >= 20 else None
+
+# 게임이 나오기 전 날짜의 감도는 다른 게임(CS:GO 등)에서 쓰던 값이라 그 게임 감도로 싣지 않는다 (베타 시작일 기준)
+RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10'}
+def set_for(game, raw, gear_date):
+    st = norm_set(raw)
+    d = next((x for x in (st.get('date') or '', gear_date or '') if re.match(r'20\d\d-\d\d', x)), '')
+    return ({}, d[:4]) if st and game in RELEASED and d and d < RELEASED[game] else (st, '')
 
 def norm_set(raw):
     """리퀴피디아 설정 틀 값들을 dpi/sens/edpi/zoom/hz/win 으로 정리"""
@@ -764,7 +772,7 @@ def pcard(p, line=None):
     return f"<a class='pc' href='{url(p)}'>{avatar(p)}<div><b>{esc(disp(p))}</b><span>{esc(line or sub or GAMES[p['game']])}</span></div></a>"
 
 # 2026-12-16 구글 노출 상위 선수 페이지: 제목·설명·첫 문단에 실제 감도와 마우스를 바로 적어 본다(효과를 보고 전체로 넓힐지 정함, 기준값은 docs/PLAN_2027.md)
-TITLE_V2 = {('overwatch', x) for x in ('lip', 'skewed', 'jjonak', 'seonjun', 'mag', 'bernar', 'jaewoo', 'tr33', 'chiyo', 'alphayi')} | {('valorant', x) for x in ('t3xture', 'flashback', 'tenz', 'kanade', 'rb', 'marteen', 'jinggg')} | {('pubg', 'heaven'), ('apexlegends', 'obly'), ('apexlegends', 'imperialhal'), ('apexlegends', 'yukaf'), ('counterstrike', 'w0nderful'), ('counterstrike', 'zks')}
+TITLE_V2 = {('overwatch', x) for x in ('lip', 'skewed', 'jjonak', 'seonjun', 'mag', 'bernar', 'jaewoo', 'tr33', 'chiyo', 'alphayi')} | {('valorant', x) for x in ('t3xture', 'flashback', 'tenz', 'kanade', 'rb', 'marteen', 'jinggg')} | {('pubg', 'heaven'), ('apexlegends', 'obly'), ('apexlegends', 'imperialhal'), ('apexlegends', 'yukaf'), ('counterstrike', 'w0nderful'), ('counterstrike', 'zks')} | {('overwatch', x) for x in ('profit', 'carpe', 'fielder')}
 GAME_SEARCH = {'overwatch': '오버워치', 'pubg': '배그', 'apexlegends': '에이펙스'}   # 사람들이 검색하는 짧은 게임 이름
 ALT_SPELL = {('valorant', 't3xture'): '텍스쳐'}   # 많이 검색하는 다른 한글 표기
 
@@ -887,6 +895,8 @@ def player_page(p, by_mouse, teammates):
             parts.append(f"카메라는 FOV {esc(str(cam_.get('fov', '-')))} · 높이 {esc(str(cam_.get('height', '-')))} · 각도 {esc(str(cam_.get('angle', '-')))} · 거리 {esc(str(cam_.get('distance', '-')))}로 설정해 씁니다.")
             set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 카메라·컨트롤러 설정</h2><p>{('확인 날짜 ' + esc(cam_.get('date', ''))) if cam_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>"
                         f"<div class='chips' style='margin-top:10px'><a href='{ROOT}{GAME_SHORT['rocketleague']}/camera/'>로켓 리그 프로 카메라 평균값 보기 →</a></div></section>")
+    if p.get('set_old'):
+        parts.append(f"공개된 감도 기록은 {p['set_old']}년 값입니다. {esc(gnm)}가 나오기 전 다른 게임에서 쓰던 설정이라 싣지 않았습니다.")
     summary = ' '.join(parts)
     _dl = deep_links([p['gear'][k]['full'] for k in ('mouse', 'keyboard', 'monitor') if k in p['gear']])
     deep_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 장비, 사기 전에 비교하기</h2><p>같은 값대의 다른 제품과 나란히 놓고 봤어요</p></div></div><div class='gposts'>{_dl}</div></section>" if _dl else ''
@@ -1785,6 +1795,14 @@ def mouse_size_page(ps):
     rows = ''.join(f"<tr data-l='{x.get('l', 0)}' data-w='{x.get('w', 0)}' data-g='{x['g']}'><td>{glink(x['name'])}<div class='mut' style='font-size:12px'>{esc(x.get('shape', ''))} · {esc(x.get('conn', ''))}</div></td><td class='c'>{x['users']:,}명</td><td class='c'><b>{x['g']}g</b></td><td class='c'>{x.get('l') or '-'}</td><td class='c'>{x.get('w') or '-'}</td><td class='c'>{x.get('h') or '-'}</td><td>{buy(x['name'], True)}</td></tr>" for x in items)
     sized = [x for x in items if x.get('l')]
     data = json.dumps([[x['name'], x['l'], x['w'], x['g'], x.get('shape', ''), f"{ROOT}gear/{PRODUCTS[norm(x['name'])]['slug']}/" if norm(x['name']) in PRODUCTS else ''] for x in sized], ensure_ascii=False)
+    # 지금 쓰는 마우스와 크기가 가까운 순서. wn=1 은 제조사가 가장 잘록한 곳 너비를 적은 제품이라 너비를 빼고 길이·높이만 본다
+    kn_ = lambda x: {'Logitech G305': '로지텍 G304(G305)'}.get(x['name']) or (PRODUCT_KO.get(norm(x['name']), '') or '').split(',')[0].strip() or prod_ko(x['name'])
+    near = json.dumps([[kn_(x), x['l'], x['w'], x['h'], x['g'], x.get('shape', ''), gear_url(x['name']) or '', x.get('wn', 0), x['users']] for x in sized if x.get('h')], ensure_ascii=False)
+    band = lambda f: ', '.join(f"{glink(x['name'])} {x['l']:g}mm" for x in sorted((y for y in sized if f(y['l'])), key=lambda y: -y['users'])[:5])
+    size_rows = ''.join(f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in (('작은 편 · 120mm 이하', band(lambda v: v <= 120)), ('중간 · 124~126mm', band(lambda v: 120 < v <= 126)), ('큰 편 · 126mm 넘음', band(lambda v: v > 126))) if b)
+    hot = [MSPEC[q] for q in ('logitechgproxsuperlight2', 'logitechproxsuperlight2dex', 'razerviperv3pro', 'razerdeathadderv3pro', 'logitechproxsuperlight2c') if q in MSPEC]
+    hot_rows = ''.join(f"<tr><td><b>{glink(x['name'])}</b><div class='mut' style='font-size:12px'>{esc(kn_(x))}</div></td><td class='c'><b>{x['g']:g}g</b></td><td class='c'>{x['l']:g}×{x['w']:g}×{x['h']:g}</td></tr>" for x in hot)
+    cmp_l = ''.join(f"<a href='{ROOT}compare/{d['slug']}/'>{esc(d['ko'][0])} vs {esc(d['ko'][1])}</a>" for d in DEEP if d.get('slot') == 'mouse' and d.get('kind') == 'compare')
     lightest = min(items, key=lambda x: x['g']); heaviest = max(items, key=lambda x: x['g'])
     qas = [("손 크기는 어떻게 재나요?", "손바닥을 펴고 손목의 가장 아래 주름에서 가운뎃손가락 끝까지 잰 길이가 손 길이, 엄지를 뺀 네 손가락이 시작되는 손바닥 가장 넓은 곳을 가로로 잰 길이가 손 너비입니다. 자 하나면 1분이면 잴 수 있습니다."),
            ("추천 마우스 길이 계산은 정확한가요?", "손 길이에 잡는 방식별 비율(팜 약 0.7, 클로 약 0.66, 핑거팁 약 0.62)을 곱한 대략적인 기준입니다. 같은 손이라도 취향 차이가 크므로 출발점으로만 쓰고, 가능하면 매장에서 직접 잡아 보세요."),
@@ -1793,13 +1811,17 @@ def mouse_size_page(ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/mouse/">프로 마우스 순위</a> / 크기·무게 비교</div><h1>프로 마우스 <em>크기·무게</em> 비교</h1>
 <p class="lead">프로들이 많이 쓰는 마우스 {len(items)}종의 무게와 크기를 제조사 공식 스펙으로 모았습니다. 내 손 크기를 넣으면 맞을 만한 마우스를 골라 드립니다. 가장 가벼운 건 {esc(lightest['name'])}({lightest['g']}g), 가장 무거운 건 {esc(heaviest['name'])}({heaviest['g']}g)입니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="panel"><h2 style="margin-top:0">내 손에 맞는 마우스 찾기</h2>
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>많이 찾는 마우스 크기</h2><p>길이×너비×높이(mm) · 제조사 공식</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>마우스</th><th>무게</th><th>크기</th></tr></thead><tbody>{hot_rows}</tbody></table></div><div class="chips" style="margin-top:10px">{cmp_l}</div></section>
+<section class="sec"><div class="panel"><h2 style="margin-top:0">지금 쓰는 마우스와 비슷한 크기 찾기</h2><label>지금 쓰는 마우스<br><select id="nb" style="font-size:16px;padding:9px;max-width:100%;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></select></label><div id="nb_out" aria-live="polite" style="margin-top:12px"></div>
+<p class="mut" style="font-size:13px">길이·너비·높이 차이를 더해 작은 순서로 보여 줍니다. 크기가 같아도 등이 솟은 자리는 다를 수 있습니다.</p></div></section>
+<section class="sec"><div class="panel"><h2 style="margin-top:0">내 손에 맞는 마우스 찾기</h2>
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end">
 <label>손 길이(cm)<br><input id="hl" type="number" step="0.1" min="12" max="25" value="18.5" style="width:110px;font-size:18px;padding:8px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></label>
 <label>잡는 방식<br><select id="gp" style="font-size:16px;padding:9px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"><option value="0.7">팜 (손바닥 전체)</option><option value="0.66" selected>클로 (손가락 세움)</option><option value="0.62">핑거팁 (손끝만)</option></select></label></div>
 <div id="ms_out" style="margin-top:14px"></div></div></section>
+<section class="sec"><div class="sec-h"><div><h2>길이로 나눠 보기</h2><p>프로가 많이 쓰는 순서로 다섯 개까지</p></div></div><div class="tw"><table class="tbl"><tbody>{size_rows}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>스펙 비교표</h2><p>프로 사용자 수 순 · 크기는 mm</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>마우스</th><th>프로 사용</th><th>무게</th><th>길이</th><th>너비</th><th>높이</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="mut" style="font-size:13px">각 마우스 이름을 누르면 쓰는 프로 선수와 제조사 출처를 볼 수 있습니다. ZOWIE는 제조사가 크기를 도면 이미지로만 공개해 숫자를 비워 두었습니다.</p></section>
+<p class="mut" style="font-size:13px">각 마우스 이름을 누르면 쓰는 프로 선수와 제조사 출처를 볼 수 있습니다. ZOWIE는 제조사가 크기를 도면 이미지로만 공개해 숫자를 비워 두었습니다. 바이퍼 V2 프로의 공식 너비 57.6mm는 가장 잘록한 곳에 가까운 값입니다. <a href='https://techpowerup.com/review/razer-viper-v2-pro/3.html' rel='nofollow noopener' target='_blank'>테크파워업</a>이 재니 잘록한 곳은 57.9mm, 뒤쪽은 65.9mm였습니다. 바이퍼 미니와 데스에더 V2도 공식 너비가 유난히 좁아, 세 제품은 비슷한 크기를 찾을 때 길이와 높이만 비교합니다.</p></section>
 {fh}<section class="sec"><div class="chips">{W_REP}<a href="{ROOT}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a><a href="{ROOT}match/">내 장비 찾기</a><a href="{ROOT}trend/">장비 트렌드</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a></div></section></main>
 <script>(function(){{var D={data};function $(i){{return document.getElementById(i)}}
 function run(){{var hl=parseFloat($('hl').value),r=parseFloat($('gp').value);if(!(hl>10&&hl<30)){{$('ms_out').innerHTML='손 길이를 cm로 넣어 주세요';return}}
@@ -1807,6 +1829,11 @@ var t=hl*10*r,lo=t-6,hi=t+6;var m=D.filter(function(x){{return x[1]>=lo&&x[1]<=h
 $('ms_out').innerHTML='<div style="font-size:15px">추천 마우스 길이 <b style="font-size:22px;color:#ff4d5a">약 '+Math.round(t)+'mm</b> <span style="color:#8d93a0">('+Math.round(lo)+'~'+Math.round(hi)+'mm)</span></div>'+(m.length?'<div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:8px">'+m.map(function(x){{return '<a class="chip" style="padding:8px 12px;border:1px solid #2a2e37;border-radius:999px" href="'+(x[5]||'#')+'">'+x[0]+' · '+x[1]+'mm · '+x[3]+'g</a>'}}).join('')+'</div>':'<div style="margin-top:8px;color:#8d93a0">목록 안에는 딱 맞는 길이가 없어요. 범위를 조금 넓혀 표에서 골라 보세요.</div>');
 try{{localStorage.setItem('pgn_hand',JSON.stringify([hl,r]))}}catch(e){{}}}}
 try{{var s=JSON.parse(localStorage.getItem('pgn_hand')||'null');if(s){{$('hl').value=s[0];$('gp').value=String(s[1])}}}}catch(e){{}}
+var N={near},nb=$('nb');N.forEach(function(x,i){{var o=document.createElement('option');o.value=i;o.textContent=x[0];nb.appendChild(o)}});
+function sg(n){{n=Math.round(n*10)/10;return n>0?'+'+n:n<0?'−'+(-n):'0'}}
+function nr(){{var c=N[+nb.value];var m=N.filter(function(x){{return x!==c}}).map(function(x){{var nw=x[7]||c[7];return [(Math.abs(x[1]-c[1])+Math.abs(x[3]-c[3])+(nw?0:Math.abs(x[2]-c[2])))/(nw?2:3),x,nw]}}).sort(function(a,b){{return a[0]-b[0]||b[1][8]-a[1][8]}}).slice(0,5);
+$('nb_out').innerHTML='<div class="tw"><table class="tbl"><thead><tr><th>가까운 순서</th><th>길이</th><th>너비</th><th>높이</th><th>무게</th></tr></thead><tbody>'+m.map(function(a){{var x=a[1];return '<tr><td>'+(x[6]?'<a href="'+x[6]+'"><b>'+x[0]+'</b></a>':'<b>'+x[0]+'</b>')+'<div class="mut" style="font-size:12px">'+x[5]+'</div></td><td class="c">'+sg(x[1]-c[1])+'</td><td class="c">'+(a[2]?'-':sg(x[2]-c[2]))+'</td><td class="c">'+sg(x[3]-c[3])+'</td><td class="c">'+sg(x[4]-c[4])+'g</td></tr>'}}).join('')+'</tbody></table></div>'}}
+nb.addEventListener('change',nr);nr();
 $('hl').addEventListener('input',run);$('gp').addEventListener('change',run);run()}})()</script>"""
     write(path, shell(f"마우스 무게·크기 비교표 — " + ' · '.join(f"{n} {MSPEC[q]['g']}g" for n, q in (('지슈라2', 'logitechgproxsuperlight2'), ('바이퍼 V3 프로', 'razerviperv3pro'), ('데스에더 V3 프로', 'razerdeathadderv3pro')) if q in MSPEC) + ", 손 크기별 추천",
         f"프로게이머가 많이 쓰는 마우스 {len(items)}종의 무게·길이·너비·높이를 제조사 공식 스펙으로 비교. 손 길이를 넣으면 맞는 마우스 크기를 추천합니다.", path, body,

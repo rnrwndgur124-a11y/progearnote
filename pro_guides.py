@@ -2714,6 +2714,88 @@ GUIDES += [
 <p><b>Q. 매장에서 무엇을 보면 되나요?</b> 평소처럼 쥐고 새끼손가락이 바닥에 끌리지 않는지, 엄지로 옆 버튼 두 개를 따로 누를 수 있는지, 겉면이 미끄럽지 않은지 세 가지입니다. 손 크기부터 확인하려면 <a href="/mouse-size/">내 손에 맞는 마우스 찾기</a>를 쓰세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용자 수·설정: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/6130" rel="noopener nofollow" target="_blank">레이저 고객지원 V3 프로</a>, <a href="https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy" rel="noopener nofollow" target="_blank">레이저 V4 프로</a>. 리뷰: <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>, <a href="https://www.tomshardware.com/peripherals/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">PC게이머</a>, <a href="https://prosettings.net/reviews/razer-deathadder-v4-pro/" rel="noopener nofollow" target="_blank">프로세팅스</a>, <a href="https://heise.de/-10484147" rel="noopener nofollow" target="_blank">하이제</a>. 개발 과정: <a href="https://bbs.ruliweb.com/news/read/212847" rel="noopener nofollow" target="_blank">루리웹 미디어 브리핑 기사</a>. 가격: <a href="https://razerstore.co.kr/" rel="noopener nofollow" target="_blank">레이저 국내몰</a>, <a href="https://fallcent.com/" rel="noopener nofollow" target="_blank">폴센트</a>, <a href="https://bbs.ruliweb.com/market/board/600004/read/132132" rel="noopener nofollow" target="_blank">2026년 9월 행사</a>. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+    dict(slug='logitech-g-pro-x-superlight-2-vs-logitech-pro-x-superlight-2-dex', field='game', kind='compare', date='2026-12-16', ko=('지슈라2', '지슈라2 덱스'), slot='mouse',
+         match=['logitechgproxsuperlight2', 'logitechproxsuperlight2', 'logitechproxsuperlight2dex', 'logitechgproxsuperlight2dex'],
+         title='지슈라2 vs 덱스(DEX) 차이 — 무게는 둘 다 60g, 덱스가 4mm씩 넓고 높습니다',
+         desc='센서·스위치·배터리·무게가 같고 모양만 다릅니다. 덱스는 오른손 전용에 등이 3.9mm 높습니다. 손 크기와 잡는 법으로 고르는 기준, 덱스를 쓰는 프로 17명의 기록까지 정리했습니다.',
+         refs=[],
+         buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 125×63.5×40mm · 좌우 대칭 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '손가락을 세워 잡거나, 손이 작거나, 왼손을 쓰는 사람'],
+               ['마우스', '로지텍 PRO X SUPERLIGHT 2 DEX', '60g · 125.8×67.7×43.9mm · 오른손 전용 · 2026-12-16 쿠팡 143,000원', '로지텍 PRO X SUPERLIGHT 2 DEX', '손이 크고 손바닥을 마우스 등에 얹는 사람'],
+               ['마우스', '레이저 데스에더 V3 프로', '63g · 128×68×44mm · 덱스와 거의 같은 크기', '레이저 데스에더 V3 프로', '덱스를 사기 전에 함께 쥐어 볼 비교 상대']],
+         body='''<h2>핵심 결론</h2>
+<p><b>두 마우스는 주요 성능이 같고 모양이 다릅니다.</b> 공식 무게 60g, HERO 2 센서, 배터리 95시간, 무선 8,000Hz까지 똑같습니다. 그래서 "어느 쪽 성능이 좋은가"가 아니라 <b>"내 손바닥이 마우스 등에 닿는가"</b>로 고르면 됩니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>손이 크고 손바닥을 얹어 잡는다</td><td><b>덱스</b></td><td>등이 3.9mm 높고 4.2mm 넓어 손바닥이 더 닿습니다</td></tr>
+<tr><td>손가락 끝으로만 잡는다</td><td><b>지슈라2</b></td><td>덱스는 리뷰 매체 세 곳이 손끝 그립에 불리하다고 봤습니다</td></tr>
+<tr><td>손이 작다</td><td><b>지슈라2</b> 또는 2c</td><td>덱스는 작은 손에 크다는 평이 국내외에서 함께 나옵니다</td></tr>
+<tr><td>왼손으로 쓴다</td><td><b>지슈라2</b></td><td>덱스는 오른손 모양입니다. 지슈라2도 옆 버튼은 왼쪽에만 있어 왼손 엄지로는 못 누릅니다</td></tr>
+<tr><td>데스에더 모양이 좋은데 로지텍을 쓰고 싶다</td><td><b>덱스</b></td><td>데스에더 V3 프로보다 길이만 2.2mm 짧고 너비·높이는 거의 같습니다</td></tr></table>
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>지슈라2 (2023)</th><th>지슈라2 덱스 (2024)</th></tr>
+<tr><td><b>모양</b></td><td>좌우 대칭</td><td><b>오른손 전용</b>, 왼쪽이 높음</td></tr>
+<tr><td><b>길이</b></td><td>125mm</td><td>125.8mm (+0.8)</td></tr>
+<tr><td><b>너비</b></td><td>63.5mm</td><td><b>67.7mm (+4.2)</b></td></tr>
+<tr><td><b>높이</b></td><td>40mm</td><td><b>43.9mm (+3.9)</b></td></tr>
+<tr><td><b>무게</b></td><td>60g</td><td>60g (국내 체험단 실측 58g)</td></tr>
+<tr><td><b>센서·최고 DPI</b></td><td>HERO 2 · 44,000</td><td>같음</td></tr>
+<tr><td><b>무선 폴링</b></td><td>최대 8,000Hz</td><td>같음 (선을 꽂으면 1,000Hz)</td></tr>
+<tr><td><b>배터리</b></td><td>최대 95시간</td><td>같음</td></tr>
+<tr><td><b>버튼</b></td><td>5개</td><td>5개</td></tr>
+<tr><td><b>2026-12-16 쿠팡</b></td><td>136,840원</td><td>143,000원</td></tr></table>
+<p>숫자는 로지텍 공식 자료입니다. <b>높이 3.9mm는 신용카드 다섯 장을 겹친 두께</b>입니다. 작아 보여도 손바닥 한가운데가 닿는 자리라 쥐자마자 알 수 있는 차이입니다. 길이는 0.8mm 차이라 사실상 같습니다.</p>
+<p class="mut">가격은 색상과 판매자에 따라 다르고 매일 바뀝니다. 해외 직구 상품은 국내 보증이 안 될 수 있으니 '로지텍코리아 정품' 표시를 확인하세요.</p>
+<h2>지금 쓰는 마우스와 비교해 보기</h2>
+<p>지금 쓰는 마우스를 고르고 등 높이가 어떤지 알려 주면, 두 제품 중 어느 쪽이 가까운지 공식 크기로 계산합니다.</p>
+<div class="armchk"><label>지금 쓰는 마우스 <select id="dxm"><option value="125,63.5,40,63">지슈라1</option><option value="125,63.5,40,80">G PRO 무선</option><option value="127.1,63.9,39.9,54">바이퍼 V3 프로</option><option value="128,68,44,63">데스에더 V3 프로</option><option value="128,68,44,56">데스에더 V4 프로</option><option value="124,68,43,95">로지텍 G703</option><option value="116.6,62.15,38.2,99">로지텍 G304</option></select></label><label>지금 마우스의 등 높이는 <select id="dxh"><option value="0">딱 좋다</option><option value="1">더 높았으면 좋겠다</option><option value="-1">더 낮았으면 좋겠다</option></select></label><label>쓰는 손 <select id="dxr"><option value="r">오른손</option><option value="l">왼손</option></select></label><div id="dxo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},A=[125,63.5,40,60],B=[125.8,67.7,43.9,60];function s(n){n=Math.round(n*10)/10;return n>0?'+'+n:n<0?'−'+(-n):'같음'}function f(n){return Math.round(n*10)/10}function k(){var c=g('dxm').value.split(',').map(Number),h=+g('dxh').value,l=g('dxr').value=='l',d=function(x){return Math.abs(x[0]-c[0])+Math.abs(x[1]-c[1])+Math.abs(x[2]-c[2])},t='<table class="gtab"><tr><th>지금 것과 차이</th><th>지슈라2</th><th>덱스</th></tr>';['길이(mm)','너비(mm)','높이(mm)','무게(g)'].forEach(function(n,i){t+='<tr><td>'+n+'</td><td>'+s(A[i]-c[i])+'</td><td>'+s(B[i]-c[i])+'</td></tr>'});t+='</table>';var r;if(l)r='왼손이면 지슈라2입니다. 덱스는 오른손 모양이라 맞지 않습니다. 지슈라2도 옆 버튼은 왼쪽에만 있습니다.';else if(h>0){if(B[2]-c[2]>=1)r='덱스를 먼저 쥐어 보세요. 지금 것보다 등이 '+f(B[2]-c[2])+'mm 높습니다.'+(A[2]-c[2]>=1?' 지슈라2도 '+f(A[2]-c[2])+'mm 높아 조금만 높이고 싶다면 이쪽도 됩니다.':'');else r='둘 다 지금 것보다 높지 않습니다. 이 두 제품으로는 해결되지 않습니다.'}else if(h<0){if(c[2]-A[2]>=1)r='지슈라2입니다. 지금 것보다 등이 '+f(c[2]-A[2])+'mm 낮습니다.';else r=c[2]-38.6>=1?'둘 다 지금 것보다 뚜렷하게 낮지 않습니다. 지슈라2c가 높이 38.6mm로 '+f(c[2]-38.6)+'mm 낮습니다.':'둘 다 지금 것보다 낮지 않습니다. 이 두 제품으로는 해결되지 않습니다.'}else r=d(A)<=d(B)?'크기가 더 가까운 쪽은 지슈라2입니다.':'크기가 더 가까운 쪽은 덱스입니다.';g('dxo').innerHTML=t+'<p><b>'+r+'</b></p>'}['dxm','dxh','dxr'].forEach(function(i){g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">로지텍과 레이저의 공식 크기만 비교한 값입니다. 같은 크기라도 등이 솟은 자리가 다르면 느낌이 다르므로 마지막 판단은 매장에서 쥐어 보고 하세요.</p>
+<h2>덱스를 쓰는 프로는 얼마나 될까</h2>
+<p>덱스가 나온 2024년 9월 이후 확인된 기록만 세면 <b>지슈라2는 213명, 덱스는 17명</b>입니다. 열두 배가 넘는 차이입니다. 발로란트와 CS2만 따로 봐도 흐름은 같습니다.</p>
+<table class="gtab"><tr><th>기록 연도 (발로란트+CS2)</th><th>지슈라2</th><th>덱스</th></tr>
+<tr><td>2025년 (277명)</td><td><b>69명 · 24.9%</b></td><td>6명 · 2.2%</td></tr>
+<tr><td>2026년 (135명)</td><td><b>25명 · 18.5%</b></td><td>2명 · 1.5%</td></tr></table>
+<p>덱스를 쓰는 17명은 CS2 10명, 크로스파이어 4명, 오버워치 2 2명, 발로란트 1명입니다. 최근 기록부터 감도 설정이 있는 선수만 옮기면 이렇습니다.</p>
+<table class="gtab"><tr><th>선수</th><th>게임</th><th>DPI</th><th>폴링</th><th>기록 날짜</th></tr>
+<tr><td><a href="/cs/jelo/">jelo</a></td><td>CS2</td><td>800</td><td>2,000Hz</td><td>2026-07-25</td></tr>
+<tr><td><a href="/ow/rokit/">rokit</a></td><td>오버워치 2</td><td>800</td><td>기록 없음</td><td>2026-03-28</td></tr>
+<tr><td><a href="/cs/nardes/">nardes</a></td><td>CS2</td><td>800</td><td>1,000Hz</td><td>2026-02-13</td></tr>
+<tr><td><a href="/cs/d1maje/">d1maje</a></td><td>CS2</td><td>800</td><td>4,000Hz</td><td>2025-11-10</td></tr>
+<tr><td><a href="/cs/cajun/">cajun</a></td><td>CS2</td><td>400</td><td>1,000Hz</td><td>2025-10-17</td></tr>
+<tr><td><a href="/cs/brn/">brn</a></td><td>CS2</td><td>800</td><td>8,000Hz</td><td>2025-09-23</td></tr>
+<tr><td><a href="/cs/matheos/">matheos</a></td><td>CS2</td><td>1600</td><td>2,000Hz</td><td>2025-06-27</td></tr>
+<tr><td><a href="/cs/bymas/">bymas</a></td><td>CS2</td><td>800</td><td>1,000Hz</td><td>2025-05-19</td></tr></table>
+<p><b>왜 적은지는 이 기록만으로 알 수 없습니다.</b> 1년 늦게 나온 점, 잡는 법, 후원 등 여러 이유가 섞일 수 있습니다. 참고로 덱스와 크기가 비슷한 데스에더 V3 프로도 발로란트와 CS2에서 2023년 524명 중 40명(7.6%)이던 기록이 2026년에는 135명 중 1명(0.7%)뿐입니다. 다만 두 제품만 본 것이라 오른손 모양 마우스 전체가 줄었다고 말할 수는 없습니다. 사용자 수는 참고만 하고 내 손에 맞는 쪽을 고르세요.</p>
+<p class="mut">집계 방법: 선수마다 마지막으로 확인된 기록 하나만 셉니다. 기록 날짜가 덱스 출시 전으로 남아 있는 선수는 뺐습니다. 선수 이름 옆 날짜 뒤에 마우스를 바꿨을 수 있습니다.</p>
+<h2>써 본 사람들의 평이 갈리는 이유</h2>
+<p>덱스는 리뷰마다 평이 꽤 다릅니다. 모양을 바꾼 제품이라 쓰는 사람의 손과 잡는 법에 따라 결론이 달라졌습니다.</p>
+<table class="gtab"><tr><th>쓴 사람</th><th>손·잡는 법</th><th>평가</th></tr>
+<tr><td>PC게이머</td><td>손이 큰 편</td><td>아주 편하게 맞는다</td></tr>
+<tr><td>게임스레이더</td><td>여러 그립</td><td>손바닥 그립에 더 잘 맞고 손끝 그립에는 안 맞는다</td></tr>
+<tr><td>톰스하드웨어</td><td>손바닥 그립</td><td>작은 손에는 클 수 있다. 손이 작거나 손바닥 그립이면 데스에더 V3 프로를 권한다</td></tr>
+<tr><td>테크레이더</td><td>손끝·손바닥에 불편</td><td>옆이 깊게 파여 손가락을 세우는 클로 그립에 맞는다</td></tr>
+<tr><td>PC게임즈N</td><td>대칭형에 익숙함</td><td>대칭형보다 덜 편했다. 데스에더 사용자는 반길 모양</td></tr>
+<tr><td>다나와 외부 체험단</td><td>F10~11</td><td>불편한 그립이 없었다. 손이 작으면 크게 느낄 수 있다</td></tr>
+<tr><td>디시 구매 후기</td><td>F10~11</td><td>손바닥 전체를 받쳐 준다. 클릭 소리는 크고 단단한 편</td></tr></table>
+<p><b>여러 글에서 겹친 말은 하나입니다. 손이 작으면 크고, 손끝으로만 잡으면 불편하다는 것입니다.</b> 손바닥 그립과 클로 그립은 사람마다 갈렸으니, 이 둘이라면 후기보다 직접 쥐어 보는 쪽이 확실합니다.</p>
+<h2>덱스를 살 거면 데스에더 V3 프로도 같이 보세요</h2>
+<table class="gtab"><tr><th></th><th>지슈라2 덱스</th><th>데스에더 V3 프로</th></tr>
+<tr><td><b>길이×너비×높이</b></td><td>125.8×67.7×43.9mm</td><td>128×68×44mm</td></tr>
+<tr><td><b>무게</b></td><td>60g</td><td>63g(검정)</td></tr>
+<tr><td><b>상자에 든 수신기</b></td><td>최대 8,000Hz</td><td>일반판은 1,000Hz<br>(8,000Hz 수신기 묶음 상품도 있음)</td></tr>
+<tr><td><b>1,000Hz 배터리</b></td><td>최대 95시간</td><td>최대 90시간</td></tr></table>
+<p>크기 차이는 길이 2.2mm가 가장 큽니다. 8,000Hz를 쓸 생각이면 수신기가 들어 있는 덱스가 편하고, 1,000Hz면 그날 값이 싼 쪽을 골라도 됩니다. 데스에더 쪽 자세한 이야기는 <a href="/compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/">데스에더 V3 Pro vs V4 Pro</a>에 있습니다.</p>
+<h2>두 제품의 단점</h2>
+<p><b>덱스.</b> 옆 버튼 위치를 톰스하드웨어·게임스레이더·테크레이더가 모두 지적했습니다. 엄지가 짧으면 앞쪽 버튼이 멀 수 있습니다. 휠 클릭이 무르다는 평도 있습니다. 마우스 발(피트)은 지슈라2와 모양이 달라 서로 바꿔 낄 수 없으니, 교체용을 살 때 'DEX용'인지 확인하세요.</p>
+<p><b>지슈라2.</b> 덱스보다 등이 낮아, 손바닥을 붙이고 싶은 사람은 가운데가 뜬다고 느낄 수 있습니다. 좌우가 같은 모양이라 오른손 엄지 쪽을 따로 받쳐 주지도 않습니다.</p>
+<p><b>공통.</b> DPI 버튼과 블루투스가 없습니다. DPI는 로지텍 G HUB 프로그램에서 바꿔야 하는데, PC게이머는 이 프로그램이 자주 멈춘다고 적었습니다. 8,000Hz를 켜면 배터리도 크게 줄어듭니다. 톰스하드웨어는 8,000Hz에 광학 전용 클릭까지 켜면 95시간이 19시간쯤으로 떨어진다고 했습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>Q. 지슈라2를 쓰는데 덱스로 바꿀 만한가요?</b> 지금 손바닥이 뜨거나 손이 빨리 피곤하면 쥐어 볼 만합니다. 성능 때문이라면 바꿀 이유가 없습니다. 속이 같습니다.</p>
+<p><b>Q. 덱스가 지슈라2보다 무거운가요?</b> 아닙니다. 공식 무게가 둘 다 60g입니다. 무게가 고민이면 <a href="/report/superlight-2-weight-size/">지슈라2 무게 정리</a>를 보세요.</p>
+<p><b>Q. 손이 작은데 지슈라2도 커요.</b> 덱스가 아니라 2c 쪽입니다. 지슈라2c는 51g에 118.4×61.2×38.6mm로 지슈라2보다 6.6mm 짧습니다.</p>
+<p><b>Q. 후기에 나오는 F10이 뭔가요?</b> 마우스 커뮤니티에서 손 크기를 F와 숫자로 나타내는 표기입니다. 숫자가 클수록 큰 손입니다. 재는 기준이 글마다 조금씩 달라서, 여기서는 cm로 바꿔 적지 않았습니다. 손 길이로 찾으려면 <a href="/mouse-size/">내 손에 맞는 마우스 찾기</a>를 쓰세요.</p>
+<p><b>Q. 매장에서 무엇을 보면 되나요?</b> 세 가지입니다. 평소처럼 쥐었을 때 손바닥이 닿는지, 엄지가 앞쪽 옆 버튼까지 편하게 가는지, 들어 올렸을 때 손에서 미끄러지지 않는지 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용자 수·설정: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16). 스펙: <a href="https://www.logitechg.com/en-au/products/pro-x-2-dex" rel="noopener nofollow" target="_blank">로지텍 덱스</a>, <a href="https://www.logitechg.com/ko-kr/shop/p/pro-x2-superlight-wireless-mouse" rel="noopener nofollow" target="_blank">로지텍코리아 지슈라2</a>. 리뷰: <a href="https://www.tomshardware.com/peripherals/gaming-mice/logitech-g-pro-x-superlight-2-dex-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/logitech-pro-x-superlight-2-dex-review" rel="noopener nofollow" target="_blank">PC게이머</a>, <a href="https://www.gamesradar.com/hardware/gaming-mice/logitech-g-pro-x-superlight-2-dex-review" rel="noopener nofollow" target="_blank">게임스레이더</a>, <a href="https://www.techradar.com/computing/mice/logitech-pro-x-superlight-2-dex-review" rel="noopener nofollow" target="_blank">테크레이더</a>, <a href="https://www.pcgamesn.com/logitech/g-pro-x-superlight-2-dex-hands-on-review" rel="noopener nofollow" target="_blank">PC게임즈N</a>, <a href="https://dpg.danawa.com/mobile/community/view?boardSeq=264&amp;listSeq=5670412&amp;past=YES" rel="noopener nofollow" target="_blank">다나와 외부 체험단</a>, <a href="https://gall.dcinside.com/mgallery/board/view/?id=mouse&amp;no=969163" rel="noopener nofollow" target="_blank">디시 마우스 갤러리 구매 후기</a>. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
     dict(slug='superlight-2-weight-size', field='game', kind='report', games=['valorant', 'counterstrike'], slot='mouse', date='2026-12-16',
          title='지슈라2 무게 60g, 리뷰 매체가 재니 58~60g — 지슈라1·슈퍼스트라이크·바이퍼와 크기 비교',
          desc='지슈라2(G PRO X SUPERLIGHT 2) 무게는 공식 60g, 실측 58~60g. 크기는 125×63.5×40mm로 지슈라1·슈퍼스트라이크와 같습니다. 2026년 프로 177명의 마우스 무게와 비교해 보세요.',
