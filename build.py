@@ -4,6 +4,7 @@ import json, os, re, sys, html, datetime, collections, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
 import guides as GUIDES
+from chair_lck import BODY as CHAIR_LCK
 import recent as RECENT
 import rtkb
 
@@ -823,7 +824,7 @@ def player_page(p, by_mouse, teammates):
     if tc:
         pr = FURN['products'][tc['p']]
         chair_html = (f"<section class='sec'><div class='chairbox'>{fimg(tc['p'], 'gimg')}<div><div class='mut'>🪑 {esc(tc['team'])} 공식 의자 파트너{(' · ' + esc(tc['year'])) if tc['year'] else ''}</div>"
-                      f"<h3>{esc(pr['ko'])}</h3><p class='mut'>{esc(pr['name'])} — 팀이 선수들에게 제공하는 의자 브랜드입니다. 선수 개인 선택과 다를 수 있어요.</p>{fbuy(tc['p'])} <a class='more' href='{ROOT}chair/'>프로 의자·책상 전체 보기 →</a></div></div></section>")
+                      f"<h3>{esc(pr['ko'])}</h3><p class='mut'>{esc(pr['name'])} — 팀과 브랜드가 발표한 공식 의자입니다. 발표 뒤 바뀌었거나 선수 개인 의자와 다를 수 있어요.</p>{fbuy(tc['p'])} <a class='more' href='{ROOT}chair/'>프로 의자·책상 전체 보기 →</a></div></div></section>")
     tm = [q for q in teammates if q is not p][:8]
     tm_html = ''
     if tm:
@@ -1435,19 +1436,20 @@ def chair_page(pages):
         t = TEAM_CHAIR.get((p['team'] or '').lower())
         if t: byteam.setdefault(t['team'], []).append(p)
     rows = ''.join(f"<tr><td><b>{esc(t['team'])}</b></td><td>{esc(P[t['p']]['ko'])}</td><td class='c'>{esc(t['year'] or '-')}</td><td><a href='{esc(t['src'])}' rel='nofollow noopener' target='_blank'>출처 ↗</a></td><td>{''.join(f'<a href={url(q)}>{esc(q[chr(105)+chr(100)])}</a> ' for q in byteam.get(t['team'], [])[:6])}</td></tr>" for t in FURN['teams'])
-    qas = [("프로게이머들은 어떤 의자를 쓰나요?", "LoL 월즈·MSI·LCK와 발로란트 VCT, e스포츠 월드컵 무대에는 시크릿랩 타이탄 에보가 공식 의자로 놓입니다. 팀별로는 T1·Vitality는 시크릿랩, G2는 허먼밀러, Fnatic·NAVI·디플러스 기아는 앤다시트, 젠지·KT는 시디즈 GC PRO를 공식 의자로 씁니다."),
-           ("T1(페이커) 의자는 뭔가요?", "T1은 2019년부터 시크릿랩과 공식 의자 파트너이고, 시크릿랩 T1 에디션 의자가 따로 나와 있습니다."),
+    qas = [("프로게이머들은 어떤 의자를 쓰나요?", "LoL 월즈·MSI·LCK와 발로란트 VCT, e스포츠 월드컵 무대에는 시크릿랩 타이탄 에보가 공식 의자로 놓입니다. 팀별로는 T1·Vitality는 시크릿랩, G2는 허먼밀러, Fnatic·NAVI·디플러스 기아는 앤다시트, 젠지·KT는 시디즈 GC PRO(2023년 발표 기준)입니다."),
+           ("T1(페이커) 의자는 뭔가요?", "시크릿랩 타이탄 에보입니다. T1은 2019년부터 시크릿랩과 공식 의자 파트너이고, 2026년판 T1 에디션이 한국 공식몰에서 769,000원(2026-12-16 할인가)입니다. 크기는 레귤러와 XL 두 가지입니다."),
+           ("젠지 의자는 뭔가요?", "시디즈 GC PRO입니다. 젠지와 4년 동안 함께 만들었고, 2022년부터 선수 전원이 훈련 때 썼다고 시디즈가 2023년 10월 발표했습니다. 2026년에도 후원이 이어지는지는 공개 자료로 확인하지 못했습니다."),
            ("한국 e스포츠 국가대표 의자는?", "시디즈 GC PRO입니다. 항저우 아시안게임 국가대표 연습실에 들어갔고, 2026 나고야 아시안게임용으로 GC PRO 리뉴얼이 나왔습니다."),
-           ("프로들이 가장 많이 쓰는 의자 1위는?", "레이저는 2026년 3월 ProSettings 집계에서 레이저 이스커 V2가 프로 사용 1위라고 발표했습니다. 대회 무대 공식 의자로는 시크릿랩 타이탄 에보가 가장 많이 쓰입니다.")]
+           ("프로들이 가장 많이 쓰는 의자 1위는?", "레이저는 2026년 4월 자사 블로그에서 이스커 V2가 ProSettings에 등록된 프로 사용 1위라고 밝혔습니다. 제조사 발표이고 인원수는 공개하지 않았습니다. 대회 무대 공식 의자로는 시크릿랩 타이탄 에보가 가장 많이 쓰입니다.")]
     fh, fld = faq(qas)
-    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 의자·책상</div><h1>프로게이머 <em>의자·책상</em></h1>
-<p class="lead">프로팀과 세계 대회가 공식으로 쓰는 게이밍 의자와 책상입니다. 팀·대회의 공식 발표로 확인한 것만 적고, 출처를 함께 달았습니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>선수들이 실제 경기에서 앉는 의자</p></div></div><div class="tops">{ev}</div></section>
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 의자·책상</div><h1>젠지·T1 의자와 <em>프로게이머 의자·책상</em></h1>
+<p class="lead">LCK 팀과 세계 대회가 쓰는 의자를 공식 발표로 확인한 것만 적었습니다. 가격·치수 비교와 체격 계산기, 앉아 볼 수 있는 곳까지 담았습니다.</p><p class="mut">가격·후원 확인 2026-12-16</p></div></section>
+<main class="wrap"><article class="guide">{CHAIR_LCK.replace('{GC}', fbuy('sidizgcpro'))}</article><section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>대회 주최 쪽이 발표한 공식 의자</p></div></div><div class="tops">{ev}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로팀이 쓰는 의자·책상</h2><p>브랜드별로 어떤 팀이 쓰는지</p></div></div><div class="gear">{''.join(cards)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>팀별 공식 의자 파트너</h2><p>발표 연도 기준. 후원은 해마다 바뀔 수 있어요.</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>의자</th><th>발표</th><th>출처</th><th>우리 사이트 선수</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 {fh}<p class="note">팀 공식 의자는 팀이 후원사에게서 받아 쓰는 의자로, 선수 개인이 집에서 쓰는 의자와 다를 수 있습니다.</p><section class="sec"><div class="chips"><a href="{ROOT}pro/desk/herman-miller-aeron-vs-sidiz-t50/">허먼밀러 에어론 vs 시디즈 T50 비교</a><a href="{ROOT}pro/desk/office-chair-guide/">사무용 의자 고르는 법(발받침 계산기)</a><a href="{ROOT}pro/desk/desk-size-guide/">책상 크기 고르는 법</a></div></section></main>"""
-    write(path, shell(f"프로게이머 의자·책상 — 페이커(T1)·젠지·대회 공식 게이밍 의자 총정리 ({SITE})", "프로게이머가 쓰는 게이밍 의자와 책상. 월즈·MSI·LCK·VCT 공식 의자 시크릿랩 타이탄 에보, T1·G2·Fnatic·젠지·KT 팀별 공식 의자(허먼밀러·앤다시트·시디즈 GC PRO)와 출처.", path, body,
-        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 의자·책상", path)])], keywords="프로게이머 의자, 게이밍 의자 추천, 페이커 의자, T1 의자, 시크릿랩 타이탄 에보, 허먼밀러 엠바디 게이밍, 시디즈 GC PRO, 앤다시트, 레이저 이스커 V2, 프로게이머 책상, 모션 데스크, 롤드컵 의자"))
+    write(path, shell(f"젠지·T1(페이커) 의자는? LCK 팀 게이밍 의자 가격·크기 비교 ({SITE})", "젠지는 시디즈 GC PRO(회원가 71만 원부터), T1은 시크릿랩 타이탄 에보(할인가 71만 9천 원부터). 2026년 12월 공식몰 가격과 좌판 치수 비교, 키·몸무게 계산기, 앉아 볼 수 있는 PC방, LCK 10개 팀과 해외 팀 공식 의자를 출처와 함께 정리했습니다.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 의자·책상", path)])], keywords="젠지 의자, LCK 의자, 시디즈 GC PRO 가격, 프로게이머 의자, 게이밍 의자 추천, 페이커 의자, T1 의자, 시크릿랩 타이탄 에보, 허먼밀러 엠바디 게이밍, 시디즈 GC PRO, 앤다시트, 레이저 이스커 V2, 프로게이머 책상, 모션 데스크, 롤드컵 의자"))
     return path
 
 ADSENSE_PUB = 'ca-pub-7676256918707971'
@@ -2071,7 +2073,7 @@ def lol_page():
 <main class="wrap">{faker_html}<section class="sec"><div class="gposts">{report_cards('lol')}</div></section><section class="sec"><div class="sec-h"><div><h2>LCK 리그 공식 장비</h2></div></div><div class="gear">{league}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>LCK 팀별 공식 게이밍 기어</h2><p>후원 계약은 해마다 바뀔 수 있어요</p></div></div><div class="gear">{teams}</div></section>
 <section class="sec"><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>공식 기어 브랜드</th><th>기간</th><th>출처</th></tr></thead><tbody>{rows}</tbody></table></div></section>
-{fh}<section class="sec"><div class="chips"><a href="{ROOT}chair/">프로 의자·책상</a><a href="{ROOT}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a></div></section>
+{fh}<section class="sec"><div class="chips"><a href="{ROOT}chair/">젠지·T1 의자 비교</a><a href="{ROOT}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a><a href="{ROOT}best/mouse/">프로 마우스 순위</a></div></section>
 <p class="note">팀 공식 기어는 후원 계약에 따른 것으로, 선수 개인이 고른 장비와 다를 수 있습니다.</p></main>"""
     write(path, shell(f"롤 프로게이머 장비·페이커 마우스 — LCK 팀별 공식 마우스·키보드·헤드셋 ({SITE})", "2026 시즌 T1·젠지·한화생명·디플러스 기아·KT·농심·DRX·BNK 등 LCK 팀별 공식 게이밍 기어 브랜드와 출처. 페이커 에디션 마우스와 선수 25명 장비 모음 연결.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("리그 오브 레전드", path)])], keywords="롤 프로게이머 마우스, 페이커 마우스, 페이커 에디션, 데스애더 V3 프로 페이커, T1 장비, 젠지 장비, LCK 장비, 한화생명 레이저, 롤 프로 장비, LCK 로지텍, 롤 마우스 추천"))
