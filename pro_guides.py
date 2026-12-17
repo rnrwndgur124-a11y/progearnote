@@ -2869,7 +2869,7 @@ GUIDES += [
          title='배그 프로 장비·감도 모음 — 헤븐·살루트·이노닉스 등 한국 8명과 최근 19명 집계',
          desc='헤븐은 소라 V2에 DPI 400·감도 45. 살루트·피오·이노닉스 등 한국 배그 프로 8명의 감도를 DPI 800 기준으로 환산하고, 2024년 이후 프로 19명의 마우스·키보드·마우스패드를 집계했습니다.',
          kw='배그 프로 장비, 배그 프로 마우스, 배그 프로 키보드, 배그 프로 마우스패드, 배그 헤븐 감도, 헤븐 마우스, 살루트 감도, 이노닉스 감도, 피오 감도, 배그 감도 변환, 배그 DPI 감도',
-         links=[['pubg/heaven/', '헤븐 장비·감도'], ['pubg/mouse/', '배그 프로 마우스 순위'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-rapid-trigger-keyboard-usage/', '프로 래피드 트리거 사용률'], ['mouse-size/', '손 크기로 마우스 찾기']],
+         links=[['report/pubg-mobile-pro-phone-earphone-settings/', '배그 모바일 프로 기종·감도'], ['pubg/heaven/', '헤븐 장비·감도'], ['pubg/mouse/', '배그 프로 마우스 순위'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-rapid-trigger-keyboard-usage/', '프로 래피드 트리거 사용률'], ['mouse-size/', '손 크기로 마우스 찾기']],
          buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 최근 배그 프로 19명 중 6명 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '무난한 모양으로 오래 쓸 사람'],
                ['마우스', '닌주초 소라 V2', '39g · 헤븐 기록 마우스 · 색상과 재고는 판매처마다 다름', '닌주초 소라 V2', '손이 작거나 손끝으로 잡는 사람'],
                ['키보드', '우팅 80HE', '입력 깊이 조절 · 최근 배그 프로 18명 중 3명(헤븐 포함)', '우팅 80HE', 'F키와 방향키가 필요한 사람'],
@@ -4282,3 +4282,113 @@ GUIDES += [dict(slug='racing-wheel-guide', field='game', kind='report', games=['
 <p>메달리스트가 플스4로 연습했습니다. 새로 산다면 플스5가 맞지만, 이미 플스4가 있다면 게임기를 바꾸기 전에 휠부터 사도 됩니다. 사려는 휠이 PS4를 지원하는지만 확인하세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 영상: <a href="https://www.youtube.com/watch?v=GYO11oZFMLU" rel="noopener nofollow" target="_blank">형독방송 김영찬 편(2026-09-22, 파나텍 협찬)</a>, <a href="https://www.youtube.com/watch?v=iFRV9MWQPPg" rel="noopener nofollow" target="_blank">사는이유 투자 순서(2026-01-29)</a>, <a href="https://www.youtube.com/watch?v=xqgaDticQs0" rel="noopener nofollow" target="_blank">방구석레이싱 장비 소개(2025-11-11)</a>, <a href="https://www.youtube.com/watch?v=8tbDoK6VmZo" rel="noopener nofollow" target="_blank">잇섭 모자 R3(2025-11-03)</a>. 자동 자막으로 읽은 부분이 있어 말을 그대로 옮기지 않고 뜻을 정리했습니다. 대회: <a href="https://www.hankookilbo.com/news/article/A2026092314430003508" rel="noopener nofollow" target="_blank">한국일보(2026-09-23)</a>, <a href="https://www.motorgraph.com/news/articleView.html?idxno=43736" rel="noopener nofollow" target="_blank">모터그래프(2026-05-11)</a>, <a href="https://www.electimes.com/news/articleView.html?idxno=367851" rel="noopener nofollow" target="_blank">전기신문</a>, <a href="https://www.hyundaimotorgroup.com/ko/story/hyundai-motor-company-2026-n-virtual-cup-sim-racing" rel="noopener nofollow" target="_blank">현대자동차그룹 N 버추얼컵</a>. 값: <a href="https://www.logitech-gamingstore.com/shop/product/index?categoryFk=cat_racing&amp;reqPageNo=1" rel="noopener nofollow" target="_blank">로지텍 공식몰</a>, <a href="https://gtgear.co.kr/category/fanatec/620/" rel="noopener nofollow" target="_blank">지티기어 파나텍</a>, <a href="https://gtgear.co.kr/product/%EA%B5%AD%EB%82%B4%EC%A0%95%EB%B0%9C-moza-r3-dd-%EC%8B%AC-%EB%A0%88%EC%9D%B4%EC%8B%B1-%ED%9C%A0-%ED%8C%A8%ED%82%A4%EC%A7%80-xbox-pc/4313/" rel="noopener nofollow" target="_blank">지티기어 모자 R3</a>. T598 값은 지티기어 상품 이름에 적힌 쿠폰가입니다. 사양: <a href="https://www.fanatec.com/eu/en/p/sim-racing-bundles/gt_dd_rw_x_eu/gran-turismo-dd-extreme-eu" rel="noopener nofollow" target="_blank">파나텍</a>, <a href="https://bbs.ruliweb.com/news/read/215585" rel="noopener nofollow" target="_blank">루리웹 RS50 국내 출시</a>, <a href="https://support.mozaracing.com/en/support/solutions/articles/70000668745-moza-r5-wheel-base-support" rel="noopener nofollow" target="_blank">모자 R5 안내</a>, <a href="https://eshop.thrustmaster.com/en_us/t598-us-playstation-pc.html" rel="noopener nofollow" target="_blank">트러스트마스터 T598</a>, <a href="https://support.logi.com/hc/ko/articles/360051040854-Logitech-G923-G29-G920-Driving-Force-Racing-Wheel-Game-Compatibility-List" rel="noopener nofollow" target="_blank">로지텍 게임 호환표</a>, <a href="https://solox.gg/logitech-rs50-review/" rel="noopener nofollow" target="_blank">RS50 리뷰</a>, <a href="https://nerdsnack.com/logitech-racing-wheels-compared/" rel="noopener nofollow" target="_blank">로지텍 휠 비교(2026-12-13)</a>. 실험: <a href="https://www.mdpi.com/1424-8220/25/13/3872" rel="noopener nofollow" target="_blank">Joyce 외, Sensors 2025, 25(13), 3872</a>(평균은 두 조건 모두 달린 사람 기준). 트랙매니아 숫자는 <a href="https://liquipedia.net/trackmania/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 기록을 저희가 직접 센 것입니다. 저희가 휠을 직접 타 보고 쓴 사용기가 아닙니다.</p>''')]
+
+
+GUIDES += [dict(slug='pubg-mobile-pro-phone-earphone-settings', field='game', kind='report', games=['pubgmobile', 'pubg'], slot='headset', date='2026-12-17', refs=[('hyunbin', ''), ('xzy', ''), ('tiz1', ''), ('soez', '')],
+    title='배그 모바일 프로 기종·이어폰·감도 — 농심 4명 설정값과 장비 살 순서',
+    desc='농심 레드포스 현빈·엑지·티지·쏘이지는 모두 아이폰 17 프로 맥스에 유선 이어폰을 씁니다. 네 명의 자이로 감도 전체, 화질·120프레임 설정, 세계 대회에서 나눠 주는 폰과 아이패드 금지 규정, 쿨러·골무가 필요한 사람, 자이로 감도 비교 계산기.',
+    kw='배그 모바일 프로 기종, 배그모바일 감도, 모배 감도, 모배 자이로 감도, 현빈 감도, 티지 감도, 엑지 감도, 쏘이지 감도, 배그모바일 120프레임, 배그모바일 아이패드 대회, 스마트폰 쿨러, 게이밍 골무, 모바일 게임 이어폰',
+    links=[['pro/streamer/hyunbin/', '현빈 장비·감도'], ['pro/streamer/xzy/', '엑지 장비·감도'], ['pro/streamer/tiz1/', '티지 장비·감도'], ['pro/streamer/soez/', '쏘이지 장비·감도'], ['report/pubg-pro-gear-list/', 'PC 배그 프로 장비·감도'], ['pro/tech/tablet-buying-guide/', '태블릿 고르는 법'], ['best/headset/', '프로 헤드셋·이어폰 순위']],
+    buys=[['유선 이어폰', '아즈라 아젤 에디션 G 3세대', '쏘이지 선수 제품 · 마이크 포함 · 쿠팡가 79,000원(12월 17일 가격 추적 사이트)', '아즈라 아젤 에디션 G 3세대 이어폰', '발소리를 또렷하게 듣고 싶은 사람'],
+          ['어댑터', '벨킨 3.5mm 오디오 + USB-C 충전', '이어폰과 충전기를 함께 연결 · 최대 60W', '벨킨 3.5mm 오디오 USB-C 충전 어댑터', '유선 이어폰을 끼고 충전하며 하는 사람'],
+          ['손가락 골무', '모바일 게임용 천 골무', '현빈·티지는 두 엄지에만 착용', '모바일 게임 손가락 골무', '손에 땀이 많아 화면이 뻑뻑한 사람'],
+          ['스마트폰', '아이폰 17 (256GB)', '애플 공식 1,450,000원(11월 19일) · 120Hz 화면', '아이폰 17 자급제', '프로 맥스 값이 부담인데 120프레임을 원하는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>폰을 바꾸기 전에 유선 이어폰과 설정부터 바꾸세요.</b> 농심 레드포스 배그 모바일 선수 네 명의 장비를 본인들이 나온 영상에서 확인했더니, 비싼 액세서리를 주렁주렁 단 사람은 없었습니다. 공통점은 네 가지입니다.</p>
+<table class="gtab"><tr><th>공통점</th><th>네 명 중</th><th>따라 할 값어치</th></tr>
+<tr><td><b>귀를 막는 유선 이어폰</b></td><td>4명</td><td><b>가장 큼.</b> 세계 대회 안내서도 유선만 허용</td></tr>
+<tr><td><b>화질은 낮게, 프레임은 120</b></td><td>4명(화질 칸은 3명 확인)</td><td><b>0원.</b> 지금 바로 가능</td></tr>
+<tr><td><b>자이로 항상 켜기</b></td><td>4명</td><td><b>0원.</b> 익숙해지는 데 시간이 걸림</td></tr>
+<tr><td><b>아이폰 17 프로 맥스</b></td><td>4명</td><td>120프레임이 안 되는 폰일 때만</td></tr></table>
+<p>농심은 2026년 국내 프로 대회(PMPS) 시즌 1과 2를 모두 우승했고, 12월 13일 끝난 세계 대회 PMGC 그랜드 파이널에서 4위를 했습니다. 우승팀 디플러스 기아 선수들의 기종은 본인 출처를 찾지 못해 싣지 않았습니다.</p>
+<h2>네 명의 장비</h2>
+<table class="gtab"><tr><th>선수</th><th>폰</th><th>이어폰</th><th>연결</th><th>확인한 날</th></tr>
+<tr><td><a href="/pro/streamer/hyunbin/"><b>현빈</b></a></td><td>아이폰 17 프로 맥스</td><td>슈어 AONIC 4</td><td>벨킨 독, 랜선</td><td>2026-11-11</td></tr>
+<tr><td><a href="/pro/streamer/xzy/"><b>엑지</b></a></td><td>아이폰 17 프로 맥스</td><td>슈어 AONIC 5</td><td>벨킨 독, 랜선, 어댑터</td><td>2026-07-23</td></tr>
+<tr><td><a href="/pro/streamer/tiz1/"><b>티지</b></a></td><td>아이폰 17 프로 맥스</td><td>슈어 AONIC 3</td><td>벨킨 어댑터</td><td>2026-07-31</td></tr>
+<tr><td><a href="/pro/streamer/soez/"><b>쏘이지</b></a></td><td>아이폰 17 프로 맥스</td><td>아즈라 아젤 GEN 3</td><td>벨킨 독, 랜선, 어댑터</td><td>2026-10-22</td></tr></table>
+<p>다른 팀 출신도 비슷합니다. 구독자 23만 명의 선수 오살은 영상 설명란에 기종을 적는데, 2025년 10월에는 아이폰 16 프로 맥스, 2026년 3월에는 아이폰 16 프로, 11월에는 아이폰 17 프로 맥스였습니다. <b>작은 폰으로 갔다가 다시 큰 폰으로 돌아온 셈</b>입니다. 이유는 밝히지 않았습니다.</p>
+<p class="mut">다섯 명은 모든 프로를 대표하는 숫자가 아닙니다. 특히 농심 네 명은 같은 팀이라 장비를 함께 맞췄을 수 있습니다. 또 이 장비는 설정 영상에서 공개한 개인 장비입니다.</p>
+<h2>정작 세계 대회에서는 폰을 나눠 준다</h2>
+<p>이 글을 쓰며 찾은 자료 중 가장 뜻밖이었던 것은 <b>2026년 배그 모바일 월드컵(PMWC) 선수 안내서</b>입니다. 7월 29일판에 이렇게 정해져 있습니다.</p>
+<table class="gtab"><tr><th>항목</th><th>안내서 내용</th></tr>
+<tr><td>폰</td><td><b>모든 선수에게 아너 매직7 프로를 지급.</b> 다른 기기로 바꿀 수 없고, 개인 장비는 서면 승인이 있어야 함</td></tr>
+<tr><td>이어폰</td><td>각자 준비하되 <b>3.5mm 유선</b>이어야 함</td></tr>
+<tr><td>인터넷</td><td><b>랜선이 기본</b>, 와이파이는 예비</td></tr></table>
+<p>이걸 보고 나면 선수들의 장비가 다르게 보입니다. <b>무대에 들고 올라갈 수 있는 것은 아이폰이 아니라 이어폰</b>입니다. 집에서도 랜선과 유선 이어폰을 쓰는 까닭을 선수들이 직접 설명하지는 않았지만, 대회 조건과 겹치는 것은 분명합니다. 12월 PMGC는 공식 게이밍폰이 레드매직 S11 프로라는 보도만 있고, 경기에 쓴 폰이 무엇이었는지는 확인하지 못했습니다.</p>
+<h2>네 명의 감도 전체</h2>
+<p>자이로는 폰을 기울여 조준하는 기능입니다. 설정 화면을 직접 보고 옮겼고, 현빈은 영상 설명란에 적힌 값입니다.</p>
+<h3>자이로 감도</h3>
+<table class="gtab"><tr><th>스코프</th><th>현빈</th><th>엑지</th><th>티지</th><th>쏘이지</th></tr>
+<tr><td>스코프 없음</td><td>232%</td><td>315%</td><td>400%</td><td>268%</td></tr>
+<tr><td>레드 도트·홀로그램</td><td>263%</td><td>340%</td><td>400%</td><td>278%</td></tr>
+<tr><td>2배율</td><td>263%</td><td>340%</td><td>400%</td><td>278%</td></tr>
+<tr><td>3배율</td><td>137%</td><td>274%</td><td>185%</td><td>142%</td></tr>
+<tr><td>4배율</td><td>143%</td><td>195%</td><td>165%</td><td>134%</td></tr>
+<tr><td>6배율</td><td>120%</td><td>90%</td><td>103%</td><td>90%</td></tr>
+<tr><td>8배율</td><td>110%</td><td>80%</td><td>91%</td><td>58%</td></tr></table>
+<h3>손가락 시점 감도(렌즈)</h3>
+<table class="gtab"><tr><th>스코프</th><th>현빈</th><th>엑지</th><th>티지</th><th>쏘이지</th></tr>
+<tr><td>스코프 없음</td><td>35%</td><td>35%</td><td>65%</td><td>92%</td></tr>
+<tr><td>레드 도트·홀로그램</td><td>12%</td><td>14%</td><td>35%</td><td>12%</td></tr>
+<tr><td>2배율</td><td>12%</td><td>11%</td><td>25%</td><td>12%</td></tr>
+<tr><td>3배율</td><td>8%</td><td>6%</td><td>15%</td><td>6%</td></tr>
+<tr><td>4배율</td><td>6%</td><td>4%</td><td>13%</td><td>6%</td></tr>
+<tr><td>6배율</td><td>5%</td><td>4%</td><td>9%</td><td>3%</td></tr></table>
+<p>숫자보다 <b>모양</b>을 보세요. 네 명 모두 자이로는 높고 손가락 감도는 낮습니다. 큰 움직임과 조준을 폰 기울이기로 하고, 엄지는 조금만 거든다는 뜻입니다. 그리고 2배율에서 3배율로 넘어갈 때 자이로를 뚝 떨어뜨립니다. 쏘이지는 278%에서 142%로 절반이 됩니다.</p>
+<h3>그대로 베끼면 안 되는 이유</h3>
+<p><b>현빈은 7월에 자이로가 400%였는데 11월에는 232%입니다.</b> 같은 사람, 같은 기종인데 넉 달 만에 42% 낮췄습니다. 영상에서도 매일 아침 한 시간 이상 훈련장에서 감도를 고친다며 참고만 하라고 합니다. 같은 팀 안에서도 티지와 현빈은 1.7배 차이가 납니다. 처음 자이로를 켠다면 네 명 중 낮은 쪽인 <b>230~270%를 출발점</b>으로 삼되, 초보자에게 맞다고 증명된 값은 아닙니다. 연사할 때 총이 위로 튀면 10~20%씩 올리고 조준이 떨리면 내리세요.</p>
+<h2>내 자이로 감도와 비교하기</h2>
+<div class="armchk"><label>내 자이로 감도(%) <input id="mg" type="number" min="1" max="400" step="1" value="300" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>스코프 <select id="ms" style="font-size:16px"><option value="0">스코프 없음</option><option value="1">레드 도트·2배율</option><option value="2">3배율</option><option value="3">4배율</option><option value="4">6배율</option></select></label><div id="mo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},D=[['현빈',232,263,137,143,120],['엑지',315,340,274,195,90],['티지',400,400,185,165,103],['쏘이지',268,278,142,134,90]];function k(){var v=+g('mg').value,s=+g('ms').value,o=g('mo');if(!(v>=1&&v<=400)){o.innerHTML='<p>1~400 사이로 넣어 주세요.</p>';return}o.innerHTML='<p>선수가 폰을 <b>10도</b> 기울여 돌리는 만큼 돌리려면, 나는 이만큼 기울여야 합니다.</p><ul>'+D.map(function(d){var p=d[s+1],a=10*p/v;return '<li>'+d[0]+'('+p+'%): <b>'+a.toFixed(1)+'도</b> '+(a>11?'— 내 감도가 더 낮음':a<9?'— 내 감도가 더 높음':'— 거의 같음')+'</li>'}).join('')+'</ul>'}['mg','ms'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<p class="mut">감도와 회전량이 비례한다고 보고 단순히 나눈 값입니다. 폰 기종과 자이로 센서, 프레임에 따라 실제 느낌은 다릅니다.</p>
+<h2>화면 설정: 비싼 폰으로 화질은 가장 낮게</h2>
+<table class="gtab"><tr><th>항목</th><th>네 명의 설정</th></tr>
+<tr><td>그래픽 퀄리티</td><td><b>매우 원활</b>(가장 낮은 칸) — 엑지·티지·쏘이지. 현빈은 이 칸이 영상에 안 보임</td></tr>
+<tr><td>FPS 설정</td><td><b>울트라 익스트림, 120</b> — 네 명 모두</td></tr>
+<tr><td>안티 앨리어싱</td><td>끄기. 엑지만 4배로 켬</td></tr>
+<tr><td>발사 시 자이로 감도</td><td>끄기 — 네 명 모두(쏘는 중에도 같은 감도를 쓴다는 뜻)</td></tr></table>
+<p>200만 원 안팎의 폰을 사서 그림은 가장 거칠게 둡니다. 이들에게 비싼 폰은 예쁜 화면이 아니라 <b>120프레임을 오래 지키기 위한 값</b>이라고 볼 수 있습니다. 다만 표의 120은 설정값입니다. 경기 내내 실제로 120이 나오는지 잰 숫자는 아닙니다.</p>
+<h2>폰을 바꿔야 한다면</h2>
+<p>기준은 하나입니다. <b>게임 설정에 '울트라 익스트림'이 나오는가.</b> 2026년 5월 4.4 업데이트 안내에는 120Hz 화면을 가진 아이폰이 업데이트 뒤 120프레임을 지원한다고 나옵니다. 다만 8월에 나온 해외 정리 목록은 프로가 아닌 일반 아이폰을 여전히 빼고 있어 자료가 엇갈립니다. 일반 모델을 산다면 <b>친구 폰이나 매장에서 설정 화면을 먼저 확인</b>하세요.</p>
+<table class="gtab"><tr><th>폰</th><th>애플 공식 값</th><th>이런 사람</th></tr>
+<tr><td><b>아이폰 17</b> 256GB</td><td>1,450,000원</td><td>120프레임이 목표이고 값을 아끼고 싶은 사람</td></tr>
+<tr><td><b>아이폰 18 프로</b> 256GB</td><td>1,990,000원</td><td>하루 몇 시간씩 하고 한 손에 덜 부담되는 크기를 원하는 사람</td></tr>
+<tr><td><b>아이폰 18 프로 맥스</b> 256GB</td><td>2,190,000원</td><td>선수들처럼 큰 화면에서 네 손가락 이상 쓰는 사람</td></tr>
+<tr><td>아이폰 17 프로·프로 맥스</td><td>공식 판매 끝남</td><td>남은 재고나 중고뿐. 새 제품 값이 18 프로와 비슷하면 살 이유가 없음</td></tr>
+<tr><td>아이폰 17e</td><td>1,150,000원</td><td>60프레임이면 충분한 사람만. 화면이 120Hz가 아님</td></tr></table>
+<p>120프레임 말고도 <b>무게와 배터리</b>를 보세요. 자이로는 폰을 들고 계속 기울이는 조작이라, 큰 폰은 화면이 넓은 대신 손목이 빨리 지칩니다. 매장에서 2~3분 들고 기울여 보면 바로 압니다.</p>
+<p class="mut">값은 2026년 11월 19일(17e는 10월 11일) 확인한 자료 기준입니다. 갤럭시는 S23·S24·S25 시리즈가 저희가 본 해외 120프레임 목록에 공통으로 있고, S26 울트라는 그중 두 곳에 있습니다. 크래프톤이 모든 기종을 적은 공식 목록은 찾지 못했습니다.</p>
+<p>오래 할수록 성능이 떨어지는 정도도 봐야 합니다. 톰스가이드가 2025년 9월 20분 동안 부하를 준 시험에서 <b>아이폰 17 프로 맥스는 처음 성능의 65.2%</b>를 지켰고, 아이폰 16 프로 맥스는 54.7%, 갤럭시 S25 울트라는 49.3%였습니다. 배그 모바일이 아니라 그래픽 시험 프로그램 결과이고, 안정성이 낮다고 실제 게임이 끊긴다는 뜻은 아닙니다.</p>
+<h2>아이패드는 대회에서 못 쓴다</h2>
+<p>화면이 큰 아이패드가 유리하다는 말이 많습니다. 적을 크게 볼 수 있는 것은 맞지만, <b>2026년 국제 예선(PMCL 와일드카드 가을) 규정 4.10은 iOS·안드로이드 폰만 허용하고 태블릿과 아이패드를 금지</b>합니다. 같은 조항은 매크로와 트리거 버튼 기능도 막고, 예로 로그폰 8과 레드매직 9의 에어 트리거를 들었습니다.</p>
+<p>2026년 1월판 공식 경기 규정(1.7.0) 4.1은 한 걸음 더 나갑니다. 운영진 승인 없이는 <b>어댑터, 컨트롤러, 블루투스 키보드·마우스 같은 주변기기를 쓸 수 없습니다.</b> 이 글의 어댑터나 쿨러, 골무도 대회에서는 먼저 물어봐야 합니다. 국내 대회 규정 원문은 확인하지 못했으니, 나갈 대회의 안내문을 꼭 따로 보세요.</p>
+<p>정리하면 <b>대회를 꿈꾼다면 처음부터 폰으로</b>, 친구들과 즐기는 정도라면 이미 있는 태블릿으로 충분합니다. 태블릿에서 익힌 손가락 배치와 감도는 폰으로 옮기면 다시 맞춰야 합니다.</p>
+<h2>액세서리, 정말 필요한 사람만</h2>
+<h3>유선 이어폰: 가장 먼저</h3>
+<p>네 명 모두 유선입니다. 일반 블루투스는 소리가 대체로 0.1초 넘게 늦는 것으로 알려져 있고, 총소리와 발소리로 방향을 잡는 게임에서는 그 차이가 큽니다. PC 프로들도 비슷해서, 저희가 모은 헤드셋·이어폰 기록 6,025건 가운데 슈어 이어폰이 56건이고 그중 45건이 입문형인 215 계열입니다. <b>대회까지 생각한다면 USB-C 전용이 아니라 3.5mm 플러그가 있는 제품</b>을 사고, 폰에는 젠더로 연결하세요. <b>AONIC 3~5까지 갈 필요 없이 SE215나 아즈라 아젤이면 시작하기 충분합니다.</b> AONIC 4는 저희가 확인한 국내 매장에서 515,000원에 품절이었습니다. 커널형은 귀를 꽉 막으니 볼륨을 평소보다 낮추고, 한 시간마다 빼서 귀를 쉬게 하세요. 발소리를 들으려고 소리를 키우다 귀를 다치기 쉽습니다.</p>
+<h3>어댑터: 충전하면서 할 때만</h3>
+<p>아이폰 15부터는 단자가 USB-C 하나뿐입니다. 이어폰만 꽂을 거면 작은 USB-C 이어폰 젠더로 충분하고, <b>충전과 이어폰을 같이 쓸 때</b> 벨킨 같은 2구 어댑터가 필요합니다. 농심 영상 설명란에는 '듀얼 라이트닝 어댑터'라고 적혀 있지만 아이폰 17에는 라이트닝 단자가 없으니, 그대로 검색해 예전 제품을 사지 마세요. 이름에 <b>USB-C</b>가 있는지 보세요.</p>
+<h3>랜선 연결: 와이파이가 불안할 때만</h3>
+<p>세 명은 폰에 랜선을 꽂습니다. 아이폰 15부터 USB-C 이더넷 어댑터가 됩니다. 선수들이 쓰는 벨킨 11-in-1 독은 노트북용 큰 제품이라 폰만 쓸 거라면 과합니다. <b>작은 USB-C 기가비트 어댑터</b>로 먼저 해 보세요. 집 공유기 5GHz 와이파이에서 핑이 안정적이면 이것도 필요 없습니다. 랜선은 <b>집 안 와이파이 문제만</b> 고쳐 줍니다. 게임 서버나 인터넷 회선이 느린 것은 그대로입니다. 단자가 하나라 랜 어댑터를 꽂으면 충전과 이어폰 자리가 없어지니, 함께 쓰려면 충전 입력과 3.5mm 단자가 다 있는 독인지 확인하세요.</p>
+<h3>손가락 골무: 땀이 나는 사람만</h3>
+<p>손이 찍힌 영상을 보면 <b>현빈과 티지 모두 두 엄지에만</b> 검은 천 골무를 낍니다. 위쪽을 누르는 검지는 맨손입니다. 화면을 계속 문지르는 손가락에만 쓴 셈입니다. 검지로도 시점을 돌리는 배치라면 개수가 달라질 수 있습니다. 땀이 안 나면 맨손이 더 나을 수 있고, 올이 풀리면 터치가 끊기는 소모품입니다.</p>
+<h3>쿨러: 프로 손에는 없었다</h3>
+<p>의외로 저희가 확인한 손 화면에서는 <b>두 선수 모두 폰 뒤에 쿨러를 붙이지 않았습니다.</b> 설명란 장비 목록에도 없습니다(촬영하지 않을 때 쓰는지는 알 수 없습니다).</p>
+<p>효과가 없다는 말은 아닙니다. 한 해외 매체가 레드매직 쿨러 8 프로를 한 시간씩 시험한 결과입니다.</p>
+<table class="gtab"><tr><th>게임</th><th>폰</th><th>쿨러 없이</th><th>쿨러 달고</th></tr>
+<tr><td>원신</td><td>아이쿠 15</td><td>42도, 60 → 50프레임</td><td>27도, 60프레임 유지</td></tr>
+<tr><td>포트나이트</td><td>아이폰 17 프로 맥스</td><td>40도, 60프레임 유지</td><td>29도, 60프레임 유지</td></tr></table>
+<p>폰은 확실히 시원해지지만, <b>원래 프레임이 안 떨어지던 게임에서는 프레임이 그대로</b>였습니다. 60프레임 시험이라 배그 모바일 120프레임에서는 결과가 다를 수 있습니다. 그러니 먼저 30분쯤 해 보고 프레임이 떨어지거나 화면이 어두워지는지 보세요. 그때 사도 늦지 않습니다. 이 쿨러는 무게가 113g이고 따로 전원을 꽂아야 해서, 자이로로 폰을 계속 기울이는 사람에게는 선과 무게가 방해가 됩니다. 습한 날 너무 차갑게 식히면 이슬이 맺힐 수 있는 것도 단점입니다.</p>
+<h2>나는 무엇부터 사야 하나</h2>
+<div class="armchk"><label>지금 쓰는 기기 <select id="pa" style="font-size:16px"><option value="y">120프레임이 되는 폰</option><option value="n">120프레임이 안 되는 폰</option><option value="t">태블릿</option></select></label> <label>목표 <select id="pb" style="font-size:16px"><option value="f">친구와 즐기기</option><option value="c">대회·상위 랭크</option></select></label> <label>가장 불편한 것 <select id="pc" style="font-size:16px"><option value="s">발소리가 안 들림</option><option value="w">손에 땀, 화면이 뻑뻑함</option><option value="h">뜨겁고 프레임이 떨어짐</option><option value="p">핑이 튐</option></select></label><div id="po" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var a=g('pa').value,b=g('pb').value,c=g('pc').value,L=['화질 <b>매우 원활</b>, 프레임은 고를 수 있는 가장 높은 값으로 바꾸기(0원)'];L.push({s:'<b>유선 이어폰</b>. 블루투스를 쓰고 있었다면 가장 크게 달라집니다',w:'<b>손가락 골무</b>를 두 엄지에만. 그전에 화면 보호필름이 닳았는지 확인',h:'케이스를 벗기고 충전을 멈춘 채 30분 해 보기 → 그래도 떨어지면 <b>쿨러</b>',p:'공유기 가까이에서 5GHz로 연결해 보기 → 그래도 튀면 <b>USB-C 기가비트 랜 어댑터</b>'}[c]);if(c!='s')L.push('아직 블루투스 이어폰이라면 <b>유선 이어폰</b>');if(b=='c'&&a=='t')L.push('<b>폰으로 옮기기.</b> 국제 대회 규정은 태블릿을 금지합니다');else if(b=='c'&&a=='n')L.push('<b>120프레임이 되는 폰.</b> 설정에 울트라 익스트림이 나오는지 사기 전에 확인');else if(a=='n')L.push('폰은 바꿀 때가 됐을 때 120Hz 화면 모델로. 지금 게임 때문에 살 필요는 없습니다');g('po').innerHTML='<ol>'+L.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ol>'}['pa','pb','pc'].forEach(function(i){g(i).addEventListener('change',k)});k()})()</script>
+<h2>자주 묻는 질문</h2>
+<h3>갤럭시로는 프로가 될 수 없나요?</h3>
+<p>그렇지 않습니다. 2026년 월드컵은 안드로이드 폰인 아너 매직7 프로로 치르도록 정해져 있었습니다. 규정도 iOS와 안드로이드를 모두 허용합니다. 저희가 본인 출처로 확인한 다섯 명이 아이폰이었을 뿐이고, 안드로이드를 쓰는 프로가 없다는 뜻이 아닙니다. 이미 120프레임이 나오는 갤럭시가 있다면 바꿀 이유가 없습니다.</p>
+<h3>감도 코드를 넣으면 되나요?</h3>
+<p>농심 채널은 일부 영상의 고정 댓글에 코드를 올립니다. 하지만 10월 영상에서는 선수들이 계속 조금씩 바꾸기 때문에 코드를 공개하지 않는다고 했습니다. 코드를 넣더라도 폰 크기가 다르면 버튼 위치와 느낌이 달라집니다.</p>
+<h3>에어 트리거가 달린 게이밍폰은요?</h3>
+<p>혼자 즐길 때는 편합니다. 대회에서는 위 규정처럼 트리거 기능을 쓸 수 없으니, 그 기능 때문에 비싼 게이밍폰을 사는 것은 말리고 싶습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 선수 영상(농심 레드포스 배그 모바일팀 채널 '잔치'): <a href="https://www.youtube.com/watch?v=3_aL2nV839c" rel="noopener nofollow" target="_blank">현빈(2026-11-11)</a>, <a href="https://www.youtube.com/watch?v=fUBBf_fsmRs" rel="noopener nofollow" target="_blank">현빈(2026-07-22)</a>, <a href="https://www.youtube.com/watch?v=RwcpzpvyCa0" rel="noopener nofollow" target="_blank">엑지(2026-07-23)</a>, <a href="https://www.youtube.com/watch?v=p_-Z0ZvRQUM" rel="noopener nofollow" target="_blank">티지(2026-07-31)</a>, <a href="https://www.youtube.com/watch?v=wftAlwAe5Lc" rel="noopener nofollow" target="_blank">쏘이지(2026-10-22)</a>. 오살: <a href="https://www.youtube.com/watch?v=TTBtt3E8HKc" rel="noopener nofollow" target="_blank">2025-10</a>, <a href="https://www.youtube.com/watch?v=U15lNjt2ul8" rel="noopener nofollow" target="_blank">2026-03</a>, <a href="https://www.youtube.com/watch?v=C3AAMscJ8n0" rel="noopener nofollow" target="_blank">2026-11</a>. 대회: <a href="https://www.apnews.kr/news/articleView.html?idxno=3052202" rel="noopener nofollow" target="_blank">AP신문 PMPS 시즌 2(2026-10-19)</a>, <a href="https://www.playforum.net/news/articleView.html?idxno=636136" rel="noopener nofollow" target="_blank">플레이포럼 PMGC 결과(2026-12-14)</a>, <a href="https://worldesportsplanet.com/the-official-mobile-of-pmgc-2026-redmagic-s11-pro/" rel="noopener nofollow" target="_blank">PMGC 공식 폰 보도</a>. 규정: <a href="https://liquipedia.net/commons/images/6/61/2026_PMCL_WC_Fall_Rulebook.pdf" rel="noopener nofollow" target="_blank">2026 PMCL 와일드카드 가을 규정집</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/PUBG_MOBILE_World_Cup_at_EWC_26_Player_Handbook_2c30c6fd59.pdf" rel="noopener nofollow" target="_blank">PMWC 2026 선수 안내서(2026-07-29)</a>, <a href="https://esports.pubgmobile.com/static/doc/Competition_Rulebook_PUBGM_-_Version_1.7.0.pdf" rel="noopener nofollow" target="_blank">공식 경기 규정 1.7.0(2026-01-30)</a>. 120프레임: <a href="https://gamuters.com/gaming/pubg/pubg-mobile-4-4-patch-notes/" rel="noopener nofollow" target="_blank">4.4 업데이트 안내 정리(2026-05)</a>, <a href="https://mobilesbazzar.com/120-fps-supported-devices-list-for-pubg-mobile/" rel="noopener nofollow" target="_blank">지원 기종 목록(2026-08-01)</a>, <a href="https://www.insidesport.in/bgmi/bgmi-120-fps-supported-devices-2026-is-your-device-on-the-list/" rel="noopener nofollow" target="_blank">인사이드스포츠(2026-02-18)</a>. 값: <a href="https://devicenotes.com/blog/apple-price-list-korea-2026/" rel="noopener nofollow" target="_blank">애플 한국 가격 정리(2026-11-19)</a>, <a href="https://wikidocs.net/blog/@openwiki/33110/" rel="noopener nofollow" target="_blank">아이폰 17 가격 정리(2026-10-11)</a>, <a href="https://fallcent.com/product/MZZC2JhmCQlSxHaGbvO7dwFnBDKLYEzf/" rel="noopener nofollow" target="_blank">아즈라 아젤 가격(2026-12-17)</a>. 시험: <a href="https://www.tomsguide.com/phones/iphones/iphone-17-pro-max-endurance-tested-does-the-new-design-actually-improve-performance" rel="noopener nofollow" target="_blank">톰스가이드(2025-09-17)</a>, <a href="https://questreviewcenter.com/product-reviews/redmagic-cooler-8-pro-keeps-phones-cooler-and-steadier-through-demanding-games/" rel="noopener nofollow" target="_blank">레드매직 쿨러 8 프로 시험(2026-10-22)</a>. 연결: <a href="https://www.belkin.com/p/3.5mm-audio-plus-usb-c-charge-adapter/NPA004btBK.html" rel="noopener nofollow" target="_blank">벨킨 어댑터</a>, <a href="https://www.macrumors.com/2023/09/22/iphone-15-usb-c-to-ethernet/" rel="noopener nofollow" target="_blank">맥루머스 아이폰 유선 인터넷</a>. 이어폰 집계는 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 기록을 저희가 직접 센 것입니다. 저희가 이 장비를 직접 써 보고 쓴 사용기가 아닙니다.</p>''')]
