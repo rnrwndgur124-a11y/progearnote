@@ -4169,3 +4169,116 @@ GUIDES += [dict(slug='lgg-saturn-pro-vs-artisan-zero', field='game', kind='compa
 <p>두 제품 모두 4mm로 더 얇습니다. QcK Heavy와의 차이는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>에 자세히 적었습니다. 3만 원 안쪽에서 찾는다면 <a href="/report/mousepad-by-budget/">예산별 마우스패드 비교</a>를, 크기부터 정하려면 <a href="/report/valorant-mousepad-by-sensitivity/">발로란트 감도별 마우스패드</a>를 먼저 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 사용 비율과 감도: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있습니다. 인수와 이름 변경: <a href="https://www.pulsar.gg/blogs/news/pulsar-lgg-acquisition" rel="noopener nofollow" target="_blank">펄사 인수 발표(2025-07-09)</a>, <a href="https://www.pulsar.gg/blogs/news/pulsar-es-mousepad" rel="noopener nofollow" target="_blank">eS 패드 발표(2025-11-13)</a>. 사양과 값: <a href="https://pulsargg.kr/product/detail.html?product_no=1850" rel="noopener nofollow" target="_blank">펄사 한국 공식몰</a>, <a href="https://kr.pulsar.gg/collections/mouse-pad" rel="noopener nofollow" target="_blank">펄사 마우스패드 목록</a>, <a href="https://eu.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm" rel="noopener nofollow" target="_blank">펄사 유럽</a>, <a href="https://us.maxgaming.com/us/mousepads/artisan-fx-zero-soft-xl-tenz-red" rel="noopener nofollow" target="_blank">맥스게이밍(달러 값)</a>, <a href="https://www.musinsa.com/products/5728490" rel="noopener nofollow" target="_blank">무신사</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1298701" rel="noopener nofollow" target="_blank">컴퓨존</a>, <a href="https://artisan-jp.com/global/ninja-fx-zero-tenz-red" rel="noopener nofollow" target="_blank">아티산 텐즈 레드</a>, <a href="https://www.gdm.or.jp/crew/2026/0522/635551" rel="noopener nofollow" target="_blank">엘미타주 아키하바라(2026-05-22)</a>. 평가: 프로세팅스 <a href="https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review" rel="noopener nofollow" target="_blank">새턴 프로</a> · <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">제로</a> · <a href="https://prosettings.net/reviews/pulsar-es-jupiter-pro/" rel="noopener nofollow" target="_blank">주피터 프로</a>. 쿠팡 값은 파트너스 공식 조회 결과(12월 16일)입니다. 직접 만져 보고 쓴 사용기가 아니라 자료를 모아 비교한 글입니다.</p>''')]
+
+# ---- 레이싱 휠 고르는 법 (2026-12-17, 노릴 말: 레이싱 휠 추천, 심레이싱 장비) 트랙매니아 숫자: tools/report_sim.py ----
+GUIDES += [dict(slug='racing-wheel-guide', field='game', kind='report', games=['trackmania', 'simracing'], slot='controller', date='2026-12-17', refs=[('kimyoungchan', ''), ('hyeongdok', ''), ('sneu', ''), ('bangkooseok', '')],
+    title='레이싱 휠 추천 — 아시안게임 동메달리스트 장비와 입문자가 살 순서',
+    desc='그란 투리스모 7 아시안게임 동메달 김영찬 선수의 휠·페달, 국가대표 선발전에 쓰인 로지텍 RS50 조합, 심레이싱 유튜버 3명의 장비를 확인했습니다. G29·G923·RS50·T598·모자 비교, 플스 호환 주의점, 로드셀 페달 실험, 휠 고르기와 시야각 계산기.',
+    kw='레이싱 휠 추천, 심레이싱 장비, 레이싱 휠 입문, 로지텍 G29, 로지텍 G923, 로지텍 RS50, 그란투리스모7 휠, 김영찬 휠, 파나텍 DD 익스트림, 모자 R3, 로드셀 페달, 심레이싱 FOV',
+    links=[['pro/streamer/kimyoungchan/', '김영찬 선수 장비'], ['pro/streamer/hyeongdok/', '형독 장비'], ['pro/streamer/sneu/', '사는이유 장비'], ['pro/streamer/bangkooseok/', '방구석레이싱 장비'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러'], ['pro/desk/office-chair-guide/', '의자 고르는 법'], ['report/pro-monitor-refresh-rate-size/', '모니터 주사율·크기']],
+    buys=[['레이싱 휠 · 입문', '로지텍 G29', '페달 3개 포함 · PS5·PS4·PC용 · 공식몰 할인가 359,000원(2026-12-16)', '로지텍 G29 레이싱휠', '계속할지 모르겠고 책상에 물려 쓸 사람'],
+          ['레이싱 휠 · 다이렉트 드라이브', '로지텍 RS50 시스템', '8Nm · 페달 별매 · PS5·PC · 국가대표 선발전에 쓰인 휠 · 공식몰 999,000원', '로지텍 RS50 레이싱휠', '플스로 오래 탈 생각이 확실한 사람'],
+          ['페달 · 로드셀', '로지텍 RS 페달', '브레이크 75kg 로드셀 · 클러치 별매 · 공식몰 219,000원', '로지텍 RS 레이싱 페달', 'RS50을 사면서 페달이 없는 사람'],
+          ['레이싱 휠 · PC', 'MOZA R3', '3.9Nm 다이렉트 드라이브 · 휠·페달 묶음 · 플레이스테이션에서는 안 됨', 'MOZA R3 레이싱휠', 'PC나 엑스박스로만 즐길 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>처음이라면 휠보다 '어느 기기로 할 것인가'를 먼저 정하세요.</b> 플레이스테이션에서 되는 휠과 안 되는 휠이 갈리고, 나중에 바꿀 수 없는 제품이 많습니다. 그다음은 이 표대로 고르면 크게 틀리지 않습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>드는 돈</th></tr>
+<tr><td>계속할지 아직 모르겠다</td><td><b>로지텍 G29</b> (페달 포함)</td><td>약 36만 원</td></tr>
+<tr><td>PC로만 한다, 힘 좋은 휠을 싸게</td><td><b>모자 R3·R5 묶음</b></td><td>40만 원대부터</td></tr>
+<tr><td>플스로 오래 탈 생각이다</td><td><b>로지텍 RS50 + RS 페달</b></td><td>약 122만 원</td></tr>
+<tr><td>그란 투리스모 7을 고급 장비로 (대회에 꼭 필요한 것은 아님)</td><td><b>파나텍 GT DD 익스트림 + CSL 페달</b></td><td>약 212만 원</td></tr>
+<tr><td>트랙매니아·아케이드 레이싱</td><td><b>휠 말고 패드</b></td><td>있는 패드로 충분</td></tr></table>
+<p class="mut">가격은 2026년 12월 16~17일 로지텍 공식몰과 지티기어 표시가 기준이고, 거치대는 뺀 값입니다.</p>
+<p>이 글을 쓰면서 가장 놀란 점은 따로 있습니다. <b>아시안게임 메달리스트는 플레이스테이션 4와 직접 만든 거치대로 연습했고, 심레이싱 9년 차 유튜버는 입문용 G29를 6년 썼습니다.</b></p>
+<h2>아시안게임 동메달리스트는 무엇으로 연습했나</h2>
+<p>2026년 9월 23일, 아이치·나고야 아시안게임 그란 투리스모 7 종목에서 김영찬 선수가 동메달을 땄습니다. 이번 대회 한국 e스포츠의 첫 메달입니다. 실제 자동차 경주에도 나가는 현역 선수이기도 합니다. 대회 두 달 전, 유튜버 형독이 그의 방을 찾아가 장비를 바꿔 주는 영상을 찍었고 여기에 장비가 그대로 나옵니다.</p>
+<table class="gtab"><tr><th></th><th>방에 있던 것</th><th>2026년 7월에 새로 단 것</th></tr>
+<tr><td><b>휠 힘</b></td><td>시뮤큐브 스포츠, 17Nm</td><td>파나텍 GT DD 익스트림, 18Nm</td></tr>
+<tr><td><b>페달</b></td><td>로드셀 방식을 써 봤음</td><td>파나텍 CSL, <b>로드셀 없는 기본형</b> + 넓은 발판</td></tr>
+<tr><td><b>거치대</b></td><td colspan="2">알루미늄 프로파일로 직접 만든 것</td></tr>
+<tr><td><b>게임기</b></td><td colspan="2"><b>플레이스테이션 4</b></td></tr></table>
+<p><b>국가대표가 플스4로 연습하고 있었습니다.</b> 찾아간 형독도 로딩 화면을 보고 놀랍니다. 휠과 페달은 파나텍이 협찬했습니다. 형독은 대회에서 파나텍 제품을 쓴다고 해서 같은 조건으로 연습할 수 있게 목록을 맞췄다고 설명합니다. 다만 저희는 대회 조직위가 낸 공식 장비 목록은 찾지 못했습니다. 위 표는 <b>7월의 개인 연습 장비</b>이고, 경기장에서 쓴 장비가 똑같았는지는 확인되지 않았습니다.</p>
+<h3>따라 할 만한 설정 하나</h3>
+<p>김영찬 선수는 <b>휠 본체의 힘은 최대로 두고, 게임 안에서 줄인다</b>고 말합니다. 반대로 본체를 약하게 해 놓고 게임에서 올리면 큰 힘이 잘려서(클리핑) 타이어가 미끄러지는 느낌이 사라진다는 것이 이유입니다. 18Nm 휠이면 손목을 다칠 수 있으니, 처음에는 게임 안의 값을 아주 낮게 놓고 조금씩 올리세요.</p>
+<h2>국가대표 선발전에 쓰인 조합은 살 수 있는 물건이었다</h2>
+<p>2026년 5월 8일 열린 국가대표 선발전의 공식 장비는 '현대 N 레이싱 시뮬레이터'였습니다. 이름은 거창하지만 속을 보면 이렇습니다.</p>
+<table class="gtab"><tr><th>부품</th><th>제품</th><th>따로 사면</th></tr>
+<tr><td>휠</td><td>로지텍 RS50 시스템 (8Nm)</td><td>999,000원</td></tr>
+<tr><td>페달</td><td>로지텍 RS 페달 (브레이크 75kg 로드셀)</td><td>219,000원</td></tr>
+<tr><td>거치대</td><td>넥스트 레벨 레이싱 GT 엘리트 라이트 (현대 N 디자인)</td><td>디자인이 달라 값 비교 안 함</td></tr>
+<tr><td>게임기·게임</td><td>플레이스테이션 5, 그란 투리스모 7</td><td>-</td></tr></table>
+<p>휠과 페달만 보면 <b>121만 8,000원</b>입니다. 11월 지스타에서 열린 현대 N 버추얼컵 결승도 같은 시뮬레이터로 치렀습니다. 즉 국내에서 실력을 겨루는 데 8Nm면 모자라지 않았다는 뜻입니다. 20Nm가 넘는 휠은 입문자가 욕심낼 물건이 아닙니다.</p>
+<h2>입문 휠 한눈에 비교</h2>
+<table class="gtab"><tr><th>제품</th><th>힘</th><th>페달</th><th>되는 기기</th><th>국내 값</th></tr>
+<tr><td><b>로지텍 G29</b></td><td>약 2.2Nm, 기어 방식</td><td>3개 포함</td><td>PS5·PS4·PC</td><td>479,000 → 359,000원</td></tr>
+<tr><td><b>로지텍 G923</b></td><td>약 2.3Nm, 기어 방식</td><td>3개 포함</td><td>플스용·엑스박스용이 따로 있음</td><td>599,000원</td></tr>
+<tr><td><b>모자 R3</b></td><td>3.9Nm, 다이렉트</td><td>포함(홀 센서)</td><td>PC, 엑스박스용 별도</td><td>40만 원대부터</td></tr>
+<tr><td><b>모자 R5</b></td><td>5.5Nm, 다이렉트</td><td>포함(홀 센서)</td><td>PC</td><td>매장마다 다름</td></tr>
+<tr><td><b>트러스트마스터 T598</b></td><td>5Nm, 다이렉트</td><td>2개 포함 구성</td><td>플스용·엑스박스용이 따로 있음</td><td>쿠폰가 약 70만 원</td></tr>
+<tr><td><b>로지텍 RS50</b></td><td>8Nm, 다이렉트</td><td><b>별매</b></td><td>PS5·PS4·PC</td><td>999,000원</td></tr></table>
+<p class="mut">Nm은 핸들이 손을 돌리는 힘입니다. 제조사마다 순간 최대값을 적기도 하고 계속 낼 수 있는 값을 적기도 해서, 숫자 1~2 차이는 비교 근거로 삼지 마세요(T598은 계속 5Nm에 순간 10Nm, 파나텍 18Nm는 유지 토크). '다이렉트'는 모터 축에 핸들을 바로 다는 방식이라 기어가 맞물리는 걸림과 소음이 적습니다. G29와 G923의 힘은 공식 자료가 아니라 해외 비교 글의 값입니다.</p>
+<h3>G923을 24만 원 더 주고 살 이유가 있나</h3>
+<p><b>지금 값이면 대부분은 G29면 됩니다.</b> 두 제품은 기어 방식이고 힘도 거의 같습니다. G923에는 엔진 떨림을 손에 전하는 트루포스가 있지만, 지원하는 게임에서만 켜집니다. 24만 원을 아껴 거치대에 쓰는 편이 랩타임에는 더 도움이 됩니다.</p>
+<h3>RS50은 '휠만' 99만 9,000원입니다</h3>
+<p>상자에 페달이 없습니다. 페달값 21만 9,000원을 처음부터 더해서 비교하세요. 가지고 있는 G29 페달을 이어 쓰고 싶다면 별도 부품인 '레이싱 어댑터'(공식몰 59,000원)로 연결되는지 로지텍에 먼저 물어보세요. RS50 <b>시스템</b>에는 책상 고정 장치가 들어 있지만, 베이스만 따로 산 경우에는 없습니다. 클러치 페달도 별매라 수동 변속 차를 몰려면 또 사야 합니다.</p>
+<h2>가장 비싼 실수: 플스에서 안 되는 휠</h2>
+<ul><li><b>모자 R3·R5:</b> 모자 공식 안내는 R5 묶음이 플레이스테이션에서 되지 않는다고 적고 있습니다. 최근 'R5S PRO'처럼 플스용이 따로 나왔으니(지티기어 689,000원), 상품 이름에 <b>PS5</b>가 있는지 보세요.</li>
+<li><b>시뮤큐브·심매직:</b> 국내 심레이싱 유튜버들이 즐겨 쓰지만 PC용 제품입니다. 그란 투리스모를 하려고 사면 안 됩니다.</li>
+<li><b>로지텍 RS50:</b> 나중에 엑스박스용 부품을 사서 엑스박스에서 쓸 수는 있지만, PC 전용을 사서 플스용으로 바꿀 수는 없다는 것이 해외 리뷰의 설명입니다. 조금이라도 플스로 할 생각이 있으면 처음부터 플스용을 사세요.</li>
+<li><b>로지텍 G920:</b> G29와 생김새가 비슷하지만 엑스박스·PC용입니다. 중고로 살 때 특히 헷갈립니다.</li></ul>
+<p>게임도 봐야 합니다. 로지텍 호환표를 보면 G 시리즈 휠로 <b>그란 투리스모 7은 플스에서만</b>, <b>유로트럭 2는 지금은 PC에서만</b> 됩니다(플스5·엑스박스판은 발표만 된 상태). F1 25와 아세토 코르사는 양쪽 다 됩니다.</p>
+<h2>돈을 쓰는 순서: 9년 차 유튜버의 답</h2>
+<p>심레이싱을 9년 한 <a href="/pro/streamer/sneu/">사는이유</a>가 2026년 1월에 정리한 투자 순서입니다.</p>
+<table class="gtab"><tr><th>순서</th><th>무엇</th><th>본인이 말한 이유</th></tr>
+<tr><td>1</td><td><b>게임</b></td><td>휠이 없어도 키보드로 코스와 브레이크 지점을 익힐 수 있다</td></tr>
+<tr><td>2</td><td><b>휠 + 페달</b></td><td>비싼 것보다 많이 타는 것이 중요. 본인은 G29를 6년쯤 썼다</td></tr>
+<tr><td>3</td><td>H 시프터</td><td>탈 수 있는 차가 늘고 오래 즐기게 된다</td></tr>
+<tr><td>4</td><td>거치대</td><td>실력을 올려 주지는 않지만 방해를 없애 준다</td></tr>
+<tr><td>5</td><td>로드셀 페달</td><td>바꾼 직후에는 오히려 느려졌고, 익숙해진 뒤 브레이크가 일정해졌다</td></tr>
+<tr><td>6</td><td>모니터</td><td>몰입감은 크지만 기록에 주는 영향은 작다</td></tr></table>
+<p><b>저희는 한 가지만 순서를 바꾸고 싶습니다.</b> 수동 변속 차에 관심이 없다면 H 시프터를 건너뛰고 거치대로 가세요. F1과 GT 경주차는 핸들 뒤 패들로 변속합니다. 시프터값이면 접이식 거치대에 보탤 수 있습니다.</p>
+<p><a href="/pro/streamer/bangkooseok/">방구석레이싱</a>은 10만 원짜리 휠로 시작해 3년 넘게 사고팔며 지금 장비에 왔습니다. 그가 가장 후회한다고 꼽은 것은 휠이 아니라 <b>약 80만 원짜리 거치대 세트</b>입니다. 의자가 마음에 들어 세트를 통째로 샀다가 거치대는 되팔았습니다. 거치대는 사진보다 내 방에 둘 자리와 조절 범위를 보고 고르세요.</p>
+<h2>로드셀 페달, 정말 빨라지나</h2>
+<p>로드셀은 밟은 <b>깊이</b>가 아니라 누른 <b>힘</b>을 재는 브레이크입니다. 심레이싱에서 '꼭 사야 하는 것'으로 가장 많이 꼽히지만, 근거를 찾아보면 생각보다 조심스럽습니다.</p>
+<p>아일랜드 리머릭대 연구팀이 2025년 6월 발표한 실험입니다. 경험자 20명을 모아 같은 트랙을 두 센서로 달리게 했고, 조건에 맞지 않는 일부는 분석에서 뺐습니다. 밟는 느낌은 똑같이 맞추고 센서만 바꿨습니다.</p>
+<table class="gtab"><tr><th></th><th>로드셀</th><th>홀 센서</th><th>차이</th></tr>
+<tr><td>가장 빠른 랩</td><td>88.97초</td><td>89.41초</td><td>0.44초, 통계 기준에 살짝 못 미침(p=0.052)</td></tr>
+<tr><td>평균 랩</td><td>89.67초</td><td>89.97초</td><td>0.30초, 뚜렷하지 않음(p=0.071)</td></tr>
+<tr><td>랩타임이 고른 정도</td><td colspan="2">차이 없음</td><td>p=0.92</td></tr>
+<tr><td>브레이크를 놓으며 코너에 들어가는 시간</td><td>1.26초</td><td>0.94초</td><td><b>로드셀이 뚜렷하게 김</b></td></tr></table>
+<p>정리하면 <b>브레이크 밟는 모양은 확실히 바뀌지만, 빨라진다거나 기록이 고르게 나온다고 단정할 수는 없습니다.</b> 그렇다고 두 방식의 성능이 같다는 뜻도 아닙니다. 이 실험으로는 차이를 확인하지 못했다는 뜻입니다. 게임 하나, 트랙 하나, 20명 실험이라 모든 사람에게 맞는다고 할 수도 없습니다.</p>
+<p>김영찬 선수의 말도 겹칩니다. 그는 로드셀을 쓰다가 기본형 CSL 페달로 바꾼 뒤 <b>이쪽이 브레이크 조절이 더 잘 된다</b>고 했습니다. 그란 투리스모 7은 브레이크를 거의 100%까지 밟고 들어가는 일이 많아서 그런 것 같다는 추측도 덧붙였습니다. 다만 개인의 느낌이고, 새 장비를 받은 첫날인 데다 협찬 영상이라는 점은 감안하세요.</p>
+<p><b>그래서 첫 휠을 사면서 로드셀까지 무리할 필요는 없습니다.</b> 기본 페달로 같은 코너를 열 번 달려 브레이크 지점이 매번 비슷해진 뒤에 바꿔도 늦지 않습니다. 로드셀은 세게 밟는 물건이라 거치대가 없으면 의자가 뒤로 밀리는 문제도 생깁니다.</p>
+<h2>휠을 사지 않아도 되는 레이싱 게임</h2>
+<p>저희가 모은 트랙매니아 선수 32명 가운데 조작 장치가 적힌 25명을 세어 봤습니다. <b>패드가 20명(엑스박스 14, 플스 6), 키보드가 5명, 휠은 0명</b>입니다. 트랙매니아처럼 짧은 시간에 방향을 끝에서 끝까지 꺾는 게임은 손가락이 휠보다 빠릅니다. 한 게임의 25명이라 모든 아케이드 게임에 똑같다고 할 수는 없습니다. 그래도 카트 게임처럼 과장된 움직임이 많은 게임을 주로 한다면, 휠을 사기 전에 그 게임이 휠을 지원하는지와 힘 되돌림이 있는지부터 확인하세요.</p>
+<h2>내게 맞는 휠 고르기</h2>
+<div class="armchk"><label>기기 <select id="rp" style="font-size:16px"><option value="ps">플레이스테이션</option><option value="pc">PC</option><option value="xb">엑스박스</option></select></label> <label>예산(만 원, 휠+페달) <input id="rb" type="number" min="10" max="500" step="5" value="50" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>주로 할 게임 <select id="rg" style="font-size:16px"><option value="s">그란 투리스모·F1·아세토 코르사</option><option value="t">유로트럭</option><option value="a">트랙매니아·아케이드</option></select></label> <label>거치대 <select id="rr" style="font-size:16px"><option value="n">없음(책상)</option><option value="y">있음·살 예정</option></select></label><div id="ro" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var p=g('rp').value,b=+g('rb').value,m=g('rg').value,r=g('rr').value,o=g('ro'),t='',n='';if(!(b>=10&&b<=500)){o.innerHTML='<p>예산은 10~500만 원 사이로 넣어 주세요.</p>';return}if(m=='a'){o.innerHTML='<p><b>휠 대신 패드</b>를 권합니다. 트랙매니아 선수 25명 가운데 휠을 쓰는 사람은 없었습니다.</p>';return}if(m=='t'&&p!='pc'){o.innerHTML='<p>유로트럭 2는 2026년 12월 기준 <b>PC로만</b> 나와 있습니다. 콘솔판은 발표됐지만 휠 지원 목록이 나온 뒤에 사는 편이 안전합니다.</p>';return}if(p=='ps'){t=b>=212?'<b>파나텍 GT DD 익스트림 + CSL 페달</b>':b>=122?'<b>로지텍 RS50 시스템 + RS 페달</b>':b>=70?'<b>트러스트마스터 T598</b>(페달 포함 구성인지, PS용인지 확인)':b>=36?'<b>로지텍 G29</b>':''}else if(p=='pc'){t=m=='t'?(b>=36?'<b>로지텍 G29</b>(900도까지 돌아가고 트럭에는 큰 힘이 필요 없음)':''):b>=122?'<b>로지텍 RS50 시스템 + RS 페달</b>. 값이 맞으면 모자 상위 모델도 비교하세요':b>=60?'<b>모자 R5 묶음</b>(값이 매장마다 달라 예산 안인지 확인)':b>=44?'<b>모자 R3 묶음</b>(PC용)':b>=36?'<b>로지텍 G29</b>':''}else{t=b>=70?'<b>트러스트마스터 T598 엑스박스용</b> 또는 <b>모자 R3 엑스박스용</b>':b>=52?'<b>모자 R3 엑스박스용</b>':b>=36?'<b>로지텍 G920</b>(새 제품 재고가 없으면 예산을 52만 원까지 올리기)':''}if(!t){o.innerHTML='<p>이 예산으로 힘이 전해지는 새 휠은 어렵습니다. <b>지금 가진 패드로 게임부터</b> 해 보고, 재미가 붙으면 36만 원대 G29를 보세요.</p>';return}if(r=='n'&&b>=70&&m!='t')n='<p>거치대가 없다면 예산을 전부 휠에 쓰지 마세요. 힘이 5Nm를 넘으면 가벼운 책상은 흔들립니다.</p>';else if(r=='n')n='<p>책상에 물려 쓸 때는 바퀴 달린 의자가 뒤로 밀립니다. 바퀴를 막거나 벽에 붙이세요.</p>';o.innerHTML='<p>'+t+'부터 살펴보세요.</p>'+n}['rp','rb','rg','rr'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<h2>화면 시야각(FOV) 계산기</h2>
+<p>장비를 사지 않고도 바로 좋아지는 설정입니다. 시야각이 실제와 많이 다르면 거리감과 속도감이 달라져 브레이크 지점을 익히기 어렵습니다. 눈에서 화면까지의 거리를 재서 넣어 보세요.</p>
+<div class="armchk"><label>모니터 크기(인치) <input id="fi" type="number" min="15" max="100" step="0.5" value="27" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>화면 비율 <select id="fa" style="font-size:16px"><option value="1.7778">16:9</option><option value="2.3889">21:9</option><option value="3.5556">32:9</option></select></label> <label>눈과 화면 거리(cm) <input id="fd" type="number" min="25" max="300" step="1" value="70" inputmode="numeric" style="width:90px;font-size:16px"></label><div id="fo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var n=+g('fi').value,a=+g('fa').value,d=+g('fd').value,o=g('fo');if(!(n>=15&&n<=100&&d>=25&&d<=300)){o.innerHTML='<p>화면은 15~100인치, 거리는 25~300cm로 넣어 주세요.</p>';return}var h=n*2.54/Math.sqrt(1+a*a),w=h*a,f=function(x){return 2*Math.atan(x/2/d)*180/Math.PI};o.innerHTML='<p>화면 폭 '+w.toFixed(0)+'cm → <b>가로 시야각 '+f(w).toFixed(0)+'도, 세로 시야각 '+f(h).toFixed(0)+'도</b></p>'+(f(w)<45?'<p>가로가 45도보다 좁아 옆 차가 거의 안 보입니다. 화면을 더 가까이 당기는 것이 큰 모니터를 사는 것보다 먼저입니다. 10cm 당기면 가로 '+(2*Math.atan(w/2/(d-10))*180/Math.PI).toFixed(0)+'도가 됩니다.</p>':'')}['fi','fa','fd'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<p class="mut">평평한 화면 한 대를 정면에서 볼 때의 계산입니다. 아세토 코르사 PC판은 세로 시야각을 넣습니다. 게임마다 가로·세로 기준이 다르니 설정 화면에서 확인하세요. 계산값이 답답하면 5~10도쯤 넓혀도 됩니다.</p>
+<h2>주문하기 전 확인할 여섯 가지</h2>
+<ul><li><b>상품 이름의 기기 표시:</b> PS5, 엑스박스, PC 중 무엇용인지. 같은 이름인데 기기별로 따로 파는 제품이 많습니다.</li>
+<li><b>페달 포함 여부와 개수:</b> 2개면 클러치가 없습니다.</li>
+<li><b>책상 고정 장치:</b> 들어 있는지, 내 책상 두께에 맞는지. 모자 R5 고정 장치는 두께 50mm까지입니다.</li>
+<li><b>거치대 강성:</b> 흔들리는 거치대에 힘 센 휠을 달면 힘이 거치대를 흔드는 데 쓰입니다. 페달을 바닥판에 나사로 고정할 수 있는지도 보세요.</li>
+<li><b>핸들 교체:</b> 회사마다 연결 방식이 달라 다른 회사 핸들은 대개 추가 부품이 필요합니다.</li>
+<li><b>국내 AS:</b> 해외 직구는 싸지만 모터가 든 무거운 물건이라 고장 때 왕복 배송비가 큽니다. 국내 정식 제품인지 확인하세요.</li></ul>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>자리:</b> 책상 고정형도 쓸 때마다 달고 떼야 합니다. 이 과정이 귀찮아 안 하게 되는 일이 흔합니다. 치우지 않고 둘 곳이 있는지부터 보세요.</li>
+<li><b>소음과 진동:</b> G29 같은 기어 방식은 빨리 돌릴 때 달그락거립니다. 다이렉트 방식은 조용하지만 진동이 거치대와 바닥으로 전해집니다. 아파트라면 두꺼운 매트를 까세요.</li>
+<li><b>의자 밀림:</b> 사는이유도 바퀴 달린 사무용 의자에서 1년 넘게 했는데, 세게 밟으면 의자가 뒤로 밀렸다고 합니다.</li>
+<li><b>손목:</b> 힘이 약한 휠도 벽에 부딪히면 핸들이 갑자기 돌아 손가락이나 손목을 다칠 수 있고, 8Nm 이상은 더 위험합니다. 처음에는 절반 아래의 힘으로 시작하세요. 충돌 순간에는 핸들에서 손을 떼거나 힘을 빼고, 어린이가 쓸 때는 힘을 크게 낮추세요.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>중고 G29를 사도 되나요?</h3>
+<p>공식몰 새 제품이 35만 9,000원까지 내려온 지금은 중고 이득이 작습니다. 산다면 핸들을 끝까지 돌려 걸림이 있는지, 브레이크를 천천히 밟을 때 값이 튀지 않는지 게임 설정 화면에서 확인하세요.</p>
+<h3>파나텍 GT DD 익스트림은 왜 15Nm라고도 하고 18Nm라고도 하나요?</h3>
+<p>2026년 5월 펌웨어 업데이트로 15Nm에서 18Nm로 올랐습니다. 예전 글은 15Nm로 적혀 있습니다. 이 제품에도 페달은 들어 있지 않습니다.</p>
+<h3>김영찬 선수 장비를 그대로 사면 빨라질까요?</h3>
+<p>같은 영상에서 형독이 같은 휠로 겨뤘지만 크게 졌습니다. 그 역시 다른 대회에서 우승할 만큼 잘하는 사람입니다. 장비 차이보다 탄 시간의 차이가 훨씬 큽니다.</p>
+<h3>플스4로도 괜찮나요?</h3>
+<p>메달리스트가 플스4로 연습했습니다. 새로 산다면 플스5가 맞지만, 이미 플스4가 있다면 게임기를 바꾸기 전에 휠부터 사도 됩니다. 사려는 휠이 PS4를 지원하는지만 확인하세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 영상: <a href="https://www.youtube.com/watch?v=GYO11oZFMLU" rel="noopener nofollow" target="_blank">형독방송 김영찬 편(2026-09-22, 파나텍 협찬)</a>, <a href="https://www.youtube.com/watch?v=iFRV9MWQPPg" rel="noopener nofollow" target="_blank">사는이유 투자 순서(2026-01-29)</a>, <a href="https://www.youtube.com/watch?v=xqgaDticQs0" rel="noopener nofollow" target="_blank">방구석레이싱 장비 소개(2025-11-11)</a>, <a href="https://www.youtube.com/watch?v=8tbDoK6VmZo" rel="noopener nofollow" target="_blank">잇섭 모자 R3(2025-11-03)</a>. 자동 자막으로 읽은 부분이 있어 말을 그대로 옮기지 않고 뜻을 정리했습니다. 대회: <a href="https://www.hankookilbo.com/news/article/A2026092314430003508" rel="noopener nofollow" target="_blank">한국일보(2026-09-23)</a>, <a href="https://www.motorgraph.com/news/articleView.html?idxno=43736" rel="noopener nofollow" target="_blank">모터그래프(2026-05-11)</a>, <a href="https://www.electimes.com/news/articleView.html?idxno=367851" rel="noopener nofollow" target="_blank">전기신문</a>, <a href="https://www.hyundaimotorgroup.com/ko/story/hyundai-motor-company-2026-n-virtual-cup-sim-racing" rel="noopener nofollow" target="_blank">현대자동차그룹 N 버추얼컵</a>. 값: <a href="https://www.logitech-gamingstore.com/shop/product/index?categoryFk=cat_racing&amp;reqPageNo=1" rel="noopener nofollow" target="_blank">로지텍 공식몰</a>, <a href="https://gtgear.co.kr/category/fanatec/620/" rel="noopener nofollow" target="_blank">지티기어 파나텍</a>, <a href="https://gtgear.co.kr/product/%EA%B5%AD%EB%82%B4%EC%A0%95%EB%B0%9C-moza-r3-dd-%EC%8B%AC-%EB%A0%88%EC%9D%B4%EC%8B%B1-%ED%9C%A0-%ED%8C%A8%ED%82%A4%EC%A7%80-xbox-pc/4313/" rel="noopener nofollow" target="_blank">지티기어 모자 R3</a>. T598 값은 지티기어 상품 이름에 적힌 쿠폰가입니다. 사양: <a href="https://www.fanatec.com/eu/en/p/sim-racing-bundles/gt_dd_rw_x_eu/gran-turismo-dd-extreme-eu" rel="noopener nofollow" target="_blank">파나텍</a>, <a href="https://bbs.ruliweb.com/news/read/215585" rel="noopener nofollow" target="_blank">루리웹 RS50 국내 출시</a>, <a href="https://support.mozaracing.com/en/support/solutions/articles/70000668745-moza-r5-wheel-base-support" rel="noopener nofollow" target="_blank">모자 R5 안내</a>, <a href="https://eshop.thrustmaster.com/en_us/t598-us-playstation-pc.html" rel="noopener nofollow" target="_blank">트러스트마스터 T598</a>, <a href="https://support.logi.com/hc/ko/articles/360051040854-Logitech-G923-G29-G920-Driving-Force-Racing-Wheel-Game-Compatibility-List" rel="noopener nofollow" target="_blank">로지텍 게임 호환표</a>, <a href="https://solox.gg/logitech-rs50-review/" rel="noopener nofollow" target="_blank">RS50 리뷰</a>, <a href="https://nerdsnack.com/logitech-racing-wheels-compared/" rel="noopener nofollow" target="_blank">로지텍 휠 비교(2026-12-13)</a>. 실험: <a href="https://www.mdpi.com/1424-8220/25/13/3872" rel="noopener nofollow" target="_blank">Joyce 외, Sensors 2025, 25(13), 3872</a>(평균은 두 조건 모두 달린 사람 기준). 트랙매니아 숫자는 <a href="https://liquipedia.net/trackmania/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 기록을 저희가 직접 센 것입니다. 저희가 휠을 직접 타 보고 쓴 사용기가 아닙니다.</p>''')]
