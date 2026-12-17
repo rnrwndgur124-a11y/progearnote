@@ -3255,7 +3255,7 @@ GUIDES += [dict(slug='tekken-pro-arcade-stick-lever', field='game', kind='report
     title='철권 프로 스틱·레버·버튼 모음 — 무릎·로우하이·전띵 등 20명이 직접 밝힌 장비',
     desc='철권 프로·스트리머 20명이 2024년 11월 영상에서 직접 말한 스틱·레버·버튼. 버튼은 19명 중 16명이 게이머핑거, 스틱은 ASI VM6R·메이크스틱 프라임, 레버는 무릎 레버 계열이 가장 많았습니다.',
     kw='철권 프로 스틱, 철권 레버 추천, 무릎 레버, 무릎 스틱, 철권8 스틱 추천, 철권 프로 장비, 게이머핑거 버튼, 메이크스틱 프라임, VM6R',
-    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
+    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 추천: 키츠네·빅트릭스·노바블레이드'], ['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
     buys=[['스틱', '메이크스틱 프라임', '무릎·전띵·Infested가 쓰는 국산 스틱 본체', '메이크스틱 프라임', '프로와 같은 국산 스틱을 원하는 사람'],
           ['레버', '무릎 레버', '무릎이 만든 레버 · 영상 속 5명이 무릎 레버 계열', '무릎 레버', '레버만 바꿔 손맛을 맞추고 싶은 사람'],
           ['버튼', '게이머핑거 버튼', '버튼을 밝힌 19명 중 16명이 사용', '게이머핑거 버튼', '버튼 반응을 빠르게 바꾸고 싶은 사람'],
@@ -3669,11 +3669,11 @@ GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', ki
     title='철권·스파6 레버 vs 레버리스 vs 패드 — 프로는 뭘 쓰고, 처음엔 뭘 살까',
     desc='스트리트 파이터6 세계대회 본선 48명은 레버 17·레버리스 17·패드 14명. 철권은 아직 레버가 많습니다. 레샤·NL·랑추 장비, 2026년 대회 규정, 돈 안 쓰고 시험하는 법과 고르기 도구까지 정리했습니다.',
     kw='레버리스, 히트박스 컨트롤러, 철권 레버리스, 스파6 레버리스, 철권8 컨트롤러 추천, 스파6 컨트롤러 추천, 격투게임 패드, 조이스틱 추천, 레샤 컨트롤러, 랑추 레버리스, SOCD',
-    links=[['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
+    links=[['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 비교: 키츠네·빅트릭스·노바블레이드'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
     buys=[['패드 · 버튼 6개', '호리 파이팅 커맨더 OCTA', '앞면 버튼 6개 · PS5·PS4·PC · 옥타(유선)와 옥타 프로(무선 겸용)는 다른 제품', '호리 파이팅 커맨더 OCTA', '돈을 적게 쓰고 약·중·강 버튼을 나란히 두고 싶은 사람'],
           ['패드', '소니 듀얼센스', '스파6 세계대회 본선에서 4명이 사용', '소니 듀얼센스', 'PS5가 있거나 다른 게임도 패드로 하는 사람'],
           ['레버리스', '커세어 노바블레이드 프로', '본체 1,432g · PC·PS4·PS5 · 2026-12-17 확인가 319,900원', '커세어 노바블레이드 프로', '키보드 시험을 통과했고 무선까지 원하는 사람'],
-          ['레버리스', '레이저 키츠네', 'PS5·PC · 레이저코리아 공식 448,000원(2026-12-17)', 'Razer Kitsune', '얇은 본체로 대회에 자주 다니는 사람'],
+          ['레버리스', '레이저 키츠네', 'PS5·PC · 공식 448,000원, 컴퓨존 299,000원(2026-12-17)', 'Razer Kitsune', '얇은 본체로 대회에 자주 다니는 사람'],
           ['레버(스틱)', '호리 파이팅 스틱', '이름에 PS5·PC·스위치 중 내 기기가 있는지 확인', '호리 파이팅 스틱', '오락실 레버가 이미 손에 익은 사람']],
     body='''<h2>핵심 결론</h2>
 <p><b>처음이라면 지금 집에 있는 패드나 키보드로 시작하세요.</b> 스트리트 파이터6 세계대회 캡콤컵 12(2026년 3월) 본선 48명이 쓴 기기는 레버 17명, 레버리스 17명, 패드 14명으로 거의 똑같이 갈렸습니다. 상위 네 명도 레버리스·패드·패드·레버였습니다. 어느 하나가 이기는 기기는 아니라는 뜻입니다.</p>
@@ -3729,8 +3729,8 @@ GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', ki
 <tr><td>저가 레버리스</td><td>5만~15만 원대</td><td>준팔·랑추가 영상에서 말한 값</td></tr>
 <tr><td>쓸 만한 레버 스틱</td><td>25만 원 안팎부터</td><td>랑추가 영상에서 말한 값(2025-02)</td></tr>
 <tr><td>커세어 노바블레이드 프로</td><td>319,900원</td><td><a href="https://game-pays.com/product/%EC%BB%A4%EC%84%B8%EC%96%B4-%EB%85%B8%EB%B0%94%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C-pro-%EB%AC%B4%EC%84%A0-rgb-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%8A%A4-%ED%9E%88%ED%8A%B8%EB%B0%95%EC%8A%A4-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC/2611/" rel="noopener nofollow" target="_blank">게임페이즈</a>, 확인 당시 품절</td></tr>
-<tr><td>레이저 키츠네</td><td>448,000원</td><td>레이저코리아 공식</td></tr></table>
-<p>스틱은 레버나 버튼을 바꾸는 재미가 있는 만큼 돈도 더 듭니다. 전띵은 버튼이 하나에 1만 원쯤이라 8개면 8만 원이라고 했습니다. <b>PS5에서 할 거라면 'PS5 지원'이 적힌 제품인지</b>가 값보다 먼저입니다. PC 전용 저가 레버리스는 PS5에 꽂아도 안 되는 경우가 있습니다. 25만 원이라는 선도 랑추 개인의 기준이니, 처음이라면 중고나 더 싼 입문용도 후보에 넣으세요.</p>
+<tr><td>레이저 키츠네</td><td>448,000원(컴퓨존 할인가 299,000원)</td><td>레이저코리아 공식, 컴퓨존(2026-12-17)</td></tr></table>
+<p>스틱은 레버나 버튼을 바꾸는 재미가 있는 만큼 돈도 더 듭니다. 전띵은 버튼이 하나에 1만 원쯤이라 8개면 8만 원이라고 했습니다. <b>PS5에서 할 거라면 'PS5 지원'이 적힌 제품인지</b>가 값보다 먼저입니다. PC 전용 저가 레버리스는 PS5에 꽂아도 안 되는 경우가 있습니다. 30만 원대 세 제품과 더 싼 두 가지는 <a href="/report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/">레버리스 비교 글</a>에서 자세히 다룹니다. 25만 원이라는 선도 랑추 개인의 기준이니, 처음이라면 중고나 더 싼 입문용도 후보에 넣으세요.</p>
 <h3>결제 전에 볼 다섯 가지</h3>
 <ol><li><b>내 기기 지원:</b> PS5·PC·엑스박스 중 무엇이 적혀 있나. 변환기(컨버터)가 필요하면 그 값도 더합니다. 엑스박스까지 되는 레버리스는 드뭅니다.</li>
 <li><b>버튼 간격:</b> 손이 작으면 방향 버튼 네 개와 점프 버튼 사이가 넓은 제품이 힘듭니다.</li>
@@ -4392,3 +4392,104 @@ GUIDES += [dict(slug='pubg-mobile-pro-phone-earphone-settings', field='game', ki
 <p>혼자 즐길 때는 편합니다. 대회에서는 위 규정처럼 트리거 기능을 쓸 수 없으니, 그 기능 때문에 비싼 게이밍폰을 사는 것은 말리고 싶습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 선수 영상(농심 레드포스 배그 모바일팀 채널 '잔치'): <a href="https://www.youtube.com/watch?v=3_aL2nV839c" rel="noopener nofollow" target="_blank">현빈(2026-11-11)</a>, <a href="https://www.youtube.com/watch?v=fUBBf_fsmRs" rel="noopener nofollow" target="_blank">현빈(2026-07-22)</a>, <a href="https://www.youtube.com/watch?v=RwcpzpvyCa0" rel="noopener nofollow" target="_blank">엑지(2026-07-23)</a>, <a href="https://www.youtube.com/watch?v=p_-Z0ZvRQUM" rel="noopener nofollow" target="_blank">티지(2026-07-31)</a>, <a href="https://www.youtube.com/watch?v=wftAlwAe5Lc" rel="noopener nofollow" target="_blank">쏘이지(2026-10-22)</a>. 오살: <a href="https://www.youtube.com/watch?v=TTBtt3E8HKc" rel="noopener nofollow" target="_blank">2025-10</a>, <a href="https://www.youtube.com/watch?v=U15lNjt2ul8" rel="noopener nofollow" target="_blank">2026-03</a>, <a href="https://www.youtube.com/watch?v=C3AAMscJ8n0" rel="noopener nofollow" target="_blank">2026-11</a>. 대회: <a href="https://www.apnews.kr/news/articleView.html?idxno=3052202" rel="noopener nofollow" target="_blank">AP신문 PMPS 시즌 2(2026-10-19)</a>, <a href="https://www.playforum.net/news/articleView.html?idxno=636136" rel="noopener nofollow" target="_blank">플레이포럼 PMGC 결과(2026-12-14)</a>, <a href="https://worldesportsplanet.com/the-official-mobile-of-pmgc-2026-redmagic-s11-pro/" rel="noopener nofollow" target="_blank">PMGC 공식 폰 보도</a>. 규정: <a href="https://liquipedia.net/commons/images/6/61/2026_PMCL_WC_Fall_Rulebook.pdf" rel="noopener nofollow" target="_blank">2026 PMCL 와일드카드 가을 규정집</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/PUBG_MOBILE_World_Cup_at_EWC_26_Player_Handbook_2c30c6fd59.pdf" rel="noopener nofollow" target="_blank">PMWC 2026 선수 안내서(2026-07-29)</a>, <a href="https://esports.pubgmobile.com/static/doc/Competition_Rulebook_PUBGM_-_Version_1.7.0.pdf" rel="noopener nofollow" target="_blank">공식 경기 규정 1.7.0(2026-01-30)</a>. 120프레임: <a href="https://gamuters.com/gaming/pubg/pubg-mobile-4-4-patch-notes/" rel="noopener nofollow" target="_blank">4.4 업데이트 안내 정리(2026-05)</a>, <a href="https://mobilesbazzar.com/120-fps-supported-devices-list-for-pubg-mobile/" rel="noopener nofollow" target="_blank">지원 기종 목록(2026-08-01)</a>, <a href="https://www.insidesport.in/bgmi/bgmi-120-fps-supported-devices-2026-is-your-device-on-the-list/" rel="noopener nofollow" target="_blank">인사이드스포츠(2026-02-18)</a>. 값: <a href="https://devicenotes.com/blog/apple-price-list-korea-2026/" rel="noopener nofollow" target="_blank">애플 한국 가격 정리(2026-11-19)</a>, <a href="https://wikidocs.net/blog/@openwiki/33110/" rel="noopener nofollow" target="_blank">아이폰 17 가격 정리(2026-10-11)</a>, <a href="https://fallcent.com/product/MZZC2JhmCQlSxHaGbvO7dwFnBDKLYEzf/" rel="noopener nofollow" target="_blank">아즈라 아젤 가격(2026-12-17)</a>. 시험: <a href="https://www.tomsguide.com/phones/iphones/iphone-17-pro-max-endurance-tested-does-the-new-design-actually-improve-performance" rel="noopener nofollow" target="_blank">톰스가이드(2025-09-17)</a>, <a href="https://questreviewcenter.com/product-reviews/redmagic-cooler-8-pro-keeps-phones-cooler-and-steadier-through-demanding-games/" rel="noopener nofollow" target="_blank">레드매직 쿨러 8 프로 시험(2026-10-22)</a>. 연결: <a href="https://www.belkin.com/p/3.5mm-audio-plus-usb-c-charge-adapter/NPA004btBK.html" rel="noopener nofollow" target="_blank">벨킨 어댑터</a>, <a href="https://www.macrumors.com/2023/09/22/iphone-15-usb-c-to-ethernet/" rel="noopener nofollow" target="_blank">맥루머스 아이폰 유선 인터넷</a>. 이어폰 집계는 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 기록을 저희가 직접 센 것입니다. 저희가 이 장비를 직접 써 보고 쓴 사용기가 아닙니다.</p>''')]
+GUIDES += [dict(slug='kitsune-vs-victrix-pro-ko-vs-novablade-pro', field='game', kind='report', games=['fighters'], slot='controller', date='2026-12-17',
+    title='레버리스 추천 — 레이저 키츠네 vs 빅트릭스 프로 KO vs 커세어 노바블레이드 프로',
+    desc='PS5에서 되는 레버리스 세 가지를 값·무게·버튼·스위치 교체·대회 설정으로 비교했습니다. 철권 대회 참가자가 키츠네를 두고 빅트릭스를 산 이유, 노바블레이드가 어려운 점, 20만 원대 권바 사파이어와 10만 원대 Haute42까지, 책상 크기 계산기와 고르기 도구로 정리했습니다.',
+    kw='레버리스 추천, 레버리스 컨트롤러, 레이저 키츠네, 빅트릭스 프로 KO, 노바블레이드 프로, 히트박스 추천, PS5 레버리스, 철권 히트박스, 권바 사파이어, Haute42, 스파6 레버리스',
+    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
+    buys=[['레버리스', '빅트릭스 프로 KO', 'PS5·PS4·PC · 1,225g · 버튼 최대 16개 · 컴퓨존 359,000원(2026-12-17)', '빅트릭스 프로 KO', '부품을 직접 바꾸며 오래 쓸 사람'],
+          ['레버리스', '레이저 키츠네', 'PS5·PC(PS4 안 됨) · 약 800g · 컴퓨존 299,000원(2026-12-17)', 'Razer Kitsune', '가볍고 얇은 것을 자주 들고 다닐 사람'],
+          ['레버리스 · 무선', '커세어 노바블레이드 프로', 'PS5·PS4·PC · 무선 · 래피드 트리거 · 확인가 319,900원', '커세어 노바블레이드 프로', '선이 싫고 설정 만지기를 좋아하는 사람'],
+          ['레버리스 · 20만 원대', '권바 사파이어 S1', 'PS5·PS4·PC · 1.6kg · 버튼 18개 · 손이 작으면 엄지가 멀다는 평', '권바 사파이어 레버리스', '플스 정식 제품을 조금 싸게 사고 싶은 사람'],
+          ['레버리스 · 입문', 'Haute42 C16S', 'PC용으로 추천 · PS5는 인증 어댑터가 따로 필요', 'Haute42 C16S 레버리스', 'PC로만 하고 처음 사 보는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>PS5에서 쓸 레버리스를 하나만 고르라면 빅트릭스 프로 KO입니다.</b> 지금 할인가로는 셋 중 가장 비싸지만 버튼을 16개까지 늘릴 수 있고, 일반 키보드 스위치로 직접 고칠 수 있습니다. 다만 세 제품 모두 30만 원 안팎이라 <b>처음 사는 레버리스로는 권하지 않습니다.</b></p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>확인한 값</th></tr>
+<tr><td>오래 쓰고, 고장 나면 직접 고치고 싶다</td><td><b>빅트릭스 프로 KO</b></td><td>359,000원</td></tr>
+<tr><td>가방에 넣고 자주 다닌다</td><td><b>레이저 키츠네</b>(할인할 때만)</td><td>299,000원</td></tr>
+<tr><td>선 없이 쓰고 싶다, 래피드 트리거를 원한다</td><td><b>커세어 노바블레이드 프로</b></td><td>319,900원</td></tr>
+<tr><td>PS5에서 쓰되 돈을 아끼고 싶다</td><td><b>권바 사파이어 S1</b></td><td>약 23만 8,000원</td></tr>
+<tr><td>PC로만 하고 처음이다</td><td><b>Haute42 C 시리즈</b></td><td>10만 원대 초중반</td></tr></table>
+<p class="mut">빅트릭스·키츠네는 2026년 12월 17일 컴퓨존 표시가, 노바블레이드는 같은 날 게임페이즈 표시가(품절 상태)입니다. 아래 두 제품은 국내 유튜버 눕차가 2026년 4월 영상에서 말한 값이라 지금과 다를 수 있습니다.</p>
+<p>레버리스가 나한테 맞는지부터 모르겠다면 이 글보다 <a href="/report/fighting-game-stick-vs-leverless-vs-pad/">레버·레버리스·패드 비교</a>를 먼저 보세요. 키보드로 공짜로 시험하는 방법을 적어 두었습니다.</p>
+<h2>세 제품 한눈에 비교</h2>
+<table class="gtab"><tr><th></th><th>레이저 키츠네</th><th>빅트릭스 프로 KO</th><th>노바블레이드 프로</th></tr>
+<tr><td><b>되는 기기</b></td><td>PS5·PC<br><b>PS4 안 됨</b></td><td>PS5·PS4·PC<br>(엑스박스판 별도)</td><td>PS5·PS4·PC</td></tr>
+<tr><td><b>무게</b></td><td><b>약 800g</b></td><td>1,225g</td><td>1.4~1.8kg<br>(매체마다 다름)</td></tr>
+<tr><td><b>크기(mm)</b></td><td>296×210×19</td><td>339×235×20</td><td>320×231×30</td></tr>
+<tr><td><b>연결</b></td><td>유선</td><td>유선, 3m</td><td><b>무선·유선</b><br>(블루투스는 PC만)</td></tr>
+<tr><td><b>게임 버튼</b></td><td>12개</td><td>12개 + 추가 4개</td><td>12개 + 추가 3개</td></tr>
+<tr><td><b>스위치</b></td><td>레이저 저상 광축</td><td><b>체리 MX 은축</b>, 교체 쉬움</td><td>자석축, 교체 권장 안 함</td></tr>
+<tr><td><b>래피드 트리거</b></td><td>없음</td><td>없음</td><td><b>있음</b></td></tr>
+<tr><td><b>값</b></td><td>299,000원<br>(공식몰 448,000원)</td><td>359,000원</td><td>319,900원</td></tr></table>
+<p class="mut">노바블레이드 무게는 PCGamesN이 1,442g, 국내 PC사랑이 1,432g, TechRadar가 1.8kg으로 적었습니다. 커세어 공식 페이지에서는 무게를 찾지 못했습니다. 키츠네는 톰스가이드 1.7파운드(약 770g), TechRadar 820g이라 약 800g으로 적었습니다. 버튼 간격과 입력 지연을 같은 조건에서 잰 자료는 찾지 못해 비교에 넣지 않았습니다.</p>
+<h2>빅트릭스 프로 KO: 값 말고는 흠이 적다</h2>
+<p>철권 대회에 나가는 스트리머 휴ㅋ(Rest)는 2024년 12월에 빅트릭스 프로 KO를 사서 21분짜리 영상을 올렸습니다. 시청자 후원금을 보태 일본까지 가서 사 왔고, 앞으로 대회와 방송은 이것으로 하겠다고 했습니다. 재미있는 점은 그가 <b>키츠네를 이미 가지고 있었다</b>는 것입니다. 본인이 말한 이유는 이렇습니다.</p>
+<ul><li><b>키츠네는 버튼이 미끄러웠다.</b> 크기도 작아 손에 안 맞았고, 지금은 보관용이라고 합니다.</li>
+<li><b>빅트릭스는 앞쪽이 살짝 기울고 넓어</b> 손을 편하게 올려 둘 수 있습니다.</li>
+<li><b>오른손 엄지 옆 추가 버튼이 결정적이었다.</b> 여기에 '앞'과 '뒤'를 넣어 두니 레버리스에서 어렵다는 초풍신권이 쉬워졌다고 합니다. 프로그램을 켤 필요 없이 본체에서 바로 지정합니다.</li></ul>
+<p>고장에 강한 것도 장점입니다. 뒤판을 손으로 열면 여분 버튼과 스위치가 안에 들어 있습니다. 스위치는 시중에 흔한 체리 MX 규격이라, 대회장에서 버튼 하나가 죽어도 그 자리에서 바꿀 수 있습니다.</p>
+<p><b>단점은 값과 크기입니다.</b> TechRadar도 다른 레버리스보다 덩치가 크다고 적었고, 해외 리뷰 사이트 디 아케이드 스틱은 버튼 테두리에 걸리는 느낌을 유일한 흠으로 꼽았습니다. 이 사용기들은 2024~2025년 것이고, 휴ㅋ의 영상은 구입 직후의 감상이라는 점도 감안하세요.</p>
+<h2>키츠네: 정가로는 사지 마세요</h2>
+<p>키츠네의 무기는 <b>무게</b>입니다. 약 800g으로 빅트릭스보다 400g쯤 가볍고 두께도 19mm라 노트북 가방에 들어갑니다. TechRadar는 2026년 9월에 갱신한 격투게임 컨트롤러 추천 글에서도 키츠네를 종합 1위로 두었습니다.</p>
+<p>그런데 국내 평가는 다릅니다. 레버리스를 여러 대 써 본 유튜버 눕차는 <b>"정가를 주고 사지 말라"</b>는 뜻으로 아주 세게 말합니다. 성능이 나빠서가 아니라 40만 원대 값이 이해되지 않는다는 것입니다. 실제로 값이 크게 흔들립니다.</p>
+<table class="gtab"><tr><th>어디서</th><th>키츠네 값</th><th>판단</th></tr>
+<tr><td>레이저코리아 공식</td><td>448,000원</td><td><b>비추천.</b> 빅트릭스보다 비쌈</td></tr>
+<tr><td>컴퓨존(12월 17일)</td><td>299,000원</td><td>가벼움이 꼭 필요하면 살 만함</td></tr>
+<tr><td>중고 미개봉(눕차가 4월에 본 값)</td><td>약 12만 원</td><td>이 값이면 가장 이득</td></tr></table>
+<p><b>중고로 산다면 펌웨어부터 확인하세요.</b> 2023년에 나온 제품이라 처음에는 반대 방향을 함께 누르면 둘 다 취소되는 방식 하나뿐이었습니다. 펌웨어 2.0으로 올려야 다른 방식을 고를 수 있습니다. PS4에는 연결되지 않으니(PS5에서 돌리는 PS4 게임은 가능) 이것도 잊지 마세요.</p>
+<h2>노바블레이드 프로: 기능은 최고, 사용법은 최악</h2>
+<p>셋 중 유일하게 무선이고, 래피드 트리거도 유일하게 있습니다. 배터리는 2.4GHz 무선으로 쓸 때 불을 가장 밝게 켜면 최대 40시간, 끄면 최대 200시간이라고 합니다. 철권 프로 JDCR(잡다캐릭)은 2025년 11월 방송에서 두 시간을 무선으로 했는데 유선과 큰 차이를 못 느꼈다고 말했습니다.</p>
+<p>다만 이 영상은 커세어 협찬입니다. 제목은 "레버리스로 바꿨더니"지만, 영상에서 본인은 <b>레버리스를 진지하게 써 본 적이 없고, 대회가 다가와 다시 연습하기가 부담스럽다</b>고 말합니다. 프로가 대회용으로 갈아탄 사례로 읽으면 안 됩니다.</p>
+<p>단점은 조작입니다. 스파6 유튜버 NihongoGamer는 시제품을 받아 2026년 4월에 올린 영상에서 이렇게 정리했습니다.</p>
+<ul><li>설정이 바뀌었는지 <b>버튼 불빛 색으로만</b> 알 수 있어 설명서를 계속 펼쳐야 합니다. 그가 바라는 개선은 딱 하나, 작은 화면이었습니다.</li>
+<li>같은 버튼도 2초와 3초를 누를 때 기능이 다릅니다.</li>
+<li>펌웨어는 인터넷에 연결된 PC의 웹브라우저에서만 올릴 수 있습니다.</li>
+<li>그의 제품은 출시 전 시제품이었고, 그 뒤 펌웨어로 고쳐진 것도 있습니다. 설정 방식은 커세어 설명서에도 지금 똑같이 적혀 있습니다.</li>
+<li>그래도 하루에 쓰는 기능 두세 가지만 외우면 값어치는 충분하다고 결론 냈습니다.</li></ul>
+<p>PCGamesN도 설명서 없이는 옆 버튼이 무슨 일을 하는지 알 수 없다는 점과 큰 버튼 소리를 흠으로 꼽았습니다. 밤에 조용히 해야 한다면 후보에서 빼세요. <b>부품도 걸립니다.</b> 커세어는 스위치를 뺄 수는 있지만 정확도가 떨어질 수 있어 권하지 않는다고 안내하고, 교체용 스위치는 팔지 않고 AS용으로만 둡니다. 대신 보증이 2년입니다(키츠네는 컴퓨존 안내 기준 1년, 빅트릭스는 상품 설명에서 보증 기간을 확인하고 사세요).</p>
+<h2>프로가 쓰는 것으로 고르면 안 되는 이유</h2>
+<p>스트리트 파이터6 세계대회 캡콤컵 12 본선 48명 가운데 레버리스를 쓴 선수는 17명입니다. 저희가 선수 표에서 제품을 다시 세어 봤습니다.</p>
+<table class="gtab"><tr><th>제품</th><th>17명 중</th></tr>
+<tr><td>히트박스 울트라</td><td>3명</td></tr>
+<tr><td><b>레이저 키츠네</b></td><td><b>2명</b></td></tr>
+<tr><td><b>빅트릭스 프로 KO</b></td><td><b>0명</b></td></tr>
+<tr><td><b>커세어 노바블레이드 프로</b></td><td><b>0명</b></td></tr>
+<tr><td>그 밖의 12가지 제품</td><td>1명씩 12명</td></tr></table>
+<p>저희가 1순위로 꼽은 빅트릭스는 한 명도 없었습니다. 대회 하나, 게임 하나의 17명이라 제품이 나쁘다는 근거는 되지 않습니다. 상위권 선수는 주문 제작품이나 후원사 제품을 쓰는 일이 많아, <b>17명이 14가지로 흩어져 있습니다.</b> 레버리스는 "프로 사용률"보다 내 손 크기와 내 기기로 고르는 물건입니다.</p>
+<h2>30만 원이 부담이면: 두 가지 대안</h2>
+<h3>PS5라면 권바 사파이어 S1</h3>
+<p>플레이스테이션 정식 허가 제품이고 스위치는 빅트릭스와 같은 체리 은축입니다. 버튼은 18개, 버튼 눌림 깊이도 조절됩니다. 눕차는 친구 것을 빌려 써 본 뒤 값 대비로는 이쪽이 낫다고 평가했습니다. 대신 <b>가로 36cm, 무게 1.6kg으로 크고 무겁습니다.</b> 손이 작은 편이라는 그는 엄지 점프 버튼이 너무 멀어 손을 옮겨야 했다고 합니다.</p>
+<h3>PC라면 Haute42 C 시리즈</h3>
+<p>10만 원대 초중반이고 윗판이 버튼 하나로 열려 꾸미기 쉽습니다. 스위치는 저상 규격만 들어갑니다. 주의할 점은 PS5입니다. 정식 허가 제품이 아니어서 <b>PS5에 쓰려면 인증용 USB 어댑터를 따로 사야 합니다.</b> NihongoGamer가 말한 어댑터 값은 30~70달러, 대략 4만~10만 원입니다. 어댑터는 <b>'PS5 게임 지원'이 적힌 것</b>이어야 하고, 게임마다 되는지도 다르니 하려는 게임 이름을 판매자에게 확인하세요. 둘을 더하면 권바 사파이어와 값 차이가 크게 줄어, PS5 사용자에게는 이득이 작습니다.</p>
+<h2>내 상황으로 골라 보기</h2>
+<div class="armchk"><label>기기 <select id="lp" style="font-size:16px"><option value="5">PS5 (또는 PS5+PC)</option><option value="4">PS4</option><option value="c">PC만</option></select></label> <label>예산(만 원) <input id="lb" type="number" min="0" max="100" step="1" value="35" inputmode="numeric" style="width:80px;font-size:16px"></label> <label>레버리스 경험 <select id="le" style="font-size:16px"><option value="n">처음</option><option value="y">써 봤다</option></select></label> <label>가장 중요한 것 <select id="lw" style="font-size:16px"><option value="f">오래 쓰기·부품 교체</option><option value="l">가벼움</option><option value="w">무선·래피드 트리거</option></select></label> <label>손 크기 <select id="lh" style="font-size:16px"><option value="m">보통·큼</option><option value="s">작음</option></select></label><div id="lo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var p=g('lp').value,s=g('lb').value,b=+s,e=g('le').value,w=g('lw').value,h=g('lh').value,o=g('lo'),a='',n=[];if(s===''||!(b>=0&&b<=100)){o.innerHTML='<p>예산은 0~100만 원 사이로 넣어 주세요.</p>';return}if(e=='n'&&p=='c'){if(b<10){a='지금 키보드로 1~2주 연습';n.push('점프를 스페이스바에 두면 레버리스와 손 모양이 비슷합니다.')}else{a='Haute42 C 시리즈';n.push('예산이 남아도 첫 제품은 싼 것으로 버튼 크기와 간격 취향을 먼저 찾으세요.')}}else if(w=='w'&&b>=32){a='커세어 노바블레이드 프로';n.push('품절이 잦으니 국내 정식 제품인지 확인하세요. 대회 경기는 유선이 기본입니다.')}else if(w=='l'&&b>=30&&p!='4'){a='레이저 키츠네 (30만 원 이하로 팔 때)';n.push('공식몰 정가 44만 8,000원에는 사지 마세요.')}else if(b>=36){a='빅트릭스 프로 KO';if(w=='l')n.push('키츠네는 PS4에서 안 되어 뺐습니다. 1,225g으로 다음으로 가볍습니다.')}else if(b>=24&&p!='c'){if(h=='s'){a='돈을 조금 더 모아 빅트릭스 프로 KO';n.push('권바 사파이어는 손이 작은 사용자가 엄지 버튼이 멀다고 했습니다. 직접 눌러 볼 수 있을 때만 사세요.')}else a='권바 사파이어 S1'}else if(p=='c'&&b>=10){a='Haute42 C 시리즈'}else if(p!='c'&&b>=10){a='중고 키츠네 또는 조금 더 모아 권바 사파이어';if(p=='4')a='조금 더 모아 권바 사파이어 S1';n.push('이 예산의 새 제품은 대부분 PS용 어댑터가 따로 필요합니다.')}else{a='가진 패드로 계속하기';n.push('PC가 있다면 키보드로 레버리스 손 모양을 먼저 연습해 보세요.')}if(e=='n'&&p!='c'&&b>=24)n.push('처음이라면 사기 전에 PC 키보드로 엄지 점프를 1~2주 시험하세요. 이 단계에서 포기하는 사람이 많습니다.');o.innerHTML='<p><b>추천: '+a+'</b></p>'+(n.length?'<ul><li>'+n.join('</li><li>')+'</li></ul>':'')}['lp','lb','le','lw','lh'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+<h2>책상에 올라갈까? 빈자리 계산기</h2>
+<p>레버리스는 얇아도 넓습니다. 키보드를 치운 자리의 가로와 세로를 재서 넣어 보세요. 손목을 놓을 여유로 앞쪽 5cm를 더해 계산합니다.</p>
+<div class="armchk"><label>빈자리 가로(cm) <input id="dw" type="number" min="10" max="200" step="1" value="40" inputmode="numeric" style="width:80px;font-size:16px"></label> <label>빈자리 세로(cm) <input id="dd" type="number" min="10" max="120" step="1" value="30" inputmode="numeric" style="width:80px;font-size:16px"></label><div id="do" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},L=[['레이저 키츠네',29.6,21],['커세어 노바블레이드 프로',32,23.1],['빅트릭스 프로 KO',33.9,23.5],['권바 사파이어 S1',36,26]];function k(){var w=+g('dw').value,d=+g('dd').value,o=g('do');if(!(w>=10&&w<=200&&d>=10&&d<=120)){o.innerHTML='<p>가로 10~200cm, 세로 10~120cm로 넣어 주세요.</p>';return}o.innerHTML='<ul>'+L.map(function(x){var a=w-x[1],b=d-x[2]-5;return '<li><b>'+x[0]+'</b>: '+(a>=0&&b>=0?'올라갑니다 (가로 '+a.toFixed(1)+'cm 남음)':a>=0&&b>=-5?'올라가지만 손목 자리가 '+(-b).toFixed(1)+'cm 모자랍니다':'자리가 모자랍니다')+'</li>'}).join('')+'</ul>'}['dw','dd'].forEach(function(i){g(i).addEventListener('input',k)});k()})()</script>
+<h2>대회에 나간다면: 반대 방향 동시 입력 설정</h2>
+<p>왼쪽과 오른쪽을 함께 눌렀을 때 어떻게 처리할지 정하는 것이 SOCD입니다. 2026년 e스포츠 월드컵 철권8은 <b>왼쪽+오른쪽은 중립, 위+아래는 위</b>로 정해 두었습니다. 설명서에서 이 조건에 맞는 모드를 찾아 봤습니다.</p>
+<table class="gtab"><tr><th>제품</th><th>처음 상태</th><th>맞춰야 할 모드</th><th>바꾸는 법</th></tr>
+<tr><td><b>빅트릭스 프로 KO</b></td><td>둘 다 중립</td><td><b>위 우선</b> (좌우는 중립이라고 설명서에 적혀 있음)</td><td>기능 버튼을 누른 채 터치패드</td></tr>
+<tr><td><b>레이저 키츠네</b></td><td>둘 다 중립</td><td>위 우선 (좌우 처리는 안내에 없어 게임에서 확인)</td><td>잠금 스위치를 켜고 공유+PS+아래</td></tr>
+<tr><td><b>노바블레이드 프로</b></td><td>중립</td><td>위 우선 (좌우 처리는 안내에 없어 게임에서 확인)</td><td>FN+동그라미를 눌러 차례로 변경</td></tr></table>
+<p><b>세 제품 모두 처음 상태로는 e스포츠 월드컵 철권의 '위+아래' 조건과 다릅니다.</b> 이 표는 그 대회에만 맞춘 것이고, 다른 대회나 다른 게임은 중립을 요구할 수도 있습니다. 노바블레이드는 경기용 '게임 모드'를 켜도 중립으로 돌아가니 특히 조심하세요. 규정은 대회마다 다르고 바뀌므로, 나갈 대회의 최신 규정을 먼저 확인하세요. 자석축의 래피드 트리거를 켜고 나가도 되는지도 미리 물어보는 편이 안전합니다.</p>
+<h2>무릎에 올려 쓸 사람이 볼 것</h2>
+<p>책상이 아니라 소파에서 무릎에 올려 쓴다면 순서가 바뀝니다. 가벼운 키츠네는 들고 다니기 좋지만 세게 누르면 밀릴 수 있고, 넓고 묵직한 쪽이 덜 흔들립니다. 세 제품 모두 바닥은 미끄럼 방지 고무입니다. 손목을 본체에 올려 두는 습관이라면 앞쪽 여백이 넓은 빅트릭스나 노바블레이드가 편하고, 권바 사파이어에는 자석식 손목 받침이 들어 있습니다.</p>
+<h2>이런 사람은 사지 마세요</h2>
+<ul><li><b>엄지로 점프하는 것을 한 번도 안 해 본 사람.</b> 눕차도 첫 제품은 1만 5,000원짜리로 시작해 무엇이 불만인지 찾은 뒤 넘어가라고 권합니다.</li>
+<li><b>PC로만 하는 사람이 'PS5 정식 허가' 값을 내는 것.</b> 정식 허가를 받은 제품은 대체로 더 비쌉니다. PC 전용이면 10만 원대 제품도 스위치 교체와 추가 버튼을 갖추고 있습니다.</li>
+<li><b>엑스박스 사용자.</b> 셋 중 엑스박스에서 되는 것은 따로 파는 빅트릭스 엑스박스판뿐입니다. 이 제품은 반대로 플레이스테이션에서 안 되니 상품 이름을 꼭 보세요.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>키츠네 스위치도 바꿀 수 있나요?</h3>
+<p>톰스가이드는 키크론 같은 다른 저상 스위치로 바꿀 수 있다고 적었습니다. 다만 눕차는 들어가는 종류가 제한적이라고 했습니다. 스위치를 바꿔 가며 쓸 생각이면 빅트릭스나 권바 사파이어가 편합니다.</p>
+<h3>래피드 트리거가 있으면 더 잘하게 되나요?</h3>
+<p>버튼을 살짝만 떼도 입력이 끊겨 앉아 막기에서 서서 막기로 넘어갈 때 유리합니다. NihongoGamer도 주먹·발차기보다 이동과 가드에서 차이가 난다고 봤습니다. 하지만 캡콤컵 12 본선의 레버리스 선수 17명 중 노바블레이드는 없었습니다. 없어서 못 이기는 기능은 아닙니다.</p>
+<h3>히트박스와 레버리스는 다른 건가요?</h3>
+<p>히트박스는 원래 미국 회사 이름입니다. 한국에서는 레버 대신 버튼으로 방향을 넣는 기기를 모두 히트박스라고 부르는 일이 많아, 쇼핑할 때는 두 낱말을 다 검색하는 것이 좋습니다.</p>
+<h3>키보드 스위치로 바꾸면 조용해지나요?</h3>
+<p>스위치를 쉽게 바꿀 수 있는 빅트릭스와 권바 사파이어라면 저소음 MX 스위치로 소리를 줄일 수 있습니다. 그래도 바닥을 때리는 소리는 남으니 아래에 두꺼운 패드를 까세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 17일 확인. 영상: <a href="https://www.youtube.com/watch?v=rfm-11wCJ0I" rel="noopener nofollow" target="_blank">휴ㅋ(Rest) 빅트릭스 프로 KO(2024-12-19)</a>, <a href="https://www.youtube.com/watch?v=6-Zjba3jwrA" rel="noopener nofollow" target="_blank">JDCR 노바블레이드 프로(2025-11-12, 커세어 협찬)</a>, <a href="https://www.youtube.com/watch?v=y_Yp2Iy5Txw" rel="noopener nofollow" target="_blank">눕차 히트박스 추천(2026-04-10)</a>, <a href="https://www.youtube.com/watch?v=I7lThZBlFKk" rel="noopener nofollow" target="_blank">눕차 권바 사파이어 S1(2026-04-07)</a>, <a href="https://www.youtube.com/watch?v=aEH0sT1Epl8" rel="noopener nofollow" target="_blank">NihongoGamer 노바블레이드 프로(2026-04-17, 시제품 제공)</a>. 자막으로 읽은 내용이라 말을 그대로 옮기지 않고 뜻을 정리했습니다. 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1316390" rel="noopener nofollow" target="_blank">컴퓨존 빅트릭스 프로 KO</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1085015" rel="noopener nofollow" target="_blank">컴퓨존 키츠네</a>, <a href="https://www.razer.com/kr-kr/console-controllers/razer-kitsune/RZ06-05020100-R3A1" rel="noopener nofollow" target="_blank">레이저코리아</a>. 사양·리뷰: <a href="https://www.techradar.com/gaming/razer-kitsune-review" rel="noopener nofollow" target="_blank">TechRadar 키츠네</a>, <a href="https://www.tomsguide.com/gaming/gaming-peripherals/razer-kitsune-review" rel="noopener nofollow" target="_blank">톰스가이드 키츠네</a>, <a href="https://www.techradar.com/gaming/gaming-accessories/turtle-beach-victrix-pro-ko-review" rel="noopener nofollow" target="_blank">TechRadar 빅트릭스</a>, <a href="https://www.inven.co.kr/board/it/2630/18786" rel="noopener nofollow" target="_blank">인벤 빅트릭스 사용기(2026-08-31, 제품 제공)</a>, <a href="https://thearcadestick.com/victrix-pro-ko/" rel="noopener nofollow" target="_blank">디 아케이드 스틱 빅트릭스</a>, <a href="https://thearcadestick.com/qanba-sapphire/" rel="noopener nofollow" target="_blank">디 아케이드 스틱 권바 사파이어</a>, <a href="https://www.pcgamesn.com/corsair/novablade-pro-review" rel="noopener nofollow" target="_blank">PCGamesN 노바블레이드</a>, <a href="https://www.techradar.com/gaming/corsair-novablade-pro-review" rel="noopener nofollow" target="_blank">TechRadar 노바블레이드</a>, <a href="https://corsair.com/novablade-pro-wireless" rel="noopener nofollow" target="_blank">커세어 공식</a>, <a href="https://www.ilovepc.co.kr/news/articleView.html?idxno=57867" rel="noopener nofollow" target="_blank">PC사랑</a>. SOCD 설명: <a href="https://www.manualslib.de/manual/1362797/Turtle-Beach-Victrix-Pro-Ko.html?page=11" rel="noopener nofollow" target="_blank">빅트릭스 설명서</a>, <a href="https://mysupport.razer.com/app/answers/detail/a_id/14082" rel="noopener nofollow" target="_blank">레이저 고객지원</a>, <a href="https://www.corsair.com/explorer/gamer/keyboards/novablade-pro/" rel="noopener nofollow" target="_blank">커세어 설명서</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/TEKKEN_8_at_2026_Esports_World_Cup_Rulebook_96eb65d7f9.pdf" rel="noopener nofollow" target="_blank">e스포츠 월드컵 2026 철권8 규정</a>. 선수 기기: <a href="https://gamewith.jp/gaming-pc/556489" rel="noopener nofollow" target="_blank">GameWith 캡콤컵 12 선수 표</a>를 저희가 다시 셌습니다. 저희가 세 제품을 직접 써 보고 쓴 사용기가 아닙니다. 값은 바뀔 수 있습니다.</p>''')]

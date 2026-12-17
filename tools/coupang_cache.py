@@ -14,6 +14,16 @@ for _f in sorted(_glob.glob(os.path.join(ROOT, 'data', 'pros', '*.json'))):   # 
             _q = (_it + ['', '', '', ''])[3]
             if _q and len(re.findall(r'[A-Za-z]', _q)) >= 3 and _q not in LINKS:
                 LINKS[_q] = ''
+try:   # 가이드·비교 글의 구매 카드도 같이. 'U2725QE'처럼 글자+숫자가 섞인 5자 이상 모델 번호가 있는 것만(엉뚱한 상품 방지)
+    sys.path.insert(0, ROOT)
+    from pro_guides import GUIDES as _GS
+    for _g0 in _GS:
+        for _b in _g0.get('buys', []):
+            _q = (list(_b) + ['', '', '', ''])[3]
+            if _q and _q not in LINKS and any(len(t) >= 5 and re.search(r'[A-Za-z]', t) and re.search(r'\d{2}', t) and not re.fullmatch(r'\d+(cm|mm|gb|tb|hz|w)', t.lower()) for t in re.split(r'[^A-Za-z0-9]+', _q)):
+                LINKS[_q] = ''
+except Exception as _ex:
+    print('가이드 키 건너뜀:', _ex)
 OUTP = os.path.join(ROOT, 'data', 'coupang_api.json')
 try: OUT = json.load(open(OUTP, encoding='utf-8'))
 except Exception: OUT = {}
