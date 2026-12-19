@@ -1,6 +1,6 @@
 """쿠팡 공식 API(상품 검색)로 인기 제품의 사진·가격·로켓 여부를 받아 data/coupang_api.json에 저장.
 지키는 것: 검색 API 1분 50회 제한 → 4초 간격(분당 15회), 한 번에 최대 N개. 오류(제한 경고)가 나면 즉시 멈춘다.
-24시간 차단 방지: rCode!=0이면 60초 대기 후 1번 재시도, 또 실패하면 멈춘다."""
+24시간 차단 방지: rCode!=0이면 60초 대기 후 1번 재시도, 또 실패하면 멈춘다.
 가격은 받은 날짜와 함께 저장하고, 상품명이 우리 제품과 맞는지 단어로 확인한 것만 'ok'로 표시한다."""
 import json, os, re, sys, time, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
