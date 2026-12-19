@@ -967,15 +967,20 @@ def player_page(p, by_mouse, teammates):
     intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(p['status'])}</span>" if p['status'].lower() != 'active' else '')
     _qc = []
+    # 첫 화면 대표 마우스 큰 카드(쿠팡 API 사진·오늘 가격이 있을 때만, 2026-12-19)
+    _big = _ms_full = p['gear'].get('mouse', {}).get('full', '')
+    _big = buy_card(_ms_full) if _ms_full and cp(_ms_full) and norm(_ms_full) not in DISCONTINUED else ''
+    if _big:
+        _big = f"<div class='bigm'><div class='mut' style='font-size:13px'>🖱 {esc(p['id'])}{'의 기록 속' if _oldtag else '이(가) 쓰는'} 마우스 · {esc(prod_ko(_ms_full))}</div>{_big}</div>"
     for _k in ('mouse', 'keyboard', 'pad'):
         _x = p['gear'].get(_k)
         if _x and _x.get('full'):
             _l = dict(SLOTS).get(_k, _k)
-            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{buy(_x['full'], small=True)}</div>")
+            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{'' if (_k == 'mouse' and _big) else buy(_x['full'], small=True)}</div>")
     if st_ and (st_.get('edpi') or st_.get('dpi')):
         _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']}" if st_.get('sens') else '', f"eDPI {st_['edpi']:g}" if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
-    quick_html = (f"<div class='qk'>{''.join(_qc)}</div><p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>") if _qc else ''
+    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>") if _qc else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
