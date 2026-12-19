@@ -4175,7 +4175,7 @@ GUIDES += [dict(slug='racing-wheel-guide', field='game', kind='report', games=['
     title='레이싱 휠 추천 — 아시안게임 동메달리스트 장비와 입문자가 살 순서',
     desc='그란 투리스모 7 아시안게임 동메달 김영찬 선수의 휠·페달, 국가대표 선발전에 쓰인 로지텍 RS50 조합, 심레이싱 유튜버 3명의 장비를 확인했습니다. G29·G923·RS50·T598·모자 비교, 플스 호환 주의점, 로드셀 페달 실험, 휠 고르기와 시야각 계산기.',
     kw='레이싱 휠 추천, 심레이싱 장비, 레이싱 휠 입문, 로지텍 G29, 로지텍 G923, 로지텍 RS50, 그란투리스모7 휠, 김영찬 휠, 파나텍 DD 익스트림, 모자 R3, 로드셀 페달, 심레이싱 FOV',
-    links=[['pro/streamer/kimyoungchan/', '김영찬 선수 장비'], ['pro/streamer/hyeongdok/', '형독 장비'], ['pro/streamer/sneu/', '사는이유 장비'], ['pro/streamer/bangkooseok/', '방구석레이싱 장비'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러'], ['pro/desk/office-chair-guide/', '의자 고르는 법'], ['report/pro-monitor-refresh-rate-size/', '모니터 주사율·크기']],
+    links=[['report/logitech-g29-vs-moza-r3-vs-r5/', 'G29 vs 모자 R3 vs R5 비교'], ['pro/streamer/kimyoungchan/', '김영찬 선수 장비'], ['pro/streamer/hyeongdok/', '형독 장비'], ['pro/streamer/sneu/', '사는이유 장비'], ['pro/streamer/bangkooseok/', '방구석레이싱 장비'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러'], ['pro/desk/office-chair-guide/', '의자 고르는 법'], ['report/pro-monitor-refresh-rate-size/', '모니터 주사율·크기']],
     buys=[['레이싱 휠 · 입문', '로지텍 G29', '페달 3개 포함 · PS5·PS4·PC용 · 공식몰 할인가 359,000원(2026-12-16)', '로지텍 G29 레이싱휠', '계속할지 모르겠고 책상에 물려 쓸 사람'],
           ['레이싱 휠 · 다이렉트 드라이브', '로지텍 RS50 시스템', '8Nm · 페달 별매 · PS5·PC · 국가대표 선발전에 쓰인 휠 · 공식몰 999,000원', '로지텍 RS50 레이싱휠', '플스로 오래 탈 생각이 확실한 사람'],
           ['페달 · 로드셀', '로지텍 RS 페달', '브레이크 75kg 로드셀 · 클러치 별매 · 공식몰 219,000원', '로지텍 RS 레이싱 페달', 'RS50을 사면서 페달이 없는 사람'],
@@ -4222,7 +4222,7 @@ GUIDES += [dict(slug='racing-wheel-guide', field='game', kind='report', games=['
 <h3>RS50은 '휠만' 99만 9,000원입니다</h3>
 <p>상자에 페달이 없습니다. 페달값 21만 9,000원을 처음부터 더해서 비교하세요. 가지고 있는 G29 페달을 이어 쓰고 싶다면 별도 부품인 '레이싱 어댑터'(공식몰 59,000원)로 연결되는지 로지텍에 먼저 물어보세요. RS50 <b>시스템</b>에는 책상 고정 장치가 들어 있지만, 베이스만 따로 산 경우에는 없습니다. 클러치 페달도 별매라 수동 변속 차를 몰려면 또 사야 합니다.</p>
 <h2>가장 비싼 실수: 플스에서 안 되는 휠</h2>
-<ul><li><b>모자 R3·R5:</b> 모자 공식 안내는 R5 묶음이 플레이스테이션에서 되지 않는다고 적고 있습니다. 최근 'R5S PRO'처럼 플스용이 따로 나왔으니(지티기어 689,000원), 상품 이름에 <b>PS5</b>가 있는지 보세요.</li>
+<ul><li><b>모자 R3·R5:</b> 모자 공식 안내는 R5 묶음이 플레이스테이션에서 되지 않는다고 적고 있습니다. 2026년 12월 10일 플스용 'R5S 프로'가 따로 나왔으니, 상품 이름에 <b>PS5</b>가 있는지 보세요. 세 제품 차이는 <a href="/report/logitech-g29-vs-moza-r3-vs-r5/">G29 vs 모자 R3 vs R5 비교</a>에 정리했습니다.</li>
 <li><b>시뮤큐브·심매직:</b> 국내 심레이싱 유튜버들이 즐겨 쓰지만 PC용 제품입니다. 그란 투리스모를 하려고 사면 안 됩니다.</li>
 <li><b>로지텍 RS50:</b> 나중에 엑스박스용 부품을 사서 엑스박스에서 쓸 수는 있지만, PC 전용을 사서 플스용으로 바꿀 수는 없다는 것이 해외 리뷰의 설명입니다. 조금이라도 플스로 할 생각이 있으면 처음부터 플스용을 사세요.</li>
 <li><b>로지텍 G920:</b> G29와 생김새가 비슷하지만 엑스박스·PC용입니다. 중고로 살 때 특히 헷갈립니다.</li></ul>
@@ -4493,3 +4493,94 @@ GUIDES += [dict(slug='kitsune-vs-victrix-pro-ko-vs-novablade-pro', field='game',
 <p>스위치를 쉽게 바꿀 수 있는 빅트릭스와 권바 사파이어라면 저소음 MX 스위치로 소리를 줄일 수 있습니다. 그래도 바닥을 때리는 소리는 남으니 아래에 두꺼운 패드를 까세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 영상: <a href="https://www.youtube.com/watch?v=rfm-11wCJ0I" rel="noopener nofollow" target="_blank">휴ㅋ(Rest) 빅트릭스 프로 KO(2024-12-19)</a>, <a href="https://www.youtube.com/watch?v=6-Zjba3jwrA" rel="noopener nofollow" target="_blank">JDCR 노바블레이드 프로(2025-11-12, 커세어 협찬)</a>, <a href="https://www.youtube.com/watch?v=y_Yp2Iy5Txw" rel="noopener nofollow" target="_blank">눕차 히트박스 추천(2026-04-10)</a>, <a href="https://www.youtube.com/watch?v=I7lThZBlFKk" rel="noopener nofollow" target="_blank">눕차 권바 사파이어 S1(2026-04-07)</a>, <a href="https://www.youtube.com/watch?v=aEH0sT1Epl8" rel="noopener nofollow" target="_blank">NihongoGamer 노바블레이드 프로(2026-04-17, 시제품 제공)</a>. 자막으로 읽은 내용이라 말을 그대로 옮기지 않고 뜻을 정리했습니다. 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1316390" rel="noopener nofollow" target="_blank">컴퓨존 빅트릭스 프로 KO</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1085015" rel="noopener nofollow" target="_blank">컴퓨존 키츠네</a>, <a href="https://www.razer.com/kr-kr/console-controllers/razer-kitsune/RZ06-05020100-R3A1" rel="noopener nofollow" target="_blank">레이저코리아</a>. 사양·리뷰: <a href="https://www.techradar.com/gaming/razer-kitsune-review" rel="noopener nofollow" target="_blank">TechRadar 키츠네</a>, <a href="https://www.tomsguide.com/gaming/gaming-peripherals/razer-kitsune-review" rel="noopener nofollow" target="_blank">톰스가이드 키츠네</a>, <a href="https://www.techradar.com/gaming/gaming-accessories/turtle-beach-victrix-pro-ko-review" rel="noopener nofollow" target="_blank">TechRadar 빅트릭스</a>, <a href="https://www.inven.co.kr/board/it/2630/18786" rel="noopener nofollow" target="_blank">인벤 빅트릭스 사용기(2026-08-31, 제품 제공)</a>, <a href="https://thearcadestick.com/victrix-pro-ko/" rel="noopener nofollow" target="_blank">디 아케이드 스틱 빅트릭스</a>, <a href="https://thearcadestick.com/qanba-sapphire/" rel="noopener nofollow" target="_blank">디 아케이드 스틱 권바 사파이어</a>, <a href="https://www.pcgamesn.com/corsair/novablade-pro-review" rel="noopener nofollow" target="_blank">PCGamesN 노바블레이드</a>, <a href="https://www.techradar.com/gaming/corsair-novablade-pro-review" rel="noopener nofollow" target="_blank">TechRadar 노바블레이드</a>, <a href="https://corsair.com/novablade-pro-wireless" rel="noopener nofollow" target="_blank">커세어 공식</a>, <a href="https://www.ilovepc.co.kr/news/articleView.html?idxno=57867" rel="noopener nofollow" target="_blank">PC사랑</a>. SOCD 설명: <a href="https://www.manualslib.de/manual/1362797/Turtle-Beach-Victrix-Pro-Ko.html?page=11" rel="noopener nofollow" target="_blank">빅트릭스 설명서</a>, <a href="https://mysupport.razer.com/app/answers/detail/a_id/14082" rel="noopener nofollow" target="_blank">레이저 고객지원</a>, <a href="https://www.corsair.com/explorer/gamer/keyboards/novablade-pro/" rel="noopener nofollow" target="_blank">커세어 설명서</a>, <a href="https://cdn.esportsworldcup.com/resources/uploads/TEKKEN_8_at_2026_Esports_World_Cup_Rulebook_96eb65d7f9.pdf" rel="noopener nofollow" target="_blank">e스포츠 월드컵 2026 철권8 규정</a>. 선수 기기: <a href="https://gamewith.jp/gaming-pc/556489" rel="noopener nofollow" target="_blank">GameWith 캡콤컵 12 선수 표</a>를 저희가 다시 셌습니다. 저희가 세 제품을 직접 써 보고 쓴 사용기가 아닙니다. 값은 바뀔 수 있습니다.</p>''')]
+
+GUIDES += [dict(slug='logitech-g29-vs-moza-r3-vs-r5', field='game', kind='report', games=['trackmania', 'simracing'], slot='controller', date='2026-12-19', refs=[('sneu', ''), ('bangkooseok', '')],
+    title='로지텍 G29 vs 모자 R3 vs R5 — 플스면 G29, PC면 R3, 새로 나온 R5S 프로는 기다리기',
+    desc='입문 레이싱 휠 세 가지를 힘·페달·되는 기기·값·소음으로 비교했습니다. 2026년 12월 10일 나온 플스용 모자 R5S 프로와 R5 프로까지 정리하고, 기기·예산·클러치 여부로 고르는 도구를 넣었습니다.',
+    kw='G29 vs 모자 R3, 모자 R3 vs R5, 로지텍 G29 모자, 모자 R5S 프로, 모자 R5 프로, 플스5 다이렉트 드라이브 휠, 입문 레이싱 휠, 모자 레이싱 휠 플스, G29 다이렉트 드라이브',
+    links=[['report/racing-wheel-guide/', '레이싱 휠 추천 — 아시안게임 동메달리스트 장비'], ['pro/streamer/sneu/', '사는이유 장비(G29 6년 사용)'], ['pro/streamer/bangkooseok/', '방구석레이싱 장비'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러'], ['pro/desk/office-chair-guide/', '의자 고르는 법']],
+    buys=[['레이싱 휠 · 기어 방식', '로지텍 G29', '페달 3개(클러치 포함) · PS5·PS4·PC · 로지텍 공식몰 할인가 359,000원(2026-12-16)', '로지텍 G29 레이싱휠', '플스로 하고, 계속할지 아직 모르겠는 사람'],
+          ['레이싱 휠 · 다이렉트 드라이브', 'MOZA R3 묶음', '3.9Nm · 페달 2개(클러치 없음) · PC용과 엑스박스·PC용이 따로 있음', 'MOZA R3 레이싱휠', 'PC로만 하고 좁은 책상에 물려 쓸 사람'],
+          ['레이싱 휠 · 다이렉트 드라이브', 'MOZA R5 묶음', '5.5Nm(후속 R5 프로는 6Nm) · 페달 2개 · PC용 · 컴퓨존 573,000원, 1월 29일 입고 예정(2026-12-19 조회)', 'MOZA R5 레이싱휠', 'PC로 오래 탈 생각이고 힘에 여유를 두고 싶은 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>먼저 '무엇으로 할지'가 답을 거의 정합니다.</b> 세 제품 가운데 플레이스테이션에서 되는 것은 G29뿐이었고, 2026년 12월 10일에야 모자가 플스용 'R5S 프로'를 내놓았습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>플스5·플스4로 그란 투리스모 7을 한다</td><td><b>로지텍 G29</b></td><td>지금 국내에서 바로 살 수 있고 페달 3개가 다 들어 있음</td></tr>
+<tr><td>플스인데 다이렉트 드라이브를 원한다</td><td><b>모자 R5S 프로</b>를 기다리기</td><td>해외 출시 직후라 국내 정식 판매가·재고를 아직 확인하지 못함</td></tr>
+<tr><td>PC로만 한다, 값은 낮게</td><td><b>모자 R3 (PC용)</b></td><td>같은 돈대에서 힘이 G29보다 크고 반응이 매끄러움</td></tr>
+<tr><td>PC로 오래 탄다, 힘에 여유를</td><td><b>모자 R5 / R5 프로</b></td><td>R3보다 힘이 1.4~1.5배. 국내 재고는 들쭉날쭉</td></tr>
+<tr><td>수동 변속 차를 꼭 몰고 싶다</td><td><b>G29</b> 또는 모자 + 클러치 별매</td><td>모자 묶음 페달은 액셀·브레이크 2개뿐</td></tr></table>
+<p class="mut">이 글은 2026년 12월 19일 기준입니다. 국내 값은 판매처마다 많이 달라, 아래 쿠팡 카드의 오늘 가격과 공식몰 값을 꼭 같이 보세요.</p>
+
+<h2>세 제품 한눈에 비교</h2>
+<table class="gtab"><tr><th></th><th>로지텍 G29</th><th>모자 R3</th><th>모자 R5</th></tr>
+<tr><td><b>힘 전달 방식</b></td><td>기어</td><td>다이렉트 드라이브</td><td>다이렉트 드라이브</td></tr>
+<tr><td><b>힘</b></td><td>약 2.2~2.3Nm (자료마다 조금 다름)</td><td>최대 3.9Nm</td><td>최대 5.5Nm (R5 프로 6Nm)</td></tr>
+<tr><td><b>페달</b></td><td>3개 (클러치 포함)</td><td>2개, 클러치 별매</td><td>2개, 클러치 별매</td></tr>
+<tr><td><b>핸들</b></td><td>가죽 핸들 일체형</td><td>ES 라이트 280mm, 버튼 22개, 바꿔 달 수 있음</td><td>ES 핸들, 바꿔 달 수 있음</td></tr>
+<tr><td><b>되는 기기</b></td><td>PS5·PS4·PC</td><td>PC용 / 엑스박스·PC용 따로</td><td>PC</td></tr>
+<tr><td><b>책상 고정</b></td><td>본체에 달린 집게</td><td>책상 고정 장치 포함</td><td>책상 고정 장치 포함</td></tr>
+<tr><td><b>값</b></td><td>공식몰 할인가 359,000원</td><td>해외 공식 $279 (연말 할인 $259)</td><td>컴퓨존 573,000원 (품절, 입고 예정)</td></tr></table>
+<p class="mut">모자 R3 값은 모자 해외 공식몰(PC용 정가 $279, 2027년 1월 1일까지 $259)이고, 엑스박스·PC용은 $339입니다. 국내 판매가는 판매처마다 달라 적지 않았습니다. G29의 힘은 자료마다 2.2~2.3Nm로 조금씩 다르고, 모자의 값은 '순간 최대'입니다. 회사마다 재는 방법이 달라 숫자 1~2 차이는 비교 근거로 삼지 마세요.</p>
+
+<h2>기어와 다이렉트 드라이브, 손에서 뭐가 다른가</h2>
+<p>G29는 모터 힘을 <b>톱니바퀴</b>로 키워 핸들에 전합니다. 힘은 충분히 느껴지지만, 노면이 바뀔 때 톱니가 맞물리며 '드르륵'하는 걸림과 소리가 납니다. 가족이 자는 밤에 타는 사람에게는 이 소리가 생각보다 크게 다가옵니다.</p>
+<p>모자 R3·R5는 모터 축에 핸들을 <b>바로</b> 답니다. 톱니가 없으니 타이어가 미끄러지기 시작하는 순간의 작은 떨림이 덜 뭉개져서 전해집니다. 게임스레이더는 R3를 리뷰하며 G923 같은 기어·벨트 방식과는 꽤 다르다고 평했습니다. 대신 <b>3.9Nm는 힘이 센 편은 아니라고</b> 함께 적었습니다.</p>
+<p><b>힘이 세다고 빨라지는 것은 아닙니다.</b> 국내 국가대표 선발전과 현대 N 버추얼컵 결승에 쓰인 로지텍 RS50도 8Nm였습니다. 모든 사람에게 8Nm가 맞는다는 뜻은 아니지만, 입문자가 20Nm급을 욕심낼 이유는 적습니다. 입문 단계에서 중요한 것은 같은 코너를 여러 번 같은 방식으로 지나는 연습이고, 그 점에서는 G29도 모자라지 않습니다. 심레이싱 9년 차 <a href="/pro/streamer/sneu/">사는이유</a>는 G29를 6년쯤 썼고 지금도 입문용으로 권합니다.</p>
+
+<h2>각 제품의 단점</h2>
+<h3>로지텍 G29</h3>
+<ul><li>2015년에 나온 제품입니다. 기어 소음과 걸림은 구조상 없앨 수 없습니다.</li>
+<li>나중에 다이렉트 드라이브로 옮기면 <b>본체는 거의 다시 사야</b> 합니다. 핸들만 바꿔 다는 확장성이 없습니다.</li>
+<li>엑스박스에서는 안 됩니다. 생김새가 비슷한 G920이 엑스박스·PC용이라 중고 거래 때 자주 헷갈립니다.</li></ul>
+<h3>모자 R3</h3>
+<ul><li><b>플레이스테이션에서 안 됩니다.</b> PC용과 엑스박스·PC용 두 가지가 있고, 값이 싼 PC용은 엑스박스도 안 됩니다. 모자 공식 안내에 따르면 PC용 묶음의 ES 라이트 핸들은 엑스박스와 호환되지 않습니다.</li>
+<li>페달이 액셀·브레이크 2개입니다. 게임스레이더는 페달에 추가 부품(퍼포먼스 키트)이 사실상 필요하다고 봤습니다.</li>
+<li>같은 리뷰에서 핸들이 조금 작고, 추가 버튼 입력이 가끔 안 먹는다고 지적했습니다.</li></ul>
+<h3>모자 R5</h3>
+<ul><li>PC 전용입니다. 2026년에는 후속 <b>R5 프로</b>(6Nm, 새 SRP 라이트2 페달)가 나와 모자 연말 구매 안내에는 R5 대신 R5 프로가 올라 있습니다.</li>
+<li>국내에서는 구형 R5 묶음이 컴퓨존에서 품절이고 1월 29일 입고 예정으로 떠 있습니다(2026-12-19 조회). R5 프로의 국내 정식 판매는 확인하지 못했습니다.</li>
+<li>R3와 마찬가지로 페달 2개라 클러치가 없습니다.</li>
+<li>장점도 있습니다. R5 프로 공식 사양에는 시프터·핸드브레이크·비상 정지 스위치 단자가 적혀 있습니다. R3 공식 사양 페이지에는 단자 목록이 없어, 나중에 부품을 늘릴 생각이면 R3 구매 전에 판매처에 꼭 물어보세요.</li></ul>
+
+<h2>새로 나온 모자 R5S 프로, 플스 사용자는 기다릴 만한가</h2>
+<p>모자는 2026년 12월 10일 플레이스테이션 공식 라이선스를 받은 다이렉트 드라이브 휠을 처음 내놓았습니다. 해외 매체들이 정리한 내용은 이렇습니다.</p>
+<table class="gtab"><tr><th>항목</th><th>R5S 프로 묶음</th></tr>
+<tr><td>힘</td><td>최대 6Nm</td></tr>
+<tr><td>구성</td><td>본체 + ES 프로 핸들(300mm) + SRP 라이트2 페달(2개) + 책상 고정 장치</td></tr>
+<tr><td>되는 기기</td><td>PS5·PS4·PC (모드 전환)</td></tr>
+<tr><td>해외 값</td><td>$469 (같은 날 나온 18Nm R16S 울트라 묶음은 $749, 페달 별매)</td></tr>
+<tr><td>그란 투리스모 7</td><td>최신 힘 되돌림 방식(PUREFORCE) 지원</td></tr></table>
+<p>다만 <b>지금 바로 사라고 권하지는 않습니다.</b> 첫째, 미국 공식몰은 주문 뒤 10영업일 안에 보낸다고 안내하지만(2026-12-18 확인), 트랙션은 출시 기사에서 배송이 2027년 1월부터라고 적어 판매처마다 다릅니다. 둘째, 국내 정식 판매가를 저희가 확인하지 못했습니다. 셋째, 노트북체크 리뷰는 페달이 평범하고 책상 고정 장치 각도가 고정이라는 점을 단점으로 꼽았습니다. 모자 공식 안내에 따르면 플스 모드에서 기본 설정은 휴대폰 앱(피트하우스 모바일)으로 되지만, 세부 설정에는 PC용 피트하우스가 필요합니다. 게이밍트렌드에 따르면 라이선스는 묶음 구성과 본체에 대한 것이고, 따로 사는 다른 핸들까지 모두 라이선스를 받은 것은 아닙니다.</p>
+<p><b>정리하면</b>, 플스로 이번 겨울방학부터 타고 싶다면 G29, 반년 이상 길게 볼 생각이고 국내 판매가 G29의 두 배 안쪽이면 R5S 프로가 더 오래 쓸 물건입니다.</p>
+
+<h2>해외 정가로 본 '힘 1Nm당 값'</h2>
+<p>국내 값은 판매처마다 들쭉날쭉해 모자 해외 공식 정가로만 비교했습니다(할인 전).</p>
+<table class="gtab"><tr><th>제품</th><th>정가</th><th>최대 힘</th><th>1Nm당</th><th>되는 기기</th></tr>
+<tr><td>R3 (PC용)</td><td>$279</td><td>3.9Nm</td><td>약 $72</td><td>PC</td></tr>
+<tr><td>R3 (엑스박스·PC용)</td><td>$339</td><td>3.9Nm</td><td>약 $87</td><td>엑스박스·PC</td></tr>
+<tr><td>R5 프로</td><td>$399</td><td>6Nm</td><td>약 $67</td><td>PC</td></tr>
+<tr><td>R5S 프로</td><td>$469</td><td>6Nm</td><td>약 $78</td><td>PS5·PS4·PC</td></tr></table>
+<p>PC만 할 거라면 <b>R5 프로가 힘 대비 가장 싸고</b>, 플스를 지원하는 데 드는 값이 1Nm당 10달러 남짓 붙는 셈입니다. 엑스박스 지원도 비슷하게 웃돈이 붙습니다. 다만 1Nm당 값이 곧 가성비는 아닙니다. 묶음마다 핸들·페달·지원 기기가 달라서, 이 표는 '같은 회사 안에서 웃돈이 어디에 붙는지' 보는 용도로만 쓰세요.</p>
+
+<h2>책상에 물려 쓸 때 주의할 점</h2>
+<ul><li>모자 R3 본체는 폭 14cm, 깊이 10cm가 안 되는 작은 크기라 좁은 책상에도 들어갑니다(게임스레이더 측정). 다만 핸들이 앞으로 튀어나오는 길이, 고정 장치가 물릴 수 있는 책상 두께, 케이블 자리까지 같이 재 보세요.</li>
+<li>힘이 5Nm를 넘기 시작하면 가벼운 조립식 책상은 흔들립니다. R5급을 사면서 책상이 약하다면 휠값 일부를 거치대에 남겨 두세요.</li>
+<li>바퀴 달린 의자는 브레이크를 밟을 때마다 뒤로 밀립니다. 벽에 붙이거나 바퀴를 막으세요.</li>
+<li>다이렉트 드라이브는 충돌 순간 핸들이 세게 튈 수 있습니다. 처음에는 프로그램에서 힘을 낮게 두고 조금씩 올리세요.</li></ul>
+
+<h2>내게 맞는 휠 고르기</h2>
+<div class="armchk"><label>기기 <select id="mp" style="font-size:16px"><option value="ps">플레이스테이션</option><option value="pc">PC</option><option value="xb">엑스박스</option></select></label> <label>예산(만 원, 휠+페달) <input id="mb" type="number" min="10" max="300" step="5" value="45" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>수동 변속(클러치) <select id="mc" style="font-size:16px"><option value="n">필요 없음</option><option value="y">꼭 필요</option></select></label> <label>언제 사나 <select id="mw" style="font-size:16px"><option value="now">이번 달 안</option><option value="wait">몇 달 기다릴 수 있음</option></select></label><div id="mo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var p=g('mp').value,b=+g('mb').value,c=g('mc').value,w=g('mw').value,o=g('mo'),t='',n='';if(!(b>=10&&b<=300)){o.innerHTML='<p>예산은 10~300만 원 사이로 넣어 주세요.</p>';return}if(p=='ps'){if(w=='wait'&&b>=60)t='<b>모자 R5S 프로</b>의 국내 정식 판매를 기다려 보세요. 해외 값은 $469이고 국내 값이 나오면 G29와 비교하세요. 급하면 <b>로지텍 G29</b>';else if(b>=36)t='<b>로지텍 G29</b>';}else if(p=='pc'){if(b>=57)t='<b>모자 R5 / R5 프로</b>(국내 재고가 없으면 R3)';else if(b>=40)t='<b>모자 R3 PC용</b>(국내 값이 예산을 넘으면 G29)';else if(b>=36)t='<b>로지텍 G29</b>';}else{if(b>=45)t='<b>모자 R3 엑스박스·PC용</b>(PC용과 헷갈리지 마세요)';else if(b>=36)t='<b>로지텍 G920</b>(G29의 엑스박스판, 새 제품 재고 확인)';}if(!t){o.innerHTML='<p>이 예산으로는 새 휠이 어렵습니다. <b>지금 가진 패드로 먼저</b> 코스를 익히고, 36만 원대 G29부터 보세요.</p>';return}if(c=='y'&&t.indexOf('모자')>-1)n='<p>모자 묶음은 페달이 2개라 <b>클러치 페달을 따로</b> 사야 합니다. 그 값을 예산에서 미리 빼 두세요.</p>';else if(c=='y')n='<p>G29·G920은 클러치까지 페달 3개가 들어 있습니다. 기어 레버(H 시프터)는 별매입니다.</p>';o.innerHTML='<p>'+t+'부터 살펴보세요.</p>'+n}['mp','mb','mc','mw'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})()</script>
+
+<h2>자주 묻는 것</h2>
+<h3>G29를 쓰다가 모자로 바꾸면 페달은 이어 쓸 수 있나요?</h3>
+<p>저희가 확인한 공식 자료에는 G29 페달을 모자 본체에 바로 잇는 방법이 없었습니다. 바꿀 생각이 있다면 처음부터 다이렉트 드라이브로 가는 편이 결국 덜 듭니다.</p>
+<h3>트랙매니아나 카트 게임도 휠이 필요한가요?</h3>
+<p>저희가 모은 트랙매니아 선수 가운데 조작 장치가 적힌 25명 중 휠을 쓰는 사람은 없었습니다(패드 20, 키보드 5). 짧게 꺾는 아케이드 게임은 패드가 더 빠릅니다. 자세한 내용은 <a href="/report/racing-wheel-guide/">레이싱 휠 추천 글</a>에 있습니다.</p>
+<h3>로지텍 G923은요?</h3>
+<p>G29와 같은 기어 방식이고 힘도 비슷합니다. G923에는 엔진 떨림을 손에 전하는 트루포스가 있지만 지원하는 게임에서만 켜집니다. 지금 국내 값 차이(공식몰 기준 24만 원)면 대부분은 G29로 충분하다는 것이 저희 판단입니다.</p>
+
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 19일 확인. <a href="https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210/" rel="noopener nofollow" target="_blank">GTPlanet 모자 PS5 휠 출시(2026-12-10)</a>, <a href="https://traxion.gg/mozas-playstation-compatible-wheelbases-released-pricing-confirmed/" rel="noopener nofollow" target="_blank">Traxion 값·배송 시기(2026-12-10)</a>, <a href="https://gamingtrend.com/news/moza-finally-brings-its-direct-drive-wheels-to-ps5-and-ps4-with-three-licensed-rigs/" rel="noopener nofollow" target="_blank">GamingTrend 라이선스 범위(2026-12-10)</a>, <a href="https://www.notebookcheck.net/Moza-R5S-Pro-Racing-Simulator-review-Tiny-wheelbase-that-packs-a-precise-punch.1473140.0.html" rel="noopener nofollow" target="_blank">Notebookcheck R5S 프로 리뷰(2026-12-10)</a>, <a href="https://mozaracing.com/products/r5s-pro" rel="noopener nofollow" target="_blank">모자 R5S 프로 공식몰(출고·앱 설정)</a>, <a href="https://mozaracing.com/ja/blogs/blog/moza-sim-racing-buying-guide-holiday-edition-2026" rel="noopener nofollow" target="_blank">모자 2026 연말 구매 안내(2026-11-24)</a>, <a href="https://mozaracing.com/pages/r3-racing-wheel-and-pedals-for-pc" rel="noopener nofollow" target="_blank">모자 R3 PC용 사양</a>, <a href="https://mozaracing.com/products/r5-pro-bundle" rel="noopener nofollow" target="_blank">모자 R5 프로 묶음</a>, <a href="https://www.gamesradar.com/hardware/gaming-controllers/moza-r3-review" rel="noopener nofollow" target="_blank">GamesRadar R3 리뷰(2025-02-03)</a>, <a href="https://www.simracinghub.nl/en/moza-r3-vs-r5-which-direct-drive-bundle-to-choose-2/" rel="noopener nofollow" target="_blank">SimRacingHub R3 vs R5(2026-05-27)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1043667" rel="noopener nofollow" target="_blank">컴퓨존 모자 R5 묶음</a>. G29 값은 로지텍 공식몰 2026-12-16 표시가.</p>
+''')]
