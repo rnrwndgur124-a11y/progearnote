@@ -3669,7 +3669,7 @@ GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', ki
     title='철권·스파6 레버 vs 레버리스 vs 패드 — 프로는 뭘 쓰고, 처음엔 뭘 살까',
     desc='스트리트 파이터6 세계대회 본선 48명은 레버 17·레버리스 17·패드 14명. 철권은 아직 레버가 많습니다. 레샤·NL·랑추 장비, 2026년 대회 규정, 돈 안 쓰고 시험하는 법과 고르기 도구까지 정리했습니다.',
     kw='레버리스, 히트박스 컨트롤러, 철권 레버리스, 스파6 레버리스, 철권8 컨트롤러 추천, 스파6 컨트롤러 추천, 격투게임 패드, 조이스틱 추천, 레샤 컨트롤러, 랑추 레버리스, SOCD',
-    links=[['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 비교: 키츠네·빅트릭스·노바블레이드'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
+    links=[['report/hori-octa-vs-dualsense-sf6-pad/', '호리 옥타 vs 듀얼센스 — 스파6 패드 비교'], ['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 비교: 키츠네·빅트릭스·노바블레이드'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러·버튼 배치'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
     buys=[['패드 · 버튼 6개', '호리 파이팅 커맨더 OCTA', '앞면 버튼 6개 · PS5·PS4·PC · 옥타(유선)와 옥타 프로(무선 겸용)는 다른 제품', '호리 파이팅 커맨더 OCTA', '돈을 적게 쓰고 약·중·강 버튼을 나란히 두고 싶은 사람'],
           ['패드', '소니 듀얼센스', '스파6 세계대회 본선에서 4명이 사용', '소니 듀얼센스', 'PS5가 있거나 다른 게임도 패드로 하는 사람'],
           ['레버리스', '커세어 노바블레이드 프로', '본체 1,432g · PC·PS4·PS5 · 2026-12-17 확인가 319,900원', '커세어 노바블레이드 프로', '키보드 시험을 통과했고 무선까지 원하는 사람'],
@@ -3698,7 +3698,7 @@ GUIDES += [dict(slug='fighting-game-stick-vs-leverless-vs-pad', field='game', ki
 <tr><td>패드</td><td>14명(29%)</td><td><b>1명</b></td><td><b>13명</b></td><td><b>4가지</b></td></tr></table>
 <p>여기서 두 가지가 보입니다.</p>
 <ul><li><b>패드는 지역 차이가 큽니다.</b> 일본 선수는 14명 중 1명, 나머지는 34명 중 13명이 패드입니다. 오락실에서 레버로 배운 사람이 많은 곳과 집에서 게임기로 배운 곳의 차이로 보이지만, 이 표만으로 이유까지 증명할 수는 없습니다.</li>
-<li><b>패드 선수는 특별한 장비를 쓰지 않습니다.</b> 14명 중 13명이 소니 듀얼센스(4명), 듀얼센스 엣지(5명), 엑스박스 패드(4명)입니다. 반대로 레버리스는 17명이 14가지를 씁니다. 그래서 "프로가 쓰는 레버리스"를 하나만 찍어 따라 사는 것은 의미가 작습니다.</li></ul>
+<li><b>패드 선수는 특별한 장비를 쓰지 않습니다.</b> 14명 중 13명이 소니 듀얼센스(4명), 듀얼센스 엣지(5명), 엑스박스 패드(4명)입니다. 패드끼리 비교는 <a href="/report/hori-octa-vs-dualsense-sf6-pad/">호리 옥타 vs 듀얼센스</a>에 따로 정리했습니다. 반대로 레버리스는 17명이 14가지를 씁니다. 그래서 "프로가 쓰는 레버리스"를 하나만 찍어 따라 사는 것은 의미가 작습니다.</li></ul>
 <h3>상위 네 명은 세 종류를 모두 썼습니다</h3>
 <table class="gtab"><tr><th>순위</th><th>선수</th><th>종류</th><th>기기</th></tr>
 <tr><td>우승</td><td>사하라(일본)</td><td>레버리스</td><td>위저드룸 GlimPearl</td></tr>
@@ -4396,7 +4396,7 @@ GUIDES += [dict(slug='kitsune-vs-victrix-pro-ko-vs-novablade-pro', field='game',
     title='레버리스 추천 — 레이저 키츠네 vs 빅트릭스 프로 KO vs 커세어 노바블레이드 프로',
     desc='PS5에서 되는 레버리스 세 가지를 값·무게·버튼·스위치 교체·대회 설정으로 비교했습니다. 철권 대회 참가자가 키츠네를 두고 빅트릭스를 산 이유, 노바블레이드가 어려운 점, 20만 원대 권바 사파이어와 10만 원대 Haute42까지, 책상 크기 계산기와 고르기 도구로 정리했습니다.',
     kw='레버리스 추천, 레버리스 컨트롤러, 레이저 키츠네, 빅트릭스 프로 KO, 노바블레이드 프로, 히트박스 추천, PS5 레버리스, 철권 히트박스, 권바 사파이어, Haute42, 스파6 레버리스',
-    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
+    links=[['report/hori-octa-vs-dualsense-sf6-pad/', '호리 옥타 vs 듀얼센스(패드)'], ['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 20명의 스틱·레버·버튼'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거가 필요한 사람'], ['pro/streamer/', '게임 스트리머 장비 모음']],
     buys=[['레버리스', '빅트릭스 프로 KO', 'PS5·PS4·PC · 1,225g · 버튼 최대 16개 · 컴퓨존 359,000원(2026-12-17)', '빅트릭스 프로 KO', '부품을 직접 바꾸며 오래 쓸 사람'],
           ['레버리스', '레이저 키츠네', 'PS5·PC(PS4 안 됨) · 약 800g · 컴퓨존 299,000원(2026-12-17)', 'Razer Kitsune', '가볍고 얇은 것을 자주 들고 다닐 사람'],
           ['레버리스 · 무선', '커세어 노바블레이드 프로', 'PS5·PS4·PC · 무선 · 래피드 트리거 · 확인가 319,900원', '커세어 노바블레이드 프로', '선이 싫고 설정 만지기를 좋아하는 사람'],
@@ -4583,4 +4583,111 @@ GUIDES += [dict(slug='logitech-g29-vs-moza-r3-vs-r5', field='game', kind='report
 
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 19일 확인. <a href="https://www.gtplanet.net/mozas-ps5-wheels-launch-at-469-with-pureforce-in-gran-turismo-7-20261210/" rel="noopener nofollow" target="_blank">GTPlanet 모자 PS5 휠 출시(2026-12-10)</a>, <a href="https://traxion.gg/mozas-playstation-compatible-wheelbases-released-pricing-confirmed/" rel="noopener nofollow" target="_blank">Traxion 값·배송 시기(2026-12-10)</a>, <a href="https://gamingtrend.com/news/moza-finally-brings-its-direct-drive-wheels-to-ps5-and-ps4-with-three-licensed-rigs/" rel="noopener nofollow" target="_blank">GamingTrend 라이선스 범위(2026-12-10)</a>, <a href="https://www.notebookcheck.net/Moza-R5S-Pro-Racing-Simulator-review-Tiny-wheelbase-that-packs-a-precise-punch.1473140.0.html" rel="noopener nofollow" target="_blank">Notebookcheck R5S 프로 리뷰(2026-12-10)</a>, <a href="https://mozaracing.com/products/r5s-pro" rel="noopener nofollow" target="_blank">모자 R5S 프로 공식몰(출고·앱 설정)</a>, <a href="https://mozaracing.com/ja/blogs/blog/moza-sim-racing-buying-guide-holiday-edition-2026" rel="noopener nofollow" target="_blank">모자 2026 연말 구매 안내(2026-11-24)</a>, <a href="https://mozaracing.com/pages/r3-racing-wheel-and-pedals-for-pc" rel="noopener nofollow" target="_blank">모자 R3 PC용 사양</a>, <a href="https://mozaracing.com/products/r5-pro-bundle" rel="noopener nofollow" target="_blank">모자 R5 프로 묶음</a>, <a href="https://www.gamesradar.com/hardware/gaming-controllers/moza-r3-review" rel="noopener nofollow" target="_blank">GamesRadar R3 리뷰(2025-02-03)</a>, <a href="https://www.simracinghub.nl/en/moza-r3-vs-r5-which-direct-drive-bundle-to-choose-2/" rel="noopener nofollow" target="_blank">SimRacingHub R3 vs R5(2026-05-27)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1043667" rel="noopener nofollow" target="_blank">컴퓨존 모자 R5 묶음</a>. G29 값은 로지텍 공식몰 2026-12-16 표시가.</p>
+''')]
+
+GUIDES += [dict(slug='hori-octa-vs-dualsense-sf6-pad', field='game', kind='report', games=['fighters'], slot='controller', date='2026-12-19',
+    title='호리 옥타 vs 듀얼센스 — 스파6 패드, 세계대회 패드 선수 14명은 뭘 썼나',
+    desc='스트리트 파이터6 캡콤컵 12 본선 패드 선수 14명 가운데 호리 옥타는 0명, 듀얼센스·엣지가 9명이었습니다. 유선 옥타·무선 옥타 프로·듀얼센스·듀얼센스 엣지를 버튼 배치·무게·값·단점으로 비교하고 고르는 도구를 넣었습니다.',
+    kw='호리 옥타, 파이팅 커맨더 옥타, 호리 옥타 프로, 옥타 vs 듀얼센스, 스파6 패드, 스파6 패드 추천, 격투게임 패드, 듀얼센스 엣지 스파6, 철권 패드 추천, 6버튼 패드',
+    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 추천: 키츠네·빅트릭스·노바블레이드'], ['report/tekken-pro-arcade-stick-lever/', '철권 프로 스틱·레버 20명'], ['report/apex-pro-controller-settings/', '에이펙스 패드 프로 설정'], ['report/rocket-league-pro-controller-binds/', '로켓리그 프로 컨트롤러']],
+    buys=[['패드 · 버튼 6개 · 유선', '호리 파이팅 커맨더 OCTA', 'PS5·PS4·PC용(SPF-023) · 약 230g · 진동·자이로 없음 · 컴퓨존 46,790원(2026-12-19)', '호리 파이팅 커맨더 OCTA', '스파6·철권만 패드로 하고 돈을 적게 쓰고 싶은 사람'],
+          ['패드 · 버튼 6개 · 무선 겸용', '호리 파이팅 커맨더 OCTA Pro', 'PS5·PC 무선(전용 수신기), PS4는 유선 · 뒷버튼 2개 · 방향키 3종 교체 · 컴퓨존 146,800원(2026-12-19)', 'HORI 파이팅 커맨더 OCTA Pro SPF-040', '소파에서 무선으로 하고 뒷버튼까지 원하는 사람'],
+          ['패드', '소니 듀얼센스', '스파6 세계대회 본선 패드 선수 4명 사용', '소니 듀얼센스', '격투게임 말고 다른 PS5 게임도 같은 패드로 할 사람'],
+          ['패드 · 뒷버튼', '소니 듀얼센스 엣지', '스파6 세계대회 본선 패드 선수 5명 사용(3위 Blaz 포함) · 뒷버튼 2개 · 스틱 모듈 교체', '듀얼센스 엣지', '대회까지 생각하고 듀얼센스 손 모양을 그대로 쓰고 싶은 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>프로를 따라 하려면 듀얼센스, 버튼 6개를 엄지로 다 누르고 싶으면 호리 옥타입니다.</b> 스트리트 파이터6 세계대회 캡콤컵 12(2026년 3월) 본선 48명 가운데 패드 선수는 14명이었고, 그중 9명이 듀얼센스(4명)와 듀얼센스 엣지(5명)를 썼습니다. 나머지는 엑스박스 패드 4명, 듀얼센스 개조품 1명입니다. <b>호리 옥타를 쓴 선수는 0명</b>이었습니다.</p>
+<p>그렇다고 옥타가 나쁜 패드라는 뜻은 아닙니다. 프로 패드 선수는 대부분 어릴 때부터 쓰던 게임기 기본 패드를 그대로 대회에 들고 나온 사람들입니다. 격투게임용으로 처음 패드를 고르는 사람에게는 옥타의 '앞면 6버튼'이 더 쉽게 느껴질 수 있습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>PS5가 있고 패드가 손에 익었다</td><td><b>가진 듀얼센스</b></td><td>0원. 세계대회 패드 선수 다수가 같은 패드</td></tr>
+<tr><td>스파6 클래식 조작, 강펀치·강킥이 어깨 버튼이라 불편</td><td><b>호리 옥타(유선)</b></td><td>약·중·강 펀치·킥 6개가 엄지 아래 두 줄로 나란히</td></tr>
+<tr><td>옥타가 좋은데 선이 싫다, 뒷버튼도 원한다</td><td><b>호리 옥타 프로</b></td><td>무선(전용 수신기)·뒷버튼 2개·방향키 3종 교체</td></tr>
+<tr><td>대회에 나가고 듀얼센스 손 모양을 지키고 싶다</td><td><b>듀얼센스 엣지</b></td><td>본선 패드 선수 중 가장 많은 5명이 사용</td></tr>
+<tr><td>스파6 모던 조작만 한다</td><td><b>가진 패드</b></td><td>모던은 버튼 수가 적어 6버튼 패드의 장점이 작음</td></tr></table>
+<p class="mut">이 글은 2026년 12월 19일 기준입니다. 국내 값은 컴퓨존 표시가이고, 아래 쿠팡 카드의 오늘 가격과 함께 보세요.</p>
+
+<h2>세계대회 패드 선수 14명이 쓴 패드</h2>
+<p>일본 매체 GameWith가 정리한 캡콤컵 12 출전 선수 표를 프로장비노트가 다시 셌습니다(<a href="/report/fighting-game-stick-vs-leverless-vs-pad/">전체 48명 집계</a>).</p>
+<table class="gtab"><tr><th>패드</th><th>선수 수</th><th>선수</th></tr>
+<tr><td>소니 듀얼센스 엣지</td><td><b>5명</b></td><td>NuckleDu, Dual Kevin, Caba, JuicyJoe, Blaz(3위)</td></tr>
+<tr><td>소니 듀얼센스</td><td><b>4명</b></td><td>MenaRD, Hinao, Travis Styles, LUGABO</td></tr>
+<tr><td>엑스박스 패드</td><td>4명</td><td>Tashi, EndingWalker, YONANGEL, JabhiM</td></tr>
+<tr><td>듀얼센스 개조품(Void Gaming)</td><td>1명</td><td>Kilzyou(2위)</td></tr>
+<tr><td>호리 옥타·옥타 프로</td><td>0명</td><td>-</td></tr></table>
+<ul><li><b>패드 선수는 '격투게임 전용 패드'를 거의 쓰지 않습니다.</b> 14명 모두 게임기 회사 기본 패드이거나 그 개조품입니다.</li>
+<li><b>일본 선수는 14명 중 1명(Hinao)만 패드였습니다.</b> 패드는 집에서 게임기로 격투게임을 배운 지역 선수가 많이 씁니다.</li>
+<li>이 표는 대회 한 번의 기록이라 '옥타는 대회에서 안 통한다'는 증거는 아닙니다. 다만 '프로가 많이 쓰는 패드'를 찾는다면 답은 듀얼센스 계열입니다.</li></ul>
+
+<h2>네 패드 한눈에 비교</h2>
+<table class="gtab"><tr><th></th><th>호리 옥타(유선)</th><th>호리 옥타 프로</th><th>듀얼센스</th><th>듀얼센스 엣지</th></tr>
+<tr><td><b>앞면 버튼</b></td><td>6개 (두 줄)</td><td>6개 (두 줄)</td><td>4개</td><td>4개</td></tr>
+<tr><td><b>뒷버튼</b></td><td>없음</td><td>2개 (손잡이 안쪽)</td><td>없음</td><td>2개 (모양 2종 교체)</td></tr>
+<tr><td><b>연결</b></td><td>유선 (선 일체형, 약 3m)</td><td>무선 2.4GHz 수신기 + 유선<br>PS4는 유선만</td><td>무선 + 유선</td><td>무선 + 유선</td></tr>
+<tr><td><b>무게</b></td><td>약 230g</td><td>약 185g</td><td colspan="2">옥타보다 무거운 편</td></tr>
+<tr><td><b>진동·자이로·적응형 트리거</b></td><td>없음</td><td>진동 없음</td><td>있음</td><td>있음</td></tr>
+<tr><td><b>헤드셋 단자</b></td><td>3.5mm</td><td>3.5mm</td><td>3.5mm</td><td>3.5mm</td></tr>
+<tr><td><b>배터리</b></td><td>-</td><td>최대 약 10시간 (호리 발표)</td><td>리뷰 기준 약 8~10시간</td><td>리뷰 기준 약 5~6시간</td></tr>
+<tr><td><b>발매</b></td><td>2022년 6월 (일본)</td><td>2025년 3월 (일본)</td><td>2020년</td><td>2023년</td></tr>
+<tr><td><b>국내 값</b></td><td>컴퓨존 46,790원</td><td>컴퓨존 146,800원</td><td colspan="2">아래 쿠팡 카드 오늘 가격</td></tr></table>
+<p class="mut">무게·연결·발매일은 플레이스테이션 일본 공식 라이선스 제품 페이지와 일본 매체 오토마톤 기사(2025-02-12)를 따랐습니다. 옥타의 무게는 리뷰마다 120g~401g으로 크게 달라 공식 표기만 적었습니다. 듀얼센스 배터리는 소니 한국 페이지에 숫자가 없어 리뷰 정리 기사(2026-08 게시)의 범위를 옮겼고, 2025년 말 나온 새 듀얼센스는 더 오래간다는 보도가 있습니다.</p>
+
+<h2>스파6에서 버튼 6개가 왜 중요한가</h2>
+<p>스파6 <b>클래식 조작</b>은 약·중·강 펀치와 약·중·강 킥, 버튼 6개를 씁니다. 듀얼센스로 하면 앞면 4개에 약·중 펀치·킥을 두고, 강펀치·강킥은 R1·R2 같은 어깨 버튼으로 가는 배치가 기본입니다. 그러면 강공격을 누를 때마다 검지를 쓰게 되고, '중펀치+강펀치'처럼 앞면과 어깨를 같이 누르는 입력이 손에 익을 때까지 시간이 걸립니다.</p>
+<p>호리 옥타는 앞면에 버튼 6개가 오락실 버튼처럼 위아래 두 줄(펀치 줄·킥 줄)로 놓여 있습니다. 엄지 하나로 같은 세기의 펀치와 킥(잡기·드라이브 임팩트 같은 동시 누르기)을 한 번에 누를 수 있다는 것이 가장 큰 차이입니다. 덱서토는 옥타의 배치가 스파6, 특히 마농·장기에프 같은 잡기 캐릭터와 잘 맞는다고 평했습니다.</p>
+<p><b>모던 조작</b>은 약·중·강 공격과 필살기 버튼 위주라 버튼 수가 적어, 듀얼센스로도 충분히 편합니다. 모던으로만 한다면 6버튼 패드를 따로 살 이유는 작습니다.</p>
+
+<h2>각 패드의 단점</h2>
+<h3>호리 옥타(유선)</h3>
+<ul><li><b>가볍고 속이 빈 느낌</b>이라 싸 보인다는 평이 리뷰마다 나옵니다(게임스레이더 2022, 테크레이더 2024).</li>
+<li><b>방향키 평가가 갈립니다.</b> 테크레이더는 듀얼센스 방향키보다 크게 낫다고 했고, 게임스레이더는 딱딱하고 날카로워 몇 시간 하면 불편하다고 했습니다. 직접 눌러 볼 수 있으면 가장 좋습니다.</li>
+<li>왼쪽 스틱이 8각 틀이라 스틱으로 대각선을 넣으면 빗나간다는 지적이 있습니다. 스틱으로 하는 사람에게는 듀얼센스가 낫습니다.</li>
+<li>진동·자이로·적응형 트리거가 없고, 터치패드는 눌리기만 하는 버튼입니다. <b>격투게임 말고 다른 PS5 게임용으로는 맞지 않습니다.</b></li>
+<li>선이 빠지지 않는 일체형입니다. 선이 상하면 패드째 바꿔야 합니다.</li>
+<li>PC에서는 헤드셋 단자와 터치패드 버튼이 안 된다고 테크레이더가 적었습니다.</li></ul>
+<h3>호리 옥타 프로</h3>
+<ul><li>값이 유선 옥타의 약 3배입니다(컴퓨존 기준 46,790원 → 146,800원).</li>
+<li>진동이 없습니다. 톰스가이드 리뷰도 진동이 있었으면 좋겠다고 적었습니다.</li>
+<li>약 185g으로 가벼워 싸게 느껴진다는 평이 있습니다.</li>
+<li>무선 지연은 체감하지 못했다는 리뷰가 많지만, 대회처럼 한 프레임이 중요한 자리에서는 들어 있는 선을 꽂아 쓰라고 권합니다. PS4에서는 무선이 안 됩니다.</li></ul>
+<h3>듀얼센스</h3>
+<ul><li>앞면 버튼이 4개라 클래식 6버튼은 어깨 버튼을 섞어야 합니다.</li>
+<li>방향키가 격투게임용으로는 평범하다는 평이 많습니다. 테크레이더는 옥타 방향키가 듀얼센스보다 크게 낫다고 봤습니다.</li></ul>
+<h3>듀얼센스 엣지</h3>
+<ul><li>비쌉니다. 미국 소니 공식 가격이 일반 듀얼센스의 약 2.7배입니다($199 대 $74, 2026년 11월 기준).</li>
+<li>배터리가 짧다는 지적이 가장 많습니다(리뷰 기준 약 5~6시간). 긴 연습에는 선을 꽂아 두세요.</li>
+<li>장점은 뒷버튼 2개와 교체 가능한 스틱 모듈입니다. 뒷버튼에 강펀치·강킥을 두면 듀얼센스 손 모양 그대로 6버튼을 쓸 수 있어, 세계대회 패드 선수 가운데 가장 많은 5명이 이것을 골랐습니다.</li></ul>
+
+<h2>사기 전에 꼭 볼 것: 옥타는 종류가 여럿</h2>
+<table class="gtab"><tr><th>제품</th><th>되는 기기</th><th>주의</th></tr>
+<tr><td>파이팅 커맨더 OCTA (SPF-023)</td><td>PS5·PS4·PC</td><td>이 글의 '유선 옥타'</td></tr>
+<tr><td>파이팅 커맨더 OCTA Pro (SPF-040)</td><td>PS5·PS4·PC</td><td>무선 겸용. 이름이 비슷해 헷갈리기 쉬움</td></tr>
+<tr><td>파이팅 커맨더 OCTA 엑스박스용</td><td>엑스박스·PC</td><td><b>PS5에서 안 됨</b></td></tr>
+<tr><td>스파6·철권8 그림이 들어간 PC용</td><td>PC</td><td><b>PS5에서 안 됨</b>. 그림만 보고 사지 마세요</td></tr></table>
+<p>상품 이름에 'PS5'가 들어 있는지, 모델 번호(SPF-023·SPF-040)가 맞는지 먼저 보세요.</p>
+
+<h2>철권8도 같을까</h2>
+<p>철권은 버튼이 4개(왼손·오른손·왼발·오른발)라 듀얼센스 앞면 4개와 그대로 맞습니다. 그래서 철권만 한다면 6버튼 옥타의 장점은 거의 없고, 방향키 느낌 정도가 차이입니다. 철권 프로들은 아직 레버가 대부분입니다(<a href="/report/tekken-pro-arcade-stick-lever/">철권 프로 20명 장비</a>).</p>
+
+<h2>내게 맞는 패드 고르기</h2>
+<div class="armchk"><label>주로 하는 게임 <select id="hog" style="font-size:16px"><option value="c">스파6 클래식</option><option value="m">스파6 모던</option><option value="t">철권8</option></select></label> <label>게임기 <select id="hop" style="font-size:16px"><option value="ps">PS5</option><option value="pc">PC</option><option value="xb">엑스박스</option></select></label> <label>지금 가진 패드 <select id="hoh" style="font-size:16px"><option value="ds">듀얼센스</option><option value="no">없음</option></select></label> <label>무선이 꼭 필요한가 <select id="how" style="font-size:16px"><option value="n">아니오</option><option value="y">예</option></select></label> <label>대회(오프라인) 나갈 생각 <select id="hot" style="font-size:16px"><option value="n">없음</option><option value="y">있음</option></select></label> <label>예산(만 원) <input id="hob" type="number" min="0" max="40" step="1" value="6" inputmode="numeric" style="width:80px;font-size:16px"></label>
+<div id="hoo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var t=g('hog').value,p=g('hop').value,h=g('hoh').value,w=g('how').value,c=g('hot').value,b=+g('hob').value,a='',n=[];if(!(b>=0&&b<=40)){g('hoo').innerHTML='<p>예산은 0~40만 원 사이로 넣어 주세요.</p>';return}
+if(p=='xb'){a='엑스박스 기본 패드 또는 <b>호리 옥타 엑스박스용</b>';n.push('PS5용 옥타·듀얼센스 엣지는 엑스박스에서 안 됩니다. 세계대회 패드 선수 4명이 엑스박스 패드였습니다.')}
+else if(t!='c'){a=h=='ds'?'<b>가진 듀얼센스</b> 그대로':'<b>소니 듀얼센스</b>';n.push(t=='t'?'철권은 버튼이 4개라 앞면 4버튼 패드와 딱 맞습니다.':'모던 조작은 버튼 수가 적어 6버튼 패드의 장점이 작습니다.');if(c=='y'&&b>=20)n.push('대회까지 본다면 뒷버튼이 있는 듀얼센스 엣지도 후보입니다.')}
+else if(c=='y'&&b>=20&&p=='ps'){a='<b>듀얼센스 엣지</b>';n.push('뒷버튼에 강펀치·강킥을 두면 듀얼센스 손 모양 그대로 6버튼을 씁니다. 세계대회 패드 선수 중 가장 많은 5명이 사용.');n.push('배터리가 짧아(리뷰 기준 5~6시간) 연습 때는 선을 꽂아 두세요.')}
+else if(w=='y'&&b>=15){a='<b>호리 옥타 프로</b>';n.push('PS5·PC는 전용 수신기로 무선, PS4는 유선만 됩니다. 진동은 없습니다.')}
+else if(b>=5){a='<b>호리 옥타(유선, SPF-023)</b>';n.push('앞면 6버튼이라 클래식 조작의 강펀치·강킥을 엄지로 누릅니다.');if(w=='y')n.push('무선이 꼭 필요하면 예산을 15만 원으로 올려 옥타 프로를 보세요.');if(p=='pc')n.push('PC에서는 헤드셋 단자·터치패드 버튼이 안 된다는 리뷰가 있습니다.')}
+else{a=h=='ds'?'<b>가진 듀얼센스</b>로 시작':'<b>소니 듀얼센스</b> 또는 예산을 5만 원으로';n.push('듀얼센스는 강공격을 어깨 버튼(R1·R2)에 두는 배치가 기본입니다. 한 달 해 보고 불편하면 그때 옥타를 사도 늦지 않습니다.')}
+if(h=='ds'&&a.indexOf('가진')<0)n.push('가진 듀얼센스로 한 달 먼저 해 보고 사도 늦지 않습니다.');
+g('hoo').innerHTML='<p>추천: '+a+'</p>'+n.map(function(x){return '<p>· '+x+'</p>'}).join('')}['hog','hop','hoh','how','hot','hob'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+
+<h2>자주 묻는 것</h2>
+<h3>패드로 프로가 될 수 있나요?</h3>
+<p>캡콤컵 12 본선 48명 중 14명(29%)이 패드였고, 2위 Kilzyou와 3위 Blaz도 패드였습니다. 패드라서 불리하다고 볼 근거는 이 표에서 찾기 어렵습니다.</p>
+<h3>옥타의 방향키 감도는 바꿀 수 있나요?</h3>
+<p>유선 옥타도 호리 앱으로 방향 입력 감도를 조절할 수 있다고 플레이스테이션 일본 공식 페이지에 적혀 있습니다. 옥타 프로는 여기에 버튼 배치와 프로필(최대 4개)까지 바꿀 수 있습니다.</p>
+<h3>레버리스로 바로 가는 게 낫지 않나요?</h3>
+<p>레버리스는 손에 익을 때까지 오래 걸리고 값도 10만 원대 후반부터입니다. 패드가 익숙하면 패드로 계속 가도 됩니다. 비교는 <a href="/report/fighting-game-stick-vs-leverless-vs-pad/">레버 vs 레버리스 vs 패드</a>와 <a href="/report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/">레버리스 3종 비교</a>에 있습니다.</p>
+
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 19일 확인. <a href="https://www.playstation.com/ja-jp/local/official-products/olp-peripherals/controller/fighting-commander-octa/" rel="noopener nofollow" target="_blank">플레이스테이션 일본 공식 라이선스 제품: 옥타(SPF-023)</a>, <a href="https://www.playstation.com/ja-jp/local/official-products/olp-peripherals/controller/fighting-commander-octa-pro" rel="noopener nofollow" target="_blank">같은 곳: 옥타 프로(SPF-040)</a>, <a href="https://automaton-media.com/articles/newsjp/ps5-ps4-pc-controller-hori-20250212-328093/" rel="noopener nofollow" target="_blank">오토마톤 옥타 프로 발표(2025-02-12)</a>, <a href="https://www.tomsguide.com/gaming/gaming-peripherals/hori-wireless-fighting-commander-octa-pro-review" rel="noopener nofollow" target="_blank">톰스가이드 옥타 프로 리뷰(2025-05)</a>, <a href="https://www.techradar.com/gaming/hori-fighting-commander-octa-for-playstation-5-review" rel="noopener nofollow" target="_blank">테크레이더 옥타 리뷰(2024-03)</a>, <a href="https://www.gamesradar.com/hori-fighting-commander-octa-review" rel="noopener nofollow" target="_blank">게임스레이더 옥타 리뷰(2022-09)</a>, <a href="https://www.dexerto.com/tech/best-controllers-for-street-fighter-6-2159427/" rel="noopener nofollow" target="_blank">덱서토 스파6 컨트롤러 추천(2024-08 갱신)</a>, <a href="https://www.playstation.com/ko-kr/accessories/dualsense-edge-wireless-controller/" rel="noopener nofollow" target="_blank">소니 한국 듀얼센스 엣지</a>, <a href="https://tech-insider.org/dualsense-vs-dualsense-edge-2026/" rel="noopener nofollow" target="_blank">듀얼센스 vs 엣지 배터리·값 정리(2026-11 수정)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1335343" rel="noopener nofollow" target="_blank">컴퓨존 옥타</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1335342" rel="noopener nofollow" target="_blank">옥타 프로</a>. 선수 집계는 GameWith 캡콤컵 12 선수 표(2026-09-14 갱신)를 tools/report_sf6.py로 다시 센 것입니다.</p>
 ''')]
