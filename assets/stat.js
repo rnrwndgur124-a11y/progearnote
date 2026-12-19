@@ -39,5 +39,5 @@
   }
   unlock().then(function(){if(owner()){draw();setInterval(draw,300000);return}
     count();
-    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(a)hit('buy-'+kst()).catch(function(){})},true)});
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(a){hit('buy-'+kst()).catch(function(){});try{if(window.gtag){var cd=a.closest('[class*=cp],.buy,.card,section'),pos=a.closest('.cpc,.cpp')?'card':(a.closest('table')?'table':'inline');gtag('event','coupang_click',{link_text:(a.innerText||'').trim().slice(0,80),page_path:location.pathname,link_pos:pos,transport_type:'beacon'})}}catch(_){}}},true)});
 })();

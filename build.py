@@ -145,8 +145,19 @@ def load():
 
 # 애드센스 심사 대비: 정보가 적은 자동 페이지는 검색 색인에서 뺀다(페이지는 그대로 둠). 승인 뒤 False로 되돌릴 수 있음.
 AD_SAFE = True
+# 2026-12-19 1차 색인 정리(ChatGPT·Gemini 토론 반영): 서치콘솔 노출이 있었던 주소는 무조건 유지하고,
+# 장비 기록이 2022년 이전이거나 장비 4칸 이하인 선수 페이지만 noindex,follow (사이트맵에서도 뺌). 2~3주 지켜본 뒤 2차 결정.
+try:
+    GSC_KEEP = {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'gsc_keep.txt'), encoding='utf-8').read().split() if k.startswith('/')}
+except Exception:
+    GSC_KEEP = set()
 def index_worthy(p):
-    return (not AD_SAFE) or p['kr'] or (len(p['gear']) >= 5 and bool(p['team'])) or (bool(p.get('set')) and len(p['gear']) >= 4)
+    if not AD_SAFE: return True
+    if ROOT + url(p)[len(ROOT):] in GSC_KEEP or url(p) in GSC_KEEP or p['kr']: return True
+    if bool(p['team']) and bool(p.get('set')) and len(p['gear']) >= 5: return True
+    base = (len(p['gear']) >= 5 and bool(p['team'])) or (bool(p.get('set')) and len(p['gear']) >= 4)
+    yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
+    return base and len(p['gear']) >= 5 and yr >= 2023
 
 def prod_index_worthy(x):
     return (not AD_SAFE) or len(x['users']) >= 6
@@ -753,7 +764,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {body}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
-<script src="{ROOT}stat.js?v=9" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
+<script src="{ROOT}stat.js?v=10" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
 
 def bars(c, total, slot=None, n=5):
@@ -810,8 +821,6 @@ def player_page(p, by_mouse, teammates):
     _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 else ''
     title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스 장비 세팅 — {g} 프로{_oldtag} ({SITE})"
     _who = (f"{_lead}({p['id']})" if p['kr'] and _lead else nm)
-    desc = (f"{_who}의 {g} " + ('마우스 감도·DPI·eDPI와 ' if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
-            + f". {p['date'] or '날짜 미상'} 공개 기록 기준, 출처 Liquipedia.")
     if alt and not (p['kr'] and _lead): desc = f"{alt} " + desc
     v2_first = ''
     if (p['game'], p['slug']) in TITLE_V2:
