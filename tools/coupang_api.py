@@ -22,12 +22,12 @@ def report(kind, start, end):
 
 if __name__ == '__main__':
     if not (AK and SK): print('키 없음'); sys.exit(1)
-    s, e = sys.argv[1], sys.argv[2]
+    s, e = sys.argv[1].replace('-', ''), sys.argv[2].replace('-', '')
     for k in ('clicks', 'orders', 'commission'):
         try:
             j = report(k, s, e); rows = j.get('data') or []
             if str(j.get('rCode')) != '0':
-                print(k, 'rCode=', j.get('rCode'), '→ 60초 대기 후 재시도')
+                print(k, 'rCode=', j.get('rCode'), str(j.get('rMessage'))[:150], '→ 60초 대기 후 재시도')
                 time.sleep(60)
                 j = report(k, s, e); rows = j.get('data') or []
             print(k, 'rCode=', j.get('rCode'), '행', len(rows))
