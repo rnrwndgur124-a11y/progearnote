@@ -3,7 +3,8 @@
   "name": "Logitech G PRO X SUPERLIGHT 2",
   "alias": [
    "Logitech PRO X SUPERLIGHT 2",
-   "Logitech G Pro X Superlight 2"
+   "Logitech G Pro X Superlight 2",
+   "Logitech G Pro Superlight 2"
   ],
   "g": 60,
   "l": 125,
@@ -37,7 +38,8 @@
  {
   "name": "Logitech G PRO X2 SUPERSTRIKE",
   "alias": [
-   "Logitech PRO X2 SUPERSTRIKE"
+   "Logitech PRO X2 SUPERSTRIKE",
+   "Logitech G PRO X SUPERSTRIKE"
   ],
   "g": 61,
   "l": 125,
@@ -124,6 +126,23 @@
   "shape": "좌우 대칭(오른손)",
   "year": 2024,
   "src": "https://mysupport.razer.com/app/answers/detail/a_id/14045"
+ },
+ {
+  "name": "Razer Viper V4 Pro",
+  "alias": [
+   "Razer Viper V4 Pro Wireless"
+  ],
+  "g": 49,
+  "l": 127.1,
+  "w": 63.9,
+  "h": 39.9,
+  "sensor": "Focus Pro 50K Gen-3",
+  "conn": "무선",
+  "shape": "좌우 대칭(오른손)",
+  "year": 2026,
+  "src": "https://www.razer.com/blog/razer-viper-v4-pro-same-trusted-shape-sharper-performance",
+  "gnote": "검정 49g · 흰색 50g",
+  "snote": "크기는 레이저가 'V3 프로와 같은 모양'이라고 밝혀 V3 프로 공식 치수를 따름(EloShapes 측정 127.1×63.9×39.9mm)"
  },
  {
   "name": "Razer Viper V2 Pro",

@@ -336,7 +336,7 @@ def spec_html(nm):
             ('센서', x.get('sensor', '')), ('연결', x.get('conn', '')), ('모양', x.get('shape', '')), ('출시', f"{x['year']}년" if x.get('year') else '')]
     tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
     return (f"<section class='sec'><div class='sec-h'><div><h2>제조사 공식 스펙</h2><p>무게는 케이블·수신기 제외 기준</p></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
-            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a> · 다른 마우스와 크기 비교는 <a href='{ROOT}mouse-size/'>프로 마우스 크기·무게 비교</a>에서</p></section>")
+            f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>제조사 제품 페이지 ↗</a>{(' · ' + esc(x['snote'])) if x.get('snote') else ''} · 다른 마우스와 크기 비교는 <a href='{ROOT}mouse-size/'>프로 마우스 크기·무게 비교</a>에서</p></section>")
 
 def _num(v):
     m = re.search(r'-?\d+(?:\.\d+)?', (v or '').replace(',', '.'))
@@ -1849,8 +1849,43 @@ def mouse_size_page(ps):
     kn_ = lambda x: {'Logitech G305': '로지텍 G304(G305)'}.get(x['name']) or (PRODUCT_KO.get(norm(x['name']), '') or '').split(',')[0].strip() or prod_ko(x['name'])
     near = json.dumps([[kn_(x), x['l'], x['w'], x['h'], x['g'], x.get('shape', ''), gear_url(x['name']) or '', x.get('wn', 0), x['users']] for x in sized if x.get('h')], ensure_ascii=False)
     band = lambda f: ', '.join(f"{glink(x['name'])} {x['l']:g}mm" for x in sorted((y for y in sized if f(y['l'])), key=lambda y: -y['users'])[:5])
-    size_rows = ''.join(f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in (('작은 편 · 120mm 이하', band(lambda v: v <= 120)), ('중간 · 124~126mm', band(lambda v: 120 < v <= 126)), ('큰 편 · 126mm 넘음', band(lambda v: v > 126))) if b)
-    hot = [MSPEC[q] for q in ('logitechgproxsuperlight2', 'logitechproxsuperlight2dex', 'razerviperv3pro', 'razerdeathadderv3pro', 'logitechproxsuperlight2c') if q in MSPEC]
+    size_rows = ''.join(f"<tr><td><b>{a}</b></td><td>{b}</td></tr>" for a, b in (('작은 편 · 120mm 이하', band(lambda v: v <= 120)), ('중간 · 121~126mm', band(lambda v: 120 < v <= 126)), ('큰 편 · 126mm 넘음', band(lambda v: v > 126))) if b)
+    hot = [MSPEC[q] for q in ('logitechgproxsuperlight2', 'logitechproxsuperlight2dex', 'razerviperv3pro', 'razerviperv4pro', 'razerdeathadderv3pro', 'logitechproxsuperlight2c') if q in MSPEC]
+    # 2025년 이후 프로 마우스 기록 중 스펙을 아는 마우스만 모아 실제 크기·무게 분포(2026-12-20)
+    _all25 = [p for p in ps if (p['gear'].get('mouse') or {}).get('full') and p['date'][:4] >= '2025']
+    _R = [(p['game'], MSPEC[re.sub(r'[^a-z0-9]', '', p['gear']['mouse']['full'].lower())]) for p in _all25 if re.sub(r'[^a-z0-9]', '', p['gear']['mouse']['full'].lower()) in MSPEC]
+    pro_sec = ''; _faq_size = None
+    if len(_R) >= 100:
+        _n = len(_R); _pc = lambda c: round(c * 100 / _n)
+        _Ls = [x for _, x in _R if x.get('l')]; _nl = len(_Ls)
+        _lb = collections.Counter('s' if x['l'] <= 120 else 'm' if x['l'] <= 126 else 'l' for x in _Ls)
+        _wb = collections.Counter('a' if x['g'] <= 55 else 'b' if x['g'] <= 65 else 'c' if x['g'] <= 80 else 'd' for _, x in _R)
+        _ergo = sum(1 for _, x in _R if '인체공학' in x.get('shape', ''))
+        _gs = sorted(x['g'] for _, x in _R); _ls = sorted(x['l'] for x in _Ls)
+        _gm = []
+        for _g, _c in collections.Counter(g for g, _ in _R).most_common():
+            if _c < 25: continue
+            _w = sorted(x['g'] for g, x in _R if g == _g)
+            _gm.append(f"<tr><td>{esc(GAMES.get(_g, _g))}</td><td class='c'>{_c}명</td><td class='c'><b>{_w[len(_w) // 2]:g}g</b></td><td class='c'>{round(sum(1 for g, x in _R if g == _g and '인체공학' in x.get('shape', '')) * 100 / _c)}%</td></tr>")
+        pro_sec = f"""<section class="sec"><div class="sec-h"><div><h2>프로는 실제로 어떤 크기를 쓰나</h2><p>2025년 이후 장비 기록 · 프로장비노트 집계</p></div></div>
+<p>2025년 이후 마우스 기록이 있는 프로 {len(_all25):,}명 가운데, 이 표에 공식 크기가 있는 마우스를 쓰는 <b>{_n}명</b>({round(_n * 100 / len(_all25))}%)을 셌습니다. 가운데 값은 <b>길이 {_ls[len(_ls) // 2]:g}mm · 무게 {_gs[len(_gs) // 2]:g}g</b>입니다. 길이 121~126mm 중간 크기가 {round(_lb['m'] * 100 / _nl)}%로 가장 많고, 126mm 넘는 큰 마우스 {round(_lb['l'] * 100 / _nl)}%, 120mm 이하 작은 마우스는 {round(_lb['s'] * 100 / _nl)}%뿐입니다. 모양은 좌우 대칭이 {_pc(_n - _ergo)}%, 오른손 인체공학이 {_pc(_ergo)}%입니다.</p>
+<div class="tw"><table class="tbl"><thead><tr><th>무게</th><th>55g 이하</th><th>56~65g</th><th>66~80g</th><th>81g 이상</th></tr></thead><tbody><tr><td>프로 비율</td><td class='c'>{_pc(_wb['a'])}%</td><td class='c'><b>{_pc(_wb['b'])}%</b></td><td class='c'>{_pc(_wb['c'])}%</td><td class='c'>{_pc(_wb['d'])}%</td></tr></tbody></table></div>
+<div class="tw" style="margin-top:10px"><table class="tbl"><thead><tr><th>게임 (25명 이상)</th><th>인원</th><th>무게 가운데 값</th><th>인체공학 비율</th></tr></thead><tbody>{''.join(_gm)}</tbody></table></div>
+<p class="mut" style="font-size:13px">주의: 줌·벤큐(ZOWIE)·펄사·람주 일부처럼 공식 숫자 크기를 찾지 못한 마우스를 쓰는 선수는 빠져 있어, 실제보다 로지텍·레이저 쪽으로 기울어 있습니다. 손 크기는 기록에 없어 "손이 큰 프로가 큰 마우스를 쓴다"는 확인할 수 없습니다. 선수 기록: <a href="https://liquipedia.net/" rel="nofollow noopener" target="_blank">Liquipedia</a>(CC BY-SA 3.0).</p></section>"""
+        _faq_size = ("프로게이머는 어떤 크기 마우스를 가장 많이 쓰나요?", f"2025년 이후 기록에서 공식 크기를 아는 마우스를 쓰는 프로 {_n}명을 세면, 가운데 값이 길이 {_ls[len(_ls) // 2]:g}mm·무게 {_gs[len(_gs) // 2]:g}g입니다. 121~126mm 중간 크기가 {round(_lb['m'] * 100 / _nl)}%, 좌우 대칭 모양이 {_pc(_n - _ergo)}%입니다. 다만 크기를 모르는 마우스를 쓰는 선수는 빠진 숫자입니다.")
+    def _rc(full, alt):
+        c = buy_card(full) if cp(full) and norm(full) not in DISCONTINUED else buy(full)
+        a = f"<p class='mut' style='font-size:13px;margin:6px 0 0'>품절이거나 값이 오르면: {glink(alt)}</p>" if alt else ''
+        return c + a
+    rec_sec = ''
+    if all(q in MSPEC for q in ('logitechproxsuperlight2c', 'logitechgproxsuperlight2', 'razerdeathadderv3pro')):
+        _a, _b, _c = MSPEC['logitechproxsuperlight2c'], MSPEC['logitechgproxsuperlight2'], MSPEC['razerdeathadderv3pro']
+        rec_sec = f"""<section class="sec"><div class="sec-h"><div><h2>손 크기별 먼저 볼 마우스 3개</h2><p>손 길이 = 손목 주름부터 가운뎃손가락 끝 · 쿠팡 값은 조회일 기준</p></div></div><div class="gear">
+<div class="gc"><div class="gc-ic">✋ 손 17cm 이하 · 작은 손</div><div class="m">{glink(_a['name'])}</div><p class="mut" style="margin:6px 0">{_a['l']:g}×{_a['w']:g}×{_a['h']:g}mm · {_a['g']:g}g. 지슈라2를 줄인 모양입니다. 단점: 손이 18cm를 넘으면 손바닥을 얹어 잡기에 짧습니다.</p>{_rc(_a['name'], 'Razer Viper V3 Pro')}</div>
+<div class="gc"><div class="gc-ic">🖐 손 17~19cm · 보통</div><div class="m">{glink(_b['name'])}</div><p class="mut" style="margin:6px 0">{_b['l']:g}×{_b['w']:g}×{_b['h']:g}mm · {_b['g']:g}g. 2025년 이후 프로 기록 1위 마우스입니다. 단점: 등이 낮아 손바닥 전체로 덮어 잡으면 허전합니다.</p>{_rc(_b['name'], 'Razer Viper V3 Pro')}</div>
+<div class="gc"><div class="gc-ic">🤚 손 19cm 이상 · 손바닥 얹기</div><div class="m">{glink(_c['name'])}</div><p class="mut" style="margin:6px 0">{_c['l']:g}×{_c['w']:g}×{_c['h']:g}mm · {_c['g']:g}g. 오른손 인체공학 모양입니다. 단점: 왼손잡이는 못 쓰고, 손끝으로만 잡기엔 큽니다.</p>{_rc(_c['name'], 'Logitech PRO X SUPERLIGHT 2 DEX')}</div>
+</div><p class="mut" style="font-size:13px;margin-top:8px">손 길이 구간은 아래 계산기와 같은 클로 그립 비율(손 길이×0.66)을 쓴 출발점입니다. 같은 손이라도 잡는 법에 따라 맞는 크기가 달라서, 가능하면 매장에서 먼저 쥐어 보세요.</p></section>"""
+
     hot_rows = ''.join(f"<tr><td><b>{glink(x['name'])}</b><div class='mut' style='font-size:12px'>{esc(kn_(x))}</div></td><td class='c'><b>{x['g']:g}g</b></td><td class='c'>{x['l']:g}×{x['w']:g}×{x['h']:g}</td></tr>" for x in hot)
     cmp_l = ''.join(f"<a href='{ROOT}compare/{d['slug']}/'>{esc(d['ko'][0])} vs {esc(d['ko'][1])}</a>" for d in DEEP if d.get('slot') == 'mouse' and d.get('kind') == 'compare')
     lightest = min(items, key=lambda x: x['g']); heaviest = max(items, key=lambda x: x['g'])
@@ -1858,11 +1893,12 @@ def mouse_size_page(ps):
            ("추천 마우스 길이 계산은 정확한가요?", "손 길이에 잡는 방식별 비율(팜 약 0.7, 클로 약 0.66, 핑거팁 약 0.62)을 곱한 대략적인 기준입니다. 같은 손이라도 취향 차이가 크므로 출발점으로만 쓰고, 가능하면 매장에서 직접 잡아 보세요."),
            ("무게가 가벼울수록 좋은가요?", "가벼우면 빠르게 움직이고 멈추기 쉬워 FPS에서 유리하다고 느끼는 사람이 많습니다. 다만 너무 가벼우면 미세 조준이 불안하다는 사람도 있습니다. 프로들 사이에서는 50~65g대 무선 마우스가 대세입니다."),
            ("스펙은 어디서 가져왔나요?", "각 제조사 공식 제품 페이지와 고객지원 페이지의 수치입니다. 무게는 케이블·수신기를 뺀 값이며, 색상에 따라 1g 정도 차이가 나기도 합니다.")]
+    if _faq_size: qas.insert(0, _faq_size)
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/mouse/">프로 마우스 순위</a> / 크기·무게 비교</div><h1>프로 마우스 <em>크기·무게</em> 비교</h1>
 <p class="lead">프로들이 많이 쓰는 마우스 {len(items)}종의 무게와 크기를 제조사 공식 스펙으로 모았습니다. 내 손 크기를 넣으면 맞을 만한 마우스를 골라 드립니다. 가장 가벼운 건 {esc(lightest['name'])}({lightest['g']}g), 가장 무거운 건 {esc(heaviest['name'])}({heaviest['g']}g)입니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>많이 찾는 마우스 크기</h2><p>길이×너비×높이(mm) · 제조사 공식</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>마우스</th><th>무게</th><th>크기</th></tr></thead><tbody>{hot_rows}</tbody></table></div><div class="chips" style="margin-top:10px">{cmp_l}</div></section>
-<section class="sec"><div class="panel"><h2 style="margin-top:0">지금 쓰는 마우스와 비슷한 크기 찾기</h2><label>지금 쓰는 마우스<br><select id="nb" style="font-size:16px;padding:9px;max-width:100%;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></select></label><div id="nb_out" aria-live="polite" style="margin-top:12px"></div>
+<main class="wrap">{rec_sec}<section class="sec"><div class="sec-h"><div><h2>많이 찾는 마우스 크기</h2><p>길이×너비×높이(mm) · 제조사 공식</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>마우스</th><th>무게</th><th>크기</th></tr></thead><tbody>{hot_rows}</tbody></table></div><div class="chips" style="margin-top:10px">{cmp_l}</div></section>
+{pro_sec}<section class="sec"><div class="panel"><h2 style="margin-top:0">지금 쓰는 마우스와 비슷한 크기 찾기</h2><label>지금 쓰는 마우스<br><select id="nb" style="font-size:16px;padding:9px;max-width:100%;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2"></select></label><div id="nb_out" aria-live="polite" style="margin-top:12px"></div>
 <p class="mut" style="font-size:13px">길이·너비·높이 차이를 더해 작은 순서로 보여 줍니다. 크기가 같아도 등이 솟은 자리는 다를 수 있습니다.</p></div></section>
 <section class="sec"><div class="panel"><h2 style="margin-top:0">내 손에 맞는 마우스 찾기</h2>
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:end">
@@ -1886,8 +1922,8 @@ $('nb_out').innerHTML='<div class="tw"><table class="tbl"><thead><tr><th>가까�
 nb.addEventListener('change',nr);nr();
 $('hl').addEventListener('input',run);$('gp').addEventListener('change',run);run()}})()</script>"""
     write(path, shell(f"마우스 무게·크기 비교표 — " + ' · '.join(f"{n} {MSPEC[q]['g']}g" for n, q in (('지슈라2', 'logitechgproxsuperlight2'), ('바이퍼 V3 프로', 'razerviperv3pro'), ('데스에더 V3 프로', 'razerdeathadderv3pro')) if q in MSPEC) + ", 손 크기별 추천",
-        f"프로게이머가 많이 쓰는 마우스 {len(items)}종의 무게·길이·너비·높이를 제조사 공식 스펙으로 비교. 손 길이를 넣으면 맞는 마우스 크기를 추천합니다.", path, body,
-        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 마우스 순위", f"{ROOT}best/mouse/"), ("크기·무게 비교", path)])], keywords="마우스 크기 비교, 마우스 무게 비교, 손 크기 마우스 추천, 지슈라2 무게, 바이퍼 V3 프로 무게, 데스애더 V3 프로 크기, 게이밍 마우스 사이즈, 손 작은 마우스"))
+        f"프로게이머가 많이 쓰는 마우스 {len(items)}종의 무게·길이·너비·높이를 제조사 공식 스펙으로 비교. 2025년 이후 프로 {len(_R)}명이 실제로 쓰는 크기 분포, 손 크기별 추천 3개, 손 길이 계산기까지.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 마우스 순위", f"{ROOT}best/mouse/"), ("크기·무게 비교", path)])], keywords="마우스 크기 비교, 마우스 무게 비교, 손 크기 마우스 추천, 지슈라2 무게, 바이퍼 V3 프로 무게, 바이퍼 V4 프로 무게, 손 작은 사람 마우스, 손 큰 사람 마우스, 데스애더 V3 프로 크기, 게이밍 마우스 사이즈, 손 작은 마우스"))
     return path
 
 CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT', 'Logitech G PRO X SUPERLIGHT 2'),
