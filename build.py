@@ -263,6 +263,37 @@ def sens_rep(g, kr=False):
 def report_cards(gk=None, k=None):
     return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or k in d.get('slots', [d['slot']])))
 
+def player_guides(p):
+    """선수 페이지 → 그 선수 게임·장비를 다룬 리포트 2~3개 고정 연결(허브 앤 스포크, 2026-12-19)"""
+    ms = norm(p['gear'].get('mouse', {}).get('full', '') or '')
+    out = []
+    for d in REPORTS:
+        if p['game'] not in d['games']: continue
+        sl = d.get('slots', [d['slot']]) if isinstance(d.get('slots', d['slot']), list) else [d['slot']]
+        s = 2 + (3 if len(d['games']) <= 2 else 0)
+        if any(r[0] == p['slug'] for r in d.get('refs', [])): s += 5
+        if d['slug'] == 'overwatch-korean-pro-sensitivity': s += 2 if p['kr'] else -2
+        if d['slug'] == 'superlight-2-weight-size': s += 3 if 'superlight 2' in ms or 'superlight2' in ms.replace(' ', '') else -5
+        if 'mouse' in sl and p.get('set'): s += 1
+        if 'pad' in sl and 'pad' in p['gear']: s += 1
+        if d['slug'] == 'pro-gamer-mousepad-guide': s += 2   # 실제로 팔리는 마우스패드 글
+        if d['slug'] == 'pro-mouse-weight-sensitivity' and p.get('set'): s += 1
+        if len(sl) >= 3: s -= 1   # 여러 부위를 두루 다룬 글은 뒤로
+        out.append((s, 'pad' in sl and len(sl) <= 2, d))
+    out.sort(key=lambda x: -x[0])
+    pick, pads = [], 0
+    for s, isp, d in out:
+        if isp and pads: continue
+        pads += isp; pick.append(d)
+        if len(pick) == 3: break
+    return pick
+
+def player_guides_html(p):
+    ds = player_guides(p)
+    if not ds: return ''
+    return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 세팅 따라 하기 전에 읽어 볼 글</h2><p>같은 게임 프로 기록을 직접 세어 본 리포트</p></div></div><div class='gposts'>"
+            + ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in ds) + "</div></section>")
+
 def report_sec(k=None):
     c = report_cards(k=k)
     return f"<section class='sec'><div class='sec-h'><div><h2>직접 집계한 데이터 리포트</h2><p>프로 선수 기록을 세어 본 결과와 해석</p></div></div><div class='gposts'>{c}</div></section>" if c else ''
@@ -821,6 +852,8 @@ def player_page(p, by_mouse, teammates):
     _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 else ''
     title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스 장비 세팅 — {g} 프로{_oldtag} ({SITE})"
     _who = (f"{_lead}({p['id']})" if p['kr'] and _lead else nm)
+    desc = (f"{_who}의 {g} " + ('마우스 감도·DPI·eDPI와 ' if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
+            + f". {p['date'] or '날짜 미상'} 공개 기록 기준, 출처 Liquipedia.")
     if alt and not (p['kr'] and _lead): desc = f"{alt} " + desc
     v2_first = ''
     if (p['game'], p['slug']) in TITLE_V2:
@@ -948,7 +981,7 @@ def player_page(p, by_mouse, teammates):
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section><section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-{set_html}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
