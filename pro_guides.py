@@ -2865,7 +2865,7 @@ GUIDES += [
 
 # 2026-12-16 검색어 기반: 배그 프로 장비 모음 (숫자는 tools/report_pubg.py 로 다시 셀 수 있음)
 GUIDES += [
-    dict(slug='pubg-pro-gear-list', refs=[('taemin98', '')], field='game', kind='report', games=['pubg'], slot='mouse', slots=['mouse', 'keyboard', 'pad', 'headset', 'monitor'], date='2026-12-16',
+    dict(slug='pubg-pro-gear-list', refs=[('taemin98', ''), ('loki', '')], field='game', kind='report', games=['pubg'], slot='mouse', slots=['mouse', 'keyboard', 'pad', 'headset', 'monitor'], date='2026-12-16',
          title='배그 프로 장비·감도 모음 — 헤븐·살루트·이노닉스 등 한국 8명과 최근 19명 집계',
          desc='헤븐은 소라 V2에 DPI 400·감도 45. 살루트·피오·이노닉스 등 한국 배그 프로 8명의 감도를 DPI 800 기준으로 환산하고, 2024년 이후 프로 19명의 마우스·키보드·마우스패드를 집계했습니다.',
          kw='배그 프로 장비, 배그 프로 마우스, 배그 프로 키보드, 배그 프로 마우스패드, 배그 헤븐 감도, 헤븐 마우스, 살루트 감도, 이노닉스 감도, 피오 감도, 배그 감도 변환, 배그 DPI 감도',
