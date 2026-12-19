@@ -26,8 +26,12 @@ if __name__ == '__main__':
     for k in ('clicks', 'orders', 'commission'):
         try:
             j = report(k, s, e); rows = j.get('data') or []
+            if str(j.get('rCode')) != '0':
+                print(k, 'rCode=', j.get('rCode'), '→ 60초 대기 후 재시도')
+                time.sleep(60)
+                j = report(k, s, e); rows = j.get('data') or []
             print(k, 'rCode=', j.get('rCode'), '행', len(rows))
             for r in rows[-20:]: print('  ', json.dumps(r, ensure_ascii=False))
         except Exception as ex:
             print(k, '오류', str(ex)[:200])
-        time.sleep(4)
+        time.sleep(5)

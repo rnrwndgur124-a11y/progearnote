@@ -1,5 +1,6 @@
 """쿠팡 공식 API(상품 검색)로 인기 제품의 사진·가격·로켓 여부를 받아 data/coupang_api.json에 저장.
-지키는 것: 검색 API 1분 50회 제한 → 3.2초 간격(분당 약 18회), 한 번에 최대 N개. 오류(제한 경고)가 나면 즉시 멈춘다.
+지키는 것: 검색 API 1분 50회 제한 → 4초 간격(분당 15회), 한 번에 최대 N개. 오류(제한 경고)가 나면 즉시 멈춘다.
+24시간 차단 방지: rCode!=0이면 60초 대기 후 1번 재시도, 또 실패하면 멈춘다."""
 가격은 받은 날짜와 함께 저장하고, 상품명이 우리 제품과 맞는지 단어로 확인한 것만 'ok'로 표시한다."""
 import json, os, re, sys, time, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -88,7 +89,14 @@ def run(limit):
         except Exception as ex:
             print('중단:', str(ex)[:160]); break
         if str(j.get('rCode')) != '0':
-            print('중단 rCode', j.get('rCode'), str(j.get('rMessage'))[:120]); break
+            print('경고 rCode', j.get('rCode'), str(j.get('rMessage'))[:120], '→ 60초 대기 후 재시도')
+            time.sleep(60)
+            try:
+                j = C.call('GET', '/products/search', {'keyword': k, 'limit': 10, 'imageSize': '320x320'})
+            except Exception as ex2:
+                print('재시도 실패:', str(ex2)[:160]); break
+            if str(j.get('rCode')) != '0':
+                print('중단 rCode', j.get('rCode'), '재시도도 실패'); break
         items = (j.get('data') or {}).get('productData') or []
         best = next((it for it in items if match(k, it.get('productName', ''))), None)
         if best:
@@ -98,10 +106,10 @@ def run(limit):
             OUT[k] = {'d': TODAY, 'ok': 0, 'top': (items[0]['productName'][:60] if items else '')}
         done += 1
         print(('O ' if best else 'x ') + k, '→', (OUT[k].get('n') or OUT[k].get('top', ''))[:50], OUT[k].get('p', ''))
-        time.sleep(3.2)
+        time.sleep(4)
     json.dump(OUT, open(OUTP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     ok = sum(1 for v in OUT.values() if v.get('ok'))
     print(f'이번 {done}개 · 저장 {len(OUT)}개 · 맞는 상품 {ok}개')
 
 if __name__ == '__main__':
-    run(int(sys.argv[1]) if len(sys.argv) > 1 else 120)
+    run(int(sys.argv[1]) if len(sys.argv) > 1 else 80)

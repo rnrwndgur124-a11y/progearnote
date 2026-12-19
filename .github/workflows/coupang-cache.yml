@@ -1,11 +1,10 @@
 name: coupang-cache
 on:
   schedule:
-    - cron: '17 20 * * *'   # 매일 새벽 5시 17분(한국 시간)
-    - cron: '47 7 * * *'    # 매일 오후 4시 47분(한국 시간)
+    - cron: '17 20 * * *'   # 매일 새벽 5시 17분(한국 시간) — 하루 1회만(차단 방지)
   workflow_dispatch:
     inputs:
-      limit: {description: '이번에 받을 제품 수', required: false, default: '120'}
+      limit: {description: '이번에 받을 제품 수', required: false, default: '80'}
 permissions:
   contents: write
 concurrency:
@@ -16,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/coupang_cache.py "${{ inputs.limit || '120' }}"
+      - run: python3 tools/coupang_cache.py "${{ inputs.limit || '80' }}"
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
