@@ -4692,3 +4692,85 @@ g('hoo').innerHTML='<p>추천: '+a+'</p>'+n.map(function(x){return '<p>· '+x+'<
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 19일 확인. <a href="https://www.playstation.com/ja-jp/local/official-products/olp-peripherals/controller/fighting-commander-octa/" rel="noopener nofollow" target="_blank">플레이스테이션 일본 공식 라이선스 제품: 옥타(SPF-023)</a>, <a href="https://www.playstation.com/ja-jp/local/official-products/olp-peripherals/controller/fighting-commander-octa-pro" rel="noopener nofollow" target="_blank">같은 곳: 옥타 프로(SPF-040)</a>, <a href="https://automaton-media.com/articles/newsjp/ps5-ps4-pc-controller-hori-20250212-328093/" rel="noopener nofollow" target="_blank">오토마톤 옥타 프로 발표(2025-02-12)</a>, <a href="https://www.tomsguide.com/gaming/gaming-peripherals/hori-wireless-fighting-commander-octa-pro-review" rel="noopener nofollow" target="_blank">톰스가이드 옥타 프로 리뷰(2025-05)</a>, <a href="https://www.techradar.com/gaming/hori-fighting-commander-octa-for-playstation-5-review" rel="noopener nofollow" target="_blank">테크레이더 옥타 리뷰(2024-03)</a>, <a href="https://www.gamesradar.com/hori-fighting-commander-octa-review" rel="noopener nofollow" target="_blank">게임스레이더 옥타 리뷰(2022-09)</a>, <a href="https://www.dexerto.com/tech/best-controllers-for-street-fighter-6-2159427/" rel="noopener nofollow" target="_blank">덱서토 스파6 컨트롤러 추천(2024-08 갱신)</a>, <a href="https://www.playstation.com/ko-kr/accessories/dualsense-edge-wireless-controller/" rel="noopener nofollow" target="_blank">소니 한국 듀얼센스 엣지</a>, <a href="https://tech-insider.org/dualsense-vs-dualsense-edge-2026/" rel="noopener nofollow" target="_blank">듀얼센스 vs 엣지 배터리·값 정리(2026-11 수정)</a>, <a href="https://www.famitsu.com/article/202502/33367" rel="noopener nofollow" target="_blank">파미통 옥타 프로 사양(2025-02-12)</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1335343" rel="noopener nofollow" target="_blank">컴퓨존 옥타</a>·<a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1335342" rel="noopener nofollow" target="_blank">옥타 프로</a>. 선수 집계는 GameWith 캡콤컵 12 선수 표(2026-09-14 갱신)를 tools/report_sf6.py로 다시 센 것입니다.</p>
 ''')]
+
+# 2026-12-20 마우스 폴링레이트 리포트 (숫자는 tools/report_polling.py)
+GUIDES += [dict(slug='pro-mouse-polling-rate', field='game', kind='report', games=['valorant', 'counterstrike', 'rainbowsix', 'overwatch', 'apexlegends', 'marvelrivals'], slot='mouse', date='2026-12-20',
+    title='마우스 폴링레이트 1000 vs 4000 vs 8000Hz — 프로 454명은 몇 Hz를 쓸까',
+    desc='2025년 이후 폴링레이트가 적힌 프로 454명 중 1,000Hz가 252명(55.5%), 8,000Hz는 58명(12.8%)입니다. 8,000Hz를 켠 선수의 70%는 DPI 800 이하라 느리게 움직일 땐 다 채우지도 못합니다. 지연·배터리·컴퓨터 부담과 내 DPI로 계산하는 도구까지.',
+    kw='폴링레이트, 마우스 폴링레이트, 폴링레이트 추천, 8000hz 마우스, 8000hz 체감, 4000hz, 1000hz vs 8000hz, 프로 폴링레이트, 발로란트 폴링레이트, 하이퍼폴링, 지슈라2 8000hz, 바이퍼 V3 프로 8000hz',
+    links=[['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/', '데스에더 V3 프로 vs V4 프로'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 마우스 무게·감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['guide/wireless-mouse-tips/', '무선 게이밍 마우스 잘 쓰는 법'], ['best/mouse/', '프로 마우스 순위']],
+    buys=[['마우스 · 8,000Hz 수신기 포함', '레이저 바이퍼 V3 프로', '54g · 이 리포트에서 8,000Hz 사용 비율이 가장 높은 마우스(35명 중 10명)', '레이저 바이퍼 V3 프로', '높은 폴링을 바로 시험해 보고 싶은 사람'],
+          ['마우스 · 최신 펌웨어로 8,000Hz', '로지텍 PRO X SUPERLIGHT 2', '60g · 프로 87명 기록, 그중 47명은 1,000Hz', '로지텍 PRO X SUPERLIGHT 2', '배터리를 오래 쓰다가 필요할 때만 올릴 사람'],
+          ['마우스 · 1,000Hz 수신기', '레이저 바이퍼 V3 프로 SE', '바이퍼 V3 프로와 같은 모양 · 8,000Hz는 수신기 별매', '레이저 바이퍼 V3 프로 SE', '어차피 1,000Hz로 쓸 사람'],
+          ['마우스 · 8,000Hz 수신기 포함', '레이저 데스에더 V4 프로', '56g · 오른손 인체공학형 · 공식 150시간(1,000Hz 기준)', '레이저 데스에더 V4 프로', '손바닥을 얹는 큰 손'],
+          ['마우스', '람주 마야 X', '프로 20명 기록 · 1,000Hz 8명, 4,000Hz 4명, 8,000Hz 4명', 'Lamzu Maya X', '작고 가벼운 대칭형을 찾는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>처음엔 1,000Hz, 여유가 있으면 2,000~4,000Hz, 8,000Hz는 조건이 맞을 때만.</b> 2025년 이후 폴링레이트까지 공개된 프로 454명을 세어 보니 <b>1,000Hz가 252명(55.5%)</b>으로 절반이 넘었습니다. 8,000Hz는 58명(12.8%)으로 여덟 명 중 한 명 꼴입니다. 8,000Hz를 지원하는 마우스를 쓰는 선수도 절반 가까이는 1,000Hz로 씁니다.</p>
+<table class="gtab"><tr><th>나는</th><th>권하는 값</th><th>이유</th></tr>
+<tr><td>무선 마우스, 충전이 귀찮다</td><td><b>1,000Hz</b></td><td>배터리가 4~5배 오래 감. 프로 과반이 이 값</td></tr>
+<tr><td>6코어 이상 CPU, 프레임이 넉넉하다</td><td><b>2,000~4,000Hz</b></td><td>지연은 대부분 줄고 부담은 8,000Hz보다 작음</td></tr>
+<tr><td>DPI 1,600 이상, 고주사율 모니터, 매일 충전 OK</td><td>8,000Hz 시험</td><td>DPI가 높아야 8,000번을 채우기 쉬움</td></tr>
+<tr><td>게임이 끊기거나 마우스가 튄다</td><td><b>한 단계 내리기</b></td><td>레이저도 4,000·2,000Hz로 낮추라고 안내</td></tr></table>
+<h2>폴링레이트가 뭔가요</h2>
+<p>마우스가 1초에 컴퓨터로 위치를 몇 번 보내는지입니다. 1,000Hz는 1ms마다, 8,000Hz는 0.125ms마다 한 번 보냅니다. 값이 높을수록 움직임이 화면에 조금 더 빨리 반영되지만, 그만큼 배터리와 CPU를 더 씁니다. 감도(DPI)와는 다른 설정이라 폴링을 바꿔도 조준 감도는 그대로입니다.</p>
+<h2>프로 454명은 몇 Hz를 쓸까</h2>
+<p>공개 위키의 선수별 마우스 설정표 중 2025년 1월 이후 날짜에 폴링레이트가 적힌 기록을 선수당 하나(가장 최근)씩 셌습니다. 1,000·2,000·4,000·8,000Hz 외의 값(500Hz 등 6명)은 뺐습니다.</p>
+<table class="gtab"><tr><th>게임</th><th>선수</th><th>1,000Hz</th><th>2,000Hz</th><th>4,000Hz</th><th>8,000Hz</th></tr>
+<tr><td><b>전체</b></td><td>454명</td><td><b>55.5%</b></td><td>14.5%</td><td>17.2%</td><td>12.8%</td></tr>
+<tr><td>CS2</td><td>183명</td><td><b>61.7%</b></td><td>12.6%</td><td>12.6%</td><td>13.1%</td></tr>
+<tr><td>발로란트</td><td>166명</td><td><b>54.8%</b></td><td>13.3%</td><td>21.1%</td><td>10.8%</td></tr>
+<tr><td>레인보우식스 시즈</td><td>58명</td><td>43.1%</td><td><b>32.8%</b></td><td>12.1%</td><td>12.1%</td></tr>
+<tr><td>오버워치</td><td>23명</td><td>56.5%</td><td>0%</td><td>30.4%</td><td>13.0%</td></tr>
+<tr><td>에이펙스 · 마블 라이벌즈</td><td>12 · 7명</td><td colspan="4">사람이 적어 참고만 (8,000Hz 2명 · 2명)</td></tr></table>
+<p>어느 게임이든 1,000Hz가 가장 많습니다. 시즈는 2,000Hz가 세 명 중 한 명으로 눈에 띄고, 발로란트는 4,000Hz가 다섯 명 중 한 명입니다. 한국 선수는 폴링까지 적힌 기록이 3명뿐이라(1,000Hz 2명, 2,000Hz 1명) 따로 비율을 내지 않았습니다.</p>
+<h3>8,000Hz는 늘고 있을까</h3>
+<p>새 마우스마다 8,000Hz를 내세우니 늘었을 것 같지만, 기록은 반대입니다. 전체에서 8,000Hz 비율은 2025년 날짜 기록 293명 중 14.0%, 2026년 161명 중 10.6%였습니다. 게임 구성이 해마다 달라서 같은 게임끼리도 봤습니다.</p>
+<table class="gtab"><tr><th>게임</th><th>2025년 기록</th><th>2026년 기록</th></tr>
+<tr><td>CS2 8,000Hz</td><td>123명 중 19명(15.4%)</td><td>60명 중 5명(8.3%)</td></tr>
+<tr><td>발로란트 8,000Hz</td><td>115명 중 12명(10.4%)</td><td>51명 중 6명(11.8%)</td></tr>
+<tr><td>전체 2,000Hz</td><td>12.6%</td><td><b>18.0%</b></td></tr></table>
+<p>발로란트는 거의 그대로, CS2는 오히려 줄었습니다. 대신 2,000Hz가 늘었습니다. 2026년 기록은 아직 사람이 적어 단정할 수는 없지만, "프로는 점점 8,000Hz로 간다"고 말할 근거는 찾지 못했습니다.</p>
+<h2>마우스별로 보면</h2>
+<table class="gtab"><tr><th>마우스</th><th>선수</th><th>1,000Hz</th><th>2,000~4,000Hz</th><th>8,000Hz</th></tr>
+<tr><td>로지텍 지슈라2</td><td>87명</td><td><b>47명(54%)</b></td><td>23명</td><td>17명(19.5%)</td></tr>
+<tr><td>로지텍 지슈라(1세대)</td><td>44명</td><td><b>41명(93%)</b></td><td>3명</td><td>0명</td></tr>
+<tr><td>레이저 바이퍼 V3 프로</td><td>35명</td><td>12명(34%)</td><td>13명</td><td><b>10명(28.6%)</b></td></tr>
+<tr><td>로지텍 PRO X2 슈퍼스트라이크</td><td>22명</td><td>8명</td><td><b>14명</b></td><td>0명</td></tr>
+<tr><td>람주 마야 X</td><td>20명</td><td>8명</td><td>8명</td><td>4명</td></tr>
+<tr><td>레이저 바이퍼 V4 프로 · 지슈라2 덱스</td><td>9 · 9명</td><td>3 · 3명</td><td>4 · 5명</td><td>2 · 1명</td></tr></table>
+<p>지슈라 1세대는 무선 최대가 1,000Hz라 거의 모두 1,000Hz입니다. 눈여겨볼 곳은 지슈라2와 바이퍼 V3 프로입니다. 둘 다 8,000Hz를 쓸 수 있는데 두 마우스 사용자 122명 중 <b>59명(48%)이 1,000Hz</b>였습니다. 8,000Hz 비율은 수신기에 8,000Hz가 바로 들어 있는 바이퍼 V3 프로가 조금 더 높았습니다. 지슈라2는 펌웨어를 올려야 8,000Hz가 열리는 점도 차이를 만든 것으로 보입니다.</p>
+<h2>8,000Hz를 켜도 다 채우지 못하는 경우</h2>
+<p>마우스는 움직임이 있을 때만 새 위치를 보냅니다. 테크파워업은 8,000Hz를 제대로 채우려면 <b>1초에 8,000화소(카운트) 이상</b> 움직여야 한다며 적어도 1,600DPI를 권했습니다. 계산하면 DPI 800에서는 마우스를 <b>1초에 25.4cm</b> 넘게 움직여야 8,000번이 다 찹니다. 크게 휘두르는 순간이 아니라 조준을 미세하게 맞추는 느린 움직임에서는 그보다 훨씬 적게 보냅니다.</p>
+<p>그런데 우리 기록에서 8,000Hz를 쓰고 DPI가 적힌 선수 57명 중 <b>40명(70%)이 DPI 800 이하</b>였습니다. 8,000Hz 선수의 DPI 중앙값도 800으로, 1,000Hz 선수와 같습니다. 프로라고 해서 8,000Hz의 조건을 맞춰 쓰는 것은 아니라는 뜻입니다. 반대로 DPI 1,600 이상인 116명에서는 1,000Hz가 41.4%로 줄고 4,000Hz가 26.7%로 늘었습니다. DPI가 높은 선수일수록 폴링도 올리는 편입니다.</p>
+<h2>얼마나 빨라지나, 대신 무엇을 잃나</h2>
+<table class="gtab"><tr><th>폴링</th><th>보고 간격</th><th>움직임 지연(1,000Hz 마우스보다)</th><th>배터리 지슈라2 / 바이퍼 V3 프로</th></tr>
+<tr><td>1,000Hz</td><td>1ms</td><td>기준</td><td><b>약 100 / 95시간</b></td></tr>
+<tr><td>2,000Hz</td><td>0.5ms</td><td>약 0.5ms 빠름</td><td>약 60 / 62시간</td></tr>
+<tr><td>4,000Hz</td><td>0.25ms</td><td>약 0.8ms 빠름</td><td>약 40 / 40시간</td></tr>
+<tr><td>8,000Hz</td><td>0.125ms</td><td>약 0.9ms 빠름</td><td>약 20 / 17시간</td></tr></table>
+<p class="mut">지연: 테크파워업 레이저 바이퍼 8K 측정(1,600DPI, 1,000Hz인 로지텍 G403과 비교). 배터리: 지슈라2는 테크파워업 리뷰의 대략적인 값, 바이퍼 V3 프로는 레이저 공식 값. 재는 방법이 달라 두 마우스의 작은 차이에는 의미를 두지 마세요.</p>
+<p>표를 보면 답이 나옵니다. <b>지연은 2,000Hz에서 이미 절반 넘게 줄고</b>, 4,000Hz에서 8,000Hz로 갈 때는 0.1ms 남짓입니다. 반면 배터리는 4,000Hz에서 8,000Hz로 갈 때 다시 절반이 됩니다. 테크파워업도 1,000Hz와의 차이 약 0.5ms는 보통 사람이 느낄 수 있는 범위보다 훨씬 작다며 <b>중간인 4,000Hz</b>를 권했고, 하이퍼폴링 수신기 리뷰에서는 2,000Hz가 가장 합리적일 수 있다고 적었습니다.</p>
+<h2>내 조건으로 계산해 보기</h2>
+<div class="armchk"><label>DPI <input id="pd" type="number" min="100" max="30000" step="100" value="800" inputmode="numeric" style="width:90px"></label> <label>폴링 <select id="ph" style="font-size:16px"><option>1000</option><option>2000</option><option selected>4000</option><option>8000</option></select> Hz</label> <label>하루 사용 시간 <input id="pt" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:70px"></label><div id="pr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},B={1000:[100,95],2000:[60,62],4000:[40,40],8000:[20,17]};function r(x){return x>=10?Math.round(x):Math.round(x*10)/10}function k(){var d=+g('pd').value,h=+g('ph').value,t=+g('pt').value,o=g('pr');if(!(d>=100&&d<=30000&&t>0&&t<=24)){o.innerHTML='<p>DPI는 100~30,000, 사용 시간은 0.5~24시간으로 넣어 주세요.</p>';return}var v=h/d*2.54,b=B[h],w=h<=1000?'1,000Hz는 대부분의 움직임에서 충분히 채워집니다.':(d<1600?'DPI가 1,600보다 낮아 느린 조준에서는 '+h.toLocaleString('ko-KR')+'번을 다 채우지 못합니다. DPI를 올리고 게임 감도를 같은 비율로 내리거나, 폴링을 한 단계 낮춰도 손해가 적습니다.':'DPI가 충분히 높아 높은 폴링의 효과를 보기 쉬운 편입니다. 게임이 끊기지 않는지만 확인하세요.');o.innerHTML='<table class="gtab"><tr><td>보고 간격</td><td><b>'+(1000/h)+'ms</b></td></tr><tr><td>'+h.toLocaleString('ko-KR')+'번을 다 채우는 속도</td><td><b>1초에 '+r(v)+'cm</b> 이상</td></tr><tr><td>충전 주기 (지슈라2 / 바이퍼 V3 프로)</td><td>약 '+r(b[0]/t)+'일 / '+r(b[1]/t)+'일</td></tr></table><p>'+w+'</p>'}['pd','ph','pt'].forEach(function(i){g(i).addEventListener('input',k)});k()})();</script>
+<p class="mut">채우는 속도 = 폴링 ÷ DPI × 2.54cm. 실제 보고 수는 센서·펌웨어에 따라 조금 다를 수 있습니다.</p>
+<h2>올리기 전에 확인할 것</h2>
+<ul><li><b>CPU:</b> 1초에 8,000번 들어오는 신호를 처리해야 합니다. 테크파워업은 6코어 이상, 성능 좋은 CPU를 권했습니다. 레이저가 바이퍼 8K를 낼 때 밝힌 최소 사양은 인텔 i5-8600K 또는 AMD 라이젠5 3600이었습니다.</li>
+<li><b>윈도우:</b> 레이저는 윈도우 11, 그리고 높은 폴링 장치를 위한 개선이 들어간 업데이트(KB5027303) 이후 버전을 권합니다.</li>
+<li><b>게임 설정:</b> 레이저 안내대로 발로란트는 '원시 입력 버퍼(Raw Input Buffer)'를, 오버워치는 '고정밀 마우스 입력'을 켭니다. 오래된 게임 엔진 중에는 높은 폴링을 잘 처리하지 못하는 경우가 있습니다.</li>
+<li><b>연결:</b> 유선은 본체 뒤 USB에 바로 꽂고, 무선 수신기는 마우스에서 30cm 안, 가리는 것 없이 둡니다(레이저 안내).</li>
+<li><b>끊김이 생기면:</b> 화면이 툭툭 끊기거나 프레임이 흔들리면 4,000Hz, 그래도 같으면 2,000Hz로 내립니다.</li></ul>
+<h2>누구에게 맞고, 무엇이 단점인가</h2>
+<p><b>8,000Hz가 맞는 사람:</b> 높은 DPI(1,600 이상)를 쓰고, 240Hz 넘는 모니터에서 프레임이 넉넉히 나오고, 매일 충전하거나 유선으로 쓰는 것이 괜찮은 사람. 오버워치처럼 프레임 사이 입력을 반영하는 게임에서 효과를 보기 쉽다고 테크파워업은 적었습니다.</p>
+<p><b>1,000~2,000Hz가 맞는 사람:</b> 노트북이나 4코어 CPU, 충전이 귀찮은 사람, 방송 프로그램을 같이 켜는 사람. 프로 과반도 여기에 있습니다.</p>
+<p><b>단점 정리.</b> 높은 폴링은 ① 배터리가 크게 줄고 ② CPU를 더 써서 사양이 낮으면 오히려 프레임이 흔들리며 ③ 일부 게임·프로그램에서 커서가 튀는 문제가 생길 수 있습니다. 그리고 8,000Hz를 쓰려고 마우스를 새로 살 필요는 없습니다. 지금 마우스가 1,000Hz라도 프로 과반과 같은 조건입니다. 새로 산다면 8,000Hz 수신기가 들어 있는지(바이퍼 V3 프로·데스에더 V4 프로), 별매인지(바이퍼 V3 프로 SE) 상품 이름에서 확인하세요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>8,000Hz면 실력이 늘까요?</h3>
+<p>줄어드는 지연은 1ms가 안 됩니다. 모니터 주사율이나 게임 프레임을 올리는 쪽이 훨씬 큰 차이를 만듭니다. 좋아진다는 느낌이 들면 켜 두고, 모르겠으면 배터리를 아끼는 편이 낫습니다.</p>
+<h3>폴링을 바꾸면 감도도 바뀌나요?</h3>
+<p>바뀌지 않습니다. 같은 거리를 움직이면 커서도 같은 거리를 갑니다. 다만 일부 사람은 높은 폴링에서 움직임이 더 매끄럽다고 느낍니다.</p>
+<h3>DPI를 올리면 되지 않나요?</h3>
+<p>DPI를 두 배로 올리고 게임 감도를 절반으로 내리면 조준 감도는 같으면서 8,000Hz를 더 잘 채웁니다. 다만 윈도우 바탕화면 커서가 빨라지니 윈도우 포인터 속도도 함께 맞춰야 합니다. <a href="/report/pro-mouse-weight-sensitivity/">게임별 프로 감도</a>에서 내 감도가 어디쯤인지 먼저 보세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">선수 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수별 마우스 설정표를 직접 집계(2026-12-06 수집, 2025-01-01 이후 날짜 기록만, 표기가 다른 같은 마우스는 합침. tools/report_polling.py로 다시 셀 수 있음). 지연·DPI 권장·CPU: <a href="https://techpowerup.com/review/razer-viper-8k/6.html" rel="noopener nofollow" target="_blank">테크파워업 레이저 바이퍼 8K 리뷰</a>, <a href="https://techpowerup.com/review/razer-hyperpolling-wireless-dongle/3.html" rel="noopener nofollow" target="_blank">테크파워업 하이퍼폴링 수신기 리뷰</a>. 최소 사양: <a href="https://www.tomshardware.com/reviews/razer-viper-8k-hz-review-8000-hz-polling-rate-arrives" rel="noopener nofollow" target="_blank">톰스하드웨어 바이퍼 8K 리뷰(2021-01)</a>. 윈도우·게임 설정·연결: <a href="https://www.razer.com/technology/razer-hyperpolling" rel="noopener nofollow" target="_blank">레이저 하이퍼폴링 안내</a>. 배터리: <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">테크파워업 지슈라2</a>, <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 바이퍼 V3 프로</a>. 프로장비노트가 직접 측정한 값은 아닙니다.</p>
+''')]

@@ -276,6 +276,7 @@ def player_guides(p):
         if d['slug'] == 'superlight-2-weight-size': s += 3 if 'superlight 2' in ms or 'superlight2' in ms.replace(' ', '') else -5
         if 'mouse' in sl and p.get('set'): s += 1
         if 'pad' in sl and 'pad' in p['gear']: s += 1
+        if d['slug'] == 'pro-mouse-polling-rate': s += 4 if str((p.get('set') or {}).get('hz', '')).strip().lower().replace('hz', '') in ('2000', '4000', '8000', '4k', '8k') else -1   # 높은 폴링을 쓰는 선수
         if d['slug'] == 'pro-gamer-mousepad-guide': s += 2   # 실제로 팔리는 마우스패드 글
         if d['slug'] == 'pro-mouse-weight-sensitivity' and p.get('set'): s += 1
         if len(sl) >= 3: s -= 1   # 여러 부위를 두루 다룬 글은 뒤로
@@ -1973,7 +1974,7 @@ GLOSSARY = [
  ('마우스', [
   ('DPI (CPI)', 'dpi', '마우스를 1인치(2.54cm) 움직일 때 커서가 몇 화소 움직이는지를 나타내는 값입니다. 높다고 조준이 좋아지는 것은 아니며, 프로들은 대부분 400~1600 사이를 씁니다.', 'guide/gaming-mouse-guide/'),
   ('eDPI', 'edpi', 'DPI에 게임 안 감도를 곱한 값으로, 실제로 얼마나 민감한지를 게임끼리·사람끼리 비교할 때 씁니다. 예를 들어 800 DPI에 감도 0.4면 eDPI는 320입니다.', 'guide/edpi-sensitivity-guide/'),
-  ('폴링 레이트', 'polling', '마우스가 1초에 컴퓨터로 위치를 몇 번 보내는지입니다. 1000Hz는 1ms마다 한 번입니다. 최근에는 4000Hz·8000Hz를 지원하는 무선 마우스도 많지만, 높을수록 배터리와 컴퓨터 부담이 커집니다.', None),
+  ('폴링 레이트', 'polling', '마우스가 1초에 컴퓨터로 위치를 몇 번 보내는지입니다. 1000Hz는 1ms마다 한 번입니다. 최근에는 4000Hz·8000Hz를 지원하는 무선 마우스도 많지만, 높을수록 배터리와 컴퓨터 부담이 커집니다.', 'report/pro-mouse-polling-rate/'),
   ('센서', 'sensor', '마우스 바닥에서 움직임을 읽는 부품입니다. 요즘 게이밍 마우스 센서는 대부분 프로 수준으로 충분히 정확해서, 센서보다 모양과 무게가 선택에 더 중요합니다.', 'mouse-size/'),
   ('리프트 오프 거리 (LOD)', 'lod', '마우스를 패드에서 들어 올렸을 때 센서가 움직임을 더 이상 읽지 않는 높이입니다. 낮을수록 마우스를 들어 옮길 때 커서가 덜 튑니다. 저감도로 마우스를 자주 드는 FPS 유저에게 중요합니다.', None),
   ('그립 (팜·클로·핑거팁)', 'grip', '마우스를 잡는 방식입니다. 팜은 손바닥 전체를 얹고, 클로는 손가락을 세워 손바닥 뒤쪽만 닿게 하며, 핑거팁은 손끝만 닿게 잡습니다. 같은 손이라도 그립에 따라 맞는 마우스 크기가 달라집니다.', 'mouse-size/'),
