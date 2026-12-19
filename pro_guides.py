@@ -1340,6 +1340,7 @@ GUIDES += [
 <h2>자주 묻는 질문</h2>
 <p><b>Q. XL2546K를 쓰는데 바꿔야 하나요?</b> XL2546X나 XL2546X+로 옮기면 주사율 차이는 0~40Hz뿐입니다. 고장이 아니라면 그대로 쓰고, 바꾼다면 360Hz 이상으로 가는 편이 차이가 분명합니다. <a href="/compare/zowie-xl2546k-vs-zowie-xl2566k/">XL2546K vs XL2566K 비교</a>를 보세요.</p>
 <p><b>Q. XL2566K를 쓰는데 XL2566X+로 갈 만한가요?</b> 그림 간격으로는 2.78ms에서 2.5ms, 0.28ms 차이입니다. 조작이 그만큼 빨라진다는 뜻이 아니라 화면이 바뀌는 간격만 본 숫자입니다. 주사율보다 DyAc 2가 궁금할 때만 의미가 있습니다. <a href="/compare/zowie-xl2566k-vs-zowie-xl2566x/">XL2566K vs XL2566X+ 비교</a>에 정리했습니다.</p>
+<p><b>Q. 600Hz XL2586X+까지 가야 하나요?</b> 400Hz에서 600Hz로 올려도 화면 간격은 0.83ms 줄고, 공식 스토어 값은 70만 원 차이입니다. 프로 기록 774건 중 XL2586X+는 12건입니다. 필요한 PC와 대회 모니터 이야기는 <a href="/compare/zowie-xl2566x-vs-zowie-xl2586x/">XL2566X+ vs XL2586X+</a>에 있습니다.</p>
 <p><b>Q. 플레이스테이션5에도 좋은가요?</b> 게임기는 두 모델 모두 FHD 120Hz까지입니다. 게임기가 주력이면 4K 모니터나 TV가 낫습니다.</p>
 <p><b>Q. 사고 나서 무엇부터 설정하나요?</b> 윈도 디스플레이 설정에서 주사율을 최대로 바꾸는 일이 먼저입니다. 순서는 <a href="/guide/gaming-monitor-setup-checklist/">새 모니터 설정 점검표</a>에 있습니다. 다른 모델은 <a href="/best/monitor/">프로 모니터 순위</a>에서 볼 수 있습니다.</p>
 <h2>확인한 자료</h2>
@@ -2277,7 +2278,7 @@ GUIDES += [
 <p><b>크기와 해상도 실험도 하나 있습니다.</b> 엔비디아 직원 12명이 24.5인치 FHD와 27인치 QHD(둘 다 360Hz)에서 아주 작은 목표 네 개를 맞히는 데 걸린 시간은 평균 3.75초와 3.64초였습니다. 8명은 27인치에서 빨랐고 4명은 느렸습니다. 크기와 해상도를 함께 바꾼 실험이라 무엇 덕분인지는 알 수 없습니다.</p>
 <h2>제품별로 맞는 사람과 단점</h2>
 <p><b>델 AW2525HM(365,000원)은 이 글의 네 제품 중 값 대비 주사율이 가장 높습니다.</b> 24.5인치 FHD IPS에 320Hz입니다. 400Hz인 XL2566X+의 3분의 1 값입니다. 단점은 HDMI로 꽂으면 255Hz가 한계라 DP 단자를 써야 한다는 점, 그리고 최근 2년 프로 기록이 1명뿐이라는 점입니다. 프로가 검증한 모델이라고 부를 수는 없고, 사양과 값으로 고르는 제품입니다.</p>
-<p><b>조위 XL2566X+(1,087,000원)는 발로란트·CS2만 파는 사람용입니다.</b> 올해 프로 모니터 1위이고, 잔상을 줄이는 DyAc 2가 들어 있습니다. 단점은 값입니다. 백만 원이 넘는데 24.1인치 FHD TN이라 영화나 사진 작업에는 맞지 않습니다. 240Hz대에서 같은 기능을 원하면 79만 원인 <a href="/compare/zowie-xl2566k-vs-zowie-xl2546x/">XL2546X+</a>가 있습니다.</p>
+<p><b>조위 XL2566X+(1,087,000원)는 발로란트·CS2만 파는 사람용입니다.</b> 올해 프로 모니터 1위이고, 잔상을 줄이는 DyAc 2가 들어 있습니다. 단점은 값입니다. 백만 원이 넘는데 24.1인치 FHD TN이라 영화나 사진 작업에는 맞지 않습니다. 240Hz대에서 같은 기능을 원하면 79만 원인 <a href="/compare/zowie-xl2566k-vs-zowie-xl2546x/">XL2546X+</a>가 있습니다. 한 단계 위인 600Hz XL2586X+(공식 스토어 179만 원)와의 차이는 <a href="/compare/zowie-xl2566x-vs-zowie-xl2586x/">XL2566X+ vs XL2586X+</a>에 정리했습니다.</p>
 <p><b>델 AW2726DM(720,000원)과 AW2725D(823,000원)는 게임과 영화를 한 대로 하려는 사람용입니다.</b> 둘 다 27인치급 QHD OLED이고 주사율이 240Hz와 280Hz로 갈립니다. 10만 원 차이가 40Hz 값인 셈이라 QHD에서 240프레임을 넉넉히 못 넘기면 AW2726DM으로 충분합니다. 문서나 코딩을 오래 하는 사람은 글자가 또렷한지 매장에서 보고, IPS 제품도 함께 비교하세요. 가장 큰 단점은 OLED의 번인(같은 화면을 오래 띄우면 자국이 남는 현상)입니다. 미국 델 페이지에는 교환 서비스에 번인이 들어간다고 적혀 있지만, 우리가 본 국내 제품 페이지에는 그 말이 없었습니다. 사기 전에 국내 보증에 번인이 들어가는지와 재고를 물어보세요.</p>
 <h2>이럴 때는 급하지 않습니다</h2>
 <ul><li><b>배틀그라운드처럼 무거운 게임이 주력일 때.</b> 프레임이 주사율을 못 따라가기 쉽습니다.</li>
@@ -4773,4 +4774,125 @@ GUIDES += [dict(slug='pro-mouse-polling-rate', field='game', kind='report', game
 <p>DPI를 두 배로 올리고 게임 감도를 절반으로 내리면 조준 감도는 같으면서 8,000Hz를 더 잘 채웁니다. 다만 윈도우 바탕화면 커서가 빨라지니 윈도우 포인터 속도도 함께 맞춰야 합니다. <a href="/report/pro-mouse-weight-sensitivity/">게임별 프로 감도</a>에서 내 감도가 어디쯤인지 먼저 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">선수 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수별 마우스 설정표를 직접 집계(2026-12-06 수집, 2025-01-01 이후 날짜 기록만, 표기가 다른 같은 마우스는 합침. tools/report_polling.py로 다시 셀 수 있음). 지연·DPI 권장·CPU: <a href="https://techpowerup.com/review/razer-viper-8k/6.html" rel="noopener nofollow" target="_blank">테크파워업 레이저 바이퍼 8K 리뷰</a>, <a href="https://techpowerup.com/review/razer-hyperpolling-wireless-dongle/3.html" rel="noopener nofollow" target="_blank">테크파워업 하이퍼폴링 수신기 리뷰</a>. 최소 사양: <a href="https://www.tomshardware.com/reviews/razer-viper-8k-hz-review-8000-hz-polling-rate-arrives" rel="noopener nofollow" target="_blank">톰스하드웨어 바이퍼 8K 리뷰(2021-01)</a>. 윈도우·게임 설정·연결: <a href="https://www.razer.com/technology/razer-hyperpolling" rel="noopener nofollow" target="_blank">레이저 하이퍼폴링 안내</a>. 배터리: <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">테크파워업 지슈라2</a>, <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 바이퍼 V3 프로</a>. 프로장비노트가 직접 측정한 값은 아닙니다.</p>
+''')]
+
+# 2026-12-20 조위 XL2566X+ vs XL2586X+ (숫자는 tools/report_zowie_x.py)
+GUIDES += [dict(slug='zowie-xl2566x-vs-zowie-xl2586x', field='game', kind='compare', date='2026-12-20', ko=('XL2566X+', 'XL2586X+'), slot='monitor',
+    match=['zowiexl2586x', 'benqzowiexl2586x', 'zowiebybenqxl2586x', 'zowiexl2566xplus'],
+    title='XL2566X+ vs XL2586X+ — 400Hz와 600Hz, 70만 원 차이는 누구에게 값어치가 있나',
+    desc='2025년 이후 프로 모니터 기록 774건에서 XL2566X+ 54건, XL2586X+ 12건. 2026년 기록에서는 XL2566X+가 XL2566K를 앞질렀습니다. 600Hz를 채우는 데 필요한 PC, HDMI 차이, 공식몰 값, 단점과 내 프레임으로 고르는 계산기까지.',
+    kw='XL2566X+ vs XL2586X+, XL2586X+, XL2566X+, 조위 600Hz, 600Hz 모니터, 400Hz 모니터, XL2586X+ 가격, XL2566X+ 가격, 벤큐 600Hz, 조위 모니터 추천, CS2 대회 모니터, 프로게이머 모니터',
+    refs=[],
+    links=[['compare/zowie-xl2566k-vs-zowie-xl2546x/', 'XL2566K vs XL2546X'], ['report/pro-monitor-refresh-rate-size/', '프로 모니터 주사율·크기 리포트'], ['report/pro-gear-generation-shift-2026/', '2024→2026 프로 장비 변화'], ['pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 풀셋업'], ['pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크'], ['report/pro-mouse-polling-rate/', '마우스 폴링레이트 리포트'], ['best/monitor/', '프로 모니터 순위']],
+    buys=[['모니터 · 400Hz', '벤큐 조위 XL2566X+', '24.1형 TN · DyAc 2 · 프로 54건 기록 · 조위 공식 스토어 1,090,000원(2026-12-20)', 'ZOWIE XL2566X+', '교전 중에도 300~400프레임이 나오는 PC로 CS2·발로란트를 하는 사람'],
+          ['모니터 · 600Hz', '벤큐 조위 XL2586X+', '24.1형 TN · DyAc 2 · ESL CS2 대회 공식 모니터 · 조위 공식 스토어 1,790,000원(2026-12-20)', 'ZOWIE XL2586X+', '500프레임 넘게 나오는 최상급 PC로 대회 화면을 그대로 맞추고 싶은 사람'],
+          ['모니터 · 280Hz', '벤큐 조위 XL2546X+', '24.1형 · 조위 공식 스토어 790,000원(2026-12-20)', 'ZOWIE XL2546X+', '프레임이 300 안팎이라 400Hz를 다 못 채우는 사람'],
+          ['모니터 · QHD 360Hz', '벤큐 조위 XQ2566X', '24형 2560×1440 · 360Hz · 조위 공식 스토어 1,590,000원(신상품)', 'ZOWIE XQ2566X', '1080p 글씨가 거칠어 보여 선명한 화면을 원하는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>대부분은 XL2566X+, 600프레임 가까이 나오는 PC와 대회 환경을 맞출 이유가 있으면 XL2586X+입니다.</b> 두 모니터는 크기(24.1형)·해상도(1080p)·패널(TN)·잔상 감소(DyAc 2)·받침대가 같고, 크게 다른 것은 <b>최대 주사율(400Hz 대 600Hz)·HDMI 단자·값</b> 세 가지입니다. 벤큐 조위 국내 공식 스토어 기준 값 차이는 <b>70만 원</b>입니다(1,090,000원 대 1,790,000원, 2026-12-20).</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>교전 중 프레임이 300~450</td><td><b>XL2566X+</b></td><td>400Hz를 거의 채움. 600Hz를 사도 남는 칸이 생김</td></tr>
+<tr><td>교전 중에도 500프레임 이상, 최신 CPU·그래픽카드</td><td><b>XL2586X+</b></td><td>600Hz를 실제로 씀. 화면 간격 2.5ms → 1.67ms</td></tr>
+<tr><td>CS2 대회(ESL·IEM)를 준비</td><td><b>XL2586X+</b></td><td>ESL 대회 공식 모니터라 연습 화면과 대회 화면이 같음</td></tr>
+<tr><td>콘솔(PS5)도 같이 연결</td><td>둘 다 120Hz</td><td>콘솔은 1080p 120Hz까지. 콘솔 때문에 비싼 쪽을 살 필요는 없음</td></tr>
+<tr><td>프레임이 300 안팎</td><td><b>XL2546X+</b>(280Hz)</td><td>공식 스토어 790,000원. 400Hz의 남는 칸에 돈을 쓰지 않음</td></tr></table>
+<p class="mut">이 글은 2026년 12월 20일 기준입니다. 국내 값은 벤큐 조위 공식 온라인 스토어 판매가이고, 쿠팡 카드의 오늘 가격과 함께 보세요. 프로장비노트가 두 모니터를 직접 써 보고 쓴 글은 아닙니다.</p>
+
+<h2>우리 데이터: 프로 774건 중 54건과 12건</h2>
+<p>프로장비노트가 모은 프로 선수 장비 기록 가운데 2025년 1월 이후 날짜로 모니터가 적힌 기록은 <b>774건</b>입니다. 조위 모니터가 330건(42.6%)으로 절반에 가깝습니다.</p>
+<table class="gtab"><tr><th>모델(주사율)</th><th>2025년 이후</th><th>2025년 기록</th><th>2026년 기록</th></tr>
+<tr><td>XL2566K (360Hz, 이전 모델)</td><td>91건 · 11.8%</td><td><b>63건 · 13.5%</b></td><td>28건 · 9.2%</td></tr>
+<tr><td><b>XL2566X+ (400Hz)</b></td><td>54건 · 7.0%</td><td>22건 · 4.7%</td><td><b>32건 · 10.6%</b></td></tr>
+<tr><td><b>XL2586X+ (600Hz)</b></td><td>12건 · 1.6%</td><td>5건 · 1.1%</td><td>7건 · 2.3%</td></tr>
+<tr><td>XL2586X (540Hz, 플러스 전 모델)</td><td>11건 · 1.4%</td><td>6건</td><td>5건</td></tr></table>
+<ul><li><b>2026년 기록에서는 XL2566X+가 XL2566K를 앞질렀습니다</b>(32건 대 28건). 2025년에는 22건 대 63건이었습니다. 프로들이 360Hz에서 400Hz로 넘어가는 중입니다.</li>
+<li>XL2566X+를 쓰는 기록은 <b>발로란트 23건, CS2 21건</b>이 대부분이고, 레인보우 식스 4건, 로켓리그·더 파이널스 2건씩입니다.</li>
+<li>XL2586X+ 12건은 발로란트 6건(<a href="/val/demon1/">Demon1</a> 등), CS2 2건(<a href="/cs/swisher/">Swisher</a>·<a href="/cs/chanky/">CHANKY</a>), 레인보우 식스 2건, 배그·포트나이트 1건씩입니다. 다만 12건 중 주사율 칸에 600Hz가 적힌 기록은 4건뿐이고 360Hz로 적힌 기록이 5건이라, 600Hz 모니터를 갖고도 낮게 쓰거나 표기가 섞였을 수 있습니다.</li>
+<li><b>한국 선수 기록 11건에는 두 모델이 없습니다.</b> 한국 프로 기록은 아직 적어서 결론을 내기는 이릅니다.</li></ul>
+<p>주사율이 적힌 621건으로 넓혀 보면 240~359Hz가 50.4%, 360~399Hz가 25.0%, 400~539Hz가 13.4%이고 <b>540Hz 이상은 17건(2.7%)</b>입니다. 프로 대부분은 아직 600Hz가 아닙니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 BenQ·ZOWIE처럼 상표 표기가 다른 같은 모델은 합쳤습니다. 플러스가 빠진 'XL2566X' 7건은 어느 모델인지 애매해 표에서 뺐습니다. 'XL2586X'(플러스 없음)는 2024년에 먼저 나온 540Hz 모델로 따로 셌습니다. 해마다 기록된 선수가 달라 같은 선수를 따라간 숫자는 아니고, 후원 계약의 영향이 섞여 있을 수 있습니다. 숫자는 tools/report_zowie_x.py로 다시 셀 수 있습니다.</p>
+
+<h2>스펙 비교: 다른 것은 세 줄</h2>
+<table class="gtab"><tr><th></th><th>XL2566X+</th><th>XL2586X+</th></tr>
+<tr><td><b>최대 주사율</b></td><td>400Hz</td><td><b>600Hz</b></td></tr>
+<tr><td><b>HDMI</b></td><td>HDMI 2.0 3개 · HDMI로는 <b>최대 240Hz</b></td><td><b>HDMI 2.1</b> 3개 · HDMI로도 600Hz</td></tr>
+<tr><td><b>국내 공식 스토어</b></td><td>1,090,000원</td><td>1,790,000원</td></tr>
+<tr><td>DisplayPort</td><td colspan="2">DP 1.4 1개 (둘 다 최대 주사율은 DP로)</td></tr>
+<tr><td>화면</td><td colspan="2">24.1형 · 1920×1080 · TN(빠른 액정) · 320니트 · 1,000:1 (공식)</td></tr>
+<tr><td>잔상 감소</td><td colspan="2">DyAc 2</td></tr>
+<tr><td>받침대</td><td colspan="2">높이 155mm 조절 · 앞뒤 기울기 -5~35° · 좌우 45°</td></tr>
+<tr><td>무게(본체)</td><td>5.8kg</td><td>5.9kg</td></tr>
+<tr><td>함께 오는 것</td><td colspan="2">S 스위치(화면 설정 리모컨) · 옆 가림막</td></tr>
+<tr><td>콘솔</td><td colspan="2">PS5·엑스박스 시리즈 X/S 1080p 120Hz</td></tr>
+<tr><td>출시</td><td>2024년 (해외 리뷰 기준)</td><td>국내 2025-03-05 (공식 스토어 표기)</td></tr></table>
+<p class="mut">사양은 벤큐 조위 공식 제품 페이지(미국·호주) 기준입니다. 최대 소비전력은 둘 다 65W 미만입니다.</p>
+<p><b>HDMI 차이는 생각보다 중요합니다.</b> XL2566X+는 HDMI로 연결하면 240Hz에서 멈춥니다. 400Hz를 쓰려면 반드시 DP 케이블로 연결해야 하고, DP 단자는 하나뿐입니다. PC 두 대(게임 PC·방송 PC)를 꽂아 쓰는 사람은 한쪽이 240Hz가 됩니다. XL2586X+는 HDMI 2.1이라 어느 단자로도 600Hz가 됩니다.</p>
+
+<h2>200Hz 차이, 화면에서는 얼마일까</h2>
+<table class="gtab"><tr><th>주사율</th><th>새 화면 간격</th><th>400Hz보다</th></tr>
+<tr><td>240Hz</td><td>4.17ms</td><td>1.67ms 느림</td></tr>
+<tr><td>280Hz (XL2546X+)</td><td>3.57ms</td><td>1.07ms 느림</td></tr>
+<tr><td>360Hz (XL2566K)</td><td>2.78ms</td><td>0.28ms 느림</td></tr>
+<tr><td><b>400Hz (XL2566X+)</b></td><td><b>2.50ms</b></td><td>기준</td></tr>
+<tr><td><b>600Hz (XL2586X+)</b></td><td><b>1.67ms</b></td><td>0.83ms 빠름</td></tr></table>
+<p>240Hz에서 400Hz로 갈 때 줄어드는 간격(1.67ms)이, 400Hz에서 600Hz로 갈 때(0.83ms)보다 두 배 큽니다. 주사율은 올라갈수록 같은 돈으로 얻는 차이가 작아집니다. 공식 스토어 값으로 나누면 XL2566X+는 1Hz에 약 2,725원, XL2586X+는 약 2,983원이고, <b>400Hz에서 600Hz로 올리는 200Hz만 따로 보면 1Hz에 3,500원</b>입니다.</p>
+<p>이 숫자는 화면이 바뀌는 간격일 뿐, 조작이 그만큼 빨라진다는 뜻은 아닙니다. 그리고 <b>게임 프레임이 주사율만큼 나와야</b> 이 간격이 생깁니다. 교전 중 400프레임이 나오는 PC에 600Hz 모니터를 달면, 1초에 보는 새 화면은 여전히 400장입니다.</p>
+
+<h2>600Hz를 채우려면 필요한 PC</h2>
+<p>벤큐 조위는 XL2586X+ 제품 페이지에 권장 사양을 따로 적었습니다.</p>
+<ul><li><b>그래픽카드:</b> 엔비디아 RTX 40 시리즈 또는 AMD RX 7000 시리즈 이상</li>
+<li><b>CPU:</b> 인텔 14세대 또는 AMD 라이젠 7000 시리즈 이상</li>
+<li><b>윈도우:</b> 윈도우 11을 최신으로. 2023년 11월 1일 이전 버전은 500Hz까지만 됩니다.</li></ul>
+<p>프로세팅스도 XL2586X+ 리뷰(2025-04-18)에서 "최신 고성능 PC가 있어야 하고, 중급 이하 PC로는 대부분의 게임에서 600프레임 근처에도 못 간다"고 적었습니다. CS2·발로란트처럼 가벼운 총 게임이 아니라면 600Hz는 사실상 쓸 일이 없습니다. 모니터보다 CPU를 먼저 바꾸는 편이 나은 경우가 많습니다.</p>
+
+<h2>XL2586X+가 '대회 모니터'인 이유</h2>
+<p>CS2 대회를 여는 ESL FACEIT 그룹은 2026년 2월, 조위를 2026~2027년 주요 CS2 대회의 <b>단독 공식 모니터 공급사</b>로 정했다고 발표했습니다. IEM 대회(6월 쾰른 메이저 포함)와 ESL 프로 리그 네 시즌(시즌 23부터)이 들어가고, 쓰는 모니터는 XL2586X+ 600Hz입니다. 2026년 1~2월 IEM 크라쿠프에서도 XL2586X+가 쓰였습니다.</p>
+<p>그래서 CS2 대회를 준비하는 팀·선수에게는 '집 모니터를 대회 모니터와 똑같이' 맞춘다는 분명한 이유가 있습니다. 반대로 대회에 나갈 일이 없다면 이 이유는 해당하지 않습니다. 발로란트 대회는 이 발표에 들어 있지 않습니다.</p>
+
+<h2>각 모니터의 단점</h2>
+<h3>XL2566X+</h3>
+<ul><li><b>1080p TN치고 비쌉니다.</b> 프로세팅스는 만점(2024-10-01)을 주면서도 이 점을 단점으로 꼽았습니다.</li>
+<li>높은 주사율에서 작은 고주파 소리(코일 소음)가 들렸다는 리뷰가 있습니다. 조위는 그런 소리가 있으면 안 된다고 답했으니, 들리면 교환을 문의하세요.</li>
+<li>톰스하드웨어(2024-12-15)는 감마가 밝은 편, HDR·넓은 색 영역 없음, 스피커·USB 단자 없음, 조준점·프레임 표시 기능 없음을 단점으로 적었습니다.</li>
+<li>HDMI는 240Hz까지라 400Hz는 DP 하나로만 됩니다.</li></ul>
+<h3>XL2586X+</h3>
+<ul><li><b>값이 XL2566X+보다 70만 원 비쌉니다</b>(국내 공식 스토어 기준). 해외에서도 프로세팅스는 1,000달러가 넘는다고 적었습니다.</li>
+<li>프로세팅스(4.5점)의 단점: 시야각이 좋지 않고, 화면 테두리가 두껍고, 1080p 600Hz는 아주 진지한 사람 말고는 지나치다.</li>
+<li>권장 PC가 높습니다(위 내용). PC가 받쳐 주지 않으면 비싼 400Hz 모니터와 다를 게 없습니다.</li>
+<li>중고로 살 때 이름에 <b>플러스(+)</b>가 있는지 보세요. 플러스 없는 XL2586X는 2024년에 먼저 나온 <b>540Hz</b> 모델입니다. 조위는 2025년 1월 3일 발표에서 540Hz를 600Hz로 올린 것이 XL2586X+라고 밝혔습니다.</li></ul>
+<h3>둘 다</h3>
+<ul><li>24.1형 1080p라 영화·사진·문서용으로는 글씨와 화면이 거칠게 보입니다. 게임 말고도 오래 쓸 화면이면 조위 QHD 360Hz 신모델(XQ2566X 24형·XQ2766X 27형, 공식 스토어 1,590,000원·1,840,000원)이나 다른 모니터를 함께 보세요.</li>
+<li>TN 패널이라 색과 시야각은 IPS·OLED보다 떨어집니다. 대신 빠른 움직임에서 화면이 또렷한 것이 장점입니다.</li></ul>
+
+<h2>내 프레임으로 골라 보기</h2>
+<div class="armchk"><label>교전 중 게임 프레임(평균) <input id="zf" type="number" min="30" max="1500" step="10" value="420" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>예산(만 원) <input id="zb" type="number" min="0" max="300" step="5" value="120" inputmode="numeric" style="width:80px;font-size:16px"></label> <label>CS2 대회(ESL·IEM) 준비 <select id="zt" style="font-size:16px"><option value="n">아니오</option><option value="y">예</option></select></label> <label>PC 두 대 또는 PC+콘솔을 연결 <select id="zh" style="font-size:16px"><option value="n">아니오</option><option value="y">예</option></select></label>
+<div id="zo" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},M=[['XL2546X+',280,79],['XL2566X+',400,109],['XL2586X+',600,179]];function k(){var f=+g('zf').value,b=+g('zb').value,t=g('zt').value,h=g('zh').value,o=g('zo');if(!(f>=30&&f<=1500&&b>=0&&b<=300)){o.innerHTML='<p>프레임은 30~1,500, 예산은 0~300만 원으로 넣어 주세요.</p>';return}
+var s='<table class="gtab"><tr><th>모니터</th><th>1초에 보는 새 화면</th><th>화면 간격</th><th>공식 스토어</th></tr>'+M.map(function(m){var n=Math.min(f,m[1]);return '<tr><td>'+m[0]+' ('+m[1]+'Hz)</td><td>'+n+'장'+(f<m[1]?' · '+(m[1]-f)+'Hz 남음':'')+'</td><td>'+(1000/n).toFixed(2)+'ms</td><td>'+m[2]+'만 원</td></tr>'}).join('')+'</table>',a,n=[];
+if(t=='y'&&b>=179){a='XL2586X+';n.push('대회 화면과 같은 모니터로 연습할 수 있습니다.');if(f<550)n.push('다만 지금 프레임으로는 600Hz를 다 채우지 못합니다. CPU·그래픽카드도 함께 보세요.')}
+else if(f>=550&&b>=179){a='XL2586X+';n.push('프레임이 600Hz를 거의 채웁니다. 400Hz보다 화면 간격이 0.83ms 짧아집니다.')}
+else if(f>=330&&b>=109){a='XL2566X+';if(f>=550)n.push('프레임은 600Hz도 채울 수 있지만 예산이 179만 원에 못 미칩니다.');else if(b>=179)n.push('예산은 충분하지만 지금 프레임이면 600Hz 모니터의 '+(600-Math.min(f,600))+'Hz가 남습니다. 남는 70만 원은 PC에 쓰는 편이 낫습니다.')}
+else if(b>=79){a='XL2546X+';n.push(f<330?'프레임이 400에 못 미쳐 280Hz면 거의 다 씁니다.':'예산 안에서는 280Hz가 맞습니다.')}
+else{a='예산을 늘리거나 240Hz급 모니터';n.push('조위 공식 스토어의 가장 싼 모델은 XL2540X+(280Hz, 57만 원)입니다.')}
+if(h=='y'&&a=='XL2566X+')n.push('XL2566X+는 HDMI로는 240Hz까지입니다. 게임 PC는 DP로 연결하세요.');
+o.innerHTML=s+'<p>추천: <b>'+a+'</b></p>'+n.map(function(x){return '<p>· '+x+'</p>'}).join('')}['zf','zb','zt','zh'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<p class="mut">내 프레임은 게임 안 프레임 표시를 켜고 실제 교전(연습장 말고)에서 본 평균으로 넣으세요. 값은 2026-12-20 공식 스토어 기준입니다.</p>
+
+<h2>누구에게 맞나</h2>
+<p><b>XL2566X+가 맞는 사람:</b> CS2·발로란트를 주로 하고, 교전 중 프레임이 300~450 정도인 사람. 지금 프로들 사이에서 가장 빠르게 늘고 있는 모델이고, 2026년 기록에서는 이전 1위 XL2566K를 앞질렀습니다. XL2566K(360Hz)를 쓰고 있다면 바꿔도 화면 간격은 0.28ms만 줄어드니 급하지 않습니다.</p>
+<p><b>XL2586X+가 맞는 사람:</b> 최신 CPU·그래픽카드로 교전 중에도 500프레임 넘게 나오는 사람, 그리고 ESL·IEM CS2 대회를 준비하는 선수. 프로 기록에서도 아직 12건(1.6%)인 '끝판 모델'입니다.</p>
+<p><b>둘 다 아닌 사람:</b> 프레임이 300 아래라면 XL2546X+(280Hz, 79만 원)로 충분합니다. 롤·배그처럼 프레임이 높게 안 나오는 게임 위주라면 1080p TN보다 QHD 화면이 만족도가 높습니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>600Hz면 실력이 오를까요?</h3>
+<p>화면 간격이 400Hz보다 0.83ms 짧아질 뿐입니다. 이미 400Hz를 쓰는 사람에게는 감도·마우스패드·자세를 맞추는 것이 훨씬 큰 차이를 만듭니다. 프로 774건 중에서도 540Hz 이상은 2.7%입니다.</p>
+<h3>XL2566X+를 HDMI로 연결했더니 400Hz가 안 나옵니다.</h3>
+<p>정상입니다. HDMI 2.0 단자는 최대 240Hz입니다. 같이 온 DP 케이블로 연결하고, 윈도우 디스플레이 설정에서 400Hz를 고르세요.</p>
+<h3>XL2586X와 XL2586X+는 같은 모니터인가요?</h3>
+<p>아닙니다. 플러스 없는 XL2586X는 540Hz, XL2586X+는 600Hz입니다. 중고 거래 글이나 판매 페이지 이름을 꼭 확인하세요.</p>
+<h3>조위 공식 스토어 값이 쿠팡보다 비싼가요?</h3>
+<p>날마다 다릅니다. 지난 12월 16일에는 쿠팡의 XL2566X+가 공식 스토어보다 3천 원 쌌습니다. 아래 쿠팡 카드의 오늘 가격과 비교하세요.</p>
+
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 20일 확인. 사양: <a href="https://zowie.benq.com/en-us/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">조위 공식 XL2566X+</a>, <a href="https://zowie.benq.com/en-au/monitor/xl2586x-plus.html" rel="noopener nofollow" target="_blank">조위 공식 XL2586X+(권장 사양 포함)</a>, <a href="https://zowie.benq.com/en-us/news/2024/zowie-xl2586x-plus-press-release.html" rel="noopener nofollow" target="_blank">조위 XL2586X+ 발표(2025-01-03)</a>. 국내 값: <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">벤큐 조위 공식 온라인 스토어 모니터 목록</a>, <a href="https://www.zowie.co.kr/goods/goods_view.php?goodsNo=1000000435" rel="noopener nofollow" target="_blank">같은 곳 XL2586X+(출시일 표기)</a>. 리뷰: <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>, <a href="https://prosettings.net/reviews/zowie-xl2586x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2586X+(2025-04-18)</a>, <a href="https://www.tomshardware.com/monitors/gaming-monitors/benq-zowie-xl2566x-400-hz-25-inch-gaming-monitor-review" rel="noopener nofollow" target="_blank">톰스하드웨어 XL2566X+(2024-12-15)</a>, <a href="https://www.rtings.com/monitor/reviews/benq/zowie-xq2566x" rel="noopener nofollow" target="_blank">RTINGS XQ2566X</a>. 대회: <a href="https://esportsinsider.com/2026/01/zowie-to-provide-monitors-for-iem-krakow-2026" rel="noopener nofollow" target="_blank">이스포츠 인사이더 IEM 크라쿠프 2026(2026-01-26)</a>, <a href="https://esportsinsider.com/2026/02/esl-faceit-group-zowie-partnership-renewal" rel="noopener nofollow" target="_blank">같은 곳 ESL FACEIT 그룹·조위 계약(2026-02-26)</a>. 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집, 2025-01-01 이후 날짜 기록만, tools/report_zowie_x.py).</p>
 ''')]
