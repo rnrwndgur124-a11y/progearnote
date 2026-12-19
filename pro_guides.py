@@ -1179,7 +1179,7 @@ GUIDES += [
 <div class="armchk"><label>하루 사용 시간 <input id="mh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><div id="mr" aria-live="polite"></div></div>
 <script>(function(){var g=function(i){return document.getElementById(i)},A=[[1000,100,95],[2000,60,62],[4000,40,40],[8000,20,17]];function d(x){return x>=10?Math.round(x):Math.round(x*10)/10}function k(){var h=+g('mh').value;if(!(h>0&&h<=24)){g('mr').innerHTML='<p>1시간에서 24시간 사이로 넣어 주세요.</p>';return}g('mr').innerHTML='<table class="gtab"><tr><th>폴링 레이트</th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>'+A.map(function(a){return '<tr><td>'+a[0].toLocaleString('ko-KR')+'Hz</td><td>약 '+d(a[1]/h)+'일</td><td>약 '+d(a[2]/h)+'일</td></tr>'}).join('')+'</table>'}g('mh').addEventListener('input',k);k()})();</script>
 <p class="mut">지슈라2는 테크파워업 리뷰의 대략적인 사용 시간(100·60·40·20시간), 바이퍼 V3 프로는 레이저 공식 수치(95·62·40·17시간)를 하루 사용 시간으로 나눴습니다. 재는 방법이 달라 두 제품의 작은 차이에는 의미를 두지 마세요.</p>
-<p>하루 4시간이면 8,000Hz에서는 둘 다 <b>4~5일</b>마다, 1,000Hz에서는 <b>3주 넘게</b> 갑니다. 높은 폴링은 컴퓨터 CPU도 더 쓰기 때문에, 사양이 낮으면 프레임이 흔들릴 수 있습니다. 테크파워업이 잰 지슈라2의 클릭 지연은 1,000Hz 1.4ms, 8,000Hz 0.9ms로 <b>0.5ms 차이</b>였습니다. 먼저 1,000Hz로 쓰고, 게임 프레임이 넉넉할 때 올려 보세요. 설정 순서는 <a href="/guide/wireless-mouse-tips/">무선 게이밍 마우스 잘 쓰는 법</a>에 있습니다.</p>
+<p>하루 4시간이면 8,000Hz에서는 둘 다 <b>4~5일</b>마다, 1,000Hz에서는 <b>3주 넘게</b> 갑니다. 높은 폴링은 컴퓨터 CPU도 더 쓰기 때문에, 사양이 낮으면 프레임이 흔들릴 수 있습니다. 테크파워업이 잰 지슈라2의 클릭 지연은 1,000Hz 1.4ms, 8,000Hz 0.9ms로 <b>0.5ms 차이</b>였습니다. 먼저 1,000Hz로 쓰고, 게임 프레임이 넉넉할 때 올려 보세요. 프로 454명의 폴링 집계와 내 DPI로 계산하는 도구는 <a href="/report/pro-mouse-polling-rate/">마우스 폴링레이트 1000 vs 4000 vs 8000Hz</a>에 있습니다. 설정 순서는 <a href="/guide/wireless-mouse-tips/">무선 게이밍 마우스 잘 쓰는 법</a>에 있습니다.</p>
 <h2>가격: 지금은 세 가지를 같이 보세요</h2>
 <table class="gtab"><tr><th>제품</th><th>2026-12-16 쿠팡</th><th>차이</th></tr>
 <tr><td><b>바이퍼 V3 프로 SE</b></td><td><b>126,650원</b> (쿠폰가)</td><td>1,000Hz 수신기. 8,000Hz는 수신기 별매</td></tr>
@@ -2669,7 +2669,7 @@ GUIDES += [
 <tr><td><b>본체 저장 프로필</b></td><td>1개</td><td>1개</td></tr></table>
 <p>숫자는 레이저 공식 자료, 휠과 옆 버튼 설명은 리뷰 매체 기준이고, 배터리는 제조사가 잰 최대 시간입니다. V4 프로는 출시 때 상자에 120시간으로 적혀 나왔다가 펌웨어 업데이트로 150시간이 되었습니다. 중고나 오래된 재고라면 업데이트부터 하세요. 인벤이 저울로 잰 값은 V3 프로 62g, V4 프로 56g으로 공식 표기와 거의 같았습니다. <b>7g은 500원짜리 동전(7.7g) 하나보다 조금 가벼운 무게입니다.</b></p>
 <h2>V4 프로를 쓰는 프로는 8,000Hz를 켤까</h2>
-<p>V4 프로의 가장 큰 자랑은 8,000Hz 수신기입니다. 그런데 프로장비노트 기록에서 V4 프로를 쓰는 선수 6명의 설정을 보면, 폴링 레이트가 적힌 5명 가운데 <b>3명이 1,000Hz, 2명이 2,000Hz</b>입니다. 4,000Hz나 8,000Hz를 쓰는 선수는 없습니다.</p>
+<p>V4 프로의 가장 큰 자랑은 8,000Hz 수신기입니다. 그런데 프로장비노트 기록에서 V4 프로를 쓰는 선수 6명의 설정을 보면, 폴링 레이트가 적힌 5명 가운데 <b>3명이 1,000Hz, 2명이 2,000Hz</b>입니다. 4,000Hz나 8,000Hz를 쓰는 선수는 없습니다. 전체 프로로 넓혀 보면 <a href="/report/pro-mouse-polling-rate/">폴링레이트 리포트</a>처럼 1,000Hz가 절반을 넘습니다.</p>
 <table class="gtab"><tr><th>선수</th><th>게임</th><th>DPI</th><th>폴링</th><th>기록 날짜</th></tr>
 <tr><td><a href="/val/derke/">Derke</a></td><td>발로란트</td><td>400</td><td>2,000Hz</td><td>2025-08-20</td></tr>
 <tr><td><a href="/val/lar0k/">Lar0k</a></td><td>발로란트</td><td>400</td><td>1,000Hz</td><td>2026-01-29</td></tr>
