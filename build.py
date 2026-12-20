@@ -1977,7 +1977,7 @@ CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), (
              ('mouse', 'ZOWIE EC2-A', 'ZOWIE FK2'), ('mouse', 'Logitech G PRO Wireless', 'Razer Viper Ultimate'),
              ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Logitech PRO X SUPERLIGHT 2 DEX'), ('mouse', 'Razer Viper V3 Pro', 'Lamzu Maya X'),
              ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+'),
-             ('keyboard', 'Wooting 60HE', 'Logitech PRO X TKL RAPID'), ('keyboard', 'Wooting 60HE', 'Razer Huntsman V3 Pro TKL')]
+             ('keyboard', 'Wooting 60HE', 'Logitech PRO X TKL RAPID'), ('keyboard', 'Wooting 60HE', 'Razer Huntsman V3 Pro TKL'), ('keyboard', 'Wooting 60HE', 'Wooting 80HE')]
 
 def compare_pages(ps):
     out = []
