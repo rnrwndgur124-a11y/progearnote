@@ -1,0 +1,41 @@
+{
+ "_note": "선수 본인이 직접 밝힌 최신 장비(본인 유튜브 설명란·방송 공지 등). Liquipedia 기록보다 날짜가 새로우면 선수 페이지 첫 화면·제목에 이 값을 쓴다. items = [부위 키, 제품명(쿠팡·장비 페이지 이름과 맞춤), 메모]. 2년이 지나면 저절로 쓰지 않는다.",
+ "overwatch:lip": {
+  "date": "2026-05-13",
+  "checked": "2026-12-20",
+  "src": {
+   "type": "유튜브 영상 설명란",
+   "outlet": "LIP 「무사고 경력 26년간다 (현재 무면허)」",
+   "url": "https://www.youtube.com/watch?v=xxUtIp11P8c",
+   "date": "2026-05-13"
+  },
+  "also": "2024-12-30 「2024 립 경쟁전 되돌아보기」 설명란에도 같은 목록",
+  "items": [
+   [
+    "mouse",
+    "Logitech G PRO X SUPERLIGHT 2",
+    "본인 표기 'G PRO SUPERLIGHT2' · Liquipedia 기록(2024-09)은 1세대 지슈라"
+   ],
+   [
+    "keyboard",
+    "Filco Majestouch2 NINJA TKL",
+    "텐키리스 · 한글 · 갈축"
+   ],
+   [
+    "pad",
+    "SteelSeries QcK+",
+    "QcK+ Large라고 적음"
+   ],
+   [
+    "headset",
+    "Logitech G Astro A50 X",
+    "젠하이저에서 바꿨다고 적음"
+   ]
+  ],
+  "set": {
+   "dpi": "800",
+   "sens": "5.4",
+   "zoom": "애쉬 60 · 위도우메이커 33"
+  }
+ }
+}
