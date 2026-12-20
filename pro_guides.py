@@ -4992,7 +4992,7 @@ GUIDES += [dict(slug='wooting-60he-vs-wooting-80he', field='game', kind='compare
           ['키보드 · 60% 싼 쪽', '우팅 60HE+', '1,000Hz · 해외 정가 154.99달러 · 2026-12-16 쿠팡 285,000원', 'Wooting 60HE+', '8,000Hz가 필요 없고 값을 줄이고 싶은 사람'],
           ['키보드 · 국내 대안', '스틸시리즈 에이펙스 프로 TKL', '방향키 있는 텐키리스 래피드 트리거 · 2026-12-16 쿠팡 209,000원', 'SteelSeries Apex Pro TKL', '국내에서 바로 받고 싶은 사람']],
     body='''<h2>핵심 결론</h2>
-<p><b>마우스 자리가 먼저면 60HE, 방향키·F키가 필요하면 80HE입니다.</b> 두 제품은 같은 회사의 같은 자석축(홀 이펙트) 키보드라 래피드 트리거·입력 지점 0.1~4.0mm 조절 같은 게임 기능은 사실상 같습니다. 차이는 <b>크기</b>(가로 약 30cm 대 34.6cm, 4cm 넘게 차이)와 <b>키 개수</b>(60%는 방향키·F열이 없어 Fn 키를 눌러 씀), 그리고 <b>국내에서 사는 값</b>입니다.</p>
+<p><b>마우스 자리가 먼저면 60HE, 방향키·F키가 필요하면 80HE입니다.</b> 두 제품은 같은 회사의 같은 자석축(홀 이펙트) 키보드라 래피드 트리거·입력 지점 0.1~4.0mm 조절 같은 게임 기능은 사실상 같습니다(폴링만 60HE+가 1,000Hz, 나머지는 8,000Hz). 차이는 <b>크기</b>(가로 약 30cm 대 34.6cm, 4cm 넘게 차이)와 <b>키 개수</b>(60%는 방향키·F열이 없어 Fn 키를 눌러 씀), 그리고 <b>국내에서 사는 값</b>입니다.</p>
 <table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
 <tr><td>발로란트·에이펙스처럼 마우스를 크게 휘두르는 사람, 책상이 좁은 사람</td><td><b>60HE V2</b></td><td>가로 약 30.5cm라 80HE보다 마우스 자리가 4cm 넘게 넓음. 8,000Hz</td></tr>
 <tr><td>8,000Hz가 필요 없고 값이 먼저인 사람</td><td><b>60HE+</b></td><td>해외 정가 154.99달러. 폴링 1,000Hz 말고는 게임 기능이 같음</td></tr>
@@ -5001,20 +5001,22 @@ GUIDES += [dict(slug='wooting-60he-vs-wooting-80he', field='game', kind='compare
 <p class="mut">이 글은 2026년 12월 21일 기준입니다. 해외 정가는 우팅 발표·리뷰 기준이고, 쿠팡 값은 2026-12-16 조회값이라 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>
 
 <h2>먼저 알아 둘 것: 지금 파는 건 60HE V2와 80HE+</h2>
-<p>우팅은 두 제품을 모두 새로 냈습니다. <b>60HE V2</b>는 2025년 11월 6일 예약을 받아 12월부터 보냈고(플라스틱 판은 2026년 4월 예정이었음), 이전 모델 <b>60HE+</b>는 값을 내려 계속 팝니다. <b>80HE+</b>는 2026년 9월 17일 예약을 시작했고 플라스틱 판은 10월 말, 아연 판은 12월 중순 배송 예정이라고 우팅이 알렸습니다. 우팅은 "80HE 여러 종류가 품절된 이유는 업그레이드했기 때문"이라고 적었습니다. 그래서 지금 80HE를 사면 남은 재고이거나 다른 판매자가 들여온 물건일 가능성이 큽니다.</p>
+<p>우팅은 두 제품을 모두 새로 냈습니다. <b>60HE V2</b>는 2025년 11월 6일 예약을 받아 12월부터 보냈고(플라스틱 판은 2026년 4월 예정이었음), 이전 모델 <b>60HE+</b>는 값을 내려 계속 팝니다. <b>80HE+</b>는 2026년 9월 17일 예약을 시작했고 플라스틱 판은 10월 말, 아연 판은 12월 중순이 처음 알린 배송 예정입니다(아연 판에 다는 큰 노브가 2027년 3월로 늦어졌다는 소식이 있어 실제 배송일은 주문 전에 확인하세요). 우팅은 "80HE 여러 종류가 품절된 이유는 업그레이드했기 때문"이라고 적었습니다. 그래서 지금 80HE를 사면 남은 재고이거나 다른 판매자가 들여온 물건일 가능성이 큽니다.</p>
 <table class="gtab"><tr><th></th><th>60HE+</th><th>60HE V2</th><th>80HE</th><th>80HE+</th></tr>
 <tr><td>배열</td><td>60% (방향키·F열 없음)</td><td>60% (스페이스 분할 선택)</td><td>80% (F열·방향키, 편집키 6개)</td><td>80% (스페이스 분할은 모듈만)</td></tr>
 <tr><td>스위치</td><td>Lekker L60 V2</td><td>Lekker Tikken</td><td>Lekker V2</td><td>Lekker Tikken</td></tr>
 <tr><td>보강판</td><td>강철</td><td>FR4</td><td>폴리카보네이트</td><td>FR4</td></tr>
 <tr><td>폴링</td><td>1,000Hz</td><td><b>8,000Hz</b></td><td><b>8,000Hz</b></td><td><b>8,000Hz</b></td></tr>
 <tr><td>크기(가로×세로)</td><td>302×116mm</td><td>약 305×115mm</td><td>346×142mm</td><td>공개 자료 확인 못 함</td></tr>
-<tr><td>무게</td><td>605g</td><td>확인 못 함</td><td>790g(플라스틱), 2,160g(아연)</td><td>확인 못 함</td></tr>
-<tr><td>해외 정가</td><td>154.99달러</td><td>179.99달러(플라스틱), 239.99달러(알루미늄), 139.99달러(모듈)</td><td>199.99달러부터(출시가), 아연 약 289달러</td><td>199.99달러(플라스틱), 289.99달러(아연), 149.99달러(모듈)</td></tr>
+<tr><td>무게</td><td>605g</td><td>606g(플라스틱), 945g(알루미늄)</td><td>790g(플라스틱), 2,160g(아연)</td><td>확인 못 함</td></tr>
+<tr><td>해외 정가</td><td>154.99달러</td><td>179.99달러(플라스틱), 239.99달러(알루미늄)</td><td>199.99달러부터(출시가), 아연 약 289달러</td><td>199.99달러(플라스틱), 289.99달러(아연)</td></tr>
+<tr><td>모듈(직접 조립용)</td><td>119.99달러</td><td>139.99달러</td><td>-</td><td>149.99달러</td></tr>
 <tr><td>쿠팡 조회가(12-16)</td><td>285,000원</td><td>350,000원</td><td>788,200원(판매자 상품)</td><td>조회 안 함</td></tr></table>
+<p class="mut">모듈은 기판·핵심 부품만 들어 있는 직접 조립용이라 케이스·키캡 등을 따로 사야 해서, 완제품 값과 바로 비교하면 안 됩니다. 우팅 공식 보증은 키보드 4년(LED 2년)이지만, 해외 제조사 보증이라 국내 AS와는 다릅니다.</p>
 <p>Tikken 스위치는 스프링이 길어 처음 누를 때 힘이 조금 더 들고(우팅 설명), 바닥까지 누르는 힘은 80HE의 60gf에서 80HE+의 54gf로 줄었다고 일본 매체 게이밍스트가 정리했습니다. 우팅은 성능 차이는 크지 않다고 밝혔습니다. 즉 <b>V2·플러스로 바뀌며 달라진 건 타건감·소리·마감이지, 래피드 트리거 실력이 아닙니다.</b></p>
 
 <h2>프로는 어느 쪽을 쓸까 — 우리 자료 집계</h2>
-<p>프로장비노트가 모은 프로 장비 기록(Liquipedia)에서 2025년 이후 키보드가 적힌 기록은 944건이고, 그중 <b>306건(32%)이 우팅</b>입니다. 60HE 계열(60HE·60HE+·V2)이 196건, 80HE가 75건입니다.</p>
+<p>프로장비노트가 모은 프로 장비 기록(Liquipedia)에서 2025년 이후 키보드가 적힌 기록은 944건이고, 그중 <b>306건(32%)이 우팅</b>입니다. 60HE 계열(60HE·60HE+·V2)이 196건, 80HE가 75건이고, 나머지 35건은 투 HE(풀배열) 16건, UwU(3키 패드) 11건, 모델명 없이 '우팅'만 적힌 기록 등입니다.</p>
 <table class="gtab"><tr><th>기록 날짜</th><th>60HE 계열</th><th>80HE</th><th>둘 중 80HE 비율</th></tr>
 <tr><td>2025년 1~6월</td><td>77</td><td>15</td><td>16%</td></tr>
 <tr><td>2025년 7~12월</td><td>44</td><td>14</td><td>24%</td></tr>
@@ -5037,24 +5039,24 @@ GUIDES += [dict(slug='wooting-60he-vs-wooting-80he', field='game', kind='compare
 <script>(function(){var g=function(i){return document.getElementById(i)};function k(){var d=+g('wd').value,p=+g('wp').value,a=+g('wa').value,h=g('wh').value=='1';if(!(d>0&&p>0)){g('wr').innerHTML='<p>책상과 패드 크기를 넣어 주세요.</p>';return}var s6=d-p-30.5,s8=d-p-34.6,m;var tight=s8<10;if(a==2)m='80HE(지금 새로 산다면 80HE+)를 고르세요. Fn 조합 없이 방향키·F키를 바로 씁니다.'+(tight?' 다만 남는 자리가 좁으니 키보드를 비스듬히 두거나 패드 위에 일부 올려야 합니다.':'');else if(tight||a==0)m=(h?'60HE V2':'60HE+(8,000Hz가 필요하면 V2)')+'를 고르세요. 마우스 자리를 4cm 넘게 더 씁니다.';else m='둘 다 괜찮습니다. 작업을 조금이라도 한다면 80HE, 마우스 자리가 아쉽다면 '+(h?'60HE V2':'60HE+')+'입니다.';if(s6<0)m+=' 지금 크기면 키보드를 패드 위에 올려 쓰게 됩니다. 이때 키보드가 가리는 패드 폭은 60HE 약 30cm, 80HE 약 35cm입니다.';var r=function(x){return x<0?'<b style=color:#d33>모자람 '+(-x).toFixed(1)+'cm</b>':x.toFixed(1)+'cm'};g('wr').innerHTML='<table class="gtab"><tr><th></th><th>60HE (30.5cm)</th><th>80HE (34.6cm)</th></tr><tr><td>패드·키보드 놓고 남는 책상 폭</td><td>'+r(s6)+'</td><td>'+r(s8)+'</td></tr></table><p><b>'+m+'</b></p><p class="mut">키보드 크기는 우팅 공개 자료·리뷰 값입니다. 모니터 받침·스피커 자리는 빼고 계산했습니다.</p>'}['wd','wp','wa','wh'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
 
 <h2>한국에서 살 때</h2>
-<p>우팅은 직접 판매(우팅 공식몰, '전 세계 배송' 표시)가 기본이고, 한국 공식 수입사나 국내 AS 창구는 확인하지 못했습니다. 공식 배열은 영문(ANSI)·유럽(ISO)뿐이라 <b>한글이 적힌 키캡은 없습니다</b>. 쿠팡에는 다른 판매자가 들여온 상품이 올라와 있는데, 2026-12-16 조회값은 60HE+ 285,000원, 60HE V2 350,000원, 80HE 788,200원이었습니다. 특히 80HE는 해외 출시가(199.99달러부터)보다 훨씬 비싼 값에 올라 있어 <b>판매자 상품을 사기 전에 공식몰 값·배송비·세금과 꼭 비교</b>하세요. 같은 상품명이라도 80HE와 80HE+, 플라스틱과 아연 판이 섞여 있으니 모델명을 확인해야 합니다.</p>
+<p>우팅은 직접 판매(우팅 공식몰, '전 세계 배송' 표시)가 기본이고, 한국 공식 수입사나 국내 AS 창구는 확인하지 못했습니다. 배열은 영문(ANSI)·유럽(ISO)과 80HE의 일본 배열(JIS, 80HE+에서는 빠짐)뿐이라 <b>한글이 적힌 키캡은 없습니다</b>. 쿠팡에는 다른 판매자가 들여온 상품이 올라와 있는데, 2026-12-16 조회값은 60HE+ 285,000원, 60HE V2 350,000원, 80HE 788,200원이었습니다. 특히 80HE는 해외 출시가(199.99달러부터)보다 훨씬 비싼 값에 올라 있어 <b>판매자 상품을 사기 전에 공식몰 값·배송비·세금과 꼭 비교</b>하세요. 같은 상품명이라도 80HE와 80HE+, 플라스틱과 아연 판이 섞여 있으니 모델명을 확인해야 합니다.</p>
 <p>국내에서 바로 받고 AS를 쉽게 받고 싶다면, 같은 60% 크기는 <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/">레이저 헌츠맨 V3 프로 미니</a>(한글 배열 판매), 방향키가 있는 크기는 스틸시리즈 에이펙스 프로 TKL이나 <a href="/compare/wooting-60he-vs-razer-huntsman-v3-pro-tkl/">헌츠맨 V3 프로 TKL</a>을 보세요. 래피드 트리거 기능 자체는 이 제품들에도 있습니다.</p>
 
 <h2>두 제품의 단점</h2>
 <p><b>60HE V2:</b> 60HE+보다 25달러 비싸고, 일부 키에서 스프링 소리(핑)가 조금 난다는 평이 있습니다(PC게이머, 2026-02). 유선 전용이고, 60%라 Fn 조합에 익숙해져야 합니다. 플라스틱 판은 알루미늄 판보다 늦게 나왔습니다.</p>
-<p><b>60HE+:</b> 폴링이 1,000Hz입니다. 대부분은 차이를 못 느끼지만 8,000Hz를 원하면 V2를 사야 합니다.</p>
+<p><b>60HE+:</b> 폴링이 1,000Hz입니다. 대부분은 차이를 못 느끼지만 8,000Hz를 원하면 V2를 사야 합니다. 8,000Hz가 실력을 올려 주는 것은 아니니 <a href="/report/pro-mouse-polling-rate/">폴링레이트 리포트</a>도 같이 보세요.</p>
 <p><b>80HE:</b> 리뷰에서 케이스가 값에 비해 덜 고급스럽고 조금 휜다는 평, 스페이스바가 시끄럽고 덜그럭거린다는 평, 키보드 자체에 매크로를 녹화하는 기능이 없다는 평이 나왔습니다(PC게이머·노트북체크·프로세팅스, 2024-10). 아연 판은 2kg이 넘어 들고 다니기 어렵습니다. 지금은 80HE+로 바뀌는 중이라 새 재고가 적습니다.</p>
 <p><b>80HE+:</b> 아연 판에 달아 주는 큰 노브는 2027년 3월로 늦어졌다고 우팅이 알렸습니다(게이밍스트 전달, 2026-11-12). 일본 배열(JIS)이 빠졌고, 스페이스 분할은 직접 조립하는 모듈에만 있습니다.</p>
 <p><b>둘 다:</b> 무선이 아니고, 한글 키캡이 없으며, 국내 AS가 불편합니다. 래피드 트리거·SOCD 같은 기능은 게임마다 허용 범위가 다르니(예: CS2는 '스내피 태피'류 자동 입력을 막음) 대회·랭크 규칙을 확인하세요. 자세한 내용은 <a href="/report/pro-rapid-trigger-keyboard-usage/">래피드 트리거 키보드, 나도 필요할까</a>에 있습니다.</p>
 
 <h2>자주 묻는 질문</h2>
 <h3>80HE와 80HE+는 게임 성능이 다른가요?</h3>
-<p>우팅은 의미 있는 성능 차이는 없다고 밝혔습니다. 둘 다 8,000Hz·자석축·래피드 트리거입니다. 바뀐 것은 스위치 느낌(Tikken), 보강판(FR4), 케이스 색, 노브입니다.</p>
+<p>우팅은 의미 있는 성능 차이는 없다고 밝혔습니다. 둘 다 8,000Hz·자석축·래피드 트리거입니다. 바뀐 것은 스위치 느낌(Tikken), 보강판(FR4), 케이스 색, 노브입니다. 그래서 80HE를 이미 쓰고 있다면 80HE+로 바꿀 이유는 적습니다.</p>
 <h3>60HE+를 쓰고 있는데 V2로 바꿀 만한가요?</h3>
 <p>8,000Hz와 알루미늄 케이스가 필요하지 않다면 서두를 이유는 적습니다. 우리 자료에서도 2026년 기록에 60HE+(20건)와 V2(21건)가 비슷하게 있습니다.</p>
 <h3>프로처럼 하려면 60%가 무조건 낫나요?</h3>
 <p>아닙니다. 발로란트는 60%가 많지만 CS2·osu!는 80HE도 거의 같은 수가 씁니다. 감도와 키보드 크기의 관계도 우리 자료에서 뚜렷하지 않았습니다. 책상 폭과 방향키를 쓰는 습관으로 고르세요.</p>
 
 <h2>확인한 자료</h2>
-<p class="mut">2026년 12월 21일 확인. 사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(숫자는 tools/report_wooting.py로 다시 셀 수 있음). 제품: <a href="https://wooting.io/post/wooting-60he-v2-update-launch-dates-pricing-and-new-switches" rel="noopener nofollow" target="_blank">우팅 60HE V2 출시 일정·가격(2025-10-30)</a>, <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/post/where-did-the-wooting-80he-go" rel="noopener nofollow" target="_blank">우팅 "80HE는 어디 갔나"(2026-09-08)</a>, <a href="https://wooting.io/wooting-80he-plus" rel="noopener nofollow" target="_blank">우팅 80HE+</a>, <a href="https://gaming-st.com/peripherals/wooting-80he-plus-vs-80he-differences/" rel="noopener nofollow" target="_blank">게이밍스트 80HE+ vs 80HE(2026-12-03 갱신)</a>, <a href="https://www.notebookcheck.net/Wooting-launches-80HE-Founders-campaign-pricing-starts-at-199-99.813310.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 출시(2024-03-14)</a>. 크기·무게: <a href="https://prosettings.net/reviews/wooting-80he/" rel="noopener nofollow" target="_blank">프로세팅스 80HE 리뷰(2024-10-16)</a>, <a href="https://www.hlplanet.com/wooting-80he-vs-60he/" rel="noopener nofollow" target="_blank">HLplanet 80HE vs 60HE(2025-12 갱신)</a>. 리뷰·단점: <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>, <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review" rel="noopener nofollow" target="_blank">PC게이머 80HE(2024-10-29)</a>, <a href="https://www.notebookcheck.net/Wooting-80HE-review-Near-flawless-Hall-effect-gaming-keyboard.903353.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 리뷰(2024-10-20)</a>. 쿠팡 값은 2026-12-16 쿠팡 파트너스 조회값이며 매일 바뀝니다.</p>
+<p class="mut">2026년 12월 21일 확인. 사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(숫자는 tools/report_wooting.py로 다시 셀 수 있음). 제품: <a href="https://wooting.io/post/wooting-60he-v2-update-launch-dates-pricing-and-new-switches" rel="noopener nofollow" target="_blank">우팅 60HE V2 출시 일정·가격(2025-10-30)</a>, <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/post/where-did-the-wooting-80he-go" rel="noopener nofollow" target="_blank">우팅 "80HE는 어디 갔나"(2026-09-08)</a>, <a href="https://wooting.io/wooting-80he-plus" rel="noopener nofollow" target="_blank">우팅 80HE+</a>, <a href="https://gaming-st.com/peripherals/wooting-80he-plus-vs-80he-differences/" rel="noopener nofollow" target="_blank">게이밍스트 80HE+ vs 80HE(2026-12-03 갱신)</a>, <a href="https://www.notebookcheck.net/Wooting-launches-80HE-Founders-campaign-pricing-starts-at-199-99.813310.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 출시(2024-03-14)</a>. 크기·무게: <a href="https://www.kitguru.net/peripherals/mat-mynett/wooting-60he-v2-keyboard-review/" rel="noopener nofollow" target="_blank">킷구루 60HE V2 리뷰(2026-07-22)</a>, <a href="https://wooting.io/wooting-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE V2(보증)</a>, <a href="https://prosettings.net/reviews/wooting-80he/" rel="noopener nofollow" target="_blank">프로세팅스 80HE 리뷰(2024-10-16)</a>, <a href="https://www.hlplanet.com/wooting-80he-vs-60he/" rel="noopener nofollow" target="_blank">HLplanet 80HE vs 60HE(2025-12 갱신)</a>. 리뷰·단점: <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>, <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review" rel="noopener nofollow" target="_blank">PC게이머 80HE(2024-10-29)</a>, <a href="https://www.notebookcheck.net/Wooting-80HE-review-Near-flawless-Hall-effect-gaming-keyboard.903353.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 리뷰(2024-10-20)</a>. 쿠팡 값은 2026-12-16 쿠팡 파트너스 조회값이며 매일 바뀝니다.</p>
 ''')]
