@@ -1,4 +1,9 @@
 {
+"AMD 라이젠 스레드리퍼 3970X": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "GMKtec AMD 라이젠3 5400U 미니PC 윈도우11 프로 WiFi 6E 블루투스 5.2, 블랙, M5"
+},
 "AOC 24G2ZE": {
 "d": "2026-12-18",
 "ok": 0,
@@ -165,6 +170,11 @@
 "ok": 0,
 "top": "에이수스 FHD ROG STRIX 모니터, 68.5cm, XG279CNS"
 },
+"ASUS PG27AQWP-W": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "에이수스 QHD WOLED ROG SWIFT OLED 540Hz. 0.02ms 1500cd sRGB 135%"
+},
 "ASUS ROG Claymore": {
 "d": "2026-12-17",
 "ok": 0,
@@ -237,7 +247,7 @@
 "d": "2026-12-19",
 "i": "https://ads-partners.coupang.com/image1/t66yoJgZugticqlut30QsbVUcx8vVFBWoCjuwJv8VGdpvqwDQvC1OGZSDn3M5-sB3_-iSlUoOB-4ZhwYG1YdHYJzmKmNGchHKaogjQoUXeQ2XjgAu5pk8uP-3k6xJ2lq7R88WeH-wMT99MXdRCMxYPmy15IUErFFWClgCuGcsxVmwJDY3-eqIuRMvFhd4ZPO0BzFSHNP_vf6OBILqIMkTiHY1La218R83K9mcF3eZ1TK9d3rghhPNl3SjPCyloW-t2VboGBsT7T4iOt58ZMqtiizB9dJy3LntECvin2O_pGtzeu-2eOE4bcThgT-Bx7UlZamsnw14vUKByWLu0rbkC9GkyE1d-uX0FPpQwa9YNbuFomZ-DKSCTketroCNsH2-VpDxL46bh2jtG71CS73JzcA4lebhBsqxXdg6XIOLybmX5jMJQKndAUt5cVbZf5t7GhD9dtkKqZ2Ya_pUMw2OC_nnSj2bxx-V_rv-M8fJTjQUgaIPOsAKZ15u1jUiYiu0dDWCYvDuGf-WccZy0kciH9S5EvvWxx75sJ0xwk8JtQxFSb7nanKPAh6OhZ_FVoDO0I2ckmD9XpmjUrl",
 "n": "ASUS Xa01 ROG Strix FLARE Cherry MX Brown Call of Duty Black Ops 4 Edition 기계식 게",
-"ok": 1,
+"ok": 0,
 "p": 224100.0,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9747381458&itemId=29182816802&vendorItemId=96103977863&traceid=V0-153-d161e068ee06fe23&requestid=20261219055125671219953768&token=31850C%7CMIXED&pt=0&slot=6"
@@ -270,7 +280,7 @@
 "d": "2026-12-19",
 "i": "https://ads-partners.coupang.com/image1/6Hhs_tEyR3WTgUa96LjN-qakT3C5pLRnaltaeLS6geRfIJMe7x8Q8sUvHY8DDsp3ppqatiCAgcxMeQnRDCfGn-Ydjq2sZyo7a7xRKrqJncGgTDmQJwao73CKLSzdPuro0DhxfOK-HpxCaE5PMmMB0JEDm42eWtQprH--zcgew9LrEMLxrnG7OO4we7ClVMFFRgJXDDQFDSzvLmbSmfrSOoZtwyaQ37r7c3ZMT0hK4F8Wm6VL6dac1IFPynB20JYTxtCVHLpMT8Wb_BfaHjxjMd0-RcnS0y05guVWzGjQbviEFqazLmUOvsi5W5Fs506mgVIv8FyGQd-YwzFc95dPVhfxTI5q-a6Xk0lLn5mZkMPlgI7RxGiaYZepQaxiXGFzEs2GbPwuWVDzDGwLHgg8qGJvXdo-_nJjV83kHEhFlQGX9zEpUVsD4LfXwdoBS3oo5Ozw2iVjb6g8CEg-ZF6x0VoIArYHCrHkvoTOwRlvHDEv8H60rE1qWoDpvcHCp_xjtGgJBdFJGgweY7ZWzHNRKIsCCxEu3XdQ1m91kqU2sHT3qO0mQ9s0aB7wILx0QIRIfhlESlyw9JtS",
 "n": "ASUS ROG Swift Pro PG248QP  HD  540Hz (OC)  Esports-TN AnalyzerULMB 2  ESS 게이밍 모",
-"ok": 1,
+"ok": 0,
 "p": 1166510,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7872661181&itemId=21510111132&vendorItemId=92505515900&traceid=V0-153-c2febd202df885d9&requestid=20261219055140399094365516&token=31850C%7CGM&pt=0&slot=3"
@@ -381,6 +391,20 @@
 "d": "2026-12-17",
 "ok": 0,
 "top": "국산 ASUS 아수스 VG248QG 모니터 호환 어댑터 19V3.42A 3구접지/전원일체형"
+},
+"ATK X1 Ultimate": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "FURYCUBE G11 초경량 무선 게이밍 마우스 PAW3311 센서 메테오 볼캐노 다이내믹 RGB 3모드 "
+},
+"AVerMedia GC553G2": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/DEDy5Zxk19_qjtbADKsNqmuu6OWTR3s9k7En_aq18DIvkUaYEveebOnvWPydtVIe5AlqCEdtk6A6nkJCg-gGsG3JO4wEB1ShCKWFdX5QCHr-D0sU67W1-zVbhk7ppWQhlPLCSpR3gsj1-ONrH1z9F-f7RqZQbZFz2R896eztpkOfpCJnn9FJDpwtE9y6VB3G2zIP7E-7xYqqpzT333ntgEDc5cQCc5pkE2BOGnmXVmTIbpEst7jmzPqrUSg88w4_WoUuIGTuFWR7xGkvx2qxleSk9gpWLc-0lqfLrC6lpplwPin6ESvlsd-XNUvADRqt0Gz5YRf_H_BwtyinutIqcRcW-pBPh2I_j8gqpsxob1KD321uq0-9qlIJOVgGBasdIHEmKnBRtTYRv9Vo9neGDeaoLpIRPH2qbMbBo4VESTmHFBO-ZN9aP-YFmHzR2kQuEu9lIJMPSVUqQY_eaR4RBdhTjpfSwNFvVQoElR7NMSZoQ-1YnkSqdCkafjj611BBAHkLQhS1i8lxQ33957BIoX3VGFLjWHJ9Lq8lFMpJoxaIh8BCexfe6w0mbTrSo4fEQ46rlSXndm061QlO",
+"n": "AVerMedia GC553G2 라이브게이머 울트라 2.1 4K144 HDMI2.1 외장 캡처보드 USB-C",
+"ok": 1,
+"p": 259000.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8273721128&itemId=23847432417&vendorItemId=95995066866&traceid=V0-153-ca53f47c177b991f&requestid=20261221060715368084330920&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "AceZone A-Spire Wireless": {
 "d": "2026-12-18",
@@ -740,6 +764,16 @@
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=6684825537&itemId=15428688691&vendorItemId=91563573803&traceid=V0-153-45e392e08329a6f4&requestid=20261216224049417134676734&token=31850C%7CMIXED&pt=0&slot=6"
 },
+"Audient iD14": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "오디언트 iD4 Stream OTG 스트리밍 오디오 인터페이스 오인페, 혼합, AUDIENT iD4 (6in"
+},
+"Audient iD4 MK2": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "오디언트 iD4 Stream OTG 스트리밍 오디오 인터페이스 오인페, 혼합, AUDIENT iD4 (6in"
+},
 "Audio-Technica ATH-AD700X": {
 "d": "2026-12-18",
 "i": "https://ads-partners.coupang.com/image1/U36mRpWgBo6ptMuPU684GgcT48kVcCDZdAbpbBNZoafmfZ7X4LbnBEYF9bWPFpi-NE88ve4-QQDzxLlczxjhc225DoXnzrEOC0MqjjBrWLCTZf6V4DzusBvsWTufiJfrsb9G7bYAWsERTQXOEP7cEihnkWcEnsRx2czuQLEwM9TFDebNzCjUIn3IulkqmIBIwl15NGzfZI2Siht0ew6CbJEO6r89MZ0ejIMSmBRLMREDbCmLgqsOwUf2x6hlucH-FZGzajl5M8tQGeaJa3ZHo5zL-To65k9-11Lr93PNYnPYq8oCWb_tnIe6Mj3XTboPJYH9mZcE8M48P8Pw9MnHkO-v5jqb3JryQhuKEYfyBxRIqBDU8Tj-ox3sPffkniqajDQtiit64aRfXFXGTxxbOMj1uhFZhlo2ThFSA54ZeonZWjgr9IFA9NIsizZKZGPBFykdYMEm97clBzDVWaM7LZK-k9nz-jQUmLgiZUCLZinvT86Zb4j7PLHD8Haw0E1FZCE-EQDf3HdK3EJfD1a3F6pHpglKyXSuAWHYcd5g0FqSlEQg81wB1qUOje0QHNZ4VySo3u5TFv8vnDHI",
@@ -759,6 +793,11 @@
 "ok": 0,
 "top": "[호환]오디오테크니카 ATH M50 M50X M50XWH M50XBT M50XBT2 M50S/LE 헤드셋 헤"
 },
+"Audioengine A2+": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "RESONO 블루투스 스피커 TV PC 겸용 100W 고출력 HDMI ARC 지원 액티브 북쉘프 스피커 US"
+},
 "BOSE QC20": {
 "d": "2026-12-16",
 "i": "https://ads-partners.coupang.com/image1/l4dJm647nPB3oOb7l4tzpsG3rkuydcwCwwa48JDcGHbxP7moX8qetAVJI_m1KbtJsgmOFPwqUS0fvHKaIbuyN0pk0Ai_CDOuanYG6L3-QV2732FepiMSW12N4hNPpyVkxQB0XGiOmz-lqO3HvvO0gBltEE6C9kCas3biH7qw6pr30uHe4ByxVN9VjUmLTGRcUvvTuGYUsDB24mkprvhxC__77Ff3BmtSJiWbABWVQNPpztYUQhfv-oEJCg4iH5v2Vp5Lc2iEDKVJ7kjIpffVJ1Gk5dvJpbuBOvHeJ4t9aNJCnMNK3o71VDrJvJnQvSvaRtNbgQ5PMlsk9EVg0MamCO1QcJSnGeSgGZiGawZTeb_Zm5CYTIawwE90aUpVi0s5THJ3MJ5fJ8qZsQTO_5nPl5Pmi_DqWoip-87Aou3MmTz9bX-VrCy0Wlx0ixhREu_MzTr06gY5I3weWTpNqRn5lZo-HZCVD7jsL_RF4LsCwMbebxzdJKjHSjp27DBggJruBVZdRkTrA8SBj6-Tjike9I781wN3ktQEVLkRJLFGVh_WoRaT5WI7a8qnYm0MECq-9aOSxfHBflSj6FYrFj791CJDHWvl",
@@ -772,6 +811,15 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "벤큐 QHD 전문가 디자이너용 모니터, 68.5cm, PD2700Q"
+},
+"BenQ MOBIUZ EX321UZ": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/kXT6yDfljo-D7_GlkVTAfrSu2qT0Ryrz_aOceUQ4rk1GrY4zYtTQ-IS1HG_ohWazyNOi0npywVKNgj5ZxaR7RVBICxl3W-3-AcVzCU1nAG8gaWUbDBbWZmBSxrozS-ZviNURBkIHnhUPljDWBa4OEtjzvQy7SXPZImzyXi7shtEyoddyX5V9-NgfLyZCWGOoCimm8s-f8iWfH10ztv_oETDtVPEuW8DjJZfh2LzukJ835DWM63WgD0IQi6kTqgsqdK977VIwYR2Vx9CITyM6RZ9D5ossdfmnC_4-IooNso4q1aGppFW-SD4ZPQo7vNFnLuSk6iUTk8SUSAuKq7BRSsuxw6oh0Q5-lFkP7Dk0QfZrFFv_XYKz9627ps7KFFtBJ52QRLhOlUUpFXPDY_hSwGs9gwKMP7csGCKavkbFiprGsgCdh1h9-UbdDHCP4LDzhEJzToz865zpPrgOTVzs0ZbvfLszy78KEa9RWIk6IriWKcp2UG5fnMAhYgtjvrA9Vls-XkX3RGjVoM27EAlAsAvpS91Q1ogI6pUHb8dM9WltfrWbB7j95KszUEEUPuV0LklQ7_koMe3ZVT5FPgxRJX8=",
+"n": "BenQ MOBIUZ EX321UZ 31.5 EL240Hz0.03msP3 벤큐 재팬 게이밍 모니터 인치4K양자 도트",
+"ok": 1,
+"p": 2249550.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9532158729&itemId=28427335968&vendorItemId=95547446966&traceid=V0-153-245968b431d14e9b&requestid=20261221060852815175916647&token=31850C%7CGM&pt=0&slot=3"
 },
 "BenQ XL2410T": {
 "d": "2026-12-18",
@@ -1119,6 +1167,15 @@
 "ok": 0,
 "top": "방열판, 단일상품"
 },
+"Corsair HS55": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/C4zJG2dP_jhvxXMuC2jwzV3YW5QJbJc2JjA96ZyYTiEJ56XshQHmO-RilII7dfzBqF9x7T2i85093_sgTYFRQKmBekiF6BR-P344rTP2qpx3sFpqVvEdM3A1QHx5ARAZ5iYllWeNur_Ew7hFVBxAEu7LTjJfJszzlYyFqq3rfdyg_eDOOG0Ie7JdCABstXAV4D0iDXfLRGepOQwnZmttUyZRjg1crJgQpPefIVKmwYmH9yAyMiPFbVBN049SKZoQd-tFF1uwuAlp6LEfiAEcX3T-fmZ-iihQcNTK2D7lRJZQJSG8LdGwAhCWx8TZJ-8HHMF_KX3wcGZdv7I27rEegwZVS-Q2Xc7FQVx93uf8g-3VWBc-5QDAQ_Q9hdL3wg4mcWmK95rzoZIkNWVnPUJrEGadGDKlez9zaqDlDQpGY1yMA64LJBS41ClGn_2Z2JIKBgj3Rj0aYqvZLCHo80c1he-cN-Nb0boSJ15cvM3F_T-XKMY9OEtsGd2SKP3aTji3N5zytZr_Hz9GTlOfcAdAbU7GIugN_tPi2TIRxQvICdlVoDj-",
+"n": "커세어 HS55 STEREO 게이밍 헤드셋",
+"ok": 1,
+"p": 71600.0,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=6715939342&itemId=15607694013&vendorItemId=82825907424&traceid=V0-153-78a43b65396f0dbf&requestid=20261221060741849156585032&token=31850C%7CMIXED&pt=0&slot=6"
+},
 "Corsair HS70": {
 "d": "2026-12-17",
 "ok": 0,
@@ -1146,6 +1203,24 @@
 "p": 204400,
 "r": true,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8544900993&itemId=24741087220&vendorItemId=82815053495&traceid=V0-153-19fb3d5eaaf54aa3&requestid=20261216224103611297362152&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"Corsair K70 MAX": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/l4DZQqL1vq7oyA-1lxtlNWCkvORZbnEzdT43iODihVqhrNEJOGZpP1ERRY4yl9eH007gaWwngoZexA9fxQBDD-amVtbKJ17h2s2a6pk0JYtZh7xjqJNAQLBrE0JC5FccSuOMtR8p5vTqGWkIde0m6frwd_HnVSC7bvTm1nKAtkFDL2ZUiI9AI2j-CK1KDU2qttKf2tNgVPb9z7dYswQsdIyapUCsWv3so-TKXwgDN1gxlWfpk6v9sVmfZZ1lMBMxqaHAVbckNewciUwM_2xmaCRvTf1vx1H6S4qImLbesEdObDnNAjygqHwfLHvWsMJRpZhtcyj2g3fBIQHF2AdI-mBNXz6ldqdSdfJJGKTgI6Mri3Sqfjo8uzKB_CDba4zcrpG1riCP3liJV8zjHa5gyLKIibU3vRON4rgCNsnMjwh4-ba_oi8qdQDrNCorf9GU41reQ1WX9FmjLdzd5xYKg1DYTpeK-wXLrsdQlD10bobkhehJkXUBxIVdCWuMutEK9v0_z0vL2APzwnzzD6epdCHx8NVtwOhXqECi64kXujND6JXy51KAylkZ7pXx1uBX7qfh7sXCD1jG3bOfxeNHNcQRQfE=",
+"n": "CORSAIR K70 MAX RGB MGX Type-C 자기 메카니컬 게이밍 키보드 래피드 트리거 기능",
+"ok": 1,
+"p": 346800.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9110030227&itemId=26786750173&vendorItemId=94444385228&traceid=V0-153-abd8d6450ade8c05&requestid=20261221060848417082840343&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"Corsair K70 Pro TKL": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/0vKYuezn6dgN00110nLB70mZ6ZpGEVMK5KsziJzJikNlGA6BA1hpwIuEacJcHFDZUgopWJdjsWfIuZC3ZBB7zb4aFwoPd7TJHElcGk2W8L2lAUHqc2BcSYLz468SS3ye7j_aL2d0e5ge-LPQ2xqMxGfVk5QC22FNrcxkc_bPXZ_yGsv9b0wgNB2J8qfDdZ8Hf4sWNi7UzSMxmNUc-_F2HnGx_yuYsyCBh6Rjp5kifosoVwjcEUmVr3NQGaD6bJiuoc5h8VBJlJLtAHi5Hp0EVpE2-i-FhvNbh9kWAxmnuZEfPo-pXvNcz64QKnadG1D2DoN7CPjiCrGiOuVLe8yuUedSYmz2FcQuo7h27_JbcRCvFyoInacHn7P5KTPn0PpazwaPC0nLHED8129cg1EFQj28qsx9hJabUcijGj-F3Q0F4ll2chx88AbhrJIFXguFzoIkNF3dZYoPYvIgRjZT5Ib7xqhkGRUeHpC6ycRyGfq91KsDOL245Lo5PC5Lo1NZjUpwgYhFqJ5XbqEykLH1KDLCDOBas5a2QX7rix1O7lEJxSlr5cE7WTGLJyRdkXXu27N6JOOKzBdUxV3UpWnY2Kbdew==",
+"n": "커세어 K70 PRO TKL MGX 래피드트리거 게이밍 기계식 키보드",
+"ok": 1,
+"p": 169000,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9857979758&itemId=29526108266&vendorItemId=96239036790&traceid=V0-153-c96c5ef39b6627fd&requestid=20261221060733029175914806&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "Corsair K70 TKL": {
 "d": "2026-12-17",
@@ -1184,6 +1259,20 @@
 "d": "2026-12-19",
 "ok": 0,
 "top": "VANKYO 무선 게이밍 헤드셋 초경량240g 가상 7.1채널 블루투스 6.0 노이즈 캔슬링 마이크 듀얼 E"
+},
+"Creative Sound Blaster G8": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "제닉스크리에이티브 TITAN SB9 게이밍 사운드바 스피커, 단일색상, TITAN SB9"
+},
+"DJI 미니 드론": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/RIHva0ypVy5PpuHsRJIR1tISAudXFlCEYXMCw0qgIWQM8Y2zK6bxHtsRCW3NvoiVSb4faPhY9m8r0bqhi_MZw2VsAY9V90OAacvdWD03OxPunSBW7pYVEAcxjjRcKc4y0BpowktokFAX9Jb073_Zku8NCwi1zA-rDIqL2NLP8YAt1XxX1aof7XnnLdOUTEPZ8Ss9Lu4-xoyJRDlHGnPS_Hxmy3TQQ-7P34rFyzvVY5rbMRcP-nkESyG0JL7g_76DU9czrEJDsllokd02h5F_pwDKHXF1M2Ztt58PPg45NeAy1NBvFx0BD9d2YPgIRMGWWPE9Dsh3LWCaJRLnoYECy8WxSQT-qyYMKE9YwyhJBJtVcKHoP5FOxE6rv2D-T0JXJlvpmG5dNekpFJvXezxp3pDOzxSmRm_b2doRKgbZNMGG-p8bEZKFfkUjwOqE69RC1CjbCcEOSxsT_5VBnqhMp4lHtopHbpHYjGHQjdik7aEJyHdlYh_fp0xulv7mF-giTsMgcrGuMl6gMHfMuxyOoVxF91D5CfGVA1iriRwRMKf6h8umKMWpKhafEH141N9PrA==",
+"n": "써니라이프 dji 플립 랜딩기어 착륙다리 드론악세사리, 오렌지, 1개",
+"ok": 1,
+"p": 13900,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8647445500&itemId=25098768624&vendorItemId=92102307604&traceid=V0-153-9735471f5d48cc36&clickBeacon=16112e10-fcb9-11f1-9ce6-c78fd34e988a%7E3&requestid=20261221060529400147747004&token=31850C%7CMIXED&pt=1&slot=3"
 },
 "Dark Project KD83A": {
 "d": "2026-12-19",
@@ -1367,6 +1456,30 @@
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9707980123&itemId=29044636475&vendorItemId=95971637276&traceid=V0-153-7bddf398c1eb498b&requestid=20261216224244978322548927&token=31850C%7CMIXED&pt=0&slot=7"
 },
+"EarthWorks ETHOS": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "EARTHWORKS 어스워크 ETHOS XLR 스트리밍 및 방송용 콘덴서마이크 윈드스크린 포함"
+},
+"Elgato Stream Deck MK.2": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "엘가토 STREAM DECK MK 2 LCD버튼 원터치 제어 인터페이스"
+},
+"Elgato Stream Deck Mini": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/1h25iR14xVuuBYlm1n5lrFjphBOK1kl5m5aOaYygcOSigUBDRLb6a1r2KNJuAdutEJdgqucYPJwCuFw3v7VR3v65VkY7Wg7sWRjCyVrjMykrkyiAPjnxhtpQDekKCmpTpGkaeHPInbWxiEpEqJ7qW-ajhKWLNoBHPgh7TKPm2VMOIN5L7CecqBbT2CsfDlifX6ZWI1k5cumLVFKHEVp6-8klhpCsa4O-pIfIg4zzWjTAWiPaUiQTQ_U7H_26750oOv4cUFPYIWpnnQVnUXa9auCkpthU3Mc17Cuk5E-p7tDHe1jfqppmkS60hJKXQJuQJQ_2yJ9kP7aNCXJ8NevE9rEx2mhm-Cow6bY2PoGBmBl5QIhOR70hpKDubvLAyDkWWgSupDztCpgWyxoefNPhFQsT-Fg8IdhAT_5n1AiCwQ17Wz5kyBk1vNL6t8ElrExCrLDtJusRpwy-Gb0fFufyB3_sdLntQ7aG1HsOujrhe4RBzSgZsB-4nV8wzVSDNRQ7FHVGM5EGUtqnVKW59FpXu3DZamRczqYn5OZnkl-bFmw5nWOwIR8tkHRGyUaM9elmL9VgMWoCcnGbNkMUqlyt9aE=",
+"n": "Elgato STREAM DECK MINI 엘가토 스트림덱 미니 병행수입상품 벌크상품 국내재고보유  당일 출고예정",
+"ok": 1,
+"p": 148700,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9494175753&itemId=28279150114&vendorItemId=95240991736&traceid=V0-153-fa9dcf69137463ea&requestid=20261221060945947140588091&token=31850C%7CGM&pt=0&slot=1"
+},
+"Elgato Stream Deck+": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "엘가토 8버튼 스트림 덱 플러스 + 다이얼 LCD 컨트롤러"
+},
 "Endgame Gear OP1 8k": {
 "d": "2026-12-16",
 "i": "https://ads-partners.coupang.com/image1/abiY1EIeewN4bUtzaQjLmYlH3GZX8-Q0IsgUGs83xmZIYzU1Yg4h3WW1HZof9xc7TWvaQ_OVduO933LUH_BpAXgeqnMDyaZputfqH3Jllh3kIZkOOwbt-rHW917Q8smi5VWgTOBMKw0Ck9TW0H-q6KPtOfEEQ3fOpwNPR-fiNKCy4-38xx1Z_46uWWH_4Wa31bnFP6Rl4IM2L7LB9j8k7Z5s-SiQLvRwwpGxG7L96MYggbZrUzUzrV9iC-GYp9a6_4WwfYpVlxW7Tb4JJ3E1UYyVp34hmb7fQZYBiF7B0Vfv6dWarKtHK7nu38y56F_DN_oOCSMg3OTd8YDcCCtppaImh_1dNb-qzfwqPF8zut_XfpJRzZf96MhHeAgQSIQDvhUaVhBIxqJnOhUZ8IgN_JLHIEQBBz-wr-JCHbFdP1jqYHnaf6-x9mzNHGOduV55D2Bvl5LFQadDKvci4dhTw-pPSKjQ-ZKhpAQP6WY4o1hW1di2PxoLIzuxZy61d618nwPJafGpMF5s9C99BKVFOtPzyKe0-tscuC880yQpnwg4KJc6-2zoTeNW6oGAAYDiloaYAzBDp0xGRFXgej60RLe68hc=",
@@ -1408,6 +1521,20 @@
 "d": "2026-12-19",
 "ok": 0,
 "top": "스프라이트 제로 사이다, 350ml, 24개"
+},
+"Filco Majestouch2 NINJA TKL": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "와이케이몰 필코 마제스터치 컨버터블2 닌자 텐키레스 FILCO TKL 87키 104키 고급 TPU 방수 키보"
+},
+"Final VR500": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/bmioYZ7L8jzJVtnvbrCoeGw_B6OeLdVQCPu01mW2aCB1VHEKDLDZAsDnm7EJeR8dbnQHZHgU-QR8ia5Kpe4bXooUi4ZOcf3MGADQlWLG6DZXxHtU5cRJLi_go52qDRKtt0cfzUBoBMLFClLzo9E_f4yZYAKodLe7UgWS8yCvEBzEr94BkUtLco8PB1aEL9cGeGUCFvLVfRxkq-NFdoz3pxAM6IvHoJLmA2mJ7YPD4F_NajPKEeDIH3lBj8TsSBE2x51RKAGxIvNigtHD0loXiK5Of2j-loy18ouWPFG0mdki4HXFl1uE4LZTMzr2s1P5jPhm2XsrDtEZZh2Vpvh1WbkDWtp7mye98UJGkrKzC-txVWStDrdY6aYQFZw5RO0MnLYyfcvqcoYJ01cy4cI_mdUeoZYyD5KjDbO0jSQ-mshCeKWeHl-lAQPC2FZ61fXKdZkxFDZJ1eNXqwrXQjiAJuKx-JcMKQPI745JutKJGl1M_tQvviqHzfa5jqh01CsDmHF8IXACNcyDA9UFPc4lX7qbFalJJtGKvTTcIoJyTwIROFId4EI6fLox09s0aUrD90U07tPKJ8Pz",
+"n": "final VR500 유선 게이밍 이어폰 마이크 3.5mm",
+"ok": 1,
+"p": 49900.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9800532420&itemId=29346537845&vendorItemId=96259824154&traceid=V0-153-383c3dc33fa0f705&requestid=20261221060830636044460095&token=31850C%7CGM&pt=0&slot=8"
 },
 "Finalmouse Cape Town": {
 "d": "2026-12-19",
@@ -1464,6 +1591,11 @@
 "ok": 0,
 "top": "탈론게임즈 지슈라2c 슈퍼슈퍼라이트 마우스 피트 G PRO X SUPERLIGHT2c 전용, 1세트, Sol"
 },
+"Finalmouse UltralightX": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "펄사 T1 에디션 X2 CrazyLight 무선 게이밍 마우스, 레드, PX2CL113"
+},
 "Fnatic Focus 2": {
 "d": "2026-12-18",
 "i": "https://ads-partners.coupang.com/image1/Lo_0huq3KknGeQsfLtuRJSsiXY5hfU5jpaSO4wGJTzs2zNU_lcOK725r_AqBbnqLR1J7YqWtwuPu-iRI9ftYpUzNC476GiufGeL0hJm-Eq_Czi7sdU7zxFPNfvHTyK9KBhmjsLGU-dUzTvuBZ92wBLk9t0mw0CF-Jwtf-KUC-zQBi5evRPyem5NNXHHNDjcEptWxsQPTHxgqCZHZ8InNRD7QGnzEcyYFuVZ9qu_Azb5LtNtoK_RCTGqPRqtLvACUP39XUWAl1CkVb36tG5iMf6OqItymfJPUsZUAAomaaOtw6v4e8uOiey8d65AIz3nR7zpqjAMUemMlGNLPHZqplA1c-uMsJcc8SFcTH1xXUCAXunKd-FAwg94vCXe3lyqUfz5lFCcAA2sfjOGKumu87kEBT1mogie16V8O8UAk_Ezc7Uz9CCTeFVZm6FR267lAJYnJKUbU8ep59bleGOveiofalIrnGuk5XRXqkcR6GYGnLKj2GqDN_Lw4emLBPL-jzjNxI8c4glf9BkCtVob41mrNHz_bN-JbfrBrQ0skQ3lCLQ_xH8NM85iSbSixszUA3bjdGuLyBifM_zkc",
@@ -1519,6 +1651,15 @@
 "p": 63220.0,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9130672110&itemId=26866135658&vendorItemId=94730398092&traceid=V0-153-76040edbb936c16f&requestid=20261218173113997221337899&token=31850C%7CMIXED&pt=0&slot=4"
+},
+"Fosi Audio K7": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/cD9XG6SqwjYFnAkRcJBQKYDYzMlbnjBt8K864-8sWrWm35SFXd95pY2sYVBTakYOU1oEj0yw2sw1fOOpIz9uK2DhG620lQP79kGHqkSjEbaovd06HnnQwjzhwOiJMvwH9dJ7VwyICA5GHSZyVxlQE_pRG6HWCyAxQVxG8I3fe9PjAu-LrmKypltn_gI5x-CJhpU0LYkMW6jmUKFHT7NccbSbzLsZgLbmJfiX8A-oKNu_5Hvse7dFP4Y1DH9nc3LcqcD0o7i1-W_CbxqWZZxwPZQG1TEmJNRyCjxg_OzYTRmT-pcYqijvrFcys2Zdsh6IpHX8aHg75Rb_Bpva2NqGoAOfYcHQyziDymMTVt8hR1GXU9hafu4x60skmriQppsCmLHZxI9Mvpl9le3aWxQvdLPNNF2eZB4qU2UCPeVsDGBM2kjxBNfdCnQhVPFcT-OL6t3TufzBUryoDtGoGdmklmq27JOixIUHR0I8xYuqOXli_4hHOF5NIJDNoObY2g2QIDadZxS0-KRaynSz22OB0hyxl-anMp9UDAjy7aFWeVN2p3z0BHw7Z7iXKxJ8S__OBliyf8t7EB-f0Z0AkDjk0pTkqHQ=",
+"n": "Fosi Audio K7 블루투스 디코드 헤드폰 증폭기",
+"ok": 1,
+"p": 297010.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9867873835&itemId=29559517545&vendorItemId=96464678666&traceid=V0-153-2cff8385b6de2059&requestid=20261221060750780140583815&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "G-Wolves Hati": {
 "d": "2026-12-19",
@@ -1628,6 +1769,11 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "HP 2026 하이퍼엑스 오멘 35L 코어Ultra7 인텔 14세대 지포스 RTX 5070 TI, 스텔스 블"
+},
+"Heil PR40": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "R410A 10kg 에어컨 냉매 가스"
 },
 "Herman Miller Vantum Gaming": {
 "d": "2026-12-16",
@@ -1984,6 +2130,11 @@
 "ok": 0,
 "top": "Asobilor 하이퍼엑스 클라우드 알파/플라이트, 로지텍 G633/G933 호환 3.5mm 오디오케이블 볼"
 },
+"HyperX QuadCast": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "피파인 AM8 USB XLR 다이나믹 마이크 게이밍 방송 녹음용 독립 볼륨 노브 원터치 음소거, 검정, AM"
+},
 "HyperX Revolver": {
 "d": "2026-12-17",
 "ok": 0,
@@ -2012,6 +2163,15 @@
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9877156458&itemId=29592011045&vendorItemId=96495823112&traceid=V0-153-f629310c29328f5b&requestid=20261218173608947139559853&token=31850C%7CGM&pt=0&slot=4"
 },
+"Insta360 Link 2C": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/oaUoNbVRzYCZB-FloQ_r8PFWJO51rLwwiZ0kR50wVWXPUJQ6kzUdzy6_ql2GA5ijwePDI4k4LFMEwFkXxxsF7SS_QQsZGgMS7P1suXMm0WP2DX53VdZSSJ76jOGB9CKP4vGzZU-VQX0rct_Bk-I9sKp9T1sXV3Isfvzdcku1dtN7f0-oDGinBz8aio8y9tKc-GsSnt3uu4yrS4-h9_oBIWQY411_rZvkGXTn37N6XZy3pMY6KpgY7bWKjflliKLjmFDNpqkGYQkNpAfq4Ld9uFS37jmsrka6dqZVzZiHluVNIzfteT6K7e88XNeEEwvfasoheoJIQUsfhw0cmprcH-NuEuKaJK_TFWHjMmaYIIFIMOlWhMLNPe5BUdCPqZNYVhpD53oZNowNFJhEjW9xCQw_Q4T5X1exM0JIKvGEiMs-EOqfh51L5OErNtQl_VYDHEfOOik3z1aXlbo3JON-I5Xpy_-HKVomQbcl-Gv3jN3IGD0pAIGge96ciwfLoDY97Hpn0JSP2Xc3zxW8OIqqVP6P5oqa8rbJV3iXchDzZ_pZrWqFJdx0Eis1sqXoFYXm-xqY9pw9wUYwP79uDkNynw==",
+"n": "Insta360 Link 2C 2.0 - 4K HDR, AI Zoom, Teams, Twitch 삼각대 키트 PCMac용 웹캠, 12인치",
+"ok": 1,
+"p": 224030.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9794648950&itemId=29326788622&vendorItemId=96198425091&traceid=V0-153-bf719a0cd201dc3b&requestid=20261221060706428005145537&token=31850C%7CGM&pt=0&slot=5"
+},
 "JBL Quantum 400": {
 "d": "2026-12-16",
 "ok": 0,
@@ -2035,6 +2195,15 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "로랜텍 VJJB 프리미엄 인이어 이어폰, N1, 크롬블랙"
+},
+"Kefine Delci": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/DFVeLFZR_x6uHlQ7DHVJTQW4Y73aaD_kDTPvtcDA19VPCSaVmGdgpIVDpaV3jp7RZNeoxOF5WPc7Y2huZRIbgCnC1wcuCJ7dOLpcFaTfbx3THgPoN81y7D88GG2CG6sxEsn70mnclYL2Z-nv_W7MBBOBvjV4cfO8vZiKySQxKYj5zCJKNrcZTGzm58gKRAxa_7aQiaEu8zwqc0iOSIajsGL89SN6r0RQ6ZTEtzvshGS6HXJ7j36B7BnU11ne7tLt4hg-fJfxAw5fTaQoPPVYzSOTGQbrFH4QrcingxJfZ_w0K4gHPFrxo1t8j0r34m44iM1Ej0B5aiwcKPUFFvNlmfQ7K0yn_PnDGVvhfi01bALxECFm3obPDEGAcnYKND-ukNnernrhP5eis0J9IRnl9L7J7fvta0fjt-DUHfMmzTOgB1AkqPvDeaWoHtXwoWyj6Guju8JQ6V9tBP-eAIrXzfp2KrYcieSsg5aFpUHjRte4ppVKk3v_RwmY9cADcna9SQC_cK_mX-bj1vC7IyslEl1i9MpfoEgF3fdMglH-kk8TCn6EWsHvG2_y_vrz7MY-8iBfwkNOsG2wXF8BatviWhc=",
+"n": "KEFINE Delci 10mm DLC+PU IEM CNC 0.78mm 2Pin 3.5mm HIFI 유선 이어폰 복합 진동판",
+"ok": 1,
+"p": 84890.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9464305277&itemId=28164128399&vendorItemId=96016546962&traceid=V0-153-d9b649a96d9b34a4&requestid=20261221060941574018780184&token=31850C%7CGM&pt=0&slot=2"
 },
 "Keychron K8": {
 "d": "2026-12-19",
@@ -2095,6 +2264,16 @@
 "ok": 0,
 "top": "LG전자 27UL500 27인치 4K UHD 모니터 IPS패널 HDMI / DP, 68.4cm, 27UL55"
 },
+"LG 27MD5KL": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "LG전자 울트라기어 게이밍 모니터 27GS60F, 68.6cm, 27인치 게이밍 모니터-27GS60F-A"
+},
+"LG 38GN950": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "38LDW199Q NANO IPS-BLACK PD65 165Hz 게이밍 WQHD+ 컴퓨터 모니터, 일반, 9"
+},
 "LG UltraGear": {
 "d": "2026-12-17",
 "ok": 0,
@@ -2147,6 +2326,15 @@
 "ok": 0,
 "top": "레노버 2026 LOQ 15IPH11E 코어UltraX7 울트라 프로세서 시리즈3, 루나 그레이, 83Y80"
 },
+"Leobog 키보드": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/HF9dSvoZi0p2ixudHIVhf3DVTFuih5FlQFNh4odQem5SD7yVUBj6EiqDjENl-8WDgKtQvg2RddTcHmZXLWPXZ8IzW0KJcpD1bsLNkoTRAjBv5KTHQyRmGtLLioEED9peewJCagPNrrxeLlj32qUyFHwJaVtgcONKh4GgCcP5SYCOMO3-7S8uV2jUkaanthAVsXPw1MdFgeWtREaxt_EqCTqmCVV9mSjICu1PqaRJL--yakA8tWU-cm-8QN3SIbXHxfFxiP22-wxuCyYnO3MPCZcKLoPQzf4GT74SmajS42PAL6SUvz3moWbRdFDJbU2ttvYAisSCJr8u8vcuAuTLMaVkED0cy9DeXI07IgMZh_Z50qMfWtM-cLgUaAqoHA-PcVpFKxmqLgo2VAvoRdWSWFCexNdplonTtPk242tSU0bichoijNiq0XWtbqw7sCAF4EXeRezs9VpwPexaHDwR2IX1QdxbVABwurnAiwA2BPxEW-bp9Vbh_L3lbjTPrkrLsJe7HGOFsS2yqm3GTu52fSBMTgTdc8P-2tFRvEvm2I5jYgSJxsHPIHPtQkSs_19WqSDGzCUu06Q=",
+"n": "LEOBOG 저소음솜사탕축 리니어 스위치 5핀 공장윤활 키보드 스위치 100개 패키지, 100PCS, LEOBOG Slient Switch, 저",
+"ok": 1,
+"p": 35700,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8887402226&itemId=25946692924&vendorItemId=92929838696&traceid=V0-153-c6a93b3b72af0dcf&clickBeacon=9c5ce900-fcb9-11f1-93e8-3a673e9615b4%7E3&requestid=20261221060914703041680537&token=31850C%7CMIXED&pt=1&slot=1"
+},
 "Leopold FC750R": {
 "d": "2026-12-17",
 "ok": 0,
@@ -2166,6 +2354,11 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "레이저코리아 바이퍼 V4 프로 Razer Viper V4 Pro 유무선 게이밍 마우스 바브사 + 스왑 세트,"
+},
+"Logitech G Astro A50 X": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "로지텍G G102 게이밍마우스 (로지텍코리아 정품박스 장패드포함 병행X 2년AS) 유선 마우스, 블랙, 로지"
 },
 "Logitech G MX518": {
 "d": "2026-12-17",
@@ -2266,6 +2459,11 @@
 "p": 143000,
 "r": true,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8502090609&itemId=27252540120&vendorItemId=91655535863&traceid=V0-153-a43cb072dee3d071&requestid=20261216224118064153575220&token=31850C%7CGM&pt=0&slot=1"
+},
+"Logitech G PRO X SUPERLIGHT 2c": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "로지텍코리아 로지텍G G923 레이싱휠, 쉬프터 패키지, 로지텍 G923, 1세트"
 },
 "Logitech G PRO X SUPERLIGHT WHITE": {
 "d": "2026-12-18",
@@ -2812,6 +3010,11 @@
 "r": true,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7939345369&itemId=19518629415&vendorItemId=86808176580&traceid=V0-153-21ec8a40eb6aa78d&requestid=20261217071147109280931977&token=31850C%7CGM&pt=0&slot=8"
 },
+"Logitech StreamCam": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "CC2900e 웹캠 케이블, 로지텍 CC2900e CC3500e PTZ Pro 카메라 교체용 전원 및 데이터"
+},
 "Logitech Superlight": {
 "d": "2026-12-17",
 "ok": 0,
@@ -2846,6 +3049,16 @@
 "ok": 0,
 "top": "(공식수입원+AS 3년) ASUS Ascent GX10 AI 슈퍼컴퓨터 2TB 128GB (NVIDIA DG"
 },
+"Maono DM40 Pro": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "마오노 팟캐스트 방송용 녹음용 USB XLR 다이나믹 마이크, PD200XS, 핑크"
+},
+"Maono PD300X": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "마오노 USB XLR 노이즈캔슬링 다이나믹 마이크 프로 레코딩 팟캐스트 암 스탠드형, 블랙, PD300XS"
+},
 "Moondrop Blessing 3": {
 "d": "2026-12-18",
 "i": "https://ads-partners.coupang.com/image1/wcsQqHzDI9Tg76g7wWZtwSQf5x3xT3shcblojmdCm8Us0Oe3U-n3fyIN8zWf_WhGDAVQrX-Oc3fWV9W1yPb7ts3k4xQUC_egHY_WZ-YmvgCHM-EueLBnyKiME7YgnwV3S8QpyISDstRFl6ODbC8nA4UnikzVgigdd-75DlRwjVISMngzW83IZK8q1XEELqZoenBxfmGLrk0SASLLZIGhJ0E5aFGrfiEsvq7nd6wovoKc19_c_qpKh_1udfggA7lfPZ4zOkvRvnypQa_snOLWVw6N3eykSl2iYbUvw1qPfT160X8JKJysSNdBSEkqlpseNoAsKVUMSVb6M5cOxlUo0x3JwSlaO47JosbZHzQv1bxke1LIObMKfmWVY-hOBQ7escC8qOs-5dErh4JQ-n-K4F29spRuE-DtE6lLctiTKCKHEdStC256QMMztrK019INUkwnJA00PcoKpZEG7H0tTg5T-enDnPAP4KrcYINlWgon9oG9WfMCL1OOMXslZBMTUYf-fvo2b4hBPSBWB2kqgwZxnPqpt9Dr1zrWgtDaEJoz3UlAsQOOoyqxUMwuhbs2Yv4QjnrwwpkfbpYQkWQAqTJvsA8=",
@@ -2870,6 +3083,11 @@
 "ok": 0,
 "top": "가스코 스웨이드컬러 투명 150ml"
 },
+"North Bayou F100A": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "픽셀아트 스탠디아 B100 싱글 모니터암, B100 싱글 모니터용 화이트, 1개"
+},
 "OMEN X 25f": {
 "d": "2026-12-19",
 "ok": 0,
@@ -2889,6 +3107,11 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "스페이스쉴드 아스트로 익스텐션 확장로드 셀피 스틱 1.5m, 1개, DJI 오즈모 액션 3"
+},
+"Pelican Air 1595": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "펠리칸 1605 Air 하드케이스 (No Foam) 블랙 카메라가방 펠리칸케이스, 1개, 블랙"
 },
 "Philips 242G5DJEB": {
 "d": "2026-12-18",
@@ -2937,6 +3160,15 @@
 "d": "2026-12-19",
 "ok": 0,
 "top": "펄사 슈퍼글라이드 3 유리 마우스패드 M Type S, 1개, 블랙"
+},
+"Pulsar Susanto-X": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/-AJzNe0lCjGnRxOH-FPnCIzrqQIfU8KAj_D6XZXULSmZHbXfcONfAK7ieCu05uAu-kvVfV9sONCcW25HtTNhZcBS0NqMDJ2e80me_FyejOk2VT7o5iPX5oT1ChFwkutcVzmu1HYznetyz9FvYxWexCpFmYXUqvIfUqPmd9g7BGLtGhtTerE-0nO9JLr6YiNp6aFqFcSSaNBTS_Je2jQw2Rl6-6mVaw6wyPGwRllMPGoca2NQEVhwLEZIL8sHfKtijZHR1JkHqh9A2YTj0k8PjpG0lx6txpk7gqzpty9p5cKT12cahYhhKHhPSZh3ppZZRwJdP5UHuH3xUD_KCIW0wBIE0hsKVXVEqk2PxogJ5ySGXfpEBZo2Hx3ZBtl6bBh_0QHcu4RYdJcmfhcI-FJRwslRr7LH5KeycqCm2IZSG_gEe94Wd_4LtzHqdHNuXeIaYMHbs8EscFFCcjbylaxpGN1IQzC-SZxEupH-XlfX-yLUjqrO5Bv6rxCgmzhsR7CywpzRRz85lIq3uTX9fzhcdmwMqZgbDPLprjAMgzFHpYzWBM24t_MbQ37yrfU7KUHNG_DG78J5YN7zzHP9-c8GYdiaSl1tvIesdrS5WdwHcYAccep0nnVO-hCt",
+"n": "펄사 Pro Series 수산토 Susanto-X 2.0 팬텀정글 미디움 무선 게이밍 마우스 PRSSSTX224, 팬텀정글, PRSSSTX224",
+"ok": 1,
+"p": 175060,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9720488021&itemId=29089498896&vendorItemId=96015063438&traceid=V0-153-165c37584803ac12&clickBeacon=42bedcf0-fcb9-11f1-baec-e16cf11edb54%7E3&requestid=20261221060644350277709969&token=31850C%7CMIXED&pt=1&slot=1"
 },
 "Pulsar X2 CrazyLight": {
 "d": "2026-12-18",
@@ -3008,6 +3240,15 @@
 "d": "2026-12-18",
 "ok": 0,
 "top": "FURYCUBE G11 초경량 무선 게이밍 마우스 PAW3311 센서 메테오 볼캐노 다이내믹 RGB 3모드 "
+},
+"RME Babyface Pro FS": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/_ZdA2pXgqfoIRxhH_WPj0uwf0umGjpy2uO5C3IeKIAeROvxxbCwnBPGpRl7E8mje1BBcbs0Gcbte1y9KF5I_PYw4htNrOoc7MljsY10wi_0xTxbC9GO1VCw_Y7PJov5ad-3bQTb5xFCpG0F4Wdz3YoqWyxuIbhMZeKex8Th7owIvCjy8bIHWGXEcrdxDz1SMrpI_oFcQYyGWfvJ5oep6JL2qfu8rTwqZlLphRwVT3ifohJMJLAur8hGk9G7kufrb6nqY6QnXHqzSvcpbPBDU_t4KzEV_qBze8taI3GVmXESzONGg-Mxmidx1UWca4JSf-_06__a9ncjuYXJnoK_nuaCz3VY1mgHxTN4mV49qLbhU9QmGFN_GBQqnjoAHQ488XC3iB8Wr8suC8L7hwcxywWtsAbDODYG6t7DpMdqbEXYdFfmof1hx1nt7zqtKAzGzZyu3pGM2rC4N48v9SgocKA4Oa-MP_fyE5Uw2RdI8Ncx5cbfGPIh5x3mA4sXXJS1jsgo8XsY-VWaa58mWchLbSwAqArfDMZD9M16WbPfufreV_3BntOg9ITUDXL0=",
+"n": "RME Babyface Pro FS 오디오 인터페이스",
+"ok": 1,
+"p": 1330850,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=4622618792&itemId=5732002213&vendorItemId=73030725029&traceid=V0-153-e05993ea896a6f6d&requestid=20261221060901603175919231&token=31850C%7CMIXED&pt=0&slot=1"
 },
 "ROCCAT Kone Pure": {
 "d": "2026-12-18",
@@ -3647,6 +3888,11 @@
 "ok": 0,
 "top": "레이저 BlackShark V2 HyperSpeed 헤드셋, RZ04-0496, 블랙"
 },
+"Realforce R3": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "지클릭커 사일런스 M RGB 풀윤활 무소음 방수 무선 블루투스 키보드, 레트로 카푸치노 RC1, WK50 1"
+},
 "Redragon Dark Avenger": {
 "d": "2026-12-18",
 "ok": 0,
@@ -3688,6 +3934,15 @@
 "d": "2026-12-16",
 "ok": 0,
 "top": "HOMEY NEST 사무용의자 인체공학 요추보호 조절식 팔걸이 노블레스 메쉬 게이밍 컴퓨터의자 HN-OC10"
+},
+"SIMGOT SuperMix 4": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/dQU1-63HS55iLP62dZXYunB_gdfbVFGBOJM9g0Ib_ySSy3y3cmexkYstYbfm4yUHrp3yarKWrPxL1fJrAWoW7rwHu062EnmJ3q9iwL-Gp-58m2HFQCBE_VcpfZbkZa_d6ydBKX9Qd15TSStqfm0adZyfn_lZ7tMBr700kOuuyhYZ1XZgPv4bdZiSzbKLpbLR9OysCLZtMTgThb9VEmAizpW3mzlRiKS8vgWfmi8GpIfxdrWSbdWwJevJFPl256rTekrnvlUzxw7bdTWCBV-mmKzWUXR5U4bPc6O2lMq082FlOqgMcHKbiOf3Kd2TTybkS7Z86B5ephOwjEqte5NMuC37x0VSFuJzGmp-LZ3VjlRBK_i5p3RX_IzRlQ4AOzt6_-dUxk_1k2jQ391KXLuan5xbUtJHJzOU4xD_mOclGFzHPUlM7v8MRjrf1Ejg5BgQIMB20sss8e8tFDuU4x9okV-ggNAyhW_m3sKIP5sh6Esrzz1wZk8dM1VCSVLL2rl0PtQmWGHcCInsKURmyEDFsp5_02qzDCLXvUc9J8gaI7JXYk_q4rVYHChBPxynFbWqX4yqOML7V0aLLmxNmSv1w7tyY_M=",
+"n": "심갓 Simgot SuperMix 4 Hifi 유선 헤드폰 이어폰 인이어 건 블랙",
+"ok": 1,
+"p": 261520.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8815396037&itemId=25685722517&vendorItemId=96400068900&traceid=V0-153-7021a61765aea2d7&requestid=20261221060817384084338891&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "SKYLOONG SK61": {
 "d": "2026-12-18",
@@ -3805,6 +4060,11 @@
 "ok": 0,
 "top": "Machenike 메카닉 G3 V2 무선 컨트롤러 PC 안드로이드 iOS 닌텐도 스위치 호환 RGB 게임패드"
 },
+"Sennheiser HD 490 PRO": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "젠하이저 4.4mm 헤드폰 밸런스 케이블 1.8m, 블랙, 1개, 700403"
+},
 "Sennheiser HD 560S": {
 "d": "2026-12-19",
 "i": "https://ads-partners.coupang.com/image1/CLoOJ809oZxfIrh_CKlQMt9A1Optj1cwKmF7fCc2fMG1XKo7GPsAZgN_UYTLtKuCEauaQlng61t4kLgquW-y_UJ-slyI9_R2yfOr1zyfU0aoHSJQXZD95Goz6CYqc29yX3aUP8rSAi9HT_sIlepup9ty3UA_EQEXAYShA0_5_OgVORRtWCE9jZWwRPkkOsYqD9EXfwHvZ2-YPlJqjEN2dQ5XAjyfTYBThIE1UzxlMoFsyvl9zg34xp-_djDIKINZTtKQ2ul3Q9YTHqsQ2nbu0-oY5Pj9nTp3Pk4L64aMHwD7k5bgMHN76ZvA8kQe-J9dNQ4B8U6AybJSND6zySET6NCUGEkRdl5fKPIoJW-MPp-9jaaC3ChTU_0-HNvO04RxZsIlddw0E-xSZh7akBiPV2bcYpeTbnqareYgtaRvjCrUO_PkEuud4tlTb_QbMa9diDGp2UJm72fgs2LhRmOJBIWMxmQp9Y-Ue7iFnn2CSglNw2YqyOXubiQZiuENUnGNPXH_0X6lEqaOQ6jRq43DbI6NrIQgQespmO5yYyyUg1L11KcbqURGxtq7h8QrHwS4OnB5mXGaKLMVB2ZL",
@@ -3894,6 +4154,15 @@
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9778548798&itemId=29274001864&vendorItemId=94514005768&traceid=V0-153-dd82d65f4490e8d1&requestid=20261217055438902298367247&token=31850C%7CMIXED&pt=0&slot=8"
 },
+"Shure SM58": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/F2KlFuW9ObSVPULiFz5-zRXZW-PaozOHge_rf91PwoqJt_bzVkF4x81Jl_8eLU5c-SQtc7C0IR71zJnHPVXh2WeIXil6TdnwDWonDdh-WCMAf3232kOV9yP0osQQgTdkju8w01TACBiX92ZEfNTs5kMKf2oSXcAgAyv8IexHfo4uVVT6Y0JpxA3DveEqxWevaoAq8bKpF03_Dc4DFtrRrXhm_iN6HWmcjoP3GaHwo5dL3Y5ALMm93yqUdqdDuXvgTtuPpqPiICXMl4s9tyZmoiQrMh5J7lmM5x_OTvBko7c60nkgYoGTiP6M9iAp6-eibYTX8QyN3D9BDm0uTHmBzK9eiJZT4Kc1LXBcEaMW4yi-lTf6RDBTAFT6rI7QVdrYkNgfVcZFYRzGlYxStUidjiFWTTSnlrwGHiYPCmoP9S6K9KHfYV2H4sGLLx67jnVo2Hg5tH8EFCW7AEpfbgM_l-u_wg6YYnqPV_r_ElJv5AoGZYS1rZnc1ort5GS-9d3SBZT5F2N5LoY3IaABJ2Q6cBpe3wZm7vhfjGflfUMBx_GGzHmKFXxoA-UTk7c3waDADCQmpHZeSH0=",
+"n": "A58WS/SHURE SM58/BETA58/SM48/565SD용 윈드스크린, 블랙, 1개, A85WS",
+"ok": 1,
+"p": 15000,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9702045745&itemId=29023543546&vendorItemId=85331740412&traceid=V0-153-bf567b9544af7463&clickBeacon=67a79020-fcb9-11f1-8bd1-c7546c4a01d1%7E3&requestid=20261221060746266147747063&token=31850C%7CMIXED&pt=1&slot=2"
+},
 "SkyPAD Glass 3.0 XL": {
 "d": "2026-12-18",
 "ok": 0,
@@ -3917,6 +4186,15 @@
 "d": "2026-12-17",
 "ok": 0,
 "top": "벨킨 울트라차지 3in1 Qi2 25W 모듈형 초고속 무선 충전 독 WIZ052krBK, 블랙, 1개"
+},
+"Sony INZONE Buds": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/fiXgCFGs0gn9JgDgfiRzfgcfPuhsjN-2TDxL-Jew63XbJidDFoJj3BTgFrM5lbakRNQQuHIvVKI5gBIfKIx9lYGJI1oHnstkA9-CECnja8DszONwiDIyR3kpREasfuwPhbGk2DUm3maQ4dUAJUN6jzxm784x9-VaHIqz8OoO5ZaTs4OPi5wLF6_N9_Y00HLMlrF-w5pY3D8l0ZYmi26UUPMliMYNoETTW-AZmWrAi8GW1StSYphtu_0Ny1QNZTkjKWxR044q7RSwsQKH6AhMuYPVxhT794dg_-V-xIJiiLJatefGOsa9XraL9KWUwVZgUAhq0m_rRkjCib9nWz8FRDJfl0fZzg5WycknTKsqBr25UAT2ntzKNTsMIZsXk5tH84MUWQp6YSybUFTFLVN9DZcnpVu5NiWsUy_r4qcqUwbISMHm6OhIFOIU1IIC-YXH5fdZmu71ydNqCrckr8HMK41hxLWYnO7L_1I8yyYRRMoj_yAYk8Bn7et11acE0QxNwguL0omLEBEddtkFiWhtHpWHWB6D3-bNSEFW-aKCMFkebBNJ6s2gOcXG8bmB",
+"n": "소니 INZONE Buds 게이밍 노이즈캔슬링 블루투스 무선 이어폰",
+"ok": 1,
+"p": 198990,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8554763240&itemId=28657484041&vendorItemId=95599743685&traceid=V0-153-605768070510861f&requestid=20261221060755241156588805&token=31850C%7CMIXED&pt=0&slot=7"
 },
 "Sony INZONE H9": {
 "d": "2026-12-18",
@@ -4154,6 +4432,15 @@
 "r": true,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8622609305&itemId=25015894784&vendorItemId=92020775377&traceid=V0-153-74c66427c4ae8bff&requestid=20261216224546765134677025&token=31850C%7CGM&pt=0&slot=2"
 },
+"SteelSeries QcK Pro": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/Bs8XNank4HcHQ41uBv5WWCc8NoIIPQkIIyQjq7giYpLXKVstYEzDrNZ1gXIAlgaISF0oE2sR2_kfUsL82-bROrIxHFYUMVZwS7CLoaoMOX_c2zH0wZgBCNj6eL7UAvYHEN_7UhH3YVq4riNJwfPs6jPWYu5ZDAIsevGnqDqoKL2aJsM2Fs8vRrfkuuHaZ2yhm9pH112uP_XWyPCuMVSFJTBosTwPWsWCHutnfjQB9l5g06fl73zyuxqljQJTLL6iUHnQcZODnzcMTMlxY5PAMr9kJTqaVFnM-W-Ui2G6r34Wa3numKVJrQvf4bYa0C2ATDkWSx2SxwFHz9drPZXMCG_Faicr-UdA86QLNmmonTccY7HBfV85BweQ6XfqKn0Qjmu0PJYVdcv1vQfh3QLS-n-sDNbKCsEGzZ78js9YYTcx0qOXzOVe4zSZ7ro-zJrOYjteRLGXswSC8TVUSq3I3ztxmx23k4_u48eS_L0SuMWjqtNVnEQ1oe8I3Yvt0j6sYMAgNAj_VQ1S9-nP-aE776_21i0lxhWxxH2W_E3omTWFhLJQAYIRXg==",
+"n": "스틸시리즈 QcK Pro 컨트롤 게이밍 마우스패드 L, 1개, 블랙",
+"ok": 1,
+"p": 63660,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8975922944&itemId=26274948933&vendorItemId=94489725472&traceid=V0-153-45b675174571623d&clickBeacon=5d239b80-fcb9-11f1-9bf1-d2440ff6d9d0%7E3&requestid=20261221060728624156581296&token=31850C%7CMIXED&pt=1&slot=1"
+},
 "SteelSeries QcK XXL": {
 "d": "2026-12-18",
 "ok": 0,
@@ -4248,6 +4535,15 @@
 "ok": 0,
 "top": "레이저 BlackShark V2 HyperSpeed 헤드셋, RZ04-0496, 블랙"
 },
+"Steelcase Leap V2": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/gOTmQ2hKaycnZdDlgE44cVL5ZjeODU4_hb9F6ewXtTO8nW-XqeMgzTE1MBXn6nIRVDYOwZNdAcGrrqcO_Y42LJOu4IV7DWzyXpjMrKp7xV2f1RqBS_OdVelOXL69rc0_kbrJBATyKqABXQQopIFnhI9oNy4CmlLKCYb8d_LLQpymHkYon2FoCxWfZfymVoEZcd-96EUxr4PuFxq30-8Tbn3pNbwK0Q2wccB-y-b_yIP47Rzg6rTDF5anm7TSPDllo89_61BXjnBzi8Bhp7t7zoxsZyCjAjvBAobpcCWZaco94sYaZGZXyvygvpfHc9MrAjYc9i-z0-HbynVtyjipeZwtHvciYKfgeS8Z58gjIzhJdeGj6Smu6QOMgF4ij7ShzKHrq-WKhgxFbnHXmJ2CSB20tK5OdGKUeLGMSEHXp56N6sF5TVckn3Ty3A7h5Zgq_pSZfM00LXHtT3e28ZZISBExyJq-l8Ni2XUEjDHHCgNf-z4rN3FcfM36-MGz9qOiaUOBNwuQoM-mv8E-p14Az9WMr-2r02HhI_eWUX8wADvbGvnJWNUPaWWZ1337xuWcnSAXhyizSnE8gZOJwVhWo7u-Nlqi",
+"n": "Steelcase Leap V2 의자용 고하중 가스 리프트 실린더 측면 작동식 Class 4 최대 380 지지",
+"ok": 1,
+"p": 151600.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9867436068&itemId=29557858869&vendorItemId=96463141044&traceid=V0-153-b64d8a9496969830&requestid=20261221060719726084332118&token=31850C%7CMIXED&pt=0&slot=10"
+},
 "Steelseries Arctic 7": {
 "d": "2026-12-19",
 "ok": 0,
@@ -4327,6 +4623,11 @@
 "ok": 0,
 "top": "조위 4K 무선 e스포츠 게이밍 전용 마우스, U2-DW, 블랙"
 },
+"VAXEE ZYGEN NP-01S V2": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개"
+},
 "VAXEE ZYGEN PA": {
 "d": "2026-12-17",
 "ok": 0,
@@ -4381,6 +4682,15 @@
 "d": "2026-12-17",
 "ok": 0,
 "top": "Machenike 메카닉 L9X1 초경량 FPS 전용/ 저지연 게이밍 마우스 / PAW3395 3311 센서"
+},
+"WLMOUSE YING": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/dDchcRnPQnSEk2B4dFuaVA-MVru-QHYL-sb6bFHREY4Pij_dZoQug3jgF2jBW6wk9sL5EGXLdppvn7XJwWgS5RO_xkRgi4XRumeYYrdjrLYrM_h9tPG3xi_vR3oUZK9Ggb57_owPxLZiwqGjFvPE1LRcU3oCRaE_-A_oh1NaJLG1VjEqNd5GY3hgzMBaGnIuPx5tmBx5GoP4hlU_iFUtabOiYbT-M1t6yf38Ivrjl7mvWqAtfT-QOwEGlH19Xldn3dlys_3Vp7UEWHtM_VOXjlILNjeERnP7PK4PkuHW9VslMcjp5wuTeNcz7CTafVdtRVIvhUOVYkpgo_o4C-cst3zmpzpDPmn15t88UBZainBbjMvwDMz2YioXgDu-AAshGjuzP_-x-Rxtni5tbYfbZWn7HnMQbnC-jbuYKabpgEc4haBQNUZzTRlyCoSP_P4LKiQxO5ZX7nlOvSDPdEySHliZxg8Jdi2BZFW9yyjpgaCcPiQm8Gtz4mlu7yy8vrec1do3aBEGQy5gEHNlPZ-Fh__J_HKEMsUuvaTmMRaweJYQgclD94AZg_DtE-IzIT3kdJGA_UEGxzNFgoxypKBMXCNzYw==",
+"n": "Wlmouse Ying 무선 게이밍 마우스 PAW3950hs 220mAh 1k+8k수신기",
+"ok": 1,
+"p": 190500.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9453290405&itemId=28124069005&vendorItemId=95079802475&traceid=V0-153-e76c88416d3d0518&requestid=20261221060737452041683261&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "WLMouse Beast X": {
 "d": "2026-12-17",
@@ -4437,6 +4747,15 @@
 "p": 788200,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9478093019&itemId=28217205580&vendorItemId=96269096258&traceid=V0-153-7b50433f4736c3d4&requestid=20261216223854356161691364&token=31850C%7CMIXED&pt=0&slot=9"
+},
+"Wooting 80HE+": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/oVBF_K5obHLzZyvuoYxv1jfnitoFhpP7DTErpchBM1-ikjWmYktEtaZKZNUopf8AqPESPIcU8qrRJ5OasTaweXP7dxcLRLewtvC136IfcYSv_I9lJn2POkCDEsn0RAifL1_JCfA-AWGl-OlRc2yOrG4Lp2qbJ_a-A67JiHT-akZqUu4Sqf4bh_Ae42eplDw2_5K9xUgihnO2R22RO-hR-1NjFgap1VD3NM-dYuqeHejKuULcjXRzvOLrom7Dv2s9rlEs49p2NBEXIdnbCUo5K5SERt0FBg9NikRy-q8JnW9MxflvhmWWkcWH_sAJzsgRUw0TlHfNc-KdJsFumpvzQkyidIpZj7v5fbVjjhOGZCByTiEBhsygurP6v7kZK4-TQahAQZ2_nMoWBiI1X8kSJfWIpMBvMpuj114EOp61Jbo0qap_b0WPS2T72XwHL2tl_yMsfj-orjmrcM2u5R75-NC-ac4-hopYb3fcCi2__6ILiVutOg141KHJWb3XCsO3KFKq45fBu49NKkDohgJA3r6yjJhCM34nqx9fT5giQSmUH-47uRsJWtZD-UBCj1nGinq4UJ7zlg-PzpOj",
+"n": "우팅 80HE+ 게이밍 키보드 래피드트리거",
+"ok": 1,
+"p": 379000,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9782926738&itemId=29288601399&vendorItemId=91925419099&traceid=V0-153-4d859b7ab6c01c7b&requestid=20261221060414211283192679&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "Wooting Two HE": {
 "d": "2026-12-16",
@@ -4782,6 +5101,15 @@
 "ok": 0,
 "top": "조위 e스포츠 무선 마우스, Matt Gray, FK1-DW"
 },
+"ZOWIE S2-DW": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/hz6BbjP_Y2c9FNMahwSj7WiY1JI-ZuZTgkt-YP0cqRUBjirOiXsaVbpS1rCLgxzSA4q4nMJaNBzHYbcVpmBkaRSJsSvrFGHvNol2fkReNJdJUw4NdGegPy0V2eDzlCxUrkozLLsY7MbJygBaptRB6tGreNjMrS_XUEJD68K7Hxh14V5BFJAfptr4EMlVruWn2UBeZdslJ3RMWUUHPSu0Rdu-cuyfmmu8RYTI5pMCHvE4u83WyUPkLtu0ep7Rh79lBPvS-WU_5bXe3k8-1FpG0Am5EcBvPIdMZCGP95O8KuBQhsHPLcGIhDAvJf4zOiw61HVA9c0Eh5oeDhkXQEiQz5zwvRvaOY9Q-K6hTvZjULD7fOziL0gKXdYVJFFvpvLKxOJLpby8gvrP6jBNEayBapLi8Kid7ZNv-Ab09K9xpE0EM6GvB4n8cD0oE2PF-51rT3TAncG1PM7uWoHtZFtKpjrtR108pPja1xDO679rrcXGsuocKdzOX_u705XLdEFwaXrXc5_nzJFPp2ARTrQplQ5Snkkj9weyrGeYb3FB9P9i9dQZETfUjg==",
+"n": "조위 벤큐 무선 e-Sports 게이밍 마우스, S2-DW, 블랙",
+"ok": 1,
+"p": 199000,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8486233400&itemId=24559696333&vendorItemId=91571911912&traceid=V0-153-53b226ee6454b169&clickBeacon=e6a103d0-fcb8-11f1-9d0a-2cd811a83c70%7E3&requestid=20261221060409809256952550&token=31850C%7CMIXED&pt=1&slot=1"
+},
 "ZOWIE U2": {
 "d": "2026-12-16",
 "ok": 0,
@@ -5003,10 +5331,151 @@
 "ok": 0,
 "top": "스프라이트 제로 사이다, 350ml, 24개"
 },
+"fifine AM8": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/ypiRgFDUlqlkX5W4ygjXQSN10UqyDa1ODdjZx1oLLPXeVQGVCaiSgD-vRLFSLkKBoVC2I_ArDKusnTK7T85vLeY7362UI_1qyLHnDRiPJhIzmPxM6iUzcTXKx_cyzgDa_KrYpfSLLtAqK3nj8GQX-G_9JC-uu2r-wj2Asij2j7dKL8miclMnxpSfuL7Bs-4zLm2J0ZM96V9O_LtLhLeLO7KbOHDlkZ3Zodqkju24PfPzl0xWV3S1Ede6QQpiMkiCuMjB6iSX2jOdedji_DYX7ORv-6J4JJbBZL5whac6HmU0aEkZGjaysrHqiyWWpzhJYJ2MP0PrN41aZ9mQSOgN9E9Mh3_2MlBJX6DBX8qzUkzZ-cM4a06X0pEQ8uSUxAfauSGpmvuKQKPhFuia10J_Gb9VvIP_bN0CoISTLyD_SNyLfqHOxpEaxfrdgJ5H7bUl-ZgRDuPdHV1BCEF2LuQ7PKoJuqeRpExbdkX6cfp88E-xHnECK5UZCz-Qcp-ta_Hyxx3NOMvFDLox0vpNN8p6uCHlpD-TyIiCaFi2qIpUeXEruqj3VjCqQkWg7DbT9dcCZ81vxCKYQpOlMtCi5RWN_lBXwlw=",
+"n": "FIFINE AM8 USB·XLR 다이나믹 마이크 터치 음소거 RGB 게이밍 스트리밍용",
+"ok": 1,
+"p": 78100.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7914563459&itemId=21725327613&vendorItemId=94373889144&traceid=V0-153-99e2b6d86dda2b9b&requestid=20261221060839501219959056&token=31850C%7CMIXED&pt=0&slot=8"
+},
+"기가바이트 TRX40 AORUS MASTER": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "HP 2026 Z2 타워 G1i AI 워크스테이션 코어Ultra7 인텔 14세대 지포스 RTX 5070 Ti"
+},
+"노이만 TLM103": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/SWoyFB7mpVz71Su3SX2i1LdaBra4ojOkI8Zm6BXtsxid9ya0vPT15vKfDE2zCmLoBTQqtKmb_xrd46m86STSrHJkMwXeYWKF0YZr8eAw5bIjTaoUuCPG-C_jXi03-8ZYD-4yqlShrHI0qeslzcMofA-bWg8GQR9Kv_673-FPIe--UHx2OMtuqht0RXUoCAykyUBuDyI9x7fvBFF0vb9AahKzPa3uiUofLmf8HYaUCNmda8pijtJNk6ZDia_l1eL9blLxVuf2Q7X2oD6aRGSL2hoNKSlJGMdSgDBUpXCXAUJUx0zik0byCwllK9FGD4XYNwUAQ0WEyBwllR5S-tPyCvB1AHdUpfEtuB3-EqQNVNlbvI1jPI7lwBuR1IPnngrvGo776R6o7f92QFzZaZQnlH3xG3Of3Z2rTkuUuWd7dSgU7Li5XnjomrlSeSG7xxH0hcxh17xbEDvphHvf-eH5CEiZBzgmZDh1mDD2yia-EG6ml77YqcCNfba3BuHclm-cUQH2TKPBbRHWunSIZydHmOxMhurw_biORdlPCSvd5hrgsrsmEgPMV0PZYqfLPWVJdmXk9l4ABX4-5oSfSnyb1bB-7nU=",
+"n": "Neumann TLM103 Studio Set [색상 Black]",
+"ok": 1,
+"p": 2760000.0,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=1740731871&itemId=2963591423&vendorItemId=93005717278&traceid=V0-153-74c47602c67a233c&requestid=20261221060449770044464834&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"녹투아 NH-U14S": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/jyrT4ll_HdTm6xb2j-ehepyNX2qPiQEbAzFT1Dc335E2IbimlZiTR-l8wr66g8fFBojCiA0w3sEEF2fQ-9rr63PEeZchc0HKV67wJv-KkkqR2kws7mPzvttBBYHPVddWIzOrVs9QTGp0DcpToEgZxvU278eFtHr7FkxS5DZDsVp5Sy4Y_g9nn-ZTXpA3D6oHNHBQ1xtGTxmm9slpLE25kCYbwT7h0CyPopDxuj7AXfkX_hjw3SWUVxJYEHH7va_cQjUIbv3rsivY5owENCUgt7znLFukkKobudiypO2AmrnXCkQwhGs41-a_00ju8TGkZBj11bz-ysxEGSxhN2b_2sl2xsehFxO-tALEhXeeGKy_QFXuvvDnAhJpVh5GDDrtI0tMYSdNDLW5xiqiIWktoWITqtjeHMieUk1X4R3YKf57CwE-DzIW-3usAf5GTbQs-solfCTImKpVRJ-HyAaOz4AT0doR8MK0zHzSWGKm-bVVinMs94xVdffA_AHnZa_vVV0dWk6GslLLkaRWMqRzlIgwOZJj-VZTURLsJlUQ1r7bXbSVR5EH5pcYKdFVJto7ED7Y67UjepGvnx2DHnk3bcxxsg==",
+"n": "Noctua NM-SFC12 CPU 쿨러 팬 스냅 후크 브래킷 금속 클립, NH-D15 NH-U14S NH-D15S NH-U14S TR4 NH-",
+"ok": 1,
+"p": 25550.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9011669906&itemId=27590810852&vendorItemId=96332863343&traceid=V0-153-90f173c016748c6f&requestid=20261221060542523041689794&token=31850C%7CMIXED&pt=0&slot=2"
+},
+"니콘 Z 135mm f1.8 플레나": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "니콘 정품 EN-EL25a 신형 충전 배터리 Zfc Z50 Z50II Z30 전용, 1개, EN-EL25a "
+},
+"니콘 Z6III": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/yg3WnaiZPkzGmDWOym8DkjzqKKsjHbGFbiGXAN_4FiWTFELmIH9jcido9w-kRdGTlCvmoxgUnX7UMhNUBxDGUMwx_KJE96q8nyA6NlfylDtoolrJzY6eYwLdFVLp8tbfiauv89GVi5Bio_XTcGxU1urzblxssAaMWR9n5LdV-fjT0ZHLOKW7Y1KWbwDjw8iT9ej1Rcq8Y5oxdYY_sLnbWruecSAEy13sox-ryNPSRWOhtTMd9nVMn-fTgtuMbpD2PO1H22PL76CLJmcuZlHIa6ofjWyeGt3G9jl5Ak4uCD1_ZImfRK477hSi_KhMcBtOQbZWqAewmDlr8wgu_J9mxOdP435gtIFWzL8PpK55yMtkviIwwY93Zzzy6jDraR53LZMESJ6621aTzujvMZw4aRO1L7XDwnOoVF-dMFjMmt6xGQ1-Y8TZA1kD9W2gt3msLYduTUbiUqGYrJmrbI1wQjXJnJNTT0IQGDeVQDJQ_xzQKkzSdOBGwPC3q5Z7H3edCeiwJXPW2UynMj4GYsF-UB-U_ZgwcVVxH9fX_NPx8-Pn37kXuXpPsQtE3hAHImoqb5iCwicE0vCtGoeJ",
+"n": "Nikon 미러리스 일안 Z6III 바디 풀 사이즈",
+"ok": 1,
+"p": 3216590.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9046489360&itemId=26550196566&vendorItemId=94334429233&traceid=V0-153-f679e374658212db&requestid=20261221060503025256958051&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"델 U2723QE": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/ZlJxnR-xx-gD5CTXZl3kDWgfAqCPqIb64W7z6R72BwXL7W54l5DbJGpO0c8Oe1axuaRczWbBODR9uoYkG8te2-9gam_c9QMo0R-oA7dKGkCJv5U7QB2Gy_UpC4DHY6mUCK5QKQrWbQ9Vbk5Jd0oWeOVZcaTWwDypMv3rG-DXPqA7ShXYpXRBbWln9Bw7x59FWyd7qNPwTg5wKRqgNYuUdtey39w6R0_gNLVlHdzb1hyAa-ECZPMFYdC_CepzALznHf5aX-PRH9DDPjdccYN6R9QvdZ2BgoZQULMyzdok7_D43M99VPZIVoi2corzIGZiAjZKN30yhSYDiRaHkgk6ifXH2qJH7O04wCUuIqqg-kEIlSLRGD20tsoyB58JwKSJ7fVR3G7zJRjSJBAXJ0gyJ7z-kBIQoO0O59gyOBa8N1-PMa7KTOQuH6ALiEoPYWB2s-esZalN94FKYiZXE5CnppOV_zuzDNPlF-WwsBwpgBf4I0FdUWeE2PuvQkEP1BpfFEuWotspwgjGlp7gDKPxbmbYq0YA5ffx_gOhN1suxcCYBC4fHDohsd5GTwsibI1RBvWZNDvbNCIPQnHg",
+"n": "UltraSharp U2723QE 27인치 4K UHD WLED LCD 모니터 - 16 9 - 블랙, 실버",
+"ok": 1,
+"p": 1310400.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7911998786&itemId=21712621066&vendorItemId=96433009328&traceid=V0-153-b663b3a53fb7e310&requestid=20261221060604566185601175&token=31850C%7CMIXED&pt=0&slot=8"
+},
+"로지텍 MX Master 3S": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/myry4SF_uOZH965Jm7RNi3lNRtzCcRj16xSxD_k7xsXJE-GGVH7Am5V6axoKxyBjeX0Qt3AtKAx1qxtfNQEv7COsHRXLNABD4XYosq10PMlazFjWkDeELyNf1jnSTjYgQ5AfPVkmHaPNOX1wDuH0Z34wbijwX8LCOo3eINxJIpDcUnsN_Mv4dM7LMuERDY2cBgQ9NnA4fJLSZSHV7EhXQAykqnynWZkLIrXw10HJwtxrJRcb_shHxpMwxIU1ZQMdM6BXg1AzUITpv2aogHbVUGpVgGc9iDQv5B2kke-mY104xwYtWGDq5gFN_LJvvFHm01lVLJl9wu1AV-3ZQPh_ubZrQ28n-VDJVJsBNXmHNG7v_H6-8STMZKmIYQ1FGqIXQl6nTEgfoJMkLTwxM3SvcirQDwkZQaLzNn7Btx594l4ySGtGk18t-e8DAdvJnv0wAOC8ZeFEMgp_mNoBUIfi-IbCntezTOG-oHlGctGafYgXEByj0ylOFRKyQhUJ_RxQtR7aSO-onlQTBPC-ql8cv4EHzNLi78xfHF1nLpecSsj4Pb_9RLZ6mJ2MM2Mljj5LDGSpCokwbGtyTjEs",
+"n": "로지텍 MX MASTER 3S 마우스 + 스토리링크 마우스패드",
+"ok": 1,
+"p": 119000,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8449836801&itemId=24445915628&vendorItemId=91430319056&traceid=V0-153-00795972b22ef9e9&requestid=20261221060617912256950966&token=31850C%7CMIXED&pt=0&slot=7"
+},
+"리코 GR3x": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/RQY3pludfJBzxnmXRRJbNXSMU9pK8Ak8rOYSQEpaV-WDXSVumtqiSQmnzp3yGf4-qNd-yF0sHporZIGDOJJu7c_R7zQjVfSH6yot6iSFUEdhrYFsQ2Ak00vfQrbm8XgAU_ahmr7E5aAFFexy8vGgfJuJNIh9WJ0uvJFX2BLO4-_WPyQkRoAbwwTb16i7ybOyYgAzbrOdOVi44TUxi6mC3C9wdNKqFouEsExrBkSUGa0CygacDmm-0ZX3QKVxzz_KsDpLwkg4ftvzsjVdbR_-OUbC5rDtWPCKFMJxaPRPpUPiS-gFJuXVA7LI96cTYd4wxNbvQ9fitCmNgXmCixxunjZihqf25ebhCFUZDTPoDiN9hrLETwe3_ySezBZ3Nbm79dwKJalP1003QmUfSHjUjIvU1OrMuioaNzbOcdAretOI0yW5I4a0J5VQa3UvB531zZkL58tUS83tYKwfgB8HWf95J2steVdN3ZSBIu6yio36Jyx43zhCWuDFZsdk0rNM52VQrxGDBcX_FjQYiWy27a74MGG6AZd4ZMWSb06EUn-hgRm6R0VqOzblS-iGotzwdAiZOCTqSBB1ulyWrnC3bSA=",
+"n": "리코 GR IIIx 컴팩트카메라 40mm렌즈 (GR3x 공식정품)",
+"ok": 1,
+"p": 1978000,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=6097770130&itemId=11406666414&vendorItemId=78698772611&traceid=V0-153-c0dca0b0e3819e98&requestid=20261221060507388274827795&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"맥북 프로 16 M4 Max": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "와이케이스 맥북 완벽보호 투명SET 액정 보호필름 + 키보드 커버 키스킨 + 트랙패드 보호필름, 1세트"
+},
 "맥프로 M2 Ultra": {
 "d": "2026-12-19",
 "ok": 0,
 "top": "중고 맥북 PRO A2485 M1 16GB SSD 1TB 16.2인치 스페이스그레이 영상편집 노트북, A24"
+},
+"벤큐 RD280U": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "벤큐 4K UHD 맥북 사용자를 위한 글로시 모니터, 81cm, MA320UP"
+},
+"벤큐 RD320UA": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/daPrJfcUoIqj4tDzdQfSfq5xhzQz8n8-UOE9VhAHxVPZ4lZgbtwsd-uX6Ocw4x7AELYfVYbZED1d-Q5EXFJjNZY50IMpvXwq6ohBjervuI95qGb5tAAZ6CSK73Utn0rMBuGrO_FyHNpNYKrMqNxUhkFeIpCJpt2tvOK0LHKDBIedKWOXriIH4OIu5wUNsxjdT1HEX9UKoRTdSQJwNvrW766xvi0357Gl7SO-zN2BLtJP09PtB7ySy1WmOcwJF-mkp2aI4suJaY5RRzujxIEVPLokYV-cKoPDxGr3lljja7oSmMlSN0ecIOcEsBLjm4rSEYvvcWxTy1wabBFipVL1o4ke0nrSSWndufAASWTgvBBKrrp34kiyg5RIqUAIta6xpmhDy_J7BriQsao1R3uupCuKTsd-7XGDbFoEd-fBcZ2D_HwhI8UbY7hG8jPunQY_QjzHeh7YVh88H1XzW1p7m0RM-TlUvIGvDPC3O82bElXp5McabKqiO3mSoQQR-qxHdKz7u555F84rMaKRDKQjPdtx_vCeDZ6D_IpB1QyfUvj4ThJ16H2upRxqgYjQl6QNjrVO9YmXyLzgpepT",
+"n": "총판 벤큐 RD320UA 무결점 프로그래밍 개발 코딩 전문가용 모니터",
+"ok": 1,
+"p": 1390000.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9858201780&itemId=29526679774&vendorItemId=92429861259&traceid=V0-153-29aa72739b01172a&requestid=20261221060613474185603898&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"벤큐 조위 XL2566X+": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "벤큐 FHD 조위 게이밍 모니터"
+},
+"보스 QuietComfort 헤드폰": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "보스 QC 헤드폰, 화이트스모크, Bose QC Headphones"
+},
+"비링크 SER9": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/WQZe7E8RsPOYjhfoWY4b_Tn3A-xCeeBo2ukt3N05m5lwicvoX3B_-xrn9d2yjLZmM3kt35BSU9d5NfaA5yV8pNzN04klOm4w6XdrTLCFMqMIoSH44RDuKa5BezAkknI1Fl7o49bgeuzzbuS8Q9aq_3Q9nVtqqa-5EC73zC8ZWm39l97Bg-J854Qw6Bs3l0Ih1irBa_i4dFGY15KCfmnfZZgxA7TuTLf3o14m4Ykeh_Aj6LnSQkG9-zU5CeIiA8lRDy9EzUT2CG3xdqjojylzJ2J_VJXWTYMyMmawLPgLatJtoa42ugx90p2NiaStMQaoukNWvVHi5Oql-EfswDfmbltQQJQwCi8lMDAdry4JHS1C0MW3vFk5w8rgSv1MtWHVaNuFMb7h1b_87z3dAegyVKTt4HG-lMq1nookQYkK4FNgZgjED0OhN1KvJKe9zMSSrti-d0vyi8V_IQXFU9WOxeRWJY0uK4NbvkNw0bp5fVEi7JEp_mNEFiBjYSnBnmbgySoNYvL0qVv7y9HVG2WydsLf_0lMH16CjH77JpV63fXIWF4YG4GUL0fcqk8gLVNcIHD7b8nh-HEllYUHqjVyviI=",
+"n": "Beelink SER9 미니 PC AMD 라이젠 7 H255 8C/16T",
+"ok": 1,
+"p": 693900,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9744524977&itemId=29169792575&vendorItemId=96091414785&traceid=V0-153-c98a046121fbe012&requestid=20261221060600235185609877&token=31850C%7CGM&pt=0&slot=1"
+},
+"삼성 970 EVO 1TB": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "삼성전자 포터블 외장 SSD T9 (정품), 블랙 MU-PG1T0B/WW + 정품파우치, 1TB"
+},
+"삼성 T7 SSD": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "삼성전자 외장SSD 외장하드 포터블 T7, 그레이 + 파우치 + 실리콘케이스 (색상랜덤), 1TB"
+},
+"소니 A7S III": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "소니 카메라 A7M5 BODY (ILCE-7M5 A7V) 풀프레임 미러리스 알파, 단품"
+},
+"소니 FE 24mm F1.4 GM": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "소니 알파 FE 70-200mm F2.8 GM OSS 2 최경량 망원 줌렌즈, SEL70200GM2"
+},
+"소니 RX1R2": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "소니 공식대리점 카메라 DSC-RX100M7G (DSC-RX100VIIG 브이로그 그립 킷) 하이엔드 디지털"
+},
+"소니 SEL1224GM": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "소니 알파 FE 70-200mm F2.8 GM OSS 2 최경량 망원 줌렌즈, SEL70200GM2"
 },
 "슈어 SM7B": {
 "d": "2026-12-19",
@@ -5016,6 +5485,47 @@
 "p": 95240,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7202959288&itemId=18211320236&vendorItemId=96361811877&traceid=V0-153-219b517ba03e8de2&requestid=20261219055820131158859284&token=31850C%7CMIXED&pt=0&slot=7"
+},
+"시소닉 FOCUS GX-850": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/O8PlSIm_yk0I61ygO3KaZaPZ3x_bn4u8cbQcTlujb0Tes3G_9RlaI__5xUky8_fL_5y7SoknMMHBhExSPD_wzZDBsla3UGxi4aCILry-VR5Ut0poxJCDITTTHAY6cb8FDJ7KhNqe92f9AIwVMC2AVk6F2xoyUB9u01Oxo1qWE0JmQ5dZ_RtQ54qMZqkOgxbTYNvojGKD4mBg60psMoWStQtZ41XaQabzXPnfevgTmrAP39wvKe_xlWrM69fD5grYievOEPB9Fb9-lRsc-JbPCpsWJPYjd7TYqfcZWBCTTC8d-waVwllyEYLAy93al-ltH4zwrUzQH8H_lRqQv6dhXsNJc93N_LhvAj6B-EYGninUzq5VsBVNcCN4uVVLk5fNRKt8Me1PKAdWF0kqNcT-1uwwE2v-x_7vBS47xr-vjKM7K-imZ6NO1wy3k9psH8RDSHeJEsnrOWSzY2VCoMa1v4iB-pY9nFO-8zee-GSulYOLaT1GY8JjFd5pBmn178fUejs0vmt7F1o_MXD_7qKssWECRQrxYeiqBz2-YVn6S-t1DqsQFikwFsewo5iWVrVviEL3Aw_xUJWPv9YkhymoQoV_KA==",
+"n": "시소닉 NEW FOCUS GX-850 GOLD Full Modular ATX 3.0",
+"ok": 1,
+"p": 200010,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7623266596&itemId=20215947459&vendorItemId=91629790404&traceid=V0-153-edb47638fa7d344c&requestid=20261221060546892256951605&token=31850C%7CMIXED&pt=0&slot=7"
+},
+"아카이 MPK 61 마스터키보드": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "미디플러스 마스터 키보드 건반 MIDIPLUS Master keyboard, X8 III (88 건반)"
+},
+"어퓨처 AL-MC": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/UoN19Pcu-Fm3vWQXUkbK8wsbptKO3zhIQKQtNLcwVICNMrDpqTi-gwjS3ksgV1BbLFxgNZRiNaV81Gm5oqXnOsfIjUBz0qQcfTs8TSxjuXWyMosXq_ry9YsY1aumDuH7pNscpCz0i1rONKwJevsrHHD_ZtyDyDBicVKfNR574fySaN01m88pVwJqS27UclNY5qxEwhjUqvhVsf4eCNMBqUMZ66ycUEX3MsHkHf6PgOnCeYcrWsfjoCiTPx6p_0E4ega_KqzwUtJJVsaO7o3HGEc1_bp4o2hSuwqC9s7hIzzrsSCpNrYExpvBVg0HX7AMOte4cybBGyIvBG9STiGgdmQGEytBNOgEdrXPWivLhQAgko30ZqyHnA6PUJ_m5Jn-OZKNRA2vECVAF57hhyl7xKwnRTxMhSCi7XLebfaPl5aLjvrgMa0IwCk5A8Lae5ho7PMCbUyOH3lTkM_URbCNobgPlI-ywTHtSK9oqP29elWg6KMqaTGZoUhcHJg1M-OyGq-7FlbOP7EKjIuNA-kSP0bIrWLLdH_IQtzamrnplD7sGusRIrqSw1HlzbFi-wOLdQXbO7AfrwwsZQwf28YFaJVDBA==",
+"n": "Aputure MC AL-MC RGBWW LED 조명 3200K-6500K 사진 CCT 제어 미니 라이트 비디오 램프 Sidus Link App",
+"ok": 1,
+"p": 176000.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8382288819&itemId=26425443900&vendorItemId=95390417438&traceid=V0-153-587329b93e7a834a&requestid=20261221060423347283195406&token=31850C%7CMIXED&pt=0&slot=3"
+},
+"어퓨처 LS 300x": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/iS8tfYNg2-fUDk1sid5azaeeSeGDUOsx4kGcgEMZVVJRIIv4acSXY8eJbE3AdDRr1syiBTh8tYDCKHFT_ZOYALGK322MTAx-M_zLOX0V_3Qnw6DHwgo-fMv2lx_Kpi9mY_6f87o9h8SoDSbJtNnQDaq8yoVCoADAs4UhUieNAcQfqMFeOZtPNAtRVCK9flVb1VFl0U9kQdk7yVD-VzWwf2GYc_X22oxyDBKfE_txz7xE9jx6H8ejkV1omG72h65prAFuxS6CaNCWWl9syUs455O9vo37Pf_ZZh-dxe_bMos6PyFd--SGsicHzxRv_ctgADOewp0xsI9u-OGPJuNEtYBZDvAjjdbj6yH6VMTcyQBAOxJpEmOIc2bnpm-6daD7Si-PjjJHcHAOjLble4AazwfecU_jxcb6eQh-1oS07SC6uDReOeeRhHkTBAN2kGpb3JoNyTnZO_XNbP1x4D1bNxjd8XDoaGod1yviEdkKY6SNTOxPupG71TMn_CYiPT_kUmDw_2UuMsWNVZvP9zFkkQ3tvTvLU7CQ9gvddOFeSUT5KVHnDPrRnv4Q0zzW04zIgk-9RoXMQ3_GW8JiZPdbO052gQ==",
+"n": "어퓨쳐 LS 300X 데이라이트 보웬스타입 Bi-color 요크 (300X)",
+"ok": 1,
+"p": 1635000.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8783389395&itemId=25557352959&vendorItemId=92548720675&traceid=V0-153-7b51f3f401a7ad19&requestid=20261221060418708194701317&token=31850C%7CMIXED&pt=0&slot=5"
+},
+"우팅 60HE V2": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/nkGu41XujjpTsSORnqmYvwtNNBj00v9-rfFBPUhncI1QiRVbY6zRMVrQZ29tEg9E-_eOOyEoR1_ToDMMKFxviGvFxGP9ohzWGswssgxwBky6tRJc9EPVeLoKNzKQT1Y4pwRX3iZCfIHSSDqngqBXWaFNNNOYoo5r6L8ZGg5MdFXvBUPajVhrIHzV6pHmLoM54D0xyfJbyXSTZMjFeMPytr7tqSMeqWnly2q2y4d6XDXOqkNDRSMFx4HrZIXszEeDMYNR8Kz_bKPZmNeMZg9BrGjcPm3DwVN4G_81LWuT00L6KYYPciekADuZ1MR2CClZEiufGBc4UWSGBdT1PQy3q4iRaZEecub3eamiSJmMkpw0NVbldvesDNsHyH4rysIyDoH6BT5qurl-dONwogOmQ9sJjjLUzUMT-Ueuta-wgQaxwDrH0MQyRbqDpxRt5QxDzvsguCjT3wu-BHVpWPBT4mmgjDmNTyUY1Znvs-Iy2JGwSy3hr6NOcAKvb_9XAuR5c3mbEG47lDl-wyUvKg6tWHgruSY6j3Ga8wKtBvL-H6qE0mP8APT2GL7cE3INY11C97xxAl6V8-8FgF3JJa8VZBBTgIA=",
+"n": "우팅 60HE V2 게이밍 키보드",
+"ok": 1,
+"p": 347890,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9324232379&itemId=28232226272&vendorItemId=95185947284&traceid=V0-153-273971779df3c9d0&requestid=20261221060804116119984043&token=31850C%7CMIXED&pt=0&slot=6"
 },
 "울트라와이드 게이밍 모니터": {
 "d": "2026-12-18",
@@ -5030,5 +5540,47 @@
 "p": 1710000.0,
 "r": false,
 "u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=8288412459&itemId=23902427691&vendorItemId=94879838427&traceid=V0-153-4db515f6d4357c72&requestid=20261219055816572274822275&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"젠하이저 MKH50": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "젠하이저 EWD 시리즈 SENNHEISER 무선마이크, EW-D 845-S SET(핸드)"
+},
+"캐논 EOS C50": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/FxX29mZTHjC9R3CGFymO7pRnLYbcCPuiZ7CPkXU0oyyeWZZvrAZCq0nQ5Ce5GBnpo3kVGYV_jhAxywii5TBWPOdpfsOlODhWBXiG2aemuqsvBAlPqEm4F-uFtN6ZrdLF7aGDyJ_u7IpLlOn-hBRABMOnlbsSrRILoCNKp_pFWBhvdmHlplba6xVQvm-fHjsTrEOIx6uRxrfIQzhtgI5NuUonp1VSnVH_sZI2UlSsNpolQVyoBrB42rkqMr26hZQvu4v99UmOQxGHv9jxQHiuC-7R8U-2ID3p-Il8-4IjcaFRKfjezK16WXm5jkM8734-6ajqXBE9Q0HodHv-MeEyS0pkJsKgnaCNC00vHIMbaWv0-YJ49P_HKzqk-1cgYcI4dzpHDSDax29c82jIWgHDS9N27JHH4WP6Y4UR2mNMZM-OuInehh3FcMkhveb2uhYU4jOLAw4dRomPnHjrK88EsZk-qMq4DMovOG9x13r1JIAK75V51PivJTsB3GCz0vORSuW33ZmVOQHhe9JG_9aID1n5IlYn0O6KNvOHdrQB-AyFT18njUhyqFYK838Jegw7UY--4E1-rQ_Q3ul4KvvHBnijFZY=",
+"n": "캐논 EOS C50 시네마 바디 국내정품",
+"ok": 1,
+"p": 5399000.0,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9456147842&itemId=28135487302&vendorItemId=95091061644&traceid=V0-153-418ecb450cd3d489&requestid=20261221060432114084332454&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"캐논 EOS R5": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/8QsJfUcgL72M-nzZ8b0DMtFwzn9Hs5v5b4E_isS2oEGlKMsrZnu3ngRrqvgiLQ_UvBwTFEUyk_zlywKjHpiGBlbsySQsjPYQkhritkIx3k36K1hmPmR6jX5YitSVBSWwp4uhR2NEgx9ccTvZHe-hQuxhwlvNVrTqcxWM4p2usMkW65akuXLYiGoTXUuTP3POjqMNUFeCWk2KplUNaAXNS9Qywylkg5IqSOCe81w9ZGtSWP5pjyzhqaskbH4bR7b-W_wm5VjT9IykHfLiU4skXNld-QojgZysvUWFlaiyFKSQ13-ZkszoUFANwcG9InCY0-iPNsFWlkOATwe5sv6h2UrYTQ54W6U4H7aWJsEapahhxrdkAWDUAUNdcK_bp3fibLmLvHeDxNpfXZ8A0RpZ3JnxgN7ttsUf01S45QNgRcjIZxeTV2ED9rRFQv6jLjQNa1SnpGsShLG3DM_B4WdD5DJTBxP2QZKvFJIXM64PsG1DFTZT8Am-CBAP_APl8YaXNubhpsK6rPug_YwVPQJ6Bd-l7fG_Yrl7gU2Pn4TtlxnrnjwIBM-tlOn-QkVhA-YbXinUWBZnKYee8DpSilDWLSOAhkM=",
+"n": "캐논 EOS R5",
+"ok": 1,
+"p": 2078820,
+"r": false,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=7342000863&itemId=10507742277&vendorItemId=94931738960&traceid=V0-153-a6ede4335de45924&requestid=20261221060436575156580921&token=31850C%7CMIXED&pt=0&slot=6"
+},
+"캐논 EOS R50": {
+"d": "2026-12-21",
+"i": "https://ads-partners.coupang.com/image1/5_ze1XpyYli3S7Gk50YGUoXPnxPnmIIJCj34p9Epi5uxYs82STGlhlrMJniSfcQODRw9tOL-72jK_5GXC3wkK8xjMwhDWgjFIT-pLW3MRMEw1EUYcmeY4U2hDYcV29HzGx6KLkIHOKTyyjf01kRpd8bpx5dNP9zwEg28ewKz1nahMbZhazdPM5Lz5wFKBKdSe9-zH9QeAr8G42NWn2p13_wDxEAKl6kLXf_MkC03D_UgCk3xuOZ0Riaxw7qeLn5T1tM8WG4XeBUhJp87mlc8BvoGLfrKwJJ3w5kP9eAgDWCrHQZlCsK8s3IqHGIAqT9UMeZwLHdnLOzS9jQdFea83ka5fgxde_T6SKdP8a-vk1ruyOd4hela0pt0eGGHl4bRinoR2QJdsl0NaIH3Fer4y6ntV88BtUvrNzY8cfS_-9ilc8urqrZIiFE487nho3yxnyk6o9SsflwvVc4ivgNJ_d-Gm9UEw4mCOwGhb40RFJo7Rost4h5tUKKtpseBp6oIMQoGy80qUf8IjZveMJ-pMbAG8jOto405u6gw41VvRsfAkLo2kQrBic22XRk5_pDnmwoXyzMsbbegf9yOCnGeqE06kw==",
+"n": "[캐논 정품] EOS R50 / RF S18-45mm + 128GB 패키지/ED",
+"ok": 1,
+"p": 1185000,
+"r": true,
+"u": "https://link.coupang.com/re/AFFSDP?lptag=AF8523285&pageKey=9670177443&itemId=28912820115&vendorItemId=89026994133&traceid=V0-153-684dd57bef2ebb47&requestid=20261221060910317119983422&token=31850C%7CMIXED&pt=0&slot=1"
+},
+"캐논 RF 15-35mm F2.8": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "[정품등록이벤트 3년 무상보증] 탐론 11-20mm F/2.8 Di III-A RXD B060 캐논 RF마운"
+},
+"캐논 RF 28-70mm F2": {
+"d": "2026-12-21",
+"ok": 0,
+"top": "[12월 정품등록이벤트 3년보증 + 5만P 증정] 탐론 17-70mm F/2.8 Di III-A VC RXD"
 }
 }
