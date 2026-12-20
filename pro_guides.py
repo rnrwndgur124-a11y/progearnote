@@ -4989,6 +4989,7 @@ GUIDES += [dict(slug='wooting-60he-vs-wooting-80he', field='game', kind='compare
     links=[['compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/', '우팅 60HE vs 헌츠맨 V3 프로 미니'], ['report/pro-rapid-trigger-keyboard-usage/', '래피드 트리거 키보드, 나도 필요할까'], ['report/cs2-pro-keyboard-brand-share/', 'CS2 프로 키보드 브랜드 순위'], ['report/osu-tablet-area-keyboard/', 'osu! 태블릿 영역·키보드'], ['report/valorant-mousepad-by-sensitivity/', '발로란트 감도별 마우스패드 크기'], ['pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트'], ['best/keyboard/', '프로 키보드 순위']],
     buys=[['키보드 · 60%', '우팅 60HE V2', '8,000Hz · 가로 약 30.5cm · 해외 정가 179.99달러(플라스틱)부터 · 2026-12-16 쿠팡 350,000원', 'Wooting 60HE v2', '마우스를 크게 움직이고 FPS만 하는 사람'],
           ['키보드 · 80%', '우팅 80HE', '8,000Hz · F열·방향키 · 가로 34.6cm · 쿠팡 판매자 값이 해외 정가보다 훨씬 높으니 꼭 비교', 'Wooting 80HE', '게임 말고 채팅·작업도 같은 키보드로 하는 사람'],
+          ['키보드 · 80% 신형', '우팅 80HE+', '8,000Hz · Tikken 스위치·FR4 · 해외 정가 199.99달러(플라스틱) · 판매자 상품은 80HE와 섞여 있으니 모델명 확인', 'Wooting 80HE+', '80%를 새로 사는 사람'],
           ['키보드 · 60% 싼 쪽', '우팅 60HE+', '1,000Hz · 해외 정가 154.99달러 · 2026-12-16 쿠팡 285,000원', 'Wooting 60HE+', '8,000Hz가 필요 없고 값을 줄이고 싶은 사람'],
           ['키보드 · 국내 대안', '스틸시리즈 에이펙스 프로 TKL', '방향키 있는 텐키리스 래피드 트리거 · 2026-12-16 쿠팡 209,000원', 'SteelSeries Apex Pro TKL', '국내에서 바로 받고 싶은 사람']],
     body='''<h2>핵심 결론</h2>
