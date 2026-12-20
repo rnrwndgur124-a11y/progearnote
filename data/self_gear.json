@@ -37,5 +37,48 @@
    "sens": "5.4",
    "zoom": "애쉬 60 · 위도우메이커 33"
   }
+ },
+ "overwatch:jjonak": {
+  "date": "2026-12-18",
+  "checked": "2026-12-20",
+  "src": {
+   "type": "유튜브 영상 설명란",
+   "outlet": "쪼낙 JJONAK 「시대를 풍미한 두 아나의 만남」",
+   "url": "https://www.youtube.com/watch?v=XqDZ5EEBPG0",
+   "date": "2026-12-18"
+  },
+  "also": "2026-11-18 「2년 만에 감도 바꿨습니다」(https://www.youtube.com/watch?v=4PjG7wxPv6M) 설명란에도 같은 목록 — 영상 첫머리(0:00~0:17)에서 '저감도는 팔을 많이 휘둘러 체력이 빠진다'며 감도를 올림. Liquipedia 기록(2019-08)은 DPI 1,000·감도 2(eDPI 2,000). 같은 목록에 마이크 슈어 SM7B, 나노 감도 80, 폴링 1,000Hz도 적혀 있음",
+  "items": [
+   [
+    "mouse",
+    "Teevolution Terra",
+    "본인 표기 '티볼루션 테라' · Liquipedia 기록(2019-08)은 로지텍 G403"
+   ],
+   [
+    "keyboard",
+    "Logitech G PRO",
+    "본인 표기 'GPRO' — 2019년 기록과 같은 키보드"
+   ],
+   [
+    "pad",
+    "ZOWIE G-SR",
+    "본인 표기 'GSR' — 2019년 기록과 같은 패드"
+   ],
+   [
+    "headset",
+    "Sennheiser HD 660S",
+    "오픈형 헤드폰 · 본인 표기 '젠하이저 HD660S' (후속 모델은 HD 660S2)"
+   ],
+   [
+    "monitor",
+    "ZOWIE XL2566K",
+    "본인 표기 '벤큐 XL2566K 360hz' · 2019년 기록은 XL2546(240Hz)"
+   ]
+  ],
+  "set": {
+   "dpi": "1600",
+   "sens": "1.6",
+   "zoom": "40"
+  }
  }
 }
