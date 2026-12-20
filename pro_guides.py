@@ -1161,6 +1161,7 @@ GUIDES += [
 <p>발로란트에서는 바이퍼 V3 프로가 약 두 배이고, CS2에서는 지슈라2가 약 일곱 배입니다. "프로가 많이 쓴다"는 말만 듣고 사면 내 게임과 반대로 고를 수 있습니다.</p>
 <p><b>그렇다고 게임이 마우스를 정해 주는 것은 아닙니다.</b> 감도를 보면 두 마우스 사용자가 거의 같습니다. 발로란트 eDPI(DPI×게임 감도) 중앙값은 <b>양쪽 모두 240</b>이고, CS2는 지슈라2 840, 바이퍼 V3 프로 820입니다. 팀 후원사나 동료의 영향도 섞여 있어서, 이 표는 "검증된 정도"로만 읽는 것이 안전합니다.</p>
 <p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 색상·표기가 다른 같은 제품은 합치고, 모양이 다른 DEX·2c·SE는 뺐습니다. 사이트의 장비 페이지 숫자는 표기별로 따로 세어 조금 다를 수 있습니다. 감도 중앙값은 전체 기간, 발로란트 51명 대 45명, CS2 166명 대 22명 기준입니다.</p>
+<p>2026년 3월 나온 후속 바이퍼 V4 프로(49g·배터리 180시간)와의 차이는 <a href="/compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/">바이퍼 V3 프로 vs V4 프로</a>에 정리했습니다.</p>
 <h2>스펙 비교</h2>
 <table class="gtab"><tr><th></th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>
 <tr><td><b>무게</b></td><td>공식 60g<br>RTINGS 실측 59.4g</td><td><b>공식 54g</b> (흰색 55g)<br>RTINGS 실측 53.8g</td></tr>
@@ -1877,7 +1878,7 @@ GUIDES += [
          title='발로란트 프로 마우스 TOP 10 — 최근 2년 1위와 올해 1위가 다르다',
          desc='발로란트 프로 214명의 마우스를 직접 집계했습니다. 2025년 이후 전체 1위는 레이저 바이퍼 V3 프로 42명, 2026년에 확인된 67명만 보면 로지텍 슈퍼스트라이크 12명이 1위. 연도별 변화와 살 만한 모델 정리.',
          kw='발로란트 프로 마우스, 발로란트 마우스 추천, 발로란트 프로 마우스 순위, 바이퍼 V3 프로, 슈퍼스트라이크, 바이퍼 V4 프로',
-         links=[('val/mouse/', '발로란트 프로 마우스 전체 순위'), ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'), ('pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트'), ('mouse-size/', '손 크기로 마우스 찾기'), ('edpi/', '프로 감도 순위'), ('trend/', '연도별 장비 트렌드')],
+         links=[('val/mouse/', '발로란트 프로 마우스 전체 순위'), ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'), ('compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/', '바이퍼 V3 프로 vs V4 프로'), ('pro/desk/valorant-pro-2m-won-set/', '200만 원 발로란트 세트'), ('mouse-size/', '손 크기로 마우스 찾기'), ('edpi/', '프로 감도 순위'), ('trend/', '연도별 장비 트렌드')],
          buys=[['마우스', '레이저 바이퍼 V3 프로 SE', '54g · 1,000Hz 수신기 · 2026-12-16 쿠팡 126,650원(쿠폰가)', '레이저 바이퍼 V3 프로 SE', '가장 많이 쓰는 모양을 덜 내고 쓸 사람'],
                ['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '손바닥을 얹어 편하게 잡는 사람'],
                ['마우스', '레이저 바이퍼 V3 프로', '54g · 8,000Hz 수신기 포함 · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '프로가 가장 많이 쓰는 그 모델을 원하는 사람'],
@@ -2656,6 +2657,7 @@ GUIDES += [
 <tr><td>8,000Hz를 쓸 사람</td><td><b>V4 프로</b></td><td>V3에 수신기를 더하면 24만 9천 원이라 값이 거의 같아집니다</td></tr>
 <tr><td>V3 프로가 멀쩡한 사람</td><td><b>그대로</b></td><td>리뷰 매체도 게임 결과가 달라지지는 않는다고 봤습니다</td></tr>
 <tr><td>휠이 말썽이거나 충전이 귀찮은 사람</td><td><b>V4 프로</b></td><td>휠이 광학식으로 바뀌고 1,000Hz에서 60시간 더 갑니다</td></tr></table>
+<p>같은 레이저의 좌우 대칭형 후속작 비교는 <a href="/compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/">바이퍼 V3 프로 vs V4 프로</a>에 있습니다.</p>
 <h2>한눈에 보는 차이</h2>
 <table class="gtab"><tr><th></th><th>V3 프로 (2022)</th><th>V4 프로 (2025)</th></tr>
 <tr><td><b>무게</b></td><td>검정 63g · 흰색 64g</td><td><b>검정 56g · 흰색 57g</b></td></tr>
@@ -4699,7 +4701,7 @@ GUIDES += [dict(slug='pro-mouse-polling-rate', field='game', kind='report', game
     title='마우스 폴링레이트 1000 vs 4000 vs 8000Hz — 프로 454명은 몇 Hz를 쓸까',
     desc='2025년 이후 폴링레이트가 적힌 프로 454명 중 1,000Hz가 252명(55.5%), 8,000Hz는 58명(12.8%)입니다. 8,000Hz를 켠 선수의 70%는 DPI 800 이하라 느리게 움직일 땐 다 채우지도 못합니다. 지연·배터리·컴퓨터 부담과 내 DPI로 계산하는 도구까지.',
     kw='폴링레이트, 마우스 폴링레이트, 폴링레이트 추천, 8000hz 마우스, 8000hz 체감, 4000hz, 1000hz vs 8000hz, 프로 폴링레이트, 발로란트 폴링레이트, 하이퍼폴링, 지슈라2 8000hz, 바이퍼 V3 프로 8000hz',
-    links=[['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/', '데스에더 V3 프로 vs V4 프로'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 마우스 무게·감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['guide/wireless-mouse-tips/', '무선 게이밍 마우스 잘 쓰는 법'], ['best/mouse/', '프로 마우스 순위']],
+    links=[['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/', '데스에더 V3 프로 vs V4 프로'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 마우스 무게·감도'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/', '바이퍼 V3 프로 vs V4 프로'], ['guide/wireless-mouse-tips/', '무선 게이밍 마우스 잘 쓰는 법'], ['best/mouse/', '프로 마우스 순위']],
     buys=[['마우스 · 8,000Hz 수신기 포함', '레이저 바이퍼 V3 프로', '54g · 이 리포트에서 8,000Hz 사용 비율이 가장 높은 마우스(35명 중 10명)', '레이저 바이퍼 V3 프로', '높은 폴링을 바로 시험해 보고 싶은 사람'],
           ['마우스 · 최신 펌웨어로 8,000Hz', '로지텍 PRO X SUPERLIGHT 2', '60g · 프로 87명 기록, 그중 47명은 1,000Hz', '로지텍 PRO X SUPERLIGHT 2', '배터리를 오래 쓰다가 필요할 때만 올릴 사람'],
           ['마우스 · 1,000Hz 수신기', '레이저 바이퍼 V3 프로 SE', '바이퍼 V3 프로와 같은 모양 · 8,000Hz는 수신기 별매', '레이저 바이퍼 V3 프로 SE', '어차피 1,000Hz로 쓸 사람'],
@@ -4896,4 +4898,81 @@ o.innerHTML=s+'<p>추천: <b>'+a+'</b></p>'+n.map(function(x){return '<p>· '+x+
 
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 20일 확인. 사양: <a href="https://zowie.benq.com/en-us/monitor/xl2566x-plus.html" rel="noopener nofollow" target="_blank">조위 공식 XL2566X+</a>, <a href="https://zowie.benq.com/en-au/monitor/xl2586x-plus.html" rel="noopener nofollow" target="_blank">조위 공식 XL2586X+(권장 사양 포함)</a>, <a href="https://zowie.benq.com/en-us/news/2024/zowie-xl2586x-plus-press-release.html" rel="noopener nofollow" target="_blank">조위 XL2586X+ 발표(2025-01-03)</a>. 국내 값: <a href="https://www.zowie.co.kr/goods/goods_list.php?cateCd=006" rel="noopener nofollow" target="_blank">벤큐 조위 공식 온라인 스토어 모니터 목록</a>, <a href="https://www.zowie.co.kr/goods/goods_view.php?goodsNo=1000000435" rel="noopener nofollow" target="_blank">같은 곳 XL2586X+(출시일 표기)</a>. 리뷰: <a href="https://prosettings.net/reviews/zowie-xl2566x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2566X+(2024-10-01)</a>, <a href="https://prosettings.net/reviews/zowie-xl2586x/" rel="noopener nofollow" target="_blank">프로세팅스 XL2586X+(2025-04-18)</a>, <a href="https://www.tomshardware.com/monitors/gaming-monitors/benq-zowie-xl2566x-400-hz-25-inch-gaming-monitor-review" rel="noopener nofollow" target="_blank">톰스하드웨어 XL2566X+(2024-12-15)</a>, <a href="https://www.rtings.com/monitor/reviews/benq/zowie-xq2566x" rel="noopener nofollow" target="_blank">RTINGS XQ2566X</a>. 대회: <a href="https://esportsinsider.com/2026/01/zowie-to-provide-monitors-for-iem-krakow-2026" rel="noopener nofollow" target="_blank">이스포츠 인사이더 IEM 크라쿠프 2026(2026-01-26)</a>, <a href="https://esportsinsider.com/2026/02/esl-faceit-group-zowie-partnership-renewal" rel="noopener nofollow" target="_blank">같은 곳 ESL FACEIT 그룹·조위 계약(2026-02-26)</a>. 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집, 2025-01-01 이후 날짜 기록만, tools/report_zowie_x.py).</p>
+''')]
+
+GUIDES += [dict(slug='razer-viper-v3-pro-vs-razer-viper-v4-pro', field='game', kind='compare', date='2026-12-21', ko=('바이퍼 V3 프로', '바이퍼 V4 프로'), slot='mouse',
+    match=['razerviperv3pro', 'razerviperv4pro', 'razerviperprov4', 'razerviperprov3'],
+    title='바이퍼 V3 프로 vs V4 프로 차이 — 같은 모양, 5g 가볍고 배터리 2배, 8만 원 더 낼까',
+    desc='레이저 바이퍼 V3 프로와 V4 프로의 무게·센서·배터리·휠·국내 가격 차이. 2026년 3월 V4 프로 발표 뒤 프로 기록 29건 중 15건이 V4 프로였고, 8,000Hz를 켠 V4 프로 선수는 10명 중 2명이었습니다.',
+    kw='바이퍼 V3 프로 vs V4 프로, 바이퍼 V4 프로, 바이퍼 V4 프로 차이, 바이퍼 V4 프로 가격, 바이퍼 V4 프로 무게, 바이퍼 V3 프로, 레이저 바이퍼 V4, 바이퍼 V4 프로 배터리, 발로란트 프로 마우스',
+    refs=[],
+    links=[['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/', '데스에더 V3 프로 vs V4 프로'], ['report/pro-mouse-polling-rate/', '마우스 폴링레이트 1000 vs 8000Hz'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['mouse-size/', '마우스 크기 비교'], ['report/mouse-feet-guide/', '마우스 피트 고르는 법'], ['report/valorant-mousepad-by-sensitivity/', '발로란트 감도별 마우스패드'], ['best/mouse/', '프로 마우스 순위']],
+    buys=[['마우스 · 신형', '레이저 바이퍼 V4 프로', '49g(흰색 50g) · 배터리 180시간(1,000Hz) · 광학 휠 · 레이저 국내 공식 239,000원', '레이저 바이퍼 V4 프로', '새로 사면서 충전을 덜 하고 싶은 사람, 휠 소리·고장이 신경 쓰였던 사람'],
+          ['마우스 · 구형', '레이저 바이퍼 V3 프로', '54g(흰색 55g) · 배터리 95시간 · 8,000Hz 수신기 포함 · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '같은 모양을 8만 원 싸게 쓰고 싶은 사람'],
+          ['마우스 · 보급형', '레이저 바이퍼 V3 프로 SE', 'V3 프로와 같은 모양 · 8,000Hz 수신기는 따로 삼', '레이저 바이퍼 V3 프로 SE', '1,000Hz로 충분하고 값을 더 줄이고 싶은 사람'],
+          ['마우스 · 다른 모양', '로지텍 PRO X SUPERLIGHT 2', '60g · CS2 프로 1위 마우스', '로지텍 PRO X SUPERLIGHT 2', '바이퍼보다 뒤쪽이 높은 모양을 원하는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>지금 V3 프로를 쓰고 있다면 바꿀 이유가 거의 없고, 새로 산다면 값 차이(약 8만 원)를 배터리 2배·5g·조용한 휠에 낼지로 정하면 됩니다.</b> 레이저는 V4 프로를 "V3 프로와 같은 모양"이라고 소개했습니다. 손에 닿는 모양과 크기(127.1×63.9×39.9mm)는 그대로이고, 바뀐 것은 무게(54g → 49g), 배터리(95시간 → 180시간, 1,000Hz 기준), 센서(35K 2세대 → 50K 3세대), 스위치(광학 3세대 → 4세대), 휠(기계식 → 광학)입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>V3 프로를 이미 쓰는 사람</td><td><b>그대로 쓰기</b></td><td>모양이 같아 조준 감각은 바뀌지 않음. 5g과 배터리를 위해 23만 원을 다시 쓸 일은 아님</td></tr>
+<tr><td>처음 사는데 값이 먼저</td><td><b>V3 프로</b></td><td>쿠팡 149,000원(2026-12-16). 같은 모양에 상자 속 수신기로 8,000Hz도 됨</td></tr>
+<tr><td>충전이 귀찮은 사람, 하루 6시간 넘게 쓰는 사람</td><td><b>V4 프로</b></td><td>1,000Hz에서 180시간. 하루 6시간이면 약 30일에 한 번 충전</td></tr>
+<tr><td>휠이 덜컥거리거나 고장 난 적이 있는 사람</td><td><b>V4 프로</b></td><td>광학 휠로 바뀌었고, 리뷰에서 V3 휠보다 훨씬 조용하다는 평</td></tr>
+<tr><td>손이 17cm 이하로 작은 사람</td><td><b>둘 다 다시 생각</b></td><td>두 제품 모두 길이 127mm. <a href="/mouse-size/">마우스 크기 비교</a>에서 더 작은 모양을 먼저 보세요</td></tr></table>
+<p class="mut">이 글은 2026년 12월 21일 기준입니다. 국내 값은 확인한 날짜를 같이 적었고 자주 바뀝니다. 아래 쿠팡 카드의 오늘 가격과 같이 보세요. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>
+
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>바이퍼 V3 프로 (2024)</th><th>바이퍼 V4 프로 (2026-03 발표)</th></tr>
+<tr><td>무게(검정 / 흰색)</td><td>54g / 55g</td><td><b>49g / 50g</b></td></tr>
+<tr><td>크기</td><td>127.1 × 63.9 × 39.9mm</td><td>같은 모양(레이저 발표)</td></tr>
+<tr><td>센서</td><td>포커스 프로 35K 2세대(최대 35,000DPI)</td><td>포커스 프로 50K 3세대(최대 50,000DPI, 930IPS, 90G)</td></tr>
+<tr><td>메인 스위치</td><td>광학 3세대, 9천만 번</td><td>광학 4세대, 1억 번</td></tr>
+<tr><td>휠</td><td>기계식</td><td><b>광학 휠</b></td></tr>
+<tr><td>배터리(1,000Hz)</td><td>최대 95시간</td><td><b>최대 180시간</b></td></tr>
+<tr><td>무선 폴링</td><td>8,000Hz(상자 속 수신기)</td><td>8,000Hz(무선·유선 모두)</td></tr>
+<tr><td>미국 출시가</td><td>159.99달러</td><td>159.99달러</td></tr>
+<tr><td>국내 값(확인일)</td><td>쿠팡 149,000원(12-16), 컴퓨존 흰색 149,000원(12-21)</td><td>레이저 국내 공식 239,000원, 컴퓨존 227,400원(12-19)</td></tr></table>
+<p>미국에서는 두 제품의 출시가가 같습니다. 그런데 V4 프로가 나오면서 V3 프로 값이 내려가, 2026년 3월 아마존에서 119.99달러까지 떨어졌습니다. 한국도 비슷해서 지금은 <b>V3 프로가 약 8만 원 쌉니다</b>(컴퓨존 기준 227,400원 − 149,000원 = 78,400원). 결국 이 비교는 "새 기능이 8만 원어치인가"의 문제입니다.</p>
+
+<h2>프로는 V4 프로로 넘어가고 있을까</h2>
+<p>프로장비노트가 모은 프로 장비 기록(Liquipedia)에서 2025년 이후 날짜로 바이퍼 V3 프로를 쓴다고 적힌 선수는 <b>72명</b>, V4 프로는 <b>16명</b>입니다. 숫자만 보면 V3 프로가 훨씬 많지만, 기록 날짜를 V4 프로 발표일(2026-03-24) 뒤로 좁히면 이야기가 달라집니다.</p>
+<table class="gtab"><tr><th>기록 날짜</th><th>V3 프로</th><th>V4 프로</th><th>V4 비율</th></tr>
+<tr><td>2026년 4~6월</td><td>4</td><td>5</td><td>56%</td></tr>
+<tr><td>2026년 7~9월</td><td>5</td><td>3</td><td>38%</td></tr>
+<tr><td>2026년 10~12월</td><td>4</td><td>6</td><td>60%</td></tr>
+<tr><td><b>발표 뒤 전체</b></td><td><b>14</b></td><td><b>15</b></td><td><b>52%</b></td></tr></table>
+<p>발표 뒤 새로 확인된 기록 29건 중 15건이 V4 프로로, 이미 절반을 넘었습니다. 2026년 4월 이후 전체 프로 마우스 기록 277건과 비교하면 V4 프로 5.1%, V3 프로 4.7%입니다. 게임별로는 차이가 큽니다. <b>발로란트는 V4 프로 9명 대 V3 프로 4명</b>으로 이미 뒤집혔고, <b>CS2는 V3 프로 6명 대 V4 프로 0명</b>입니다. 레인보우 식스 시즈 4명, 오버워치 2명도 V4 프로입니다.</p>
+<p>한국 선수 중에는 발로란트 <a href="/val/hyunmin/">송현민(HYUNMIN)</a>(2026-12-04 기록, DPI 1,600·4,000Hz)과 오버워치 <a href="/ow/hoya/">이준호(HOYA)</a>(2026-06-09 기록)가 V4 프로로 적혀 있습니다. V3 프로 기록이 있는 한국 발로란트 선수는 Freeing·BeYN·Athan(2025-03)과 Yong·ZynX(2025-08)입니다.</p>
+<p class="mut">읽을 때 주의: 레이저 후원을 받는 팀은 새 모델을 먼저 받기 때문에, 사용 비율에는 성능뿐 아니라 후원 관계가 섞여 있습니다. 같은 선수가 V3에서 V4로 바꾼 것을 추적한 숫자가 아니라, 그 시기에 확인된 기록을 센 것입니다. 발표 전 날짜(2025-12-15)로 V4 프로가 적힌 시즈 선수 1명은 시제품이거나 기록 날짜 문제일 수 있어 분기 표에서 뺐습니다.</p>
+
+<h2>V4 프로를 쓰는 프로는 8,000Hz를 켤까</h2>
+<p>V4 프로의 광고 문구는 "무선·유선 모두 진짜 8,000Hz"입니다. 그런데 폴링이 기록된 V4 프로 선수 10명 중 <b>8,000Hz는 2명</b>뿐이었습니다(1,000Hz 3명, 4,000Hz 3명, 2,000Hz 2명). V3 프로 선수 39명도 1,000Hz가 17명(44%)으로 가장 많고 8,000Hz는 10명(26%)입니다. 8,000Hz는 CPU 부담이 크고 배터리를 빨리 쓰기 때문에, 프로도 4,000Hz 이하로 타협하는 경우가 많습니다. 자세한 이야기는 <a href="/report/pro-mouse-polling-rate/">폴링레이트 리포트</a>에 정리했습니다.</p>
+<p>눈에 띄는 차이는 DPI입니다. DPI가 기록된 V4 프로 선수 12명 중 8명이 <b>1,600 DPI</b>를 쓰고, V3 프로 선수 46명은 800 DPI(20명)가 가장 많습니다. 높은 폴링은 DPI가 높을수록 보고할 움직임이 많아져 효과가 잘 드러나기 때문에 둘을 같이 올리는 선수가 많지만, 12명은 작은 표본이라 경향으로만 보세요.</p>
+
+<h2>8만 원 차이, 무엇을 사는 것인가</h2>
+<p><b>배터리:</b> 가장 체감이 큰 차이입니다. 1,000Hz 기준 95시간과 180시간은 하루 4시간 쓰는 사람에게 약 24일과 45일입니다. 다만 레이저는 V4 프로의 8,000Hz 배터리 시간은 따로 밝히지 않았습니다. 8,000Hz로 쓰면 두 제품 모두 충전 간격이 크게 줄어듭니다.</p>
+<p><b>무게 5g:</b> 54g도 이미 가벼운 편이라 대부분은 차이를 크게 느끼지 못합니다. 우리 자료에서 2025년 이후 기록 중 공식 무게를 아는 프로 마우스 475개의 가운데 값은 60g이고, 56~65g이 66%입니다(<a href="/mouse-size/">마우스 크기 비교</a>). 49g은 그보다 확실히 가벼운 쪽입니다.</p>
+<p><b>센서·지연:</b> 레이저는 V4 프로의 움직임 지연 0.36ms를 내세웁니다. 이미 V3 프로 센서도 사람 손으로 차이를 구별하기 어려운 수준이라, 센서만 보고 바꿀 필요는 없습니다.</p>
+<p><b>휠과 스위치:</b> 광학 휠은 기계식 휠보다 고장(휠 튐)이 적다는 것이 레이저 설명이고, 리뷰에서는 V3 휠보다 훨씬 조용하다는 평이 나왔습니다. 반대로 메인 클릭 소리는 크다는 평이 여러 리뷰에서 나왔습니다.</p>
+
+<div class="armchk"><label>V3 프로 가격(원) <input id="v3" type="number" min="0" step="1000" value="149000" inputmode="numeric" style="width:110px"></label><label>V4 프로 가격(원) <input id="v4" type="number" min="0" step="1000" value="227400" inputmode="numeric" style="width:110px"></label><label>하루 사용 시간 <input id="vh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><label>지금 V3 프로가 있나요 <select id="vo"><option value="0">없음</option><option value="1">있음</option></select></label><div id="vr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};function k(){var a=+g('v3').value,b=+g('v4').value,h=+g('vh').value,o=g('vo').value;if(!(a>0&&b>0&&h>0&&h<=24)){g('vr').innerHTML='<p>가격과 사용 시간을 넣어 주세요.</p>';return}var f=function(n){n=n/h;return n>=10?Math.round(n):Math.round(n*10)/10},d=b-a,m;if(o=='1')m='이미 같은 모양을 쓰고 있으니 바꾸지 않아도 됩니다. V4 프로를 사면 '+w(b)+'을 다시 쓰고 얻는 것은 5g과 배터리입니다.';else if(d<=0)m='V4 프로가 '+(d<0?w(-d)+' 더 쌉니다':'같은 값입니다')+'. V4 프로를 고르세요.';else if(d<=40000)m='차이가 '+w(d)+'뿐입니다. 충전 간격이 두 배인 V4 프로 쪽이 낫습니다.';else m='V3 프로가 '+w(d)+' 쌉니다. 1g에 '+w(d/5)+'꼴입니다. 충전 간격 차이(약 '+f(95)+'일 → '+f(180)+'일)에 이 값을 낼지 정하세요.';g('vr').innerHTML='<table class="gtab"><tr><th></th><th>V3 프로</th><th>V4 프로</th></tr><tr><td>가격</td><td>'+w(a)+'</td><td>'+w(b)+'</td></tr><tr><td>충전 간격(1,000Hz)</td><td>약 '+f(95)+'일</td><td>약 '+f(180)+'일</td></tr></table><p><b>'+m+'</b></p>'}['v3','v4','vh','vo'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+
+<h2>두 제품의 단점</h2>
+<p><b>바이퍼 V4 프로:</b> 비쌉니다(국내 공식 239,000원). 유선 케이블이 두껍고 뻣뻣해 충전하면서 쓰기 불편하다는 평이 두 리뷰에서 나왔고, 클릭 소리가 크다는 평도 있습니다. 블루투스와 RGB 조명이 없고, 충전 독도 들어 있지 않습니다. 사무용·노트북 겸용으로 쓰기엔 맞지 않는 순수 경기용 마우스입니다.</p>
+<p><b>바이퍼 V3 프로:</b> 1,000Hz 배터리 95시간은 V4의 절반이라 자주 충전해야 하고, 휠은 기계식입니다. 할인 폭이 판매처와 색상마다 달라, 사기 전에 여러 곳 값을 꼭 비교해야 합니다(쿠팡·컴퓨존 149,000원 확인).</p>
+<p><b>둘 다:</b> 길이 127mm·폭 64mm로 작은 손에는 큽니다. 뒤쪽이 낮은 좌우 대칭형이라 손바닥을 얹어 잡는 사람보다 손가락 끝·손끝을 세워 잡는 사람에게 맞습니다(레이저도 V4 프로를 "클로·핑거팁 그립용"이라고 소개). 손바닥을 얹는다면 <a href="/compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro/">데스에더 V3 프로 vs V4 프로</a>를 보세요.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>V4 프로로 8,000Hz를 쓰려면 수신기를 따로 사야 하나요?</h3>
+<p>아닙니다. 상자에 들어 있는 하이퍼스피드 무선 2세대 수신기로 무선 8,000Hz가 됩니다. V3 프로도 상자 속 수신기로 8,000Hz를 씁니다. 따로 사야 하는 것은 V3 프로 SE입니다.</p>
+<h3>V3 프로에서 V4 프로로 바꾸면 감도를 다시 맞춰야 하나요?</h3>
+<p>모양이 같아 잡는 느낌은 거의 같습니다. DPI 값이 같으면 게임 감도도 그대로 두면 됩니다. 마우스 피트가 새것이라 처음 며칠은 미끄러짐이 조금 다르게 느껴질 수 있습니다.</p>
+<h3>흰색이 더 무거운가요?</h3>
+<p>네. 레이저 발표 기준 V4 프로 검정 49g, 흰색 50g입니다. V3 프로도 흰색이 1g 무겁습니다.</p>
+<h3>프로들은 왜 아직 V3 프로를 많이 쓰나요?</h3>
+<p>2025년 기록이 많이 쌓여 있어서입니다. V4 프로 발표 뒤 기록만 보면 이미 절반이 V4 프로이고, 발로란트에서는 9명 대 4명으로 V4 프로가 많습니다. CS2에서는 아직 V4 프로 기록이 없습니다.</p>
+
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 21일 확인. 사양: <a href="https://www.razer.com/newsroom/product-news/viper-v4-pro-gigantus-v2-pro" rel="noopener nofollow" target="_blank">레이저 V4 프로 발표(2026-03-24)</a>, <a href="https://www.razer.com/blog/razer-viper-v4-pro-same-trusted-shape-sharper-performance" rel="noopener nofollow" target="_blank">레이저 블로그 "같은 모양"</a>, <a href="https://www.razer.com/kr-kr/gaming-mice/razer-viper-v4-pro" rel="noopener nofollow" target="_blank">레이저 코리아 V4 프로</a>, <a href="https://www.razer.com/kr-kr/gaming-mice/razer-viper-v3-pro" rel="noopener nofollow" target="_blank">레이저 코리아 V3 프로</a>, <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 V3 프로 치수</a>. 비교·가격: <a href="https://www.windowscentral.com/gaming/pc-gaming/razer-viper-v3-pro-drops-under-usd120-the-razer-v4-pro-is-overkill-for-most-gamers" rel="noopener nofollow" target="_blank">윈도우 센트럴(2026-03-25)</a>, <a href="https://www.notebookcheck.net/Razer-releases-Viper-V3-Pro-gaming-mouse-with-8-000-Hz-wireless-polling-rate-for-159-99.830653.0.html" rel="noopener nofollow" target="_blank">노트북체크 V3 프로 출시</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1331406" rel="noopener nofollow" target="_blank">컴퓨존 V4 프로</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1139076" rel="noopener nofollow" target="_blank">컴퓨존 V3 프로 흰색</a>. 리뷰: <a href="https://www.tweaktown.com/reviews/11398/razer-viper-v4-pro-wireless-gaming-mouse-built-for-competition/index.html" rel="noopener nofollow" target="_blank">트윅타운</a>, <a href="https://www.pcgamesn.com/razer/viper-v4-pro-review" rel="noopener nofollow" target="_blank">PCGamesN</a>. 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2025-01-01 이후 날짜 기록만, tools/report_viper_v4.py).</p>
 ''')]

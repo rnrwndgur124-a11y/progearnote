@@ -1968,7 +1968,7 @@ $('hl').addEventListener('input',run);$('gp').addEventListener('change',run);run
         ld=[fld, crumbs_ld([(SITE, ROOT), ("프로 마우스 순위", f"{ROOT}best/mouse/"), ("크기·무게 비교", path)])], keywords="마우스 크기 비교, 마우스 무게 비교, 손 크기 마우스 추천, 지슈라2 무게, 바이퍼 V3 프로 무게, 바이퍼 V4 프로 무게, 손 작은 사람 마우스, 손 큰 사람 마우스, 데스애더 V3 프로 크기, 게이밍 마우스 사이즈, 손 작은 마우스"))
     return path
 
-CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT', 'Logitech G PRO X SUPERLIGHT 2'),
+CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), ('mouse', 'Razer Viper V3 Pro', 'Razer Viper V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT', 'Logitech G PRO X SUPERLIGHT 2'),
              ('mouse', 'Razer DeathAdder V3 Pro', 'Razer DeathAdder V4 Pro'), ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer DeathAdder V3 Pro'),
              ('mouse', 'Razer Viper V2 Pro', 'Razer Viper V3 Pro'), ('mouse', 'Logitech G PRO Wireless', 'Logitech G PRO X SUPERLIGHT'),
              ('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Lamzu Maya X'), ('mouse', 'ZOWIE EC2-A', 'Razer DeathAdder V3 Pro'),
