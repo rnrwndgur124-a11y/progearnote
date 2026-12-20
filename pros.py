@@ -1,5 +1,5 @@
 # 프로가 쓰는 것: 유튜버 장비·데스크 셋업·AI·VR 기기 인물 → 물건 → 출처 → 쿠팡 (게임 장비는 build.py)
-import json, os, glob, html
+import json, os, glob, html, re
 try:
     from pro_guides import GUIDES
 except Exception:
@@ -135,14 +135,32 @@ def _early_buys(body, buys, root):
            + ''.join(item_card(x, root) for x in buys[:4]) + "</div></div>")
     return body[:i] + blk + body[i:]
 
-def guide_cards(slug, root):
-    """이 사람의 장비를 근거로 쓴 가이드·비교 글 (GUIDES 의 refs) → 인물 페이지에서 연결"""
-    L = [g for g in GUIDES if (g['field'] in FIELD_ORDER or g.get('kind') == 'report') and any(r[0] == slug for r in g.get('refs', []))]
+def _gn(x):
+    return re.sub(r'[^0-9a-z가-힣]', '', (x or '').lower())
+
+
+def _ghref(g, root):
+    return f"{root}{'report/' if g.get('kind') == 'report' else 'compare/' if g['field'] == 'game' else 'pro/' + g['field'] + '/'}{g['slug']}/"
+
+
+def guide_cards(slug, root, items=()):
+    """이 사람의 장비를 근거로 쓴 가이드·비교 글 (GUIDES 의 refs) + 이 사람이 쓰는 모델을 다룬 비교·리포트 글(2026-12-21, 허브 앤 스포크) → 인물 페이지에서 연결"""
+    L = sorted([g for g in GUIDES if (g['field'] in FIELD_ORDER or g.get('kind') == 'report') and any(r[0] == slug for r in g.get('refs', []))],
+               key=lambda g: g.get('date', '2026-12-15'), reverse=True)
+    ks = {_gn(it[3]) for it in items if len(it) > 3 and it[3]} | {_gn(it[1]) for it in items if len(it) > 1}
+    ks.discard('')
+    def score(g):
+        s = 0
+        if any(k.startswith(m) for m in g.get('match', []) for k in ks): s += 3   # 1:1 비교 글의 주인공 모델
+        s += sum(1 for b in g.get('buys', []) if len(b) > 3 and _gn(b[3]) in ks)
+        return s
+    more = sorted([(score(g), g.get('date', ''), g) for g in GUIDES if g not in L], key=lambda x: (x[0], x[1]), reverse=True)
+    L += [g for s, _d, g in more if s > 0]
+    L = L[:6]
     if not L:
         return ''
-    L = sorted(L, key=lambda g: g.get('date', '2026-12-15'), reverse=True)[:6]
-    cards = ''.join(f"<a class='fcard' href='{root}{'report/' if g.get('kind') == 'report' else 'pro/' + g['field'] + '/'}{g['slug']}/' style='--fc:{FIELD_COLOR.get(g['field'], '#ff4d5a')}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in L)
-    return f"<section class='sec'><div class='sec-h'><div><h2>이 장비를 다룬 가이드</h2><p>비슷한 장비를 살 때 볼 기준과 가격 비교</p></div></div><div class='fcards'>{cards}</div></section>"
+    cards = ''.join(f"<a class='fcard' href='{_ghref(g, root)}' style='--fc:{FIELD_COLOR.get(g['field'], '#ff4d5a')}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in L)
+    return f"<section class='sec'><div class='sec-h'><div><h2>이 장비를 다룬 가이드</h2><p>같은 모델을 비교하거나 프로 기록을 세어 본 글</p></div></div><div class='fcards'>{cards}</div></section>"
 
 
 def pages(shell, write, root, origin):
@@ -162,7 +180,7 @@ def pages(shell, write, root, origin):
                     f"<div class='phead'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><h1>{esc(p['name'])}<span class='ak'>{esc(p['en'])}</span></h1><p class='mut' style='margin:4px 0 0'>{esc(p['role'])}<span class='rbadge'>{'국내' if p.get('region') == 'kr' else '해외'}</span></p></div></div>"
                     f"<p class='psum'>{esc(p['summary'])}</p>{src_badge(p['src'])}<p class='mut'>정리 · 프로장비노트 편집팀 · 출처 확인일 {esc(p.get('checked', '2026-12-15'))} · 쿠팡 링크는 같은 모델 검색 결과로 연결되며 판매 상품의 세부 사양·세대는 다를 수 있습니다.</p>"
                     f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} 쓴 장비 {len(p['items'])}가지</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{cards}</div></section>"
-                    f"{guide_cards(p['slug'], root)}<section class='sec'>{NOTICE}</section></main>")
+                    f"{guide_cards(p['slug'], root, p['items'])}<section class='sec'>{NOTICE}</section></main>")
             kind = {'streamer': '게이밍 장비', 'creator': '촬영·녹음 장비', 'desk': '책상·PC 장비', 'tech': '태블릿·전자기기'}.get(fd, '쓰는 장비')
             title = f"{p['name']}({p['en']}) {kind} — {', '.join(it[1] for it in p['items'][:2])} | 프로장비노트"
             desc = f"{p['name']} {p['role']}. {names} 등 {len(p['items'])}가지. 출처: {p['src']['outlet']} ({p['src']['date']})."
