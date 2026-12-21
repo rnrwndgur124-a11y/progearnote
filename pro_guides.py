@@ -5061,3 +5061,107 @@ GUIDES += [dict(slug='wooting-60he-vs-wooting-80he', field='game', kind='compare
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 21일 확인. 사용자 수: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(숫자는 tools/report_wooting.py로 다시 셀 수 있음). 제품: <a href="https://wooting.io/post/wooting-60he-v2-update-launch-dates-pricing-and-new-switches" rel="noopener nofollow" target="_blank">우팅 60HE V2 출시 일정·가격(2025-10-30)</a>, <a href="https://wooting.io/ja/post/the-difference-between-the-60he-and-the-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE+와 V2 차이(2026-02-03)</a>, <a href="https://wooting.io/post/where-did-the-wooting-80he-go" rel="noopener nofollow" target="_blank">우팅 "80HE는 어디 갔나"(2026-09-08)</a>, <a href="https://wooting.io/wooting-80he-plus" rel="noopener nofollow" target="_blank">우팅 80HE+</a>, <a href="https://gaming-st.com/peripherals/wooting-80he-plus-vs-80he-differences/" rel="noopener nofollow" target="_blank">게이밍스트 80HE+ vs 80HE(2026-12-03 갱신)</a>, <a href="https://www.notebookcheck.net/Wooting-launches-80HE-Founders-campaign-pricing-starts-at-199-99.813310.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 출시(2024-03-14)</a>. 크기·무게: <a href="https://www.kitguru.net/peripherals/mat-mynett/wooting-60he-v2-keyboard-review/" rel="noopener nofollow" target="_blank">킷구루 60HE V2 리뷰(2026-07-22)</a>, <a href="https://wooting.io/wooting-60he-v2" rel="noopener nofollow" target="_blank">우팅 60HE V2(보증)</a>, <a href="https://prosettings.net/reviews/wooting-80he/" rel="noopener nofollow" target="_blank">프로세팅스 80HE 리뷰(2024-10-16)</a>, <a href="https://www.hlplanet.com/wooting-80he-vs-60he/" rel="noopener nofollow" target="_blank">HLplanet 80HE vs 60HE(2025-12 갱신)</a>. 리뷰·단점: <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/" rel="noopener nofollow" target="_blank">PC게이머 60HE V2(2026-02-27)</a>, <a href="https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review" rel="noopener nofollow" target="_blank">PC게이머 80HE(2024-10-29)</a>, <a href="https://www.notebookcheck.net/Wooting-80HE-review-Near-flawless-Hall-effect-gaming-keyboard.903353.0.html" rel="noopener nofollow" target="_blank">노트북체크 80HE 리뷰(2024-10-20)</a>. 쿠팡 값은 2026-12-16 쿠팡 파트너스 조회값이며 매일 바뀝니다.</p>
 ''')]
+
+# ---- 아티산 마우스패드 종류 비교 (2026-12-22, 노릴 말: 아티산 마우스패드 추천, 아티산 제로 히엔 차이, 아티산 소프트 엑스소프트 미드) 숫자: tools/report_artisan.py ----
+GUIDES += [dict(slug='artisan-mousepad-guide', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='pad', date='2026-12-22',
+    refs=[('goddead', ''), ('twocut', ''), ('gamesaengbok', ''), ('hanulcut', '')],
+    title='아티산 마우스패드 종류 비교 — 제로·히엔·오츠·라이덴·타입99, 프로 258명이 고른 것',
+    desc='프로 마우스패드 기록 757건 중 258건(34%)이 아티산입니다. 제로·히엔·하야테 오츠 V2·라이덴·타입99·키83의 성격, 엑스소프트·소프트·미드 차이, 모델별 프로 감도, 단종 모델, 쿠팡 값과 고르기 계산기까지 정리했습니다.',
+    kw='아티산 마우스패드, 아티산 마우스패드 추천, 아티산 제로 히엔 차이, 아티산 하야테 오츠 V2, 아티산 라이덴, 아티산 타입99, 아티산 키83, 아티산 소프트 엑스소프트 미드 차이, 아티산 패드 크기, 닌자 FX 제로',
+    links=[['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['compare/lgg-saturn-pro-vs-artisan-zero/', '새턴 프로 vs 아티산 제로'], ['report/pro-gamer-mousepad-guide/', '프로게이머 마우스패드 TOP 10'], ['report/valorant-mousepad-by-sensitivity/', '발로란트 감도별 패드 크기'], ['report/mousepad-by-budget/', '3·5·10만 원대 패드 비교'], ['report/mouse-feet-guide/', '마우스 피트 고르는 법'], ['pro/streamer/goddead/', '갓데드 장비(제로 소프트)'], ['pro/streamer/twocut/', '투컷 장비(오츠 미드)']],
+    buys=[['마우스패드 · 균형', '아티산 FX 제로', '프로 기록 128건으로 아티산 1위 · 상품명에 크기·단단함이 없으면 옵션 확인', 'ARTISAN ZERO', '어느 패드가 맞는지 모르겠는 사람, 발로란트·CS2'],
+          ['마우스패드 · 빠른 시작', '아티산 FX 하야테 오츠 V2', '옛 오츠(V1)는 단종 · 정전기 줄이는 전도성 실', '아티산 하야테 오츠', '오버워치·에이펙스처럼 따라가며 쏘는 게임'],
+          ['마우스패드 · 가장 느림', '아티산 FX 타입99', '빨리 마르는 천 · 회색 판은 재고 소진 뒤 단종', 'Artisan Type-99', '감도가 낮고 자꾸 목표를 지나치는 사람, 땀이 많은 사람'],
+          ['마우스패드 · 가장 빠름', '아티산 FX 라이덴', '매끈한 천 · 프로는 미드를 많이 고름', 'ARTISAN RAIDEN', '감도가 높고 트래킹 위주인 사람'],
+          ['마우스패드 · 거친 표면', '아티산 FX 히엔', '라인업에서 가장 거친 표면 · 맨팔이면 쓸림 주의', 'ARTISAN HIEN', '긴팔을 입고 빠른 시작과 강한 마찰을 같이 원하는 사람'],
+          ['마우스패드 · 육각 짜임', '아티산 FX 키83', '모든 방향 고른 미끄러짐을 내세운 모델 · 쿠팡 값이 가장 높음', 'Artisan Key83', '대각선으로 많이 움직이고 값이 덜 중요한 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>처음 사는 아티산이라면 '제로 소프트'에서 시작하세요.</b> 프로 기록에서도 아티산 258건 중 128건(50%)이 제로였고, 단단함이 적힌 기록에서는 소프트가 가장 많았습니다. 다른 모델은 제로를 써 보고 '더 멈췄으면' 또는 '더 미끄러졌으면' 하는 이유가 생겼을 때 고르는 편이 실패가 적습니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>잘 모르겠다, 하나로 오래 쓰고 싶다</td><td><b>제로 소프트</b></td><td>공식 설명 '시작도 쉽고 멈추기도 쉬움'. 프로 사용 1위</td></tr>
+<tr><td>감도가 낮고 자꾸 목표를 지나친다</td><td><b>타입99</b></td><td>아티산이 '저감도용 저속 패드'로 만든 모델. 땀에 강한 천</td></tr>
+<tr><td>오버워치·에이펙스, 따라가며 쏜다</td><td><b>하야테 오츠 V2</b></td><td>빠르게 출발하면서 멈춤도 남겨 둔 균형형</td></tr>
+<tr><td>감도가 높고 매끈하게 미끄러지길 원한다</td><td><b>라이덴 (미드)</b></td><td>아티산 천 패드 중 가장 빠른 쪽. 프로 사용자는 감도가 가장 높았음</td></tr>
+<tr><td>맨팔로 게임한다</td><td><b>히엔은 피하기</b></td><td>공식 설명부터 '아주 거친 표면'. 쓸린다는 후기가 많음</td></tr></table>
+<p class="mut">크기와 단단함을 함께 골라야 하는 제품입니다. 같은 '제로'라도 엑스소프트와 미드는 느낌이 꽤 다르고, 쿠팡 상품명에는 크기·단단함이 빠진 경우가 많으니 옵션을 꼭 확인하세요.</p>
+<h2>모델별 성격 한눈에 보기</h2>
+<p>아티산은 숫자 점수를 공개하지 않습니다. 공식 설명도 '아티산 패드끼리 비교한 상대적인 표현'이라고 적어 둡니다. 아래 순서는 공식 설명과 여러 리뷰를 맞춰 본 <b>대략적인 순서</b>이고, 기계로 잰 값이 아닙니다.</p>
+<table class="gtab"><tr><th>모델</th><th>속도 (느림→빠름)</th><th>표면</th><th>공식 설명 요약</th></tr>
+<tr><td><b>타입99</b></td><td>가장 느림</td><td>매끈한 천, 멈추는 힘이 큼</td><td>저감도용 저속 패드, 빨리 마르는 천으로 땀·습기 영향을 줄임</td></tr>
+<tr><td><b>제로</b></td><td>느린 쪽 균형</td><td>결이 느껴지는 천</td><td>시작도 쉽고 멈추기도 쉬운 만능형</td></tr>
+<tr><td><b>히엔</b></td><td>중간 (출발이 빠름)</td><td>라인업에서 가장 거침</td><td>출발은 날카롭고 거친 표면으로 쉽게 멈춤</td></tr>
+<tr><td><b>키83</b></td><td>중간</td><td>육각형 짜임, 약간 거침</td><td>모든 방향으로 고르게 미끄러짐, 정전기 줄이는 실</td></tr>
+<tr><td><b>하야테 오츠 V2</b></td><td>빠른 쪽 균형</td><td>고운 오돌토돌한 결</td><td>빠르지만 정확한 느낌, V2에서 정전기 줄이는 실 추가</td></tr>
+<tr><td><b>라이덴</b></td><td>가장 빠름 (천)</td><td>실크처럼 매끈</td><td>번개처럼 빠른 속도형, 고감도에 맞음</td></tr></table>
+<h3>이제 새로 사면 안 되는 이름</h3>
+<ul><li><b>하야테 오츠(V1):</b> 아티산이 단종하고 V2로 바꿨다고 밝혔습니다. 중고나 남은 재고를 웃돈 주고 살 이유는 없습니다.</li>
+<li><b>하야테 코우·시덴카이 V2:</b> 공식 목록에 '단종, 남은 재고가 마지막'으로 표시돼 있습니다. 시덴카이는 유리 구슬을 입힌 속도형이었습니다.</li>
+<li><b>타입99 회색:</b> 공식 페이지에 '회색은 지금 재고가 끝나면 생산·판매를 멈춘다'고 적혀 있습니다. 다른 색은 계속 팝니다. 아티산은 같은 모델도 색에 따라 미끄러짐과 결이 다를 수 있다고 안내합니다.</li></ul>
+<h2>엑스소프트·소프트·미드: 같은 모델 안에서 바꾸는 속도</h2>
+<p>아티산 패드는 모델마다 바닥 스펀지 단단함을 세 가지로 고릅니다. <b>모델을 바꾸는 것만큼 체감이 큰 선택</b>입니다.</p>
+<table class="gtab"><tr><th>단단함</th><th>두께</th><th>공식 표 (속도 / 멈춤 / 안정감)</th><th>이런 사람</th></tr>
+<tr><td><b>엑스소프트</b></td><td>4mm</td><td>보통 / <b>가장 좋음</b> / 보통</td><td>마우스를 눌러서 세우는 사람, 미세 조정·반동 제어</td></tr>
+<tr><td><b>소프트</b></td><td>4mm</td><td>좋음 / 좋음 / 좋음</td><td>대부분의 사람. 아티산도 '쓰임새가 가장 넓다'고 설명</td></tr>
+<tr><td><b>미드</b></td><td>3mm</td><td><b>가장 좋음</b> / 보통 / <b>가장 좋음</b></td><td>푹 꺼지는 느낌이 싫은 사람, 트래킹 위주</td></tr></table>
+<p>프로 기록에서 단단함까지 적힌 154건을 보면 <b>소프트 90건(58%), 미드 33건(21%), 엑스소프트 31건(20%)</b>입니다. 모델마다 고르는 쪽이 달랐습니다. 제로는 단단함이 적힌 89건 중 62건이 소프트였고, 라이덴은 17건 중 11건이 미드였습니다. 빠른 패드를 쓰는 사람이 더 단단하고 일정한 판을 고른 셈입니다.</p>
+<p class="mut">작은 점 모양 피트를 붙인 마우스는 무른 엑스소프트에 파묻혀 걸리기 쉽습니다. 피트와 패드 조합은 <a href="/report/mouse-feet-guide/">마우스 피트 고르는 법</a>에 정리했습니다.</p>
+<h2>프로 기록: 아티산은 세 명 중 한 명</h2>
+<p>저희가 모은 2025년 이후 프로 마우스패드 기록 757건 중 <b>258건(34.1%)</b>이 아티산입니다. 두 번째인 스틸시리즈(104건)의 두 배가 넘습니다.</p>
+<table class="gtab"><tr><th>모델</th><th>2025년 이후 기록</th><th>많이 쓰는 게임</th><th>한 바퀴 거리 중앙값</th></tr>
+<tr><td><b>제로</b></td><td>128건</td><td>발로란트 55 · CS2 21 · 레식 16 · 오버워치 13</td><td>49.5cm (87명)</td></tr>
+<tr><td><b>하야테 오츠</b></td><td>32건 (V2 표기 8)</td><td>발로란트 8 · CS2 7 · 오버워치 6 · 에이펙스 5</td><td>41.6cm (26명)</td></tr>
+<tr><td><b>히엔</b></td><td>31건</td><td>발로란트 11 · 레식 10</td><td>49.9cm (21명)</td></tr>
+<tr><td><b>라이덴</b></td><td>28건</td><td>에이펙스 7 · 더 파이널스 7 · 오버워치 5</td><td>37.1cm (15명)</td></tr>
+<tr><td><b>타입99</b></td><td>18건</td><td>발로란트 10 · CS2 3</td><td>54.4cm (15명)</td></tr>
+<tr><td><b>키83</b></td><td>5건</td><td>게임마다 1건씩</td><td>사람이 적어 생략</td></tr></table>
+<p><b>모델의 속도 순서와 프로 감도가 그대로 맞아떨어졌습니다.</b> 가장 빠른 라이덴을 쓰는 선수는 마우스를 37.1cm만 밀어 한 바퀴를 돌고(감도가 높음), 가장 느린 타입99를 쓰는 선수는 54.4cm를 밉니다(감도가 낮음). 게임이 섞인 숫자이고 사람 수도 15~26명이라 '이 감도면 이 패드'라는 규칙으로 쓰지는 마세요. 다만 고감도는 빠른 패드, 저감도는 느린 패드라는 아티산의 설명과 실제 선택이 같은 방향이라는 점은 확인됩니다.</p>
+<p>한 가지 더 볼 만한 점: 타입99는 아티산 옛 페이지에 'CS용으로 개발했다'고 적혀 있지만, 저희 기록에서는 발로란트 선수(10명)가 CS2 선수(3명)보다 훨씬 많았습니다.</p>
+<h3>히엔은 줄고, 오츠·라이덴은 늘었다</h3>
+<p>해마다 아티산 기록 중 각 모델이 차지한 비율입니다(모든 게임).</p>
+<table class="gtab"><tr><th>연도 (아티산 기록)</th><th>제로</th><th>히엔</th><th>하야테 오츠</th><th>라이덴</th><th>타입99</th></tr>
+<tr><td>2022 (96건)</td><td>41%</td><td><b>31%</b></td><td>16%</td><td>2%</td><td>1%</td></tr>
+<tr><td>2024 (143건)</td><td>52%</td><td>17%</td><td>15%</td><td>5%</td><td>1%</td></tr>
+<tr><td>2025 (145건)</td><td>49%</td><td>14%</td><td>8%</td><td>9%</td><td>8%</td></tr>
+<tr><td>2026 (113건)</td><td>50%</td><td><b>9%</b></td><td><b>18%</b></td><td>13%</td><td>5%</td></tr></table>
+<p>2022년에는 아티산 쓰는 프로 셋 중 한 명이 히엔이었는데, 2026년에는 열 명 중 한 명도 안 됩니다. 그 자리를 오츠 V2와 라이덴, 2025년에 크게 늘어난 타입99(2024년 2건 → 2025년 12건)가 나눠 가졌습니다. 기록이 확인된 날짜 기준이라 선수가 지금은 다른 패드를 쓸 수도 있습니다.</p>
+<h3>한국 선수·스트리머는 무엇을 쓰나</h3>
+<table class="gtab"><tr><th>모델</th><th>사람 (기록 날짜)</th></tr>
+<tr><td><b>제로</b></td><td><a href="/ow/hoya/">HOYA</a> (2026-06) · <a href="/ow/viol2t/">바이올렛</a> 미드 (2025-12) · <a href="/ow/finn/">핀</a> 엑스소프트 (2025-08) · <a href="/val/yong/">Yong</a>·<a href="/val/zynx/">ZynX</a> 소프트 (2025-08) · <a href="/pro/streamer/goddead/">갓데드</a> 소프트 (2025-09, 본인 영상)</td></tr>
+<tr><td><b>하야테 오츠</b></td><td><a href="/pubg/heaven/">헤븐</a> 미드 (2026-11) · <a href="/ow/shu/">슈</a> 소프트 (2026-03) · <a href="/ow/vigilante/">비질란테</a> 소프트 (2025-06) · <a href="/pro/streamer/twocut/">투컷</a> 미드 (2025-11, 본인 영상)</td></tr>
+<tr><td><b>라이덴</b></td><td><a href="/val/freeing/">free1ng</a> 엑스소프트 (2025-03)</td></tr>
+<tr><td><b>타입99</b></td><td><a href="/mr/felix/">Felix</a> (마블 라이벌즈, 2025-08)</td></tr>
+<tr><td><b>히엔</b></td><td><a href="/pro/streamer/gamesaengbok/">겜생복</a> 엑스소프트 (2026-03, 본인 영상)</td></tr></table>
+<h2>내 감도로 모델·단단함·크기 고르기</h2>
+<div class="armchk"><label>게임 <select id="ag" style="font-size:16px"><option value="0.07">발로란트</option><option value="0.022">CS2</option><option value="0.0066">오버워치</option><option value="0.022">에이펙스</option></select></label> <label>DPI <input id="ad" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>게임 감도 <input id="as" type="number" min="0.01" max="100" step="0.01" value="0.3" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>지금 패드에서 <select id="aw" style="font-size:16px"><option value="s">불만 없음 / 잘 모르겠다</option><option value="x">자꾸 목표를 지나친다</option><option value="f">마우스가 무겁고 뻑뻑하다</option></select></label> <label>맨팔로 게임한다 <select id="ak" style="font-size:16px"><option value="n">아니오</option><option value="y">예</option></select></label> <label>손에 땀이 많다 <select id="am" style="font-size:16px"><option value="n">아니오</option><option value="y">예</option></select></label><button type="button" id="ab">고르기</button><div id="ar" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var y=+g('ag').value,d=+g('ad').value,s=+g('as').value,w=g('aw').value,sk=g('ak').value=='y',sw=g('am').value=='y',o=g('ar'),tr=g('ag').selectedIndex>=2;if(!(d>=100&&d<=6400&&s>0&&s<=100)){o.innerHTML='<p>DPI는 100~6400, 감도는 0보다 크고 100 이하로 넣어 주세요.</p>';return}var c=360*2.54/(d*s*y);if(c<3||c>250){o.innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. 게임을 잘못 골랐거나 감도 숫자가 틀린 것 같습니다.</p>';return}var m,r;if(w=='x'||c>=65||(sw&&w!='f'&&c>=45)){m='타입99';r=sw?'땀·습기 대비를 공식 설명에 적은 모델이고, 가장 잘 멈춥니다.':'아티산이 저감도용으로 만든 가장 느린 모델입니다.'}else if(w=='f'||c<(tr?25:30)){m='라이덴';r='아티산 천 패드 중 가장 매끈하고 빠릅니다. 프로 라이덴 사용자의 한 바퀴 거리 중앙값은 37.1cm였습니다.'}else if(tr){m='하야테 오츠 V2';r='빠르게 출발하면서 멈춤도 남겨 둔 모델로, 오버워치·에이펙스 프로가 제로 다음으로 많이 썼습니다.'}else{m='제로';r='가장 무난하고 프로 사용도 가장 많습니다.'}var h=w=='x'?'엑스소프트':(w=='f'||m=='라이덴')?'미드':'소프트',f=c/2+6.5,z=f<=42?'L(42×33cm)':f<=49?'XL(49×42cm)':f<=50?'XXL(50×49cm)':'XXL(50×49cm)도 모자람 — 중간에 마우스를 들었다 놓는 습관이 필요';var t='<p>한 바퀴 거리 <b>'+c.toFixed(1)+'cm</b>, 뒤돌기에 필요한 가로 폭 약 <b>'+f.toFixed(0)+'cm</b></p><p>추천: <b>'+m+' '+h+' '+z+'</b><br>'+r+'</p>';if(sk)t+='<p>맨팔이라면 히엔은 피하세요. 제로도 거칠다는 후기가 있어, 팔이 패드에 닿는다면 긴팔이나 팔토시를 권합니다.</p>';if(h=='엑스소프트')t+='<p>작은 점 모양 피트를 쓰는 마우스라면 엑스소프트 대신 소프트를 고르세요.</p>';o.innerHTML=t}g('ab').onclick=k;k()})();</script>
+<p class="mut">필요한 가로 폭 = 반 바퀴 거리 + 마우스 폭 6.5cm (저희 기준). 오버워치·에이펙스를 고르면 따라가며 쏘는 게임으로 보고 오츠 V2를 먼저 권합니다.</p>
+<h2>국내에서 살 때 값과 주의할 점</h2>
+<p>2026년 12월 16~19일 쿠팡 파트너스로 조회한 값입니다. <b>상품명에 크기·단단함이 없어 서로 같은 크기끼리 비교한 값이 아닙니다.</b> 옵션을 고르면 값이 달라질 수 있습니다.</p>
+<table class="gtab"><tr><th>상품</th><th>쿠팡 조회가</th></tr>
+<tr><td>아티산 FX 히엔</td><td>52,900원</td></tr>
+<tr><td>아티산 FX 제로</td><td>64,900원</td></tr>
+<tr><td>아티산 FX 라이덴</td><td>64,900원</td></tr>
+<tr><td>아티산 FX 타입99</td><td>72,900원</td></tr>
+<tr><td>아티산 FX 키83</td><td>96,900원</td></tr>
+<tr><td>하야테 오츠 V2</td><td>조회 때 크기·모델이 맞는 상품을 찾지 못함 → 버튼은 검색 결과로 연결</td></tr></table>
+<ul><li><b>크기 이름:</b> S 24×21 · M 31×24 · L 42×33 · XL 49×42 · XXL 50×49cm. 다른 회사의 'XXL'처럼 키보드까지 깔리는 장패드가 아닙니다.</li>
+<li><b>일본 공식몰 직접 주문:</b> 2026년 12월 29일~2027년 1월 5일은 주문을 받지 않고, 12월 25일 오전 9시(일본 시간)까지 주문해야 연휴 전에 보낸다고 공지했습니다. 마우스와 안 맞거나 센서가 튀는 문제로는 반품·교환을 받지 않는다고도 적혀 있습니다.</li>
+<li><b>값이 부담되면:</b> 아티산 값(7만~10만 원)이 부담돼 다른 패드를 고른 스트리머도 있습니다(<a href="/pro/streamer/hanulcut/">한울컷</a>, ATK 99G). 3만 원 안쪽 대안은 <a href="/report/mousepad-by-budget/">예산별 마우스패드 비교</a>에 있습니다.</li></ul>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>제로:</b> 결이 있는 천이라 맨팔에 거슬린다는 평과 머리카락·각질이 잘 낀다는 후기가 있습니다.</li>
+<li><b>히엔:</b> 공식 설명부터 '아주 거친 표면'입니다. 오래 하면 피부가 쓸린다는 리뷰가 있고, 스트리머 겜생복은 엑스소프트(와인레드)를 한 달 쓰니 손이 닿는 곳이 하얘졌다고 말했습니다.</li>
+<li><b>하야테 오츠 V2:</b> 멈춘 상태에서 출발할 때와 움직이는 중의 마찰 차이가 커서 흐름이 끊긴다는 리뷰가 있습니다. 제로보다 멈추는 힘은 약합니다.</li>
+<li><b>라이덴:</b> 매끈한 만큼 손 떨림이 그대로 드러나고, 다른 아티산보다 빨리 닳는다는 판매점 리뷰가 있습니다.</li>
+<li><b>타입99:</b> 출발 마찰이 커서 아주 작은 조정도 같이 막힌다는 평이 있습니다. 감도가 높은 사람에게는 답답할 수 있습니다.</li>
+<li><b>키83:</b> 프로 기록이 5건뿐이라 참고할 사례가 적고, 쿠팡 값이 가장 높습니다.</li>
+<li><b>모두:</b> 천 패드는 닳습니다. 처음 느낌이 몇 년씩 그대로 가지 않습니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>'닌자 FX 제로'와 '제로'는 다른 건가요?</h3>
+<p>같은 제품입니다. 지금 파는 아티산 패드는 '닌자 FX' 시리즈라 정식 이름 앞에 붙습니다. 박음질이 없는 '클래식' 시리즈가 따로 있으니, 가장자리 박음질이 필요하면 FX인지 확인하세요.</p>
+<h3>제로 텐즈 에디션은 성능이 다른가요?</h3>
+<p>아티산 공식 페이지 기준 제로 텐즈 레드는 소프트, XL·XXL만 나오고 한 사람당 한 개로 제한됩니다. 같은 제로 소프트에 색과 인쇄가 다른 판이라, 성능 차이를 보고 웃돈을 줄 제품은 아닙니다.</p>
+<h3>제로에서 넘어간다면 무엇이 좋나요?</h3>
+<p>더 멈추고 싶으면 타입99나 제로 엑스소프트, 더 빠르게 하고 싶으면 제로 미드나 오츠 V2가 가까운 다음 단계입니다. 모델과 단단함을 한 번에 둘 다 바꾸면 무엇 때문에 달라졌는지 알기 어려우니 하나씩 바꾸세요. 아티산이 아닌 컨트롤 패드와의 비교는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>, <a href="/compare/lgg-saturn-pro-vs-artisan-zero/">새턴 프로 vs 아티산 제로</a>에 있습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 22일 확인. 사용 비율·단단함·감도: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(기록이 확인된 날짜 기준이라 지금 장비와 다를 수 있음). 스트리머는 본인 영상(각 인물 페이지에 출처). 공식 설명·크기·두께·단종·연휴 공지: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 제로</a>, <a href="https://artisan-jp.com/global/fx-hien" rel="noopener nofollow" target="_blank">히엔</a>, <a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>, <a href="https://artisan-jp.com/global/fx-hayate-otsu-v2" rel="noopener nofollow" target="_blank">하야테 오츠 V2</a>, <a href="https://artisan-jp.com/global/products/ninja-fx-series.html" rel="noopener nofollow" target="_blank">닌자 FX 시리즈 목록</a>, <a href="https://www.artisan-jp.com/fx-hayate-otsu-eng.html" rel="noopener nofollow" target="_blank">옛 오츠 페이지(단단함 비교표)</a>, <a href="https://www.artisan-jp.com/fx-99-eng.html" rel="noopener nofollow" target="_blank">옛 타입99 페이지</a>. 리뷰·판매점 설명: <a href="https://www.genesispc.in/blogs/curiosity/artisan-mousepads-explained-which-pad-should-you-actually-buy" rel="noopener nofollow" target="_blank">GenesisPC(2026-05-12, 판매점)</a>, <a href="https://jpgamingusa.com/pages/models" rel="noopener nofollow" target="_blank">JP Gaming(판매점)</a>, <a href="https://ausmodshop.com/pages/artisan-mouse-pad-buying-guide" rel="noopener nofollow" target="_blank">Ausmodshop(판매점)</a>, <a href="https://thegamingsetup.com/artisan-mousepad-guide" rel="noopener nofollow" target="_blank">The Gaming Setup(2023-07-14)</a>, <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">프로세팅스 제로 리뷰</a>. 쿠팡 값은 2026-12-16~19 쿠팡 파트너스 조회값이며 매일 바뀝니다.</p>
+''')]
