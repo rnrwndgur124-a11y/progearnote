@@ -794,7 +794,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
     canon = ORIGIN + path
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     on = lambda p: ' class="on"' if path.startswith(p) else ''
-    disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if 'class="buy' in body else ''
+    disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if ('class="buy' in body or 'class="cpc"' in body) else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
@@ -1459,11 +1459,48 @@ def kr_page(pages):
         c = gear_counts(xs, 'mouse').most_common(1)
         secs.append(f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(GAMES[gk])} 프로 장비</h2><p>{len(xs)}명{f' · 가장 많이 쓰는 마우스 {esc(c[0][0])}' if c else ''}</p></div></div><div class='grid'>{''.join(pcard(p, (ko_name(p) + ' · ' if ko_name(p) else '') + p['gear'].get('mouse', {}).get('full', '')) for p in xs)}</div></section>")
     mc = gear_counts(kr, 'mouse').most_common(10)
-    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 한국 선수</div><h1>한국 프로게이머 <em>장비 모음</em></h1>
-<p class="lead">한국 프로 선수 {len(kr)}명의 마우스·키보드·모니터. 닉네임이나 본명으로 찾을 수 있습니다.</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>한국 프로가 많이 쓰는 마우스</h2></div></div>{rank_table(collections.Counter(dict(mc)), 10)}</section>{kr_sens_html(kr)}{''.join(secs)}</main>"""
-    write(path, shell(f"한국 프로게이머 장비·감도 모음 — 발로란트·오버워치·CS2 한국 선수 마우스·감도 ({SITE})", f"한국 프로게이머 {len(kr)}명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터. 한국 발로란트·오버워치·CS2·배그·에이펙스·레식 선수 장비.", path, body,
-        ld=crumbs_ld([(SITE, ROOT), ("한국 선수", path)]), keywords=kw("한국 프로게이머 장비, 한국 프로게이머 마우스, 발로란트 한국 선수 장비, 오버워치 한국 선수 마우스, 프로게이머 세팅", [f"{ko_name(p)} 마우스" for p in kr if ko_name(p)][:12])))
+    # 2026-12-21 개선: 최근 기록(2025년 이후) 기준 부위별 1위 + 쿠팡 카드, 게임별 인원, 한국 선수 글 연결, FAQ
+    rec = [p for p in kr if (p.get('date') or '') >= '2025-01-01']
+    base = rec if len(rec) >= 60 else kr
+    by_g = collections.Counter(p['game'] for p in kr)
+    g_txt = ', '.join(f"{GAMES[g]} {v}명" for g, v in by_g.most_common(4))
+    tops = []
+    for k, l in SLOTS:
+        cc = gear_counts(base, k); n_ = sum(1 for p in base if k in p['gear'])
+        if not cc or n_ < 15: continue
+        nm, v = cc.most_common(1)[0]
+        n2 = cc.most_common(2)[1] if len(cc) > 1 else None
+        tops.append((k, l, nm, v, n_, n2))
+    lab = '2025년 이후 장비 기록' if base is rec else '전체 장비 기록'
+    _rm = gear_counts(rec, 'mouse').most_common(2) if base is not rec else []
+    _rn = sum(1 for p in rec if 'mouse' in p['gear'])
+    _tie = len(_rm) > 1 and _rm[0][1] == _rm[1][1]
+    rec_txt = (f" 선수마다 기록 날짜가 달라 오래된 기록도 섞여 있습니다. 2025년 이후 마우스 기록이 있는 {_rn}명으로 좁히면 " + (f"{esc(_rm[0][0])}와 {esc(_rm[1][0])}가 {_rm[0][1]}명씩 공동 1위입니다." if _tie else f"마우스 1위는 {esc(_rm[0][0])}({_rm[0][1]}명)입니다.")) if _rm and _rn >= 15 else ''
+    def _card(full):
+        return buy_card(full) if cp(full) and norm(full) not in DISCONTINUED else buy(full)
+    top_html = ''.join(f"<div class='gc'><div class='gc-ic'>{ICON[k]} 한국 프로 {l} 1위</div><div class='m'>{glink(nm)}</div><p class='mut' style='margin:6px 0'>{lab}이 있는 한국 선수 {n_}명 중 <b>{v}명({round(v * 100 / n_)}%)</b>"
+                       + (f" · 2위 {esc(n2[0])} {n2[1]}명" if n2 else '') + f"</p>{_card(nm)}</div>" for k, l, nm, v, n_, n2 in tops)
+    top_sec = f"<section class='sec'><div class='sec-h'><div><h2>한국 프로가 가장 많이 쓰는 장비</h2><p>{lab} 한국 선수 {len(base)}명 · 프로장비노트 집계 · 쿠팡 값은 조회일 기준</p></div></div><div class='gear'>{top_html}</div><p class='mut' style='font-size:13px;margin-top:8px'>선수 기록은 <a href='https://liquipedia.net/' rel='nofollow noopener' target='_blank'>Liquipedia</a>(CC BY-SA 3.0)를 프로장비노트가 직접 센 것입니다.{rec_txt} 팀 후원사 장비가 많아서, 사용자가 많다고 꼭 더 좋은 제품이라는 뜻은 아닙니다.</p></section>" if tops else ''
+    _rep = {d['slug']: d for d in REPORTS}
+    rl = [s_ for s_ in ('overwatch-korean-pro-sensitivity', 'pubg-pro-gear-list', 'lck-pro-headset-mouse', 'pro-gamer-mousepad-guide', 'valorant-mousepad-by-sensitivity', 'pro-mouse-weight-sensitivity') if s_ in _rep]
+    rcards = ''.join(f"<a class='gpost' href='{ROOT}report/{s_}/'><span class='tagx'>데이터 리포트</span><b>{esc(_rep[s_]['title'])}</b></a>" for s_ in rl)
+    rcards += f"<a class='gpost' href='{ROOT}pro/streamer/'><span class='tagx'>스트리머</span><b>한국 게임 스트리머·유튜버 장비 — 본인 영상·방송에서 확인한 목록</b></a>"
+    rsec = f"<section class='sec'><div class='sec-h'><div><h2>한국 선수 장비를 풀어 쓴 글</h2><p>감도 모음·팀 후원사·마우스패드 고르기</p></div></div><div class='gposts'>{rcards}</div></section>"
+    qas = []
+    if tops:
+        t0 = tops[0]
+        qas.append(("한국 프로게이머가 가장 많이 쓰는 마우스는?", f"{lab}이 있는 한국 프로 {t0[4]}명 중 {esc(t0[2])}을(를) 쓰는 선수가 {t0[3]}명({round(t0[3] * 100 / t0[4])}%)으로 가장 많습니다." + (f" 2위는 {esc(t0[5][0])}({t0[5][1]}명)입니다." if t0[5] else '') + rec_txt))
+        _pd = [t for t in tops if t[0] == 'pad']
+        if _pd: qas.append(("한국 프로는 어떤 마우스패드를 쓰나요?", f"{lab}이 있는 한국 프로 {_pd[0][4]}명 중 {esc(_pd[0][2])}을(를) 쓰는 선수가 {_pd[0][3]}명으로 가장 많습니다. 감도에 맞는 크기 고르는 법은 <a href='{ROOT}report/pro-gamer-mousepad-guide/'>프로게이머 마우스패드 TOP 10</a>에 있습니다."))
+    qas.append(("이 목록은 언제 기준인가요?", f"선수마다 장비 기록 날짜가 다르며, 선수 페이지마다 확인 날짜를 적었습니다. 이 페이지의 한국 선수 {len(kr)}명 중 {len(rec)}명이 2025년 이후 기록입니다. 선수 본인이 유튜브·방송에서 더 최근 장비를 밝힌 경우는 선수 페이지 첫 화면에 그 값을 씁니다."))
+    fh, fld = faq(qas)
+    m1 = f" 가장 많이 쓰는 마우스는 {esc(tops[0][2])}입니다." if tops else ''
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 한국 선수</div><h1>한국 프로게이머 <em>장비·감도 모음</em></h1>
+<p class="lead on">한국 프로 선수 {len(kr)}명({esc(g_txt)} 등)의 마우스·키보드·패드·헤드셋·모니터와 감도. 닉네임이나 본명으로 찾을 수 있습니다.{m1}</p></div></section>
+<main class="wrap">{top_sec}<section class="sec"><div class="sec-h"><div><h2>한국 프로가 많이 쓰는 마우스 TOP 10</h2><p>전체 기록 {len(kr)}명 기준</p></div></div>{rank_table(collections.Counter(dict(mc)), 10)}</section>{rsec}{kr_sens_html(kr)}{''.join(secs)}{fh}</main>"""
+    t1 = f" — 마우스 1위 {tops[0][2]}" if tops else ''
+    write(path, shell(f"한국 프로게이머 장비·감도 모음 {TODAY[:4]}{t1} ({SITE})", f"한국 프로게이머 {len(kr)}명 장비·감도. {g_txt}. " + (f"{lab} 기준 마우스 1위 {tops[0][2]}({tops[0][3]}명)" if tops else '') + ". 선수별 마우스·키보드·패드·헤드셋·모니터와 DPI·감도.", path, body,
+        ld=[fld, crumbs_ld([(SITE, ROOT), ("한국 선수", path)])], keywords=kw("한국 프로게이머 장비, 한국 프로게이머 마우스, 한국 프로게이머 감도, 발로란트 한국 선수 장비, 오버워치 한국 선수 마우스, 프로게이머 세팅", [f"{ko_name(p)} 마우스" for p in kr if ko_name(p)][:12])))
     return path
 
 def brand_page(b, all_ps, pages_set):
