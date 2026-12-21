@@ -2835,6 +2835,7 @@ GUIDES += [
 <tr><td>바이퍼 V4 프로</td><td>49g</td><td>V3 프로와 같은 모양</td><td>11g 가벼움</td></tr>
 <tr><td>데스에더 V4 프로</td><td>56g</td><td>128 × 68 × 44</td><td>4g 가벼움 · 오른손 전용, 더 넓고 높음</td></tr></table>
 <p class="mut">검정 기준입니다. 레이저 흰색은 1g 무겁습니다.</p>
+<p>슈퍼스트라이크 X2와 2026년 9월 나온 X3(59g, 배터리 1.5배)의 차이, 지슈라2보다 9만 원 더 낼 가치가 있는지는 <a href="/compare/logitech-pro-x2-superstrike-vs-pro-x3-superstrike/">슈퍼스트라이크 X2 vs X3</a>에 정리했습니다.</p>
 <p>지슈라1, 지슈라2, 슈퍼스트라이크는 세 변의 길이가 똑같습니다. RTINGS도 지슈라2와 슈퍼스트라이크는 모양과 크기가 같다고 정리했습니다. <b>지슈라1이 손에 맞았다면 뒤의 두 제품도 손에 맞는다</b>고 봐도 됩니다. 다만 무게가 실린 위치와 클릭 느낌은 다를 수 있습니다. 반대로 지슈라1이 컸다면 세대를 올려도 똑같이 큽니다. 그때는 2c를 보세요.</p>
 <h2>프로 3명 중 1명은 아직 이 모양을 쓴다</h2>
 <p>발로란트·CS2·에이펙스·오버워치 2·레인보우 식스 프로의 기록에서, 크기가 125×63.5×40mm로 같은 로지텍 네 제품(지슈라1·2, 슈퍼스트라이크 X2·X3)을 해마다 세었습니다.</p>
@@ -5167,4 +5168,83 @@ GUIDES += [dict(slug='artisan-mousepad-guide', field='game', kind='report', game
 <p>더 멈추고 싶으면 타입99나 제로 엑스소프트, 더 빠르게 하고 싶으면 제로 미드나 오츠 V2가 가까운 다음 단계입니다. 모델과 단단함을 한 번에 둘 다 바꾸면 무엇 때문에 달라졌는지 알기 어려우니 하나씩 바꾸세요. 아티산이 아닌 컨트롤 패드와의 비교는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>, <a href="/compare/lgg-saturn-pro-vs-artisan-zero/">새턴 프로 vs 아티산 제로</a>에 있습니다.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 22일 확인. 사용 비율·단단함·감도: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(기록이 확인된 날짜 기준이라 지금 장비와 다를 수 있음). 스트리머는 본인 영상(각 인물 페이지에 출처). 공식 설명·크기·두께·단종·연휴 공지: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 제로</a>, <a href="https://artisan-jp.com/global/fx-hien" rel="noopener nofollow" target="_blank">히엔</a>, <a href="https://artisan-jp.com/global/fx-type99" rel="noopener nofollow" target="_blank">타입99</a>, <a href="https://artisan-jp.com/global/fx-hayate-otsu-v2" rel="noopener nofollow" target="_blank">하야테 오츠 V2</a>, <a href="https://artisan-jp.com/global/products/ninja-fx-series.html" rel="noopener nofollow" target="_blank">닌자 FX 시리즈 목록</a>, <a href="https://www.artisan-jp.com/fx-hayate-otsu-eng.html" rel="noopener nofollow" target="_blank">옛 오츠 페이지(단단함 비교표)</a>, <a href="https://www.artisan-jp.com/fx-99-eng.html" rel="noopener nofollow" target="_blank">옛 타입99 페이지</a>. 리뷰·판매점 설명: <a href="https://www.genesispc.in/blogs/curiosity/artisan-mousepads-explained-which-pad-should-you-actually-buy" rel="noopener nofollow" target="_blank">GenesisPC(2026-05-12, 판매점)</a>, <a href="https://jpgamingusa.com/pages/models" rel="noopener nofollow" target="_blank">JP Gaming(판매점)</a>, <a href="https://ausmodshop.com/pages/artisan-mouse-pad-buying-guide" rel="noopener nofollow" target="_blank">Ausmodshop(판매점)</a>, <a href="https://thegamingsetup.com/artisan-mousepad-guide" rel="noopener nofollow" target="_blank">The Gaming Setup(2023-07-14)</a>, <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">프로세팅스 제로 리뷰</a>. 쿠팡 값은 2026-12-16~19 쿠팡 파트너스 조회값이며 매일 바뀝니다.</p>
+''')]
+
+GUIDES += [dict(slug='logitech-pro-x2-superstrike-vs-pro-x3-superstrike', field='game', kind='compare', date='2026-12-22', ko=('슈퍼스트라이크 X2', '슈퍼스트라이크 X3'), slot='mouse',
+    match=['logitechgprox2superstrike', 'logitechgprox3superstrike', 'logitechgproxsuperstrike'],
+    title='슈퍼스트라이크 X2 vs X3 차이 — 모양은 같고 배터리 1.5배, 지슈라2보다 9만 원 더 낼 가치는?',
+    desc='로지텍 PRO X2 SUPERSTRIKE와 PRO X3 SUPERSTRIKE, 지슈라2의 무게·배터리·클릭 방식·국내 값 차이. 2026년 프로 마우스 기록 351건 중 슈퍼스트라이크 36건, 지슈라2 43건. X3 발표 뒤 기록 20건은 지슈라2 8·X2 8·X3 4였습니다.',
+    kw='슈퍼스트라이크 X2 X3 차이, 지슈스, 지슈스3, 로지텍 슈퍼스트라이크, PRO X3 SUPERSTRIKE, PRO X2 SUPERSTRIKE, 지슈라2 vs 슈퍼스트라이크, 슈퍼스트라이크 가격, 슈퍼스트라이크 배터리, 햅틱 마우스',
+    refs=[],
+    links=[['compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/', '지슈라2 vs 바이퍼 V3 프로'], ['report/superlight-2-weight-size/', '지슈라2 무게·크기'], ['compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/', '바이퍼 V3 프로 vs V4 프로'], ['report/pro-mouse-polling-rate/', '마우스 폴링레이트 1000 vs 8000Hz'], ['report/lck-pro-headset-mouse/', 'LCK 선수 헤드셋·마우스'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['report/mouse-feet-guide/', '마우스 피트 고르는 법'], ['best/mouse/', '프로 마우스 순위']],
+    buys=[['마우스 · 신형', '로지텍 PRO X3 SUPERSTRIKE', '59g · 배터리 최대 135시간(1,000Hz) · 유선도 8,000Hz · 2026-12-22 컴퓨존 279,000원', '로지텍 PRO X3 SUPERSTRIKE', '슈퍼스트라이크를 새로 사는 사람, 충전을 덜 하고 싶은 사람'],
+          ['마우스 · 구형', '로지텍 PRO X2 SUPERSTRIKE', '61g · 배터리 최대 90시간 · 2026-12-16 쿠팡 259,000원', 'Logitech G PRO X2 SUPERSTRIKE', '흰색이 필요하거나 X3와 값 차이가 2만 원보다 커졌을 때'],
+          ['마우스 · 기본형', '로지텍 PRO X SUPERLIGHT 2', '60g · 일반 클릭(라이트포스) · 배터리 95시간 · 2026-12-15 컴퓨존 168,110원', '로지텍 PRO X SUPERLIGHT 2', '클릭 조절이 필요 없고 9만 원을 아끼고 싶은 사람'],
+          ['마우스 · 작은 손', '로지텍 PRO X SUPERLIGHT 2c', '지슈라2보다 작은 모양 · 일반 클릭', '로지텍 PRO X SUPERLIGHT 2c', '세 마우스 모두 크게 느껴지는 사람']],
+    body='''<h2>핵심 결론</h2>
+<p><b>X2를 이미 쓰고 있다면 그대로 쓰고, 새로 산다면 값 차이가 2만 원 안팎일 때 X3를 고르세요.</b> 로지텍이 2026년 9월 23일 발표한 PRO X3 SUPERSTRIKE는 X2(2026년 2월)와 모양·크기(125×63.5×40mm)·코팅·피트·휠·옆 버튼이 같습니다. 바뀐 것은 배터리(최대 90시간 → 135시간, 1,000Hz 기준), 무게(61g → 59g, 앞쪽에 쏠렸던 무게를 가운데로 옮김), 유선 연결 때 폴링(1,000Hz → 8,000Hz), 새 칩셋, 색상입니다. 더 큰 질문은 X2냐 X3냐보다 <b>"일반 클릭인 지슈라2보다 9만~11만 원 더 내고 클릭 방식을 바꿀 것인가"</b>입니다.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>X2를 이미 쓰는 사람</td><td><b>그대로 쓰기</b></td><td>모양과 클릭 방식이 같음. 바뀐 것은 배터리와 2g. 프로세팅스·톰스하드웨어 리뷰도 "X2 사용자는 바꿀 필요가 거의 없다"</td></tr>
+<tr><td>슈퍼스트라이크를 처음 사는 사람</td><td><b>X3</b></td><td>국내 값 차이가 약 2만 원(컴퓨존 279,000원 대 쿠팡 259,000원). 그 돈으로 배터리 1.5배와 덜 앞쏠린 무게</td></tr>
+<tr><td>클릭 깊이·속도를 직접 맞출 생각이 없는 사람</td><td><b>지슈라2</b></td><td>같은 모양·센서(HERO 2)·크기에 일반 클릭. 컴퓨존 168,110원(2026-12-15)으로 약 9만~11만 원 쌈</td></tr>
+<tr><td>흰색이 꼭 필요한 사람</td><td><b>X2</b></td><td>X3는 미드나잇 블랙과 핑크(마젠타) 이클립스 두 가지뿐</td></tr>
+<tr><td>손이 작은 사람(대략 17cm 이하, 프로장비노트 기준)</td><td><b>셋 다 다시 생각</b></td><td>세 제품 모두 길이 125mm. 더 작은 <a href="/mouse-size/">지슈라2c 등 크기 비교</a>부터 보세요</td></tr></table>
+<p class="mut">이 글은 2026년 12월 22일 기준입니다. 국내 값은 확인한 날짜를 같이 적었고 자주 바뀝니다. 아래 쿠팡 카드의 오늘 가격과 같이 보세요. 프로장비노트가 세 제품을 직접 써 보고 쓴 글은 아닙니다.</p>
+
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>지슈라2</th><th>슈퍼스트라이크 X2 (2026-02)</th><th>슈퍼스트라이크 X3 (2026-09 발표)</th></tr>
+<tr><td>크기</td><td>125 × 63.5 × 40mm</td><td>같음</td><td>같음</td></tr>
+<tr><td>무게</td><td>60g</td><td>61g</td><td><b>59g</b>(유럽 판매분은 61g이라는 보도)</td></tr>
+<tr><td>무게 중심</td><td>-</td><td>앞쪽이 무겁다는 평</td><td><b>가운데로 옮김</b>(로지텍 설명, 리뷰 공통)</td></tr>
+<tr><td>메인 클릭</td><td>라이트포스(광학+기계식 스위치)</td><td colspan="2">HITS: 기계식 스위치 없이 누르는 깊이를 감지하고 진동으로 클릭감을 냄. 작동 지점 10단계, 래피드 트리거 5단계</td></tr>
+<tr><td>클릭 진동 세기</td><td>-</td><td>6단계(로지텍)</td><td>5~6단계(자료마다 다름), 같은 단계에서 더 약하다는 리뷰</td></tr>
+<tr><td>센서</td><td>HERO 2</td><td>HERO 2</td><td>HERO 2 + 새 칩셋(NxLOGI)</td></tr>
+<tr><td>배터리(1,000Hz)</td><td>최대 95시간</td><td>최대 90시간</td><td><b>최대 135시간</b></td></tr>
+<tr><td>배터리(8,000Hz)</td><td colspan="2">공식 수치 확인 못 함</td><td>40시간 아래(톰스하드웨어)</td></tr>
+<tr><td>유선 폴링</td><td>-</td><td>1,000Hz</td><td><b>8,000Hz</b></td></tr>
+<tr><td>미국 출시가</td><td>159.99달러</td><td>179.99달러</td><td>199.99달러</td></tr>
+<tr><td>국내 값(확인일)</td><td>컴퓨존 168,110원(12-15)</td><td>쿠팡 259,000원(12-16), 국내 출시가 259,000원</td><td>컴퓨존 279,000원(12-22, 당일 출고 표시)</td></tr></table>
+<p>X3 배터리가 늘어난 것은 배터리를 키워서가 아니라 칩셋이 전기를 덜 쓰기 때문이라는 설명입니다(퀘이사존 후기는 두 제품 모두 290mAh라고 적었는데, 로지텍에서 제품을 받아 쓴 후기입니다). 하루 4시간 쓰면 1,000Hz 기준 X2는 약 22일, X3는 약 33일에 한 번 충전합니다. 8,000Hz로 쓰면 X3도 하루 4시간 기준 열흘이 안 됩니다.</p>
+
+<h2>프로는 슈퍼스트라이크로 넘어가고 있을까</h2>
+<p>프로장비노트가 모은 프로 장비 기록(Liquipedia)에서 2026년 날짜로 마우스가 적힌 기록은 <b>351건</b>입니다. 이 가운데 <b>슈퍼스트라이크는 36건</b>(X2 32건, 세대 표기 없이 "G PRO X SUPERSTRIKE"로만 적힌 4건), <b>지슈라2는 43건</b>입니다. 나온 지 1년이 안 된 25만 원대 마우스가 2023년에 나온 지슈라2를 거의 따라잡았습니다.</p>
+<table class="gtab"><tr><th>기록 날짜(2026년)</th><th>지슈라2</th><th>X2</th><th>X3</th></tr>
+<tr><td>2~4월</td><td>11</td><td>8</td><td>-</td></tr>
+<tr><td>5~7월</td><td>15</td><td>12</td><td>-</td></tr>
+<tr><td>8~10월</td><td>10</td><td>6</td><td>0</td></tr>
+<tr><td>11~12월</td><td>4</td><td>6</td><td><b>4</b></td></tr></table>
+<p>X3 발표일(9월 23일) 뒤로 좁히면 세 제품 기록은 20건이고 <b>지슈라2 8건, X2 8건, X3 4건</b>입니다. 같은 기간 전체 프로 마우스 기록 88건 중 세 제품이 23%를 차지합니다. X3는 아직 4명(발로란트 2, 오버워치 1, 레인보우 식스 시즈 1)이라 추세를 말하기엔 이릅니다.</p>
+<p>게임별로 보면 2026년 X2 기록 32건 중 <b>발로란트 11, CS2 7, 시즈 7</b>, 크로스파이어 3건입니다. 같은 해 지슈라2는 CS2가 21건으로 절반이라, CS2에서는 아직 지슈라2가 많이 쓰이고 발로란트·시즈에서는 슈퍼스트라이크가 앞섭니다.</p>
+<p><b>한국 선수:</b> Liquipedia 기록에는 슈퍼스트라이크를 쓰는 한국 선수가 아직 없지만, 2027 LCK 로스터 기준 ProSettings 자료에서는 <b>케리아·시우·카나비·쇼메이커·루시드 5명이 X2, 바이퍼가 X3</b>로 적혀 있습니다(<a href="/report/lck-pro-headset-mouse/">LCK 선수 헤드셋·마우스 모음</a>). 국내 스트리머로는 전 발로란트 프로 <a href="/pro/streamer/eolgom/">얼곰</a>이 왼쪽 클릭 작동 지점 2·오른쪽 8로 X2를 쓰고, 젠지 GC <a href="/pro/streamer/yamzzi/">얌찌</a>는 팀 동료 것을 써 보고 대회 당일 X2를 샀다고 말했습니다. <a href="/pro/streamer/bang/">뱅</a>은 로지텍 코리아 협업 영상에서 X2를 받아 썼습니다(후원 관계).</p>
+<p class="mut">읽을 때 주의: 로지텍 후원 팀은 새 모델을 먼저 받기 때문에 사용 비율에는 성능뿐 아니라 후원 관계가 섞여 있습니다. 같은 선수가 바꾼 것을 추적한 숫자가 아니라 그 시기에 확인된 기록을 센 것입니다. X2 발표 전 날짜로 적힌 X2 기록 2건은 날짜 오류로 보고 뺐습니다. 2026년 묶음에는 쉬는 선수가 X2 1명, X3 1명 섞여 있습니다.</p>
+
+<h2>슈퍼스트라이크를 쓰는 프로의 설정</h2>
+<p>폴링이 기록된 X2 선수 20명은 <b>1,000Hz 8명, 4,000Hz 7명, 2,000Hz 5명이고 8,000Hz는 0명</b>이었습니다. 같은 해 지슈라2 선수 26명 중 8,000Hz는 3명입니다. 클릭 반응을 앞당기려고 산 마우스인데도 폴링은 4,000Hz 이하로 두는 셈입니다. 8,000Hz는 CPU 부담과 배터리 소모가 커서 프로도 타협하는 경우가 많습니다(<a href="/report/pro-mouse-polling-rate/">폴링레이트 리포트</a>). DPI는 24명 중 1,600이 9명, 800이 8명, 400이 5명이었습니다.</p>
+
+<h2>9만 원 차이, 무엇을 사는 것인가</h2>
+<p><b>클릭 방식(HITS):</b> 슈퍼스트라이크의 핵심은 메인 버튼 아래 기계식 스위치가 없다는 것입니다. 누르는 깊이를 감지해 원하는 지점에서 클릭이 들어가게 하고(10단계), 손가락을 떼기 시작하면 바로 클릭이 풀리게(래피드 트리거, 5단계) 만들 수 있습니다. 로지텍은 다른 게이밍 마우스보다 입력이 최대 30ms 빠르다고 설명합니다. 스위치가 없으니 오래 쓰면 생기는 더블클릭 고장 걱정이 줄어든다는 점도 장점으로 꼽힙니다. 다만 클릭감은 진동으로 만든 것이라, 손가락에 닿는 느낌이 일반 마우스와 다르다는 평이 있습니다.</p>
+<p><b>누구에게 의미가 있나:</b> 연사·탭을 빠르게 하는 발로란트·시즈 같은 게임, 클릭을 아주 얕게 두고 싶은 사람에게 차이가 큽니다. 롤처럼 클릭 타이밍보다 정확한 위치가 중요한 게임이나, 기본 클릭감에 불만이 없는 사람에게는 9만 원어치 차이가 작습니다. 로지텍도 지슈라2를 "익숙한 일반 스위치의 손맛과 조금 더 긴 배터리, 더 낮은 값"을 원하는 사람에게 권합니다.</p>
+<p><b>무게 1~2g:</b> 세 제품 모두 60g 안팎이라 무게 자체는 차이가 거의 없습니다. 체감은 무게 중심 쪽이 큽니다. X2는 앞이 무겁다는 평이 많았고(PC게이머), X3는 이를 가운데로 옮겼습니다.</p>
+
+<div class="armchk"><label>지슈라2 가격(원) <input id="ssa" type="number" min="0" step="1000" value="168110" inputmode="numeric" style="width:110px"></label><label>X2 가격(원) <input id="ssb" type="number" min="0" step="1000" value="259000" inputmode="numeric" style="width:110px"></label><label>X3 가격(원) <input id="ssc" type="number" min="0" step="1000" value="279000" inputmode="numeric" style="width:110px"></label><label>하루 사용 시간 <input id="ssh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><label>클릭 깊이·래피드 트리거를 직접 맞출 건가요 <select id="ssk"><option value="0">아니요 / 잘 모르겠다</option><option value="1">네</option></select></label><label>지금 쓰는 마우스 <select id="sso"><option value="0">다른 마우스</option><option value="1">지슈라2</option><option value="2">슈퍼스트라이크 X2</option></select></label><label>흰색이 꼭 필요한가요 <select id="ssw"><option value="0">아니요</option><option value="1">네</option></select></label><div id="ssr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)},w=function(n){return Math.round(n).toLocaleString('ko-KR')+'원'};function k(){var a=+g('ssa').value,b=+g('ssb').value,c=+g('ssc').value,h=+g('ssh').value,q=g('ssk').value=='1',o=g('sso').value,wh=g('ssw').value=='1';if(!(a>0&&b>0&&c>0&&h>0&&h<=24)){g('ssr').innerHTML='<p>가격과 사용 시간을 넣어 주세요.</p>';return}var f=function(n){n=n/h;return n>=10?Math.round(n):Math.round(n*10)/10},m;if(o=='2')m='이미 슈퍼스트라이크 X2를 쓰고 있으니 바꾸지 않아도 됩니다. X3를 사면 '+w(c)+'을 다시 쓰고 얻는 것은 충전 간격('+f(90)+'일 → '+f(135)+'일)과 무게 중심입니다.';else if(!q&&!wh)m='클릭을 직접 맞출 생각이 없다면 <b>지슈라2</b>로 충분합니다. 같은 모양·센서에 '+w(Math.min(b,c)-a)+' 이상 아낍니다.'+(o=='1'?' 이미 지슈라2를 쓰고 있다면 그대로 쓰세요.':'');else if(wh)m='흰색은 <b>X2</b>만 있습니다. X3보다 '+(c-b>=0?w(c-b)+' 쌉니다.':w(b-c)+' 비쌉니다.');else if(c-b<=40000)m='<b>X3</b>를 고르세요. X2보다 '+w(c-b)+' 더 내고 배터리가 1.5배입니다.';else m='값 차이가 '+w(c-b)+'로 커졌다면 <b>X2</b>도 괜찮습니다. 클릭 방식은 같고, 충전만 더 자주 합니다.';g('ssr').innerHTML='<p>'+m+'</p><p class="mut">1,000Hz 기준 충전 간격(공식 최대치, 실제는 더 짧을 수 있음): 지슈라2 약 '+f(95)+'일 · X2 약 '+f(90)+'일 · X3 약 '+f(135)+'일. X3를 8,000Hz로 쓰면 약 '+f(40)+'일 이하.</p>'}['ssa','ssb','ssc','ssh','ssk','sso','ssw'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+
+<h2>세 제품의 단점</h2>
+<p><b>슈퍼스트라이크 X3:</b> 비쌉니다(컴퓨존 279,000원). 미국에서 X2보다 20달러 올랐고, 리뷰들은 대부분 "대부분 사람에게는 그 값어치가 없다"고 평했습니다(톰스하드웨어). 프로세팅스는 같은 진동 단계에서 클릭 진동이 X2보다 약해 단계를 하나 올려야 비슷했다고 적었고, 거친 천 패드에서는 피트가 긁히는 느낌이 난다, 옆 버튼이 물렁하다, 검은색에 지문이 빨리 묻는다는 단점을 들었습니다. 설정은 G HUB 프로그램에서만 되고 웹 설정은 없습니다.</p>
+<p><b>슈퍼스트라이크 X2:</b> 앞쪽이 무겁다는 평이 가장 많았고, 배터리는 1,000Hz에서도 90시간으로 지슈라2보다 짧습니다. 유선으로 꽂으면 1,000Hz로 내려갑니다. 7개월 만에 후속작이 나와, 지금 같은 값이면 살 이유가 줄었습니다.</p>
+<p><b>지슈라2:</b> 클릭 깊이·래피드 트리거 조절이 없습니다. 메인 스위치가 있는 일반 마우스라, 오래 쓰면 생길 수 있는 더블클릭 고장 위험도 그대로입니다.</p>
+<p><b>셋 다:</b> 길이 125mm·폭 63.5mm로 같은 모양입니다. 뒤쪽이 조금 높은 좌우 대칭형이라 대부분 손에 무난하지만, 작은 손에는 큽니다.</p>
+
+<h2>자주 묻는 질문</h2>
+<h3>X2를 X3로 바꿔야 하나요?</h3>
+<p>대부분은 아닙니다. 모양·크기·클릭 방식이 같고, 바뀐 것은 배터리(1.5배)·무게 중심·2g·유선 8,000Hz입니다. 충전이 정말 귀찮았거나 앞쏠림이 거슬렸던 사람만 고민해 보세요.</p>
+<h3>슈퍼스트라이크도 감도를 다시 맞춰야 하나요?</h3>
+<p>센서(HERO 2)와 모양이 지슈라2와 같아서 DPI가 같으면 게임 감도는 그대로 두면 됩니다. 다만 클릭 작동 지점을 얕게 바꾸면 처음 며칠은 잘못 눌리는 클릭이 생길 수 있으니 중간 값에서 시작해 한 단계씩 바꾸세요.</p>
+<h3>지슈라2 피트를 그대로 쓸 수 있나요?</h3>
+<p>세 제품의 모양·크기는 같지만, 피트 자리가 완전히 같은지는 공식 자료로 확인하지 못했습니다. 교체 피트를 살 때는 상품에 적힌 지원 모델명을 확인하세요(<a href="/report/mouse-feet-guide/">마우스 피트 고르는 법</a>).</p>
+<h3>지슈스·지슈스3가 무엇인가요?</h3>
+<p>국내 판매처와 커뮤니티에서 쓰는 줄임말입니다. 지슈스는 PRO X2 SUPERSTRIKE, 지슈스3는 PRO X3 SUPERSTRIKE를 말합니다.</p>
+
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 22일 확인. 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(숫자는 tools/report_superstrike.py 로 다시 셀 수 있음). LCK 선수는 <a href="https://prosettings.net/lists/league-of-legends/" rel="noopener nofollow" target="_blank">ProSettings 롤 목록</a>(2026-12-16 확인). 제품 자료: <a href="https://www.logitechg.com/en-us/discover/learn/superstrike-vs-superlight-2" rel="noopener nofollow" target="_blank">로지텍 슈퍼스트라이크 vs 지슈라2</a>, <a href="https://www.logitechg.com/en-my/products/gaming-mice/pro-x2-superstrike-mouse.html" rel="noopener nofollow" target="_blank">로지텍 PRO X2</a>, <a href="https://www.logitechg.com/shop/p/pro-x3-superstrike-mouse" rel="noopener nofollow" target="_blank">로지텍 PRO X3</a>, <a href="https://www.tweaktown.com/news/113737/logitech-g-pro-x3-superstrike-gaming-mouse-officially-arrives-heres-whats-changed-over-the-x2/index.html" rel="noopener nofollow" target="_blank">트윅타운(2026-09-23)</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/sorry-early-adopters-logitech-is-releasing-an-improved-superstrike-making-the-original-all-but-obsolete-just-months-after-launch/" rel="noopener nofollow" target="_blank">PC게이머(2026-09-23)</a>, <a href="https://www.notebookcheck.net/1404956.html" rel="noopener nofollow" target="_blank">노트북체크(2026-09-23)</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어 리뷰(2026-11-04)</a>, <a href="https://prosettings.net/reviews/logitech-g-pro-x3-superstrike/" rel="noopener nofollow" target="_blank">프로세팅스 리뷰(2026-10-06)</a>, <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x2-superstrike-logitech-g-pro-x3-superstrike/113998/156082" rel="noopener nofollow" target="_blank">RTINGS 비교</a>, <a href="https://quasarzone.com/bbs/qc_user/views/147738" rel="noopener nofollow" target="_blank">퀘이사존 사용기(제품 제공)</a>, <a href="https://quasarzone.com/bbs/qc_user/views/147784" rel="noopener nofollow" target="_blank">퀘이사존 사용기</a>. 국내 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1387302" rel="noopener nofollow" target="_blank">컴퓨존 PRO X3</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074047" rel="noopener nofollow" target="_blank">컴퓨존 지슈라2</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">X2 국내 출시가(2026-02-12)</a>, 쿠팡 값은 쿠팡 파트너스 조회값(2026-12-16)이며 매일 바뀝니다. 최대 DPI는 X3가 자료마다 44,000·48,000으로 달라 표에 넣지 않았습니다(일반 게임에서는 쓰지 않는 범위). 프로장비노트가 직접 재거나 써 본 값은 아닙니다.</p>
 ''')]
