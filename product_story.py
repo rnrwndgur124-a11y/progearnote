@@ -1,0 +1,80 @@
+"""제품 페이지 고유 분석(2026-12-23): 우리 선수 기록만으로 계산한 연도별 비중 · 자리를 이어받은 제품 · 유독 많이 쓰는 게임 · 남다른 조합.
+- 연도별 비중 = 그해에 장비가 확인된 프로 가운데 이 제품을 쓴 사람 비율(선수마다 마지막 기록 1건만 있어 '그해에 확인된 사람' 기준).
+- 표본이 작으면 결론을 내지 않는다. 이유(왜 바뀌었나)는 추측하지 않는다."""
+import collections, html
+E = html.escape
+_C = {}
+def J(w, a, b):   # 한글 받침에 맞는 조사
+    c = ord(w[-1]) - 0xAC00
+    return w + (a if 0 <= c < 11172 and c % 28 else b)
+
+def _tot(B, ps, k):
+    if k in _C: return _C[k]
+    T = collections.Counter(); N = collections.defaultdict(collections.Counter); G = collections.Counter(); NG = collections.defaultdict(collections.Counter); nm = {}
+    for p in ps:
+        f = p['gear'].get(k, {}).get('full')
+        if not f: continue
+        y = p['date'][:4]; n = B.norm(f); nm.setdefault(n, f); G[p['game']] += 1; NG[p['game']][n] += 1
+        if y.isdigit(): T[y] += 1; N[y][n] += 1
+    _C[k] = (T, N, G, NG, nm); return _C[k]
+
+def story(B, x, ps, l):
+    k, me, users = x['slot'], B.norm(x['name']), x['users']
+    T, N, G, NG, nm = _tot(B, ps, k)
+    Y = int(B.TODAY[:4]); ys = [str(y) for y in range(Y - 5, Y + 1) if T[str(y)] >= 60]
+    if len(ys) < 3: return '', ''
+    sh = {y: N[y][me] / T[y] * 100 for y in ys}; c = {y: N[y][me] for y in ys}
+    if sum(c.values()) < 5: return '', ''
+    pk = max(ys, key=lambda y: sh[y]); last = ys[-1]; prev = ys[-2]
+    recent = c[last] + c[prev]; rs = recent / (T[last] + T[prev]) * 100
+    name = E(B.prod_ko(x['name'])); out = []
+    first = next(y for y in ys if c[y])
+    if recent < 5: tag = 'few'; head = f"최근 2년에 확인된 사용자가 {recent}명뿐이라 지금 추세는 말하기 어렵습니다"
+    elif first >= str(Y - 2) and rs >= sh[first]: tag = 'new'; head = f"{first}년부터 기록에 나타난 새 제품이고, 비중이 늘고 있습니다"
+    elif sh[pk] >= 1.5 and rs <= sh[pk] * .5: tag = 'down'; head = f"{pk}년에 {sh[pk]:.0f}%까지 갔다가 지금은 절반 아래로 줄었습니다"
+    elif pk in (last, prev) and rs > 1.3 * (sum(c[y] for y in ys[:-2]) / max(1, sum(T[y] for y in ys[:-2])) * 100): tag = 'up'; head = "최근 2년 비중이 그 전보다 높습니다"
+    else: tag = 'flat'; head = "비중이 크게 튀지 않고 꾸준히 쓰입니다"
+    mx = max(sh.values()) or 1
+    bars = ''.join(f"<div style='display:grid;grid-template-columns:46px 1fr 118px;gap:10px;align-items:center;margin:7px 0'><span class='mut'>{y}</span><span style='background:var(--ln);border-radius:6px;height:14px;overflow:hidden'><i style='display:block;height:14px;border-radius:6px;background:var(--tx);width:{max(sh[y] / mx * 100, 1 if c[y] else 0):.0f}%'></i></span><span style='font-size:14px'><b>{sh[y]:.1f}%</b> <span class='mut'>({c[y]}/{T[y]}명)</span></span></div>" for y in ys)
+    out.append(f"<p>{l} 기록이 있는 프로를 확인된 해별로 나눠, 그해 사람들 가운데 {name}을(를) 쓴 비율을 구했습니다. <b>{E(head)}.</b></p>{bars}")
+    # 자리를 이어받은 제품
+    older = [y for y in ys if y <= pk][-1:]
+    gain = []
+    for n in set(N[last]) | set(N[prev]):
+        if n == me or not B.RECENT.model_like(nm[n]): continue
+        a = (N[last][n] + N[prev][n]) / (T[last] + T[prev]) * 100; b = N[older[0]][n] / T[older[0]] * 100
+        if N[last][n] + N[prev][n] >= 10: gain.append((a - b, a, b, n))
+    gain.sort(reverse=True)
+    if tag == 'down' and gain and gain[0][0] > 1:
+        out.append(f"<p>같은 기간에 비중이 가장 많이 늘어난 {J(l, '은', '는')} " + ', '.join(f"{B.glink(nm[n])}({b:.1f}% → {a:.1f}%)" for d, a, b, n in gain[:3] if d > 1) + f"입니다. {name}을(를) 새로 사려는 분은 이 제품들과 값을 비교해 보세요. 다만 같은 사람이 옮겨 갔다는 뜻은 아니고, 해마다 확인된 사람이 다릅니다.</p>")
+    elif tag in ('new', 'up'):
+        los = sorted((((N[last][n] + N[prev][n]) / (T[last] + T[prev]) * 100 - N[ys[0]][n] / T[ys[0]] * 100), n) for n in N[ys[0]] if n != me and N[ys[0]][n] >= 20)[:2]
+        if los and los[0][0] < -2: out.append(f"<p>반대로 {ys[0]}년과 비교해 비중이 가장 줄어든 {J(l, '은', '는')} " + ', '.join(f"{B.glink(nm[n])}({d:+.1f}%p)" for d, n in los if d < -2) + "입니다.</p>")
+    # 유독 많이 쓰는 게임
+    allr = len(users) / max(1, sum(G.values())); L = []
+    for g, n in G.items():
+        v = NG[g][me]
+        if n >= 60 and v >= 5: L.append((v / n / allr, v, n, g))
+    L.sort(reverse=True)
+    if len(L) >= 2 and L[0][0] >= 1.4:
+        r, v, n, g = L[0]; r2, v2, n2, g2 = L[-1]
+        out.append(f"<p>게임마다 인기가 다릅니다. {E(B.GAMES[g])} 프로는 {n:,}명 중 {v}명({v / n * 100:.1f}%)이 써서 전체 평균({allr * 100:.1f}%)의 {r:.1f}배이고, {E(B.GAMES[g2])}는 {n2:,}명 중 {v2}명({v2 / n2 * 100:.1f}%)입니다.</p>")
+    # 남다른 조합: 이 제품 사용자가 전체보다 유독 같이 쓰는 장비
+    best = None
+    for k2, l2 in B.SLOTS:
+        if k2 == k: continue
+        T2, N2, G2, NG2, nm2 = _tot(B, ps, k2); tot = sum(G2.values())
+        us = [p for p in users if p['gear'].get(k2, {}).get('full') and T2[p['date'][:4]] >= 60]; m = len(us)
+        cu = collections.Counter(B.norm(p['gear'][k2]['full']) for p in us); yu = collections.Counter(p['date'][:4] for p in us)
+        if m < 20: continue
+        for n, v in cu.items():
+            base = sum(w * N2[y][n] / T2[y] for y, w in yu.items()) / m   # 사용자와 같은 해 구성으로 맞춘 전체 평균(같은 시기에 유행한 것끼리 묶이는 착시 방지)
+            if v >= 8 and v / m >= .08 and base > 0 and (best is None or v / m / base > best[0]): best = (v / m / base, v, m, base, k2, nm2[n])
+    if best and best[0] >= 1.5:
+        r, v, m, base, k2, n = best; same = nm[me].split()[0].lower() == n.split()[0].lower()
+        out.append(f"<p>같이 쓰는 {B.SLOT_KO[k2]} 가운데 눈에 띄는 것은 {B.glink(n)}입니다. 이 제품 사용자 {m}명 중 {v}명({v / m * 100:.0f}%)이 함께 써서, 같은 해에 확인된 프로 평균({base * 100:.0f}%)보다 {r:.1f}배 많습니다.{' 같은 브랜드로 맞춘 사람이 많은 조합입니다.' if same else ''}</p>")
+    out.append(f"<p class='note'>프로장비노트 자체 집계 · 선수마다 마지막으로 확인된 기록 1건을 그해에 넣었습니다. {last}년은 {B.TODAY[5:7].lstrip('0')}월까지입니다. 판매량이나 성능 순위가 아닙니다.</p>")
+    short = {'down': f"{pk}년 {sh[pk]:.0f}% → 최근 2년 {rs:.0f}%로 줄어드는 중", 'up': f"최근 2년 {rs:.1f}%로 늘어나는 중", 'new': f"{first}년부터 나타나 최근 2년 {rs:.1f}%", 'flat': f"최근 2년 {rs:.1f}%로 꾸준한 편", 'few': f"최근 2년 확인된 사용자 {recent}명"}[tag]
+    STAT[tag] += 1
+    return f"<section class='sec' id='story'><div class='sec-h'><div><h2>{E(x['name'])}, 지금도 많이 쓸까 — 연도별 사용 비율</h2><p>{E(short)}</p></div></div>" + ''.join(out) + "</section>", short
+STAT = collections.Counter()

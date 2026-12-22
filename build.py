@@ -179,8 +179,10 @@ def index_worthy(p):
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
     return base and len(p['gear']) >= 5 and yr >= 2023
 
+THIN_PROD = set()
 def prod_index_worthy(x):
     if not AD_SAFE: return True
+    if x['slug'] in THIN_PROD: return False
     if f"{ROOT}gear/{x['slug']}/" in GSC_KEEP: return True
     # 3차(2026-12-23): 최근 2년 안에 확인된 프로가 2명 이상 쓰는 제품만 색인(옛날 제품의 같은 틀 페이지 제외)
     return len(x['users']) >= 6 and sum(q['date'] >= _months_ago(24) for q in x['users']) >= 2
@@ -1521,6 +1523,7 @@ def build_products(all_ps):
 
 _RK = {}  # 부위별 전체 순위(제품 페이지마다 다시 세지 않게 보관)
 _RV = {}
+import product_story
 def rivals_html(nm, k, users, all_ps):
     """장비 페이지용: 이 장비를 가장 많이 쓰는 게임에서 최근 2년에 같이 겨루는 제품 TOP 10 + 그 게임 글"""
     l = SLOT_KO[k]
@@ -1565,12 +1568,14 @@ def product_page(x, pages_set, all_ps):
     qas = [(f"{ko} 쓰는 프로게이머는 몇 명인가요?", f"프로장비노트가 모은 {len(GAMES)}개 게임 프로 선수 중 {len(users)}명입니다({games_txt})."),
            (f"{ko} 쓰는 한국 프로게이머는 누구인가요?", (', '.join(disp(p) for p in kr[:12]) + (f" 등 {len(kr)}명입니다." if len(kr) > 12 else ' 입니다.')) if kr else "지금 자료에는 이 장비를 쓰는 한국 선수가 없습니다."),
            (f"{ko}와 같이 많이 쓰는 장비는?", ' / '.join(f"{l2}: {pair[l2][0][0]}" for l2 in pair) + '.' if pair else '자료가 부족합니다.')]
-    fh, fld = faq(qas)
+    fh, fld = '', None   # 2026-12-23: 위 표를 되풀이하는 문답이라 뺌
+    story_html, _short = product_story.story(sys.modules[__name__], x, all_ps, l)
+    if _short: lead += f" 연도별로 보면 {esc(_short)}입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy_card(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
@@ -1584,7 +1589,8 @@ def product_page(x, pages_set, all_ps):
         title = f"{_kn} 무게 {_ms['g']:g}g" + (f"·크기 {_ms['l']:g}×{_ms['w']:g}mm" if _ms.get('l') and _ms.get('w') else '') + f" — 프로 {len(users)}명 사용 ({nm})"
     desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
-    write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
+    if prod_index_worthy(x) and path not in GSC_KEEP and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
+    write(path, shell(title, desc, path, body, ld=[crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
     return path
 
 def mouse_pick3(all_ps):
