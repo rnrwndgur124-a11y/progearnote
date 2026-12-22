@@ -1416,6 +1416,14 @@ def home_guides():
         out.append(f"<a class='hx-g' href='{ROOT}guide/{g['slug']}/'><div class='hx-gp'>{pic}</div><span>{esc(g['cat'])}</span><b>{esc(g['title'])}</b></a>")
     return "<div class='hx-gs'>" + ''.join(out) + "</div>"
 
+def home_reports(n=6):
+    """첫 화면: 프로 기록을 직접 세어 쓴 최신 리포트(2026-12-23, 두 AI 공통 권고 '자체 리포트를 첫 화면에서 보이게')"""
+    ds = sorted(REPORTS, key=lambda d: d.get('date', ''), reverse=True)[:n]
+    if not ds: return ''
+    c = ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트 · {esc(d.get('date', '')[5:].replace('-', '/'))}</span><b>{esc(d['title'])}</b></a>" for d in ds)
+    return (f"<section class='sec' id='hxreports'><div class='sec-h'><div><h2>직접 세어 본 데이터 리포트</h2><p>프로 기록을 세어 쓴 리포트 {len(REPORTS)}편 · 집계 방법과 한계를 본문에 함께 적었습니다</p></div>"
+            f"<a class='more' href='{ROOT}guide/'>전체 글 →</a></div><div class='gposts'>{c}</div></section>")
+
 def home(all_ps, pages):
     tot = len(all_ps)
     kr = [p for p in pages if p['kr']]
@@ -1436,6 +1444,7 @@ def home(all_ps, pages):
 {home_banners()}
 <section class="sec" id="hxtop"><div class="sec-h"><div><h2>요즘 프로가 쓰는 장비</h2></div><a class="more" href="{ROOT}now/">최근 2년 순위 →</a></div>{home_top_tabs()}</section>
 <section class="sec"><div class="sec-h"><div><h2>사기 전에 읽는 가이드</h2><p>프로 자료와 공식 스펙으로 직접 쓴 글</p></div><a class="more" href="{ROOT}guide/">가이드 전체 →</a></div>{home_guides()}</section>
+{home_reports()}
 {home_sens(all_ps, pages)}
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
