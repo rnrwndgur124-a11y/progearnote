@@ -2736,8 +2736,25 @@ def game_sens_page(gk, ps):
             c = buy_card(f_) if cp(f_) else buy(f_)
             return (f"<div class='gc'><div class='gc-ic'>{i}위 · {_y}년 이후 {v}명</div><div class='m'>{glink(f_)}</div>"
                     + (f"<p class='mut' style='margin:6px 0'>{esc(spec)}</p>" if spec else '') + c + "</div>")
-        mouse_sec = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(g)} 프로가 많이 쓰는 마우스 3개</h2><p>{_y}년 이후 감도가 확인된 {esc(g)} 프로 {sum(_mc.values()):,}명의 마우스를 센 순위 · 쿠팡 값은 조회일 기준이며 바뀔 수 있음</p></div></div>"
-                     f"<div class='gear'>{''.join(_mcard(k, v, i) for i, (k, v) in enumerate(_top, 1))}</div>"
+        # 판매 개선(2026-12-23 03시): 상위 3개가 모두 10만 원 넘으면 '10만 원 이하 중 가장 많이 쓰는 것' 1개를 따로(같은 집계, 2명 이상, 쿠팡 공식 API 조회가 기준)
+        _cheap = ''
+        _pr = lambda k: int(float(cp(_nm[k])['p'])) if cp(_nm[k]) else None
+        if all((_pr(k) or 10**9) > 100000 for k, _ in _top):
+            # 최근 2년엔 10만 원 이하 모델이 거의 없어 이 카드만 전체 기록으로 센다(라벨에 '전체 기록' 명시)
+            _ma = collections.Counter()
+            for p in sp:
+                f_ = (p['gear'].get('mouse') or {}).get('full') or ''
+                if f_:
+                    _sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))
+                    k_ = norm(_sp['name']) if _sp else norm(f_)
+                    _ma[k_] += 1; _nm.setdefault(k_, _sp['name'] if _sp and LINKS.get(norm(_sp['name'])) else f_)
+            _tk = {k for k, _ in _top}
+            _c = [(k, v) for k, v in _ma.most_common(40) if k not in _tk and v >= 3 and LINKS.get(norm(_nm[k])) and norm(_nm[k]) not in DISCONTINUED and _pr(k) and _pr(k) <= 100000]
+            if _c:
+                k_, v_ = _c[0]
+                _cheap = _mcard(k_, v_, 0).replace(f"0위 · {_y}년 이후 {v_}명", f"10만 원 이하 중 1위 · 전체 기록 {v_}명", 1)
+        mouse_sec = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(g)} 프로가 많이 쓰는 마우스 3개{' + 10만 원 이하 1개' if _cheap else ''}</h2><p>{_y}년 이후 감도가 확인된 {esc(g)} 프로 {sum(_mc.values()):,}명의 마우스를 센 순위 · 쿠팡 값은 조회일 기준이며 바뀔 수 있음</p></div></div>"
+                     f"<div class='gear'>{''.join(_mcard(k, v, i) for i, (k, v) in enumerate(_top, 1))}{_cheap}</div>"
                      f"<p class='mut' style='font-size:13px'>감도는 마우스보다 패드 크기와 더 관계가 깊습니다. 한 바퀴 거리가 긴 저감도라면 <a href='{ROOT}best/pad/'>프로 마우스패드 순위</a>, 손에 맞는 크기는 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>에서 보세요.</p></section>")
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em>{' · 감도 추천' if ow_html else ''}</h1>
 <p class="lead on">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.{f" {rc['y']}년 이후 기록 {rc['n']}명만 보면 중앙값 <b>{rc['med']:g}</b>, 한 바퀴 {rc['cm']:.0f}cm이고, 가장 많이 쓰는 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다." if rc else ''}</p>
