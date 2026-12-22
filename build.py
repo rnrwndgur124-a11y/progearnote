@@ -162,6 +162,9 @@ except Exception:
 def index_worthy(p):
     if not AD_SAFE: return True
     if ROOT + url(p)[len(ROOT):] in GSC_KEEP or url(p) in GSC_KEEP or p['kr']: return True
+    # 2차 색인 정리(2026-12-23, ChatGPT·Gemini 토론): 노출 기록이 없고 장비 기록이 2022년 이전인 해외 선수는 noindex(유명 선수 제외). 새 기록이 들어오면 자동으로 풀린다.
+    _y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
+    if _y <= 2022 and f"{p['game']}:{p['id'].lower()}" not in FAMOUS: return False
     if bool(p['team']) and bool(p.get('set')) and len(p['gear']) >= 5: return True
     base = (len(p['gear']) >= 5 and bool(p['team'])) or (bool(p.get('set')) and len(p['gear']) >= 4)
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
