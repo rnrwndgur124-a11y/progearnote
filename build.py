@@ -910,7 +910,9 @@ def popular_extra(p, st_):
         ks = [q['set']['edpi'] for q in kr]; md = ks[len(ks) // 2]
         lo = sum(1 for x in ks if x < e)
         near = sorted([q for q in kr if q is not p], key=lambda q: abs(q['set']['edpi'] - e))[:6]
-        out.append(f"<p>감도 기록이 있는 한국 {esc(g)} 프로 {len(kr)}명의 eDPI 중앙값은 {md:g}(한 바퀴 약 {cm(md):.1f}cm)입니다. {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다. 감도가 가까운 한국 선수 {len(near)}명을 같이 놓고 보면 아래와 같습니다.</p>")
+        yrs = sorted(y for y in ((q['set'].get('date') or q.get('date') or '')[:4] for q in kr) if y.isdigit())
+        per = f"(기록 연도 {yrs[0]}~{yrs[-1]}년, 우리 사이트 자체 집계)" if yrs else '(우리 사이트 자체 집계)'
+        out.append(f"<p>감도 기록이 있는 한국 {esc(g)} 프로 {len(kr)}명{per}의 eDPI 중앙값은 {md:g}(한 바퀴 약 {cm(md):.1f}cm)입니다. {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다. 감도가 가까운 한국 선수 {len(near)}명을 같이 놓고 보면 아래와 같습니다.</p>")
         out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
                    + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
     ms = MSPEC.get(re.sub(r'[^a-z0-9]', '', p['gear'].get('mouse', {}).get('full', '').lower()))
@@ -924,7 +926,7 @@ def popular_extra(p, st_):
             if n: cand[x['name']] = (n, x)
         alts = sorted(cand.values(), key=lambda t: -t[0])[:3]
         if alts:
-            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}와(과) 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 무게·길이 차이가 작을수록 손에 쥐는 느낌이 비슷합니다.</p>"
+            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}와(과) 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 무게·길이가 비슷해도 높이·뒷부분 곡선·표면 재질이 달라 실제로 쥐는 느낌은 다를 수 있으니, 매장에서 직접 쥐어 보거나 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요.</p>"
                        + "<div class='tw'><table class='tbl'><thead><tr><th>마우스</th><th>쓰는 프로</th><th>무게</th><th>길이</th><th>연결</th></tr></thead><tbody>"
                        + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
     return f"<div class='sec-h' style='margin-top:22px'><div><h3 style='margin:0'>{esc(p['id'])} 감도·마우스, 숫자로 비교하면</h3></div></div>" + ''.join(out)
@@ -1471,7 +1473,7 @@ def mouse_pick3(all_ps):
         return (f"<div class='gc'><div class='gc-ic'>{esc(label)}</div><div class='m'>{glink(n)}</div>"
                 f"<p class='mut' style='margin:6px 0'>{since} 이후 프로 {v}명 · {esc(spec)}</p><p style='margin:0 0 8px;font-size:14px'>{esc(why)}</p>"
                 + (buy_card(n) if cp(n) else buy(n)) + "</div>")
-    return (f"<section class='sec' id='pick3'><div class='sec-h'><div><h2>그래서 뭘 사면 될까 — 용도별 1개씩</h2><p>{since} 이후 마우스가 확인된 프로 {sum(1 for p in new if 'mouse' in p['gear']):,}명을 세어, 모양·연결·가격 조건마다 가장 많이 쓰는 모델을 골랐습니다. 무게·길이는 제조사 공식 스펙, 가격은 쿠팡 조회일 기준이며 바뀔 수 있습니다.</p></div></div>"
+    return (f"<section class='sec' id='pick3'><div class='sec-h'><div><h2>그래서 뭘 사면 될까 — 용도별 1개씩</h2><p>{since} 이후 마우스가 확인된 프로 {sum(1 for p in new if 'mouse' in p['gear']):,}명을 세어, 모양·연결·가격 조건마다 프로 사용 인원이 가장 많은 모델을 골랐습니다(판매량 순위가 아닌 자체 집계). 무게·길이는 제조사 공식 스펙, 가격은 쿠팡 조회일 기준이며 바뀔 수 있습니다.</p></div></div>"
             f"<div class='gear'>{''.join(card(*t) for t in picks)}</div>"
             f"<p class='mut' style='font-size:13px'>손 크기에 맞는지 먼저 보고 싶다면 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>, 게임별로 다르게 보고 싶다면 아래 게임별 TOP 5를 보세요.</p></section>")
 
