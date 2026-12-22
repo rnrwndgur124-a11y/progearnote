@@ -531,5 +531,263 @@
     "date": "확인 2026-12-23"
    }
   ]
+ },
+ "lethal-gaming-gear-saturn-pro": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "펄사(Pulsar)는 2025년 7월 9일 리썰 게이밍 기어(LGG)를 인수했다고 발표했습니다. LGG 패드는 앞으로 <b>펄사 브랜드로 개발·판매</b>하고, LGG 이름이 붙은 제품은 재고가 다 팔릴 때까지 판다고 밝혔습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "펄사는 2025년 11월 13일 'LGG 패드를 다듬은 후속'인 <b>펄사 eS 라인</b>을 한국·일본부터 내놓으면서 새턴 프로를 '컨트롤 중심' 패드로 소개했습니다. 단단함은 Firm·Soft·XSoft, 크기는 XL과 XL 정사각(XLSQ)입니다. 표면·폼이 LGG 판과 똑같은지는 발표문에 없습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "프로세팅스 리뷰(2022-12-15)는 천 표면, 박음질 마감, 포론(Poron) 폼 바닥이고 접지 않고 평평하게 포장돼 와서 말린 자국이 없다고 적었습니다. 습기에도 잘 버틴다고 봤습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "같은 리뷰의 평가는 '분명한 컨트롤 패드'지만 일단 움직이면 꽤 매끄럽게 흐르고, 조위 G-SR보다 훨씬 매끄럽다는 것입니다. 비슷한 느낌의 패드로는 <b>아티산 제로</b>, 조금 덜하게 조위 G-SR-SE·VAXEE PA를 들었습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "점수는 5점 만점에 5점이고 단점은 '게이밍 패드치고 비싸다' 하나였습니다. 다만 리뷰어는 마지막 1%까지 쫓지 않는 사람은 더 싼 패드를 골라도 된다고 했고, 리뷰 제품은 제조사에서 무료로 받았다고 밝혔습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 새턴 프로를 쓰는 프로는 47명(마우스패드 기록 4,912명 중 1.0%)입니다. 해마다 비율은 2023년 1.9% → 2024년 2.8% → 2025년 2.4% → 2026년 1.8%로, 2024년이 가장 높았고 그 뒤로 조금 줄었습니다. 2026년 기록에 'Pulsar eS Saturn Pro' 표기가 나오기 시작했고 우리는 같은 제품으로 셉니다.",
+   "최근 2년 발로란트 프로 207명 중 12명으로 3위인데, 1·2위가 표기만 다른 아티산 제로 SOFT(13명·12명)라 둘을 합치면 제로가 두 배쯤 많습니다. 한국 선수는 펄사 표기로 적힌 오버워치 Schwi(2026-02) 1명뿐이고, 기록에 단단함(Soft·XSoft)까지 적힌 경우는 1명뿐이라 어느 쪽을 많이 쓰는지는 우리 기록으로 알 수 없습니다."
+  ],
+  "skip": [
+   "빠르게 미끄러지는 패드를 원하면: 리뷰도 '스피드 패드와는 전혀 다르다'고 했습니다. 아티산이 '빠른 출발'로 소개하는 <a href='/gear/artisan-hien/'>아티산 히엔</a> 쪽이 맞습니다.",
+   "마지막 1%까지 쫓지 않는다면: 리뷰어 말대로 더 싼 컨트롤 패드도 충분합니다. 리뷰가 비슷한 느낌으로 꼽은 <a href='/gear/zowie-g-sr-se/'>조위 G-SR-SE</a>와 비교해 보세요.",
+   "아티산 제로와 고민 중이면: 두 패드의 프로 사용 수와 차이는 <a href='/compare/lgg-saturn-pro-vs-artisan-zero/'>새턴 프로 vs 아티산 제로</a>에 정리했습니다.",
+   "이름 때문에 헷갈린다면: 지금 국내에서는 주로 '펄사 eS 새턴 프로'로 팝니다. LGG 표기 제품은 재고 판매분이라, 사려는 상품이 어느 쪽인지와 단단함(Firm·Soft·XSoft)을 옵션에서 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "Pulsar 공식 블로그",
+    "title": "Pulsar acquires Lethal Gaming Gear to expand premium mousepad portfolio",
+    "url": "https://www.pulsar.gg/blogs/news/pulsar-lgg-acquisition",
+    "date": "2025-07-09"
+   },
+   {
+    "outlet": "Pulsar 공식 블로그",
+    "title": "Pulsar Gaming Gears announces global launch of Pulsar eS pad line",
+    "url": "https://www.pulsar.gg/blogs/news/pulsar-es-mousepad",
+    "date": "2025-11-13"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Lethal Gaming Gear Saturn Pro Review",
+    "url": "https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review",
+    "date": "2022-12-15"
+   }
+  ],
+  "succ": "Pulsar eS Saturn Pro"
+ },
+ "wooting-80he": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "노트북체크(2024-03-14)에 따르면 우팅은 80HE를 <b>199.99달러부터</b> 파운더스 예약으로 받았고 첫 물량은 8월 도착 예정이었습니다. 80% 배열, 2세대 Lekker 자석축(홀 이펙트), 입력 지점 0.1~4.0mm, USB 전송과 키 스캔 모두 8,000Hz입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스 가이드 리뷰(2025-01-09)는 84키, 스위치는 리니어 Lekker L45(처음 30g·끝 45g)와 L60(40g·60g) 두 가지, 유선 전용, 윈도·맥·리눅스 지원이라고 적었습니다. 무게는 톰스 가이드 1.7파운드(약 770g), PC 게이머 1.8kg으로 출처마다 다릅니다.",
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    "톰스 가이드의 단점은 '낯선 80% 배열', '유선 전용', '경쟁 제품이 더 쌈'(NuPhy Air60 HE 139달러 등), '스위치 선택지가 아직 적음'입니다. 장점으로는 자석축 게임 기능, 타건감, 마감, 설정 프로그램을 꼽았습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "PC 게이머 리뷰(2024-10-29)는 78점을 주고 '케이스가 조금 휜다', 'Snappy Tappy 같은 동시 입력 기능이 약해졌다'를 단점으로, 브라우저에서 바로 쓰는 설정 프로그램 Wootility를 장점으로 꼽았습니다. 매크로 녹화 기능은 없다고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "후속 <b>80HE+</b>는 PC 게이머(2026-09-08) 기준 큰 노브를 달고, 스위치를 60HE V2와 같은 Lekker Tikken으로 바꾸고, FR4 보강판과 스페이스바를 셋으로 나누는 모듈을 더했습니다. 우팅은 완성품 값이 '거의 같다'고 했고 9월 17일 예약을 받았습니다. 첫 80HE를 계속 파는지는 기사에 없습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 80HE를 쓰는 프로는 77명(키보드 기록 5,474명 중 1.4%, 11위)입니다. 해마다 비율은 2024년 0.8% → 2025년 4.9% → 2026년 11.9%(328명 중 39명)로 나온 지 2년 만에 빠르게 늘었습니다.",
+   "그래도 최근 2년 발로란트 프로 220명 중에서는 14명으로 3위이고, 같은 회사 60% 제품인 60HE(56명)·60HE+(24명)가 훨씬 많습니다. 발로란트 프로는 방향키 없는 60%를 더 많이 고른다는 뜻입니다. osu!에서는 198명 중 14명(7.1%)으로 전체 평균의 5배이고, 한국 선수 기록은 5명입니다."
+  ],
+  "skip": [
+   "무선이 꼭 필요하면: 80HE는 유선 전용입니다(두 리뷰 모두 확인).",
+   "방향키·F열을 거의 안 쓰면: 프로도 60%를 더 많이 씁니다. 같은 회사 <a href='/gear/wooting-60he-v2/'>우팅 60HE v2</a>와의 차이는 <a href='/compare/wooting-60he-vs-wooting-80he/'>60HE vs 80HE</a>에서 보세요.",
+   "값이 가장 중요하면: 톰스 가이드도 '경쟁 제품이 더 싸다'를 단점으로 꼽았습니다. 국내 유통이 되는 텐키리스 자석축 <a href='/gear/razer-huntsman-v3-pro-tkl/'>레이저 헌츠맨 V3 프로 TKL</a>과 값을 비교해 보세요.",
+   "매크로를 자주 쓰면: PC 게이머는 Wootility에 매크로 녹화 기능이 없다고 적었습니다.",
+   "지금 새로 산다면: 이 첫 판은 쿠팡에서 지금 살 만한 상품을 확인하지 못해, 위 카드는 후속 80HE+입니다. 스위치(Lekker Tikken)와 노브가 다르니 상품명을 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "Notebookcheck",
+    "title": "Wooting launches 80HE Founders campaign, pricing starts at $199.99",
+    "url": "https://www.notebookcheck.net/Wooting-launches-80HE-Founders-campaign-pricing-starts-at-199-99.813310.0.html",
+    "date": "2024-03-14"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Wooting 80HE review",
+    "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-80he-review",
+    "date": "2024-10-29"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Wooting 80HE review",
+    "url": "https://tomsguide.com/computing/peripherals/wooting-80he-review",
+    "date": "2025-01-09"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Our absolute favourite gaming keyboard, the Wooting 80HE, is getting a big knob, improved switches, and more",
+    "url": "https://www.pcgamer.com/hardware/gaming-keyboards/our-absolute-favourite-gaming-keyboard-the-wooting-80he-is-getting-a-big-knob-improved-switches-and-more/",
+    "date": "2026-09-08"
+   }
+  ],
+  "succ": "Wooting 80HE+"
+ },
+ "steelseries-qck": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "스틸시리즈는 QcK 시리즈가 <b>1,000만 개 넘게 팔렸다</b>고 소개합니다(제조사 주장). 표면은 촘촘하게 짠 천(micro-woven), 바닥은 미끄럼 방지 고무입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스 하드웨어(2025-05-01)에 따르면 일반 QcK는 두께 <b>2~3mm</b>(크기에 따라), 작은 것부터 5XL까지 7가지 크기이고, 두꺼운 QcK Heavy는 4~6mm입니다. 미국 정가는 QcK 14.99달러, Heavy 24.99달러부터입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 기사는 2025년에 나온 <b>QcK Performance</b> 3종을 소개합니다. Speed(나일론 혼방), Balance(폴리에스터, 일반 QcK와 비슷한 느낌), Control(오톨도톨한 질감)이고 모두 두께 3.5mm·네오프렌 폼 바닥, L(490×420mm) 39.99달러·XL(900×400mm) 49.99달러입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "윈도우 센트럴(2020-09-29)은 책상 전체를 덮는 3XL(122×61cm)·4XL(122×76cm)·5XL(160×80cm)이 추가됐고 두께는 0.31cm, 값은 49.99~99.99달러(RGB판 99.99~149.99달러)라고 전했습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 QcK+ 표기로 쓰는 프로는 215명(마우스패드 기록 4,912명 중 4.4%, 5위)입니다. 해마다 비율은 2021년 5.0% → 2023년 2.8% → 2026년 0.7%로 줄었습니다. 오래 쓰던 선수가 많아 누적 순위는 높지만 요즘 새로 고르는 사람은 적습니다.",
+   "대신 같은 계열의 두꺼운 판이 남았습니다. 최근 2년 CS2 프로 211명 중 1위는 QcK Heavy(29명)이고 QcK+는 10명으로 4위입니다. QcK·QcK+·Heavy·Edge 등 표기를 모두 합치면 2024년 12월 이후 기록이 확인된 프로가 110명이고, 그중 CS2가 53명으로 절반쯤입니다."
+  ],
+  "skip": [
+   "푹신하게 눌리는 느낌을 원하면: 일반 QcK는 2~3mm로 얇습니다. CS2 프로가 더 많이 쓰는 <a href='/gear/steelseries-qck-heavy/'>QcK Heavy</a>(4~6mm)를 보세요.",
+   "더 빠르거나 더 잘 멈추는 천 패드를 원하면: 일반 QcK는 한 가지 표면뿐입니다. Speed·Control을 고를 수 있는 <a href='/gear/steelseries-qck-performance/'>QcK Performance</a>가 있습니다.",
+   "요즘 프로 흐름을 따라 사려면: QcK+ 비율은 2026년 0.7%로 줄었습니다. 최근 순위는 <a href='/best/pad/'>프로 마우스패드 순위</a>에서 먼저 보세요.",
+   "책상 전체를 덮고 싶다면: QcK는 3XL~5XL 데스크 매트 크기도 있으니, 사기 전에 책상 폭(5XL은 160cm)과 맞는지 재 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "SteelSeries 공식",
+    "title": "QcK gaming mousepads",
+    "url": "https://steelseries.com/gaming-mousepads/qck-series?country=US",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "SteelSeries QCK Performance Series mousepad hands-on",
+    "url": "https://www.tomshardware.com/peripherals/mice/steelseries-qck-performance-series-mousepad-hands-on",
+    "date": "2025-05-01"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "SteelSeries launches larger QcK gaming mousepads with optional RGB lighting",
+    "url": "https://www.windowscentral.com/steelseries-launches-larger-qck-gaming-mousepads-optional-rgb-lighting",
+    "date": "2020-09-29"
+   }
+  ]
+ },
+ "artisan-hien": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "아티산 공식 글로벌 몰은 히엔을 <b>'빠른 초반 출발과 매우 거친 질감의 표면'</b>을 가진 밸런스-스피드 패드로 소개합니다. 표면은 단단하게 처리한 거친 천, 폴리에스터 100%, 일본산입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "단단함은 세 가지입니다. XSOFT(매우 무름) = 멈춤이 강해 미세 조정·반동 제어에, SOFT(적당히 무름) = 여러 조준 방식에 두루, MID(단단함) = 고른 활주로 트래킹 위주. 두께는 4mm(MID는 3mm)입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "크기는 S 240×210, M 310×240, L 420×330, XL 490×420, XXL 500×490mm입니다. 일본 공식 몰 시작가는 <b>3,300엔</b>으로, 같은 몰의 하야테 오츠 V2(7,000엔부터)의 절반이 안 됩니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "아티산은 색에 따라 미끄러짐·질감이 다를 수 있고, 센서 인식·마우스 궁합 문제로는 반품·교환을 받지 않는다고 적어 둡니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "예전 영문 설명 페이지는 '가볍게 미끄러지지만 확실히 멈춘다'고 쓰고, 등급표에서 MID는 속도 Excellent·멈춤 Average, SOFT는 둘 다 Good, XSOFT는 속도 Average·멈춤 Excellent로 매깁니다. 표면 설명은 이 페이지가 '배 껍질 같은 결(pearskin)', 글로벌 몰이 '매우 거친 질감'으로 서로 표현이 다릅니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 이 표기(Artisan Hien)로 쓰는 프로는 52명(마우스패드 기록 4,912명 중 1.1%, 12위)입니다. 해마다 비율은 2021년 0.9% → 2022년 2.2% → 2025년 0.9% → 2026년 1.8%로 1~2% 사이를 오가며 꾸준합니다.",
+   "게임별로는 레인보우 식스 시즈 프로 488명 중 11명(2.3%)으로 전체 평균의 2배입니다. SOFT·XL·Ninja FX 같은 표기를 모두 합친 히엔 계열로 보면 2024년 12월 이후 기록이 확인된 프로가 33명(발로란트 12·시즈 10명 등)입니다."
+  ],
+  "skip": [
+   "손목·손바닥에 닿는 표면이 매끄럽길 원하면: 아티산도 '매우 거친 질감'이라고 소개합니다. 아티산이 히엔의 윗급으로 소개하는 <a href='/gear/artisan-hayate-otsu-soft/'>하야테 오츠 SOFT</a>를 보세요.",
+   "확실히 멈추는 컨트롤 패드를 원하면: 히엔은 '빠른 출발' 쪽입니다. 같은 히엔이라도 XSOFT가 멈춤이 가장 강하고, 아티산의 다른 패드는 <a href='/report/artisan-mousepad-guide/'>아티산 마우스패드 종류 비교</a>에서 프로 사용 수로 보세요.",
+   "내 마우스와 안 맞으면 반품하려는 경우: 아티산은 센서 궁합 문제로는 반품·교환을 받지 않으니, 판매처 반품 규정을 먼저 보세요.",
+   "국내에서 살 때: 단단함(XSOFT·SOFT·MID)과 크기가 옵션으로 나뉘니, 프로 기록과 같은 조합인지 상품 옵션을 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "ARTISAN 공식 글로벌 몰",
+    "title": "FX HIEN",
+    "url": "https://artisan-jp.com/global/fx-hien",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ARTISAN",
+    "title": "FX HIEN (영문 제품 설명)",
+    "url": "https://www.artisan-jp.com/fx-hien-eng.html",
+    "date": "확인 2026-12-23"
+   }
+  ]
  }
 }

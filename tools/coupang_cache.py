@@ -74,7 +74,7 @@ except Exception:
 def match(key, name):
     """우리 제품명 단어가 순서대로 붙어 있고, 뒤에 다른 모델 번호(예: SUPERLIGHT 2)가 이어지지 않으며,
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
-    nl = name.lower()
+    nl = name.lower().replace('새턴 프로', 'saturn pro').replace('새턴', 'saturn')   # 2026-12-23: LGG 새턴 프로가 펄사 eS 새턴 프로(한글 상품명)로 팔려 영문 단어와 맞춤
     if key.lower() in _SKIPL or BAD.search(name): return False
     _own = key.lower() + (' zowie' if 'benq' in key.lower() else '')
     if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
