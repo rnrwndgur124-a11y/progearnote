@@ -1005,6 +1005,7 @@ def change_log_html(p):
     return (f"<section class='sec' id='changes'><div class='sec-h'><div><h2>{esc(p['id'])} 장비 교체 기록</h2><p>프로장비노트가 매일 기록을 비교해 찾은 변경입니다</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>찾은 날</th><th>종류</th><th>이전</th><th>지금</th><th>무엇이 달라졌나</th></tr></thead><tbody>"
             + ''.join(rows) + "</tbody></table></div><p class='note' style='margin-top:10px'>찾은 날은 자료가 바뀐 것을 확인한 날이라, 선수가 실제로 바꾼 날은 더 빠를 수 있습니다. 바꾼 이유는 본인이 밝힌 것이 없으면 적지 않습니다.</p></section>")
 
+import player_story
 def player_page(p, by_mouse, teammates):
     g = GAMES[p['game']]
     nm = disp(p)
@@ -1137,7 +1138,8 @@ def player_page(p, by_mouse, teammates):
         self_html = (f"<section class='sec' id='latest'><div class='sec-h'><div><h2>{esc(p['id'])} 최신 장비 — 본인이 직접 밝힌 목록</h2><p>본인 {esc(_s['type'])} · {esc(_sg['date'])} 공개 · {esc(_sg.get('checked', ''))} 확인</p></div></div>"
                      f"<div class='gear'>{''.join(_sc)}</div>" + (f"<div class='tw' style='margin-top:12px'><table class='tbl'><tbody>{_str}</tbody></table></div>" if _str else '')
                      + f"<p class='note' style='margin-top:12px'>출처: <a href='{esc(_s['url'])}' rel='nofollow noopener' target='_blank'>{esc(_s['outlet'])}</a> ({esc(_s['date'])}){(' · ' + esc(_sg['also'])) if _sg.get('also') else ''}. 본인이 적은 목록을 그대로 옮겼고, 이후에 바뀌었을 수 있습니다.</p></section>")
-    summary = ' '.join(parts)
+    pstory = player_story.story(sys.modules[__name__], p) if index_worthy(p) and not _sg else ''   # 본인이 밝힌 더 새 장비가 있으면 옛 기록과 섞이지 않게 뺀다
+    summary = '' if (pstory and v2_first) else ' '.join(parts[:1] if (pstory and not _sg) else parts)   # 눈에 띄는 점이 있으면 장비 순위를 읽어 주던 문장을 대신한다
     _dl = deep_links([p['gear'][k]['full'] for k in ('mouse', 'keyboard', 'monitor') if k in p['gear']])
     deep_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 장비, 사기 전에 비교하기</h2><p>같은 값대의 다른 제품과 나란히 놓고 봤어요</p></div></div><div class='gposts'>{_dl}</div></section>" if _dl else ''
     tc = TEAM_CHAIR.get((p['team'] or '').lower())
@@ -1187,7 +1189,7 @@ def player_page(p, by_mouse, teammates):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
-<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
+<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}{faq_html}
@@ -1204,7 +1206,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             return m.group(0) if _nb[0] == 1 and p['kr'] else ''
         if not p['kr']: body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
-    if _stale:   # 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
+    if _stale or not index_worthy(p):   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
@@ -1589,6 +1591,8 @@ def product_page(x, pages_set, all_ps):
     desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
     if prod_index_worthy(x) and path not in GA_VISITED and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
+    if not prod_index_worthy(x):   # 색인에서 뺀 제품 페이지에는 구매 버튼을 두지 않는다(두 AI 공통 지적)
+        body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
     write(path, shell(title, desc, path, body, ld=[crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
     return path
 
