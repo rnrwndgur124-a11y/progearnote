@@ -557,6 +557,8 @@ def succ_card(nm, x):
     → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
     f = PRODUCT_FACTS.get(x['slug']) or {}
     sc = f.get('succ')
+    if f.get('buynote') and cp(nm):   # 2026-12-23 07시: 쿠팡 상품명이 다른 판(후속 모델) 발송을 밝힌 경우, 버튼 바로 위에 그대로 알린다
+        return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['buynote']}</p>" + buy_card(nm)
     if not sc or cp(nm) or not cp(sc) or norm(sc) in DISCONTINUED:
         return buy_card(nm)
     return (f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>이 판은 쿠팡에서 같은 상품을 확인하지 못했습니다. 아래는 지금 판매 중인 <b>후속 모델 {esc(prod_ko(sc))}</b>입니다(차이는 아래 '한눈에' 참고).</p>" + buy_card(sc))

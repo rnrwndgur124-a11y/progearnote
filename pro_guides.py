@@ -5250,3 +5250,56 @@ GUIDES += [dict(slug='logitech-pro-x2-superstrike-vs-pro-x3-superstrike', field=
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 22일 확인. 사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(숫자는 tools/report_superstrike.py 로 다시 셀 수 있음). LCK 선수는 <a href="https://prosettings.net/lists/league-of-legends/" rel="noopener nofollow" target="_blank">ProSettings 롤 목록</a>(2026-12-16 확인). 제품 자료: <a href="https://www.logitechg.com/en-us/discover/learn/superstrike-vs-superlight-2" rel="noopener nofollow" target="_blank">로지텍 슈퍼스트라이크 vs 지슈라2</a>, <a href="https://www.logitechg.com/en-my/products/gaming-mice/pro-x2-superstrike-mouse.html" rel="noopener nofollow" target="_blank">로지텍 PRO X2</a>, <a href="https://www.logitechg.com/shop/p/pro-x3-superstrike-mouse" rel="noopener nofollow" target="_blank">로지텍 PRO X3</a>, <a href="https://www.tweaktown.com/news/113737/logitech-g-pro-x3-superstrike-gaming-mouse-officially-arrives-heres-whats-changed-over-the-x2/index.html" rel="noopener nofollow" target="_blank">트윅타운(2026-09-23)</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/sorry-early-adopters-logitech-is-releasing-an-improved-superstrike-making-the-original-all-but-obsolete-just-months-after-launch/" rel="noopener nofollow" target="_blank">PC게이머(2026-09-23)</a>, <a href="https://www.notebookcheck.net/1404956.html" rel="noopener nofollow" target="_blank">노트북체크(2026-09-23)</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/logitech-g-pro-x3-superstrike-review" rel="noopener nofollow" target="_blank">톰스하드웨어 리뷰(2026-11-04)</a>, <a href="https://prosettings.net/reviews/logitech-g-pro-x3-superstrike/" rel="noopener nofollow" target="_blank">프로세팅스 리뷰(2026-10-06)</a>, <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x2-superstrike-logitech-g-pro-x3-superstrike/113998/156082" rel="noopener nofollow" target="_blank">RTINGS 비교</a>, <a href="https://quasarzone.com/bbs/qc_user/views/147738" rel="noopener nofollow" target="_blank">퀘이사존 사용기(제품 제공)</a>, <a href="https://quasarzone.com/bbs/qc_user/views/147784" rel="noopener nofollow" target="_blank">퀘이사존 사용기</a>. 국내 값: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1387302" rel="noopener nofollow" target="_blank">컴퓨존 PRO X3</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1074047" rel="noopener nofollow" target="_blank">컴퓨존 지슈라2</a>, <a href="https://funfunhan.com/2478727" rel="noopener nofollow" target="_blank">X2 국내 출시가(2026-02-12)</a>, 쿠팡 값은 쿠팡 파트너스 조회값(2026-12-16)이며 매일 바뀝니다. X3 최대 DPI는 대부분 자료가 48,000, 일부가 44,000으로 적었습니다(일반 게임에서는 쓰지 않는 범위). 프로장비노트가 직접 재거나 써 본 값은 아닙니다.</p>
 ''')]
+
+GUIDES += [
+    dict(slug='pro-mouse-brand-shift-2020-2026', field='game', kind='report', games=['valorant', 'counterstrike', 'apexlegends', 'overwatch', 'rainbowsix'], slot='mouse', date='2026-12-23',
+         title='프로 마우스 브랜드 변화 2020→2026 — 로지텍·레이저·조위 밖 브랜드가 17%에서 35%로',
+         desc='5개 FPS 프로 마우스 기록 3,926건을 해마다 다시 셌습니다. 조위는 24%에서 6%로 줄고, 램주·펄사·WLMOUSE 같은 빅3 밖 브랜드는 17%에서 35%로 늘었습니다. 에이펙스는 64%가 빅3 밖이고, CS2는 조위 자리를 로지텍이 채웠습니다.',
+         kw='프로게이머 마우스 브랜드, 게이밍 마우스 브랜드 순위, 마우스 브랜드 점유율, 램주 마우스, 펄사 마우스, WLMOUSE 마우스, ATK 마우스, 엔드게임 기어 마우스, 조위 마우스 프로, 로지텍 레이저 점유율',
+         links=[['guide/pro-gear-brand-share/', '프로 장비 브랜드 점유율(지금 기준)'], ['report/pro-gear-generation-shift-2026/', '프로 장비 세대교체 — 늘어난 제품·줄어든 제품'], ['report/valorant-pro-mouse-top10/', '발로란트 프로 마우스 TOP 10'], ['gear/lamzu-maya-x/', '램주 마야 X 한눈에'], ['report/pro-mouse-weight-sensitivity/', '게임별 프로 마우스 무게·감도'], ['mouse-size/', '마우스 크기 비교'], ['best/mouse/', '프로 마우스 순위']],
+         buys=[['마우스 · 빅3 1위', '로지텍 PRO X SUPERLIGHT 2', '60g · 2025~2026 다섯 게임 기록에서 여전히 가장 많은 모델', '로지텍 PRO X SUPERLIGHT 2', '실패 확률이 낮은 대칭형부터 시작할 사람'],
+               ['마우스 · 빅3 밖', '펄사 X2 크레이지라이트', '2025~2026 빅3 밖 브랜드 계열 중 가장 많은 펄사 X2 계열(24건) · 쿠팡 상품은 RFP 에디션', 'Pulsar X2 CrazyLight', '작고 낮은 대칭형을 찾는 사람'],
+               ['마우스 · 빅3 밖', '엔드게임 기어 OP1 8k', '에이펙스에서 빅3 밖 브랜드가 많아진 흐름의 한 축 · 8,000Hz', 'Endgame Gear OP1 8k', '작은 대칭형에 높은 폴링을 원하는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>발로란트·CS2·에이펙스·오버워치 2·레인보우 식스 프로의 마우스 기록 3,926건을 확인 연도별로 나눠 보면, 로지텍·레이저·조위 '빅3' 밖 브랜드의 비중이 2020년 17.1%에서 2026년 35.0%로 두 배가 됐습니다.</b> 같은 기간 조위는 24.3%에서 5.8%로 줄었고, 로지텍은 2022년 57.5%로 정점을 찍은 뒤 41.6%로 내려왔습니다. 레이저는 11.0%에서 17.5%로 늘었습니다.</p>
+<p>그런데 게임별로 나누면 그림이 다릅니다. 에이펙스는 2025~2026년 기록의 <b>63.8%</b>가 빅3 밖 브랜드이고, CS2는 21.1%로 거의 그대로입니다. CS2에서는 줄어든 조위 자리를 새 브랜드가 아니라 로지텍이 채웠습니다. "요즘 프로는 다 신흥 브랜드를 쓴다"는 말은 게임에 따라 맞기도 하고 틀리기도 합니다.</p>
+<table class="gtab"><tr><th>확인 연도</th><th>기록</th><th>로지텍</th><th>레이저</th><th>조위</th><th>빅3 밖</th></tr>
+<tr><td>2020</td><td>626</td><td>47.7%</td><td>11.0%</td><td>24.3%</td><td>17.1%</td></tr>
+<tr><td>2021</td><td>757</td><td>56.1%</td><td>7.9%</td><td>14.8%</td><td>21.2%</td></tr>
+<tr><td>2022</td><td>607</td><td>57.5%</td><td>12.3%</td><td>8.9%</td><td>21.2%</td></tr>
+<tr><td>2023</td><td>665</td><td>56.1%</td><td>14.6%</td><td>6.3%</td><td>23.0%</td></tr>
+<tr><td>2024</td><td>613</td><td>49.7%</td><td>18.2%</td><td>6.4%</td><td>25.7%</td></tr>
+<tr><td>2025</td><td>401</td><td>43.3%</td><td>17.9%</td><td>4.7%</td><td>34.1%</td></tr>
+<tr><td>2026</td><td>257</td><td>41.6%</td><td>17.5%</td><td>5.8%</td><td>35.0%</td></tr></table>
+<p class="mut">해마다 게임별 인원이 달라서(2020년은 CS2 기록이 44%, 2026년은 27%), 각 해의 비율을 2026년 게임 구성에 맞춰 다시 계산했습니다. 맞추기 전 값도 빅3 밖 17.4% → 35.0%로 방향은 같습니다. 2020년(626건)과 2026년(257건) 차이는 표본 오차 범위(각각 약 14~20%, 29~41%)를 넘습니다.</p>
+<h2>표를 읽을 때 주의할 점</h2>
+<p>여기서 '연도'는 그 선수의 장비 기록이 마지막으로 확인·수정된 날짜입니다. 2020년 줄에는 그 뒤로 기록이 고쳐지지 않은 선수(은퇴했거나 장비를 바꾸지 않은 선수)가 들어 있습니다. 장비를 바꾼 선수일수록 기록이 새로 고쳐질 가능성이 높아서, 최근 연도에는 새 제품·새 브랜드가 실제보다 많이 잡혔을 수 있습니다. 같은 선수를 몇 년 동안 따라간 숫자가 아니라 "그해에 확인된 기록의 구성"이라는 점을 감안해 보세요.</p>
+<p>점유율이 늘었다고 그 브랜드가 더 좋다는 뜻도 아닙니다. 팀 후원 계약, 선수 이름을 건 한정판, 새 제품 출시 시기가 모두 숫자에 섞여 있습니다.</p>
+<h2>게임마다 다르게 바뀌었다</h2>
+<table class="gtab"><tr><th>게임</th><th>2020~2021 빅3 밖</th><th>2025~2026 빅3 밖</th><th>2025~2026 많이 쓰는 브랜드</th></tr>
+<tr><td><a href="/apex/">에이펙스</a></td><td>22.2% (180건)</td><td><b>63.8%</b> (69건)</td><td>로지텍 18 · 펄사 8 · 엔드게임 기어 8 · WLMOUSE 6 · 레이저 5</td></tr>
+<tr><td><a href="/ow/">오버워치 2</a></td><td>15.2% (66건)</td><td>42.3% (78건)</td><td>로지텍 34 · 레이저 9 · 펄사 6 · 램주 5</td></tr>
+<tr><td><a href="/r6/">레인보우 식스</a></td><td>24.4% (217건)</td><td>33.7% (95건)</td><td>로지텍 42 · 레이저 19 · 펄사 10 · 램주 8</td></tr>
+<tr><td><a href="/val/">발로란트</a></td><td>19.2% (323건)</td><td>30.9% (217건)</td><td>레이저 74 · 로지텍 66 · 램주 30 · 조위 10</td></tr>
+<tr><td><a href="/cs/">CS2</a></td><td>17.9% (597건)</td><td>21.1% (199건)</td><td>로지텍 118 · 조위 21 · 레이저 18 · 펄사 9</td></tr></table>
+<p><b>에이펙스</b>는 변화가 가장 큽니다. 2020~2021년에는 로지텍이 절반(180건 중 93건)이었는데 2025~2026년에는 69건 중 18건(26%)입니다. 남은 자리는 한 브랜드가 아니라 펄사·엔드게임 기어·WLMOUSE·파이널마우스 등으로 잘게 나뉘었습니다. 69건이라 한두 팀의 선택에도 비율이 크게 흔들릴 수 있습니다.</p>
+<p><b>오버워치 2</b>도 로지텍 비중이 74%(66건 중 49건)에서 44%(78건 중 34건)로 줄었습니다. 다만 한국 선수만 보면 2025년 이후 기록 19건 중 레이저 10건, 로지텍 5건으로 빅3 비중이 높습니다. 빅3 밖 네 명은 선준(펄사 X2 크레이지라이트 미니 PRX), 슈비(ATK 드래곤플라이 R1 프로맥스), Kaoru(램주 마야 8K), Ashiax(펄사 Xlite 크레이지라이트 미니)입니다.</p>
+<p><b>발로란트</b>는 2025~2026년 기록에서 레이저(74건, 34%)가 로지텍(66건, 30%)을 앞선 유일한 게임입니다. 바이퍼 V3 프로가 많이 쓰인 영향이 큽니다. 빅3 밖에서는 램주가 30건으로 혼자 두드러지고, 그중 대부분이 마야 X입니다.</p>
+<p><b>CS2</b>는 가장 보수적입니다. 2020~2021년 597건 중 216건(36%)이던 조위가 2025~2026년 199건 중 21건(11%)으로 줄었지만, 그 사이 로지텍이 40%에서 59%로 늘었습니다. 빅3 밖 비율은 17.9% → 21.1%로 거의 그대로입니다. 조위에서 옮긴 선수가 많다면 새 브랜드보다 로지텍을 골랐다는 뜻입니다(같은 선수를 따라간 숫자는 아니라 단정할 수는 없습니다).</p>
+<h2>빅3 밖에서 누가 늘었나</h2>
+<p>2025~2026년 다섯 게임 기록 658건 중 빅3 밖은 218건입니다. 브랜드로는 램주 51 · 펄사 38 · WLMOUSE 23 · 파이널마우스 20 · 엔드게임 기어 17 · ATK 12 · 박시 12건 순입니다. 모델 계열로 묶으면 펄사 X2 계열 24건, WLMOUSE 비스트 X 계열 21건, 램주 마야 X 21건, 램주 아틀란티스 15건, 파이널마우스 ULX 계열 13건, 엔드게임 기어 OP1 계열 12건입니다.</p>
+<p>해마다 보면 순서도 달랐습니다. 램주는 2022년 0.6%에서 2025년 9.4%까지 가장 빨리 늘었다가 2026년 5.1%입니다. 펄사도 2025년 8.0%에서 2026년 3.9%입니다. 반대로 ATK(2025년 0.8% → 2026년 3.5%)와 엔드게임 기어(1.9% → 4.3%)는 2026년에 늘었습니다. 2026년 기록은 257건이라 한 브랜드에 몇 명만 더해져도 1~2%씩 움직이니, 한 해 숫자로 "대세"를 정하기보다 2~3년 흐름을 보세요.</p>
+<h2>브랜드보다 모양을 먼저 보세요</h2>
+<p>2025~2026년 다섯 게임 기록에서 가장 많은 모델은 여전히 로지텍 지슈라2(104건)입니다. 빅3 밖에서 가장 많은 램주 마야 X(21건)도 지슈라2처럼 좌우 대칭형이고, 무게는 47~48g으로 더 가볍습니다(<a href="/gear/lamzu-maya-x/">램주 마야 X 한눈에</a>). 프로가 새 브랜드로 옮겨도 손에 익은 쥐는 방식은 그대로인 경우가 많으니, 새 브랜드를 고를 때도 브랜드 이름보다 지금 쓰는 마우스와 길이·너비·높이가 얼마나 다른지를 먼저 비교하세요. <a href="/mouse-size/">마우스 크기 비교</a>에서 두 마우스를 나란히 놓고 볼 수 있습니다.</p>
+<h2>빅3 밖 브랜드를 살 때 확인할 것</h2>
+<p>프로가 많이 쓴다고 국내에서 사기 쉬운 것은 아닙니다. 첫째, <b>같은 이름에 판이 여러 개</b>입니다. 램주 마야 X는 쿠팡 상품명에 'V2 시리즈'가 섞여 있고, 펄사 X2는 크기(미니·미디엄)와 에디션이 나뉩니다. 프로 기록과 같은 판인지 상품 옵션을 확인하세요. 둘째, <b>보증과 수리</b>입니다. 해외 판매자 상품은 국내 수리 창구가 없을 수 있으니 판매처의 보증 조건을 먼저 보세요. 셋째, 국내 가격이 해외 정가보다 크게 비싼 경우가 많습니다. 각 제품 페이지에 쿠팡 조회가와 날짜를 적어 두었습니다.</p>
+<p>무엇을 사야 할지 아직 정하지 못했다면, 가장 많은 프로가 오래 써 온 모델에서 시작하는 편이 실패할 확률이 낮습니다. 2025~2026년에도 다섯 게임 기록에서 가장 많은 모델은 로지텍 지슈라2입니다. 지슈라2가 손에 크거나 무겁게 느껴질 때, 같은 대칭형에서 더 작은 빅3 밖 모델로 넘어가는 순서가 무난합니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>조위 마우스는 이제 프로가 안 쓰나요?</h3>
+<p>줄었지만 남아 있습니다. 2025~2026년 다섯 게임 기록 658건 중 37건(5.6%)이고, 그중 CS2가 21건입니다. 조위가 많이 쓰이던 2020년 CS2 기록이 오래 고쳐지지 않은 경우도 있어, 지금 쓰는 사람 수는 이보다 적거나 많을 수 있습니다.</p>
+<h3>이 숫자는 지금 프로장비노트 순위와 왜 다르나요?</h3>
+<p><a href="/best/mouse/">프로 마우스 순위</a>와 <a href="/guide/pro-gear-brand-share/">브랜드 점유율</a>은 26개 게임의 모든 기록을 날짜 구분 없이 셉니다. 이 리포트는 다섯 FPS만, 확인 연도별로 나눠 셌습니다.</p>
+<h3>한국 프로는 어떤가요?</h3>
+<p>다섯 게임에서 2025년 이후 마우스 기록이 확인된 한국 선수는 19명뿐이라 비율로 말하기 어렵습니다. 19명 중 레이저 10명, 로지텍 5명, 펄사 2명, 램주 1명, ATK 1명입니다. 선수별 장비는 <a href="/kr/">한국 프로 장비</a>에서 볼 수 있습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 23일 집계. 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수별 장비 기록을 직접 집계(발로란트·CS2·에이펙스·오버워치 2·레인보우 식스, 기록 날짜가 2020-01-01 이후이고 마우스 브랜드가 적힌 기록만. 브랜드 표기 차이는 합침, BenQ ZOWIE는 조위로 셈). 숫자는 tools/report_brand_shift.py 로 다시 셀 수 있습니다. 쿠팡 상품명은 쿠팡 파트너스 공식 API 조회 결과입니다.</p>''')]
