@@ -3259,7 +3259,7 @@ GUIDES += [dict(slug='tekken-pro-arcade-stick-lever', field='game', kind='report
     title='철권 프로 스틱·레버·버튼 모음 — 무릎·로우하이·전띵 등 20명이 직접 밝힌 장비',
     desc='철권 프로·스트리머 20명이 2024년 11월 영상에서 직접 말한 스틱·레버·버튼. 버튼은 19명 중 16명이 게이머핑거, 스틱은 ASI VM6R·메이크스틱 프라임, 레버는 무릎 레버 계열이 가장 많았습니다.',
     kw='철권 프로 스틱, 철권 레버 추천, 무릎 레버, 무릎 스틱, 철권8 스틱 추천, 철권 프로 장비, 게이머핑거 버튼, 메이크스틱 프라임, VM6R',
-    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 추천: 키츠네·빅트릭스·노바블레이드'], ['guide/', '장비 가이드 전체'], ['best/', '프로 장비 순위']],
+    links=[['report/fighting-game-stick-vs-leverless-vs-pad/', '레버 vs 레버리스 vs 패드, 처음엔 뭘 살까'], ['report/kitsune-vs-victrix-pro-ko-vs-novablade-pro/', '레버리스 추천: 키츠네·빅트릭스·노바블레이드'], ['guide/', '장비 가이드 전체'], ['best/mouse/', '프로 장비 순위']],
     buys=[['스틱', '메이크스틱 프라임', '무릎·전띵·Infested가 쓰는 국산 스틱 본체', '메이크스틱 프라임', '프로와 같은 국산 스틱을 원하는 사람'],
           ['레버', '무릎 레버', '무릎이 만든 레버 · 영상 속 5명이 무릎 레버 계열', '무릎 레버', '레버만 바꿔 손맛을 맞추고 싶은 사람'],
           ['버튼', '게이머핑거 버튼', '버튼을 밝힌 19명 중 16명이 사용', '게이머핑거 버튼', '버튼 반응을 빠르게 바꾸고 싶은 사람'],

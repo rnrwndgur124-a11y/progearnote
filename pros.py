@@ -258,7 +258,10 @@ def pages(shell, write, root, origin):
     path = f"{root}pro/"
     fcards = ''.join(f"<a class='fcard' href='{root}pro/{f['field']}/' style='--fc:{FIELD_COLOR.get(f['field'], '#111')}'><i>{esc(f['name'][0])}</i><b>{esc(f['name'])}</b><span>{len(f['people'])}명 · {sum(len(p['items']) for p in f['people'])}개</span></a>" for f in fields)
     body = (f"<main class='wrap' style='padding-top:28px'>{tabs('')}<h1>프로가 실제로 쓰는 것</h1><p class='lead'>프로게이머·유튜버·개발자가 직접 쓴다고 밝힌 게임 장비, 촬영·녹음 장비, 책상 장비, 전자기기를 출처와 함께 모았습니다. 출처가 확인된 것만 올립니다.</p>"
-            f"<section class='sec' style='padding-top:6px'><div class='fcards'><a class='fcard' href='{root}' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 장비</span></a>{fcards}</div></section><section class='sec'>{NOTICE}</section></main>")
+            f"<section class='sec' style='padding-top:6px'><div class='fcards'><a class='fcard' href='{root}' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 장비</span></a>{fcards}</div></section>"
+            + ''.join(f"<section class='sec'><div class='sec-h'><div><h2>{esc(f['name'])}</h2><p>{len(f['people'])}명 · 물건 {sum(len(p['items']) for p in f['people'])}개 · 출처 확인</p></div><a class='more' href='{root}pro/{f['field']}/'>전체 →</a></div><div class='chips'>"
+                      + ''.join(f"<a href='{root}pro/{f['field']}/{p['slug']}/'>{esc(p['name'])} · {esc(p['role'])} · {len(p['items'])}개</a>" for p in f['people']) + "</div></section>" for f in fields if f['people'])
+            + f"<section class='sec'>{NOTICE}</section></main>")
     write(path, shell("프로가 실제로 쓰는 것 — 게임·유튜버·데스크·전자기기 | 프로장비노트", "프로게이머·유튜버·개발자가 실제로 쓰는 게임 장비, 촬영 장비, 책상 장비, 전자기기를 출처와 함께 정리.", path, body))
     urls.append(path)
     # 첫 화면 블록

@@ -34,6 +34,8 @@ esc = lambda s: html.escape(str(s or ''), quote=True)
 LINKS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang.json')
 INDEXNOW_KEY = '7f3c9a1e5b2d4f8a9c6e0b1d2a3f4e5c'
 NAVER_VERIFY = 'd3eff838f9d792223588342958e185a3323a6171'  # 네이버 서치어드바이저 HTML 태그 content 값
+from page_intro import intro_html
+INTRO_N = {'pages': 0, 'all': 0}
 DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.'
 
 @functools.lru_cache(maxsize=None)
@@ -807,7 +809,23 @@ a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2
 
 LOGO_SVG = '<svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 3v6"/></svg>'
 
+_BTN_RE = re.compile(r'(<div class="cpp">(?:(?!</div>).)*</div>)?<a class="(?:buy[^"]*|cpc)" href="([^"]+)"[^>]*rel="sponsored[^>]*>.*?</a>', re.S)
+DEDUP_STAT = collections.Counter()
+
+def dedupe_buy(body):
+    """애드센스 기준: 한 페이지에 같은 쿠팡 상품 버튼은 한 번만. 두 번째부터는 지운다."""
+    seen = set()
+    def f(m):
+        u = m.group(2)
+        if u in seen:
+            DEDUP_STAT['removed'] += 1
+            return ''
+        seen.add(u); DEDUP_STAT['kept'] += 1
+        return m.group(0)
+    return _BTN_RE.sub(f, body)
+
 def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=False):
+    body = dedupe_buy(body)
     canon = ORIGIN + path
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
     on = lambda p: ' class="on"' if path.startswith(p) else ''
@@ -824,6 +842,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
 {body}
+{'' if noindex else intro_html(path, INTRO_N)}
 {'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
 <script src="{ROOT}stat.js?v=10" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
@@ -1377,7 +1396,7 @@ def product_page(x, pages_set, all_ps):
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
-<section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div><div class="grid">{''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60])}</div>
+<section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
@@ -1534,6 +1553,70 @@ def kr_page(pages):
         ld=[fld, crumbs_ld([(SITE, ROOT), ("한국 선수", path)])], keywords=kw("한국 프로게이머 장비, 한국 프로게이머 마우스, 한국 프로게이머 감도, 발로란트 한국 선수 장비, 오버워치 한국 선수 마우스, 프로게이머 세팅", [f"{ko_name(p)} 마우스" for p in kr if ko_name(p)][:12])))
     return path
 
+_BSLOT = {}
+def _brand_slot_rank(all_ps, k, b):
+    """그 부위에서 브랜드별 사용자 수 순위 (브랜드 이름 앞부분 기준)"""
+    if k not in _BSLOT:
+        c = collections.Counter()
+        for p in all_ps:
+            x = p['gear'].get(k)
+            if x and x.get('full') and x.get('brand'):
+                c[re.sub(r'(?i)zowie by benq|benq zowie', 'zowie', x['brand']).strip().lower()] += 1
+        _BSLOT[k] = (c, sum(c.values()))
+    c, tot = _BSLOT[k]
+    n = c.get(b.lower(), 0)
+    if not n: return None
+    rk = 1 + sum(1 for v in c.values() if v > n)
+    return rk, n, tot
+
+def _bstat(b, ul, all_ps):
+    out = []
+    for k, l in SLOTS:
+        cc = collections.Counter(p['gear'][k]['full'] for p in ul if p['gear'].get(k) and p['gear'][k].get('full', '').lower().startswith(b.lower()))
+        if not cc: continue
+        r = _brand_slot_rank(all_ps, k, b)
+        out.append((k, l, cc, r))
+    return out
+
+def brand_summary(b, bk, ul, all_ps, pages_set):
+    st = _bstat(b, ul, all_ps)
+    if not ul: return ''
+    by_game = collections.Counter(GAMES[p['game']] for p in ul)
+    kr = [p for p in ul if p['kr']]
+    share = round(100 * len(ul) / max(1, len(all_ps)), 1)
+    lines = [f"프로장비노트가 모은 {len(GAMES)}개 게임 프로 {len(all_ps):,}명 가운데 {len(ul):,}명({share}%)이 {esc(bk)} 장비를 씁니다."]
+    for k, l, cc, r in st:
+        top, v = cc.most_common(1)[0]
+        _j = '은' if (ord(l[-1]) - 0xAC00) % 28 else '는'
+        t = f"{l}{_j} {sum(cc.values())}명이 쓰고, 가장 많이 쓰는 모델은 {glink(top)}({v}명)입니다."
+        if r and r[1] >= 5 and 100 * r[1] / max(1, r[2]) >= 0.5: t += f" 정보가 있는 프로 {l} 사용자 {r[2]:,}명 중 {round(100*r[1]/max(1,r[2]),1)}%로 브랜드 순위 {r[0]}위입니다."
+        lines.append(t)
+    g = ', '.join(f"{n} {v}명" for n, v in by_game.most_common(5))
+    lines.append(f"게임별로는 {esc(g)} 순으로 많습니다.")
+    if kr:
+        names = ', '.join(esc(disp(p)) for p in kr[:10])
+        lines.append(f"한국 선수는 {len(kr)}명으로 {names}{' 등' if len(kr) > 10 else ''}이 있습니다.")
+    else:
+        lines.append("지금 자료에서는 이 브랜드를 쓰는 한국 선수가 확인되지 않습니다.")
+    linked = [p for p in ul if id(p) in pages_set][:12]
+    chips = ''.join(f"<a href='{url(p)}'>{esc(disp(p))} · {esc(GAMES[p['game']])}</a>" for p in linked)
+    return (f"<section class='sec'><div class='sec-h'><div><h2>숫자로 보는 {esc(bk)}</h2><p>선수 장비 자료 기준 · 매일 갱신</p></div></div>"
+            f"<p class='psum'>{' '.join(lines)}</p>"
+            + (f"<h3 style='margin:18px 0 8px;font-size:16px'>{esc(bk)} 쓰는 선수 페이지</h3><div class='chips'>{chips}</div>" if chips else '')
+            + "</section>")
+
+def brand_faq(b, bk, ul, all_ps):
+    st = _bstat(b, ul, all_ps)
+    if not st: return ''
+    k, l, cc, r = max(st, key=lambda x: sum(x[2].values()))
+    top, v = cc.most_common(1)[0]
+    kr = [p for p in ul if p['kr']]
+    qas = [(f"{bk} 장비를 쓰는 프로게이머는 몇 명인가요?", f"프로장비노트 자료 기준 {len(ul):,}명입니다. 선수마다 장비가 바뀔 수 있어 매일 자료를 다시 모읍니다."),
+           (f"프로가 가장 많이 쓰는 {bk} 제품은?", f"{l} 부문의 {top}로 {v}명이 씁니다."),
+           (f"{bk}를 쓰는 한국 프로게이머가 있나요?", (f"{len(kr)}명입니다: " + ', '.join(disp(p) for p in kr[:8]) + (' 등.' if len(kr) > 8 else '.')) if kr else "지금 자료에는 없습니다.")]
+    fh, _ = faq(qas)
+    return fh + "<p class='note'>선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 확인 날짜는 선수 페이지에 표시합니다.</p>"
+
 def brand_page(b, all_ps, pages_set):
     path = f"{ROOT}brand/{slug(b)}/"
     bk = BRAND_KO.get(b.lower(), b)
@@ -1541,9 +1624,10 @@ def brand_page(b, all_ps, pages_set):
     for k, l in SLOTS:
         c = collections.Counter({n: v for n, v in gear_counts(all_ps, k).items() if n.lower().startswith(b.lower())})
         if c: rows.append(f"<section class='sec'><div class='sec-h'><div><h2>프로가 쓰는 {esc(bk)} {l}</h2><p>{sum(c.values())}명</p></div></div>{rank_table(c, 15, False)}</section>")
-    users = sum(1 for p in all_ps if any(p['gear'][k]['full'].lower().startswith(b.lower()) for k in p['gear']))
+    ul = [p for p in all_ps if any(p['gear'][k]['full'].lower().startswith(b.lower()) for k in p['gear'] if p['gear'][k] and p['gear'][k].get('full'))]
+    users = len(ul)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 브랜드 / {esc(bk)}</div><h1>{esc(bk)} <small class=ak>{esc(b)}</small></h1>
-<p class="lead">프로게이머 {users:,}명이 {esc(bk)} 장비를 하나 이상 씁니다. 프로가 많이 쓰는 {esc(bk)} 마우스·키보드·패드·헤드셋·모니터 순위입니다.</p></div></section><main class="wrap">{''.join(rows)}</main>"""
+<p class="lead">프로게이머 {users:,}명이 {esc(bk)} 장비를 하나 이상 씁니다. 프로가 많이 쓰는 {esc(bk)} 마우스·키보드·패드·헤드셋·모니터 순위입니다.</p></div></section><main class="wrap">{brand_summary(b, bk, ul, all_ps, pages_set)}{''.join(rows)}{brand_faq(b, bk, ul, all_ps)}</main>"""
     write(path, shell(f"{bk}({b}) 쓰는 프로게이머 — 프로가 많이 쓰는 {bk} 마우스·키보드 순위 ({SITE})", f"{bk} 장비를 쓰는 프로 선수 {users:,}명. 프로게이머가 많이 쓰는 {bk} 마우스, 키보드, 마우스패드, 헤드셋, 모니터 순위.", path, body,
         ld=crumbs_ld([(SITE, ROOT), (bk, path)]), keywords=kw(f"{bk} 프로게이머, {bk} 마우스 추천, {bk} 키보드, {b} pro, {bk} 게이밍")))
     return path
@@ -2471,6 +2555,7 @@ def main():
     global PAGES_LIST, CHANGES, ALL_PS
     ALL_PS = ps
     PAGES_LIST = sorted(pages, key=lambda p: (p['game'], p['id'].lower()))
+    INTRO_N.update(pages=len(pages), all=len(ps))
     for gk in GAMES:
         gp = [p for p in ps if p['game'] == gk]
         for k, _ in SLOTS:
@@ -2538,8 +2623,23 @@ def main():
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     LM = lastmods()
     _seen = set(); urls = [u for u in urls if not (u in _seen or _seen.add(u))]
-    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{(LM.get(u) or [0, TODAY])[1]}</lastmod></url>\n' for u in urls) + '</urlset>\n'
-    open(os.path.join(OUT, 'sitemap.xml'), 'w').write(sm)
+    # 사이트맵 분리: 글·도구 / 장비·순위 / 선수 (서치콘솔에서 종류별 색인 상태를 따로 본다)
+    def _grp(u):
+        r = u[len(ROOT):]
+        if r.startswith(('guide/', 'pro/', 'report/', 'compare/', 'chair/')) or r.count('/') <= 1: return 'pages'
+        a = r.split('/')
+        if a[0] in set(GAME_SHORT.values()) and a[1] not in {k for k, _ in SLOTS} and not a[1].startswith(('best', 'worst', 'sens', 'setup')): return 'players'
+        return 'gear'
+    groups = collections.OrderedDict((g, []) for g in ('pages', 'gear', 'players'))
+    for u in urls: groups[_grp(u)].append(u)
+    idx = []
+    for g, us in groups.items():
+        if not us: continue
+        sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{ORIGIN}{u}</loc><lastmod>{(LM.get(u) or [0, TODAY])[1]}</lastmod></url>\n' for u in us) + '</urlset>\n'
+        open(os.path.join(OUT, f'sitemap-{g}.xml'), 'w').write(sm)
+        idx.append(f'<sitemap><loc>{BASE}sitemap-{g}.xml</loc><lastmod>{max((LM.get(u) or [0, TODAY])[1] for u in us)}</lastmod></sitemap>')
+    open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(idx) + '\n</sitemapindex>\n')
+    print('sitemaps', {g: len(us) for g, us in groups.items()})
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'og.png'), os.path.join(OUT, 'og.png'))
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'stat.js'), os.path.join(OUT, 'stat.js'))
     shutil.copytree(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'img'), os.path.join(OUT, 'img'), dirs_exist_ok=True)
@@ -2561,6 +2661,7 @@ def main():
     nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>')
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(nf)
     print(f'players={len(ps)} pages={len(pages)} kr={sum(p["kr"] for p in pages)} urls={len(urls)}')
+    print('dedupe', dict(DEDUP_STAT))
 
 if __name__ == '__main__':
     main()
