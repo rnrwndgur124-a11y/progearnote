@@ -986,6 +986,25 @@ def popular_extra(p, st_):
                        + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
     return f"<div class='sec-h' style='margin-top:22px'><div><h3 style='margin:0'>{esc(p['id'])} 감도·마우스, 숫자로 비교하면</h3></div></div>" + ''.join(out)
 
+def change_log_html(p):
+    # 우리가 매일 기록을 비교해 직접 찾은 장비 교체(2026-12-06부터). 표기만 바뀐 것은 뺀다. 이유는 본인 발언이 없으면 적지 않는다.
+    L = [c for c in CHANGES if c['g'] == p['game'] and c['t'] == p['title'] and re.sub(r'[^a-z0-9]', '', norm(c['from']).lower()) != re.sub(r'[^a-z0-9]', '', norm(c['to']).lower())]
+    if not L: return ''
+    key = lambda n: MSPEC.get(re.sub(r'[^a-z0-9]', '', n.lower()))
+    rows = []
+    for c in L:
+        cnt = GSTAT.get((p['game'], c['s']), ({}, 0))[0]
+        note = [f"{GAMES[p['game']]} 프로 가운데 이전 제품 {cnt.get(norm(c['from']), 0)}명 · 새 제품 {cnt.get(norm(c['to']), 0)}명"]
+        a, b = key(c['from']), key(c['to'])
+        if c['s'] == 'mouse' and a and b and a.get('g') and b.get('g'):
+            note.append(f"공식 무게 {a['g']:g}g → {b['g']:g}g ({b['g'] - a['g']:+g}g)")
+            if a.get('l') and b.get('l'): note.append(f"길이 {a['l']:g}mm → {b['l']:g}mm")
+            if a.get('conn') != b.get('conn'): note.append(f"{a.get('conn')} → {b.get('conn')}")
+            if a.get('shape') != b.get('shape'): note.append(f"{a.get('shape')} → {b.get('shape')}")
+        rows.append(f"<tr><td>{esc(c['d'])}</td><td>{dict(SLOTS)[c['s']]}</td><td>{glink(c['from'])}</td><td><b>{glink(c['to'])}</b></td><td>{esc(' · '.join(note))}</td></tr>")
+    return (f"<section class='sec' id='changes'><div class='sec-h'><div><h2>{esc(p['id'])} 장비 교체 기록</h2><p>프로장비노트가 매일 기록을 비교해 찾은 변경입니다</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>찾은 날</th><th>종류</th><th>이전</th><th>지금</th><th>무엇이 달라졌나</th></tr></thead><tbody>"
+            + ''.join(rows) + "</tbody></table></div><p class='note' style='margin-top:10px'>찾은 날은 자료가 바뀐 것을 확인한 날이라, 선수가 실제로 바꾼 날은 더 빠를 수 있습니다. 바꾼 이유는 본인이 밝힌 것이 없으면 적지 않습니다.</p></section>")
+
 def player_page(p, by_mouse, teammates):
     g = GAMES[p['game']]
     nm = disp(p)
@@ -1170,7 +1189,7 @@ def player_page(p, by_mouse, teammates):
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
@@ -1178,6 +1197,12 @@ var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textConte
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
 b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
+    if not _stale and url(p) not in GSC_KEEP:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
+        _nb = [0]
+        def _one(m):
+            _nb[0] += 1
+            return m.group(0) if _nb[0] == 1 else ''
+        body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
     if _stale:   # 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
