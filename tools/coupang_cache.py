@@ -50,7 +50,13 @@ def fair(key, price):
     k = re.sub(r'[^a-z0-9]', '', key.lower())
     try: return all(float(price or 0) >= v for m, v in FLOOR.items() if m in k)
     except Exception: return False
-SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2'}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
+SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2',
+        # 2026-12-23 전수 확인: 이름은 걸리지만 다른 모델이 붙던 키(카드 대신 쿠팡 검색 버튼만 남는다)
+        'Razer DeathAdder', 'Razer Kraken', 'SteelSeries Rival', 'Corsair K65', 'Corsair Virtuoso', 'ASUS ROG Strix',
+        'Logitech G435', 'Logitech G PRO X TKL', 'Logitech PRO X TKL',
+        'Wooting 80HE',      # 788,200원 — 후속 80HE+(379,000원)의 두 배, 지금 살 만한 값이 아님
+        '캐논 EOS R5'}       # 2,078,820원 — 새 제품인지 확인 안 됨
+_SKIPL = {x.lower() for x in SKIP}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
 VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
@@ -69,7 +75,7 @@ def match(key, name):
     """우리 제품명 단어가 순서대로 붙어 있고, 뒤에 다른 모델 번호(예: SUPERLIGHT 2)가 이어지지 않으며,
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower()
-    if key in SKIP or BAD.search(name): return False
+    if key.lower() in _SKIPL or BAD.search(name): return False
     _own = key.lower() + (' zowie' if 'benq' in key.lower() else '')
     if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
     ts = tokens(key)
