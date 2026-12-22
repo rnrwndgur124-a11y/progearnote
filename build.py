@@ -2425,7 +2425,7 @@ def game_sens_page(gk, ps):
         qas.insert(0, ("발로란트 감도 추천 값은 얼마인가요?", f"DPI 800에 게임 감도 {rc['med'] / 800:.2f}(eDPI {rc['med']:g})에서 시작하세요. {rc['y']}년 이후 설정이 확인된 프로 {rc['n']}명의 중앙값입니다. 절반은 DPI 800 기준 {rc['q1'] / 800:.3f}~{rc['q3'] / 800:.3f} 사이를 씁니다."))
         qas.insert(1, ("발로란트 프로들은 DPI 800과 1600 중 무엇을 쓰나요?", f"{rc['y']}년 이후 기록 {rc['n']}명 중 가장 많은 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다. eDPI(DPI×감도)가 같으면 게임 안 속도는 같으니, 지금 쓰는 DPI에 맞춰 감도만 바꾸면 됩니다."))
     fh, fld = faq(qas)
-    # 판매 개선(2026-12-22): GA4 28일 /ow/sens/ 조회 19·평균 1분 50초인데 쿠팡 버튼 0개 → 첫 화면에 '감도 기록이 있는 프로가 많이 쓰는 마우스 3개'
+    # 판매 개선(2026-12-22): GA4 28일 /ow/sens/ 조회 19·평균 1분 50초인데 쿠팡 버튼 0개 → 감도 요약(추천 본문) 바로 다음에 '감도 기록이 있는 프로가 많이 쓰는 마우스 3개'(ChatGPT 지적: 감도를 보러 온 사람에게 상품을 먼저 보이지 않음)
     _y = rc['y'] if rc else int(TODAY[:4]) - 2
     _mc = collections.Counter(); _nm = {}
     for p in sp:
@@ -2449,7 +2449,7 @@ def game_sens_page(gk, ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em>{' · 감도 추천' if ow_html else ''}</h1>
 <p class="lead on">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.{f" {rc['y']}년 이후 기록 {rc['n']}명만 보면 중앙값 <b>{rc['med']:g}</b>, 한 바퀴 {rc['cm']:.0f}cm이고, 가장 많이 쓰는 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다." if rc else ''}</p>
 <div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a><a href="{ROOT}report/pro-mouse-weight-sensitivity/">📊 게임별 프로 감도·무게 비교</a></div></div></section>
-<main class="wrap">{mouse_sec}{ow_html}<section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
+<main class="wrap">{ow_html}{mouse_sec}<section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
 <section class="sec"><div class="sec-h"><div><h2>DPI 순위</h2></div></div><div class="tw"><table class="tbl"><tbody>{dpi_rows}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(g)} 프로 감도·장비 전체 표</h2><p>{len(show):,}명 · 유명·한국 선수 먼저 · 머리글을 누르면 정렬</p></div></div>
 <input id="sq" type="search" placeholder="선수·팀·마우스 검색" style="width:100%;max-width:420px;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2;margin-bottom:10px">
