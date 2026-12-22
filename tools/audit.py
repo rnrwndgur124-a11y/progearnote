@@ -12,7 +12,7 @@ def body_chars(h):
     b = re.sub(r'<section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2>.*?</section>', '', b, flags=re.S)
     return len(re.sub(r'\s+', '', html.unescape(re.sub(r'<[^>]+>', '', b))))
 
-idx, noidx, thin, cp, titles, files = 0, 0, [], 0, collections.defaultdict(list), set()
+idx, noidx, thin, cp, bl, titles, files = 0, 0, [], 0, 0, collections.defaultdict(list), set()
 links = collections.defaultdict(set)
 for r, _, fs in os.walk(D):
     for f in fs:
@@ -24,7 +24,7 @@ for rel in sorted(files):
     hc = 'coupang.com' in h
     for u in re.findall(r'''href=["'](/[^"'#?]*)''', h): links[u].add(rel)
     if re.search(r'name="robots"[^>]*noindex', h): noidx += 1; continue
-    idx += 1; cp += hc
+    idx += 1; cp += hc; bl += bool(re.search(r'''href=["']https?://link\.coupang\.com''', h))   # bl = 실제 구매 버튼(쿠팡 제휴 링크)이 있는 페이지. cp 는 글자 'coupang.com'만 있어도 셈
     t = re.search(r'<title>(.*?)</title>', h, re.S); titles[t.group(1).strip() if t else ''].append(rel)
     n = body_chars(h)
     if n < 800: thin.append((n, rel))
@@ -37,7 +37,7 @@ broken = {u: sorted(v)[:2] for u, v in links.items() if '${' not in u and not ok
 dup = {t: v for t, v in titles.items() if len(v) > 1}
 req = {k: os.path.exists(f'{D}/{k}/index.html') for k in ('about', 'editorial', 'privacy', 'terms', 'contact')}
 req['ads.txt'] = os.path.exists(f'{D}/ads.txt')
-res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), coupang_pages_indexed=cp, required=req)
+res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), coupang_pages_indexed=cp, buy_link_pages_indexed=bl, required=req)
 print(json.dumps(res, ensure_ascii=False))
 for n, r in sorted(thin): print('  thin', n, r)
 for t, v in list(dup.items())[:10]: print('  dup', t, v[:3])
