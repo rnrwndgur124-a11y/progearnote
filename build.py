@@ -159,31 +159,29 @@ try:
     GSC_KEEP = {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'gsc_keep.txt'), encoding='utf-8').read().split() if k.startswith('/')}
 except Exception:
     GSC_KEEP = set()
+try:
+    GA_VISITED = {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'ga_visited.txt'), encoding='utf-8').read().split() if k.startswith('/')}
+except Exception:
+    GA_VISITED = set()
 def _months_ago(n):
     y, m = int(TODAY[:4]), int(TODAY[5:7]) - n
     while m < 1: y, m = y - 1, m + 12
     return f'{y}-{m:02d}-{TODAY[8:10]}'
 def index_worthy(p):
+    """선수 페이지를 검색에 올릴지. 4차 정리(2026-12-23 03시): GA4 28일 방문 기록을 보니 선수 페이지 방문은 한국·유명 선수에 몰려 있고 해외 무명 선수 수백 쪽은 0회였다.
+    올리는 것: 실제 방문 있음 / 유명 / 한국(2023년 이후 기록 또는 노출 있음) / 해외는 현역 + 최근 18개월 기록 + 팀·감도·장비 5개가 모두 있는 경우.
+    나머지는 페이지는 두고 noindex,follow. 새 기록이 들어오면 자동으로 풀린다."""
     if not AD_SAFE: return True
-    if ROOT + url(p)[len(ROOT):] in GSC_KEEP or url(p) in GSC_KEEP: return True
-    # 3차 색인 정리(2026-12-23 02시, 애드센스 승인 확률 재평가: ChatGPT 35%·Gemini 12%, 1순위 감점 = 선수 페이지 반복 문장 88~96%):
-    # 노출 기록이 없는 선수는 최근 18개월 안에 장비가 확인된 경우만 색인. 한국 선수는 2023년 이후 기록이면 유지. 새 기록이 들어오면 자동으로 풀린다.
-    if f"{p['game']}:{p['id'].lower()}" in FAMOUS: return True
-    if p['kr']: return p['date'][:4] >= '2023' or bool(self_gear(p))
-    if p['date'] < _months_ago(18) and not self_gear(p): return False
-    # 2차 색인 정리(2026-12-23, ChatGPT·Gemini 토론): 노출 기록이 없고 장비 기록이 2022년 이전인 해외 선수는 noindex(유명 선수 제외). 새 기록이 들어오면 자동으로 풀린다.
-    _y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
-    if _y <= 2022 and f"{p['game']}:{p['id'].lower()}" not in FAMOUS: return False
-    if bool(p['team']) and bool(p.get('set')) and len(p['gear']) >= 5: return True
-    base = (len(p['gear']) >= 5 and bool(p['team'])) or (bool(p.get('set')) and len(p['gear']) >= 4)
-    yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
-    return base and len(p['gear']) >= 5 and yr >= 2023
+    u = url(p)
+    if u in GA_VISITED or f"{p['game']}:{p['id'].lower()}" in FAMOUS or self_gear(p): return True
+    if p['kr']: return p['date'][:4] >= '2023' or u in GSC_KEEP
+    return (p['date'] >= _months_ago(18) and p['status'].lower() == 'active' and bool(p['team']) and bool((p.get('set') or {}).get('edpi')) and len(p['gear']) >= 5)
 
 THIN_PROD = set()
 def prod_index_worthy(x):
     if not AD_SAFE: return True
     if x['slug'] in THIN_PROD: return False
-    if f"{ROOT}gear/{x['slug']}/" in GSC_KEEP: return True
+    if f"{ROOT}gear/{x['slug']}/" in GA_VISITED: return True
     # 3차(2026-12-23): 최근 2년 안에 확인된 프로가 2명 이상 쓰는 제품만 색인(옛날 제품의 같은 틀 페이지 제외)
     return len(x['users']) >= 6 and sum(q['date'] >= _months_ago(24) for q in x['users']) >= 2
 
@@ -1199,11 +1197,12 @@ var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textConte
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
 b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
-    if not _stale and url(p) not in GSC_KEEP:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
+    if not _stale and url(p) not in GA_VISITED and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
         _nb = [0]
         def _one(m):
             _nb[0] += 1
-            return m.group(0) if _nb[0] == 1 else ''
+            return m.group(0) if _nb[0] == 1 and p['kr'] else ''
+        if not p['kr']: body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
     if _stale:   # 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
@@ -1589,7 +1588,7 @@ def product_page(x, pages_set, all_ps):
         title = f"{_kn} 무게 {_ms['g']:g}g" + (f"·크기 {_ms['l']:g}×{_ms['w']:g}mm" if _ms.get('l') and _ms.get('w') else '') + f" — 프로 {len(users)}명 사용 ({nm})"
     desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
-    if prod_index_worthy(x) and path not in GSC_KEEP and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
+    if prod_index_worthy(x) and path not in GA_VISITED and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
     write(path, shell(title, desc, path, body, ld=[crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
     return path
 
@@ -2419,7 +2418,7 @@ def thin_player_gate(pages, limit=800):
     out = set()
     for p in pages:
         u = url(p)
-        if u in GSC_KEEP or not index_worthy(p): continue
+        if u in GA_VISITED or not index_worthy(p): continue
         f = os.path.join(OUT, u[len(ROOT):], 'index.html')
         try: h = open(f, encoding='utf-8').read()
         except OSError: continue
