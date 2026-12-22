@@ -2795,26 +2795,30 @@ def lol_page():
     except Exception: LG = []
     ms_ = collections.Counter(x[5].split()[0] for x in LG if x[5]); mn_ = sum(ms_.values())
     ms_txt = ', '.join(f"{b} {n}명" for b, n in ms_.most_common())
-    rows = ''.join(f"<tr><td><b>{esc(t['team'])}</b></td><td>{esc(t['brand'])}<div class='mut' style='font-size:12px'>{esc(t['since'])} · <a href='{esc(t['src'])}' rel='nofollow noopener' target='_blank'>출처 ↗</a></div></td><td style='font-size:13px'>" + ('<br>'.join(f"<b>{esc(x[1])}</b> {esc(x[5])}" for x in LG if t['team'].startswith(x[0]) and x[5]) or "<span class='mut'>확인된 기록 없음</span>") + "</td></tr>" for t in D['teams'])
+    LCK_EN = {'로지텍 PRO X2 SUPERSTRIKE': 'Logitech PRO X2 SUPERSTRIKE', '로지텍 지슈라2': 'Logitech G PRO X SUPERLIGHT 2', '로지텍 지슈라 1세대': 'Logitech G PRO X SUPERLIGHT',
+              '로지텍 G PRO 무선': 'Logitech G Pro Wireless', '로지텍 G305': 'Logitech G305', '로지텍 G703': 'Logitech G703', '레이저 바이퍼 V3 프로': 'Razer Viper V3 Pro'}
+    lckm = lambda ko: (glink(LCK_EN[ko]) if ko in LCK_EN and gear_url(LCK_EN[ko]) else esc(ko))
+    rows = ''.join(f"<tr><td><b>{esc(t['team'])}</b></td><td>{esc(t['brand'])}<div class='mut' style='font-size:12px'>{esc(t['since'])} · <a href='{esc(t['src'])}' rel='nofollow noopener' target='_blank'>출처 ↗</a></div></td><td style='font-size:13px'>" + ('<br>'.join(f"<b>{esc(x[1])}</b> {lckm(x[5])}" for x in LG if t['team'].startswith(x[0]) and x[5]) or "<span class='mut'>확인된 기록 없음</span>") + "</td></tr>" for t in D['teams'])
     glance = (f"<section class='sec'><div class='sec-h'><div><h2>LCK 팀별 장비 한눈에</h2><p>선수 마우스는 확인 날짜가 없는 기록이라 지금과 다를 수 있어요</p></div><a class='more' href='{ROOT}report/lck-pro-headset-mouse/'>헤드셋·DPI까지 보기 →</a></div><div class='tw'><table class='tbl'><thead><tr><th>팀</th><th>구단 후원 기어</th><th>선수 마우스 기록</th></tr></thead><tbody>{rows}</tbody></table></div>"
               "<p class='note'>선수는 2027 LCK 로스터 기준이고, 마우스는 장비 집계 사이트 <a href='https://prosettings.net/lists/league-of-legends/' rel='nofollow noopener' target='_blank'>ProSettings 롤 목록</a>을 2026-12-16에 읽은 값입니다. 목록에 선수별 확인 날짜가 없어 몇 년 전 기록이 섞여 있을 수 있습니다. 팀 공식 기어와 선수 마우스가 다른 것은 이적이나 오래된 기록 때문일 수 있습니다.</p></section>")
     # 판매 개선(2026-12-23 02시): /lol/ 표의 선수 마우스가 글자뿐이라 살 곳이 없었음(GA4 28일 조회 16·제휴 클릭 0) →
     # 표 바로 아래 '많이 쓰는 마우스' 카드. 숫자는 위 표(lck_gear.json) 그대로 센 값, 쿠팡 공식 API 캐시에 맞는 상품이 있는 것만.
-    LCK_EN = {'로지텍 PRO X2 SUPERSTRIKE': 'Logitech PRO X2 SUPERSTRIKE', '로지텍 지슈라2': 'Logitech G PRO X SUPERLIGHT 2', '로지텍 지슈라 1세대': 'Logitech G PRO X SUPERLIGHT',
-              '로지텍 G PRO 무선': 'Logitech G Pro Wireless', '로지텍 G305': 'Logitech G305', '로지텍 G703': 'Logitech G703', '레이저 바이퍼 V3 프로': 'Razer Viper V3 Pro'}
     mc = collections.Counter(x[5] for x in LG if x[5])
     who = collections.defaultdict(list)
     for x in LG:
         if x[5]: who[x[5]].append(x[1])
-    picks, nobuy = [], []
-    for ko, n in mc.most_common():
-        en = LCK_EN.get(ko)
-        if n < 2: break
-        if en and cp(en) and norm(en) not in DISCONTINUED: picks.append((ko, en, n))
-        else: nobuy.append((ko, n))
-    lck_cards = ''.join(f"<div class='gc'><div class='gc-ic'>LCK 선수 {n}명 · {esc(', '.join(who[ko]))}</div><div class='m'>{glink(en) if gear_url(en) else esc(ko)}</div>{buy_card(en)}</div>" for ko, en, n in picks[:3])
-    lck_pick = (f"<section class='sec'><div class='sec-h'><div><h2>LCK 선수가 많이 쓰는 마우스</h2><p>위 표 {mn_}명의 기록을 센 자체 집계(판매량 아님) · 가격은 쿠팡 조회일 기준이며 바뀔 수 있어요</p></div></div><div class='gear'>{lck_cards}</div>"
-                + (''.join(f"<p class='note'>표에 나온 {esc(ko)}({n}명) 기록도 많지만, 쿠팡 공식 상품 검색에서 같은 모델을 확인하지 못해 버튼을 달지 않았습니다.</p>" for ko, n in nobuy[:2])) + "</section>") if lck_cards else ''
+    top = [(ko, LCK_EN.get(ko), n) for ko, n in mc.most_common() if n >= 2][:4]
+    def lck_card(ko, en, n, rank):
+        ok = en and cp(en) and norm(en) not in DISCONTINUED
+        name = glink(en) if en and gear_url(en) else esc(ko)
+        return (f"<div class='gc'><div class='gc-ic'>{rank}위 · LCK 선수 {n}명 · {esc(', '.join(who[ko]))}</div><div class='m'>{name}</div>"
+                + (buy_card(en) if ok else "<p class='mut' style='margin:8px 0 0;font-size:14px'>쿠팡 공식 상품 검색에서 같은 모델을 확인하지 못해 구매 버튼을 달지 않았습니다.</p>") + "</div>")
+    rk, prev, cards_ = 0, None, []
+    for idx_, (ko, en, n) in enumerate(top, 1):
+        if n != prev: rk, prev = idx_, n
+        cards_.append(lck_card(ko, en, n, rk))
+    lck_cards = ''.join(cards_)
+    lck_pick = (f"<section class='sec'><div class='sec-h'><div><h2>LCK 선수가 많이 쓰는 마우스</h2><p>위 표 {mn_}명의 기록을 센 자체 집계(판매량 아님, 2명 이상만) · 가격은 쿠팡 조회일 기준이며 바뀔 수 있어요</p></div></div><div class='gear'>{lck_cards}</div></section>") if lck_cards else ''
     qas = [("페이커가 쓰는 마우스는 뭔가요?", "레이저 페이커 에디션입니다. 모델은 자료마다 달라서 ProSettings(2026년 2월 23일)는 데스애더 V3 프로, specs.gg(2026년 12월)는 바이퍼 V3 프로로 적습니다. 두 모델을 번갈아 쓴 기록이 있습니다. 소속팀 T1의 공식 헤드셋 파트너는 스틸시리즈입니다."),
            ("LCK 경기에서 쓰는 장비는?", "2026 LCK 공식 규정집에 따르면 PC·모니터·헤드셋은 리그 사무국이 제공하고, 마우스·키보드·마우스패드는 선수나 팀이 직접 준비합니다. 로지텍이 2018년 서머부터 LCK 공식 파트너이고, 게이밍 의자는 시크릿랩이 공식 파트너입니다. 다만 선수들은 팀 후원사 장비를 쓰는 경우가 많아 팀마다 마우스·키보드 브랜드가 다릅니다."),
            ("롤 프로들은 왜 선수별 장비 정보가 적나요?", "FPS 게임과 달리 롤 프로 선수의 개인 장비는 공개 위키에 거의 기록되지 않습니다. 이 페이지는 팀·리그의 공식 발표를 중심으로 정리하고, 공개 기록이 있는 LCK 선수 25명의 헤드셋·마우스는 데이터 리포트에 따로 모았습니다."),
