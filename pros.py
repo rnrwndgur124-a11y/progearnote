@@ -192,12 +192,24 @@ def pages(shell, write, root, origin):
         path = f"{root}pro/{fd}/"
         pc = lambda p: f"<a class='pperson' href='{root}pro/{fd}/{p['slug']}/'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><b>{esc(p['name'])}</b><span>{esc(p['role'])}</span></div></a>"
         people = ''.join(f"<h3 class='rg'>{lbl} <span>{len(L)}명</span></h3><div class='plist'>{''.join(pc(p) for p in L)}</div>" for lbl, L in [('🇰🇷 국내', [p for p in f['people'] if p.get('region') == 'kr']), ('🌍 해외', [p for p in f['people'] if p.get('region') != 'kr'])] if L)
-        allc = ''.join(item_card(it, root, p, fd) for p in f['people'] for it in p['items'])
+        _pairs = [(p, it) for p in f['people'] for it in p['items']]
+        _pr = lambda it: float((CAPI.get((it + [''] * 4)[3]) or {}).get('p') or 0)
+        _base = lambda it: re.sub(r'\s*\(.*?\)', '', it[0]).strip()   # '마우스 (2026-07)' → '마우스'
+        _low, _seen = [], set()
+        for p, it in sorted((x for x in _pairs if _pr(x[1])), key=lambda x: _pr(x[1])):   # 종류마다 조회가가 가장 낮은 것 하나
+            if _base(it) in _seen or _pr(it) > 400000 or re.search('협업|협찬|받음|받은', ' '.join(map(str, it))): continue   # 협업·받은 물건은 위 상자에 올리지 않음
+            _seen.add(_base(it)); _low.append((p, it))
+            if len(_low) == 4: break
+        if len(_low) < 2: _low = []
+        lowsec = (f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>가격 부담이 적은 것부터</h2><p>아래 사람들이 실제로 쓰는 물건 중 종류마다 쿠팡 조회가가 가장 낮은 것 · 추천 순위나 판매량 순위가 아닙니다</p></div></div><div class='pgrid'>"
+                  + ''.join(item_card(it, root, p, fd) for p, it in _low) + "</div></section>") if _low else ''
+        _picked = {id(it) for _, it in _low}
+        allc = ''.join(item_card(it, root, p, fd) for p, it in sorted((x for x in _pairs if id(x[1]) not in _picked), key=lambda x: (not _pr(x[1]), _pr(x[1]))))
         gl = [g for g in GUIDES if g['field'] == fd]
         gsec = (f"<section class='sec'><div class='sec-h'><div><h2>가이드</h2><p>실제로 쓰는 사람들의 장비로 정리한 고르는 법</p></div></div><div class='fcards'>" + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{g['slug']}/' style='--fc:{fc}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in gl) + "</div></section>") if gl else ''
-        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>"
+        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{lowsec or gsec}"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
-                f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께</p></div></div><div class='pgrid'>{allc}</div></section>{gsec}<section class='sec'>{NOTICE}</section></main>")
+                f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께 · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
         write(path, shell((f"{f['title']} | 프로장비노트" if '실제로 쓰는' in f['title'] else f"{f['title']} — 프로가 실제로 쓰는 것 | 프로장비노트"), f"{f['intro'][:140]}", path, body))
         urls.append(path)
         rows.append([path[len(root):], f['title'], f['name'], '', '분야', ''])

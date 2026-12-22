@@ -41,7 +41,16 @@ def tokens(key):
 BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\bcase\b|\bcover\b|\bskin\b|replacement|compatible|\bfor\b|마운트|mount|어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리'
                  # 2026-12-22: 본품이 아닌 상품이 'ok'로 붙던 것(키 캡·전원 코드·윈드스크린·의자 실린더·휠·액세서리) 막음
                  r'|키 캡|에 대한|전원 ?코드|윈드 ?스크린|실린더|액세서리|accessor|(?:키보드|마우스|모니터|의자|헤드셋|롤러)용(?![가-힣])')
-SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드'}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
+BAD = re.compile(BAD.pattern
+                 # 2026-12-23: 드론 다리·쿨러 클립·키보드 스위치 묶음·모니터 어댑터·이어폰 변환 잰더가 본품으로 붙던 것
+                 + r'|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환')
+# 정품일 수 없는 값의 상품은 카드로 달지 않는다(모조품 의심). 값은 국내 정품 시세를 확인하고 넉넉히 낮춰 잡는다.
+FLOOR = {'sm7b': 300000}   # 정품 71만~87만 원(다나와, 2026-12 확인)인데 95,240원 상품이 붙어 있었음
+def fair(key, price):
+    k = re.sub(r'[^a-z0-9]', '', key.lower())
+    try: return all(float(price or 0) >= v for m, v in FLOOR.items() if m in k)
+    except Exception: return False
+SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2'}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
 VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
@@ -117,7 +126,7 @@ def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
     keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
     for k, v in OUT.items():   # 저장된 것도 매번 새 기준으로 다시 확인(API 호출 없음)
-        if v.get('ok') and not v.get('via') and not match(k, v.get('n', '')):
+        if v.get('ok') and not v.get('via') and not (match(k, v.get('n', '')) and fair(k, v.get('p'))):
             v['ok'] = 0; print('제외', k, '→', v.get('n', '')[:50])
     done = 0
     for k in keys[:limit]:
@@ -135,7 +144,7 @@ def run(limit):
             if str(j.get('rCode')) != '0':
                 print('중단 rCode', j.get('rCode'), '재시도도 실패'); break
         items = (j.get('data') or {}).get('productData') or []
-        best = next((it for it in items if match(k, it.get('productName', ''))), None)
+        best = next((it for it in items if match(k, it.get('productName', '')) and fair(k, it.get('productPrice'))), None)
         if best:
             OUT[k] = {'n': best['productName'][:80], 'p': best.get('productPrice'), 'i': best.get('productImage'),
                       'r': bool(best.get('isRocket')), 'u': best.get('productUrl'), 'd': TODAY, 'ok': 1}
