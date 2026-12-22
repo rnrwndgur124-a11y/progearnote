@@ -552,6 +552,15 @@ def buy_card(full):
             f'<span class="cpd">{"🚀 로켓배송 · " if c.get("r") else ""}{d} 쿠팡 조회가 · 바뀔 수 있음</span>'
             f'<span class="cpb">쿠팡에서 가격·재고 확인 ↗</span></span></a>')
 
+def succ_card(nm, x):
+    """판매(2026-12-23 05시): 손글 분석(product_facts)에 후속 모델(succ)이 적힌 제품이고, 이 판은 쿠팡 API에서 같은 상품을 못 찾아 검색 링크(엉뚱한 상품이 섞임)만 있을 때
+    → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
+    f = PRODUCT_FACTS.get(x['slug']) or {}
+    sc = f.get('succ')
+    if not sc or cp(nm) or not cp(sc) or norm(sc) in DISCONTINUED:
+        return buy_card(nm)
+    return (f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>이 판은 쿠팡에서 같은 상품을 확인하지 못했습니다. 아래는 지금 판매 중인 <b>후속 모델 {esc(prod_ko(sc))}</b>입니다(차이는 아래 '한눈에' 참고).</p>" + buy_card(sc))
+
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
 ALLP = []
@@ -1619,7 +1628,7 @@ def product_page(x, pages_set, all_ps):
     if _short: lead += f" 연도별로 보면 {esc(_short)}입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
-<p class="lead">{lead}</p>{buy_card(nm)}
+<p class="lead">{lead}</p>{succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>

@@ -1,12 +1,36 @@
 {
- "_note": "제품 페이지에 손으로 쓰는 고유 분석(2026-12-23~). 키 = 제품 페이지 주소의 slug. facts = 제조사 발표·독립 리뷰 원문을 열어 확인한 사실 [문장(HTML 가능), [출처 번호...]], record = 우리 기록으로 센 숫자(빌드 때 바뀌는 값은 쓰지 않고 확인 날짜를 붙임), skip = 사지 않아도 되는 조건, alt = 대신 볼 제품. 출처끼리 숫자가 다르면 둘 다 적는다. 확인 안 된 것은 쓰지 않는다.",
+ "_note": "제품 페이지에 손으로 쓰는 고유 분석(2026-12-23~). 키 = 제품 페이지 주소의 slug. facts = 제조사 발표·독립 리뷰 원문을 열어 확인한 사실 [문장(HTML 가능), [출처 번호...]], record = 우리 기록으로 센 숫자(빌드 때 바뀌는 값은 쓰지 않고 확인 날짜를 붙임), skip = 사지 않아도 되는 조건, alt = 대신 볼 제품. 출처끼리 숫자가 다르면 둘 다 적는다. 확인 안 된 것은 쓰지 않는다. succ = 이 판이 쿠팡에서 확인되지 않을 때 첫 화면에 대신 보여 줄 '지금 판매 중인 후속 모델'(쿠팡 API에 있는 이름).",
  "logitech-g-pro-x-superlight-2": {
   "checked": "2026-12-23",
   "facts": [
-   ["2023년 9월 5일 발표됐고, 미국 출시가는 <b>159달러</b>였습니다.", [1]],
-   ["무게는 <b>60g</b>으로 첫 슈퍼라이트(63g)보다 3g 가볍습니다. 센서는 HERO 2(최대 32,000 DPI), 폴링은 최대 2,000Hz로 발표됐습니다(발표 당시 기준).", [1, 2, 3]],
-   ["바뀐 점: 메인 버튼이 기계식에서 <b>광학·기계 혼합(LIGHTFORCE)</b> 스위치로, 충전 단자가 micro-USB에서 <b>USB-C</b>로, 배터리가 70시간에서 <b>최대 95시간</b>으로 늘었습니다. 겉모양은 첫 모델과 거의 같습니다.", [1, 2]],
-   ["리뷰에서 나온 아쉬운 점: 블루투스·RGB·전용 DPI 버튼이 없고 옆 버튼은 왼쪽에만 있습니다(Engadget). 등이 낮아 손바닥 전체를 얹는 팜 그립이면 몇 시간 뒤 손목이 피로하다는 평가가 있었습니다(TechRadar). 그립 테이프는 상자에 들어 있습니다.", [1, 3]]
+   [
+    "2023년 9월 5일 발표됐고, 미국 출시가는 <b>159달러</b>였습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "무게는 <b>60g</b>으로 첫 슈퍼라이트(63g)보다 3g 가볍습니다. 센서는 HERO 2(최대 32,000 DPI), 폴링은 최대 2,000Hz로 발표됐습니다(발표 당시 기준).",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "바뀐 점: 메인 버튼이 기계식에서 <b>광학·기계 혼합(LIGHTFORCE)</b> 스위치로, 충전 단자가 micro-USB에서 <b>USB-C</b>로, 배터리가 70시간에서 <b>최대 95시간</b>으로 늘었습니다. 겉모양은 첫 모델과 거의 같습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "리뷰에서 나온 아쉬운 점: 블루투스·RGB·전용 DPI 버튼이 없고 옆 버튼은 왼쪽에만 있습니다(Engadget). 등이 낮아 손바닥 전체를 얹는 팜 그립이면 몇 시간 뒤 손목이 피로하다는 평가가 있었습니다(TechRadar). 그립 테이프는 상자에 들어 있습니다.",
+    [
+     1,
+     3
+    ]
+   ]
   ],
   "record": [
    "우리 기록(2026-12-23 집계)에서 2024년 12월 이후 마우스가 확인된 프로 963명 중 <b>160명(16.6%)</b>이 이 마우스를 써서 최근 2년 1위입니다. 게임별로는 CS2 74명, 발로란트 26명, 크로스파이어 21명, 오버워치 2 10명 순입니다.",
@@ -18,16 +42,42 @@
    "블루투스로 노트북·태블릿에도 쓰고 싶다면: 이 마우스는 전용 수신기(LIGHTSPEED) 무선만 됩니다."
   ],
   "src": [
-   {"outlet": "Engadget", "title": "The Logitech G Pro X Superlight 2 improves an already great gaming mouse", "url": "https://www.engadget.com/the-logitech-g-pro-x-superlight-2-improves-an-already-great-gaming-mouse-070133238.html", "date": "2023-09-05"},
-   {"outlet": "PC Gamer", "title": "Logitech G Pro X Superlight 2 wireless mouse upgrades include better sensor and USB-C", "url": "https://www.pcgamer.com/logitech-g-pro-x-superlight-2-wireless-mouse-upgrades-include-better-sensor-and-usb-c", "date": "2023-09-06"},
-   {"outlet": "TechRadar", "title": "Logitech G Pro X Superlight 2 Lightspeed review", "url": "https://www.techradar.com/computing/computer-gaming-accessories/logitech-g-pro-x-superlight-2-lightspeed-review", "date": "2023-10-23"}
+   {
+    "outlet": "Engadget",
+    "title": "The Logitech G Pro X Superlight 2 improves an already great gaming mouse",
+    "url": "https://www.engadget.com/the-logitech-g-pro-x-superlight-2-improves-an-already-great-gaming-mouse-070133238.html",
+    "date": "2023-09-05"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech G Pro X Superlight 2 wireless mouse upgrades include better sensor and USB-C",
+    "url": "https://www.pcgamer.com/logitech-g-pro-x-superlight-2-wireless-mouse-upgrades-include-better-sensor-and-usb-c",
+    "date": "2023-09-06"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Logitech G Pro X Superlight 2 Lightspeed review",
+    "url": "https://www.techradar.com/computing/computer-gaming-accessories/logitech-g-pro-x-superlight-2-lightspeed-review",
+    "date": "2023-10-23"
+   }
   ]
  },
  "logitech-g-pro-x-superlight-2-dex": {
   "checked": "2026-12-23",
   "facts": [
-   ["2024년 9월 17일 로지텍 연례 행사 Logi Play에서 발표됐습니다. 센서는 슈퍼라이트 2와 같은 HERO 2이고, 발표 기사에는 최대 44,000 DPI·8kHz 폴링·배터리 최대 95시간(1kHz로 계속 움직일 때 기준)으로 적혀 있습니다.", [1]],
-   ["슈퍼라이트 2와 가장 큰 차이는 <b>모양</b>입니다. 제조사 공식 크기는 125.8×67.7×43.9mm로, 슈퍼라이트 2(125×63.5×40mm)보다 길이는 거의 같고 <b>너비 4.2mm·높이 3.9mm</b>가 큽니다. 무게는 둘 다 60g입니다.", [2, 3]]
+   [
+    "2024년 9월 17일 로지텍 연례 행사 Logi Play에서 발표됐습니다. 센서는 슈퍼라이트 2와 같은 HERO 2이고, 발표 기사에는 최대 44,000 DPI·8kHz 폴링·배터리 최대 95시간(1kHz로 계속 움직일 때 기준)으로 적혀 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "슈퍼라이트 2와 가장 큰 차이는 <b>모양</b>입니다. 제조사 공식 크기는 125.8×67.7×43.9mm로, 슈퍼라이트 2(125×63.5×40mm)보다 길이는 거의 같고 <b>너비 4.2mm·높이 3.9mm</b>가 큽니다. 무게는 둘 다 60g입니다.",
+    [
+     2,
+     3
+    ]
+   ]
   ],
   "record": [
    "우리 기록(2026-12-23 집계)에서 2024년 12월 이후 이 마우스가 확인된 프로는 14명이고, 그중 10명이 CS2 선수입니다(나머지 4명은 크로스파이어). 같은 기간 슈퍼라이트 2는 160명이라, 같은 회사 같은 센서라면 프로 대부분은 아직 대칭형을 고릅니다.",
@@ -39,17 +89,48 @@
    "다른 회사 오른손 인체공학 마우스도 보고 싶다면: 레이저 <a href='/gear/razer-deathadder-v3-pro/'>데스애더 V3 프로</a>(공식 63g)와 비교해 보세요."
   ],
   "src": [
-   {"outlet": "PC Gamer", "title": "Logitech's newest Superlight mouse won't replace the excellent Superlight 2, but its tweaked shape has earned it an even longer name", "url": "https://www.pcgamer.com/hardware/gaming-mice/logitechs-newest-superlight-mouse-wont-replace-the-excellent-superlight-2-but-its-tweaked-shape-has-earned-it-an-even-longer-name", "date": "2024-09-17"},
-   {"outlet": "Logitech G", "title": "PRO X SUPERLIGHT 2 DEX 제품 페이지", "url": "https://www.logitechg.com/en-za/shop/p/pro-x-superlight-2-dex", "date": "확인 2026-12"},
-   {"outlet": "Logitech G", "title": "PRO X SUPERLIGHT 2 제품 페이지", "url": "https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html", "date": "확인 2026-12"}
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech's newest Superlight mouse won't replace the excellent Superlight 2, but its tweaked shape has earned it an even longer name",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/logitechs-newest-superlight-mouse-wont-replace-the-excellent-superlight-2-but-its-tweaked-shape-has-earned-it-an-even-longer-name",
+    "date": "2024-09-17"
+   },
+   {
+    "outlet": "Logitech G",
+    "title": "PRO X SUPERLIGHT 2 DEX 제품 페이지",
+    "url": "https://www.logitechg.com/en-za/shop/p/pro-x-superlight-2-dex",
+    "date": "확인 2026-12"
+   },
+   {
+    "outlet": "Logitech G",
+    "title": "PRO X SUPERLIGHT 2 제품 페이지",
+    "url": "https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.html",
+    "date": "확인 2026-12"
+   }
   ]
  },
  "razer-deathadder-v3-pro": {
   "checked": "2026-12-23",
   "facts": [
-   ["2022년 8월 발표됐고 미국 출시가는 <b>149.99달러</b>였습니다. 무게는 검정 63g·흰색 64g으로, 이전 모델 데스애더 V2 프로(88g)보다 약 25g 가벼워졌습니다.", [1, 2]],
-   ["센서는 Focus Pro 30K(최대 30,000 DPI), 스위치는 3세대 광학 스위치(9천만 회), 충전은 USB-C, 배터리는 최대 90시간입니다. 기본 폴링은 1,000Hz이고, 4,000Hz는 따로 파는 HyperPolling 수신기(출시 당시 29.99달러)가 있어야 하며 이때 배터리가 약 24시간 줄어듭니다.", [1]],
-   ["바뀐 점 가운데 아쉬울 수 있는 것: V2 프로에 있던 <b>블루투스가 빠졌고</b>, 윗면 DPI 버튼은 바닥의 전원 버튼과 합쳐졌습니다. 겉면이 미끄러울 때를 대비해 그립 테이프가 들어 있습니다.", [1]]
+   [
+    "2022년 8월 발표됐고 미국 출시가는 <b>149.99달러</b>였습니다. 무게는 검정 63g·흰색 64g으로, 이전 모델 데스애더 V2 프로(88g)보다 약 25g 가벼워졌습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "센서는 Focus Pro 30K(최대 30,000 DPI), 스위치는 3세대 광학 스위치(9천만 회), 충전은 USB-C, 배터리는 최대 90시간입니다. 기본 폴링은 1,000Hz이고, 4,000Hz는 따로 파는 HyperPolling 수신기(출시 당시 29.99달러)가 있어야 하며 이때 배터리가 약 24시간 줄어듭니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "바뀐 점 가운데 아쉬울 수 있는 것: V2 프로에 있던 <b>블루투스가 빠졌고</b>, 윗면 DPI 버튼은 바닥의 전원 버튼과 합쳐졌습니다. 겉면이 미끄러울 때를 대비해 그립 테이프가 들어 있습니다.",
+    [
+     1
+    ]
+   ]
   ],
   "record": [
    "우리 기록(2026-12-23 집계)에서 이 마우스를 쓴다고 확인된 프로는 모두 111명이지만, 2024년 12월 이후 확인된 사람은 <b>14명</b>(발로란트 6, CS2 4, 레인보우 식스 시즈 3, 워크래프트 3 1)입니다. 같은 기간 후속 데스애더 V4 프로는 6명입니다.",
@@ -61,16 +142,46 @@
    "4,000Hz 이상이 꼭 필요하다면: 수신기를 따로 사야 하고 배터리가 줄어듭니다. 이 경우 처음부터 고폴링 수신기가 들어 있는 제품과 총액을 비교하세요. 예를 들어 대칭형 <a href='/gear/lamzu-maya-x/'>LAMZU Maya X</a>는 8,000Hz 수신기가 기본으로 들어 있습니다."
   ],
   "src": [
-   {"outlet": "TechSpot", "title": "Razer launches lighter DeathAdder V3 Pro with a 4,000Hz wireless polling rate option", "url": "https://www.techspot.com/news/95601-razer-launches-lighter-deathadder-v3-pro-4000hz-wireless.html", "date": "2022-08 (기사에 날짜 표시 없음)"},
-   {"outlet": "PC Gamer", "title": "Razer's excellent DeathAdder wireless gaming mouse is now even lighter", "url": "https://www.pcgamer.com/razers-excellent-deathadder-wireless-gaming-mouse-is-now-even-lighter", "date": "2022-08-16"}
+   {
+    "outlet": "TechSpot",
+    "title": "Razer launches lighter DeathAdder V3 Pro with a 4,000Hz wireless polling rate option",
+    "url": "https://www.techspot.com/news/95601-razer-launches-lighter-deathadder-v3-pro-4000hz-wireless.html",
+    "date": "2022-08 (기사에 날짜 표시 없음)"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Razer's excellent DeathAdder wireless gaming mouse is now even lighter",
+    "url": "https://www.pcgamer.com/razers-excellent-deathadder-wireless-gaming-mouse-is-now-even-lighter",
+    "date": "2022-08-16"
+   }
   ]
  },
  "lamzu-maya-x": {
   "checked": "2026-12-23",
   "facts": [
-   ["미국 가격 <b>119.99달러</b>의 무선 대칭형 마우스입니다. 크기는 124×64×40mm, 무게는 47g(KitGuru·ProSettings 사양, TechPowerUp 사양표는 48g)입니다. 이름 그대로 기본 Maya를 키운 '큰 버전'입니다.", [1, 2, 3]],
-   ["센서는 PixArt PAW3950(최대 30,000 CPI), 메인 버튼은 옴론 광학 스위치입니다. <b>8,000Hz 수신기가 기본으로 들어 있다</b>는 점이 같은 값대 경쟁 제품과 다릅니다.", [1, 2]],
-   ["배터리는 제조사 기준 1,000Hz에서 최대 80시간, <b>8,000Hz에서 최대 20시간</b>입니다. KitGuru·ProSettings 모두 고폴링에서 배터리를 단점으로 꼽았고, KitGuru는 '손이 따뜻해지기 전엔 겉면이 조금 미끄럽다', ProSettings는 '옆 버튼 눌림이 덜 또렷하다'고 적었습니다. 옆 버튼은 왼쪽에만 있습니다.", [1, 2, 3]]
+   [
+    "미국 가격 <b>119.99달러</b>의 무선 대칭형 마우스입니다. 크기는 124×64×40mm, 무게는 47g(KitGuru·ProSettings 사양, TechPowerUp 사양표는 48g)입니다. 이름 그대로 기본 Maya를 키운 '큰 버전'입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "센서는 PixArt PAW3950(최대 30,000 CPI), 메인 버튼은 옴론 광학 스위치입니다. <b>8,000Hz 수신기가 기본으로 들어 있다</b>는 점이 같은 값대 경쟁 제품과 다릅니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "배터리는 제조사 기준 1,000Hz에서 최대 80시간, <b>8,000Hz에서 최대 20시간</b>입니다. KitGuru·ProSettings 모두 고폴링에서 배터리를 단점으로 꼽았고, KitGuru는 '손이 따뜻해지기 전엔 겉면이 조금 미끄럽다', ProSettings는 '옆 버튼 눌림이 덜 또렷하다'고 적었습니다. 옆 버튼은 왼쪽에만 있습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
   ],
   "record": [
    "우리 기록(2026-12-23 집계)에서 이 마우스를 쓰는 프로 27명 중 <b>25명이 2024년 12월 이후</b>에 확인됐습니다. 최근에 늘어난 제품이라는 뜻입니다. 게임별로는 발로란트 13명, 레인보우 식스 시즈 5명, 더 파이널스 4명입니다.",
@@ -82,18 +193,56 @@
    "쿠팡에서 살 때: 해외 판매자 상품명에 'Maya X V2' 등 다른 모델이 함께 적혀 있는 경우가 있어, 주문 전 옵션 이름을 꼭 확인하세요."
   ],
   "src": [
-   {"outlet": "TechPowerUp", "title": "LAMZU Maya X Review", "url": "https://www.techpowerup.com/review/lamzu-maya-x/", "date": "날짜 표시 없음"},
-   {"outlet": "KitGuru", "title": "LAMZU Maya X & Maya Champion Edition Mice Review", "url": "https://www.kitguru.net/peripherals/mat-mynett/lamzu-maya-x-maya-champion-edition-mice-review/", "date": "2026-04-20"},
-   {"outlet": "ProSettings", "title": "Lamzu Maya X Review", "url": "https://prosettings.net/reviews/lamzu-maya-x/", "date": "2024-11-05"}
+   {
+    "outlet": "TechPowerUp",
+    "title": "LAMZU Maya X Review",
+    "url": "https://www.techpowerup.com/review/lamzu-maya-x/",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "KitGuru",
+    "title": "LAMZU Maya X & Maya Champion Edition Mice Review",
+    "url": "https://www.kitguru.net/peripherals/mat-mynett/lamzu-maya-x-maya-champion-edition-mice-review/",
+    "date": "2026-04-20"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Lamzu Maya X Review",
+    "url": "https://prosettings.net/reviews/lamzu-maya-x/",
+    "date": "2024-11-05"
+   }
   ]
  },
  "sennheiser-hd-560s": {
   "checked": "2026-12-23",
   "facts": [
-   ["2020년 9월 24일 발표, 9월 29일 미국에서 <b>199.95달러</b>로 나왔습니다. 젠하이저는 '정확한 기준음(레퍼런스)'과 '분석적으로 듣기'용으로 소개합니다.", [1, 2]],
-   ["<b>오픈형</b>(뒤가 뚫린) 귀를 덮는 헤드폰입니다. 38mm 다이내믹 드라이버, 임피던스 120Ω, 감도 110dB(1kHz/1V), 재생 주파수 6Hz~38kHz이고, 드라이버를 비스듬히 달아 스피커 앞에 앉은 것 같은 위치를 흉내 냅니다.", [2, 3]],
-   ["무게는 2020년 사양서에 240g, 지금 미국 공식 스토어에 280g으로 서로 다르게 적혀 있습니다. 케이블도 사양서는 3m(6.3mm 단자 + 3.5mm 변환), 지금 스토어는 1.8m(3.5mm + 6.3mm 변환)로 적혀 있어, 사는 시점의 구성품을 확인하는 것이 좋습니다.", [2, 3]],
-   ["<b>마이크가 없습니다.</b> 게임 음성 대화를 하려면 따로 파는 붐 마이크나 책상 마이크가 필요합니다.", [3]]
+   [
+    "2020년 9월 24일 발표, 9월 29일 미국에서 <b>199.95달러</b>로 나왔습니다. 젠하이저는 '정확한 기준음(레퍼런스)'과 '분석적으로 듣기'용으로 소개합니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "<b>오픈형</b>(뒤가 뚫린) 귀를 덮는 헤드폰입니다. 38mm 다이내믹 드라이버, 임피던스 120Ω, 감도 110dB(1kHz/1V), 재생 주파수 6Hz~38kHz이고, 드라이버를 비스듬히 달아 스피커 앞에 앉은 것 같은 위치를 흉내 냅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "무게는 2020년 사양서에 240g, 지금 미국 공식 스토어에 280g으로 서로 다르게 적혀 있습니다. 케이블도 사양서는 3m(6.3mm 단자 + 3.5mm 변환), 지금 스토어는 1.8m(3.5mm + 6.3mm 변환)로 적혀 있어, 사는 시점의 구성품을 확인하는 것이 좋습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "<b>마이크가 없습니다.</b> 게임 음성 대화를 하려면 따로 파는 붐 마이크나 책상 마이크가 필요합니다.",
+    [
+     3
+    ]
+   ]
   ],
   "record": [
    "우리 기록(2026-12-23 집계)에서 이 헤드폰을 쓰는 프로는 6명이고, 2024년 12월 이후 확인된 사람은 3명(레인보우 식스 시즈 2, 마블 라이벌즈 1)입니다. 같은 기간 헤드셋이 확인된 프로 849명 중 1위는 HyperX Cloud II 계열로, 프로 다수는 마이크 달린 게이밍 헤드셋을 씁니다.",
@@ -105,9 +254,282 @@
    "발소리 위치를 위해 '프로들이 쓰는 헤드폰'을 찾는다면: 우리 기록에서 이 헤드폰을 쓰는 프로는 소수입니다. 프로 사용 기준으로는 <a href='/best/headset/'>프로 헤드셋 순위</a>가 더 맞습니다."
   ],
   "src": [
-   {"outlet": "Sennheiser 뉴스룸", "title": "Reveal the truth in your music (HD 560S 발표)", "url": "https://newsroom.sennheiser.com/copy-embargoed-reveal-the-truth-in-your-music", "date": "2020-09-24"},
-   {"outlet": "Sennheiser", "title": "HD 560S 사양서(Spec Sheet)", "url": "https://cdn.shopify.com/s/files/1/1791/0383/files/Sennheiser_HD560S_SpecSheet.pdf", "date": "2020-07"},
-   {"outlet": "Sennheiser 미국 스토어", "title": "HD 560S", "url": "https://us.sennheiser-hearing.com/products/hd-560s", "date": "확인 2026-12-22"}
+   {
+    "outlet": "Sennheiser 뉴스룸",
+    "title": "Reveal the truth in your music (HD 560S 발표)",
+    "url": "https://newsroom.sennheiser.com/copy-embargoed-reveal-the-truth-in-your-music",
+    "date": "2020-09-24"
+   },
+   {
+    "outlet": "Sennheiser",
+    "title": "HD 560S 사양서(Spec Sheet)",
+    "url": "https://cdn.shopify.com/s/files/1/1791/0383/files/Sennheiser_HD560S_SpecSheet.pdf",
+    "date": "2020-07"
+   },
+   {
+    "outlet": "Sennheiser 미국 스토어",
+    "title": "HD 560S",
+    "url": "https://us.sennheiser-hearing.com/products/hd-560s",
+    "date": "확인 2026-12-22"
+   }
+  ]
+ },
+ "razer-viper-v3-pro": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "2024년 4월 23일 발표와 동시에 나왔고 미국 가격은 <b>159.99달러</b>(유럽 179.99유로)입니다. 레이저는 2023년 10월부터 프로 45명 이상이 큰 대회 5곳에서 시제품을 써 봤다고 밝혔습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "무게 <b>54g</b>(엔가젯: 흰색은 1g 더 무거움), 크기 127.1×63.9×39.9mm, 센서 Focus Pro 35K Gen-2(최대 35,000DPI·750IPS), 광 스위치 3세대입니다. 바로 전 모델 바이퍼 V2 프로(58g)보다 조금 크지만 더 가볍습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "무선 <b>8,000Hz</b>를 쓰려면 하이퍼폴링 수신기가 필요한데, 이 제품은 상자에 들어 있습니다(따로 사면 약 30달러). 유선은 1,000Hz까지입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "배터리는 1,000Hz에서 약 <b>95시간</b>, 8,000Hz에서 약 <b>17시간</b>으로 크게 줄어듭니다. 엔가젯은 8,000Hz가 실제 체감 차이는 작고 배터리만 많이 쓴다고 평가했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "블루투스가 없고, 옆 버튼은 왼쪽에만 2개, DPI 버튼은 바닥에 있으며 조명이 없습니다. 엔가젯은 기본 케이블이 두껍고 덜 유연한 점, 손자국이 남는 점, 값이 싸지 않은 점을 단점으로 꼽았습니다.",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 이 마우스를 쓰는 프로는 101명(한국 선수 7명)이고, 해마다 비율은 2024년 4.6% → 2025년 8.3%로 올랐습니다. 최근 2년 발로란트 프로 221명 중 41명(18.6%)이 써서 발로란트 1위이고, 2위 지슈라1·지슈라2(각 25명)보다 크게 앞섭니다. CS2에서는 지슈라2가 1위이고 이 제품은 3위권입니다.",
+   "그래서 '발로란트 프로가 가장 많이 쓰는 대칭형 무선 마우스'를 찾는다면 기록상 이 제품이 1순위입니다. 다만 2026년 비율(5.1%)은 2025년보다 낮고, 같은 기간 발로란트에서 같은 모양의 후속 V4 프로를 쓰는 프로도 9명 확인됩니다."
+  ],
+  "skip": [
+   "노트북·태블릿과 블루투스로 같이 쓰려면: 블루투스가 없습니다.",
+   "8,000Hz로 오래 쓰려면: 배터리가 약 17시간이라 자주 충전해야 합니다. 1,000Hz면 약 95시간입니다.",
+   "손바닥 전체로 쥐는 오른손 인체공학 모양을 원하면: 대칭형입니다. 같은 회사 인체공학형은 <a href='/gear/razer-deathadder-v3-pro/'>데스애더 V3 프로</a>입니다.",
+   "새로 산다면 후속 모델과 비교해 보세요: 같은 모양의 <a href='/gear/razer-viper-v4-pro/'>바이퍼 V4 프로</a>가 나와 있습니다(차이는 <a href='/compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/'>V3 프로 vs V4 프로 비교</a>)."
+  ],
+  "src": [
+   {
+    "outlet": "Razer 뉴스룸",
+    "title": "Introducing the Razer Viper V3 Pro: The Mouse of Champions",
+    "url": "https://www.razer.com/newsroom/product-news/reshaping-esports-dominance-introducing-the-razer-viper-v3-pro-the-mouse-of-champions",
+    "date": "2024-04-23"
+   },
+   {
+    "outlet": "Engadget",
+    "title": "Nobody needs to spend $160 on a gaming mouse, but Razer's new Viper V3 Pro is excellent anyway",
+    "url": "https://www.engadget.com/nobody-needs-to-spend-160-on-a-gaming-mouse-but-razers-new-viper-v3-pro-is-excellent-anyway-150017198.html",
+    "date": "2024-04-23"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Razer Viper V3 Pro Review",
+    "url": "https://www.techpowerup.com/review/razer-viper-v3-pro/",
+    "date": "확인 2026-12-23"
+   }
+  ]
+ },
+ "wooting-60he": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "PC 게이머는 2022년 8월 2일 리뷰에서 <b>175달러/190유로</b>(당시 예약 판매)로 소개했습니다. 컴퓨터베이스(2023-03-02)는 키캡 포함 180~200유로, 우팅 직접 판매로만 살 수 있다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "게이트론이 만든 <b>Lekker 자석축(홀 이펙트)</b> 리니어 스위치로, 키마다 입력 지점을 0.1~4.0mm에서 정하고 래피드 트리거(손을 조금만 떼도 바로 꺼짐)를 씁니다. 누르는 깊이를 아날로그 값으로 읽어 게임패드 스틱처럼 쓸 수도 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "유선(USB-C 분리형) 전용이고 폴링레이트는 1,000Hz, 무게는 605g입니다. 설정 프로그램 Wootility는 윈도·맥·리눅스에서 돌고, 설치 없이 브라우저에서도 쓸 수 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "60% 배열이라 <b>방향키·F열·숫자 패드가 없고</b> Fn 키 조합으로 씁니다. 컴퓨터베이스는 '익숙해질 시간이 필요하다', PC 게이머는 '높이 조절 다리가 없다', '60% 크기가 누구에게나 맞지는 않는다'를 단점으로 꼽았습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "후속 60HE+는 톰스 가이드 리뷰(2024-12-12) 기준 174달러로, 나사 고정식 스태빌라이저를 더하고 나머지 설계는 거의 그대로입니다. 두 키를 동시에 누를 때 나중 키를 우선하는 'Snappy Tappy' 같은 기능은 게임·대회마다 허용 여부가 달라, 톰스 가이드는 밸브가 그중 하나를 금지했다고 적었습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 최근 2년 발로란트 프로 220명 중 이 첫 판 60HE가 56명(25.5%)으로 1위이고, 60HE+ 24명·60HE v2 7명까지 합치면 87명(약 40%)이 우팅 60HE 계열입니다. 해마다 비율은 2023년 9.7% → 2024년 16.0%로 올랐다가 2026년 9.5%로 내려왔는데, 같은 기간 60HE+·v2가 늘어 계열 전체로는 바뀐 것이 아니라 새 판으로 옮겨 가는 중입니다.",
+   "게임별로는 osu!(198명 중 36명, 18.2%)에서 가장 흔하고, 발로란트 158명·CS2 38명·에이펙스 29명·오버워치 27명 순입니다."
+  ],
+  "skip": [
+   "방향키·F열을 자주 쓰면: 60%는 Fn 조합에 익숙해져야 합니다. 같은 회사 방향키 있는 <a href='/gear/wooting-80he/'>우팅 80HE</a>가 맞습니다(차이는 <a href='/compare/wooting-60he-vs-wooting-80he/'>60HE vs 80HE</a>).",
+   "지금 새로 산다면: 이 페이지의 첫 판보다 후속 <a href='/gear/wooting-60he-keyboard/'>60HE+</a>나 <a href='/gear/wooting-60he-v2/'>60HE v2</a>를 보게 됩니다. 사는 제품이 어느 판인지 상품명을 확인하세요.",
+   "국내 판매처에서 바로 사고 싶다면: 컴퓨터베이스는 우팅을 직접 판매로만 살 수 있다고 적었습니다. 같은 크기의 자석축 키보드로 국내 유통이 되는 <a href='/gear/razer-huntsman-v3-pro-mini/'>레이저 헌츠맨 V3 프로 미니</a>도 비교해 보세요(<a href='/compare/wooting-60he-vs-razer-huntsman-v3-pro-mini/'>비교</a>).",
+   "게임보다 문서 작업이 많다면: 래피드 트리거의 장점이 거의 없고, 60% 배열이 오히려 불편합니다."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer",
+    "title": "Wooting 60HE review",
+    "url": "https://www.pcgamer.com/wooting-60he-review/",
+    "date": "2022-08-02"
+   },
+   {
+    "outlet": "ComputerBase",
+    "title": "Wooting 60HE im Test: Analoge Tastatur hat echten Gaming-Wert",
+    "url": "https://www.computerbase.de/2023-03/wooting-60he-analog-switch-review/",
+    "date": "2023-03-02"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Wooting 60HE+ review",
+    "url": "https://www.tomsguide.com/computing/peripherals/wooting-60he-review",
+    "date": "2024-12-12"
+   }
+  ],
+  "succ": "Wooting 60HE+"
+ },
+ "zowie-ec2": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "EC 시리즈는 <b>오른손 전용 인체공학</b> 모양이고, 크기는 EC1(대)·EC2(중)·EC3(소) 세 가지입니다. 왼손용은 없습니다. 이 페이지의 'EC2'는 판(A·B·C) 표시 없이 기록된 유선 EC2입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "무선판 <b>EC2-CW</b>: 공식 무게 77g(테크레이더 실측 79g), 125/500/1,000Hz, 배터리 약 70시간, DPI 400/800/1600/3200 네 단계, 드라이버 없이 꽂으면 바로 쓰는 방식입니다. 충전 거치대가 무선 수신기를 겸해 마우스 가까이 둘 수 있습니다. 테크레이더(2024-04-25)는 119.99달러에 '값에 비해 사양이 아쉽다', '왼손용이 없다'를 단점으로 꼽았습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "더 새 무선판 <b>EC2-DW</b>: PC 게이머(2026-05-19) 기준 150달러, 무게 60g(실측 59g), 센서 PAW3950, 최대 4,000Hz, 1,000Hz에서 배터리 80시간입니다. 단점으로 '설정할 수 있는 것이 적다', '비싸다', '손자국이 잘 남는다', '가장 가볍지는 않다'를 꼽았습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 판 표시 없는 EC2를 쓰는 프로는 52명이지만, 2025·2026년에 확인된 사람은 0명입니다(2021년 2.2% → 2024년 0.4%). 대부분 CS2(42명) 기록이고, 52명 중 14명(27%)이 SteelSeries QcK Heavy 패드를 같이 써서 같은 해 프로 평균(11%)보다 2.4배 많습니다.",
+   "최근 2년 CS2 프로 221명 기준으로는 무선판 EC2-DW와 작은 EC3-CW가 각각 4명입니다. 그래서 지금 EC2 모양을 찾는다면 이 유선판보다 무선판(CW·DW)을 보는 것이 기록과 맞습니다."
+  ],
+  "skip": [
+   "왼손잡이라면: EC 시리즈는 오른손 전용입니다.",
+   "마우스 프로그램으로 버튼·매크로를 바꾸고 싶다면: 조위는 프로그램 없이 쓰는 방식이라 바꿀 수 있는 것이 적습니다.",
+   "무선으로 새로 산다면: 77g·1,000Hz인 <a href='/gear/zowie-ec2-cw/'>EC2-CW</a>와 60g·4,000Hz인 <a href='/gear/zowie-ec2-dw/'>EC2-DW</a> 중에서 고르게 됩니다. 손이 작은 편이면 <a href='/gear/zowie-ec3-cw/'>EC3-CW</a>도 같이 보세요.",
+   "60g 안팎의 아주 가벼운 대칭형을 원하면: EC는 인체공학형이라 결이 다릅니다. <a href='/best/mouse/'>프로 마우스 순위</a>에서 대칭형 1위를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE(BenQ)",
+    "title": "EC2-CW 제품 페이지",
+    "url": "https://zowie.benq.com/en-au/mouse/ec2-cw.html",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "BenQ Zowie EC2-CW review: no-nonsense esports performance",
+    "url": "https://www.techradar.com/computing/mice/benq-zowie-ec2-cw-review-no-nonsense-esports-performance",
+    "date": "2024-04-25"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Zowie EC2-DW review",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/zowie-ec2-dw-review/",
+    "date": "2026-05-19"
+   }
+  ],
+  "succ": "ZOWIE EC2-DW"
+ },
+ "artisan-hayate-otsu-soft": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "아티산은 하야테 오츠를 '속도와 멈춤의 균형'을 맞춘 대표 패드로 소개하고, 영문 페이지에서는 <b>히엔(Hien)의 윗급</b>으로 미끄러짐이 더 고르고 가로·세로 느낌 차이가 적다고 설명합니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "밑 스펀지 단단함은 세 가지입니다. XSOFT(매우 무름) = 잘 멈춤·반동 제어, <b>SOFT(적당히 무름) = 여러 조준 방식에 두루</b>, MID(단단함) = 고른 미끄러짐·트래킹 위주. 두께는 4mm(MID는 3mm)입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "크기는 S 240×210, M 310×240, L 420×330, XL 490×420, XXL 500×490mm입니다. 표면은 폴리에스터 100% 직조, 천연고무 없음, 일본산입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "아티산 공식 글로벌 몰은 첫 판 하야테 오츠를 <b>단종하고 하야테 오츠 V2로 바꿨다</b>고 표시합니다(V2 7,000엔부터, 히엔 3,300엔부터). 지금 사면 대부분 V2를 받게 됩니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "아티산은 센서 인식·마우스 궁합 문제로는 반품·교환을 받지 않고, 같은 패드라도 색에 따라 미끄러짐이 다를 수 있다고 적어 둡니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 하야테 오츠 SOFT를 쓰는 프로는 14명(에이펙스 7·오버워치 4·발로란트 2 등)이고, 2026년 비율 1.8%로 해마다 조금씩 늘고 있습니다. 단단함·V2 표기를 모두 합친 하야테 오츠 계열로 보면 2024년 12월 이후 기록이 확인된 프로가 33명입니다.",
+   "최근 2년 에이펙스 프로 63명 중에서는 2명으로 5위권이고, 1위는 유리 패드 wallhack SP-004(6명)입니다. 천 패드 안에서 '너무 빠르지도 느리지도 않은' 쪽을 찾는 사람이 고르는 제품입니다."
+  ],
+  "skip": [
+   "더 잘 멈추는 패드를 원하면: 같은 오츠라도 XSOFT가 아티산 설명상 '멈춤이 가장 좋은' 단단함입니다. 아티산의 다른 패드는 <a href='/report/artisan-mousepad-guide/'>아티산 마우스패드 종류 비교</a>에서 프로 사용 수로 비교해 보세요.",
+   "값이 부담되면: 아티산 일본 공식 몰 시작가는 히엔 3,300엔, 오츠 V2 7,000엔으로 히엔이 절반 아래입니다. 국내 판매가는 <a href='/gear/artisan-hien/'>히엔</a> 페이지에서 크기별로 확인하세요.",
+   "내 마우스와 안 맞으면 반품하려는 경우: 아티산은 센서 궁합 문제로는 반품·교환을 받지 않으니, 판매처 반품 규정을 먼저 보세요.",
+   "첫 판과 V2를 꼭 구분하려면: 공식 몰에서 첫 판은 단종 표시라 지금 파는 제품은 V2인지 상품명을 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "ARTISAN 공식 글로벌 몰",
+    "title": "FX HAYATE OTSU",
+    "url": "https://artisan-jp.com/global/fx-hayate-otsu",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ARTISAN",
+    "title": "FX HAYATE OTSU (영문 제품 설명)",
+    "url": "https://www.artisan-jp.com/fx-hayate-otsu-eng.html",
+    "date": "확인 2026-12-23"
+   }
   ]
  }
 }
