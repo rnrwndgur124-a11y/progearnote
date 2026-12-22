@@ -38,7 +38,10 @@ def tokens(key):
         if s.startswith(b + ' '): s = s[len(b) + 1:]; break
     return [t for t in re.split(r'[^a-z0-9+]+', s) if t and t not in ('gaming', 'mouse', 'headset', 'keyboard', 'the')]
 
-BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\bcase\b|\bcover\b|\bskin\b|replacement|compatible|\bfor\b|마운트|mount|어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리')
+BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\bcase\b|\bcover\b|\bskin\b|replacement|compatible|\bfor\b|마운트|mount|어댑터|충전기|리모컨|정비|리퍼|중고|전시|반품|호환|교체|그립|테이프|스티커|스킨|케이스|커버|파우치|피트|이어패드|이어쿠션|쿠션|케이블|거치대|보호|필름|키캡|패치|부품|배터리|수리'
+                 # 2026-12-22: 본품이 아닌 상품이 'ok'로 붙던 것(키 캡·전원 코드·윈드스크린·의자 실린더·휠·액세서리) 막음
+                 r'|키 캡|에 대한|전원 ?코드|윈드 ?스크린|실린더|액세서리|accessor|(?:키보드|마우스|모니터|의자|헤드셋|롤러)용(?![가-힣])')
+SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드'}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
 VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
@@ -57,7 +60,7 @@ def match(key, name):
     """우리 제품명 단어가 순서대로 붙어 있고, 뒤에 다른 모델 번호(예: SUPERLIGHT 2)가 이어지지 않으며,
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower()
-    if BAD.search(name): return False
+    if key in SKIP or BAD.search(name): return False
     _own = key.lower() + (' zowie' if 'benq' in key.lower() else '')
     if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
     ts = tokens(key)
@@ -76,11 +79,45 @@ def match(key, name):
         if not re.search(SLOTW[sl], nl): return False
     return True
 
+def _brand(k):
+    w = k.split()[0].lower() if k.split() else ''
+    return w if re.fullmatch(r'[a-z][a-z\-]*', w) else ''   # 한글 브랜드(로지텍·조위)는 비교하지 않음
+
+# 사람이 확인한 같은 제품의 다른 표기 → 이미 맞는 상품으로 확인된 키 (2026-12-22). 단어 순서가 달라 자동 연결이 안 되는 것만.
+ALIAS = {'Artisan Ninja FX Zero Soft': 'ARTISAN ZERO', 'Artisan FX Zero Soft': 'ARTISAN ZERO', 'ARTISAN NINJA FX ZERO': 'ARTISAN ZERO',
+         'ARTISAN FX ZERO': 'ARTISAN ZERO', 'Artisan Ninja FX Zero': 'ARTISAN ZERO', 'Artisan Raiden Mid': 'ARTISAN RAIDEN',
+         'Artisan FX Raiden Mid': 'ARTISAN RAIDEN', 'Artisan Ninja FX Raiden Mid': 'ARTISAN RAIDEN',
+         'Razer BlackShark V2 Pro': 'Razer Blackshark V2 Pro 2023'}   # V2 Pro 첫 판(2020)은 국내 판매가 끝나 지금 파는 2023년판(이름에 2023 표시)
+
+def fill_same_model():
+    """'Logitech G PRO X SUPERLIGHT 2'처럼 표기만 다른 같은 모델이 검색에서 못 찾은 경우, 이미 맞는 상품으로 확인된
+    다른 표기('로지텍 PRO X SUPERLIGHT 2')의 상품을 같이 쓴다. 모델 단어가 똑같고, 그 상품 이름이 이 표기로도 match()를
+    통과하고, 영문 브랜드가 다르지 않을 때만(API 호출 없음, 2026-12-22)."""
+    by = {}
+    for k, v in OUT.items():
+        if v.get('ok') and v.get('i') and not v.get('via') and match(k, v.get('n', '')):
+            by.setdefault(''.join(tokens(k)), []).append(k)
+    n = 0
+    for k in set(LINKS) | set(OUT):
+        v = OUT.get(k, {})
+        if v.get('ok') and not v.get('via'): continue
+        for s in sorted(by.get(''.join(tokens(k)), []), key=lambda x: OUT[x].get('d', ''), reverse=True):
+            b1, b2 = _brand(k), _brand(s)
+            if s != k and (not b1 or not b2 or b1 == b2) and match(k, OUT[s]['n']):
+                OUT[k] = dict(OUT[s], via=s); n += 1; break
+        else:
+            if v.get('via'): OUT[k] = {'d': v.get('d', TODAY), 'ok': 0}   # 원본이 빠지면 같이 뺀다
+    for k, s in ALIAS.items():
+        src = OUT.get(s, {})
+        if src.get('ok') and src.get('i') and not src.get('via') and not OUT.get(k, {}).get('ok'):
+            OUT[k] = dict(src, via=s); n += 1
+    print('같은 모델 표기 연결', n, '개')
+
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
     keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
     for k, v in OUT.items():   # 저장된 것도 매번 새 기준으로 다시 확인(API 호출 없음)
-        if v.get('ok') and not match(k, v.get('n', '')):
+        if v.get('ok') and not v.get('via') and not match(k, v.get('n', '')):
             v['ok'] = 0; print('제외', k, '→', v.get('n', '')[:50])
     done = 0
     for k in keys[:limit]:
@@ -107,6 +144,7 @@ def run(limit):
         done += 1
         print(('O ' if best else 'x ') + k, '→', (OUT[k].get('n') or OUT[k].get('top', ''))[:50], OUT[k].get('p', ''))
         time.sleep(4)
+    fill_same_model()
     json.dump(OUT, open(OUTP, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     ok = sum(1 for v in OUT.values() if v.get('ok'))
     print(f'이번 {done}개 · 저장 {len(OUT)}개 · 맞는 상품 {ok}개')
