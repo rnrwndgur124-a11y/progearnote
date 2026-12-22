@@ -182,6 +182,7 @@ def prod_index_worthy(x):
     if not AD_SAFE: return True
     if x['slug'] in THIN_PROD: return False
     if f"{ROOT}gear/{x['slug']}/" in GA_VISITED: return True
+    if x['slug'] in PRODUCT_FACTS: return True
     # 3차(2026-12-23): 최근 2년 안에 확인된 프로가 2명 이상 쓰는 제품만 색인(옛날 제품의 같은 틀 페이지 제외)
     return len(x['users']) >= 6 and sum(q['date'] >= _months_ago(24) for q in x['users']) >= 2
 
@@ -211,6 +212,32 @@ def facts_html(p):
     return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 경력과 확인된 사실</h2><p>기사·공식 발표 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
             + (f"<h3 style='margin-top:16px'>이 세팅의 장단점</h3>{tk}" if tk else '')
             + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>기사 내용은 우리 말로 짧게 요약했습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
+
+# 제품 페이지 손으로 쓴 고유 분석(data/product_facts.json): 제조사 발표·독립 리뷰 원문 확인 사실 + 우리 기록 + 사지 않아도 되는 조건. 2026-12-23
+PRODUCT_FACTS = {}
+try:
+    PRODUCT_FACTS = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'product_facts.json'), encoding='utf-8')).items() if not k.startswith('_')}
+except FileNotFoundError:
+    pass
+
+def pfacts_html(x):
+    f = PRODUCT_FACTS.get(x['slug'])
+    if not f: return ''
+    sup = lambda ns: ''.join(f"<sup><a href='#psrc{n}'>[{n}]</a></sup>" for n in ns)
+    li = ''.join(f"<li>{t}{sup(ns)}</li>" for t, ns in f['facts'])
+    rc = ''.join(f"<p>{t}</p>" for t in f.get('record', []))
+    def _alt(m):   # 판매(2026-12-23 04시): '안 사도 되는 조건'의 대체품 링크 옆에 그 제품의 쿠팡 조회가(날짜)를 붙여 바로 비교하게. 쿠팡 링크는 늘리지 않음.
+        y = next((v for v in PRODUCTS.values() if v['slug'] == m.group(1)), None); c = cp(y['name']) if y else None
+        if not c or not c.get('p') or norm(y['name']) in DISCONTINUED: return m.group(0)
+        return m.group(0) + f" <span class='mut' style='font-size:13px'>(쿠팡 조회가 {int(float(c['p'])):,}원 · {esc(c['d'][5:].replace('-', '/'))} 기준)</span>"
+    _alt_re = r"<a href='/gear/([a-z0-9-]+)/'>[^<]+</a>"
+    sk = ''.join("<li>" + re.sub(_alt_re, _alt, t) + "</li>" for t in f.get('skip', []))
+    sr = ''.join(f"<li id='psrc{i}'>{esc(s['outlet'])} 「<a href='{esc(s['url'])}' rel='nofollow noopener' target='_blank'>{esc(s['title'])}</a>」 ({esc(s['date'])})</li>" for i, s in enumerate(f['src'], 1))
+    nm = esc(prod_ko(x['name']))
+    return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{nm} 한눈에 — 발표·리뷰에서 확인한 것</h2><p>제조사 발표와 독립 리뷰 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
+            + (f"<h3 style='margin-top:16px'>우리 기록으로 보면</h3>{rc}" if rc else '')
+            + (f"<h3 style='margin-top:16px'>이런 분은 안 사도 됩니다</h3><ul class='facts'>{sk}</ul>" if sk else '')
+            + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>리뷰 내용은 우리 말로 짧게 요약했습니다. 출처끼리 숫자가 다르면 둘 다 적었습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
 
 def self_gear(p):
     s = SELF_GEAR.get(f"{p['game']}:{p['slug']}")
@@ -1594,7 +1621,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{buy_card(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
