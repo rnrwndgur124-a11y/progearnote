@@ -159,9 +159,18 @@ try:
     GSC_KEEP = {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'gsc_keep.txt'), encoding='utf-8').read().split() if k.startswith('/')}
 except Exception:
     GSC_KEEP = set()
+def _months_ago(n):
+    y, m = int(TODAY[:4]), int(TODAY[5:7]) - n
+    while m < 1: y, m = y - 1, m + 12
+    return f'{y}-{m:02d}-{TODAY[8:10]}'
 def index_worthy(p):
     if not AD_SAFE: return True
-    if ROOT + url(p)[len(ROOT):] in GSC_KEEP or url(p) in GSC_KEEP or p['kr']: return True
+    if ROOT + url(p)[len(ROOT):] in GSC_KEEP or url(p) in GSC_KEEP: return True
+    # 3차 색인 정리(2026-12-23 02시, 애드센스 승인 확률 재평가: ChatGPT 35%·Gemini 12%, 1순위 감점 = 선수 페이지 반복 문장 88~96%):
+    # 노출 기록이 없는 선수는 최근 18개월 안에 장비가 확인된 경우만 색인. 한국 선수는 2023년 이후 기록이면 유지. 새 기록이 들어오면 자동으로 풀린다.
+    if f"{p['game']}:{p['id'].lower()}" in FAMOUS: return True
+    if p['kr']: return p['date'][:4] >= '2023' or bool(self_gear(p))
+    if p['date'] < _months_ago(18) and not self_gear(p): return False
     # 2차 색인 정리(2026-12-23, ChatGPT·Gemini 토론): 노출 기록이 없고 장비 기록이 2022년 이전인 해외 선수는 noindex(유명 선수 제외). 새 기록이 들어오면 자동으로 풀린다.
     _y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
     if _y <= 2022 and f"{p['game']}:{p['id'].lower()}" not in FAMOUS: return False
@@ -171,7 +180,10 @@ def index_worthy(p):
     return base and len(p['gear']) >= 5 and yr >= 2023
 
 def prod_index_worthy(x):
-    return (not AD_SAFE) or len(x['users']) >= 6
+    if not AD_SAFE: return True
+    if f"{ROOT}gear/{x['slug']}/" in GSC_KEEP: return True
+    # 3차(2026-12-23): 최근 2년 안에 확인된 프로가 2명 이상 쓰는 제품만 색인(옛날 제품의 같은 틀 페이지 제외)
+    return len(x['users']) >= 6 and sum(q['date'] >= _months_ago(24) for q in x['users']) >= 2
 
 # 선수 본인이 직접 밝힌 최신 장비(data/self_gear.json). Liquipedia보다 새롭고 2년 안일 때만 쓴다. 2026-12-20
 SELF_GEAR = {}
@@ -1129,7 +1141,9 @@ def player_page(p, by_mouse, teammates):
     if _o: qas_.append((f"{p['id']} 키보드·모니터 등 다른 장비는?", esc(' · '.join(_o)) + '.'))
     cost_html, _cq = COST.block(p, norm, TODAY)
     if _cq: qas_.append((f"{p['id']} 장비를 다 맞추면 얼마인가요?", _cq))
-    faq_html, faq_ld = faq(qas_) if len(qas_) >= 2 else ('', None)
+    faq_html, faq_ld = '', None   # 2026-12-23: 위에 이미 나온 마우스·감도·장비·합계를 되풀이하는 질문이라 뺌(한 페이지 안 반복 제거)
+    _stale = not index_worthy(p) and p['date'] < _months_ago(24)
+    if _stale: cost_html = ''   # 2년 넘은 기록에 지금 값을 매기는 계산기는 쓸모가 없음
     intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(STATUS_KO.get(p['status'], p['status']))}</span>" if p['status'].lower() != 'active' else '')
     _qc = []
@@ -1164,6 +1178,9 @@ var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textConte
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
 b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
+    if _stale:   # 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
+        body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
+        body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
