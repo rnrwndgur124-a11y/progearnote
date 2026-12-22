@@ -1705,8 +1705,9 @@ def brand_chip(nm):
 
 def other_brands(b):
     me = b.lower()
-    ch = ''.join(f"<a href='{v[1]}'>{esc(v[0])} · 장비 기록 {v[3]:,}건</a>" for k, v in sorted(BRAND_LINK.items(), key=lambda x: -x[1][3]) if k != me)
-    return (f"<section class='sec'><div class='sec-h'><div><h2>다른 브랜드와 비교</h2><p>프로 장비 기록 수 순 · <a href='{ROOT}guide/pro-gear-brand-share/'>브랜드 점유율 정리 글</a></p></div></div><div class='chips'>{ch}</div></section>") if ch else ''
+    # 토론 반영(12/23 00시, ChatGPT·Gemini): 44곳 전부 서로 잇지 않고 기록 많은 8곳만(나머지는 장비·순위 페이지와 점유율 글에서 들어옴)
+    ch = ''.join([f"<a href='{v[1]}'>{esc(v[0])} · 장비 기록 {v[3]:,}건</a>" for k, v in sorted(BRAND_LINK.items(), key=lambda x: -x[1][3]) if k != me][:8])
+    return (f"<section class='sec'><div class='sec-h'><div><h2>다른 브랜드와 비교</h2><p>기록이 많은 브랜드 8곳 · 전체 {len(BRAND_LINK)}곳은 <a href='{ROOT}guide/pro-gear-brand-share/'>브랜드 점유율 정리 글</a></p></div></div><div class='chips'>{ch}</div></section>") if ch else ''
 
 def brand_page(b, all_ps, pages_set):
     path = f"{ROOT}brand/{slug(b)}/"
@@ -1994,14 +1995,15 @@ def guide_pick_box(names):
     if not items: return ''
     most = max(items, key=lambda x: x[1]) if any(x[1] for x in items) else None
     priced = [x for x in items if x[2]]
-    cheap = min(priced, key=lambda x: x[2]) if len(priced) >= 2 else None
+    # 토론 반영: 종류가 다른 장비(마우스 vs 패드) 가격 비교는 뜻이 없어 같은 종류끼리일 때만 '가장 낮은 조회가'
+    cheap = min(priced, key=lambda x: x[2]) if len(priced) >= 2 and len({SLOT_OF.get(norm(x[0]), 'mouse') for x in priced}) == 1 else None
     cards = []
     for n, u, p in items:
         k = SLOT_OF.get(norm(n), 'mouse'); l = SLOT_KO.get(k, '')
         if most and n == most[0] and u:
             tag, why = f'이 글 장비 중 프로 사용 최다 · {u:,}명', '무엇을 살지 모르겠다면 프로가 가장 많이 쓰는 쪽부터 보세요.'
         elif cheap and n == cheap[0]:
-            tag, why = '이 글 장비 중 가장 낮은 조회가', '예산을 아끼고 싶다면 이쪽부터 비교해 보세요.'
+            tag, why = f'이 글의 {SLOT_KO.get(SLOT_OF.get(norm(n), "mouse"), "")} 중 가장 낮은 쿠팡 조회가', '예산을 아끼고 싶다면 이쪽부터 비교해 보세요(구성·크기는 상품 페이지에서 확인).'
         else:
             tag, why = (f'프로 {u:,}명 사용' if u else f'{l}'), ''
         cards.append(f"<div class='gc'><div class='gc-ic'>{esc(tag)}</div><div class='m'>{glink(n)} {badge(n)}</div>"
@@ -2849,7 +2851,7 @@ def main():
     # 바뀐 페이지만 알림 (매 배포마다 전체 주소를 보내면 스팸처럼 보임)
     open(os.path.join(OUT, 'indexnow-urls.txt'), 'w').write('\n'.join(ORIGIN + u for u in urls if u in CHANGED) + '\n')
     open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n')
-    nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>')
+    nf = shell(f'페이지를 찾을 수 없어요 | {SITE}', '없는 페이지', f'{ROOT}404.html', f'<section class="hero"><div class="wrap"><h1>페이지를 찾을 수 없어요</h1><p class="lead">주소가 바뀌었거나 없는 선수일 수 있어요.</p><a class="btn" href="{ROOT}">첫 화면으로 가기 →</a></div></section>', noindex=True)
     open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(nf)
     print(f'players={len(ps)} pages={len(pages)} kr={sum(p["kr"] for p in pages)} urls={len(urls)}')
     print('dedupe', dict(DEDUP_STAT))
