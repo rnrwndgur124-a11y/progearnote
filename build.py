@@ -897,6 +897,38 @@ def head_v2(p, lead, alt, sg=None):
     desc = (f"{first} 장비: {gear}." if st.get('dpi') else f"{who}의 {g} 장비({d or '날짜 미상'} 기록): {gear}.") + " 같은 게임 프로와 비교한 사용 순위와 출처를 함께 봅니다."
     return t, desc, first
 
+YAW = {'overwatch': 0.0066, 'valorant': 0.07, 'counterstrike': 0.022, 'apexlegends': 0.022}
+def popular_extra(p, st_):
+    # 인기 선수(서치콘솔 노출 있는 페이지) 보강(2026-12-22): 한 바퀴 거리 계산, 같은 게임 한국 프로와 비교, 마우스 대체품(공식 스펙 비교).
+    if url(p) not in GSC_KEEP or p['game'] not in YAW or not st_.get('edpi'): return ''
+    g, yw, e = GAMES[p['game']], YAW[p['game']], st_['edpi']
+    cm = lambda x: 360 / (yw * x) * 2.54
+    out = [f"<p>{esc(p['id'])}의 감도(eDPI {e:g})를 {esc(g)} 회전값(1카운트당 {yw:g}도)으로 계산하면, 화면을 한 바퀴(360도) 돌리는 데 마우스를 <b>약 {cm(e):.1f}cm</b> 움직입니다. "
+           + ("손목만 까딱해도 한 바퀴를 도는 빠른 감도라 작은 패드로도 충분하지만, 멀리 있는 작은 머리를 맞히는 미세 조준은 그만큼 어렵습니다." if cm(e) <= 20 else "마우스패드 가로가 45cm 안팎인 보통 크기 패드라면 한 번 쓸어서 한 바퀴를 돌 수 있는 감도입니다." if cm(e) <= 40 else "한 바퀴에 40cm 넘게 움직이는 느린 감도라 팔 전체를 쓰게 되고, 가로가 넓은 큰 패드를 쓰는 편이 편합니다.") + " 계산값이라 게임 안 FOV·가속 설정에 따라 체감은 조금 다를 수 있습니다.</p>"]
+    kr = sorted([q for q in PAGES_LIST if q['game'] == p['game'] and q['kr'] and (q.get('set') or {}).get('edpi')], key=lambda q: q['set']['edpi'])
+    if len(kr) >= 5:
+        ks = [q['set']['edpi'] for q in kr]; md = ks[len(ks) // 2]
+        lo = sum(1 for x in ks if x < e)
+        near = sorted([q for q in kr if q is not p], key=lambda q: abs(q['set']['edpi'] - e))[:6]
+        out.append(f"<p>감도 기록이 있는 한국 {esc(g)} 프로 {len(kr)}명의 eDPI 중앙값은 {md:g}(한 바퀴 약 {cm(md):.1f}cm)입니다. {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다. 감도가 가까운 한국 선수 {len(near)}명을 같이 놓고 보면 아래와 같습니다.</p>")
+        out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
+                   + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
+    ms = MSPEC.get(re.sub(r'[^a-z0-9]', '', p['gear'].get('mouse', {}).get('full', '').lower()))
+    if ms and ms.get('l'):
+        fam = '인체공학' if '인체공학' in ms['shape'] else '대칭'
+        used = collections.Counter(re.sub(r'[^a-z0-9]', '', q['gear']['mouse']['full'].lower()) for q in PAGES_LIST if q['game'] == p['game'] and 'mouse' in q['gear'])
+        cand = {}
+        for k, x in MSPEC.items():
+            if x is ms or x['name'] in cand or not x.get('l') or ('인체공학' in x['shape']) != (fam == '인체공학'): continue
+            n = sum(used.get(re.sub(r'[^a-z0-9]', '', a.lower()), 0) for a in [x['name']] + x.get('alias', []))
+            if n: cand[x['name']] = (n, x)
+        alts = sorted(cand.values(), key=lambda t: -t[0])[:3]
+        if alts:
+            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}와(과) 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 무게·길이 차이가 작을수록 손에 쥐는 느낌이 비슷합니다.</p>"
+                       + "<div class='tw'><table class='tbl'><thead><tr><th>마우스</th><th>쓰는 프로</th><th>무게</th><th>길이</th><th>연결</th></tr></thead><tbody>"
+                       + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
+    return f"<div class='sec-h' style='margin-top:22px'><div><h3 style='margin:0'>{esc(p['id'])} 감도·마우스, 숫자로 비교하면</h3></div></div>" + ''.join(out)
+
 def player_page(p, by_mouse, teammates):
     g = GAMES[p['game']]
     nm = disp(p)
@@ -1001,7 +1033,7 @@ def player_page(p, by_mouse, teammates):
             near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == 'pubg' and (q.get('set') or {}).get('dpi') and q['set'].get('sens')], key=lambda q: abs(math.log(pubg_cm(q['set']['dpi'], q['set']['sens']) / _cm)))[:8]
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · " + (f"한 바퀴 약 {pubg_cm(q['set']['dpi'], q['set']['sens']):.0f}cm" if _pb else f"eDPI {q['set']['edpi']:g}") + "</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
-                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'], p['kr'])}</div>{near_html}</section>")
+                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'], p['kr'])}</div>{near_html}{popular_extra(p, st_)}</section>")
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
         cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
         RF = [('fov', '시야각(FOV)', cam_), ('height', '카메라 높이', cam_), ('angle', '카메라 각도', cam_), ('distance', '카메라 거리', cam_), ('stiffness', '강성', cam_), ('swivelspeed', '회전 속도', cam_), ('transitionspeed', '전환 속도', cam_),
@@ -1411,6 +1443,38 @@ def product_page(x, pages_set, all_ps):
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
     return path
 
+def mouse_pick3(all_ps):
+    # 판매 개선(2026-12-22 23시): /best/mouse/ GA4 28일 조회 47·제휴 클릭 2(키보드 순위는 23·16). 순위표만 있고 '그래서 뭘 사나'가 없어서
+    # 첫 화면에 용도별 결론 3개(최근 2년 프로 사용 수 + 공식 스펙 + 쿠팡 조회가)를 둔다. 순위·가격은 데이터에서 계산, 지어내지 않음.
+    new, _ = RECENT.split(sys.modules[__name__], all_ps)
+    cnt = collections.Counter()
+    for p in new:
+        f_ = (p['gear'].get('mouse') or {}).get('full', '')
+        sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))
+        if sp: cnt[sp['name']] += 1
+    by = {x['name']: x for x in MSPEC.values()}
+    ok = lambda n: norm(n) not in DISCONTINUED and LINKS.get(norm(n))
+    ranked = [(n, v) for n, v in cnt.most_common() if ok(n) and v >= 3]
+    picks, used = [], set()
+    def take(label, why, cond):
+        for n, v in ranked:
+            if n not in used and cond(by[n], n):
+                used.add(n); picks.append((label, why, n, v)); return
+    take('가볍고 무난한 무선 대칭형', '손 모양을 가리지 않아 처음 사는 사람에게 가장 무난합니다.', lambda x, n: '대칭' in x['shape'] and x['conn'] == '무선')
+    take('오른손으로 감싸 쥐는 인체공학형', '손바닥 전체를 얹는 팜 그립이나 손이 큰 편이면 이쪽이 편합니다.', lambda x, n: '인체공학' in x['shape'])
+    take('10만 원 이하로 프로 장비', '같은 순위표에서 쿠팡 조회가가 10만 원 이하인 모델 중 프로가 가장 많이 쓰는 것입니다.', lambda x, n: cp(n) and int(float(cp(n)['p'])) <= 100000)
+    if len(picks) < 3: return ''
+    since = RECENT.since_txt(sys.modules[__name__])
+    def card(label, why, n, v):
+        x = by[n]
+        spec = ' · '.join(t for t in [f"{x['g']:g}g", f"길이 {x['l']:g}mm" if x.get('l') else '', x['conn'], x['shape']] if t)
+        return (f"<div class='gc'><div class='gc-ic'>{esc(label)}</div><div class='m'>{glink(n)}</div>"
+                f"<p class='mut' style='margin:6px 0'>{since} 이후 프로 {v}명 · {esc(spec)}</p><p style='margin:0 0 8px;font-size:14px'>{esc(why)}</p>"
+                + (buy_card(n) if cp(n) else buy(n)) + "</div>")
+    return (f"<section class='sec' id='pick3'><div class='sec-h'><div><h2>그래서 뭘 사면 될까 — 용도별 1개씩</h2><p>{since} 이후 마우스가 확인된 프로 {sum(1 for p in new if 'mouse' in p['gear']):,}명을 세어, 모양·연결·가격 조건마다 가장 많이 쓰는 모델을 골랐습니다. 무게·길이는 제조사 공식 스펙, 가격은 쿠팡 조회일 기준이며 바뀔 수 있습니다.</p></div></div>"
+            f"<div class='gear'>{''.join(card(*t) for t in picks)}</div>"
+            f"<p class='mut' style='font-size:13px'>손 크기에 맞는지 먼저 보고 싶다면 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>, 게임별로 다르게 보고 싶다면 아래 게임별 TOP 5를 보세요.</p></section>")
+
 def best_page(k, all_ps):
     l = SLOT_KO[k]; path = f"{ROOT}best/{k}/"
     c = gear_counts(all_ps, k); tot = sum(1 for p in all_ps if k in p['gear'])
@@ -1427,7 +1491,7 @@ def best_page(k, all_ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
+<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머 사용률 1위는? ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
