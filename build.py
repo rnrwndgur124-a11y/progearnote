@@ -1,6 +1,6 @@
 """프로장비노트 정적 사이트 생성기.
 data/players.json (리퀴피디아 Hardware table 수집본) -> OUT 폴더에 index, 선수 페이지, 도구, 사이트맵을 만든다."""
-import json, os, re, sys, html, datetime, collections, shutil, functools, statistics
+import math, json, os, re, sys, html, datetime, collections, shutil, functools, statistics
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
 import guides as GUIDES
@@ -85,6 +85,12 @@ def clean(v):
     v = re.sub(r"'''?", '', v)
     return re.sub(r'\s+', ' ', v).strip()
 
+# 선수 상태 원문(리퀴피디아 영어·오타 섞임)을 하나로 맞추고, 화면에는 한국어로 (2026-12-22)
+def norm_status(v):
+    w = (clean(v).split() or ['Active'])[0].lower()
+    return {'retire': 'Retired', 'retired': 'Retired', 'inactive': 'Inactive', 'banned': 'Banned', 'suspended': 'Banned', 'passed': 'Deceased', 'deceased': 'Deceased', 'streamer': 'Streamer'}.get(w, 'Active')
+STATUS_KO = {'Retired': '은퇴', 'Inactive': '활동 중단', 'Banned': '출전 정지 기록', 'Deceased': '작고', 'Streamer': '스트리머 전향'}
+
 def slug(s):
     s = re.sub(r'[^0-9A-Za-z]+', '-', s).strip('-').lower()
     return s or 'player'
@@ -136,7 +142,7 @@ def load():
                 'game': game, 'slug': s, 'title': r['t'], 'id': pid,
                 'ko': clean(r.get('lid')), 'name': clean(r.get('name')), 'rom': clean(r.get('rom')),
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
-                'status': clean(r.get('status')) or 'Active', 'team': clean(r.get('team')),
+                'status': norm_status(r.get('status')), 'team': clean(r.get('team')),
                 'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
                 'date': norm_date(clean(hw.get('date'))), 'set': st_ok, 'set_old': st_old, 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
@@ -355,6 +361,10 @@ def _num(v):
     m = re.search(r'-?\d+(?:\.\d+)?', (v or '').replace(',', '.'))
     return float(m.group()) if m else None
 
+# 배그는 감도 막대가 로그 눈금(50 올리면 10배)이라 DPI×감도(eDPI)로 비교하면 틀린다 → 한 바퀴 거리로 (이용자 분석 공식, 2026-12-22)
+def pubg_cm(dpi, s): return 360 / (0.0044444 * 10 ** (s / 50)) / dpi * 2.54
+def pubg_800(dpi, s): return round(s + 50 * math.log10(dpi / 800))
+
 def edpi_pct(g, e):
     L = GEDPI.get(g) or []
     if len(L) < 20 or not e: return None
@@ -395,6 +405,7 @@ def norm_set(raw):
     e = _num(o.get('edpi'))
     if not e and dpi and sens: e = dpi * sens
     if e and e > 0: out['edpi'] = round(e, 1)
+    if o.get('sens') and len(re.findall(r'\d+(?:\.\d+)?', o['sens'])) >= 3: out['sraw'] = clean(o['sens'])[:40]
     for k in ('zoom', 'hz', 'win', 'date'):
         if o.get(k) and o[k].strip().lower() not in ('none', 'n/a', '-', '?', 'unknown'): out[k] = o[k][:20]
     return out if ('dpi' in out or 'edpi' in out) else {}
@@ -581,7 +592,13 @@ ICON = {
 NAV_NAME = {'quake': '퀘이크', 'thefinals': '더 파이널스', 'naraka': '나라카', 'crossfire': '크파', 'teamfortress': '팀포2', 'paladins': '팔라딘스', 'smite': '스마이트', 'pubgmobile': '배그M', 'mobilelegends': '모바일 레전드', 'freefire': '프리파이어', 'wildrift': '와리', 'easportsfc': 'EA FC', 'simracing': '심레이싱', 'splitgate': '스플릿게이트', 'heroes': '히오스', 'artifact': '아티팩트', 'arenaofvalor': '펜타스톰', 'brawlstars': '브롤', 'clashroyale': '클로', 'chess': '체스', 'dota2': '도타2', 'rocketleague': '로켓리그', 'fortnite': '포트나이트', 'callofduty': '콜옵', 'marvelrivals': '마블 라이벌즈', 'deadlock': '데드락', 'worldofwarcraft': '와우', 'osu': 'osu!', 'fighters': '격투 게임', 'smash': '대난투', 'trackmania': '트랙매니아', 'hearthstone': '하스스톤', 'halo': '헤일로', 'leagueoflegends': '롤', 'starcraft2': '스타2', 'starcraft': '스타', 'warcraft': '워3', 'ageofempires': 'AoE', 'stormgate': '스톰게이트', 'pubg': '배그', 'apexlegends': '에이펙스', 'rainbowsix': '레식', 'overwatch': '오버워치'}
 GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'pubg': 'g-pubg', 'overwatch': 'g-ow', 'apexlegends': 'g-apex', 'rainbowsix': 'g-r6', 'starcraft2': 'g-sc2', 'starcraft': 'g-sc', 'warcraft': 'g-wc3', 'ageofempires': 'g-aoe', 'stormgate': 'g-sg', 'dota2': 'g-dota', 'rocketleague': 'g-rl', 'fortnite': 'g-fn', 'callofduty': 'g-cod', 'marvelrivals': 'g-mr', 'deadlock': 'g-dl', 'worldofwarcraft': 'g-wow', 'osu': 'g-osu', 'fighters': 'g-fgc', 'smash': 'g-smash', 'trackmania': 'g-tm', 'hearthstone': 'g-hs', 'halo': 'g-halo', 'leagueoflegends': 'g-lol', 'quake': 'g-qk', 'thefinals': 'g-tf', 'naraka': 'g-nk', 'crossfire': 'g-cf', 'teamfortress': 'g-tf2', 'paladins': 'g-pal', 'smite': 'g-smite', 'pubgmobile': 'g-pubgm', 'mobilelegends': 'g-mlbb', 'freefire': 'g-ff', 'wildrift': 'g-wr', 'easportsfc': 'g-fc', 'simracing': 'g-sim', 'splitgate': 'g-spg', 'heroes': 'g-hots', 'artifact': 'g-art', 'arenaofvalor': 'g-aov', 'brawlstars': 'g-bs', 'clashroyale': 'g-cr', 'chess': 'g-chess'}
 
+# 은퇴 등 기록 뒤에 생긴 일 — 출처를 확인한 것만 (2026-12-22)
+STATUS_NOTE = {('valorant', 'flashback'): ('2026-01-08', 'DRX가 은퇴를 발표했습니다. 아래 장비·감도는 은퇴 전 2024-02-03 기록이고, 은퇴 뒤 본인이 장비를 새로 공개한 자료는 찾지 못했습니다.', 'https://www.sheepesports.com/us/articles/flashback-retires-drx-confirm-hermes-as-his-replacement/en', 'Sheep Esports')}
+
 def age_note(p):
+    sn = STATUS_NOTE.get((p['game'], p['slug']))
+    if sn:
+        return f"<p class='note warn'><b>{sn[0]} 은퇴</b> · {esc(sn[1])} <a href='{sn[2]}' rel='nofollow noopener' target='_blank'>{esc(sn[3])} 기사 ↗</a></p>"
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
     if not yr:
         return "<p class='note warn'>확인 날짜가 없는 정보입니다. 지금 쓰는 장비와 다를 수 있어요.</p>"
@@ -854,7 +871,7 @@ def head_v2(p, lead, alt, sg=None):
     old = f" {y}년" if y and int(y) < int(TODAY[:4]) else ''
     if st.get('dpi') and st.get('sens'):
         t = f"{g} {who}{old} 감도·세팅 — DPI {st['dpi']} · {st['sens']:g}" + (f", {m}" if m else '')
-        first = f"{who}의 {g} 감도는 DPI {st['dpi']}, 게임 감도 {st['sens']:g}(eDPI {st['edpi']:g})입니다." + ((f" {sg['date']} 본인이 {sg['src']['type']}에 직접 적은 값입니다.") if sg else (f" {st['date']}에 기록된 값입니다." if st.get('date') else (f" 감도 확인 날짜는 없고, 장비는 {p['date']} 기록입니다." if p['date'] else '')))
+        first = f"{who}의 {g} 감도는 DPI {st['dpi']}, 게임 감도 {st['sens']:g}" + (f"(DPI 800이면 {pubg_800(st['dpi'], st['sens'])}, 한 바퀴 약 {pubg_cm(st['dpi'], st['sens']):.0f}cm)입니다." if p['game'] == 'pubg' else f"(eDPI {st['edpi']:g})입니다.") + ((f" {sg['date']} 본인이 {sg['src']['type']}에 직접 적은 값입니다.") if sg else (f" {st['date']}에 기록된 값입니다." if st.get('date') else (f" 감도 확인 날짜는 없고, 장비는 {p['date']} 기록입니다." if p['date'] else '')))
     else:
         t = f"{g} {who}{old} 세팅 — " + ', '.join(x for x in (m, kb) if x)
         first = f"{who}의 {g} 장비를 {d + ' 기록' if d else '날짜가 없는 기록'}으로 정리했습니다. 감도는 아직 확인된 기록이 없습니다."
@@ -875,7 +892,7 @@ def player_page(p, by_mouse, teammates):
     _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 and not _sg else ''
     title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스 장비 세팅 — {g} 프로{_oldtag} ({SITE})"
     _who = (f"{_lead}({p['id']})" if p['kr'] and _lead else nm)
-    desc = (f"{_who}의 {g} " + ('마우스 감도·DPI·eDPI와 ' if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
+    desc = (f"{_who}의 {g} " + (('마우스 감도·DPI·한 바퀴 거리와 ' if p['game'] == 'pubg' else '마우스 감도·DPI·eDPI와 ') if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
             + f". {p['date'] or '날짜 미상'} 공개 기록 기준, 출처 Liquipedia.")
     if alt and not (p['kr'] and _lead): desc = f"{alt} " + desc
     v2_first = ''
@@ -940,16 +957,30 @@ def player_page(p, by_mouse, teammates):
     set_html = ''
     if st_:
         pc_ = edpi_pct(p['game'], st_.get('edpi')); md_ = edpi_med(p['game'])
+        _pb = p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens')
+        if _pb: pc_ = None
         rows_ = [('DPI', st_.get('dpi')), ('게임 감도', st_.get('sens')), ('eDPI (DPI×감도)', f"{st_['edpi']:g}" if st_.get('edpi') else None), ('줌·스코프 감도', st_.get('zoom')), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
+        if _pb:
+            _cm, _8 = pubg_cm(st_['dpi'], st_['sens']), pubg_800(st_['dpi'], st_['sens'])
+            rows_ = [('DPI', st_.get('dpi')), ('일반 감도', f"{st_['sens']:g}"), ('원문 감도 표기(순서대로)', ' · '.join(st_['sraw'].split()) if st_.get('sraw') else None), ('DPI 800이면 일반 감도', _8 if 1 <= _8 <= 100 else None), ('한 바퀴 도는 데 마우스 이동(계산값)', f"약 {_cm:.0f}cm"), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
         tr_ = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows_ if b not in (None, ''))
         cmp_ = ''
+        if _pb:
+            _L = sorted(pubg_cm(q['set']['dpi'], q['set']['sens']) for q in PAGES_LIST if q['game'] == 'pubg' and (q.get('set') or {}).get('dpi') and q['set'].get('sens'))
+            _slow = sum(1 for x in _L if x > _cm + 0.05)
+            cmp_ = (f"<p style='margin-top:10px'>배그 감도 막대는 50을 올릴 때마다 실제 속도가 10배가 되는 눈금이라, 다른 게임처럼 DPI×감도(eDPI)로 비교하면 틀립니다. 그래서 <b>마우스를 몇 cm 움직여야 한 바퀴 도는지</b>로 바꿔 비교했습니다(이용자들이 설정 파일을 분석해 찾은 공식, 기본 시야 일반 감도 기준). "
+                    + (f"감도 기록이 있는 배그 프로 {len(_L)}명 중 {esc(p['id'])}보다 느린 사람은 {_slow}명입니다." if len(_L) >= 10 else '') + "</p>"
+                    + ("<p class='mut' style='font-size:13px'>원문에는 감도 숫자가 이름 없이 순서대로만 적혀 있어, 첫 번째 값만 일반 감도로 읽었습니다. 나머지는 수직·조준·조준경 감도일 수 있지만 원문에 항목 이름이 없습니다.</p>" if st_.get('sraw') else ''))
+            parts.append(f"마우스 감도는 DPI {st_['dpi']} · 일반 감도 {st_['sens']:g}로, DPI 800이면 {_8}에 해당하고 한 바퀴에 마우스를 약 {_cm:.0f}cm 움직입니다(계산값).")
         if pc_ is not None and md_:
             cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}로, {esc(p['id'])}은(는) " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}로 eDPI {st_['edpi']:g}이며, {esc(g)} 프로 중 감도가 낮은 쪽에서 {pc_}% 위치입니다.")
-        elif st_.get('edpi'):
+        elif st_.get('edpi') and not _pb:
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}(eDPI {st_['edpi']:g})입니다.")
         near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
-        near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · eDPI {q['set']['edpi']:g}</a>" for q in near_) + "</div>") if near_ else ''
+        if _pb:
+            near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == 'pubg' and (q.get('set') or {}).get('dpi') and q['set'].get('sens')], key=lambda q: abs(math.log(pubg_cm(q['set']['dpi'], q['set']['sens']) / _cm)))[:8]
+        near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · " + (f"한 바퀴 약 {pubg_cm(q['set']['dpi'], q['set']['sens']):.0f}cm" if _pb else f"eDPI {q['set']['edpi']:g}") + "</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2><p>{('확인 날짜 ' + esc(st_['date'])) if st_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
                     f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'], p['kr'])}</div>{near_html}</section>")
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
@@ -997,14 +1028,14 @@ def player_page(p, by_mouse, teammates):
     _msd = _sg['date'] + ' 본인 공개' if 'mouse' in _sgi else p['date']
     if _ms: qas_.append((f"{p['id']} 마우스는 뭔가요?", f"{esc(p['id'])}은(는) " + (f"<a href='{gear_url(_ms)}'>{esc(prod_ko(_ms))}</a>" if gear_url(_ms) else esc(prod_ko(_ms))) + f"을(를) 씁니다" + (f" ({esc(_msd)} 확인)." if _msd else '.')))
     if st_ and st_.get('edpi'):
-        qas_.append((f"{p['id']} 감도는 얼마인가요?", f"DPI {esc(str(st_.get('dpi')))}, 게임 감도 {esc(str(st_.get('sens')))}로 eDPI는 {st_['edpi']:g}입니다." + (f" 줌 감도는 {esc(str(st_['zoom']))}입니다." if st_.get('zoom') else '') + (f" 폴링 레이트는 {esc(str(st_['hz']))}{'Hz' if str(st_['hz']).strip().isdigit() else ''}입니다." if st_.get('hz') else '')))
+        qas_.append((f"{p['id']} 감도는 얼마인가요?", (f"DPI {st_['dpi']}, 일반 감도 {st_['sens']:g}입니다. DPI 800을 쓴다면 {pubg_800(st_['dpi'], st_['sens'])}{'으로' if str(pubg_800(st_['dpi'], st_['sens']))[-1] in '036' else '로'} 맞춰야 같은 속도이고, 한 바퀴에 마우스를 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm 움직입니다(계산값)." if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"DPI {esc(str(st_.get('dpi')))}, 게임 감도 {esc(str(st_.get('sens')))}로 eDPI는 {st_['edpi']:g}입니다.") + (f" 줌 감도는 {esc(str(st_['zoom']))}입니다." if st_.get('zoom') else '') + (f" 폴링 레이트는 {esc(str(st_['hz']))}{'Hz' if str(st_['hz']).strip().isdigit() else ''}입니다." if st_.get('hz') else '')))
     _o = [f"{SLOT_KO[k]} {prod_ko(p['gear'][k]['full'])}" for k in ('keyboard', 'monitor', 'headset', 'pad') if p['gear'].get(k, {}).get('full')]
     if _o: qas_.append((f"{p['id']} 키보드·모니터 등 다른 장비는?", esc(' · '.join(_o)) + '.'))
     cost_html, _cq = COST.block(p, norm, TODAY)
     if _cq: qas_.append((f"{p['id']} 장비를 다 맞추면 얼마인가요?", _cq))
     faq_html, faq_ld = faq(qas_) if len(qas_) >= 2 else ('', None)
     intro = f"{esc(nm)}" + (f"은(는) {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
-    tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(p['status'])}</span>" if p['status'].lower() != 'active' else '')
+    tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(STATUS_KO.get(p['status'], p['status']))}</span>" if p['status'].lower() != 'active' else '')
     _qc = []
     # 첫 화면 대표 마우스 큰 카드(쿠팡 API 사진·오늘 가격이 있을 때만, 2026-12-19)
     _big = _ms_full = _sgi['mouse'][1] if 'mouse' in _sgi else p['gear'].get('mouse', {}).get('full', '')
@@ -1021,7 +1052,7 @@ def player_page(p, by_mouse, teammates):
         _sv2 = f"DPI {_ss_['dpi']} · 감도 {_ss_['sens']}"
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv2)}</span><a class='ql' href='#latest'>최신 장비 ↓</a></div>")
     elif st_ and (st_.get('edpi') or st_.get('dpi')):
-        _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']}" if st_.get('sens') else '', f"eDPI {st_['edpi']:g}" if st_.get('edpi') else ''] if v)
+        _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']:g}" if st_.get('sens') else '', (f"한 바퀴 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm" if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"eDPI {st_['edpi']:g}") if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
     quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>")) if _qc else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
