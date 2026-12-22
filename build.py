@@ -2131,6 +2131,32 @@ CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), (
              ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+'),
              ('keyboard', 'Wooting 60HE', 'Logitech PRO X TKL RAPID'), ('keyboard', 'Wooting 60HE', 'Razer Huntsman V3 Pro TKL'), ('keyboard', 'Wooting 60HE', 'Wooting 80HE')]
 
+def _body_chars(h):
+    b = h[h.find('<body'):]
+    for t in ('header', 'footer', 'script', 'style'):
+        b = re.sub(rf'<{t}\b.*?</{t}>', '', b, flags=re.S)
+    b = re.sub(r'<div class="subnav">.*?</nav></div></div>', '', b, flags=re.S)
+    b = re.sub(r'<div class="disc">.*?</div></div>', '', b, flags=re.S)
+    b = re.sub(r'<section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2>.*?</section>', '', b, flags=re.S)
+    return len(re.sub(r'\s+', '', html.unescape(re.sub(r'<[^>]+>', '', b))))
+
+THIN_GATE = []
+def thin_player_gate(pages, limit=800):
+    # 애드센스 관문(2026-12-22): 색인 중인 선수 페이지의 본문(메뉴·푸터 제외)이 800자 미만이면 noindex,follow + 사이트맵 제외.
+    # 서치콘솔 노출이 있었던 주소(GSC_KEEP)는 지키고 글을 보강한다. 글이 늘면 다음 빌드에서 자동으로 풀린다.
+    out = set()
+    for p in pages:
+        u = url(p)
+        if u in GSC_KEEP or not index_worthy(p): continue
+        f = os.path.join(OUT, u[len(ROOT):], 'index.html')
+        try: h = open(f, encoding='utf-8').read()
+        except OSError: continue
+        if 'name="robots"' in h or _body_chars(h) >= limit: continue
+        h = h.replace('<meta name="google-adsense-account"', '<meta name="robots" content="noindex,follow" data-qg="1"><meta name="google-adsense-account"', 1)
+        open(f, 'w', encoding='utf-8').write(h); out.add(u); THIN_GATE.append(u)
+    print('thin_gate', len(out), sorted(out)[:10])
+    return out
+
 def compare_pages(ps):
     out = []
     def users_of(name, k):
@@ -2175,6 +2201,22 @@ def compare_pages(ps):
         if k == 'keyboard':
             pts.append(f"두 키보드 모두 래피드 트리거를 지원합니다. 가장 큰 차이는 배열(크기)과 스위치 방식입니다. 작은 배열일수록 마우스를 움직일 공간이 넓어집니다.")
         pts.append(f"프로 사용자는 {esc(ka)} {len(ua):,}명, {esc(kb)} {len(ub):,}명이고, 최근 2년 기록만 보면 {esc(ka)} {ra:,}명, {esc(kb)} {rb:,}명입니다." + (f" 요즘 프로들 사이에서는 {esc(ka if ra > rb else kb)} 쪽이 더 많이 보입니다." if ra != rb else ''))
+        # 페이지마다 다른 실제 기록: 연도별 사용자 수 · 쓰는 한국 선수 (애드센스 얇은 비교 페이지 보강, 2026-12-22)
+        _y0 = int(TODAY[:4]); _yrs = list(range(_y0 - 4, _y0 + 1))
+        _ca = collections.Counter(ya); _cb = collections.Counter(yb)
+        yr_tr = ''.join(f"<tr><td><b>{y}</b></td><td class='c'>{_ca[y]:,}명</td><td class='c'>{_cb[y]:,}명</td></tr>" for y in _yrs)
+        _tot_a = sum(_ca[y] for y in _yrs); _tot_b = sum(_cb[y] for y in _yrs)
+        _peak = lambda c_: max(_yrs, key=lambda y: (c_[y], y)) if any(c_[y] for y in _yrs) else None
+        yr_txt = (f"<p>장비 기록이 마지막으로 확인된 해를 기준으로 셌습니다. 최근 5년 기록은 {esc(ka)} {_tot_a:,}명, {esc(kb)} {_tot_b:,}명이고, "
+                  + (f"가장 많이 확인된 해는 {esc(ka)} {_peak(_ca)}년, {esc(kb)} {_peak(_cb)}년입니다. " if _peak(_ca) and _peak(_cb) else '')
+                  + "선수는 장비를 바꿔도 기록이 늦게 고쳐질 수 있어, 올해 숫자는 실제보다 적게 보일 수 있습니다.</p>")
+        def _kr(us):
+            L = sorted([p for p in us if p['kr']], key=lambda p: p['date'] or '', reverse=True)
+            return L, ', '.join(f"<a href='{url(p)}'>{esc(disp(p))}</a> <span class='mut'>({esc(GAMES[p['game']])}{' · ' + esc(p['date'][:4]) if p['date'][:4].isdigit() else ''})</span>" for p in L[:8])
+        kra, kla = _kr(ua); krb, klb = _kr(ub)
+        kr_html = ''.join(f"<p><b>{esc(n_)}</b> — 한국 선수 {len(L_):,}명" + (f": {t_}" + (' 외' if len(L_) > 8 else '') if L_ else ' (기록 없음)') + "</p>" for n_, L_, t_ in ((ka, kra, kla), (kb, krb, klb)))
+        rec_html = f"""<section class="sec"><div class="sec-h"><div><h2>연도별 프로 기록</h2></div></div><div class="tw"><table class="tbl"><thead><tr><th>확인된 해</th><th>{esc(ka)}</th><th>{esc(kb)}</th></tr></thead><tbody>{yr_tr}</tbody></table></div><div class="panel">{yr_txt}</div></section>
+<section class="sec"><div class="sec-h"><div><h2>쓰는 한국 선수</h2><p>최근 기록 순, 선수 이름을 누르면 감도·전체 장비와 출처</p></div></div><div class="panel">{kr_html}</div></section>"""
         qas = [(f"{ka}, {kb} 중 뭘 사야 하나요?", "손 크기와 잡는 방식이 가장 중요합니다. 무게와 크기 차이를 위 표로 비교하고, 지금 쓰는 마우스와 비슷한 크기를 고르면 실패가 적습니다. 프로 사용자 수는 검증된 정도를 보여줄 뿐 정답은 아닙니다." if k == 'mouse' else ("내 컴퓨터가 게임에서 낼 수 있는 프레임을 먼저 확인하세요. 프레임이 높은 주사율만큼 나오지 않으면 비싼 모니터의 장점을 다 쓰지 못합니다." if k == 'monitor' else "책상 공간과 쓰는 키를 먼저 생각하세요. 숫자키·방향키를 자주 쓰면 텐키리스, 마우스 공간이 가장 중요하면 60%가 맞습니다. 래피드 트리거 감도는 두 제품 모두 프로그램에서 조절할 수 있습니다.")),
                ("스펙은 어디서 가져왔나요?", "제조사 공식 제품·고객지원 페이지의 수치입니다. 각 장비 페이지에서 출처 링크를 볼 수 있습니다."),
                ("프로 사용자 수는 어떻게 셌나요?", "공개 위키의 프로 선수 장비 기록 중 해당 제품을 쓰는 선수를 셌습니다. 같은 제품의 다른 표기(대소문자 등)는 하나로 묶었습니다.")]
@@ -2185,7 +2227,7 @@ def compare_pages(ps):
 <main class="wrap"><section class="sec"><div class="gear">{card(a, sa)}{card(b, sb)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>한눈에 비교</h2></div></div><div class="tw"><table class="tbl"><thead><tr><th></th><th>{esc(ka)}</th><th>{esc(kb)}</th></tr></thead><tbody>{tr}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>차이 정리</h2></div></div><div class="panel">{''.join(f'<p>{x}</p>' for x in pts)}</div></section>
-{fh}<section class="sec"><div class="chips"><a href="{ROOT}compare/">다른 장비 비교</a>{W_REP if k == 'mouse' else ''}<a href="{ROOT}mouse-size/">마우스 크기·무게 비교</a><a href="{ROOT}best/{k}/">프로 {SLOT_KO[k]} 순위</a></div></section></main>"""
+{rec_html}{fh}<section class="sec"><div class="chips"><a href="{ROOT}compare/">다른 장비 비교</a>{W_REP if k == 'mouse' else ''}<a href="{ROOT}mouse-size/">마우스 크기·무게 비교</a><a href="{ROOT}best/{k}/">프로 {SLOT_KO[k]} 순위</a></div></section></main>"""
         write(path, shell((f"{ka} {sa['g']}g vs {kb} {sb['g']}g — 무게·크기 차이" if k == 'mouse' else f"{ka} vs {kb} 비교 — " + ("주사율·패널·스펙" if k == 'monitor' else "배열·스위치·래피드 트리거")) + f"·프로 사용자 수 ({SITE})", f"{a}, {b} 비교. 공식 스펙(" + ("무게·크기·센서" if k == 'mouse' else ("주사율·패널" if k == 'monitor' else "배열·스위치·래피드 트리거")) + f")과 프로 사용자 {len(ua):,}명 vs {len(ub):,}명 기록으로 차이를 정리했습니다.", path, body,
             ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 비교", f"{ROOT}compare/"), (f"{ka} vs {kb}", path)])], keywords=f"{ka} vs {kb}, {ka} {kb} 비교, {a} vs {b}, {ka} 차이, {kb} 차이"))
         out.append(path); links.append((path, ka, kb, k))
@@ -2383,10 +2425,31 @@ def game_sens_page(gk, ps):
         qas.insert(0, ("발로란트 감도 추천 값은 얼마인가요?", f"DPI 800에 게임 감도 {rc['med'] / 800:.2f}(eDPI {rc['med']:g})에서 시작하세요. {rc['y']}년 이후 설정이 확인된 프로 {rc['n']}명의 중앙값입니다. 절반은 DPI 800 기준 {rc['q1'] / 800:.3f}~{rc['q3'] / 800:.3f} 사이를 씁니다."))
         qas.insert(1, ("발로란트 프로들은 DPI 800과 1600 중 무엇을 쓰나요?", f"{rc['y']}년 이후 기록 {rc['n']}명 중 가장 많은 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다. eDPI(DPI×감도)가 같으면 게임 안 속도는 같으니, 지금 쓰는 DPI에 맞춰 감도만 바꾸면 됩니다."))
     fh, fld = faq(qas)
+    # 판매 개선(2026-12-22): GA4 28일 /ow/sens/ 조회 19·평균 1분 50초인데 쿠팡 버튼 0개 → 첫 화면에 '감도 기록이 있는 프로가 많이 쓰는 마우스 3개'
+    _y = rc['y'] if rc else int(TODAY[:4]) - 2
+    _mc = collections.Counter(); _nm = {}
+    for p in sp:
+        f_ = (p['gear'].get('mouse') or {}).get('full') or ''
+        if f_ and sens_year(p) >= _y:
+            _sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))   # 표기만 다른 같은 모델은 공식 스펙 이름으로 묶는다
+            k_ = norm(_sp['name']) if _sp else norm(f_)
+            _mc[k_] += 1; _nm.setdefault(k_, _sp['name'] if _sp and LINKS.get(norm(_sp['name'])) else f_)
+    _top = [(k, v) for k, v in _mc.most_common(12) if LINKS.get(norm(_nm[k])) and norm(_nm[k]) not in DISCONTINUED][:3]
+    mouse_sec = ''
+    if len(_top) == 3 and sum(_mc.values()) >= 20:
+        def _mcard(k, v, i):
+            f_ = _nm[k]; sp_ = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower())) or {}
+            spec = ' · '.join(x for x in [f"{sp_['g']:g}g" if sp_.get('g') else '', sp_.get('shape', '').split('(')[0].strip(), sp_.get('conn', '')] if x)
+            c = buy_card(f_) if cp(f_) else buy(f_)
+            return (f"<div class='gc'><div class='gc-ic'>{i}위 · {_y}년 이후 {v}명</div><div class='m'>{glink(f_)}</div>"
+                    + (f"<p class='mut' style='margin:6px 0'>{esc(spec)}</p>" if spec else '') + c + "</div>")
+        mouse_sec = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(g)} 프로가 많이 쓰는 마우스 3개</h2><p>{_y}년 이후 감도가 확인된 {esc(g)} 프로 {sum(_mc.values()):,}명의 마우스를 센 순위 · 쿠팡 값은 조회일 기준이며 바뀔 수 있음</p></div></div>"
+                     f"<div class='gear'>{''.join(_mcard(k, v, i) for i, (k, v) in enumerate(_top, 1))}</div>"
+                     f"<p class='mut' style='font-size:13px'>감도는 마우스보다 패드 크기와 더 관계가 깊습니다. 한 바퀴 거리가 긴 저감도라면 <a href='{ROOT}best/pad/'>프로 마우스패드 순위</a>, 손에 맞는 크기는 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>에서 보세요.</p></section>")
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em>{' · 감도 추천' if ow_html else ''}</h1>
 <p class="lead on">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.{f" {rc['y']}년 이후 기록 {rc['n']}명만 보면 중앙값 <b>{rc['med']:g}</b>, 한 바퀴 {rc['cm']:.0f}cm이고, 가장 많이 쓰는 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다." if rc else ''}</p>
 <div class="chips" style="margin-top:12px"><a href="{ROOT}edpi/">🎯 내 감도는 프로 중 몇 %?</a><a href="{ROOT}sens/">🔁 다른 게임 감도로 바꾸기</a><a href="{ROOT}report/pro-mouse-weight-sensitivity/">📊 게임별 프로 감도·무게 비교</a></div></div></section>
-<main class="wrap">{ow_html}<section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
+<main class="wrap">{mouse_sec}{ow_html}<section class="sec"><div class="sec-h"><div><h2>eDPI 분포</h2><p>프로들이 몰려 있는 감도 구간</p></div></div>{hist_html}</section>
 <section class="sec"><div class="sec-h"><div><h2>DPI 순위</h2></div></div><div class="tw"><table class="tbl"><tbody>{dpi_rows}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(g)} 프로 감도·장비 전체 표</h2><p>{len(show):,}명 · 유명·한국 선수 먼저 · 머리글을 누르면 정렬</p></div></div>
 <input id="sq" type="search" placeholder="선수·팀·마우스 검색" style="width:100%;max-width:420px;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #2a2e37;background:#0e1015;color:#eceef2;margin-bottom:10px">
@@ -2621,6 +2684,7 @@ def main():
     search = _prow + search
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
+    _thin = thin_player_gate(pages); urls = [u for u in urls if u not in _thin]
     LM = lastmods()
     _seen = set(); urls = [u for u in urls if not (u in _seen or _seen.add(u))]
     # 사이트맵 분리: 글·도구 / 장비·순위 / 선수 (서치콘솔에서 종류별 색인 상태를 따로 본다)
