@@ -2261,6 +2261,12 @@ def game_sens_page(gk, ps):
         near = [p for p in sp if sens_year(p) >= rc['y'] and 8 <= sens_cm(p) <= 150]
         ow_html = sens_ow.html(sp, rc, near, ROOT); title_ = f"{sens_ow.TITLE(len(L), rc['med'])} ({SITE})"
         qas.insert(0, ("오버워치 감도 추천 값은 얼마인가요?", f"DPI 800에 게임 감도 {rc['med'] / 800:g}에서 시작하세요. {rc['y']}년 이후 설정이 확인된 프로 {rc['n']}명의 중앙값입니다. 절반은 {rc['q1'] / 800:.2f}~{rc['q3'] / 800:.2f} 사이를 씁니다."))
+    if gk == 'valorant' and rc:   # 감도 추천 본문(sens_val.py)
+        import sens_val
+        near = [p for p in sp if sens_year(p) >= rc['y'] and 8 <= sens_cm(p) <= 150]
+        ow_html = sens_val.html(sp, rc, near, ROOT, sens_year, sens_cm, {k: r['cm'] for k, r in (('CS2', sens_recent(ps, 'counterstrike')), ('오버워치', sens_recent(ps, 'overwatch')), ('에이펙스', sens_recent(ps, 'apexlegends'))) if r}); title_ = f"{sens_val.TITLE(len(L), rc['med'])} ({SITE})"
+        qas.insert(0, ("발로란트 감도 추천 값은 얼마인가요?", f"DPI 800에 게임 감도 {rc['med'] / 800:.2f}(eDPI {rc['med']:g})에서 시작하세요. {rc['y']}년 이후 설정이 확인된 프로 {rc['n']}명의 중앙값입니다. 절반은 DPI 800 기준 {rc['q1'] / 800:.3f}~{rc['q3'] / 800:.3f} 사이를 씁니다."))
+        qas.insert(1, ("발로란트 프로들은 DPI 800과 1600 중 무엇을 쓰나요?", f"{rc['y']}년 이후 기록 {rc['n']}명 중 가장 많은 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다. eDPI(DPI×감도)가 같으면 게임 안 속도는 같으니, 지금 쓰는 DPI에 맞춰 감도만 바꾸면 됩니다."))
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / 프로 감도</div><h1>{esc(g)} 프로 <em>감도</em>{' · 감도 추천' if ow_html else ''}</h1>
 <p class="lead on">{esc(g)} 프로 {len(L):,}명의 DPI·감도·eDPI를 모았습니다. eDPI 중앙값은 <b>{med:g}</b>, 가운데 50%는 {q1:g}~{q3:g}입니다{('. 폴링 레이트는 ' + hz_txt) if hz_txt else ''}.{f" {rc['y']}년 이후 기록 {rc['n']}명만 보면 중앙값 <b>{rc['med']:g}</b>, 한 바퀴 {rc['cm']:.0f}cm이고, 가장 많이 쓰는 DPI는 {rc['dpi']}({rc['dpi_pct']}%)입니다." if rc else ''}</p>
