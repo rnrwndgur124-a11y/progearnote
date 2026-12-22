@@ -1429,7 +1429,7 @@ def product_page(x, pages_set, all_ps):
 <p class="lead">{lead}</p>{buy_card(nm)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
-<div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}</div></section>
+<div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
@@ -1477,6 +1477,14 @@ def mouse_pick3(all_ps):
             f"<div class='gear'>{''.join(card(*t) for t in picks)}</div>"
             f"<p class='mut' style='font-size:13px'>손 크기에 맞는지 먼저 보고 싶다면 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>, 게임별로 다르게 보고 싶다면 아래 게임별 TOP 5를 보세요.</p></section>")
 
+def best_brand_chips(brands):
+    seen, ch = set(), []
+    for b, v in brands.most_common():
+        k = brand_of(b)
+        if not k or k in seen: continue
+        seen.add(k); ch.append(f"<a href='{BRAND_LINK[k][1]}'>{esc(BRAND_LINK[k][0])} · {v:,}명</a>")
+    return f"<section class='sec'><div class='sec-h'><div><h2>브랜드별로 보기</h2><p>이 장비를 쓰는 프로 수 · 브랜드 페이지에서 부위별 모델 순위</p></div></div><div class='chips'>{''.join(ch[:20])}</div></section>" if ch else ''
+
 def best_page(k, all_ps):
     l = SLOT_KO[k]; path = f"{ROOT}best/{k}/"
     c = gear_counts(all_ps, k); tot = sum(1 for p in all_ps if k in p['gear'])
@@ -1493,7 +1501,7 @@ def best_page(k, all_ps):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>
+<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머 사용률 1위는? ({SITE})"
     desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
@@ -1683,6 +1691,23 @@ def brand_faq(b, bk, ul, all_ps):
     fh, _ = faq(qas)
     return fh + "<p class='note'>선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 확인 날짜는 선수 페이지에 표시합니다.</p>"
 
+BRAND_LINK = {}   # 브랜드 키(소문자) -> (한글 이름, 페이지 주소, 원래 표기) — 브랜드 페이지가 있는 것만
+
+def brand_of(nm):
+    n = (nm or '').lower()
+    return next((x for x in sorted(BRAND_LINK, key=len, reverse=True) if n.startswith(x)), None)
+
+def brand_chip(nm):
+    b = brand_of(nm)
+    if not b: return ''
+    ko, u = BRAND_LINK[b][:2]
+    return f"<a href='{u}'>{esc(ko)} 브랜드 프로 사용 순위 →</a>"
+
+def other_brands(b):
+    me = b.lower()
+    ch = ''.join(f"<a href='{v[1]}'>{esc(v[0])} · 장비 기록 {v[3]:,}건</a>" for k, v in sorted(BRAND_LINK.items(), key=lambda x: -x[1][3]) if k != me)
+    return (f"<section class='sec'><div class='sec-h'><div><h2>다른 브랜드와 비교</h2><p>프로 장비 기록 수 순 · <a href='{ROOT}guide/pro-gear-brand-share/'>브랜드 점유율 정리 글</a></p></div></div><div class='chips'>{ch}</div></section>") if ch else ''
+
 def brand_page(b, all_ps, pages_set):
     path = f"{ROOT}brand/{slug(b)}/"
     bk = BRAND_KO.get(b.lower(), b)
@@ -1692,8 +1717,8 @@ def brand_page(b, all_ps, pages_set):
         if c: rows.append(f"<section class='sec'><div class='sec-h'><div><h2>프로가 쓰는 {esc(bk)} {l}</h2><p>{sum(c.values())}명</p></div></div>{rank_table(c, 15, False)}</section>")
     ul = [p for p in all_ps if any(p['gear'][k]['full'].lower().startswith(b.lower()) for k in p['gear'] if p['gear'][k] and p['gear'][k].get('full'))]
     users = len(ul)
-    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 브랜드 / {esc(bk)}</div><h1>{esc(bk)} <small class=ak>{esc(b)}</small></h1>
-<p class="lead">프로게이머 {users:,}명이 {esc(bk)} 장비를 하나 이상 씁니다. 프로가 많이 쓰는 {esc(bk)} 마우스·키보드·패드·헤드셋·모니터 순위입니다.</p></div></section><main class="wrap">{brand_summary(b, bk, ul, all_ps, pages_set)}{''.join(rows)}{brand_faq(b, bk, ul, all_ps)}</main>"""
+    body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a> / {esc(bk)}</div><h1>{esc(bk)} <small class=ak>{esc(b)}</small></h1>
+<p class="lead">프로게이머 {users:,}명이 {esc(bk)} 장비를 하나 이상 씁니다. 프로가 많이 쓰는 {esc(bk)} 마우스·키보드·패드·헤드셋·모니터 순위입니다.</p></div></section><main class="wrap">{brand_summary(b, bk, ul, all_ps, pages_set)}{''.join(rows)}{brand_faq(b, bk, ul, all_ps)}{other_brands(b)}</main>"""
     write(path, shell(f"{bk}({b}) 쓰는 프로게이머 — 프로가 많이 쓰는 {bk} 마우스·키보드 순위 ({SITE})", f"{bk} 장비를 쓰는 프로 선수 {users:,}명. 프로게이머가 많이 쓰는 {bk} 마우스, 키보드, 마우스패드, 헤드셋, 모니터 순위.", path, body,
         ld=crumbs_ld([(SITE, ROOT), (bk, path)]), keywords=kw(f"{bk} 프로게이머, {bk} 마우스 추천, {bk} 키보드, {b} pro, {bk} 게이밍")))
     return path
@@ -1958,9 +1983,41 @@ def guide_stats(ps):
              val_360=hz('valorant', '360+'), cs_360=hz('counterstrike', '360+'), pubg_144=hz('pubg', '144'))
     return S
 
+def guide_pick_box(names):
+    """판매 개선(2026-12-23 00시): 가이드 글의 상품이 글·FAQ 맨 아래에만 있었음 → 첫 소제목 앞에 '먼저 결론' 상자.
+    라벨은 데이터로만 정한다: 프로 사용 인원(PRODUCTS users, 자체 집계)이 가장 많은 것, 쿠팡 조회가가 가장 낮은 것. 지어낸 평가·할인 문구 없음."""
+    items = []
+    for n in dict.fromkeys(names or []):
+        if norm(n) in DISCONTINUED: continue
+        pr = PRODUCTS.get(norm(n)); c = cp(n)
+        items.append((n, len(pr['users']) if pr else 0, int(float(c['p'])) if c and c.get('p') else None))
+    if not items: return ''
+    most = max(items, key=lambda x: x[1]) if any(x[1] for x in items) else None
+    priced = [x for x in items if x[2]]
+    cheap = min(priced, key=lambda x: x[2]) if len(priced) >= 2 else None
+    cards = []
+    for n, u, p in items:
+        k = SLOT_OF.get(norm(n), 'mouse'); l = SLOT_KO.get(k, '')
+        if most and n == most[0] and u:
+            tag, why = f'이 글 장비 중 프로 사용 최다 · {u:,}명', '무엇을 살지 모르겠다면 프로가 가장 많이 쓰는 쪽부터 보세요.'
+        elif cheap and n == cheap[0]:
+            tag, why = '이 글 장비 중 가장 낮은 조회가', '예산을 아끼고 싶다면 이쪽부터 비교해 보세요.'
+        else:
+            tag, why = (f'프로 {u:,}명 사용' if u else f'{l}'), ''
+        cards.append(f"<div class='gc'><div class='gc-ic'>{esc(tag)}</div><div class='m'>{glink(n)} {badge(n)}</div>"
+                     + (f"<p style='margin:6px 0 8px;font-size:14px'>{esc(why)}</p>" if why else '')
+                     + (buy_card(n) if cp(n) else img_for(n, k, 'gimg') + buy(n)) + "</div>")
+    return (f"<section class='sec' id='pick'><div class='sec-h'><div><h2>먼저 결론 — 이 글에 나온 장비</h2><p>프로 사용 인원은 프로장비노트 자체 집계(판매량 아님), 가격은 쿠팡 조회일 기준이며 바뀔 수 있습니다.</p></div></div>"
+            f"<div class='gear'>{''.join(cards)}</div></section>")
+
+def guide_body_with_box(body, box):
+    if not box: return body
+    i = body.find('<h2', 1)
+    return body[:i] + box + body[i:] if i > 0 else body + box
+
 def guide_pages(ps):
     S = guide_stats(ps)
-    L = {'g': lambda n: glink(n), 'root': ROOT}
+    L = {'g': lambda n: glink(n), 'root': ROOT, 'brands': sorted(BRAND_LINK.values(), key=lambda v: -v[3])}
     kr = [p for p in ps if p['kr']]
     S['kr_n'] = len([p for p in kr if page_worthy(p)])
     km = gear_counts(kr, 'mouse').most_common(1)
@@ -1991,12 +2048,11 @@ def guide_pages(ps):
     for g in gs:
         path = f"{ROOT}guide/{g['slug']}/"
         fq_html, fq_ld = faq(g['faq']) if g.get('faq') else ('', None)
-        prods = ''.join(f"<div class='gc'>{img_for(n, SLOT_OF.get(norm(n), 'mouse'), 'gimg')}<div class='m'>{glink(n)} {badge(n)}</div>{buy(n)}</div>" for n in g['products'])
+        prods = guide_pick_box(g['products'])
         others = ''.join(f"<a href='{ROOT}guide/{o['slug']}/'>{esc(o['title'])}</a>" for o in gs if o is not g)
         body = f"""<section class="hero"><div class="wrap" style="max-width:820px"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/">가이드</a> / {esc(g['cat'])}</div>
 <h1 style="font-size:clamp(28px,4.4vw,44px)">{esc(g['title'])}</h1><p class="mut">프로장비노트 편집부 · {g['date'].replace('-', '.')} · 프로 {S['mouse_total']:,}명 장비 데이터 기준</p></div></section>
-<main class="wrap"><article class="post">{g['body']}</article><div class="post">{fq_html}</div>
-{f"<section class='sec'><div class='sec-h'><div><h2>글에 나온 장비</h2></div></div><div class='gear'>{prods}</div></section>" if prods else ''}
+<main class="wrap"><article class="post">{guide_body_with_box(g['body'], prods)}</article><div class="post">{fq_html}</div>
 <section class="sec post"><h2>다른 가이드</h2><div class="glist">{others}</div></section>
 <p class="note">숫자는 Liquipedia(CC BY-SA 3.0)에 기록된 프로 장비를 프로장비노트가 집계한 것으로, 매일 갱신되어 글을 쓴 시점과 조금 다를 수 있습니다.</p></main>"""
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00", "dateModified": NOW_ISO,
@@ -2710,6 +2766,18 @@ def main():
     for p in pages:
         player_page(p, by_mouse, by_team.get((p['game'], p['team']), []))
     pages_set = {id(p) for p in pages}
+    bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
+    for p in ps:
+        for k in p['gear']:
+            f = p['gear'][k]['full']
+            key = next((x for x in sorted(BRAND_KO, key=len, reverse=True) if f.lower().startswith(x)), None)
+            if key:
+                bc[key] += 1; bn[key][f[:len(key)]] += 1
+    BRAND_LINK.clear()
+    for b, v in bc.most_common():
+        if v >= 30:
+            _bn = bn[b].most_common(1)[0][0]
+            BRAND_LINK[b] = (BRAND_KO.get(b, _bn), f"{ROOT}brand/{slug(_bn)}/", _bn, v)
     extra_urls = [u for x in PRODUCTS.values() for u in [product_page(x, pages_set, ps)] if prod_index_worthy(x)]
     used_sl = {x['slug'] for x in PRODUCTS.values()}
     for x in PRODUCTS.values():
@@ -2725,14 +2793,7 @@ def main():
     extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), RECENT.now_page(sys.modules[__name__], ps), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), vote_page(ps), rl_camera_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
-    bc, bn = collections.Counter(), collections.defaultdict(collections.Counter)
-    for p in ps:
-        for k in p['gear']:
-            f = p['gear'][k]['full']
-            key = next((x for x in sorted(BRAND_KO, key=len, reverse=True) if f.lower().startswith(x)), None)
-            if key:
-                bc[key] += 1; bn[key][f[:len(key)]] += 1
-    extra_urls += [brand_page(bn[b].most_common(1)[0][0], ps, pages_set) for b, v in bc.most_common() if v >= 30]
+    extra_urls += [brand_page(v[2], ps, pages_set) for b, v in BRAND_LINK.items()]
     for gk in GAMES:
         game_page(gk, [p for p in pages if p['game'] == gk])
     import pros as _pros

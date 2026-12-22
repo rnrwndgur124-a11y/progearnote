@@ -22,7 +22,7 @@ for r, _, fs in os.walk(D):
 for rel in sorted(files):
     h = open(D + rel, encoding='utf-8').read()
     hc = 'coupang.com' in h
-    for u in re.findall(r'href="(/[^"#?]*)', h): links[u].add(rel)
+    for u in re.findall(r'''href=["'](/[^"'#?]*)''', h): links[u].add(rel)
     if re.search(r'name="robots"[^>]*noindex', h): noidx += 1; continue
     idx += 1; cp += hc
     t = re.search(r'<title>(.*?)</title>', h, re.S); titles[t.group(1).strip() if t else ''].append(rel)
