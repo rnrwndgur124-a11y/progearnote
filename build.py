@@ -173,7 +173,7 @@ def index_worthy(p):
     나머지는 페이지는 두고 noindex,follow. 새 기록이 들어오면 자동으로 풀린다."""
     if not AD_SAFE: return True
     u = url(p)
-    if u in GA_VISITED or f"{p['game']}:{p['id'].lower()}" in FAMOUS or self_gear(p): return True
+    if u in GA_VISITED or f"{p['game']}:{p['id'].lower()}" in FAMOUS or self_gear(p) or f"{p['game']}:{p['slug']}" in PLAYER_FACTS: return True
     if p['kr']: return p['date'][:4] >= '2023' or u in GSC_KEEP
     return (p['date'] >= _months_ago(18) and p['status'].lower() == 'active' and bool(p['team']) and bool((p.get('set') or {}).get('edpi')) and len(p['gear']) >= 5)
 
@@ -193,6 +193,24 @@ try:
             SELF_GEAR[_k] = _v
 except FileNotFoundError:
     pass
+
+# 선수 페이지 손으로 쓴 고유 분석(data/player_facts.json): 원문을 열어 확인한 경력·대회·발언 + 세팅의 장단점. 2026-12-23
+PLAYER_FACTS = {}
+try:
+    PLAYER_FACTS = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'player_facts.json'), encoding='utf-8')).items() if not k.startswith('_')}
+except FileNotFoundError:
+    pass
+
+def facts_html(p):
+    f = PLAYER_FACTS.get(f"{p['game']}:{p['slug']}")
+    if not f: return ''
+    sup = lambda ns: ''.join(f"<sup><a href='#fsrc{n}'>[{n}]</a></sup>" for n in ns)
+    li = ''.join(f"<li>{t}{sup(ns)}</li>" for t, ns in f['facts'])
+    tk = ''.join(f"<p>{x}</p>" for x in f.get('take', []))
+    sr = ''.join(f"<li id='fsrc{i}'>{esc(x['outlet'])} 「<a href='{esc(x['url'])}' rel='nofollow noopener' target='_blank'>{esc(x['title'])}</a>」 ({esc(x['date'])})</li>" for i, x in enumerate(f['src'], 1))
+    return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 경력과 확인된 사실</h2><p>기사·공식 발표 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
+            + (f"<h3 style='margin-top:16px'>이 세팅의 장단점</h3>{tk}" if tk else '')
+            + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>기사 내용은 우리 말로 짧게 요약했습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
 
 def self_gear(p):
     s = SELF_GEAR.get(f"{p['game']}:{p['slug']}")
@@ -1189,7 +1207,7 @@ def player_page(p, by_mouse, teammates):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
-<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
+<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{facts_html(p)}{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{same_html}{tm_html}{faq_html}

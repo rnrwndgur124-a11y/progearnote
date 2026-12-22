@@ -1,0 +1,75 @@
+{
+ "_note": "선수 페이지에 손으로 쓰는 고유 분석(2026-12-23~). 모든 사실은 웹에서 원문을 열어 확인하고 src 번호를 단다. 확인 안 된 것은 쓰지 않는다. facts = [문장(HTML 가능), [출처 번호...]], take = 이 세팅의 장단점(우리 기록 숫자 + 일반론, 이유 추측 금지), src = 출처 목록.",
+ "overwatch:skewed": {
+  "checked": "2026-12-23",
+  "facts": [
+   ["T1의 <b>서포트</b> 선수입니다. 2026년 2월 T1이 발표한 오버워치 명단에 서포트로 올라 있습니다.", [1]],
+   ["11월 20~22일 부산 벡스코에서 열린 <b>OWCS 아시아 파이널</b>(G-STAR 2026) 결승에서 T1이 크레이지 라쿤을 4:1로 이겼습니다. 4강 상대는 ZETA DIVISION(3:1)이었습니다.", [2]],
+   ["12월 중국 광저우 <b>OWCS 월드 파이널</b> 결승에서 T1이 ZETA DIVISION을 4:3으로 꺾고 처음으로 OWCS 국제 대회에서 우승했습니다. 대회 MVP는 같은 팀 Proud(홍석진)였고, skewed 개인 수상 기록은 찾지 못했습니다.", [3, 4]],
+   ["우승 뒤 인터뷰에서 skewed는 '트로피가 눈앞에 보여서 정말 닿고 싶었고, 결국 해내서 정말 기쁘다'는 취지로 말했습니다(우리 말 요약).", [4]]
+  ],
+  "take": [
+   "우리 기록(2026-11-10)의 마우스 Logitech G403 HERO는 공식 무게 87.3g의 <b>유선 오른손 인체공학</b> 마우스로, 오버워치 2 프로 507명 가운데 이 마우스를 쓰는 사람은 skewed 1명뿐입니다. 요즘 프로 마우스가 60g 안팎 무선 제품으로 몰린 것과 반대 방향입니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 손바닥을 받쳐 주는 인체공학 모양에 무게가 있어 천천히 대상을 따라가는 조준에서 손이 덜 흔들린다고 느끼는 사람이 많습니다. 유선이라 충전이 필요 없습니다. eDPI 3600(한 바퀴 약 38.5cm)은 오버워치 2 프로 중앙값 4000보다 약간 느린 정도라 따라 하기에 무리가 없는 감도입니다.",
+   "<b>단점으로 볼 수 있는 점:</b> 무게가 있으면 크게 휘두르는 동작에 힘이 더 들고, 케이블이 걸리면 움직임이 끊길 수 있습니다(번지 사용 권장). 손이 작으면 124mm 길이가 길게 느껴질 수 있으니 크기 비교로 먼저 확인하세요. 왜 이 마우스를 고르는지 본인이 밝힌 자료는 찾지 못했습니다."
+  ],
+  "src": [
+   {"outlet": "Esports Insider", "title": "T1 unveils Overwatch roster for 2026", "url": "https://esportsinsider.com/2026/02/t1-unveils-overwatch-roster-for-2026", "date": "2026-02-05"},
+   {"outlet": "Inven Global", "title": "T1 Wins OWCS Asia Finals 4-1", "url": "https://invenglobal.com/articles/29022/t1-wins-owcs-asia-finals-4-1", "date": "2026-11-23"},
+   {"outlet": "Strafe", "title": "T1 Wins Overwatch World Finals to Secure First International OWCS Title", "url": "https://www.strafe.com/news/read/t1-wins-overwatch-world-finals-to-secure-first-international-owcs-title/", "date": "2026-12-06"},
+   {"outlet": "esports.gg", "title": "T1 players win OWCS 2026 World Finals: It's indescribable", "url": "https://esports.gg/interviews/overwatch/t1-players-win-owcs-2026-world-finals-its-indescribable/", "date": "2026-12-06"}
+  ]
+ },
+ "overwatch:seonjun": {
+  "checked": "2026-12-23",
+  "facts": [
+   ["2026년 1월 22일 오버워치로 돌아온 <b>Dallas Fuel</b>의 새 명단에 들어갔습니다. OWTV는 그를 트레이서·겐지 플레이로 알려진 <b>딜러(DPS)</b> 유망주로 소개했습니다.", [1, 2]],
+   ["북미 무대 경험이 있습니다. OWTV에 따르면 OWCS 2024에서 TSM 소속으로 뛰었습니다.", [2]],
+   ["Dallas Fuel은 <b>OWCS 2026 북미 스테이지 1</b> 정규 시즌을 5전 전승(세트 득실 +10)으로 1위로 마쳤습니다.", [3]],
+   ["12월 2~6일 <b>OWCS 2026 월드 파이널</b>에서 Dallas Fuel은 크레이지 라쿤에 2:3으로 진 뒤 TSM(2:0)·SSG(3:1)·웨이보 게이밍(3:1)을 이겼고, ZETA DIVISION에 0:3으로 진 경기가 마지막 기록입니다.", [4]]
+  ],
+  "take": [
+   "우리 기록(2026-07-30)의 감도는 DPI 2000 · 4.5, eDPI 9000으로 <b>화면 한 바퀴에 약 15.4cm</b>입니다. 오버워치 2 프로 417명 중 94%가 이보다 느린 감도를 쓰고, 한국 프로 98명 중앙값(한 바퀴 약 33.3cm)의 절반도 안 되는 거리입니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 손목만으로 뒤를 돌아볼 수 있어 트레이서·겐지처럼 순간이동·돌진 뒤 방향을 바로 바꿔야 하는 영웅에서 빠르게 반응하기 쉽습니다. 크게 휘두를 일이 적으니 마우스는 작고 가벼운 Pulsar X2 CrazyLight Mini 계열, 패드도 큰 것이 필요 없습니다.",
+   "<b>단점으로 볼 수 있는 점:</b> 손이 조금만 떨려도 조준점이 크게 움직여 멀리 있는 작은 머리를 맞히기는 어렵습니다. 일반 이용자가 이 값을 그대로 따라 하면 대부분 너무 빠르게 느낍니다. 지금 감도에서 10~20%씩 올려 보며 맞추는 편이 안전합니다(감도 변환기 이용). 이 감도를 고른 이유를 본인이 밝힌 자료는 찾지 못했습니다."
+  ],
+  "src": [
+   {"outlet": "Esports Insider", "title": "Dallas Fuel returns to Overwatch with revamped roster", "url": "https://esportsinsider.com/2026/01/dallas-fuel-return-roster-2026-season", "date": "2026-01-23"},
+   {"outlet": "OWTV", "title": "Dallas Fuel announce roster for OWCS 2026", "url": "https://owtv.gg/news/dallas-fuel-announce-roster-for-owcs-2026", "date": "2026-01-22"},
+   {"outlet": "Field Level Media", "title": "Dallas Fuel go 5-0, four-team playoffs set at OWCS NA Stage 1", "url": "https://fieldlevelmedia.com/esports/dallas-fuel-go-5-0-four-team-playoffs-set-at-owcs-na-stage-1/", "date": "2026-04-05"},
+   {"outlet": "Esports Charts", "title": "SeonJun 선수 기록(최근 경기)", "url": "https://escharts.com/players/seonjun", "date": "2026-12-23 확인"}
+  ]
+ },
+ "valorant:flashback": {
+  "checked": "2026-12-23",
+  "facts": [
+   ["DRX 아카데미에서 성장한 선수로, 개인 사정으로 몇 차례 쉬었다가 2025년 7월 VCT 퍼시픽 스테이지 2를 앞두고 세 번째로 1군에 돌아왔습니다.", [1]],
+   ["그해 DRX는 <b>2025 발로란트 챔피언스(파리)에서 3위 안</b>에 들었습니다.", [1, 2]],
+   ["2026년 1월 8일 DRX가 공식 X 계정으로 은퇴를 발표했습니다. DRX는 '모두가 결국 Flashback의 결정을 존중하기로 했다'는 취지로 밝혔고, 빈자리는 FEARX 출신 Hermes(안병욱)가 채웠습니다.", [1, 2]]
+  ],
+  "take": [
+   "우리 기록의 감도는 DPI 400 · 0.37, eDPI 148로 발로란트 프로 775명 가운데 이보다 느린 사람은 4%뿐입니다. 발로란트 회전값으로 계산하면 화면 한 바퀴에 마우스를 약 88cm 움직여야 하는, 팔 전체를 쓰는 감도입니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 손이 조금 흔들려도 조준점이 거의 안 움직여 머리 높이에 고정한 채 기다리는 각 잡기에 유리합니다. 공식 무게 54g의 Razer Viper V3 Pro(발로란트 프로 중 이보다 가벼운 마우스는 3%)와 묶으면 팔을 크게 움직이는 부담이 줄어듭니다.",
+   "<b>단점으로 볼 수 있는 점:</b> 뒤나 옆에서 나온 적에게 몸을 돌리려면 큰 패드와 넓은 책상이 필요하고, 빠르게 돌아보는 상황에서는 반응이 늦어지기 쉽습니다. 기록에도 주의할 점이 있습니다. 감도 표에는 Viper V2 Pro, 장비 표에는 Viper V3 Pro(겐가 에디션)로 두 표가 서로 다르고, 둘 다 은퇴 전 기록입니다."
+  ],
+  "src": [
+   {"outlet": "Esports Insider", "title": "DRX Flashback announces retirement from VALORANT esports", "url": "https://esportsinsider.com/2026/01/flashback-announces-retirement-valorant-esports-drx", "date": "2026-01-08"},
+   {"outlet": "Sheep Esports", "title": "Flashback retires, DRX confirm Hermes as his replacement", "url": "https://www.sheepesports.com/us/articles/flashback-retires-drx-confirm-hermes-as-his-replacement/en", "date": "2026-01-08"}
+  ]
+ },
+ "overwatch:mag": {
+  "checked": "2026-12-23",
+  "facts": [
+   ["2026년 OWCS 중국 무대의 <b>All Gamers</b> 명단에 <b>탱커</b>로 올라 있습니다. OWTV는 All Gamers의 첫 중국 오버워치 명단이며, 매그를 포함한 4명이 오버워치 리그 출신이라고 전했습니다.", [1]],
+   ["상금 집계 사이트 기록으로는 RunAway·Seoul Infernal·Washington Justice 등에서 17개 대회 상금 62,391달러를 받았습니다. 가장 큰 상금은 2023 오버워치 리그 미드시즌 매드니스 5~6위(16,000달러), 우승 기록 중에는 2019 오버워치 컨텐더스 시즌 2 코리아 1위가 있습니다.", [2]]
+  ],
+  "take": [
+   "우리 기록의 장비는 <b>2018년 1월</b> 것입니다(마우스 Logitech G PRO Wireless 80g, 키보드 G PRO, 패드 G640). 세 제품 모두 지금도 오버워치 2 프로 사용 1위라 무난한 조합이지만, 8년 가까이 지난 값이라 지금 장비와 다를 가능성이 큽니다.",
+   "<b>감도 해설:</b> DPI 800 · 9(eDPI 7200)는 한 바퀴 약 19.2cm로 오버워치 2 프로 89%보다 빠릅니다. 빠른 감도는 근접전에서 시야를 크게 돌리기 쉬운 대신 먼 거리 미세 조준은 어렵습니다. 이 값은 탱커로 뛰는 2026년이 아니라 2018년 기록이라, 지금 포지션의 감도로 보기 어렵습니다. 최신 감도는 본인 방송·영상에서 확인하는 편이 정확합니다."
+  ],
+  "src": [
+   {"outlet": "OWTV", "title": "All Gamers reveal 2026 roster", "url": "https://www.owtv.gg/news/all-gamers-reveal-2026-roster", "date": "2026-12-23 확인"},
+   {"outlet": "Esports Earnings", "title": "Kim \"Mag\" Tae Sung - Overwatch 2 Player", "url": "https://www.esportsearnings.com/players/54104-mag-kim-tae-sung", "date": "2026-12-23 확인"}
+  ]
+ }
+}

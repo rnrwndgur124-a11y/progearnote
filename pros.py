@@ -207,6 +207,12 @@ def pages(shell, write, root, origin):
         allc = ''.join(item_card(it, root, p, fd) for p, it in sorted((x for x in _pairs if id(x[1]) not in _picked), key=lambda x: (not _pr(x[1]), _pr(x[1]))))
         gl = [g for g in GUIDES if g['field'] == fd]
         gsec = (f"<section class='sec'><div class='sec-h'><div><h2>가이드</h2><p>실제로 쓰는 사람들의 장비로 정리한 고르는 법</p></div></div><div class='fcards'>" + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{g['slug']}/' style='--fc:{fc}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in gl) + "</div></section>") if gl else ''
+        # 2026-12-23 판매: /pro/creator/ 는 싼 물건이 모자라 가이드 14편이 첫 화면을 다 덮었음(GA4 평균 5초) → 처음 꾸리는 순서 4편만 위에, 나머지는 아래로
+        _st = {'creator': [('youtube-gear-budget-guide', '1'), ('youtube-mic-guide', '2'), ('video-lighting-guide', '3'), ('youtube-camera-guide', '4')]}.get(fd)
+        _gs = {g['slug']: g for g in gl}
+        if not lowsec and _st and all(k in _gs for k, _ in _st):
+            lowsec = (f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>처음 꾸린다면 이 순서로</h2><p>예산을 정하고 마이크 → 조명 → 카메라 순으로 보세요 · 각 글에 실제 판매가와 고르는 기준이 있어요</p></div></div><div class='fcards'>"
+                      + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{k}/' style='--fc:{fc}'><i>{t}</i><b>{esc(_gs[k]['title'].split(' — ')[0])}</b><span>{esc(_gs[k]['title'].split(' — ')[-1])}</span></a>" for k, t in _st) + "</div></section>")
         body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{lowsec or gsec}"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
                 f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께 · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
