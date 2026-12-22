@@ -650,6 +650,41 @@ h1 em{background:none;color:var(--ac);-webkit-text-fill-color:currentColor}
 footer{background:#f7f7f7;border-top:0;color:#777}
 .top .wrap{flex-wrap:nowrap}
 @media(max-width:600px){.top .wrap{flex-wrap:nowrap;padding-top:8px}.tsearch{font-size:12.5px;padding:6px 11px}nav.ft{gap:16px}nav.ft a{font-size:14px}nav.m{margin-left:0;width:100%}}
+/* === 구매 버튼: 계속 움직이던 빛 번짐을 없애고 단색으로 (2026-12-23) === */
+a.buy,.ri a.buy,.ri a.buy.sm{animation:none!important;box-shadow:none}
+a.buy{background:#e0242f}a.buy:hover{background:#b91822;color:#fff}.ri a.buy:hover{background:none;color:var(--tx)}
+/* === 홈 === */
+.wrap{max-width:1200px}
+.hx-hero{padding:34px 0 30px}.hx-hero .hx-w{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center}
+.hx-hero h1{font-size:clamp(28px,3.5vw,44px);line-height:1.22;letter-spacing:-.03em;margin:0 0 12px;word-break:keep-all}
+.hx-hero .lead{font-size:16px;color:#555;max-width:34em;margin:0 0 20px;word-break:keep-all}
+.hx-go{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px}.hx-go a{font-size:14.5px;font-weight:700;border-bottom:1.5px solid #000;padding-bottom:2px}
+.hx-top{background:#f5f5f5;border-radius:10px;padding:18px 20px}
+.hx-k{font-size:14px;font-weight:800;display:flex;justify-content:space-between;gap:10px}.hx-k em{font-style:normal;font-weight:500;color:#666;font-size:12.5px}
+.hx-main{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;padding:12px 0}
+.hx-main img{width:150px;height:150px;object-fit:contain;mix-blend-mode:multiply}.hx-main b{display:block;font-size:22px;line-height:1.25;margin-bottom:6px;word-break:keep-all}.hx-main span{display:block;font-size:14px;color:#555;line-height:1.6}.hx-main strong{color:#000;font-size:17px}
+.hx-rows a{display:grid;grid-template-columns:18px 40px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #e2e2e2;font-size:14.5px}.hx-rows img{width:40px;height:40px;object-fit:contain;mix-blend-mode:multiply}.hx-rows i{font-style:normal;font-weight:800}.hx-rows b{font-weight:600}.hx-rows span{color:#666;font-variant-numeric:tabular-nums}
+.hx-bans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:26px}
+.hx-ban{display:grid;grid-template-columns:1fr 116px;align-items:center;gap:8px;min-height:132px;padding:14px 12px 14px 20px;border-radius:10px;background:#111;color:#fff;overflow:hidden}
+.hx-ban b{display:block;font-size:19px;line-height:1.3}.hx-ban span{display:block;font-size:13.5px;color:#c4c4c4;margin-top:5px;word-break:keep-all}.hx-ban img{width:108px;height:108px;object-fit:contain;background:#fff;border-radius:8px;padding:6px;justify-self:end}
+.hx .sec{padding:44px 0 0}.hx .sec-h h2{font-size:23px;letter-spacing:-.02em}
+.hx-tabs{display:flex;gap:22px;border-bottom:1px solid #ddd;margin-bottom:18px;overflow-x:auto;scrollbar-width:none}
+.hx-tabs button{flex:none;border:0;background:none;padding:10px 0;font:inherit;font-size:16px;font-weight:700;color:#888;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;min-height:44px}.hx-tabs button[aria-selected=true]{color:#000;border-bottom-color:#000}.hx-tabs button:focus-visible{outline:2px solid #000;outline-offset:-2px}
+.hx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 14px}
+.hx-card{display:flex;flex-direction:column}.hx-card>a:first-child{position:relative;display:block;flex:1}.hx-card img{width:100%;aspect-ratio:1;object-fit:contain;background:#f5f5f5;border-radius:8px;padding:12px;mix-blend-mode:normal}.hx-card i{position:absolute;left:10px;top:8px;font-style:normal;font-weight:800;font-size:17px}
+.hx-card b{display:block;font-size:15px;line-height:1.35;margin:10px 0 3px;word-break:keep-all}.hx-card span{font-size:13.5px;color:#666}.hx-card strong{color:#000}
+.hx-card a.buy{margin-top:9px;background:#fff;color:#000;border:1px solid #bbb;justify-content:center;min-height:40px;border-radius:7px;font-size:13.5px;font-weight:700}.hx-card a.buy span{color:#000}.hx-card a.buy:hover{background:#000;color:#fff;border-color:#000}.hx-card a.buy:hover span{color:#fff}
+.hx-note{font-size:13.5px;color:#666;margin:18px 0 0}.hx-note a{color:#000;font-weight:700;white-space:nowrap}
+.hx-gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 16px}.hx-g{display:block}.hx-gp{background:#f5f5f5;border-radius:8px;height:168px;display:grid;place-items:center;overflow:hidden}.hx-gp img{height:138px;width:80%;object-fit:contain;mix-blend-mode:multiply}.hx-g span{display:block;font-size:13px;color:#666;margin:11px 0 3px}.hx-g b{font-size:17px;line-height:1.42;word-break:keep-all}.hx-g:hover b{text-decoration:underline;text-underline-offset:4px}
+.hx-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:0 24px}.hx-games a{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #e6e6e6;font-size:15px}.hx-games span{color:#666;font-size:13.5px;font-variant-numeric:tabular-nums}.hx-games a:hover b,.hx-tools a:hover b{text-decoration:underline;text-underline-offset:4px}
+.hx-two{display:grid;grid-template-columns:1.5fr 1fr;gap:48px}.hx-tools a{display:block;padding:14px 0;border-bottom:1px solid #e6e6e6;font-size:15.5px}
+@media(max-width:1000px){.hx-hero .hx-w{grid-template-columns:minmax(0,1fr);gap:26px}.hx-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hx-bans{grid-template-columns:repeat(3,minmax(230px,1fr));overflow-x:auto;scrollbar-width:none}}
+@media(max-width:640px){.hx-hero{padding:22px 0}.hx-hero .lead{display:block;font-size:15px}.hx-main{grid-template-columns:112px 1fr;gap:12px}.hx-main img{width:112px;height:112px}.hx-main b{font-size:19px}.hx-top{padding:14px 15px}.hx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.hx-gs{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.hx-gp{height:120px}.hx-gp img{height:98px}.hx-g b{font-size:15px}.hx .sec{padding-top:34px}.hx .sec-h h2{font-size:20px}.hx-two{grid-template-columns:1fr;gap:34px}.hx-games{grid-template-columns:1fr 1fr;gap:0 16px}}
+.hx .feed>*:nth-child(n+8){display:none}.hx .feed .av,.hx .pc .av{background:#eee;color:#000}
+.hx .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}.hx .pc{border:0;border-bottom:1px solid #e6e6e6;border-radius:0;padding:12px 0;background:none}.hx .feed a{border:0;border-bottom:1px solid #e6e6e6;border-radius:0;padding:12px 0;background:none}.hx .feed{gap:0}
+.hx-ppl .buy{background:#fff!important;color:#000!important;border:1px solid #bbb;font-weight:700}.hx-ppl .buy span{color:#000}.hx-ppl .buy:hover{background:#000!important;color:#fff!important}.hx-ppl .pcard{height:100%}.hx-ppl .pb{flex:1}.hx-ppl .cpp{margin-top:auto}.hx-ppl .fit{display:none}
+@media(max-width:1000px){.hx .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}}
+@media(max-width:640px){.hx .feed>*:nth-child(n+6){display:none}.hx-ban{grid-template-columns:1fr 84px;min-height:104px;padding:12px 10px 12px 16px}.hx-ban img{width:80px;height:80px}.hx-ban b{font-size:17px}.hx-ban span{font-size:13px}.hx-bans{grid-template-columns:repeat(3,264px);padding-top:20px}.hx-grid>*:nth-child(5){display:none}.hx-hero .search{margin-top:14px}}
 '''
 CSS = """
 :root{color-scheme:dark;--bg:#0a0b0e;--bg2:#0f1115;--s1:#14161b;--s2:#1a1d23;--ln:#23262e;--ln2:#2e323b;--tx:#eceef2;--mut:#8d93a0;--mut2:#5f6572;--ac:#ff4d5a;--ac2:#ff7a84;--val:#ff4655;--cs:#f0a73a;--ow:#f99e1a;--r:14px}
@@ -837,7 +872,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var d='';try{{d=new URL(a.href).hostname}}catch(_){{}}gtag('event','affiliate_click',{{link_domain:d,item:(a.getAttribute('data-n')||a.closest('[data-n]')&&a.closest('[data-n]').getAttribute('data-n')||a.textContent||'').trim().slice(0,90),page_type:location.pathname.split('/')[1]||'home'}})}},true);</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=14">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=15">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
 <div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
@@ -1204,9 +1239,73 @@ def sens_people(pages, kr, n):
 def home_sens(all_ps, pages):
     t, n = sens_table(ALL_PS or all_ps)
     if not t: return ''
-    chips = ''.join(f"<a href='{url(p)}#sens'>{esc(nick(p) or (p['ko'] if re.search('[가-힣]', p['ko'] or '') and p['ko'] != ko_name(p) else '') or p['id'])} 감도 {p['set']['dpi']}·{p['set']['sens']:g}</a>" for p in sens_people(pages, True, 6) + sens_people(pages, False, 6))
+    chips = ''.join(f"<a href='{url(p)}#sens'>{esc(nick(p) or (p['ko'] if re.search('[가-힣]', p['ko'] or '') and p['ko'] != ko_name(p) else '') or p['id'])} 감도 {p['set']['dpi']}·{p['set']['sens']:g}</a>" for p in sens_people(pages, True, 4) + sens_people(pages, False, 4))
     return (f"<section class='sec' id='prosens'><div class='sec-h'><div><h2>게임별 프로 감도</h2><p>{int(TODAY[:4]) - 1}년 이후 확인된 프로 {n}명 기준 · 한 바퀴는 360도 돌 때 마우스를 움직이는 거리</p></div><a class='more' href='{ROOT}edpi/'>내 감도와 비교 →</a></div>{t}"
-            f"<div class='chips' style='margin-top:12px'>{chips}</div><div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'><b>🎯 내 감도는 프로 중 몇 %?</b></a><a href='{ROOT}sens/'><b>🔁 다른 게임 감도로 바꾸기</b></a></div></section>")
+            f"<div class='chips' style='margin-top:12px'>{chips}</div><div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'><b>내 감도는 프로 중 몇 %?</b></a><a href='{ROOT}sens/'><b>다른 게임 감도로 바꾸기</b></a></div></section>")
+
+# ---- 홈 (2026-12-23 개편: ChatGPT·Gemini 토론 합의 — 겹치는 상품 구역 통합, 최근 2년 기준, 가이드 상향, 세로 8,400 → 4,500px 안팎) ----
+def home_recent(k, n):
+    """최근 2년 안에 확인된 프로만 센 부위별 순위. (제품, 인원) 목록과 표본 수"""
+    new, _ = RECENT.split(sys.modules[__name__], ALL_PS)
+    c = gear_counts(new, k)
+    m = collections.Counter(); show = {}
+    for name, v in c.items():   # '로지텍 PRO X …'와 'Logitech G PRO X …'처럼 표기만 다른 같은 모델은 공식 스펙 이름으로 묶음(마우스)
+        sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', name.lower())) if k == 'mouse' else None
+        kk = sp['name'] if sp else name
+        m[kk] += v; show.setdefault(kk, kk)
+    return m.most_common(n), sum(c.values())
+
+def home_img(name):
+    return (cp(name) or {}).get('i') or IMGS.get(norm(name)) or IMGS.get(_simple_key(name))
+
+def home_name(name):
+    return PRODUCT_KO.get(norm(name), '').split(',')[0].strip() or prod_ko(name)
+
+def home_pic(name, k):
+    u = home_img(name)
+    return f"<img src='{esc(u)}' alt='{esc(name)}' loading='lazy' referrerpolicy='no-referrer'>" if u else f"<img src='{ROOT}img/{k}.svg' alt='' loading='lazy'>"
+
+def home_hero_card():
+    top, tot = home_recent('mouse', 3)
+    if len(top) < 3: return ''
+    n0, v0 = top[0]
+    rows = ''.join(f"<a href='{gear_url(n) or ROOT + 'best/mouse/'}'><i>{r}</i>{home_pic(n, 'mouse')}<b>{esc(home_name(n))}</b><span>{v}명</span></a>" for r, (n, v) in enumerate(top[1:], 2))
+    sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', n0.lower()))
+    spec = ' · '.join(t for t in [f"{sp['g']:g}g" if sp.get('g') else '', sp.get('conn', ''), sp.get('shape', '')] if t) if sp else ''
+    return (f"<aside class='hx-top'><div class='hx-k'>프로 마우스 1위 <em>{RECENT.since_txt(sys.modules[__name__])} 이후 {tot:,}명 집계</em></div>"
+            f"<a class='hx-main' href='{gear_url(n0) or ROOT + 'best/mouse/'}'>{home_pic(n0, 'mouse')}<div><b>{esc(home_name(n0))}</b><span><strong>{v0}명</strong>이 사용 · {round(v0 / tot * 100)}%</span>{f'<span>{esc(spec)}</span>' if spec else ''}</div></a>"
+            f"<div class='hx-rows'>{rows}</div></aside>")
+
+def home_banners():
+    B = []
+    for k, t, d, u in (('mouse', '프로 마우스 순위', '게임별 1위와 용도별 추천까지', 'best/mouse/'), ('monitor', '프로 모니터 순위', '240Hz와 360Hz, 누가 더 많이 쓸까', 'best/monitor/'), ('keyboard', '자석축 키보드', '래피드 트리거가 뭔지부터', 'best/keyboard/')):
+        top, _ = home_recent(k, 8)
+        name = next((n for n, v in top if home_img(n)), None)
+        if name: B.append(f"<a class='hx-ban' href='{ROOT}{u}'><div><b>{esc(t)}</b><span>{esc(d)}</span></div>{home_pic(name, k)}</a>")
+    return "<div class='hx-bans'>" + ''.join(B) + "</div>"
+
+def home_top_tabs():
+    tabs, pans = [], []
+    for i, (k, l) in enumerate(SLOTS):
+        top, tot = home_recent(k, 14)
+        cards = []
+        for r, (n, v) in enumerate(top, 1):
+            if norm(n) in DISCONTINUED: continue
+            g = gear_url(n)
+            cards.append(f"<div class='hx-card'><a href='{g or ROOT + 'best/' + k + '/'}'><i>{r}</i>{home_pic(n, k)}<b>{esc(home_name(n))}</b><span><strong>프로 {v}명</strong> · {round(v / tot * 100)}%</span></a>{buy(n, True)}</div>")
+            if len(cards) == 5: break
+        tabs.append(f"<button type='button' role='tab' aria-selected='{'true' if i == 0 else 'false'}' data-t='{k}'>{l}</button>")
+        pans.append(f"<div class='hx-pan' id='hx-{k}'{'' if i == 0 else ' hidden'}><div class='hx-grid'>{''.join(cards)}</div><p class='hx-note'>{RECENT.since_txt(sys.modules[__name__])} 이후 {l}가 확인된 프로 {tot:,}명을 직접 센 숫자입니다. 판매량 순위가 아닙니다. <a href='{ROOT}best/{k}/'>프로 {l} 순위 전체 →</a></p></div>".replace('헤드셋가', '헤드셋이'))
+    return f"<div class='hx-tabs' role='tablist'>{''.join(tabs)}</div>{''.join(pans)}"
+
+def home_guides():
+    cat = {'마우스': 'mouse', '키보드': 'keyboard', '마우스패드': 'pad', '헤드셋': 'headset', '모니터': 'monitor', '모니터·화면': 'monitor'}
+    used = collections.Counter(); out = []
+    for g in GLIST_HOME[:6]:
+        k = cat.get(g['cat'], 'mouse'); pool = [n for n, v in home_recent(k, 12)[0] if home_img(n)]
+        pic = home_pic(pool[used[k] % len(pool)], k) if pool else ''; used[k] += 1
+        out.append(f"<a class='hx-g' href='{ROOT}guide/{g['slug']}/'><div class='hx-gp'>{pic}</div><span>{esc(g['cat'])}</span><b>{esc(g['title'])}</b></a>")
+    return "<div class='hx-gs'>" + ''.join(out) + "</div>"
 
 def home(all_ps, pages):
     tot = len(all_ps)
@@ -1219,31 +1318,24 @@ def home(all_ps, pages):
     _mc = gear_counts(all_ps, 'mouse'); HM_NAME, HM_V = _mc.most_common(1)[0]; HM_N = max(1, round(HM_V / sum(_mc.values()) * 10))
     HM_KO = (PRODUCT_KO.get(norm(HM_NAME), '').split(',')[0].strip() + ' (' + HM_NAME + ')') if PRODUCT_KO.get(norm(HM_NAME)) else HM_NAME
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
-    body = f"""<section class="hero"><div class="wrap"><span class="eyebrow"><b></b>매일 새벽 자동 갱신 · {TODAY[5:7].lstrip('0')}월 {TODAY[8:].lstrip('0')}일 기준</span>
-<h1>프로가 실제로 쓰는 것<br><em>출처까지 전부</em></h1>
-<a class="reveal" href="{gear_url(HM_NAME) or ROOT + 'best/mouse/'}">🏆 프로 마우스 1위 <b>{esc(HM_KO)}</b> · 10명 중 {HM_N}명이 씀 <span>보러 가기 →</span></a>
-<p class="lead">프로게이머 {tot:,}명의 마우스·키보드·모니터부터 2천만 유튜버의 카메라·마이크, 세계적 개발자의 책상까지. 누가 언제 어디서 썼는지 출처를 달고, 같은 모델을 바로 찾아볼 수 있게 정리했어요.</p>
-<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="사람·장비 검색 (예: 페이커, 지슈라, MKBHD, 모니터)" autocomplete="off" aria-label="선수 검색"></div><div id="res"></div>
-<div class="stats"><div><b>{tot:,}</b>프로 선수</div><div><b>{len(kr)}</b>한국 선수</div><div><b>{nprod:,}</b>장비 종류</div></div></div></section>
-<main class="wrap">
-{PRO_HOME.split('<!--PROGRID-->')[0]}
-<section class="sec"><div class="sec-h"><div><h2>프로게이머가 가장 많이 쓰는 장비</h2><p>프로 {tot:,}명 실제 장비 기준 부위별 1·2위</p></div><a class="more" href="{ROOT}best/mouse/">랭킹 전체 →</a></div><div class="pgrid">{game_top_grid(all_ps)}</div></section>
+    body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>프로가 실제로 쓰는 장비,<br>출처와 날짜까지</h1>
+<p class="lead on">프로게이머 {tot:,}명과 유튜버·개발자의 장비를 모아 직접 셌습니다. 누가 언제 쓴 기록인지 함께 보여 드려요.</p>
+<div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수나 장비 이름 (예: 스큐드, 지슈라2)" autocomplete="off" aria-label="선수·장비 검색"></div><div id="res"></div>
+<div class="hx-go"><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
+{home_hero_card()}</div></section>
+<main class="wrap hx-w hx">
+{home_banners()}
+<section class="sec" id="hxtop"><div class="sec-h"><div><h2>요즘 프로가 쓰는 장비</h2></div><a class="more" href="{ROOT}now/">최근 2년 순위 →</a></div>{home_top_tabs()}</section>
+<section class="sec"><div class="sec-h"><div><h2>사기 전에 읽는 가이드</h2><p>프로 자료와 공식 스펙으로 직접 쓴 글</p></div><a class="more" href="{ROOT}guide/">가이드 전체 →</a></div>{home_guides()}</section>
 {home_sens(all_ps, pages)}
-<section class="sec"><div class="sec-h"><div><h2>장비 가이드</h2><p>프로 데이터로 쓴 장비 고르는 법</p></div><a class="more" href="{ROOT}guide/">전체 →</a></div><div class="gposts">{H_GUIDES}</div></section>
-{PRO_HOME.split('<!--PROGRID-->')[-1]}
-<section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>⭐ 즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
+<section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
-<section class="sec"><div class="sec-h"><div><h2>인기 프로 장비 바로 보기</h2><p>눌러서 장비 전체 보기</p></div><a class="more" href="{ROOT}vs/">선수 비교 →</a></div>{H_STARS}</section>
-<section class="sec"><div class="cta2 cta3"><a href="{ROOT}match/"><b>🎯 내 장비랑 같은 프로는?</b><span>내 마우스·키보드를 고르면 똑같이 쓰는 프로를 찾아 줘요</span></a><a href="{ROOT}vs/"><b>⚔ 프로 장비 1:1 비교</b><span>텐지 vs 아스파스, 심플 vs 자이우 장비 나란히 보기</span></a><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기 · 매일 5문제</span></a></div>
-<div class="cta2" style="margin-top:12px"><a href="{ROOT}vote/"><b>🗳 이번 주 게이머 투표</b><span>내 마우스·주사율 투표하고 프로 자료와 비교</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>지슈라2 vs 바이퍼 V3 프로 등 21개</span></a></div>
-<div class="cta2 cta3" style="margin-top:12px"><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이만 넣으면 맞는 크기 추천 · 프로 마우스 무게·크기 비교</span></a><a href="{ROOT}compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/"><b>🆚 지슈라2 vs 바이퍼 V3 프로</b><span>발로란트는 바이퍼, CS2는 지슈라2 · 가격·배터리까지 비교</span></a><a href="{ROOT}trend/"><b>📈 프로 장비 트렌드</b><span>2018년부터 해마다 무엇이 1위였나, 360Hz·래피드 트리거 변화</span></a></div></section>
-<section class="sec"><div class="rank" style="grid-template-columns:1fr 1.3fr"><div><div class="sec-h"><div><h2>오늘의 프로</h2><p>매일 바뀌어요</p></div></div>{H_TODAY}</div><div><div class="sec-h"><div><h2>최근 장비 소식</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div></div></section>
-<section class="sec" id="games"><div class="sec-h"><div><h2>게임별 프로 장비</h2></div></div><div class="games">{tiles}</div></section>
-<section class="sec"><div class="sec-h"><div><h2>많이 찾는 장비</h2><p>제품을 누르면 그 장비 쓰는 프로 선수를 볼 수 있어요</p></div></div><div class="chips">{''.join(f"<a href='{ROOT}gear/{x['slug']}/'>{esc(PRODUCT_KO.get(norm(x['name']), '').split(',')[0] or prod_ko(x['name']))} · {len(x['users'])}명</a>" for x in sorted(PRODUCTS.values(), key=lambda x: -len(x['users']))[:16])}</div>
-<div class="chips" style="margin-top:10px">{''.join(f"<a href='{ROOT}best/{k}/'>프로 {l} 순위 →</a>" for k, l in SLOTS)}<a href='{ROOT}setup/'>프로 해상도 →</a><a href='{ROOT}kr/'>한국 선수 →</a></div></section>
-<section class="sec"><div class="sec-h"><div><h2>한국 선수 장비</h2><p>최근 정보 순</p></div><a class="more" href="{ROOT}val/#kr">더 보기 →</a></div><div class="grid">{''.join(pcard(p) for p in picks)}</div>
-<p class="note" style="margin-top:16px">리그 오브 레전드 선수 장비는 공식 자료로 확인하는 대로 추가합니다.</p></section></main>
+<section class="sec"><div class="sec-h"><div><h2>한국 프로</h2><p>최근 확인된 순</p></div><a class="more" href="{ROOT}kr/">한국 선수 {len(kr)}명 →</a></div><div class="grid">{''.join(pcard(p) for p in picks[:8])}</div></section>
+<section class="sec" id="games"><div class="sec-h"><div><h2>게임별로 보기</h2></div><a class="more" href="{ROOT}vs/">선수 1:1 비교 →</a></div><div class="hx-games">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/'><b>{esc(GAMES[g])}</b><span>{gcount[g]:,}명</span></a>" for g in GAMES)}</div></section>
+{PRO_HOME}
+<section class="sec"><div class="hx-two"><div><div class="sec-h"><div><h2>최근 바뀐 장비 기록</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div><div><div class="sec-h"><div><h2>직접 해 보기</h2></div></div><div class="hx-tools"><a href="{ROOT}match/"><b>내 장비랑 같은 프로 찾기</b></a><a href="{ROOT}compare/"><b>인기 장비 1:1 비교</b></a><a href="{ROOT}sens/"><b>게임별 감도 변환기</b></a><a href="{ROOT}trend/"><b>해마다 바뀐 1위 장비</b></a><a href="{ROOT}quiz/"><b>장비 보고 프로 맞히기</b></a><a href="{ROOT}vote/"><b>이번 주 게이머 투표</b></a></div></div></div></section></main>
 <script>
+document.querySelectorAll('.hx-tabs button').forEach(b=>b.addEventListener('click',()=>{{document.querySelectorAll('.hx-tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.hx-pan').forEach(p=>p.hidden=p.id!=='hx-'+b.dataset.t)}}));
 try{{const FV=JSON.parse(localStorage.getItem('pgn_fav')||'{{}}'),FK=Object.keys(FV);if(FK.length){{document.getElementById('favWrap').hidden=false;const e_=t=>String(t).replace(/[<>&"]/g,'');
 const draw_=ch=>{{document.getElementById('fav').innerHTML=FK.map(k=>'<a href="'+k+'"'+(ch[k]?' style="border-color:#ff4d5a;background:rgba(255,77,90,.15)"':'')+'>'+(ch[k]?'🔔 ':'⭐ ')+e_(FV[k].n)+' <span style=color:#8d93a0>'+e_(FV[k].g||'')+(ch[k]?' · 장비 바뀜!':'')+'</span></a>').join('');const n=Object.keys(ch).length;document.getElementById('favSub').textContent=n?('즐겨찾기한 선수 '+n+'명이 장비를 바꿨어요. 눌러서 확인하세요'):'장비가 바뀌면 여기에 표시돼요'}};draw_({{}});
 fetch('{ROOT}pdata.json').then(r=>r.json()).then(D=>{{const ch={{}};const pr=D.pr||D.g||D.products||[];D.p.forEach(r=>{{const k='{ROOT}'+r[0]+'/';if(FV[k]){{const s=r[6].filter(i=>i>=0).map(i=>(pr[i]||[])[6]||'').join('|');if(s&&FV[k].s&&s!==FV[k].s)ch[k]=1}}}});draw_(ch)}}).catch(()=>{{}})}}}}catch(e){{}}

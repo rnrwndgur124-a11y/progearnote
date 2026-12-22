@@ -281,10 +281,15 @@ def pages(shell, write, root, origin):
     ppl = [(p, f['field']) for f in fields for p in f['people']]
     feat = [(p, fd, p['items'][i]) for i in range(3) for p, fd in ppl if i < len(p['items'])][:16]
     have = {f['field'] for f in fields}
-    promos = ''.join(f"<a class='promo' href='{root}{u}' style='background:{c}'><span>기획전</span><b>{esc(t)}</b><em>{esc(d)}</em></a>" for k, t, d, c, u in PROMOS if k == 'game' or k in have)
-    home = (f"<div class='promos'>{promos}</div><!--PROGRID--><section class='sec'><div class='sec-h'><div><h2>유튜버·개발자가 실제로 쓰는 장비</h2><p>촬영·녹음 장비, 책상, 전자기기 · 출처 확인된 것만</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
-            f"<div class='fcards' style='margin-bottom:16px'><a class='fcard' href='{root}#games' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 6천여 명</span></a>{fcards}</div>"
-            f"<div class='pgrid'>{''.join(item_card(it, root, p, fd) for p, fd, it in feat)}</div></section>")
+    _p5 = sorted(((p, f['field'], it) for f in fields if f['field'] in ('creator', 'desk', 'tech') for p in f['people'] for it in p['items'] if (CAPI.get((it + [''] * 4)[3]) or {}).get('p')), key=lambda x: float(CAPI[x[2][3]]['p']))
+    _seen, _f5 = set(), []
+    for p, fd, it in _p5:
+        if it[0] in _seen: continue
+        _seen.add(it[0]); _f5.append((p, fd, it))
+        if len(_f5) == 5: break
+    home = (f"<section class='sec'><div class='sec-h'><div><h2>유튜버·개발자의 장비</h2><p>본인 영상과 인터뷰에서 직접 밝힌 것만</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
+            f"<div class='ptabs'>{''.join(f'<a href={chr(39)}{root}pro/{f["field"]}/{chr(39)}>{esc(f["name"])} {len(f["people"])}명</a>' for f in fields)}</div>"
+            f"<div class='hx-grid hx-ppl'>{''.join(item_card(it, root, p, fd) for p, fd, it in _f5)}</div></section>")
     for fd in ARCHIVED:
         try:
             d = json.load(open(os.path.join(HERE, 'data', 'pros_archive', fd + '.json'), encoding='utf-8'))
