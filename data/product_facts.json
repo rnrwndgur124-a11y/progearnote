@@ -5403,5 +5403,136 @@
     "date": "2022-04-13"
    }
   ]
+ },
+ "hyperx-cloud": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "첫 하이퍼X 클라우드의 리뷰는 <b>2014년 6월</b>부터 나왔습니다. 그때 리뷰(테크게이지 6월 4일, 워스플레잉 6월 8일)에 적힌 미국 정가는 99.99달러였고, 10월 비트테크 리뷰 때는 79.99달러(영국 64.99파운드), 2015년 3월 트윅타운 리뷰 때는 아마존에서 70달러 조금 아래였습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "비트테크는 이 헤드셋이 <b>Qpad QH-90을 다시 이름 붙여 낸 제품</b>이라고 적었습니다. 헤드셋 쪽 케이블은 떼어 낼 수 없는 꼰 케이블이고, 마이크는 뗄 수 있습니다. 상자에는 2m 연장 케이블, 음량·마이크 끄기 조절기, 비행기 좌석용 어댑터, 가죽을 씌우지 않은 천 귀 패드 한 벌이 더 들어 있습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "트윅타운이 옮긴 사양은 53mm 드라이버, 15~25,000Hz, 60Ω, 무게 350g(마이크·케이블 포함 여부는 적혀 있지 않음)입니다. 헤드셋 케이블은 1m이고 연장선은 2m, 마이크 대역은 100~12,000Hz입니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "평가는 대체로 높지만 약점도 분명합니다. 95%를 준 비트테크는 만듦새와 착용감을 높이 샀지만 저음이 조금 가볍고 조절기에 옷 집게가 없다고 했습니다. 9.5점을 준 워스플레잉은 <b>평평하게 접히지 않고</b> 보관 가방이 충격을 막아 주지 못한다고 했고, 테크게이지는 음악을 들을 때 소리가 조금 차갑고 고음이 날카롭다고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "89%를 준 트윅타운은 후속작 클라우드 II와 나란히 놓고 <b>마이크는 클라우드 II에 확실히 못 미치고</b>, 기본 가죽 패드도 클라우드 II 쪽이 훨씬 부드럽다고 평가했습니다. 결론은 착용감과 소리에서 형인 이 제품이 진다는 것이었습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 전체 기간([[today]] 집계)에서 이 제품을 쓴 프로는 [[AC]]명(헤드셋 기록 [[AN]]명 중 [[AP]]%, [[AR]]위)입니다. 게임별로는 CS 계열 [[AGC:cs]]명, 발로란트 [[AGC:val]]명, 로켓 리그 [[AGC:rl]]명 순입니다.",
+   "해마다 보면 2017년 [[Y:2017]]%, 2020년 [[Y:2020]]%, 2023년 [[Y:2023]]%, 2025년 [[Y:2025]]%, 2026년 [[Y:2026]]%입니다. [[since]] 이후 기록은 [[C]]명([[N]]명 중 [[R]]위)이고 그중 워크래프트 3 선수가 [[GC:wc3]]명입니다. 같은 기간 클라우드 II는 [[C:HyperX Cloud II]]명입니다."
+  ],
+  "skip": [
+   "마이크로 방송·통화를 자주 한다면: 리뷰가 꼽은 가장 큰 차이가 마이크입니다. <a href='/gear/hyperx-cloud-ii/'>클라우드 II</a>를 먼저 보세요.",
+   "음악 감상이 주목적이라면: 고음이 날카롭고 중음이 얇다는 평이 있어, 게임용 저음 위주 소리가 맞는지 먼저 생각해 보세요.",
+   "가방에 넣고 자주 들고 다닌다면: 평평하게 접히지 않고 기본 가방은 보호력이 약하다는 평이 있습니다.",
+   "같은 모델을 새로 사려면: 쿠팡에서 같은 첫 판을 확인하지 못했습니다. 최근 기록도 적으니 지금 판매 중인 후속 모델과 비교해 고르세요."
+  ],
+  "succ": "HyperX Cloud II",
+  "src": [
+   {
+    "outlet": "Techgage",
+    "title": "Kingston HyperX Cloud Gaming Headset Review – A Ray of Sunshine",
+    "url": "https://techgage.com/article/kingston-hyperx-cloud-gaming-headset-review-a-ray-of-sunshine/2",
+    "date": "2014-06-04"
+   },
+   {
+    "outlet": "WorthPlaying",
+    "title": "Hardware Review - 'HyperX Cloud Headset'",
+    "url": "https://worthplaying.com/article/2014/6/8/reviews/92574-hardware-review-hyperx-cloud-headset/",
+    "date": "2014-06-08"
+   },
+   {
+    "outlet": "bit-tech",
+    "title": "Kingston HyperX Cloud Review",
+    "url": "https://bit-tech.net/reviews/tech/peripherals/kingston-hyperx-cloud-review/1",
+    "date": "2014-10-03"
+   },
+   {
+    "outlet": "TweakTown",
+    "title": "Kingston HyperX Cloud Headset Review",
+    "url": "https://www.tweaktown.com/reviews/7013/kingston-hyperx-cloud-headset-review/index.html",
+    "date": "2015-03-06 (2020-11-03 갱신)"
+   }
+  ]
+ },
+ "steelseries-qck-pad": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "게임스레이더(2022-09-27)에 따르면 일반 QcK는 <b>여섯 가지 크기</b>로, 가장 작은 것이 250×210×2mm(8.99달러), 가장 큰 것이 1600×800×3mm(99.99달러)입니다. 윗면은 촘촘하게 짠 천, 바닥은 미끄럼 방지 고무입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 리뷰는 '지금 시장에서 가장 좋은 마우스패드'라고 결론 내렸고, 단점으로는 <b>기본 기능 외에 더해진 것이 없다</b>는 점 하나만 들었습니다. 점수는 매기지 않았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "윈도우 센트럴(2015-10-20 작성, 2018-11-29 갱신)은 XXL(900×400×4mm)을 써 보고 표면이 <b>속도보다 정확한 멈춤 쪽</b>이지만 속도도 알맞다고 했습니다. 같은 글은 QcK+를 450×400×2mm로 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "단점도 적었습니다. 천 패드는 털과 먼지가 잘 붙고 <b>닦기가 번거로운데</b>, XXL은 넓어서 더 그렇다고 했습니다. 새 고무 냄새는 하루쯤 쓰면 빠졌다고 했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "이 페이지는 크기 표기 없이 'SteelSeries QcK'로 적힌 기록입니다(QcK+·Heavy는 따로 셉니다). [[since]] 이후 [[C]]명이 써서 마우스패드 [[N]]명 중 [[P]]%, [[R]]위입니다([[today]] 집계). 전체 기간으로는 [[AC]]명([[AR]]위)입니다.",
+   "최근 2년 기록을 게임별로 나누면 크로스파이어 [[GC:cf]]명, 워크래프트 3 [[GC:wc3]]명, 발로란트 [[GC:val]]명, CS2 [[GC:cs]]명입니다. CS2·발로란트 안에서 고른다면 각 게임 순위를 따로 보는 편이 정확합니다. 연도별 비율은 2023년 [[Y:2023]]%, 2025년 [[Y:2025]]%, 2026년 [[Y:2026]]%입니다."
+  ],
+  "skip": [
+   "푹신한 두께를 원하면: 일반 QcK는 크기에 따라 2~3mm입니다. 더 두꺼운 <a href='/gear/steelseries-qck-heavy/'>QcK Heavy</a>를 보세요.",
+   "빠르게 미끄러지는 패드를 원하면: 리뷰는 멈춤 쪽 표면이라고 했습니다. 표면을 고를 수 있는 <a href='/gear/steelseries-qck-performance/'>QcK Performance</a>나 <a href='/pad-finder/'>패드 찾기</a>로 먼저 좁혀 보세요.",
+   "털 날리는 반려동물이 있거나 자주 닦기 싫다면: 천 패드는 먼지가 잘 붙고 닦기 번거롭다는 평이 있습니다.",
+   "크기를 정하지 않았다면: 크기마다 두께·값이 다르고, 프로 기록에는 크기가 적혀 있지 않습니다. 책상 폭과 감도(낮을수록 넓은 패드)를 먼저 재 보세요."
+  ],
+  "buynote": "아래 쿠팡 상품은 <b>Large</b> 크기로 조회됐습니다(2026-12-23). 이 페이지 기록에는 크기가 적혀 있지 않으니, 다른 크기가 필요하면 상품 페이지 옵션을 확인하세요.",
+  "src": [
+   {
+    "outlet": "GamesRadar+",
+    "title": "SteelSeries Qck gaming mouse pad review",
+    "url": "https://gamesradar.com/steelseries-qck-gaming-mouse-pad-review",
+    "date": "2022-09-27"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "SteelSeries QcK XXL Gaming Mousepad review: It's really big",
+    "url": "https://www.windowscentral.com/steelseries-qck-xxl-mousepad-review",
+    "date": "2015-10-20 (2018-11-29 갱신)"
+   }
+  ]
  }
 }

@@ -392,7 +392,7 @@
   ]
  },
  "counterstrike:m0nesy": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "러시아 출신 <b>AWP(저격총) 담당</b>입니다. 2025년 4월 13일 G2 대표 Stilgar가 그를 <b>팀 팰컨스</b>로 보낸다고 확인했습니다. 계약은 그해 말까지였지만, G2는 행선지가 정해지지 않으면 새 선수와 협상을 할 수 없다며 일찍 내보냈습니다.",
@@ -442,8 +442,52 @@
     "title": "The Logitech G Pro X Superlight 2 improves an already great gaming mouse",
     "url": "https://www.engadget.com/the-logitech-g-pro-x-superlight-2-improves-an-already-great-gaming-mouse-070133238.html",
     "date": "2023-09-05"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "m0NESY CS2 Settings",
+    "url": "https://prosettings.net/players/m0nesy/",
+    "date": "2026-12-11 갱신"
    }
-  ]
+  ],
+  "oldgear": true,
+  "now": {
+   "date": "2026-12-11",
+   "src": 5,
+   "items": [
+    [
+     "mouse",
+     "Logitech G Pro X Superlight 2",
+     "시안(하늘색) · 2026-11-03부터 (6~11월 화이트, 2026-01-21~06-04에는 G Pro X2 SUPERSTRIKE)"
+    ],
+    [
+     "keyboard",
+     "Logitech G Pro X TKL",
+     "화이트 · 2026-12-11부터 (10월에는 G Pro X2 RAPID 블랙)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK Heavy",
+     "블랙 · 2025-05-03부터 (그 전 QcK+)"
+    ],
+    [
+     "headset",
+     "Logitech G Pro X3 LIGHTSPEED",
+     "2026-08-20부터 (7월에는 G PRO X 2)"
+    ],
+    [
+     "monitor",
+     "ASUS ROG Swift PG259QWS Ace",
+     "출처 표기 24.5인치 · 1920×1080 · 720Hz OLED · 2026-11-19부터 (2025-12-06부터 조위 XL2586X+)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "2.3",
+    "hz": "2,000Hz"
+   },
+   "note": "모니터의 720Hz는 이 출처 표기 그대로이며 제조사 사양은 따로 확인하지 못했습니다. 게임 해상도는 1280×960(4:3 늘림)으로 적혀 있습니다."
+  }
  },
  "valorant:aspas": {
   "checked": "2026-12-24",
@@ -845,7 +889,7 @@
   }
  },
  "counterstrike:zywoo": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "본명 마티외 에르보, 2000년 11월 9일생 프랑스 선수입니다. 2018년 10월부터 지금까지 <b>팀 바이탈리티 한 팀</b>에서만 뛰었습니다.",
@@ -888,8 +932,52 @@
     "title": "ZywOo The Chosen Mouse 제품 페이지",
     "url": "https://www.pulsar.gg/products/zywoo-the-chosen-mouse",
     "date": "2026-12-23 확인"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "ZywOo CS2 Settings",
+    "url": "https://prosettings.net/players/zywoo/",
+    "date": "2026-12-15 갱신"
    }
-  ]
+  ],
+  "oldgear": true,
+  "now": {
+   "date": "2026-12-15",
+   "src": 3,
+   "items": [
+    [
+     "mouse",
+     "Pulsar ZywOo The Chosen Mouse",
+     "Gen.2 · 2026-05-19부터 (2026-03-03에 Gen.2로 바꾼 뒤 3월 20일부터 잠시 이름에 Gen.2가 없는 화이트를 씀)"
+    ],
+    [
+     "keyboard",
+     "ASUS ROG Falchion Ace 75 HE",
+     "레드 · 2026-12-10부터 (4월부터는 ROG Falchion Ace HFX ZywOo 에디션)"
+    ],
+    [
+     "pad",
+     "The Chosen Mousepad",
+     "시작 날짜 표기 없음 (그 전 Xtrfy GP5 바이탈리티 옐로, 2024-06-15부터)"
+    ],
+    [
+     "headset",
+     "ASUS ROG Pelta",
+     "2026-08-29부터 (4월부터는 스틸시리즈 Arctis Nova Pro)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "1920×1080 · 600Hz · 2026-04-04부터 (2025-07-24부터 XL2566K)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "2",
+    "hz": "1,000Hz"
+   },
+   "note": "폴링은 게임 설정 표의 값이고, 같은 출처의 마우스 사양 표에는 8,000Hz로 적혀 있어 두 값이 다릅니다. 이어폰은 2024-11-18부터 AceZone STAGE-01, 게임 해상도는 1024×768(4:3 늘림)입니다."
+  }
  },
  "counterstrike:yekindar": {
   "checked": "2026-12-23",

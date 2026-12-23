@@ -42,6 +42,7 @@ DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이�
 @functools.lru_cache(maxsize=None)
 def norm(full):
     s = (full or '').lower()
+    s = s.replace('ⅱ', 'ii').replace('ⅲ', 'iii')   # 2026-12-24: 로마 숫자 글자(Ⅱ)로 적힌 'HyperX Cloud Ⅱ'가 첫 클라우드로 합쳐지던 문제
     s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', s)
     s = re.sub(r'^benq (xl\d)', r'zowie \1', s)
     s = re.sub(r'^dell alienware', 'alienware', s); s = re.sub(r'^kingston hyperx', 'hyperx', s); s = re.sub(r'^hyper x ', 'hyperx ', s)
