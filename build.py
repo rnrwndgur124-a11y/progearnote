@@ -173,11 +173,14 @@ def index_worthy(p):
     나머지는 페이지는 두고 noindex,follow. 새 기록이 들어오면 자동으로 풀린다."""
     if not AD_SAFE: return True
     u = url(p)
+    if u in PLAYER_THIN: return False
     if u in GA_VISITED or f"{p['game']}:{p['id'].lower()}" in FAMOUS or self_gear(p) or f"{p['game']}:{p['slug']}" in PLAYER_FACTS: return True
     if p['kr']: return p['date'][:4] >= '2023' or u in GSC_KEEP
     return (p['date'] >= _months_ago(18) and p['status'].lower() == 'active' and bool(p['team']) and bool((p.get('set') or {}).get('edpi')) and len(p['gear']) >= 5)
 
 THIN_PROD = set()
+# 2026-12-23 11시: 방문은 있지만 기록이 오래된 1건뿐이고 확인된 출처를 찾지 못해 보강할 수 없는 선수 페이지(753자) → 페이지는 두고 noindex,follow(두 AI 조건부 동의). 출처가 생기면 여기서 빼고 player_facts.json 으로 보강.
+PLAYER_THIN = {'/osu/reol/'}
 def prod_index_worthy(x):
     if not AD_SAFE: return True
     if x['slug'] in THIN_PROD: return False
