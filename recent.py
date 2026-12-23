@@ -119,7 +119,7 @@ def now_page(B, ps):
     G = {k: gaps(B, new, old, k) for k, _ in B.SLOTS}
 
     def spec_avg(L):
-        w = [x for p in L if 'mouse' in p['gear'] for x in [B.MSPEC.get(re.sub(r'[^a-z0-9]', '', p['gear']['mouse']['full'].lower()))] if x]
+        w = [x for p in L if 'mouse' in p['gear'] for x in [B.MSPEC.get(B.skey(p['gear']['mouse']['full']))] if x]
         return (round(sum(x['g'] for x in w) / len(w), 1), _pct(sum(x.get('conn', '').startswith('무선') for x in w), len(w)), len(w)) if w else (0, 0, 0)
 
     def hz(L, f):

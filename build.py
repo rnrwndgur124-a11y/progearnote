@@ -249,20 +249,24 @@ def self_gear(p):
     s = SELF_GEAR.get(f"{p['game']}:{p['slug']}")
     return s if s and s['date'] > (p.get('date') or '') else None
 
+def skey(n):
+    """스펙 찾기 열쇠. '+'를 'plus'로 남겨 XL2546X 와 XL2546X+, 60HE 와 60HE+ 가 같은 열쇠가 되던 오류를 막는다(2026-12-24)."""
+    return re.sub(r'[^a-z0-9]', '', (n or '').lower().replace('+', 'plus'))
+
 MSPEC = {}
 GW = {}
 GEDPI = {}
 try:
     for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mouse_specs.json'), encoding='utf-8')):
         for _n in [_x['name']] + _x.get('alias', []):
-            MSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+            MSPEC[skey(_n)] = _x
 except Exception:
     pass
 MONSPEC = {}
 try:
     for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'monitor_specs.json'), encoding='utf-8')):
         for _n in [_x['name']] + _x.get('alias', []):
-            MONSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+            MONSPEC[skey(_n)] = _x
 except Exception:
     pass
 
@@ -271,19 +275,19 @@ try:
     for _f in ('keyboard_specs.json', 'other_specs.json'):
         for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', _f), encoding='utf-8')):
             for _n in [_x['name']] + _x.get('alias', []):
-                KBSPEC[re.sub(r'[^a-z0-9]', '', _n.lower())] = _x
+                KBSPEC[skey(_n)] = _x
 except Exception:
     pass
 
 def kb_spec_html(nm):
-    x = KBSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    x = KBSPEC.get(skey(nm))
     if not x: return ''
     tr = ''.join(f"<tr><td class='mut'>{esc(a)}</td><td><b>{esc(b)}</b></td></tr>" for a, b in x['rows'])
     return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{(x['srcname'] if x.get('srcname') != '리뷰' else 'PC Gamer 리뷰') if x.get('srcname') else '제조사 페이지'} ↗</a> · 용어가 어렵다면 <a href='{ROOT}glossary/'>장비 용어 사전</a></p></section>")
 
 def mon_spec_html(nm):
-    x = MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    x = MONSPEC.get(skey(nm))
     if not x: return ''
     rows = [('화면 크기', x.get('size')), ('최대 주사율', f"{x['hz']}Hz"), ('해상도', x.get('res')), ('패널', x.get('panel')), ('특징', x.get('extra'))]
     tr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in rows if b)
@@ -403,12 +407,12 @@ def deep_slot(k):
     return f"<section class='sec'><div class='sec-h'><div><h2>사기 전에 비교하기</h2></div></div><div class='gposts'>{''.join(f"<a class='gpost' href='{ROOT}compare/{d['slug']}/'><span class='tagx'>{dict(SLOTS)[k]} 비교</span><b>{esc(d['title'])}</b></a>" for d in ds)}{set_cards()}</div></section>" if ds or SETS else ''
 
 def cmp_links(nm):
-    n = re.sub(r'[^a-z0-9]', '', nm.lower()); out = []
+    n = skey(nm); out = []
     for k, a, b in globals().get('CMP_PAIRS', []):
         S_ = MSPEC if k == 'mouse' else (MONSPEC if k == 'monitor' else KBSPEC)
         def keys(x):
-            sp = S_.get(re.sub(r'[^a-z0-9]', '', x.lower()))
-            return {re.sub(r'[^a-z0-9]', '', y.lower()) for y in ([sp['name']] + sp.get('alias', []))} if sp else {re.sub(r'[^a-z0-9]', '', x.lower())}
+            sp = S_.get(skey(x))
+            return {skey(y) for y in ([sp['name']] + sp.get('alias', []))} if sp else {skey(x)}
         if n in keys(a) or n in keys(b):
             other = b if n in keys(a) else a
             out.append(f"<a href='{ROOT}compare/{slug(a)}-vs-{slug(b)}/'>vs {esc(prod_ko(other))} 비교</a>")
@@ -416,7 +420,7 @@ def cmp_links(nm):
     return f"<section class='sec'><div class='sec-h'><div><h2>많이 비교하는 장비</h2></div></div>{f'<div class=gposts style=margin-bottom:12px>{dl}</div>' if dl else ''}<div class='chips'>{''.join(out)}</div></section>" if out or dl else ''
 
 def spec_html(nm):
-    x = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    x = MSPEC.get(skey(nm))
     if not x: return ''
     rows = [('무게', f"{x['g']}g" + (f" ({x['gnote']})" if x.get('gnote') else '')),
             ('크기 (길이×너비×높이)', f"{x['l']} × {x['w']} × {x['h']} mm" if x.get('l') else x.get('size', '')),
@@ -1045,14 +1049,14 @@ def popular_extra(p, st_):
         out.append(f"<p>감도 기록이 있는 한국 {esc(g)} 프로 {len(kr)}명{per}의 eDPI 중앙값은 {md:g}(한 바퀴 약 {cm(md):.1f}cm)입니다. {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다. 감도가 가까운 한국 선수 {len(near)}명을 같이 놓고 보면 아래와 같습니다.</p>")
         out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
                    + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
-    ms = MSPEC.get(re.sub(r'[^a-z0-9]', '', p['gear'].get('mouse', {}).get('full', '').lower()))
+    ms = MSPEC.get(skey(p['gear'].get('mouse', {}).get('full', '')))
     if ms and ms.get('l'):
         fam = '인체공학' if '인체공학' in ms['shape'] else '대칭'
-        used = collections.Counter(re.sub(r'[^a-z0-9]', '', q['gear']['mouse']['full'].lower()) for q in PAGES_LIST if q['game'] == p['game'] and 'mouse' in q['gear'])
+        used = collections.Counter(skey(q['gear']['mouse']['full']) for q in PAGES_LIST if q['game'] == p['game'] and 'mouse' in q['gear'])
         cand = {}
         for k, x in MSPEC.items():
             if x is ms or x['name'] in cand or not x.get('l') or ('인체공학' in x['shape']) != (fam == '인체공학'): continue
-            n = sum(used.get(re.sub(r'[^a-z0-9]', '', a.lower()), 0) for a in [x['name']] + x.get('alias', []))
+            n = sum(used.get(skey(a), 0) for a in [x['name']] + x.get('alias', []))
             if n: cand[x['name']] = (n, x)
         alts = sorted(cand.values(), key=lambda t: -t[0])[:3]
         if alts:
@@ -1063,9 +1067,9 @@ def popular_extra(p, st_):
 
 def change_log_html(p):
     # 우리가 매일 기록을 비교해 직접 찾은 장비 교체(2026-12-06부터). 표기만 바뀐 것은 뺀다. 이유는 본인 발언이 없으면 적지 않는다.
-    L = [c for c in CHANGES if c['g'] == p['game'] and c['t'] == p['title'] and re.sub(r'[^a-z0-9]', '', norm(c['from']).lower()) != re.sub(r'[^a-z0-9]', '', norm(c['to']).lower())]
+    L = [c for c in CHANGES if c['g'] == p['game'] and c['t'] == p['title'] and skey(norm(c['from'])) != skey(norm(c['to']))]
     if not L: return ''
-    key = lambda n: MSPEC.get(re.sub(r'[^a-z0-9]', '', n.lower()))
+    key = lambda n: MSPEC.get(skey(n))
     rows = []
     for c in L:
         cnt = GSTAT.get((p['game'], c['s']), ({}, 0))[0]
@@ -1146,7 +1150,7 @@ def player_page(p, by_mouse, teammates):
         rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1
         tail = '가장 많이 쓰이는 ' if rk_ == 1 else (f'{rk_}번째로 많이 쓰이는 ' if rk_ <= 10 else ('흔치 않은 ' if n_ <= 2 else ''))
         # 2026-12-23 16시: 'N명 중 M명이 쓰는 K번째' 문장은 바로 아래 사용 장비 카드 막대와 같은 숫자라 뺀다(같은 뜻 두 번).
-        _sp = (MSPEC if k == 'mouse' else MONSPEC if k == 'monitor' else {}).get(re.sub(r'[^a-z0-9]', '', x['full'].lower()))
+        _sp = (MSPEC if k == 'mouse' else MONSPEC if k == 'monitor' else {}).get(skey(x['full']))
         if _sp and k == 'mouse':
             _spec_s = f"마우스 {esc(x['full'])}은(는) 제조사 기준 무게 {_sp['g']}g" + (f", 길이 {_sp['l']}mm" if _sp.get('l') else '') + f"의 {esc(_sp.get('conn', ''))} {esc(_sp.get('shape', ''))} 마우스입니다."
             parts.append(_spec_s)
@@ -1409,7 +1413,7 @@ def home_recent(k, n):
     c = gear_counts(new, k)
     m = collections.Counter(); show = {}
     for name, v in c.items():   # '로지텍 PRO X …'와 'Logitech G PRO X …'처럼 표기만 다른 같은 모델은 공식 스펙 이름으로 묶음(마우스)
-        sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', name.lower())) if k == 'mouse' else None
+        sp = MSPEC.get(skey(name)) if k == 'mouse' else None
         kk = sp['name'] if sp else name
         m[kk] += v; show.setdefault(kk, kk)
     return m.most_common(n), sum(c.values())
@@ -1429,7 +1433,7 @@ def home_hero_card():
     if len(top) < 3: return ''
     n0, v0 = top[0]
     rows = ''.join(f"<a href='{gear_url(n) or ROOT + 'best/mouse/'}'><i>{r}</i>{home_pic(n, 'mouse')}<b>{esc(home_name(n))}</b><span>{v}명</span></a>" for r, (n, v) in enumerate(top[1:], 2))
-    sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', n0.lower()))
+    sp = MSPEC.get(skey(n0))
     spec = ' · '.join(t for t in [f"{sp['g']:g}g" if sp.get('g') else '', sp.get('conn', ''), sp.get('shape', '')] if t) if sp else ''
     return (f"<aside class='hx-top'><div class='hx-k'>프로 마우스 1위 <em>{RECENT.since_txt(sys.modules[__name__])} 이후 {tot:,}명 집계</em></div>"
             f"<a class='hx-main' href='{gear_url(n0) or ROOT + 'best/mouse/'}'>{home_pic(n0, 'mouse')}<div><b>{esc(home_name(n0))}</b><span><strong>{v0}명</strong>이 사용 · {round(v0 / tot * 100)}%</span>{f'<span>{esc(spec)}</span>' if spec else ''}</div></a>"
@@ -1695,7 +1699,7 @@ def product_page(x, pages_set, all_ps):
 {f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
-    _nk = re.sub(r'[^a-z0-9]', '', nm.lower())   # 2026-12-23 17시: 같은 이름의 다른 부위(예: 'Logitech G PRO' 키보드 페이지에 마우스 무게) 스펙이 제목에 붙던 오류 → 부위별로만 찾는다
+    _nk = skey(nm)   # 2026-12-23 17시: 같은 이름의 다른 부위(예: 'Logitech G PRO' 키보드 페이지에 마우스 무게) 스펙이 제목에 붙던 오류 → 부위별로만 찾는다
     _hasspec = bool(MSPEC.get(_nk) if k == 'mouse' else (MONSPEC.get(_nk) if k == 'monitor' else KBSPEC.get(_nk) if k in ('keyboard', 'pad', 'headset') else None))
     title = f"{nm} 쓰는 프로게이머 {len(users)}명{f' — {alias.split(chr(44))[0]}' if alias else (f' — {ko}' if ko != nm else '')}{' · 스펙' if _hasspec else ''} ({SITE})"
     _ms = MSPEC.get(_nk) if k == 'mouse' else None
@@ -1717,7 +1721,7 @@ def mouse_pick3(all_ps):
     cnt = collections.Counter()
     for p in new:
         f_ = (p['gear'].get('mouse') or {}).get('full', '')
-        sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))
+        sp = MSPEC.get(skey(f_))
         if sp: cnt[sp['name']] += 1
     by = {x['name']: x for x in MSPEC.values()}
     ok = lambda n: norm(n) not in DISCONTINUED and LINKS.get(norm(n))
@@ -2228,7 +2232,7 @@ def guide_stats(ps):
         g = p['gear'].get('mouse')
         if not (g and g['full']): continue
         cov[1] += 1
-        x = MSPEC.get(re.sub(r'[^a-z0-9]', '', g['full'].lower()))
+        x = MSPEC.get(skey(g['full']))
         if not x: continue
         cov[0] += 1
         y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
@@ -2428,7 +2432,7 @@ def mouse_size_page(ps):
     for p in ps:
         g = p['gear'].get('mouse')
         if g and g['full']:
-            x = MSPEC.get(re.sub(r'[^a-z0-9]', '', g['full'].lower()))
+            x = MSPEC.get(skey(g['full']))
             if x: mc[x['name']] += 1
     for x in MSPEC.values():
         if x['name'] in seen: continue
@@ -2445,7 +2449,7 @@ def mouse_size_page(ps):
     hot = [MSPEC[q] for q in ('logitechgproxsuperlight2', 'logitechproxsuperlight2dex', 'razerviperv3pro', 'razerviperv4pro', 'razerdeathadderv3pro', 'logitechproxsuperlight2c') if q in MSPEC]
     # 2025년 이후 프로 마우스 기록 중 스펙을 아는 마우스만 모아 실제 크기·무게 분포(2026-12-20)
     _all25 = [p for p in ps if (p['gear'].get('mouse') or {}).get('full') and p['date'][:4] >= '2025']
-    _R = [(p['game'], MSPEC[re.sub(r'[^a-z0-9]', '', p['gear']['mouse']['full'].lower())]) for p in _all25 if re.sub(r'[^a-z0-9]', '', p['gear']['mouse']['full'].lower()) in MSPEC]
+    _R = [(p['game'], MSPEC[skey(p['gear']['mouse']['full'])]) for p in _all25 if skey(p['gear']['mouse']['full']) in MSPEC]
     pro_sec = ''; _faq_size = None
     if len(_R) >= 100:
         _n = len(_R); _pc = lambda c: round(c * 100 / _n)
@@ -2585,9 +2589,9 @@ def thin_player_gate(pages, limit=800):
 def compare_pages(ps):
     out = []
     def users_of(name, k):
-        n = re.sub(r'[^a-z0-9]', '', name.lower()); S_ = MSPEC if k == 'mouse' else (MONSPEC if k == 'monitor' else KBSPEC)
-        sp = S_.get(n); keys = {re.sub(r'[^a-z0-9]', '', a.lower()) for a in ([sp['name']] + sp.get('alias', []))} if sp else {n}
-        us = [p for p in ps if k in p['gear'] and re.sub(r'[^a-z0-9]', '', p['gear'][k]['full'].lower()) in keys]
+        n = skey(name); S_ = MSPEC if k == 'mouse' else (MONSPEC if k == 'monitor' else KBSPEC)
+        sp = S_.get(n); keys = {skey(a) for a in ([sp['name']] + sp.get('alias', []))} if sp else {n}
+        us = [p for p in ps if k in p['gear'] and skey(p['gear'][k]['full']) in keys]
         return sp, us
     links = []
     for k, a, b in CMP_PAIRS:
@@ -2857,14 +2861,14 @@ def game_sens_page(gk, ps):
     for p in sp:
         f_ = (p['gear'].get('mouse') or {}).get('full') or ''
         if f_ and sens_year(p) >= _y:
-            _sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))   # 표기만 다른 같은 모델은 공식 스펙 이름으로 묶는다
+            _sp = MSPEC.get(skey(f_))   # 표기만 다른 같은 모델은 공식 스펙 이름으로 묶는다
             k_ = norm(_sp['name']) if _sp else norm(f_)
             _mc[k_] += 1; _nm.setdefault(k_, _sp['name'] if _sp and LINKS.get(norm(_sp['name'])) else f_)
     _top = [(k, v) for k, v in _mc.most_common(12) if LINKS.get(norm(_nm[k])) and norm(_nm[k]) not in DISCONTINUED][:3]
     mouse_sec = ''
     if len(_top) == 3 and sum(_mc.values()) >= 20:
         def _mcard(k, v, i):
-            f_ = _nm[k]; sp_ = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower())) or {}
+            f_ = _nm[k]; sp_ = MSPEC.get(skey(f_)) or {}
             spec = ' · '.join(x for x in [f"{sp_['g']:g}g" if sp_.get('g') else '', sp_.get('shape', '').split('(')[0].strip(), sp_.get('conn', '')] if x)
             c = buy_card(f_) if cp(f_) else buy(f_)
             return (f"<div class='gc'><div class='gc-ic'>{i}위 · {_y}년 이후 {v}명</div><div class='m'>{glink(f_)}</div>"
@@ -2878,7 +2882,7 @@ def game_sens_page(gk, ps):
             for p in sp:
                 f_ = (p['gear'].get('mouse') or {}).get('full') or ''
                 if f_:
-                    _sp = MSPEC.get(re.sub(r'[^a-z0-9]', '', f_.lower()))
+                    _sp = MSPEC.get(skey(f_))
                     k_ = norm(_sp['name']) if _sp else norm(f_)
                     _ma[k_] += 1; _nm.setdefault(k_, _sp['name'] if _sp and LINKS.get(norm(_sp['name'])) else f_)
             _tk = {k for k, _ in _top}

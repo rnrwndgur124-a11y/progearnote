@@ -3,7 +3,7 @@
 import collections, html, re
 E = html.escape
 _C = {}; STAT = collections.Counter()
-SK = lambda n: re.sub(r'[^a-z0-9]', '', n.lower())
+SK = lambda n: re.sub(r'[^a-z0-9]', '', (n or '').lower().replace('+', 'plus'))   # build.skey 와 같은 열쇠(2026-12-24)
 
 def _g(B, g):
     if g in _C: return _C[g]
