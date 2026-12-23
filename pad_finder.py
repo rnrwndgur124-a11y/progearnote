@@ -17,7 +17,8 @@ PADS = [
  ('아티산 라이덴 XXL', 50, 49, 3, 3, 'artisan-raiden-mid', ('artisan', 'raiden'), 'ARTISAN RAIDEN', '아티산 천 패드 중 가장 빠릅니다. 감도가 높은 분에게 맞습니다.'),
  ('레이저 아틀라스 (유리)', 45, 40, 5, 3, '', ('razer', 'atlas'), 'Razer Atlas', '잘 닳지 않지만 소리가 나고 마우스 피트가 빨리 닳을 수 있습니다.'),
  ('펄사 슈퍼글라이드3 XL (유리)', 49, 42, 2.5, 3, '', ('pulsar', 'superglide'), '', '유리 패드 중 넓은 편입니다.'),
- ('레이저 기간투스 V2 L', 45, 40, 3, 0, 'razer-gigantus-v2', ('razer', 'gigantus'), 'Razer Gigantus V2', '넓이에 비해 값이 쌉니다. 느낌은 원문으로 확인하지 못했습니다.'),
+ ('레이저 기간투스 V2 L', 45, 40, 3, 2, 'razer-gigantus-v2', ('razer', 'gigantus'), 'Razer Gigantus V2', '미끄러짐 중간·멈춤 충분(프로세팅스). 미끄러운 책상에서는 조금 밀릴 수 있습니다.'),
+ ('레이저 기간투스 V2 XXL', 94, 41, 4, 2, 'razer-gigantus-v2', ('razer', 'gigantus'), '', 'L보다 1mm 두꺼운 장패드입니다. 리뷰에서는 밀리지 않았다고 했습니다.'),
 ]
 FEEL = {1: '멈추기 쉬움', 2: '중간', 3: '빠름', 0: '확인 안 됨'}
 MW = 6.5   # 마우스 폭
