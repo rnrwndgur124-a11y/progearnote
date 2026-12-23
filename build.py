@@ -557,6 +557,8 @@ def succ_card(nm, x):
     → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
     f = PRODUCT_FACTS.get(x['slug']) or {}
     sc = f.get('succ')
+    if f.get('noshop') and not cp(nm):   # 2026-12-23 09시: 국내 쿠팡에서 같은 상품이 확인되지 않고 검색 링크가 엉뚱한 상품만 보여 주는 제품 → 버튼 대신 사실 안내(대체품 가격은 아래 '안 사도 되는 조건')
+        return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['noshop']}</p>"
     if f.get('buynote') and cp(nm):   # 2026-12-23 07시: 쿠팡 상품명이 다른 판(후속 모델) 발송을 밝힌 경우, 버튼 바로 위에 그대로 알린다
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['buynote']}</p>" + buy_card(nm)
     if not sc or cp(nm) or not cp(sc) or norm(sc) in DISCONTINUED:

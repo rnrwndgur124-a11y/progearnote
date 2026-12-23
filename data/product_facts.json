@@ -1441,5 +1441,203 @@
     "date": "2020-05-22"
    }
   ]
+ },
+ "razer-deathadder-v2": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "2020년 1월 데스애더 시리즈의 유선 새 판으로 발표됐고, 발표 때 값은 <b>70달러</b>였습니다(테크스팟 2020-01-15). 무게는 <b>82g</b>, 센서는 <b>Focus+ 광학 20,000DPI</b>, 버튼은 8개, 케이블은 2.1m 'Speedflex'입니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "클릭 스위치가 기계식이 아닌 <b>광학식</b>입니다. 레이저는 0.2ms 반응과 7,000만 번 클릭 내구성을 내세웁니다(제조사 주장). 발판은 100% PTFE입니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "PC 게이머는 2020-05-27 리뷰에서 <b>88점</b>을 주고 센서·광학 스위치 내구성·편한 모양을 장점으로, '버튼이 약한 편'과 '비슷한 판보다 비싼 값'을 단점으로 꼽았습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "공식 크기는 127×61.7×42.7mm로 오른손 인체공학 모양입니다(아래 사양표). 같은 모양 계열의 무선 후속작 데스애더 V3 프로는 공식 63g, V4 프로는 56g이라 <b>V2는 지금 기준으로 무거운 편</b>입니다.",
+    [
+     3,
+     4,
+     5
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 V2를 쓰는 선수는 <b>34명</b>입니다. 게임별로는 에이지 오브 엠파이어 10명·워크래프트3 7명·발로란트 6명·CS 6명으로, 빠른 에임 FPS보다 <b>전략 게임 선수가 절반</b>입니다. 연도별 비율은 2021년 1.1%가 가장 높았고 이후 0.3~1.0%입니다.",
+   "최근 2년 워크래프트3 마우스 기록 87명 중 6명으로 <b>1위</b>(로지텍 지슈라2 5명보다 1명 많음)지만, 같은 기간 발로란트·CS에서는 순위 밖입니다. 최근 2년 데스애더 이름이 붙은 기록 중에서는 V3 프로 13명 다음 8명으로 2위입니다. 한국 선수 기록은 없습니다."
+  ],
+  "skip": [
+   "가벼운 마우스를 원하면: 82g은 요즘 FPS 프로 기준으로 무겁습니다. 같은 오른손 모양의 무선판은 <a href='/gear/razer-deathadder-v3-pro/'>데스애더 V3 프로</a>(공식 63g), 유선을 원하면 <a href='/gear/razer-deathadder-v3/'>데스애더 V3</a>를 보세요.",
+   "값을 아끼려면: 같은 데스애더 모양의 입문형은 <a href='/gear/razer-deathadder-essential/'>데스애더 에센셜</a>입니다. 센서·스위치·무게는 두 제품 페이지의 사양표로 직접 비교하세요.",
+   "무선이 꼭 필요하면: V2는 유선 전용입니다.",
+   "손이 작거나 잡는 법이 집게(클로) 위주라면: 61.7mm 폭·42.7mm 높이는 작은 손에 크게 느껴질 수 있습니다. <a href='/mouse-size/'>손 크기로 마우스 고르기</a>에서 먼저 재 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechSpot",
+    "title": "The Razer DeathAdder V2 and Basilisk V2 gaming mice feature a 20,000 DPI sensor and optical switches",
+    "url": "https://www.techspot.com/news/83553-razer-deathadder-v2-basilisk-v2-gaming-mice-feature.html",
+    "date": "2020-01-15"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Razer Deathadder V2 review",
+    "url": "https://www.pcgamer.com/razer-deathadder-v2-review/",
+    "date": "2020-05-27"
+   },
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer DeathAdder V2",
+    "url": "https://www.razer.com/mena-en/gaming-mice/razer-deathadder-v2",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "Razer 고객지원(공식 사양)",
+    "title": "Razer DeathAdder V3 Pro 사양(고객지원 a_id 6130)",
+    "url": "https://mysupport.razer.com/app/answers/detail/a_id/6130",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer DeathAdder V4 Pro",
+    "url": "https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy",
+    "date": "확인 2026-12-23"
+   }
+  ]
+ },
+ "finalmouse-ultralightx": {
+  "checked": "2026-12-23",
+  "noshop": "국내 쿠팡에서는 이 제품(파이널마우스 울트라라이트X)이 확인되지 않았습니다(2026-12-21 쿠팡 조회, 검색 결과는 다른 회사 제품). 파이널마우스는 이 마우스를 공식 사이트의 <b>한정 판매(드롭)</b>로 팔아 왔습니다. 비슷한 대체품과 쿠팡 조회가는 아래 '이런 분은 안 사도 됩니다'에 적었습니다.",
+  "facts": [
+   [
+    "2023년 8월 공개 당시 값은 <b>189달러</b>, 공식 사이트에서만 팔았고 곧 품절됐습니다(노트북체크 2023-08-02). 제조사가 밝힌 무게는 크기별로 <b>29g(가장 작은 판, 11.6×5.4cm) · 33g(중간, 12.1×5.7cm) · 35g(가장 큰 판, 12.6×5.9cm)</b>입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "껍데기는 플라스틱이 아니라 <b>탄소섬유 복합 소재</b>이고, 제조사는 무게 대비 강도가 ABS의 3배 넘고 마그네슘보다 3분의 1 좋다고 주장합니다. 무선 폴링레이트는 최대 <b>8,000Hz</b>, 클릭 지연 300마이크로초 미만이라고 밝혔습니다(제조사 주장).",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "테크파워업 리뷰(중간 크기 'Lion')는 센서 PAW3395, 스위치 옴론 D2FC-F-7N, 크기 121.3×56.8×37mm, 버튼 5개를 확인했고, 저울로 잰 무게는 <b>약 38g</b>으로 '제조사 수치보다 조금 무겁다'고 적었습니다. 리뷰 당시 무선 폴링레이트는 4,000Hz까지였고 8,000Hz는 '나중에 지원 예정'이었습니다. 크기는 Tiger(대)·Lion(중)·Cheetah(소) 세 가지입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "테크파워업은 '계속 생산하지만 여전히 한정 판매로 푼다'고 적었습니다. 그래서 원하는 크기·색을 원하는 때에 사기 어렵습니다. 무게는 출처끼리 다르므로(제조사 33g vs 리뷰 실측 약 38g, 같은 중간 크기) 둘 다 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록(2026-12-23 집계)에서 울트라라이트X를 쓰는 선수는 <b>12명</b>입니다. CS·오버워치·레인보우식스 각 3명, 발로란트 2명, 더 파이널스 1명으로 한 게임에 몰리지 않았고, 기록에 'Tarik Edition'·'Phantom'·'Lion'·'Medium'처럼 한정판·크기 이름이 섞여 있습니다.",
+   "기록 확인 연도는 2024년 6명이 가장 많고 2025년 2명·2026년 1명으로 줄었습니다. 최근 2년 마우스 기록 934명 중 파이널마우스 제품은 28명(3.0%)인데, ULX 프로 시리즈·스타라이트·클래식 에르고 등 20개 가까운 모델로 흩어져 있어 한 모델이 많이 쓰이지는 않습니다. 한국 선수 기록은 없습니다."
+  ],
+  "skip": [
+   "바로 사서 쓰고 싶다면: 한정 판매라 원하는 때에 사기 어렵습니다. 국내에서 살 수 있는 가벼운 무선 대칭형은 <a href='/gear/razer-viper-v3-pro/'>레이저 바이퍼 V3 프로</a>(공식 54g), 프로 사용자가 가장 많은 무선은 <a href='/gear/logitech-g-pro-x-superlight-2/'>로지텍 지슈라2</a>(공식 60g)입니다.",
+   "작은 손이라 작은 마우스를 찾는다면: 작은 체급 경량 마우스 <a href='/gear/razer-viper-mini-signature-edition/'>바이퍼 미니 시그니처 에디션</a>·<a href='/gear/lamzu-atlantis-mini/'>람주 아틀란티스 미니</a> 페이지에서 쓰는 프로와 크기를 비교해 보세요.",
+   "구멍 뚫린 껍데기가 싫다면: 뒤·옆·바닥에 육각형 구멍이 있어(테크파워업) 먼지·땀이 들어가는 구조를 꺼리는 분께는 맞지 않습니다.",
+   "8,000Hz로 쓸 생각이라면: 노트북체크는 약 두 달이라는 배터리 시간이 폴링레이트와 쓰는 방식에 크게 좌우된다고 적었습니다. 높은 폴링레이트는 충전을 더 자주 해야 할 수 있습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Notebookcheck",
+    "title": "Finalmouse UltralightX wiegt nur 29 Gramm trotz 8.000 Hz Drahtlos-Verbindung und zwei Monaten Akkulaufzeit",
+    "url": "https://www.notebookcheck.com/Finalmouse-UltralightX-wiegt-nur-29-Gramm-trotz-8-000-Hz-Drahtlos-Verbindung-und-zwei-Monaten-Akkulaufzeit.738125.0.html",
+    "date": "2023-08-02"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Finalmouse UltralightX Review",
+    "url": "https://techpowerup.com/review/finalmouse-ultralightx/single-page.html",
+    "date": "날짜 표기 없음, 확인 2026-12-23"
+   },
+   {
+    "outlet": "Finalmouse(공식)",
+    "title": "UltralightX overview",
+    "url": "https://finalmouse.com/products/ultralightx-overview",
+    "date": "확인 2026-12-23"
+   }
+  ]
+ },
+ "artisan-zero-soft": {
+  "checked": "2026-12-23",
+  "buynote": "쿠팡에서 확인된 상품은 <b>'TenZ ZERO SOFT'(텐즈 협업 디자인판)</b>입니다. 아티산은 같은 표면을 일반판·협업판으로 팔고, 크기(S~XXL)와 단단함(XSOFT·SOFT·MID)이 옵션으로 갈리니 주문 전에 크기·단단함·디자인을 확인하세요.",
+  "facts": [
+   [
+    "아티산 공식 페이지는 제로를 '<b>시작하기 쉽고 멈추기 쉬운</b>' 균형형 천 표면이라고 소개합니다. 폴리에스터 100%, 일본 생산이고, 단단함은 XSOFT(매우 부드러움·멈춤 강함)·SOFT(중간·두루 쓰기)·MID(단단함·일정한 미끄러짐) 세 가지입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "두께는 4mm(MID만 3mm), 크기는 S 240×210 · M 310×240 · L 420×330 · XL 490×420 · XXL 500×490mm입니다. 테두리 박음질이 없는 판이 'ZERO CLASSIC'(3,000엔부터), 박음질이 있는 판이 'NINJA FX ZERO'(5,000엔부터)입니다. 공식 페이지는 '마우스와의 센서 궁합 문제로는 반품·교환을 받지 않는다'고 적어 둡니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "옛 영문 페이지의 등급표는 SOFT를 속도·멈춤·안정 모두 'Good'으로, MID는 속도·안정 'Excellent', XSOFT는 멈춤 'Excellent'로 적었습니다. 이 등급은 '아티산 패드끼리의 상대 비교'라고 밝혀 둡니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "프로세팅스는 2025-03-25 리뷰에서 <b>4.5/5</b>를 주고 '컨트롤 쪽에 가까운 만능형'이라고 평했습니다. 장점은 마감·박음질·단단함 선택·많은 에임 방식에 맞는 무난한 미끄러짐, 단점은 '거친 표면이 거슬릴 수 있음'과 '머리카락·각질이 잘 낀다'입니다. LGG 새턴 프로와 '아주 비슷하고 조금 느리다'고 비교했고, 아티산 타입-99·조위 G-SR 같은 진짜 컨트롤 패드와는 꽤 다르다고 적었습니다(리뷰용 제품은 제조사가 무료로 제공).",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "이 페이지의 'Zero Soft' 표기는 <b>26명</b>이지만, 우리 기록에는 같은 제로 표면이 'FX Zero'·'Ninja FX Zero'·'Zero Classic' 등 여러 이름으로 적혀 있습니다. 이름에 아티산과 제로가 함께 들어간 기록을 모두 합치면 <b>351명</b>(SOFT 117·XSOFT 51·MID 28·단단함 표기 없음 155)입니다(2026-12-23 집계).",
+   "제로 계열이 마우스패드 기록에서 차지하는 비율은 2021년 3.7% → 2023년 9.1% → 2025년 15.1% → 2026년 19.4%로 해마다 올랐습니다. 최근 2년 발로란트 패드 기록 204명 중 55명(27%)이 제로 계열이고, 최근 2년 제로 계열 127명 중 SOFT 표기가 61명으로 가장 많습니다. 한국 선수는 제로 계열 기록이 16건(15명, Selly는 오버워치·에이펙스 두 기록)이고 발로란트 9명·오버워치 5명·레인보우식스 1명입니다."
+  ],
+  "skip": [
+   "빠르게 미끄러지는 패드를 원하면: 제로는 리뷰에서 '컨트롤 쪽 만능형'으로 평가됐습니다. 같은 회사에서 더 빠른 쪽은 <a href='/gear/artisan-hien/'>아티산 히엔</a>, 비슷한 느낌의 다른 회사 패드는 <a href='/gear/lethal-gaming-gear-saturn-pro/'>LGG 새턴 프로</a>입니다.",
+   "더 멈춤이 강한 패드를 원하면: 같은 표면의 <a href='/gear/artisan-zero-xsoft/'>제로 XSOFT</a>를 보세요. 리뷰는 SOFT가 XSOFT보다 '눈에 띄게 단단하다'고 적었습니다.",
+   "패드를 자주 닦기 싫다면: 리뷰 단점대로 거친 천 표면에 머리카락·각질이 잘 낍니다.",
+   "테두리 박음질이 꼭 있어야 한다면: 클래식판은 박음질이 없습니다. 박음질판(<a href='/gear/artisan-ninja-fx-zero-soft/'>닌자 FX 제로 SOFT</a>)을 고르세요."
+  ],
+  "src": [
+   {
+    "outlet": "ARTISAN(공식 글로벌 몰)",
+    "title": "ZERO CLASSIC",
+    "url": "https://artisan-jp.com/global/classic-zero",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ARTISAN(공식, 옛 영문 페이지)",
+    "title": "NINJA FX ZERO",
+    "url": "https://www.artisan-jp.com/fx-zero-eng.html",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Artisan Zero Review",
+    "url": "https://prosettings.net/reviews/artisan-zero/",
+    "date": "2025-03-25"
+   }
+  ]
  }
 }
