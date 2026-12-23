@@ -1276,7 +1276,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             return ''   # 영구 원칙(2026-12-23): 선수 페이지는 정보, 구매는 제품·순위·가이드 페이지에서. 방문·클릭이 있는 선수와 유명 선수만 버튼 유지
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
-    if _stale or not index_worthy(p):   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
+    if _stale or not index_worthy(p) or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}", {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
@@ -2495,6 +2495,26 @@ def _body_chars(h):
 
 THIN_GATE = []
 THIN_NOBUY = []
+def promo_gate():
+    # 홍보가 본문보다 많아 보이지 않게(구글 게시자 정책 '본문보다 많은 광고·홍보물'): 구매 링크는 본문 200자당 1개까지, 최소 3개.
+    # 홈·전체 순위(/best/)·제품·가이드는 방문과 클릭이 있는 구매 페이지라 뺀다. 심사용이 아니라 계속 유지하는 기준(2026-12-23 18시).
+    skip = ('gear', 'best', 'guide', 'compare', 'report', 'brand'); n = cut = 0
+    for d, _, fs in os.walk(OUT):
+        if 'index.html' not in fs: continue
+        rel = os.path.relpath(d, OUT).split(os.sep)
+        if rel[0] == '.' or rel[0] in skip: continue
+        f = os.path.join(d, 'index.html'); h = open(f, encoding='utf-8').read()
+        L = re.findall(r'<a\b[^>]*coupang\.com[^>]*>.*?</a>', h, flags=re.S)
+        if len(L) <= 3 or 'content="noindex' in h: continue
+        cap = max(3, (_body_chars(h) - sum(len(re.sub(r'\s|<[^>]+>', '', x)) for x in L)) // 200)
+        if len(L) <= cap: continue
+        i = [0]
+        def one(m):
+            i[0] += 1
+            return m.group(0) if i[0] <= cap else ''
+        open(f, 'w', encoding='utf-8').write(re.sub(r'<a\b[^>]*coupang\.com[^>]*>.*?</a>', one, h, flags=re.S)); n += 1; cut += len(L) - cap
+    print('promo_gate', n, 'pages', cut, 'links removed')
+
 def thin_player_gate(pages, limit=800):
     # 애드센스 관문(2026-12-22): 색인 중인 선수 페이지의 본문(메뉴·푸터 제외)이 800자 미만이면 noindex,follow + 사이트맵 제외.
     # 서치콘솔 노출이 있었던 주소(GSC_KEEP)는 지키고 글을 보강한다. 글이 늘면 다음 빌드에서 자동으로 풀린다.
@@ -3088,6 +3108,7 @@ def main():
     json.dump(search, open(os.path.join(OUT, 'search.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     urls = [ROOT, f'{ROOT}sens/'] + [f'{ROOT}{GAME_SHORT[g]}/' for g in GAMES] + extra_urls + [url(p) for p in pages if index_worthy(p)] + [f'{ROOT}{k}/' for k in ('about', 'editorial', 'privacy', 'terms', 'contact')]
     _thin = thin_player_gate(pages); urls = [u for u in urls if u not in _thin]
+    promo_gate()
     LM = lastmods()
     _seen = set(); urls = [u for u in urls if not (u in _seen or _seen.add(u))]
     # 사이트맵 분리: 글·도구 / 장비·순위 / 선수 (서치콘솔에서 종류별 색인 상태를 따로 본다)
