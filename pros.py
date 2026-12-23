@@ -52,7 +52,13 @@ def initial(p):
     return esc((p['name'] or '?')[0])
 
 
+# 쿠팡 상품이 같은 정품인지 확인 안 된 것: 확인될 때까지 버튼·쿠팡 사진을 달지 않는다(build.py UNVERIFIED 와 같은 목록, 2026-12-23 20시)
+NOBUY = {'Wallhack SP-004'}
+
+
 def buy_btn(q):
+    if q in NOBUY:
+        return ''
     c = CAPI.get(q)
     if c:
         try: pr = f"{int(float(c['p'])):,}원"
@@ -67,7 +73,7 @@ def buy_btn(q):
 
 def item_card(it, root, person=None, field=None):
     cat, name, note, q, fit = (it + ['', '', '', '', ''])[:5]
-    img = (CAPI.get(q) or {}).get('i') or IMGS.get(q)
+    img = None if q in NOBUY else ((CAPI.get(q) or {}).get('i') or IMGS.get(q))
     pic = f"<img class='pi' src='{esc(img)}' alt='{esc(name)}' loading='lazy' referrerpolicy='no-referrer'>" if img else f"<div class='pi ph'>{esc(cat)}</div>"
     who = (f"<a class='pw' href='{root}pro/{field}/{person['slug']}/'>{esc(person['name'])}</a><span class='vb'>✔ 실사용 출처 · {esc(person['src']['date'][:7])}</span>") if person else ''
     return f"<div class='pcard'>{pic}<div class='pb'>{who}<span class='pcat'>{esc(cat)}</span><b>{esc(name)}</b>{f'<span class=pn2>{esc(note)}</span>' if note else ''}{f'<span class=fit>👤 {esc(fit)}</span>' if fit else ''}{buy_btn(q)}</div></div>"

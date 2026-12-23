@@ -530,7 +530,10 @@ def gear_counts(ps, slot):
             nm.setdefault(k, collections.Counter())[g['full']] += 1
     return collections.Counter({nm[k].most_common(1)[0][0]: v for k, v in c.items()})
 
-DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
+DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}
+# 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
+UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',)}
+DISCONTINUED |= UNVERIFIED   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 
 def buy(full, small=False):
     u = LINKS.get(norm(full))
@@ -567,7 +570,7 @@ def succ_card(nm, x):
     → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
     f = PRODUCT_FACTS.get(x['slug']) or {}
     sc = f.get('succ')
-    if f.get('noshop') and not cp(nm):   # 2026-12-23 09시: 국내 쿠팡에서 같은 상품이 확인되지 않고 검색 링크가 엉뚱한 상품만 보여 주는 제품 → 버튼 대신 사실 안내(대체품 가격은 아래 '안 사도 되는 조건')
+    if f.get('noshop') and (not cp(nm) or norm(nm) in UNVERIFIED):   # 2026-12-23 09시: 국내 쿠팡에서 같은 상품이 확인되지 않고 검색 링크가 엉뚱한 상품만 보여 주는 제품 → 버튼 대신 사실 안내(대체품 가격은 아래 '안 사도 되는 조건')
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['noshop']}</p>"
     if f.get('buynote') and cp(nm):   # 2026-12-23 07시: 쿠팡 상품명이 다른 판(후속 모델) 발송을 밝힌 경우, 버튼 바로 위에 그대로 알린다
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['buynote']}</p>" + buy_card(nm)
