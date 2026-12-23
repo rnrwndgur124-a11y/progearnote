@@ -176,6 +176,8 @@ def index_worthy(p):
     if u in PLAYER_THIN: return False
     if u in GA_VISITED or f"{p['game']}:{p['id'].lower()}" in FAMOUS or self_gear(p) or f"{p['game']}:{p['slug']}" in PLAYER_FACTS: return True
     if p['kr']: return p['date'][:4] >= '2023' or u in GSC_KEEP
+    # 5차(2026-12-23 18시, 두 AI 토론 절충): 해외 선수는 손글 분석이나 검색 노출이 있을 때만. 손글이 생기면 자동으로 풀린다.
+    if f"{p['game']}:{p['id'].lower()}" not in PLAYER_FACTS and u not in GSC_KEEP: return False
     return (p['date'] >= _months_ago(18) and p['status'].lower() == 'active' and bool(p['team']) and bool((p.get('set') or {}).get('edpi')) and len(p['gear']) >= 5)
 
 THIN_PROD = set()
@@ -492,6 +494,7 @@ def write(path, content):
     if not rel or full.endswith('/') or not os.path.splitext(full)[1]:
         full = os.path.join(full, 'index.html')
     os.makedirs(os.path.dirname(full), exist_ok=True)
+    if full.endswith('index.html'): content = pad_finder.link_in(sys.modules[__name__], '/' + rel.strip('/') + '/', content)
     open(full, 'w', encoding='utf-8').write(content)
     if full.endswith('index.html'):
         import hashlib
@@ -1452,7 +1455,7 @@ def home(all_ps, pages):
     body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>프로가 실제로 쓰는 장비,<br>출처와 날짜까지</h1>
 <p class="lead on">프로게이머 {tot:,}명과 유튜버·개발자의 장비를 모아 직접 셌습니다. 누가 언제 쓴 기록인지 함께 보여 드려요.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수나 장비 이름 (예: 스큐드, 지슈라2)" autocomplete="off" aria-label="선수·장비 검색"></div><div id="res"></div>
-<div class="hx-go"><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
+<div class="hx-go"><a href="{ROOT}pad-finder/">내 감도에 맞는 마우스패드</a><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
 {home_hero_card()}</div></section>
 <main class="wrap hx-w hx">
 {home_banners()}
@@ -2713,6 +2716,7 @@ draw()}})()</script>"""
         ld=[crumbs_ld([(SITE, ROOT), ("오늘의 퀴즈", path)])], keywords="프로게이머 퀴즈, 게이밍 장비 퀴즈, 발로란트 퀴즈, CS2 퀴즈, 프로 장비 맞히기"))
     return path
 
+import pad_finder
 def edpi_page(ps):
     path = f"{ROOT}edpi/"
     games = [(g, GEDPI[g]) for g in GAMES if len(GEDPI.get(g) or []) >= 20]
@@ -3086,7 +3090,7 @@ def main():
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [u for gk in GAMES for u in [game_sens_page(gk, ps)] if u]
-    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), RECENT.now_page(sys.modules[__name__], ps), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), vote_page(ps), rl_camera_page(ps)] if u] + compare_pages(ps)
+    extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), RECENT.now_page(sys.modules[__name__], ps), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), pad_finder.page(sys.modules[__name__], ps), vote_page(ps), rl_camera_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
     GLIST_HOME[:] = GLIST
     extra_urls += [brand_page(v[2], ps, pages_set) for b, v in BRAND_LINK.items()]
