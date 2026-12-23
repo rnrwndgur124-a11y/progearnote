@@ -2619,5 +2619,382 @@
     "date": "2022-09-05"
    }
   ]
+ },
+ "razer-huntsman-v3-pro": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "헌츠맨 V3 프로 세 가지 크기 가운데 숫자 패드가 있는 <b>풀배열</b>입니다. 윈도우즈 센트럴(2024-01-29) 기준 출시가는 풀배열 249.99달러(TKL 219.99달러, 미니 179.99달러)이고, 2세대 아날로그 광축, 작동점 0.1~4.0mm, 래피드 트리거, <b>폴링레이트 1,000Hz</b>, 다이얼과 매크로 버튼, 자석 인조 가죽 손목 받침, 유선 USB-C입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "무게는 출처마다 다릅니다. 윈도우즈 센트럴 1,211g, 테크레이더(2024-04-11) '1.2kg 조금 넘음', 노트북체크(2024-06-27)는 손목 받침 없이 <b>880g</b>, 붙이면 1,133g으로 쟀습니다. 노트북체크는 기본 작동점이 1.2mm이고 래피드 트리거 감도를 1.0~0.1mm로 따로 맞출 수 있다고 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "평가는 '좋지만 비싸다'로 모입니다. 테크레이더는 기능 5점·성능 4.5점을 주면서 <b>가성비는 3점</b>으로 가장 낮게 줬고, 손목 받침 자석이 약하고 소프트웨어가 조금 불안정하다고 했습니다. 윈도우즈 센트럴은 대회용으로는 최고 수준이지만 '보통 게이머에게는 필요 없게 만든다'고 했고, 맞춰 쓰는 데 시간이 걸리고 모든 게임이 기능을 살리지는 못한다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "게임스레이더+(2024-04-05)는 FPS 모드와 RPG용 아날로그 모드를 장점으로 꼽았고, 단점은 편하지 않은 손목 받침, 이해하기 어려운 미디어 버튼 배치, 키를 누른 뒤 가끔 나는 '핑' 소리였습니다. 노트북체크도 <b>듣기 불편한 타건음</b>과 딱딱한 손목 받침을 단점으로 적었습니다.",
+    [
+     4,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 15명 중 <b>CS 8명, 발로란트 5명</b>이고 한국 선수 기록은 없습니다. 키보드 기록 비율은 2024년 0.7% → 2025년 0.9% → 2026년 1.2%로 조금씩 올랐습니다(2026-12-23 집계).",
+   "2024년 12월 이후 키보드 기록 961건에서 9건, 16위입니다. 같은 헌츠맨 V3 프로라도 크기별로 갈려서 같은 기간 <a href='/gear/razer-huntsman-v3-pro-mini/'>미니</a>는 13건, <a href='/gear/razer-huntsman-v3-pro-tkl/'>TKL</a>은 6건입니다. 프로는 숫자 패드 없는 작은 판을 더 많이 고르지만, 풀배열도 사라지지 않고 꾸준히 기록됩니다."
+  ],
+  "skip": [
+   "마우스 공간이 넓어야 한다면: 풀배열은 폭이 약 445mm입니다. 같은 스위치의 <a href='/gear/razer-huntsman-v3-pro-tkl/'>TKL</a>이나 <a href='/gear/razer-huntsman-v3-pro-mini/'>미니</a>가 있습니다.",
+   "8,000Hz가 필요하다면: 리뷰된 판은 1,000Hz입니다.",
+   "조용한 타자감을 원하면: 두 리뷰가 타건음·'핑' 소리를 단점으로 적었습니다.",
+   "손목 받침을 오래 쓸 생각이라면: 세 리뷰 모두 손목 받침(약한 자석·딱딱함)을 아쉬워했습니다."
+  ],
+  "buynote": "아래 쿠팡 상품은 상품명이 <b>'TENKEYLESS'(텐키리스)</b>입니다(2026-12-16 조회). 숫자 패드가 있는 풀배열을 원하면 상품 페이지에서 배열을 꼭 확인하세요.",
+  "src": [
+   {
+    "outlet": "Windows Central",
+    "title": "Razer Huntsman V3 Pro review: The world's most advanced gaming keyboard, but you probably don't need it",
+    "url": "https://www.windowscentral.com/hardware/laptops/razer/razer-huntsman-v3-pro-review",
+    "date": "2024-01-29"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Razer Huntsman V3 Pro review: pro-gaming keyboard paradise, at a price",
+    "url": "https://techradar.com/computing/computer-gaming-accessories/razer-huntsman-v3-pro-review-pro-gaming-keyboard-paradise-at-a-price",
+    "date": "2024-04-11"
+   },
+   {
+    "outlet": "Notebookcheck",
+    "title": "Razer Huntsman V3 Pro review: Useful features for competitive gaming at an elevated price",
+    "url": "https://www.notebookcheck.net/Razer-Huntsman-V3-Pro-review-Useful-features-for-competitive-gaming-at-an-elevated-price.853634.0.html",
+    "date": "2024-06-27"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Razer Huntsman V3 Pro review",
+    "url": "https://www.gamesradar.com/razer-huntsman-v3-pro-review",
+    "date": "2024-04-05"
+   }
+  ]
+ },
+ "zowie-g-sr-se": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "프로세팅스의 역사 정리(2026-09-01)에 따르면 G-SR-SE는 커뮤니티에서 쓰던 색깔판 G-SR(이른바 'G-SR Blue')에서 시작해, <b>2016년 HLTV 특별판</b>을 거쳐 따로 나온 제품입니다. 2022년 'Rouge'에서 표면이 더 매끄러워지고 습기에 강해졌고, 지금은 'II' 판(Rouge·Bi·Blue·Orange)이 나옵니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "II의 변화는 크지 않다고 합니다. 바뀐 곳은 <b>폼의 균일함과 바닥면</b>이고, 프로세팅스는 Orange II가 Blue II·Rouge II와 '같은 느낌'이라고 했습니다. Blue II 리뷰(2025-10-21, 5/5)는 컨트롤 패드로 분류하고 예전 판보다 '아주 조금 느리다', 구김에 강하고 습기 대응이 크게 좋아졌다고 했습니다. 단점은 단색판이 없다는 것 하나였습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "조위 공식 페이지(Bi II)의 사양은 <b>470×390mm(±10mm), 두께 3.5mm</b>, 박음질 없는 가장자리, 중간 경도의 고밀도 고무 바닥입니다. 조위는 표면을 '미디엄(매끄러움)'이라고 부르고 프로세팅스는 '컨트롤'로 나눠 같은 패드를 다르게 부릅니다. 공식 페이지 기준 Bi II는 L 크기 하나뿐입니다.",
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    "2022년 Rouge 리뷰(4.5/5)는 '조금 더 빠르고' 폼이 '조금 더 부드러워졌다'고 했지만, 습기·땀에는 '아직 완벽하지 않다'고 적었습니다. 같은 이름이라도 판마다 느낌이 조금씩 달랐다는 뜻이라, 옛 기록의 G-SR-SE와 지금 파는 II가 똑같다고 볼 수는 없습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 269명으로 패드 중 기록이 많은 편이고, <b>CS 141명·발로란트 59명</b>입니다. 한국 선수는 akame·Bunny 등 4명입니다. 패드 기록 비율은 2021~2023년 5.7~6.7%에서 2024년 5.1%, 2025년 3.0%, <b>2026년 1.1%</b>로 내려왔습니다(2026-12-23 집계).",
+   "2024년 12월 이후 패드 기록 793건에서 18건, 6위로 아직 위쪽입니다. CS에서는 같은 기간 211건 중 8건(5위), 발로란트는 207건 중 8건(4위)입니다. 우리 기록에는 'G-SR-SE Rouge'(9명), 'Rouge II'(8명), 'Divina'(7명)처럼 색 이름까지 적은 기록이 따로 있어, 이 페이지 숫자는 색 이름 없이 'G-SR-SE'로만 적힌 기록입니다."
+  ],
+  "skip": [
+   "빠른 패드를 원하면: 리뷰는 컨트롤 쪽(정지력 높음)으로 분류합니다. <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>처럼 더 무난한 천 패드와 비교해 보세요.",
+   "책상 전체를 덮는 크기가 필요하면: Bi II는 L(470×390mm)만 있습니다.",
+   "박음질 가장자리를 원하면: 공식 사양이 박음질 없음입니다.",
+   "예전 G-SR-SE의 느낌을 그대로 원하면: II는 조금 느려지고 바닥이 바뀌었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "The ZOWIE G-SR-SE: History and Hands-On with the Orange II",
+    "url": "https://prosettings.net/blog/the-zowie-g-sr-se-then-and-now/",
+    "date": "2026-09-01"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "ZOWIE G-SR-SE II Review",
+    "url": "https://prosettings.net/reviews/zowie-g-sr-se-ii-review/",
+    "date": "2025-10-21"
+   },
+   {
+    "outlet": "ZOWIE(공식 제품 페이지)",
+    "title": "G-SR-SE Bi II Large Esports Gaming Mouse Pad",
+    "url": "https://zowie.benq.com/en-us/mouse-pad/g-sr-se-bi-ii.html",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "ZOWIE G-SR-SE Rouge Review",
+    "url": "https://prosettings.net/reviews/zowie-g-sr-se-rouge/",
+    "date": "2022-09-29"
+   }
+  ]
+ },
+ "artisan-ninja-fx-zero-soft": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "'닌자 FX 제로'는 아티산의 제로 표면 패드 이름입니다. 아티산 공식 TenZ판 페이지는 다른 색을 'NINJA FX ZERO 다른 판'으로 묶어 같은 제품 줄로 안내하고, TenZ판은 <b>인쇄와 빨간색만 다른 협업판</b>이며 한정판이 아니라 매달(또는 두 달마다) 다시 들어온다고 적었습니다. 다만 '색에 따라 미끄럼 속도와 결이 다를 수 있다'고도 밝혔습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "공식 사양: 표면은 폴리에스터 100% '밸런스' 결 천, 크기 S(240×210mm)부터 XXL(500×490mm)까지 다섯 가지, 두께 <b>4mm(MID만 3mm)</b>입니다. 단단함은 세 가지로, 공식 설명은 XSOFT '정지력 높음·미세 조준용', <b>SOFT '두루 맞음'</b>, MID '일정한 미끄럼·트래킹용'입니다. 트래킹 문제나 마우스 궁합으로는 교환·반품을 받지 않는다고 적혀 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "프로세팅스 리뷰(2025-03-25, 4.5/5)는 같은 패드를 '컨트롤 쪽 올라운더'로 봤습니다. 거친 표면 덕에 플릭 뒤 멈추기 쉽고, 컨트롤 패드치고 정지 마찰은 낮은 편이며, 습기와 땀에 잘 버틴다고 했습니다. SOFT는 XSOFT보다 '눈에 띄게 단단해' 이런 폼이 처음인 사람에게 권했고, XSOFT는 작은 점 피트 마우스에 권하지 않았습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "단점도 분명합니다. 같은 리뷰는 <b>거친 표면이 거슬릴 수 있고</b>, 결에 머리카락·각질이 잘 끼어 자주 닦아야 한다고 적었습니다. 장점은 마감·박음질 품질과 단단함을 고를 수 있다는 점이었습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 21명 중 <b>발로란트가 15명</b>이고, 한국 선수는 Athan·Yong·ZynX·Kaoru 4명입니다. 21명 가운데 16명이 2024년 12월 이후 확인된 기록이라 최근에 늘어난 패드입니다. 패드 기록 비율은 2024년 0.2%에서 2025년 2.2%, 2026년 2.1%가 됐습니다(2026-12-23 집계).",
+   "최근 2년 발로란트 패드 기록 207건에서 13건으로 <b>1위</b>입니다. 다만 같은 기간 'Artisan FX Zero Soft'로 적힌 기록이 12건(2위) 따로 있습니다. 공식 페이지가 두 이름을 같은 제품 줄로 안내하니 표기만 갈린 것으로 보이고, 합치면 25건으로 <a href='/gear/lethal-gaming-gear-saturn-pro/'>새턴 프로</a>(12건)의 두 배 남짓입니다. CS에서는 같은 기간 기록이 없습니다."
+  ],
+  "skip": [
+   "푹신한 패드가 처음이 아니고 더 강한 정지력을 원하면: XSOFT가 있지만 점 피트 마우스에는 리뷰가 권하지 않았습니다.",
+   "매끄러운 표면을 좋아하면: 거친 결이 가장 큰 단점으로 꼽혔습니다.",
+   "관리가 귀찮다면: 먼지·머리카락이 잘 껴 자주 닦아야 합니다.",
+   "CS 위주라면: 우리 기록에는 최근 2년 CS 사용자가 없습니다. <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>가 CS 1위입니다."
+  ],
+  "buynote": "아래 쿠팡 상품은 <b>'한정 콜라보' XXL·레드·XSOFT</b> 옵션으로 조회됐습니다(2026-12-23). 이 페이지는 SOFT 기록이니 크기·단단함(XSOFT/SOFT/MID)·색 옵션을 주문 전에 확인하세요.",
+  "src": [
+   {
+    "outlet": "ARTISAN(공식 제품 페이지)",
+    "title": "NINJA FX ZERO TenZ RED",
+    "url": "https://artisan-jp.com/global/ninja-fx-zero-tenz-red",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Artisan Zero Review",
+    "url": "https://prosettings.net/reviews/artisan-zero/",
+    "date": "2025-03-25"
+   }
+  ]
+ },
+ "razer-deathadder-v3": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "무선 <a href='/gear/razer-deathadder-v3-pro/'>데스에더 V3 프로</a>의 <b>유선판</b>입니다. 테크파워업 사양표 기준 128×68×44mm, <b>59g</b>, 포커스 프로 30K 센서(100~30,000CPI), 3세대 광 스위치, 1.8m 꼰 케이블, 폴링레이트 125~<b>8,000Hz</b>, 출시가 69.99달러입니다. 같은 글은 V3 프로와 비교해 무선이 빠진 대신 2,000~8,000Hz를 바로 쓸 수 있고, 모양은 같으며 검은색 한 가지라고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "게임스레이더+(2023-03-27)는 '손이 큰 사람에게 훨씬 편하다', 넓은 바닥인데도 가볍다는 점을 장점으로 꼽았고, 단점은 <b>솟은 등이 손 작은 사람에게 안 맞는다</b>는 것, RGB가 없다는 것, 버튼 수가 경쟁 제품보다 적다는 것이었습니다. 손가락 끝으로 잡는 사람보다 손바닥·클로 그립에 맞는다고 봤습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "PCGamesN(날짜 표기 없음)은 반대로 작은~중간 손의 팜 그립, 중간~큰 손의 핑거팁에 맞고 클로에는 맞지 않는다고 적어, <b>어떤 그립에 맞는지는 리뷰끼리 엇갈립니다</b>. 같은 리뷰는 에이펙스 레전드에서 8,000Hz로 끊김을 봤다며 8K는 꼭 필요한 기능이 아니라고 했고, 값은 '조금 높다', 휠 걸림이 또렷하지 않다고 적었습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 19명 중 발로란트 8명, CS 7명, 워크래프트 3명입니다. 한국 선수는 k1Ng·stax 2명입니다. 마우스 기록 비율은 출시 해인 <b>2023년 1.3%</b>(745명 중 10명)가 가장 높았고, 2024년 0.6%, 2025년 0.5%, 2026년 확인 기록은 아직 없습니다(2026-12-23 집계).",
+   "2024년 12월 이후 마우스 기록 963건에서 4건(32위)뿐이고, 발로란트에서는 같은 기간 기록이 없습니다. 같은 모양의 무선판 <a href='/gear/razer-deathadder-v3-pro/'>V3 프로</a>는 우리 기록 111명, 같은 기간 14건으로 훨씬 많습니다. 프로는 이 모양을 고를 때 대부분 무선판을 골랐다는 뜻입니다."
+  ],
+  "skip": [
+   "케이블이 싫다면: 무선 <a href='/gear/razer-deathadder-v3-pro/'>V3 프로</a>나 <a href='/gear/razer-deathadder-v3-hyperspeed/'>V3 하이퍼스피드</a>가 있습니다.",
+   "손이 작다면: 솟은 등 모양이 맞지 않을 수 있다는 리뷰가 있습니다.",
+   "8,000Hz를 꼭 쓰려는 게 아니라면: 리뷰 한 곳은 8K에서 끊김을 봤고 필수 기능이 아니라고 했습니다.",
+   "양손잡이용이 필요하면: 오른손 전용 비대칭 모양입니다."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Razer DeathAdder V3 Review",
+    "url": "https://techpowerup.com/review/razer-deathadder-v3",
+    "date": "날짜 표기 확인 안 됨, 확인 2026-12-23"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Razer DeathAdder V3 review: 'An FPS mouse for those who hate FPS mice'",
+    "url": "https://gamesradar.com/razer-deathadder-v3-review",
+    "date": "2023-03-27"
+   },
+   {
+    "outlet": "PCGamesN",
+    "title": "Razer DeathAdder V3 review",
+    "url": "https://www.pcgamesn.com/razer/deathadder-v3-review",
+    "date": "날짜 표기 없음, 확인 2026-12-23"
+   }
+  ]
+ },
+ "wooting-60he-v2": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "<a href='/gear/wooting-60he/'>60HE</a>의 2세대입니다. 우팅 공식 페이지가 밝힌 변화는 더 강한 칩, <b>알루미늄 케이스</b>(ABS도 있음), 새 '레커 티켄' 스위치, 진짜 <b>8kHz 폴링</b>, FR4 보강판과 포론 폼, 나사 없이 끼우는 기판, 스페이스바 나누기 옵션입니다. 작동점은 0.1~4.0mm를 0.1mm 단위로 맞추고, 래피드 트리거의 누름·뗌 감도를 따로 정할 수 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "값은 PC 게이머(2026-02-27, <b>93점</b>) 기준 알루미늄 240달러, ABS 180달러, 기판 모듈만 140달러(스위치·케이스·키캡 별도)입니다. 킷구루(2026-07-22, 9/10)는 '155파운드부터'라고 적었습니다. 무게는 킷구루 기준 알루미늄 945g, ABS 606g입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "세 리뷰 모두 높게 봤습니다. PC 게이머는 '우팅 최고의 게이밍 키보드'라며 티켄 스위치가 전작 스위치보다 '훨씬 덜 흔들린다'고 했고, 프로세팅스(2026-01-12, 5/5)는 티켄이 '더 조용하고 매끄럽다', '60HE의 훌륭한 후속작'이라고 했습니다. 프로세팅스는 8,000Hz를 켜도 실제로 차이를 느끼지는 못했다고 적었습니다.",
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    "단점: PC 게이머는 <b>60HE보다 비싸다</b>는 점과 일부 키의 작은 '핑' 소리, 킷구루는 비싼 값, 다 맞추는 데 시간이 걸린다는 점, <b>SOCD 기능이 일부 게임에서 금지</b>돼 있다는 점, 프로세팅스는 값 하나를 꼽았습니다.",
+    [
+     2,
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 20명 전원이 2024년 12월 이후 확인됐고, 그중 17명이 2026년 기록입니다. 2026년에 키보드가 확인된 프로 328명 가운데 <b>5.2%</b>가 이 키보드입니다(2025년 0.5%). 게임별로는 발로란트 7명, osu! 4명, 에이펙스 3명이고 한국 선수는 Kaoru·rexi 2명입니다(2026-12-23 집계).",
+   "최근 2년 키보드 기록 961건에서는 20건으로 5위입니다. 위의 네 개 중 셋이 같은 회사의 <a href='/gear/wooting-60he/'>60HE</a>(122건)·<a href='/gear/wooting-80he/'>80HE</a>(70건)·<a href='/gear/wooting-60he-keyboard/'>60HE+</a>(56건)입니다. 아직은 전작 쪽 기록이 훨씬 많아, 프로들이 v2로 옮겨 가는 초입으로 보입니다."
+  ],
+  "skip": [
+   "이미 60HE·60HE+를 쓰고 있다면: 게임 기능(래피드 트리거·작동점)은 이미 있고, 바뀐 곳은 케이스·스위치·폴링 쪽입니다.",
+   "SOCD를 쓰려고 산다면: 일부 게임은 이 기능을 금지합니다. 대회 규정을 먼저 보세요.",
+   "예산이 빠듯하다면: ABS판(180달러)이 알루미늄판보다 60달러 쌉니다.",
+   "방향키·F키가 필요하면: 60% 배열입니다. <a href='/gear/wooting-80he/'>80HE</a>가 있습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Wooting(공식 제품 페이지)",
+    "title": "Wooting 60HE v2",
+    "url": "https://wooting.io/wooting-60he-v2",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Wooting 60HE v2 review",
+    "url": "https://www.pcgamer.com/hardware/gaming-keyboards/wooting-60he-v2-review/",
+    "date": "2026-02-27"
+   },
+   {
+    "outlet": "KitGuru",
+    "title": "Wooting 60HE v2 Keyboard Review",
+    "url": "https://www.kitguru.net/peripherals/mat-mynett/wooting-60he-v2-keyboard-review/",
+    "date": "2026-07-22"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Wooting 60HE v2 Review",
+    "url": "https://prosettings.net/reviews/wooting-60he-v2/",
+    "date": "2026-01-12"
+   }
+  ]
+ },
+ "steelseries-apex-pro-tkl": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "'에이펙스 프로 TKL'이라는 이름으로 <b>여러 세대</b>가 나왔습니다. 테크레이더(2022-12-14, 4/5)가 리뷰한 판은 OmniPoint 2.0 스위치, OLED 화면과 휠, 자석 손목 받침, PBT 키캡, 출시가 189.99달러였습니다. 3세대(Gen 3)는 OmniPoint 3.0 홀 효과 스위치로 바뀌었고 PC 게이머(2024-11-07, 82점) 기준 220달러입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "게임스레이더+(2024-12-19)에 따르면 3세대는 작동점 범위가 이전 0.2~3.8mm에서 <b>0.1~4.0mm</b>로 넓어졌고, 래피드 트리거와 SOCD 방식의 '래피드 탭'이 들어갔습니다. 다만 <b>홀 효과 스위치는 글자·숫자 키에만</b> 있고 나머지 키는 게이트론 적축입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "교체 가능 여부는 리뷰끼리 다릅니다. 게임스레이더+는 가운데 키는 스위치를 바꿀 수 있고 가장자리 키는 납땜이라고 했고, PC 게이머는 핫스왑이 안 된다고 적었습니다. 둘 다 유선 전용이고 USB 포트가 없다는 점은 같습니다.",
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    "세 리뷰 모두 기능과 성능을 높게 보고 값을 단점으로 꼽았습니다. 테크레이더는 '시중에서 가장 기능이 많은 TKL일 수도 있다'면서 소프트웨어가 조금 불안정하다고 했고, PC 게이머도 소프트웨어가 들쭉날쭉하다고 적었습니다. 게임스레이더+는 '유선 키보드치고 비싸다'고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 98명 중 <b>CS 46명</b>, 발로란트 19명, 에이펙스 9명입니다. 한국 선수는 t3xture·JaeWoo·pr0xy 등 5명입니다. 키보드 기록 비율은 2021년 1.6%에서 <b>2024년 3.8%</b>까지 올랐다가 2025년 1.6%, 2026년 1.8%입니다(2026-12-23 집계).",
+   "선수 기록은 대부분 세대를 구분하지 않고 'Apex Pro TKL'로만 적혀 있어, 위 숫자에는 여러 세대가 섞여 있습니다(세대를 밝힌 'Wireless Gen 3'는 4명으로 따로 셉니다). 2024년 12월 이후 키보드 기록 961건에서는 15건으로 9위, CS에서는 220건 중 5건(11위)입니다. 같은 기간 CS 1위는 <a href='/gear/logitech-pro-x-tkl-rapid/'>PRO X TKL 래피드</a>(15건)입니다."
+  ],
+  "skip": [
+   "모든 키에 자석축을 원하면: 3세대도 글자·숫자 키만 홀 효과입니다.",
+   "무선이 필요하면: 리뷰된 판은 유선이고, 무선판은 따로 나옵니다.",
+   "더 작은 배열로도 충분하면: 최근 2년 기록 1~3위는 <a href='/gear/wooting-60he/'>우팅 60HE</a> 계열입니다.",
+   "소프트웨어 안정성이 중요하면: 두 리뷰가 소프트웨어를 단점으로 적었습니다."
+  ],
+  "buynote": "아래 쿠팡 상품은 <b>'APEX PRO TKL WL'(무선판)</b>으로 조회됐습니다(2026-12-23). 유선판·세대(2023년판/3세대)와 배열(US)을 상품 페이지에서 확인하세요.",
+  "src": [
+   {
+    "outlet": "TechRadar",
+    "title": "SteelSeries Apex Pro TKL (2023) review: you get what you pay for, and you're getting a lot",
+    "url": "https://www.techradar.com/reviews/steelseries-apex-pro-tkl-review",
+    "date": "2022-12-14"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "SteelSeries Apex Pro TKL Gen 3 review",
+    "url": "https://www.pcgamer.com/hardware/gaming-keyboards/steelseries-apex-pro-tkl-gen-3-review",
+    "date": "2024-11-07"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "SteelSeries Apex Pro TKL Gen 3 review",
+    "url": "https://gamesradar.com/hardware/gaming-keyboards/steelseries-apex-pro-tkl-gen-3-review",
+    "date": "2024-12-19"
+   }
+  ]
  }
 }

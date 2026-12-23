@@ -75,7 +75,8 @@ def story(B, x, ps, l):
     if best and best[0] >= 1.5:
         r, v, m, base, k2, n = best; same = nm[me].split()[0].lower() == n.split()[0].lower()
         out.append(f"<p>같이 쓰는 {B.SLOT_KO[k2]} 가운데 눈에 띄는 것은 {B.glink(n)}입니다. 이 제품 사용자 {m}명 중 {v}명({v / m * 100:.0f}%)이 함께 써서, 같은 해에 확인된 프로 평균({base * 100:.0f}%)보다 {r:.1f}배 많습니다.{' 같은 브랜드로 맞춘 사람이 많은 조합입니다.' if same else ''}</p>")
-    out.append(f"<p class='note'>프로장비노트 자체 집계 · 선수마다 마지막으로 확인된 기록 1건을 그해에 넣었습니다. {last}년은 {B.TODAY[5:7].lstrip('0')}월까지입니다{f'. {show[0]}년 전 확인 기록에는 이 제품이 없습니다' if show[0] != ys[0] else ''}. 판매량이나 성능 순위가 아닙니다.</p>")
+    # 2026-12-23 13시: 240쪽에 똑같이 붙던 계산 방법 3문장(자체 집계·마지막 기록 1건·판매량 순위 아님·올해는 N월까지)은 편집 원칙 8번에 한 번만 적고, 여기엔 이 제품만의 사실과 링크만 둔다(두 AI 공통 '틀 구조적 축소').
+    out.append(f"<p class='note'>{f'{show[0]}년 전 확인 기록에는 이 제품이 없습니다. ' if show[0] != ys[0] else ''}<a href='{B.ROOT}editorial/#method'>자체 집계 · 계산 방법과 한계</a></p>")
     short = {'down': f"{pk}년 {sh[pk]:.0f}% → 최근 2년 {rs:.0f}%로 줄어드는 중", 'up': f"최근 2년 {rs:.1f}%로 늘어나는 중", 'new': f"{first}년부터 나타나 최근 2년 {rs:.1f}%", 'flat': f"최근 2년 {rs:.1f}%로 꾸준한 편", 'few': f"최근 2년 확인된 사용자 {recent}명"}[tag]
     STAT[tag] += 1
     return f"<section class='sec' id='story'><div class='sec-h'><div><h2>{E(x['name'])}, 지금도 많이 쓸까 — 연도별 사용 비율</h2><p>{E(short)}</p></div></div>" + ''.join(out) + "</section>", short
