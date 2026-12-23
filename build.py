@@ -1735,12 +1735,14 @@ def best_page(k, all_ps):
            (f"프로들이 많이 쓰는 {l} 브랜드는?", f"브랜드 비율은 {btxt} 순입니다."),
            (f"게임마다 프로 {l} 순위가 다른가요?", "네. 게임별 순위는 위의 게임별 상자나 게임 페이지에서 볼 수 있습니다.")]
     fh, fld = faq(qas)
+    _B = sys.modules[__name__]; _fr, _t, _rw, _o, _p = slot_pick.picks(_B, all_ps, k); _k1 = slot_pick.kname(_B, _rw[0][0])
+    _ld = f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 프로 {_t:,}명 가운데 {_rw[0][1]}명({_rw[0][2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} 1위입니다. 2위는 {slot_pick.kname(_B, _rw[1][0])}({_rw[1][1]}명)입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
-<h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead">발로란트·CS2·배그·오버워치·에이펙스·레식 프로 선수 {tot:,}명이 실제로 쓰는 {l} 순위입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
+<h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead on">{esc(_ld)} 예전 기록까지 모두 더하면 {tot:,}명입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
+<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
-    title = f"게이밍 {l} 추천 순위 TOP 30 ({TODAY[:4]}) — 프로게이머 사용률 1위는? ({SITE})"
-    desc = f"프로게이머 {tot:,}명이 쓰는 {l} 순위. 1위 {top[0][0]}, 2위 {top[1][0]}, 3위 {top[2][0]}. 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
+    title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 게이밍 {l} 추천, 1위 {_k1} ({SITE})"
+    desc = f"{_ld} 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
 
@@ -1770,7 +1772,7 @@ def game_slot_page(gk, k, ps):
     if _fresh: _lead += f" 예전 기록까지 모두 더하면 {tot}명입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / {l} 순위</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(gs)} 프로 {l} 순위</h1>
-<p class="lead">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
+<p class="lead on">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
 <main class="wrap">{slot_pick.section(_B, ps, k, gs, l)}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{gs} 프로 {l} 순위·추천{" " + TODAY[:4] if _fresh else ""} — 1위 {_k1}{f" {_n1[2]:.0f}%" if _n1[2] >= 10 else ""} ({SITE})"
