@@ -1971,5 +1971,356 @@
     "date": "2018-11-20"
    }
   ]
+ },
+ "artisan-raiden-mid": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "아티산 공식 페이지는 라이덴을 '<b>모든 아티산 마우스패드 중 가장 빠른 표면</b>'이라고 소개하고, 질감은 '매우 매끄럽다'고 적습니다. 소재는 폴리에스터 78%·폴리우레탄 22%, 일본산이고 크기는 S(240×210mm)부터 XXL(500×490mm)까지 5가지, 값은 4,600엔부터입니다. 이 클래식판은 테두리 박음질이 없고, 박음질을 원하면 닌자 FX 라이덴을 권합니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "<b>MID는 단단함 3단계 중 가장 단단한 바닥</b>입니다. 아티산 표는 XSOFT를 '멈추는 힘이 강함', SOFT를 '두루 쓰기 좋음', MID를 '일정한 미끄러짐 · 트래킹 위주 조준'으로 나눕니다. 두께는 XSOFT·SOFT 4mm, MID 3mm입니다. 미국 공식 판매처 JP Gaming도 같은 두께를 적고, 값은 단단함과 상관없이 L 44.99 · XL 56.99 · XXL 66.99달러입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "Raw Input 구매 안내(2025-01-05)는 '써 본 천 패드 중 가장 빠르다', '출발할 때도 움직이는 중에도 저항이 아주 적다'고 평가했습니다. 다만 '그 속도를 쓸 실력이 있어야 한다'고 했고, 내구성은 다른 아티산 패드보다 못하며 <b>특히 MID는 낮은 마찰이 오래가지 않는다</b>, MID 바닥은 가끔 단단해서 불편하다는 단점을 적었습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "반품: 아티산과 JP Gaming 모두 '마우스 센서와 안 맞는다'는 이유의 반품·교환은 받지 않는다고 밝힙니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'라이덴 MID'로 적힌 기록은 <b>11명</b>입니다. 2021년에 처음 나오고 2026년에는 패드 기록 282명 중 2명(0.7%)입니다. 이름 표기(MID·SOFT·XSOFT·FX·클래식)를 모두 합친 라이덴 계열은 49명이고, 2024년 12월 이후 확인 기록은 계열 전체 28건입니다(2026-12-23 집계).",
+   "라이덴 계열 49명을 게임별로 보면 <b>에이펙스 17</b> · 오버워치 7 · 더 파이널스 7 · 레식 6명이고 CS2는 3명뿐입니다. 빠른 패드가 트래킹이 많은 게임에 몰린 모양새로, Raw Input이 꼽은 용도(에이펙스·오버워치)와 겹칩니다. MID 표기만 보면 최근 2년 에이펙스 패드 기록 60명 중 4명으로 2위입니다. 한국 선수 기록은 없습니다."
+  ],
+  "skip": [
+   "확실히 멈추는 패드를 원하면: 라이덴은 아티산에서 가장 빠른 쪽입니다. 균형형은 <a href='/gear/artisan-zero/'>아티산 제로</a>, 같은 회사 대표 균형형은 <a href='/gear/artisan-hayate-otsu-soft/'>하야테 오츠 SOFT</a>를 보세요.",
+   "패드를 오래 같은 느낌으로 쓰고 싶다면: 리뷰가 MID의 마찰이 빨리 변한다고 지적했습니다. 교체 주기까지 값에 넣어 비교하세요.",
+   "거친 질감으로 빠른 패드를 찾는다면: 라이덴은 매끄러운 쪽입니다. 빠르면서 거친 쪽은 <a href='/gear/artisan-hien/'>아티산 히엔</a>입니다.",
+   "푹신한 쿠션을 원하면: MID는 3mm에 가장 단단합니다. 같은 표면이라도 SOFT·XSOFT(4mm)를 고르세요."
+  ],
+  "buynote": "쿠팡 상품은 'FX 라이덴'이고 단단함(XSOFT·SOFT·MID)과 크기가 옵션으로 나뉩니다. 이 페이지 기록과 같은 <b>MID</b>인지 옵션에서 확인하세요.",
+  "src": [
+   {
+    "outlet": "ARTISAN 공식 글로벌 몰",
+    "title": "RAIDEN CLASSIC",
+    "url": "https://artisan-jp.com/global/classic-raiden",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "JP Gaming(미국 공식 판매처)",
+    "title": "ARTISAN FX RAIDEN Mousepad",
+    "url": "https://jpgamingusa.com/products/fx-raiden",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "Raw Input",
+    "title": "Artisan buyer's guide",
+    "url": "https://rin-site.pages.dev/resources/artisan-guide",
+    "date": "2025-01-05"
+   }
+  ]
+ },
+ "corsair-k70": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "먼저 알아 둘 점: 'K70'은 한 제품이 아니라 커세어가 이름을 이어 쓴 <b>풀사이즈 키보드 계열</b>입니다. 리뷰에 나오는 판만 해도 첫 K70(2013년), K70 LUX(RGB), K70 RAPIDFIRE, K70 RGB MK.2가 있습니다. 아래 리뷰는 2018~2019년 K70 RGB MK.2 기준이고, 우리 기록의 'K70' 93명은 판 표시 없이 적혀 있어 어느 판인지 알 수 없습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "트윅타운(2018-12-04)은 K70 RGB MK.2에 <b>99%</b>를 주고 '커세어 키보드 중 최고'라고 했습니다. 값은 159.99달러(체리 MX 블루 판 아마존 169.99달러), 104키, 1.25kg, 1,000Hz, 8MB 온보드 메모리(프로필 3개)이고, 1.8m 케이블 끝이 두 갈래로 나뉘어 하나는 USB 패스스루용입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "PCGamesN(날짜 표시 없음)은 MK.2 값을 160달러·150파운드로 적고, 8MB 메모리와 프로필 버튼, 뒤쪽 USB 2.0 패스스루 1개를 짚었습니다. 결론은 '여전히 좋은 키보드지만 경쟁 제품이 속도를 올렸다', 'MK.2 개편은 아주 안전하게 갔다'입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "프로세팅스(2019-08-09, 로우 프로파일 판)는 <b>3.5/5</b>를 주고 장점으로 USB 패스스루, 미디어 키와 볼륨 휠, 튼튼한 만듦새를 꼽았습니다. 단점은 '싸구려 느낌의 손목 받침', '<b>두껍고 분리되지 않는 케이블</b>(바닥에 선 정리 홈도 없음)', 'ABS 키캡이 아쉽다'입니다. 상판은 알루미늄, 몸체는 플라스틱입니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "판 표시 없는 'K70' 기록은 <b>93명</b>입니다. 키보드 기록 비율은 2017년 7.1%가 정점이고 2020년 3.5% → 2023년 1.6% → 2025년 0.2%, 2026년 확인 기록은 0명입니다. 2024년 12월 이후는 2건(키보드 965명 중)이고, 판 이름이 붙은 K70 계열(PRO·MAX·코어 TKL 등)까지 합쳐도 8건입니다(2026-12-23 집계).",
+   "판 이름이 적힌 기록은 K70 RGB 19 · RAPIDFIRE 14 · RGB MK.2 9 · RGB RAPIDFIRE 8 · MK.2 SE 7 · TKL 7 · LUX 6명입니다. 판 표시 없는 93명은 <b>CS 43</b> · 발로란트 15 · 레식 8명이고, 한국 선수는 termi(두 게임 기록)·DDing입니다."
+  ],
+  "skip": [
+   "요즘 프로처럼 빠른 입력(래피드 트리거)을 원하면: 2024년 12월 이후 키보드 기록 1~3위는 자석 스위치인 <a href='/gear/wooting-60he/'>우팅 60HE</a>·<a href='/gear/wooting-80he/'>우팅 80HE</a>·60HE+입니다.",
+   "케이블을 떼어 들고 다니려면: 리뷰한 MK.2는 케이블이 분리되지 않습니다.",
+   "마우스 움직일 자리가 좁다면: K70은 숫자패드까지 있는 풀사이즈입니다. 60% 크기는 <a href='/gear/razer-huntsman-mini/'>레이저 헌츠맨 미니</a>, 텐키리스는 <a href='/gear/logitech-pro-x-tkl-rapid/'>로지텍 PRO X TKL RAPID</a>를 보세요.",
+   "선수 기록과 같은 판을 원하면: 기록 대부분이 판 표시 없는 옛 K70이라 지금 파는 판과 같다고 볼 수 없습니다."
+  ],
+  "buynote": "쿠팡 상품은 <b>K70 RGB PRO</b>로, 위 리뷰의 K70 RGB MK.2나 선수 기록의 옛 K70과 같은 판이 아닐 수 있습니다. 스위치 종류와 사양을 상품 페이지에서 확인하세요.",
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Corsair K70 RGB Mk.2 Review",
+    "url": "https://prosettings.net/reviews/corsair-k70-rgb-mk-2/",
+    "date": "2019-08-09"
+   },
+   {
+    "outlet": "PCGamesN",
+    "title": "Corsair K70 RGB MK.2 review",
+    "url": "https://www.pcgamesn.com/corsair-k70-rgb-mk2-review-performance",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "TweakTown",
+    "title": "Corsair K70 RGB MK.2 Mechanical Gaming Keyboard Review",
+    "url": "https://www.tweaktown.com/reviews/8824/corsair-k70-rgb-mk-2-mechanical-gaming-keyboard-review/index.html",
+    "date": "2018-12-04"
+   }
+  ]
+ },
+ "razer-huntsman-mini": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "<b>60% 크기</b>라 방향키·F열·숫자패드가 없고, Fn을 누른 채 I·J·K·L로 방향키를 씁니다. 스위치는 레이저 광학 클릭(보라)과 리니어(빨강, 2세대) 두 가지입니다. 톰스하드웨어 기준 클릭 45g·리니어 40g이고 리니어 작동점은 1.2mm입니다. 클릭 작동점은 같은 기사 안에서 1.5mm와 1.0mm로 다르게 적혀 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "더블샷 PBT 키캡, 떼어 낼 수 있는 USB-C 꼰 케이블, 온보드 프로필 5개입니다. 출시가는 톰스하드웨어 120~130달러(스위치에 따라), 윈도우 센트럴 '클릭 120달러·리니어 130달러'이고, 윈도우 센트럴 사양표는 1,000Hz·알루미늄 몸체로 적었습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "톰스하드웨어(2020-08-17 갱신, 처음 7-14)는 에디터스 초이스를 줬지만 '값에 비해 튼튼한 느낌이 아니다', '방향키가 없다'를 단점으로 들었습니다. PC 게이머(2020-08-12)는 <b>80점</b>으로 '반응 좋은 광학 스위치', '훌륭한 게이밍 보드'라면서도 '일상용으로는 대체로 비실용적인 크기', '훨씬 작은 보드에 큰돈'이라고 했습니다. 윈도우 센트럴의 단점은 '비싸다', '손목 받침이 없다'입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "헌츠맨 미니 기록은 <b>79명</b>입니다. 키보드 기록 비율은 2020년 0.7% → 2021년 2.2% → 2023년 2.6% → 2024년 1.0% → 2025년 1.9% → 2026년 1.2%로, 한 번 크게 떴다 사라지지 않고 꾸준합니다. 2024년 12월 이후 확인 기록은 16건으로 키보드 965명 중 <b>7위</b>입니다(2026-12-23 집계).",
+   "게임별로는 발로란트 26 · <b>레식 20</b> · CS 17 · 에이펙스 7명입니다. 최근 2년만 보면 레식 키보드 기록 93명 중 4명(4위), 발로란트 217명 중 6명(6위)이고, 두 게임 모두 1~3위는 우팅 자석 키보드입니다. 같은 회사 후속 <a href='/gear/razer-huntsman-v3-pro-mini/'>헌츠맨 V3 프로 미니</a>는 2024년 12월 이후 14건으로 거의 같습니다. 한국 선수 기록은 없습니다."
+  ],
+  "skip": [
+   "방향키·F열을 자주 쓴다면: Fn 조합이 매번 필요합니다. 톰스하드웨어도 '방향키 없음'을 단점으로 적었습니다.",
+   "60% 크기 중 요즘 프로가 가장 많이 쓰는 것을 원하면: 2024년 12월 이후 60% 기록 1위는 <a href='/gear/wooting-60he/'>우팅 60HE</a>(122건)입니다.",
+   "단단한 만듦새를 중요하게 본다면: 톰스하드웨어 단점이 '값에 비해 튼튼한 느낌이 아니다'였습니다.",
+   "타건 소리가 신경 쓰이는 곳이라면: 클릭(보라) 판은 소리가 나는 스위치입니다. 리니어(빨강) 판인지 옵션을 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer Huntsman Mini Review: 60% Gaming Keyboard With Optical Switches",
+    "url": "https://www.tomshardware.com/reviews/razer-huntsman-mini",
+    "date": "2020-08-17"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Razer Huntsman Mini review",
+    "url": "https://www.pcgamer.com/razer-huntsman-mini-gaming-keyboard",
+    "date": "2020-08-12"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "Razer Huntsman Mini review: A tiny but efficient minimalist keyboard",
+    "url": "https://www.windowscentral.com/razer-huntsman-mini-review",
+    "date": "2020-10-22 갱신"
+   }
+  ]
+ },
+ "hyperx-alloy-origins": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "숫자패드까지 있는 풀사이즈인데도 테두리를 줄여 작은 편입니다. 톰스하드웨어 사양은 <b>442.5×132.5×36.4mm · 1,075g</b>, 알루미늄 윗판·아랫판, 떼어 낼 수 있는 1.8m USB-C 꼰 케이블, ABS 키캡, 뒷발 2단(높이 3단계), 온보드 프로필 3개, 출시가 110달러(109.99달러)입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "스위치는 하이퍼엑스 레드(리니어)·아쿠아(택타일)·블루(클릭)입니다. 작동점 1.8mm·총 이동 3.8mm이고, 힘은 레드 45g·블루 50g(톰스하드웨어), 아쿠아 45g(PC월드)입니다. 2019년 톰스가이드 리뷰 때는 레드만 팔렸습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "톰스가이드(2019-11-04)는 '기능이 가장 많진 않지만 값에 비해 많이 담았다'고 했고, 단점은 '불편한 소프트웨어(당시 베타)', '미디어 바 없음', '매크로·키 재설정 불가(리뷰 당시)'였습니다. 톰스하드웨어(2020-10-05 갱신)는 에디터스 초이스를 주면서도 '<b>전용 미디어·매크로 키 없음</b>', '1.8mm 작동점은 기능이라기보다 눈속임처럼 느껴진다', 'USB 패스스루 없음', '조금 비싸다'를 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "PC월드(2020-06-19)는 아쿠아 스위치를 '의외로 쾌적하다'고 했지만 '고급 기능이 적은 키보드치고는 추가 비용을 낼 만큼은 아닐 수 있다'고 결론 냈습니다. 단점은 '다른 Alloy 모델보다 비쌈', '미디어 키·손목 받침 없음', 'PBT 키캡 교체가 손이 많이 감'입니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "Alloy Origins(풀사이즈) 기록은 <b>90명</b>입니다. 키보드 기록 비율이 2021년 1.9% → <b>2024년 3.7%</b>로 오히려 늘다가 2025년 1.0% → 2026년 0.3%로 줄었습니다. 2024년 12월 이후 확인 기록은 8건(키보드 965명 중 20위)입니다(2026-12-23 집계).",
+   "게임별로는 <b>CS 58</b> · 발로란트 21 · osu! 5명으로 CS에 몰려 있습니다. 같은 계열 텐키리스 <a href='/gear/hyperx-alloy-origins-core/'>Origins Core</a>는 65명, 60%판은 16명입니다. 최근 2년 CS 키보드 기록 204명 중에서는 3명이고 1위는 로지텍 PRO X TKL RAPID(15명)입니다. 한국 선수 기록은 없습니다."
+  ],
+  "skip": [
+   "전용 미디어 키가 꼭 있어야 한다면: 세 리뷰 모두 없다는 점을 단점으로 들었습니다.",
+   "마우스 자리가 좁다면: 숫자패드를 뺀 <a href='/gear/hyperx-alloy-origins-core/'>Alloy Origins Core</a>(톰스하드웨어 당시 90달러)나 <a href='/gear/hyperx-alloy-origins-60/'>Alloy Origins 60</a>을 보세요.",
+   "빠른 입력(래피드 트리거)을 원하면: 최근 2년 CS 키보드 기록 1위는 <a href='/gear/logitech-pro-x-tkl-rapid/'>로지텍 PRO X TKL RAPID</a>입니다.",
+   "키캡 감촉을 중요하게 본다면: 기본은 ABS 키캡입니다. PBT로 바꾸려면 따로 사야 합니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Guide",
+    "title": "HyperX Alloy Origins Review",
+    "url": "https://tomsguide.com/reviews/hyperx-alloy-origins",
+    "date": "2019-11-04"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "HyperX Alloy Origins Mechanical Gaming Keyboard Review: Slick Simplicity (Updated)",
+    "url": "https://www.tomshardware.com/reviews/hyperx-alloy-origins-mechanical-gaming-keyboard,6373.html",
+    "date": "2020-10-05 갱신"
+   },
+   {
+    "outlet": "PCWorld",
+    "title": "HyperX Alloy Origins gaming keyboard review",
+    "url": "https://www.pcworld.com/article/3546294/hyperx-alloy-origins-gaming-keyboard-review.html",
+    "date": "2020-06-19"
+   }
+  ]
+ },
+ "zowie-ec2-a": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "2015년 1월 소프트페디아 발표 기사: 조위는 <b>EC1-A와 EC2-A를 함께 내놓았고</b> '겉모양만 다르고 사양은 같다'고 했습니다. 아바고 3310 센서(가속·보정 없음), DPI 400/800/1600/3200, 125/500/1000Hz, 버튼 5개, 24단 휠, 2m 케이블, 드라이버 없이 꽂아 쓰는 방식입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "무게와 크기는 출처마다 조금 다릅니다. 프로세팅스 사양표는 92g(본문은 '약 90g'), 테크포게이머스는 케이블 빼고 <b>93g</b>, 61×120×40mm(폭×길이×높이)입니다. DPI 버튼 위치도 프로세팅스는 바닥, 테크포게이머스는 오른쪽 옆으로 엇갈려 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2018-03-31)는 <b>4.5/5</b>로 '손에 쥐어 본 가장 좋은 모양 중 하나'라고 했고, 단점은 '시끄러운 휠', '물렁한 사이드 버튼'입니다. 테크포게이머스는 8/10을 주고 단점으로 '전용 프로그램·RGB 없음', 'DPI 단계가 적음', '온보드 메모리 없음'을 꼽았습니다.",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "EC2-A 기록은 <b>134명</b>입니다(표기 9가지를 합산). 마우스 기록 비율이 2017년 17.8% → 2018년 8.6% → 2020년 5.3% → 2021년 1.1% → 2024년 0.6%로 줄었고, 2025·2026년 확인 기록은 없습니다. 마지막 기록은 2024년 8월 CS 선수 Kamion입니다(2026-12-23 집계).",
+   "게임별로는 <b>CS 76</b> · 오버워치 16 · 레식 14 · 발로란트 11명입니다. 한국 선수는 Luffy(오버워치, 2018년 기록)와 <a href='/osu/reol/'>Reol</a>(osu!, 2023년 12월 기록) 두 명입니다. 2024년 12월 이후 EC2 이름으로 확인된 기록은 무선판뿐입니다(EC2-DW 6건·EC2-CW 5건)."
+  ],
+  "skip": [
+   "지금 새로 산다면: EC2-A는 2015년 판입니다. 같은 EC2 이름의 무선판 <a href='/gear/zowie-ec2-cw/'>EC2-CW</a>나 <a href='/gear/zowie-ec2-dw/'>EC2-DW</a>, 유선판 <a href='/gear/zowie-ec2-c/'>EC2-C</a>와 사양을 비교해 보세요.",
+   "가벼운 마우스를 원하면: 리뷰 기준 92~93g입니다. 2024년 12월 이후 프로 기록 1위인 <a href='/gear/logitech-g-pro-x-superlight-2/'>지슈라2</a>는 60g대입니다.",
+   "왼손잡이라면: EC 시리즈는 오른손 전용입니다(<a href='/gear/zowie-ec2/'>EC2</a> 페이지의 조위 공식 사양 참고).",
+   "버튼·매크로를 프로그램으로 바꾸고 싶다면: 드라이버가 없는 방식이라 리뷰도 '전용 프로그램 없음'을 단점으로 들었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Softpedia",
+    "title": "Zowie Releases Two Gaming Mice Powered by Avago Sensor",
+    "url": "https://news.softpedia.com/news/Zowie-Releases-Two-Gaming-Mice-Powered-by-Avago-Sensor-470234.shtml",
+    "date": "2015-01-16"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Zowie EC2-A Review",
+    "url": "https://prosettings.net/reviews/zowie-ec2-a/",
+    "date": "2018-03-31"
+   },
+   {
+    "outlet": "Tech4Gamers",
+    "title": "BenQ ZOWIE EC2-A Review",
+    "url": "https://tech4gamers.com/benq-zowie-ec2-a-e-sports-gaming-mouse-review",
+    "date": "2024-02-05"
+   }
+  ]
+ },
+ "logitech-g740": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "로지텍 공식 판매 페이지: <b>5mm 두께</b>, '마우스 발에 딱 맞는 저항(적당한 마찰)', 밀리거나 말리지 않게 하는 고무 바닥, 값 34.99달러입니다. 공식 페이지 글에는 크기가 없어 B&H 사양표를 보면 460×400×5mm입니다(B&H 판매가 39.99달러).",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2022-12-09)는 <b>3/5</b>를 주고 '표면은 G640·G840과 다르지 않다'고 했습니다. 그런데도 G740은 '컨트롤 쪽'으로 분류했고, 정지 마찰은 높고 이동 마찰은 중간, '미세 조정에서는 꽉 잡아 주고 크게 휘두를 때는 조금 풀어 준다'고 적었습니다. 폼은 '꽤 단단'합니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "장점은 '두꺼워서 책상의 굴곡을 대부분 덮는다', 단점은 '<b>완전히 평평해지기까지 시간이 걸린다</b>'입니다. 두꺼운 패드가 싫으면 G640(넓은 것은 G840)을 보라고 권했습니다. 테두리 박음질은 같은 리뷰 안에서 사양표 '있음', 본문 '없음'으로 엇갈립니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "G740 기록은 <b>43명</b>으로 G640(541명)보다 훨씬 적지만 방향이 반대입니다. 패드 기록 비율이 2023년 1.6% → 2024년 2.5% → 2025년 2.2% → 2026년 1.1%이고, 2024년 12월 이후 확인 기록은 16건으로 패드 796명 중 <b>8위</b>입니다(2026-12-23 집계). 가장 최근 기록은 2026년 12월 CS 선수 Spidergum입니다.",
+   "43명 중 <b>CS가 30명</b>입니다. 2024년 12월 이후 CS 패드 기록 211건에서 G740은 12건으로 G640(12건)과 함께 QcK Heavy(29건) 다음 공동 2위입니다. CS에서 두꺼운 패드(QcK Heavy 6mm, G740 5mm)가 위쪽을 차지한 셈입니다. 한국 선수 기록은 MinGoran 1명입니다."
+  ],
+  "skip": [
+   "빠르게 미끄러지는 패드를 원하면: 리뷰는 G740을 컨트롤 쪽으로 봤습니다. 빠른 쪽은 <a href='/gear/artisan-raiden-mid/'>아티산 라이덴</a>입니다.",
+   "얇은 패드에 익숙하다면: 같은 표면의 3mm판 <a href='/gear/logitech-g640/'>G640</a>이 있습니다. 키보드까지 덮으려면 <a href='/gear/logitech-g840/'>G840</a>입니다.",
+   "더 두툼한 쿠션을 원하면: CS 기록 1위 <a href='/gear/steelseries-qck-heavy/'>QcK Heavy</a>(6mm)도 같이 보세요.",
+   "받자마자 바로 써야 한다면: 리뷰 단점대로 완전히 평평해지는 데 시간이 걸립니다."
+  ],
+  "src": [
+   {
+    "outlet": "Logitech G(공식 판매 페이지)",
+    "title": "G740 Large Cloth Gaming Mouse Pad",
+    "url": "https://www.logitechg.com/en-us/shop/p/g740-large-cloth-mouse-pad",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Logitech G740 Review",
+    "url": "https://prosettings.net/reviews/logitech-g740/",
+    "date": "2022-12-09"
+   },
+   {
+    "outlet": "B&H Photo",
+    "title": "Logitech G740 Large & Thick Cloth Gaming Mouse Pad",
+    "url": "https://www.bhphotovideo.com/c/product/1745801-REG/logitech_943000804_g740_large_thick_cloth.html/overview",
+    "date": "확인 2026-12-23"
+   }
+  ]
  }
 }
