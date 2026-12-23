@@ -35,7 +35,9 @@ def story(B, x, ps, l):
     elif pk in (last, prev) and rs > 1.3 * (sum(c[y] for y in ys[:-2]) / max(1, sum(T[y] for y in ys[:-2])) * 100): tag = 'up'; head = "최근 2년 비중이 그 전보다 높습니다"
     else: tag = 'flat'; head = "비중이 크게 튀지 않고 꾸준히 쓰입니다"
     mx = max(sh.values()) or 1
-    bars = ''.join(f"<div style='display:grid;grid-template-columns:46px 1fr 118px;gap:10px;align-items:center;margin:7px 0'><span class='mut'>{y}</span><span style='background:var(--ln);border-radius:6px;height:14px;overflow:hidden'><i style='display:block;height:14px;border-radius:6px;background:var(--tx);width:{max(sh[y] / mx * 100, 1 if c[y] else 0):.0f}%'></i></span><span style='font-size:14px'><b>{sh[y]:.1f}%</b> <span class='mut'>({c[y]}/{T[y]}명)</span></span></div>" for y in ys)
+    # 2026-12-23 12시: 제품이 기록에 나타나기 전 해(0.0%, 0/N명) 줄은 정보가 없어 표에서 뺀다(240쪽에 같은 줄이 반복되던 것). 남는 해가 2개 미만이면 그대로 둔다.
+    show = [y for y in ys if y >= first] if len([y for y in ys if y >= first]) >= 2 else ys
+    bars = ''.join(f"<div style='display:grid;grid-template-columns:46px 1fr 118px;gap:10px;align-items:center;margin:7px 0'><span class='mut'>{y}</span><span style='background:var(--ln);border-radius:6px;height:14px;overflow:hidden'><i style='display:block;height:14px;border-radius:6px;background:var(--tx);width:{max(sh[y] / mx * 100, 1 if c[y] else 0):.0f}%'></i></span><span style='font-size:14px'><b>{sh[y]:.1f}%</b> <span class='mut'>({c[y]}/{T[y]}명)</span></span></div>" for y in show)
     out.append(f"<p>{l} 기록이 있는 프로를 확인된 해별로 나눠, 그해 사람들 가운데 {name}을(를) 쓴 비율을 구했습니다. <b>{E(head)}.</b></p>{bars}")
     # 자리를 이어받은 제품
     older = [y for y in ys if y <= pk][-1:]
@@ -73,7 +75,7 @@ def story(B, x, ps, l):
     if best and best[0] >= 1.5:
         r, v, m, base, k2, n = best; same = nm[me].split()[0].lower() == n.split()[0].lower()
         out.append(f"<p>같이 쓰는 {B.SLOT_KO[k2]} 가운데 눈에 띄는 것은 {B.glink(n)}입니다. 이 제품 사용자 {m}명 중 {v}명({v / m * 100:.0f}%)이 함께 써서, 같은 해에 확인된 프로 평균({base * 100:.0f}%)보다 {r:.1f}배 많습니다.{' 같은 브랜드로 맞춘 사람이 많은 조합입니다.' if same else ''}</p>")
-    out.append(f"<p class='note'>프로장비노트 자체 집계 · 선수마다 마지막으로 확인된 기록 1건을 그해에 넣었습니다. {last}년은 {B.TODAY[5:7].lstrip('0')}월까지입니다. 판매량이나 성능 순위가 아닙니다.</p>")
+    out.append(f"<p class='note'>프로장비노트 자체 집계 · 선수마다 마지막으로 확인된 기록 1건을 그해에 넣었습니다. {last}년은 {B.TODAY[5:7].lstrip('0')}월까지입니다{f'. {show[0]}년 전 확인 기록에는 이 제품이 없습니다' if show[0] != ys[0] else ''}. 판매량이나 성능 순위가 아닙니다.</p>")
     short = {'down': f"{pk}년 {sh[pk]:.0f}% → 최근 2년 {rs:.0f}%로 줄어드는 중", 'up': f"최근 2년 {rs:.1f}%로 늘어나는 중", 'new': f"{first}년부터 나타나 최근 2년 {rs:.1f}%", 'flat': f"최근 2년 {rs:.1f}%로 꾸준한 편", 'few': f"최근 2년 확인된 사용자 {recent}명"}[tag]
     STAT[tag] += 1
     return f"<section class='sec' id='story'><div class='sec-h'><div><h2>{E(x['name'])}, 지금도 많이 쓸까 — 연도별 사용 비율</h2><p>{E(short)}</p></div></div>" + ''.join(out) + "</section>", short
