@@ -123,7 +123,7 @@
   ]
  },
  "valorant:flashback": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "DRX 아카데미에서 성장한 선수로, 개인 사정으로 몇 차례 쉬었다가 2025년 7월 VCT 퍼시픽 스테이지 2를 앞두고 세 번째로 1군에 돌아왔습니다.",
@@ -149,7 +149,8 @@
   "take": [
    "우리 기록의 감도는 DPI 400 · 0.37, eDPI 148로 발로란트 프로 775명 가운데 이보다 느린 사람은 4%뿐입니다. 발로란트 회전값으로 계산하면 화면 한 바퀴에 마우스를 약 88cm 움직여야 하는, 팔 전체를 쓰는 감도입니다.",
    "<b>장점으로 볼 수 있는 점:</b> 손이 조금 흔들려도 조준점이 거의 안 움직여 머리 높이에 고정한 채 기다리는 각 잡기에 유리합니다. 공식 무게 54g의 Razer Viper V3 Pro(발로란트 프로 중 이보다 가벼운 마우스는 3%)와 묶으면 팔을 크게 움직이는 부담이 줄어듭니다.",
-   "<b>단점으로 볼 수 있는 점:</b> 뒤나 옆에서 나온 적에게 몸을 돌리려면 큰 패드와 넓은 책상이 필요하고, 빠르게 돌아보는 상황에서는 반응이 늦어지기 쉽습니다. 기록에도 주의할 점이 있습니다. 감도 표에는 Viper V2 Pro, 장비 표에는 Viper V3 Pro(겐가 에디션)로 두 표가 서로 다르고, 둘 다 은퇴 전 기록입니다."
+   "<b>단점으로 볼 수 있는 점:</b> 뒤나 옆에서 나온 적에게 몸을 돌리려면 큰 패드와 넓은 책상이 필요하고, 빠르게 돌아보는 상황에서는 반응이 늦어지기 쉽습니다. 기록에도 주의할 점이 있습니다. 감도 표에는 Viper V2 Pro, 장비 표에는 Viper V3 Pro(겐가 에디션)로 두 표가 서로 다르고, 둘 다 은퇴 전 기록입니다.",
+   "은퇴 뒤 기록인 프로세팅스 2026-11-30 갱신본에서는 감도가 400 DPI × 0.35(eDPI 140)로 조금 더 느려졌고 폴링은 4,000Hz입니다. 2024년 12월 이후 발로란트 감도 기록 179명 중 eDPI 140보다 느린 사람은 10명뿐입니다(2026-12-24 집계)."
   ],
   "src": [
    {
@@ -163,8 +164,52 @@
     "title": "Flashback retires, DRX confirm Hermes as his replacement",
     "url": "https://www.sheepesports.com/us/articles/flashback-retires-drx-confirm-hermes-as-his-replacement/en",
     "date": "2026-01-08"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Flashback VALORANT Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/flashback/",
+    "date": "2026-11-30 갱신"
    }
-  ]
+  ],
+  "oldgear": true,
+  "now": {
+   "date": "2026-11-30",
+   "src": 3,
+   "items": [
+    [
+     "mouse",
+     "Razer Viper V2 Pro",
+     "블랙 · 2026-11-30부터 (그 전 펄사 X2 크레이지라이트, 2026-09-08부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE",
+     "블랙 · 2025-07-30부터 (그 전 레이저 헌츠맨 V3 프로 미니)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK Performance Speed",
+     "2026-09-08부터 (그 전 스테디 위너스 HAVOC, 2025-11-12부터)"
+    ],
+    [
+     "headset",
+     "Razer BlackShark V2 Pro",
+     "화이트 · 2024-10-07부터"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "2024-10-07부터 (그 전 XL2546S)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "0.35",
+    "hz": "4,000Hz"
+   },
+   "note": "2026년 1월 은퇴한 선수라 지금도 이 장비를 쓴다고 단정할 수 없고, 프로세팅스가 마지막으로 확인한 목록으로 보는 것이 맞습니다. 2024년 2월 이후 마우스 기록 8번 중 7번이 레이저(바이퍼 V2 프로·V3 프로·바실리스크 V3 프로)였고, 같은 기간 패드는 12번 바뀌었습니다."
+  }
  },
  "overwatch:mag": {
   "checked": "2026-12-23",
@@ -1969,6 +2014,131 @@
     "hz": "8,000Hz"
    },
    "note": "이 출처의 마지막 갱신은 2026년 2월이라 그 뒤 바뀐 장비는 반영되지 않았을 수 있습니다."
+  }
+ },
+ "valorant:oxy": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "미국 듀얼리스트로, 프로세팅스는 생일을 <b>2005년 4월 30일</b>로 적었습니다. 나이는 기사마다 달라 2026년 11월 3일 게임리브는 '21세', 같은 날 닷 이스포츠는 '19세'라고 썼습니다(생일 기준으로는 21세). VLR 요원 표에서는 <b>네온 86%</b>(19판)로 거의 한 요원만 했고, 웨이레이 9%·요루 5%가 뒤를 잇습니다.",
+    [
+     1,
+     3,
+     4,
+     6
+    ]
+   ],
+   [
+    "VLR 기준 Vireo.pro·Moon Raccoons·YFP·Dark Ratio를 거쳐 2022년 12월 <b>G2 이스포츠</b>, 2023년 9월 <b>클라우드9</b>로 옮겼습니다. G2에서 2023년 3월 VCL 북미 미드시즌 페이스오프 2위, 클라우드9에서 2023년 10월 TEN 발로란트 글로벌 인비테이셔널 우승을 했습니다.",
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   [
+    "게임리브는 2025년 VCT 아메리카스 스테이지 2에서 클라우드9이 4위였고, 그해 8월 그가 스테이지 2 전 세계 평균 전투 점수(ACS) 1위(287.5)였다고 적었습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "2026년 11월 2일 <b>센티널즈</b>가 X로 영입을 발표했습니다. VLR 기사는 그가 클라우드9에서 세 시즌을 마친 최장 재직 선수였고, JonahP·Jerrwin과 헤어진 센티널즈의 남은 한 자리를 채웠다고 썼습니다. 게임리브는 Jerrwin이 맡던 주 듀얼리스트 자리를 이어받을 것으로 봤고, 계약 기간은 세 기사 모두 밝히지 않았습니다. VLR의 가장 최근 경기는 2026년 12월 20일 SEN 시티 클래식 4강, 프나틱에 1:2 패배입니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "총상금은 VLR 17,329달러, 이스포츠 어닝스 8,229.98달러(6개 대회)로 크게 다릅니다. 이스포츠 어닝스에는 2023·2024년 기록만 있어 2025년 이후 대회가 빠진 것으로 보입니다.",
+    [
+     1,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 하드웨어 2026-06-22, 감도 2025-04-01 기록이라 마우스가 라무주 마야 X입니다. 프로세팅스로는 그 뒤 <b>레이저 바이퍼 미니(2026-02-09)</b>, <b>Pwnage 트리니티 CF(2026-12-07)</b>로 두 번 바뀌었습니다. 키보드도 우팅 60HE+ → ROG 팔시온 에이스 75 HE(2026-04) → 우팅 80HE(2026-10) → 다시 팔시온 에이스 75 HE(2026-11)로 오갔습니다. 2024년 9월 이후 마우스 기록만 5번이라, 지금 마우스를 '오래 정착한 선택'으로 보기는 이릅니다.",
+   "감도는 두 출처 모두 800 DPI × 0.23(eDPI 184)이고 폴링만 1,000Hz(리퀴피디아 2025-04)와 8,000Hz(프로세팅스)로 다릅니다. eDPI 184는 2024년 12월 이후 발로란트 감도 기록 179명의 중앙값 224보다 느린 쪽(더 느린 사람 46명)이고, 8,000Hz는 폴링이 적힌 169명 중 15명만 씁니다.",
+   "지금 장비 가운데 다른 발로란트 프로에게도 흔한 것은 <b>모니터 조위 XL2566X+</b>(2024년 12월 이후 모니터 기록 198명 중 22명)뿐입니다. 헤드셋 ROG 델타 II는 206명 중 3명, 트리니티 CF는 마우스 221명 중 1명이라 드문 조합입니다(2026-12-24 집계, 리퀴피디아 기준이라 OXY 본인의 새 장비는 아직 반영 안 됨)."
+  ],
+  "src": [
+   {
+    "outlet": "VLR.gg",
+    "title": "OXY — player profile",
+    "url": "https://vlr.gg/player/18796/oxy",
+    "date": "2026-12-24 확인"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "A SENsational pickup: OXY joins Sentinels",
+    "url": "https://www.vlr.gg/783489/a-sensational-pickup-oxy-joins-sentinels",
+    "date": "2026-11-02"
+   },
+   {
+    "outlet": "GameRiv",
+    "title": "Sentinels Officially Signs OXY to VALORANT Roster Ahead of VCT 2027",
+    "url": "https://gameriv.com/sentinels-officially-signs-oxy-to-valorant-roster-ahead-of-vct-2027/",
+    "date": "2026-11-03"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Sentinels officially sign OXY to their VCT Americas roster",
+    "url": "https://dotesports.com/valorant/news/sentinels-oxy-official",
+    "date": "2026-11-03"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Francis \"OXY\" Hoang - VALORANT Player",
+    "url": "https://esportsearnings.com/players/128944-oxy-francis-hoang",
+    "date": "2026-12-24 확인"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "OXY VALORANT Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/oxy/",
+    "date": "2026-12-18 갱신"
+   }
+  ],
+  "now": {
+   "date": "2026-12-18",
+   "src": 6,
+   "items": [
+    [
+     "mouse",
+     "Pwnage Trinity CF",
+     "2026-12-07부터 (그 전 레이저 바이퍼 미니, 2026-02-09부터)"
+    ],
+    [
+     "keyboard",
+     "ASUS ROG Falchion Ace 75 HE",
+     "블랙 · 2026-11-23부터 (그 전 우팅 80HE, 2026-10-19부터)"
+    ],
+    [
+     "pad",
+     "ZOWIE H-SR-SE BLUE II",
+     "2025-08-25부터 (그 전 G-SR-SE Bi)"
+    ],
+    [
+     "headset",
+     "ASUS ROG Delta II",
+     "블랙 · 2026-04-14부터 (그 전 젠하이저 PC38X)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566X+",
+     "2025-05-26부터"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.23",
+    "hz": "8,000Hz"
+   },
+   "note": "이 목록에는 2026년 4월부터 쓰던 팔시온 에이스 75 HE를 10월에 우팅 80HE로 바꿨다가 11월에 되돌린 기록도 있습니다."
   }
  }
 }
