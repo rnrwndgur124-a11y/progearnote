@@ -1107,11 +1107,11 @@ def player_page(p, by_mouse, teammates):
     if len(mine) >= 2:
         for q in PAGES_LIST:
             if q is p: continue
-            m = sum(1 for k, v in mine.items() if k in q['gear'] and norm(q['gear'][k]['full']) == v)
-            if m >= 2: sim.append((m, q['kr'] == p['kr'], q))
-        sim.sort(key=lambda x: (-x[0], not x[1], x[2]['id'].lower()))
-    sim_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])}와(과) 세팅이 비슷한 프로</h2><p>장비가 2개 이상 똑같은 선수 {len(sim)}명</p></div></div><div class='grid'>"
-                + ''.join(pcard(q, f"{m}개 같음 · {GAMES[q['game']]}") for m, _, q in sim[:12]) + "</div></section>") if sim else ''
+            _sm = [SLOT_KO[k] for k, v in mine.items() if k in q['gear'] and norm(q['gear'][k]['full']) == v]; m = len(_sm)
+            if m >= 3 or (m == 2 and q['game'] == p['game']): sim.append((m, q['kr'] == p['kr'], q, '·'.join(_sm)))   # 다른 게임에서 2개만 같은 선수는 우연이라 뺀다
+        sim.sort(key=lambda x: (-x[0], x[2]['game'] != p['game'], not x[1], x[2]['id'].lower()))
+    sim_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])}와(과) 세팅이 비슷한 프로</h2><p>같은 게임에서 2개, 다른 게임에서 3개 이상 겹치는 선수 {len(sim)}명</p></div></div><div class='grid'>"
+                + ''.join(pcard(q, f"{w} 같음 · {GAMES[q['game']]}") for m, _, q, w in sim[:6]) + "</div></section>") if sim else ''
     same_game = [q for q in PAGES_LIST if q['game'] == p['game']]
     i_ = same_game.index(p)
     pv_, nx_ = same_game[i_ - 1], same_game[(i_ + 1) % len(same_game)]
@@ -1248,7 +1248,7 @@ def player_page(p, by_mouse, teammates):
 <main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{facts_html(p)}{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
-{sim_html}{same_html}{tm_html}{faq_html}
+{sim_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
 var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textContent=on?'★ 즐겨찾기 중 · 장비 바뀌면 첫 화면에 알려 드려요':'☆ 즐겨찾기 · 장비 바뀌면 알려 줘요';b.style.background=on?'rgba(255,77,90,.18)':'transparent'}}
@@ -1624,10 +1624,7 @@ def product_page(x, pages_set, all_ps):
     pair = {}
     for k2, l2 in SLOTS:
         if k2 == k: continue
-        c = collections.Counter()
-        for p in users:
-            g = p['gear'].get(k2)
-            if g and g['full']: c[g['full']] += 1
+        c = gear_counts(users, k2)   # 표기(대소문자 등)만 다른 같은 제품을 합쳐서 센다
         if c: pair[l2] = c.most_common(3)
     pair_html = ''.join(f"<div class='panel'><h3>{ICON[k2]}{l2}</h3>" + ''.join(f"<div class='ri'><span class='n'>{i}</span><span class='t'>{glink(n)}</span><span class='c'>{v}명</span></div>" for i, (n, v) in enumerate(pair[l2], 1)) + "</div>" for k2, l2 in SLOTS if l2 in pair)
     games_txt = ', '.join(f"{GAMES[g]} {v}명" for g, v in by_game.most_common())
@@ -1642,10 +1639,10 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2><p>{esc(games_txt)}</p></div></div>
+<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
-<section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:60]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
-{f"<p class='note' style='margin-top:14px'>그 밖에 {len(users) - len(shown[:60])}명이 더 있습니다. 게임별 페이지에서 확인하세요.</p>" if len(users) > 60 else ''}</section>
+<section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:12]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
+{f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
     _hasspec = bool(MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or KBSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())))
@@ -1863,7 +1860,7 @@ def _brand_slot_rank(all_ps, k, b):
 def _bstat(b, ul, all_ps):
     out = []
     for k, l in SLOTS:
-        cc = collections.Counter(p['gear'][k]['full'] for p in ul if p['gear'].get(k) and p['gear'][k].get('full', '').lower().startswith(b.lower()))
+        cc = collections.Counter({n: v for n, v in gear_counts(ul, k).items() if n.lower().startswith(b.lower())})
         if not cc: continue
         r = _brand_slot_rank(all_ps, k, b)
         out.append((k, l, cc, r))
