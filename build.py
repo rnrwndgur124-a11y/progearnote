@@ -544,6 +544,9 @@ def buy(full, small=False):
             return f'<a class="{cls}" href="{esc(c["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 {won(c["p"])} · 쿠팡<span aria-hidden="true">↗</span></a>'
         return (f'<div class="cpp"><b>{won(c["p"])}</b>{"<span class=rk>🚀 로켓배송</span>" if c.get("r") else ""}<small>{d} 쿠팡 조회가 · 바뀔 수 있음</small></div>'
                 f'<a class="{cls}" href="{esc(c["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격·재고 확인<span aria-hidden="true">↗</span></a>')
+    sc = SUCC_OF.get(norm(full)) if small else None   # 같은 판이 쿠팡에 없으면 검색(엉뚱한 상품이 섞임) 대신 확인된 후속 모델로, 후속이라고 밝힌다(2026-12-23)
+    if sc and cp(sc) and norm(sc) not in DISCONTINUED:
+        return f'<a class="{cls}" href="{esc(cp(sc)["u"])}" target="_blank" rel="sponsored nofollow noopener">🛒 후속 {esc(prod_ko(sc))} {won(cp(sc)["p"])}<span aria-hidden="true">↗</span></a>'
     return f'<a class="{cls}" href="{esc(u)}" target="_blank" rel="sponsored nofollow noopener">🛒 쿠팡에서 가격 확인<span aria-hidden="true">↗</span></a>'
 
 def buy_card(full):
@@ -558,6 +561,7 @@ def buy_card(full):
             f'<span class="cpd">{"🚀 로켓배송 · " if c.get("r") else ""}{d} 쿠팡 조회가 · 바뀔 수 있음</span>'
             f'<span class="cpb">쿠팡에서 가격·재고 확인 ↗</span></span></a>')
 
+SUCC_OF = {}
 def succ_card(nm, x):
     """판매(2026-12-23 05시): 손글 분석(product_facts)에 후속 모델(succ)이 적힌 제품이고, 이 판은 쿠팡 API에서 같은 상품을 못 찾아 검색 링크(엉뚱한 상품이 섞임)만 있을 때
     → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
@@ -1307,7 +1311,7 @@ def game_page(gk, ps):
 {game_guides(ps)}<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>활동 중인 해외 선수</h2><p>{len(act)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in act)}</div></section></main>"""
     path = f"{ROOT}{GAME_SHORT[gk]}/"
-    write(path, shell(f"{g} 프로 선수 장비 모음 — 마우스·키보드·모니터 순위 ({SITE})", f"{g} 프로게이머 {tot}명이 쓰는 마우스·키보드·마우스패드·헤드셋·모니터와 가장 많이 쓰는 장비 순위. 한국 선수 {len(kr)}명.", path, body))
+    write(path, shell(f"{GAME_SEARCH.get(gk, g)} 프로 장비 모음 — 마우스·키보드·패드 순위와 선수별 감도 ({SITE})", f"{g} 프로게이머 {tot}명이 쓰는 마우스·키보드·마우스패드·헤드셋·모니터와 가장 많이 쓰는 장비 순위. 한국 선수 {len(kr)}명.", path, body))
 
 SEARCH_SVG = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
@@ -1482,7 +1486,7 @@ q.addEventListener('input',async()=>{{const v=q.value.trim().toLowerCase();if(!v
 const m=d.filter(x=>(x[1]+' '+x[2]+' '+x[3]).toLowerCase().includes(v)).slice(0,10);
 out.innerHTML=m.length?m.map(x=>`<a href="${{R+x[0]}}"><b>${{e(x[1])}}</b>${{x[3]?' <span style=color:#8d93a0>'+e(x[3])+'</span>':''}}<span class="sub" style="color:#8d93a0">${{e(x[4])}}${{x[5]?' · '+e(x[5]):''}}</span></a>`).join(''):'<a><span style="color:#8d93a0">아직 없는 선수예요</span></a>';}});}}
 </script>"""
-    write(ROOT, shell(f"프로 감도·장비 모음 — 발로란트·오버워치·CS2·배그 프로게이머 ({SITE})", f"프로게이머 {tot:,}명이 쓰는 마우스·키보드·모니터와 감도(DPI·eDPI)를 출처·날짜와 함께 모은 사이트. 게임별 프로 감도 중앙값, 장비 순위, 한국 선수 장비, 내 감도와 프로 비교.", ROOT, body,
+    write(ROOT, shell(f"프로게이머 장비 사이트 {SITE} — 발로란트·오버워치·배그·롤 프로 장비와 감도", f"프로게이머 {tot:,}명이 쓰는 마우스·키보드·모니터와 감도(DPI·eDPI)를 출처·날짜와 함께 모은 사이트. 게임별 프로 감도 중앙값, 장비 순위, 한국 선수 장비, 내 감도와 프로 비교.", ROOT, body,
         ld={"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE, "inLanguage": "ko"}))
 
 def sens_page(ps=()):
@@ -1740,8 +1744,9 @@ def best_page(k, all_ps):
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
 
+import slot_pick
 def game_slot_page(gk, k, ps):
-    g, l = GAMES[gk], SLOT_KO[k]; path = f"{ROOT}{GAME_SHORT[gk]}/{k}/"
+    g, l = GAMES[gk], SLOT_KO[k]; gs = GAME_SEARCH.get(gk, g); path = f"{ROOT}{GAME_SHORT[gk]}/{k}/"
     c = gear_counts(ps, k); tot = sum(1 for p in ps if k in p['gear'])
     if tot < 10: return None
     top = c.most_common(3)
@@ -1757,13 +1762,19 @@ def game_slot_page(gk, k, ps):
     qas = [(f"{g} 프로들이 가장 많이 쓰는 {l}는?", f"{tot}명 기준 1위 {top[0][0]}({top[0][1]}명)" + (f", 2위 {top[1][0]}({top[1][1]}명)" if len(top) > 1 else '') + (f", 3위 {top[2][0]}({top[2][1]}명)" if len(top) > 2 else '') + "입니다.")]
     fh, fld = faq(qas)
     _rec = RECENT.section(sys.modules[__name__], ps, k, f"{esc(g)} 프로 {l}", 10, esc(g))
+    _fresh, _t, _rows, _out, _pr = slot_pick.picks(sys.modules[__name__], ps, k); _B = sys.modules[__name__]
+    _n1 = _rows[0] if _rows else (top[0][0], top[0][1], top[0][1] / tot * 100, 0); _k1 = slot_pick.kname(_B, _n1[0])
+    _g2 = f"{g}({'발로' if gk == 'valorant' else gs})" if gk == 'valorant' or gs not in g else g
+    _lead = (f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 {_g2} 프로 {_t}명 가운데" if _fresh else f"{_g2} 프로 {_t}명 가운데") + f" {_n1[1]}명({_n1[2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} {'공동 ' if len(_rows) > 1 and _rows[1][1] == _n1[1] else ''}1위입니다."
+    if len(_rows) > 1: _lead += f" {'공동 1위' if _rows[1][1] == _n1[1] else '2위'}는 {slot_pick.kname(_B, _rows[1][0])}({_rows[1][1]}명)입니다."
+    if _fresh: _lead += f" 예전 기록까지 모두 더하면 {tot}명입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / {l} 순위</div>
-<span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 {l} 순위</h1>
-<p class="lead">{esc(g)} 프로 선수 {tot}명이 쓰는 {l}를 많이 쓰는 순서로 정리했습니다. 1위는 {esc(top[0][0])}입니다.</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
-<main class="wrap">{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
+<span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(gs)} 프로 {l} 순위</h1>
+<p class="lead">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
+<main class="wrap">{slot_pick.section(_B, ps, k, gs, l)}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
-    title = f"{g} {l} 추천 순위 TOP 25 — 프로게이머 실제 사용 기준 ({SITE})"
-    desc = f"{g} 프로게이머 {tot}명이 쓰는 {l} 순위. 1위 {top[0][0]}" + (f", 2위 {top[1][0]}" if len(top) > 1 else '') + f". 한국 {g} 선수 {l}도 함께."
+    title = f"{gs} 프로 {l} 순위·추천{" " + TODAY[:4] if _fresh else ""} — 1위 {_k1}{f" {_n1[2]:.0f}%" if _n1[2] >= 10 else ""} ({SITE})"
+    desc = _lead + f" 많이 쓰는 것·값싼 것·요즘 늘고 있는 것으로 나눠 가격과 함께 보여 줍니다." 
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
     return path
 
@@ -3037,6 +3048,9 @@ def main():
         if m: by_mouse[norm(m)].append(p)
         if p['team']: by_team[(p['game'], p['team'])].append(p)
     build_products(ps)
+    for _v in PRODUCTS.values():
+        _s = (PRODUCT_FACTS.get(_v['slug']) or {}).get('succ')
+        if _s: SUCC_OF[norm(_v['name'])] = _s
     global PAGES_LIST, CHANGES, ALL_PS
     ALL_PS = ps
     PAGES_LIST = sorted(pages, key=lambda p: (p['game'], p['id'].lower()))

@@ -43,7 +43,7 @@ BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\
                  r'|키 캡|에 대한|전원 ?코드|윈드 ?스크린|실린더|액세서리|accessor|(?:키보드|마우스|모니터|의자|헤드셋|롤러)용(?![가-힣])')
 BAD = re.compile(BAD.pattern
                  # 2026-12-23: 드론 다리·쿨러 클립·키보드 스위치 묶음·모니터 어댑터·이어폰 변환 잰더가 본품으로 붙던 것
-                 + r'|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환')
+                 + r'|한정 콜라보|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환')
 # 정품일 수 없는 값의 상품은 카드로 달지 않는다(모조품 의심). 값은 국내 정품 시세를 확인하고 넉넉히 낮춰 잡는다.
 FLOOR = {'sm7b': 300000}   # 정품 71만~87만 원(다나와, 2026-12 확인)인데 95,240원 상품이 붙어 있었음
 def fair(key, price):
@@ -71,14 +71,27 @@ try:
 except Exception:
     pass
 
+# 쿠팡 상품명이 한글이거나 II·III 대신 2·3으로 적힌 경우(2026-12-23 판매 전략): 원래 이름으로 안 맞을 때만 바꿔서 한 번 더 본다.
+_KW = [('하야테 오츠', 'hayate otsu'), ('클라우드', 'cloud'), ('알파', 'alpha'), ('슈퍼라이트', 'superlight'), ('데스애더', 'deathadder'), ('데스에더', 'deathadder'),
+       ('바이퍼', 'viper'), ('블랙샤크', 'blackshark'), ('기간투스', 'gigantus'), ('헌츠맨', 'huntsman'), ('히엔', 'hien'), ('라이덴', 'raiden'), ('슈퍼글라이드', 'superglide'),
+       ('무선', 'wireless'), ('미니', 'mini'), ('프로', 'pro'), ('마야', 'maya'), ('맥스', 'max')]
+def _norm2(t):
+    t = t.lower()
+    for a, b in _KW: t = t.replace(a, ' ' + b + ' ')
+    return re.sub(r'(?<![a-z0-9])iii(?![a-z0-9])', '3', re.sub(r'(?<![a-z0-9])ii(?![a-z0-9])', '2', t))
+
 def match(key, name):
+    return _match(key, name) or _match(key, name, True)
+
+def _match(key, name, ko=False):
     """우리 제품명 단어가 순서대로 붙어 있고, 뒤에 다른 모델 번호(예: SUPERLIGHT 2)가 이어지지 않으며,
     부품·중고·리퍼가 아니고, 종류(마우스·헤드셋 등)가 같아야 맞는 상품으로 본다."""
     nl = name.lower().replace('새턴 프로', 'saturn pro').replace('새턴', 'saturn')   # 2026-12-23: LGG 새턴 프로가 펄사 eS 새턴 프로(한글 상품명)로 팔려 영문 단어와 맞춤
     if key.lower() in _SKIPL or BAD.search(name): return False
     _own = key.lower() + (' zowie' if 'benq' in key.lower() else '')
     if any(b in nl and b not in _own for b in ('razer', 'logitech', 'ducky', 'steelseries', 'hyperx', 'corsair', 'zowie', 'wooting', 'glorious', 'vaxee', 'pulsar', 'lamzu')): return False   # 다른 브랜드 이름이 섞이면 호환 부품
-    ts = tokens(key)
+    ts = tokens(_norm2(key) if ko else key)
+    if ko: nl = _norm2(name)
     if not ts: return False
     pat = r'(?<![0-9a-z])' + r'[\s\-_]*'.join(re.escape(t) for t in ts) + r'(?![0-9a-z+])(?![\-_][0-9a-z])(?![\s\-]*\d(?![0-9.]))'
     m = re.search(pat, nl)
@@ -99,7 +112,10 @@ def _brand(k):
     return w if re.fullmatch(r'[a-z][a-z\-]*', w) else ''   # 한글 브랜드(로지텍·조위)는 비교하지 않음
 
 # 사람이 확인한 같은 제품의 다른 표기 → 이미 맞는 상품으로 확인된 키 (2026-12-22). 단어 순서가 달라 자동 연결이 안 되는 것만.
-ALIAS = {'Artisan Ninja FX Zero Soft': 'ARTISAN ZERO', 'Artisan FX Zero Soft': 'ARTISAN ZERO', 'ARTISAN NINJA FX ZERO': 'ARTISAN ZERO',
+ALIAS = {**{k: 'Artisan Hayate Otsu V2' for k in ('Artisan Hayate Otsu', 'Artisan Hayate Otsu Soft', 'Artisan Hayate Otsu Mid', 'Artisan Hayate Otsu xsoft')},   # 첫 판은 단종, 아티산이 V2로 바꿈. 단단함은 상품 옵션에서 고른다
+         **{k: 'ARTISAN HIEN' for k in ('Artisan FX Hien', 'Artisan FX Hien Soft', 'Artisan Hien Mid', 'Artisan Hien Soft', 'Artisan Hien Soft XL', 'Artisan Hien XSoft', 'Artisan Ninja FX Hien', 'Artisan Hien FX Soft')},
+         **{k: 'ARTISAN ZERO' for k in ('Artisan Zero Soft', 'Artisan Zero FX Soft', 'Artisan Zero Mid', 'Artisan Zero Soft XL', 'Artisan Zero Xsoft', 'Artisan FX Zero Xsoft', 'Artisan Ninja FX Zero XSoft')},
+         'Artisan Ninja FX Zero Soft': 'ARTISAN ZERO', 'Artisan FX Zero Soft': 'ARTISAN ZERO', 'ARTISAN NINJA FX ZERO': 'ARTISAN ZERO',
          'ARTISAN FX ZERO': 'ARTISAN ZERO', 'Artisan Ninja FX Zero': 'ARTISAN ZERO', 'Artisan Raiden Mid': 'ARTISAN RAIDEN',
          'Artisan FX Raiden Mid': 'ARTISAN RAIDEN', 'Artisan Ninja FX Raiden Mid': 'ARTISAN RAIDEN',
          'Razer BlackShark V2 Pro': 'Razer Blackshark V2 Pro 2023'}   # V2 Pro 첫 판(2020)은 국내 판매가 끝나 지금 파는 2023년판(이름에 2023 표시)
@@ -128,23 +144,34 @@ def fill_same_model():
             OUT[k] = dict(src, via=s); n += 1
     print('같은 모델 표기 연결', n, '개')
 
+# 영문 이름으로 찾으면 엉뚱한 상품만 나오는 인기 제품: 검색만 한글로 한다(맞는지는 match가 다시 확인)
+QKO = {'ARTISAN ZERO': '아티산 FX 제로 마우스패드', 'Artisan Hayate Otsu V2': '아티산 하야테 오츠 V2 마우스패드', 'HyperX Cloud III Wireless': '하이퍼엑스 클라우드 3 무선 게이밍 헤드셋',
+       'HyperX Cloud II Wireless': '하이퍼엑스 클라우드 2 무선 게이밍 헤드셋', 'Lamzu Maya X': '람주 마야 X 무선 마우스', 'Logitech G640': '로지텍 G640 마우스패드', 'Logitech G715': '로지텍 G715 무선 키보드',
+       'Lethal Gaming Gear Saturn Pro': '펄사 새턴 프로 마우스패드', 'Razer Huntsman Mini': '레이저 헌츠맨 미니 키보드', 'SteelSeries QcK+': '스틸시리즈 QcK+ 마우스패드', 'ZOWIE G-SR': '벤큐 조위 G-SR 마우스패드',
+       'ZOWIE G-SR III': '벤큐 조위 G-SR III 마우스패드', 'ZOWIE G-SR II': '벤큐 조위 G-SR II 마우스패드', 'ZOWIE XL2586X': '벤큐 조위 XL2586X 모니터', 'VAXEE PA': '벡시 VAXEE PA 마우스패드',
+       'SteelSeries Apex Pro': '스틸시리즈 에이펙스 프로 키보드', 'Logitech G915 TKL': '로지텍 G915 TKL 키보드', 'Razer Viper Mini': '레이저 바이퍼 미니 마우스', 'Logitech G PRO X Wireless': '로지텍 G PRO X 무선 헤드셋',
+       'Pulsar Superglide': '펄사 슈퍼글라이드 유리 마우스패드', 'Alienware AW2523HF': '에일리언웨어 AW2523HF 모니터', 'Razer Blackshark V2 X': '레이저 블랙샤크 V2 X 헤드셋'}
+
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
     keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
+    _low = {k.lower(): k for k in keys}; first = [_low[q.lower()] for q in QKO if q.lower() in _low]
+    first = [k for k in first if not OUT.get(k, {}).get('ok') or '콜라보' in OUT[k].get('n', '')]
+    keys = first + [k for k in keys if k not in first]; _q = {a.lower(): b for a, b in QKO.items()}
     for k, v in OUT.items():   # 저장된 것도 매번 새 기준으로 다시 확인(API 호출 없음)
         if v.get('ok') and not v.get('via') and not (match(k, v.get('n', '')) and fair(k, v.get('p'))):
             v['ok'] = 0; print('제외', k, '→', v.get('n', '')[:50])
     done = 0
     for k in keys[:limit]:
         try:
-            j = C.call('GET', '/products/search', {'keyword': k, 'limit': 10, 'imageSize': '320x320'})
+            j = C.call('GET', '/products/search', {'keyword': _q.get(k.lower(), k), 'limit': 10, 'imageSize': '320x320'})
         except Exception as ex:
             print('중단:', str(ex)[:160]); break
         if str(j.get('rCode')) != '0':
             print('경고 rCode', j.get('rCode'), str(j.get('rMessage'))[:120], '→ 60초 대기 후 재시도')
             time.sleep(60)
             try:
-                j = C.call('GET', '/products/search', {'keyword': k, 'limit': 10, 'imageSize': '320x320'})
+                j = C.call('GET', '/products/search', {'keyword': _q.get(k.lower(), k), 'limit': 10, 'imageSize': '320x320'})
             except Exception as ex2:
                 print('재시도 실패:', str(ex2)[:160]); break
             if str(j.get('rCode')) != '0':
