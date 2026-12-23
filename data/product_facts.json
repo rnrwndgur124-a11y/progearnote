@@ -5534,5 +5534,364 @@
     "date": "2015-10-20 (2018-11-29 갱신)"
    }
   ]
+ },
+ "logitech-g840": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "로지텍 캐나다 공식 판매 페이지는 G840을 '책상 크기(XL) 천 게이밍 마우스패드'로 소개하고, 표면은 <b>적당한 마찰</b>로 다듬었으며 고무 바닥은 '이렇게 넓은 크기에 3mm 두께'라고 적었습니다. 값은 59.99달러로 표시돼 있습니다. 크기 숫자는 그림으로만 있어 글로는 확인하지 못했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "토털 게이밍 어딕츠(2020-05-08)는 로지텍이 보낸 제품을 써 보고 <b>7.5점·추천</b>을 줬습니다. 리뷰가 적은 크기는 900×400×3mm이고, 표면은 매끈한 실크형 패드보다 '조금 더 거칠다'고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 리뷰의 좋은 점은 넓은 크기, '만족스러운 표면 저항', 쓰는 동안 <b>패드가 전혀 밀리지 않는 점</b>, 튼튼한 보관 통입니다. 나쁜 점은 하나로, 테두리에 박음질이 없어 가장자리가 손목과 팔에 거칠게 쓸린다고 했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "G840 기록은 전체 기간 [[AC]]명(마우스패드 [[AR]]위)입니다. 프로세팅스가 같은 계열로 묶은 <a href='/gear/logitech-g640/'>G640</a>이 [[AC:Logitech G640]]명이니, 같은 로지텍 천 패드라도 프로들은 대부분 마우스 전용 크기를 골랐습니다. 게임별로는 CS [[AGC:cs]]명, 발로란트 [[AGC:val]]명, 레인보우 식스 [[AGC:r6]]명, 오버워치 [[AGC:ow]]명입니다.",
+   "기록 날짜는 2018~2024년에 걸쳐 있고 2024년 패드 기록 [[YN:2024]]명 중에서는 [[YC:2024]]명([[Y:2024]]%)입니다. [[since]] 이후 확인된 기록은 [[C]]명입니다([[today]] 집계). 그래서 이 페이지는 '프로가 요즘 쓰는 패드'보다 키보드까지 한 장으로 덮는 큰 패드를 찾는 분께 맞는 정보입니다."
+  ],
+  "skip": [
+   "팔을 패드 가장자리에 걸치고 쓰는 자세라면: 리뷰의 유일한 단점이 박음질 없는 테두리가 손목·팔에 쓸린다는 점이었습니다.",
+   "마우스만 올릴 거라면: 같은 계열의 마우스 전용 크기 <a href='/gear/logitech-g640/'>G640</a>(공식 400×460mm)이 프로 기록이 훨씬 많습니다.",
+   "요즘 프로 기록을 따라 고르려면: 최근 2년 G840 기록은 없습니다. 같은 기간 패드 기록이 가장 많은 제품은 <a href='/gear/steelseries-qck-heavy/'>QcK Heavy</a>입니다.",
+   "책상 폭이 90cm에 못 미친다면: 리뷰가 적은 가로 900mm가 책상 밖으로 나올 수 있습니다. 먼저 책상을 재 보세요."
+  ],
+  "buynote": "쿠팡에는 '로지텍 게이밍 마우스 패드 G840'(2026-12-23 조회)과 별도의 'G840 XL' 상품이 따로 올라와 있습니다. 리뷰가 적은 크기는 900×400×3mm이니, 상품 페이지에서 크기와 판매처(정품 여부)를 확인하세요.",
+  "src": [
+   {
+    "outlet": "Logitech(공식 판매 페이지, 캐나다)",
+    "title": "G840 Extra Large (XL) Gaming Mouse Pad",
+    "url": "https://www.logitech.com/en-ca/shop/p/g840-cloth-xl-gaming-mouse-pad.943-000712",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "Total Gaming Addicts",
+    "title": "Logitech G840 XL Gaming Mousepad Review",
+    "url": "https://totalgamingaddicts.com/logitech-g840-xl-gaming-mousepad-review/",
+    "date": "2020-05-08"
+   }
+  ]
+ },
+ "steelseries-apex-pro": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "이 페이지는 2019년에 나온 <b>풀 배열 첫 Apex Pro</b>입니다. 톰스하드웨어(2019-08-09) 사양표로는 104키 가운데 61키가 OmniPoint(아날로그 홀 효과 자석 센서) 조정식 스위치이고, 나머지 43키는 게이트론 적축입니다. 작동 지점은 키마다 <b>0.4~3.6mm, 10단계</b>로 바꿀 수 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 리뷰가 적은 나머지 사양: 알루미늄 상판, 약 1kg, 자석식 손목 받침, USB 2.0 패스스루, 오른쪽 위 OLED 화면과 다이얼, 프로필 5개 내장. 값은 199달러였고 텐키리스 판은 179.99달러였습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어의 장점은 키별 작동 지점·조명·프로필 저장, 단점은 <b>오래 타이핑할 때의 느낌</b>과 값입니다. 리니어 스위치가 '물렁하다', 알루미늄 판에서 울리는 소리가 난다, 작동 지점이 mm가 아니라 1~10 숫자로만 보인다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "윈도우 센트럴(2019-11-25)은 일주일을 쓴 뒤 다른 키보드로 바꾸지 않았다며 조용한 스위치·작동 지점 조정·자석 손목 받침을 장점으로, <b>비싼 값과 분리되지 않는 케이블</b>을 단점으로 꼽았습니다. PC게이머 체험기(2019-06-03)는 게이트론과 함께 만든 스위치의 수명을 1억 회 이상으로 소개했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "이번에 읽은 2019년 글 세 편에는 '래피드 트리거'라는 말이 나오지 않습니다. 이 기능이 필요하면 지금 파는 판의 공식 사양에서 따로 확인하세요.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "풀 배열 Apex Pro 기록은 전체 기간 [[AC]]명(키보드 [[AR]]위)이고 그중 CS가 [[AGC:cs]]명으로 가장 많습니다. 연도별 비율은 2021년 [[Y:2021]]% → 2023년 [[Y:2023]]% → 2025년 [[Y:2025]]% → 2026년 [[Y:2026]]%이고, [[since]] 이후는 [[N]]명 중 [[C]]명([[R]]위)입니다([[today]] 집계).",
+   "TKL·미니 등 이름에 'Apex Pro'가 붙은 기록을 모두 합치면 [[since]] 이후 [[C:~^steelseriesapexpro]]명(전체 기간 [[AC:~^steelseriesapexpro]]명)이고, 그중 <a href='/gear/steelseries-apex-pro-tkl/'>Apex Pro TKL</a>이 [[C:SteelSeries Apex Pro TKL]]명입니다. 같은 계열 안에서도 프로들은 숫자 키패드 없는 판을 더 많이 씁니다."
+  ],
+  "skip": [
+   "숫자 키패드를 안 쓴다면: 같은 계열의 <a href='/gear/steelseries-apex-pro-tkl/'>Apex Pro TKL</a>이 프로 기록이 더 많고 책상 자리도 덜 차지합니다.",
+   "타건감이 가장 중요하다면: 리뷰는 리니어 스위치가 물렁하고 알루미늄 판이 울린다고 했습니다. 매장에서 직접 눌러 보는 편이 안전합니다.",
+   "케이블을 빼서 들고 다닐 생각이라면: 리뷰 기준 케이블이 분리되지 않습니다.",
+   "래피드 트리거를 꼭 써야 한다면: 2019년 리뷰에는 그 기능 설명이 없습니다. 최근 2년 키보드 기록 1위는 <a href='/gear/wooting-60he/'>우팅 60HE</a>입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "SteelSeries Apex Pro Mechanical Gaming Keyboard Review: Truly Personal",
+    "url": "https://www.tomshardware.com/reviews/steelseries-apex-pro-mechanical-gaming-keyboard-rgb,6268.html",
+    "date": "2019-08-09"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "SteelSeries Apex Pro review: You won't switch to another mechanical keyboard",
+    "url": "https://www.windowscentral.com/steelseries-apex-pro-review",
+    "date": "2019-11-25"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "100 million keystrokes and counting, the SteelSeries Apex Pro might be the last keyboard I ever buy",
+    "url": "https://www.pcgamer.com/100-million-keystrokes-and-counting-the-steelseries-apex-pro-might-be-the-last-keyboard-i-ever-buy/",
+    "date": "2019-06-03"
+   }
+  ]
+ },
+ "drunkdeer-a75-pro": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "드렁크디어 공식 판매 페이지(확인 2026-12-24) 사양: ANSI 75% 배열, 자석 스위치, 작동 지점 <b>0.2~3.3mm(0.1mm 단위)</b>, 래피드 트리거 감도 0.1~3.3mm, 키 폴링 1,000Hz, USB-C <b>유선 전용</b>, 핫스왑, 1,000g, 340.9×150.5×46.7mm. 값은 129.99달러(할인가 116.99달러)로 표시돼 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "HLPLANET 리뷰(2024-03-07)는 A75 Pro를 첫 A75의 개량판으로 소개하고 82키·알루미늄 케이스·Raesha 자석축이라고 적었습니다. 이 리뷰는 작동 범위를 <b>0.2~3.8mm</b>로 적어 공식 페이지(0.2~3.3mm)와 다릅니다. 직접 잰 입력 지연은 약 4ms였고 당시 값은 119달러였습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "HLPLANET의 좋은 점은 래피드 트리거 반응이 빠르다는 것, 새 케이스가 고급스럽다는 것, 전용 소프트웨어가 좋은 편이라는 것입니다. 아쉬운 점으로는 <b>1kg 무게</b>를 들었고, 표에는 보증 1년(비교한 우팅 60HE는 4년)이 적혀 있습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "앞서 나온 첫 A75(프로 아님)를 PC게이머(2023-06-08)는 71점으로 평가했습니다. 타건감과 반응은 좋다고 했지만 당시 베타였던 소프트웨어를 '형편없다'고 했고, 이 판은 핫스왑이 안 되며 작동 범위는 0.4~3.6mm라고 적었습니다. 이 리뷰에는 프로 판 이야기가 없습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "A75 Pro 기록은 전체 기간 [[AC]]명이고 그중 [[C]]명이 [[since]] 이후 기록이라 최근에 등장한 키보드입니다. 게임별로는 osu! [[AGC:osu]]명이 가장 많고, 최근 2년 osu! 키보드 기록 [[GN:osu]]명 중 [[GR:osu]]위입니다. CS2 기록은 [[GC:cs]]명입니다([[today]] 집계).",
+   "첫 판 <a href='/gear/drunkdeer-a75/'>A75</a>는 같은 기간 [[C:DrunkDeer A75]]명이고, 드렁크디어 제품 전체를 합치면 [[C:~^drunkdeer]]명입니다. 키보드 전체로 보면 [[N]]명 중 A75 Pro가 [[R]]위라 아직 소수가 쓰는 제품입니다."
+  ],
+  "skip": [
+   "무선이 필요하면: 공식 사양상 유선 전용입니다.",
+   "가벼운 키보드를 들고 다니려면: 공식 무게가 1,000g이고 리뷰도 무게를 아쉬운 점으로 꼽았습니다.",
+   "보증 기간을 중요하게 본다면: 리뷰 표 기준 1년입니다. 비교 대상이던 <a href='/gear/wooting-60he/'>우팅 60HE</a>는 4년으로 적혀 있습니다.",
+   "8,000Hz 같은 높은 폴링을 원하면: 공식 키 폴링은 1,000Hz입니다."
+  ],
+  "buynote": "쿠팡 상품명에는 'TKL 82'(2026-12-18 조회)라고 적혀 있습니다. 공식 배열은 <b>75%(82키)</b>로, 방향키와 F열이 있는 작은 배열입니다. 받는 제품이 A75 Pro인지 상품명을 확인하세요.",
+  "src": [
+   {
+    "outlet": "DrunkDeer(공식 판매 페이지)",
+    "title": "DrunkDeer A75 Pro - Wired Actuation Distance Adjustable HE Magnetic Switch Keyboard",
+    "url": "https://drunkdeer.com/en-jp/products/drunkdeer-a75-pro-wired-actuation-distance-adjustable-magnetic-switch-keyboard",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "HLPLANET",
+    "title": "DrunkDeer A75 Pro Keyboard Review. Wooting comparison",
+    "url": "https://www.hlplanet.com/drunkdeer-a75-pro-keyboard-review/",
+    "date": "2024-03-07"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "DrunkDeer A75 gaming keyboard review",
+    "url": "https://www.pcgamer.com/drunkdeer-a75-gaming-keyboard-review/",
+    "date": "2023-06-08"
+   }
+  ]
+ },
+ "samsung-odyssey-g4": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "'오디세이 G4'는 모니터 하나의 이름이 아닙니다. 삼성 영국 공식 페이지의 <b>G40B</b>(LS25BG400EUXXU)는 25형 IPS 1920×1080 240Hz·1ms(GTG)이고, 삼성 뉴질랜드 공식 페이지의 <b>G40H</b>(LS25HG400EEXXY)는 같은 25형 FHD지만 300Hz 판입니다. 브라질 리뷰는 27형 판도 함께 소개했습니다.",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "랩톱미디어 간단 리뷰(날짜 표기 없음)가 적은 25형 G40B 사양: 밝기 400cd/m², 명암비 1000:1, HDMI 2.0 두 개·DP 1.2 한 개, 높이 0~120mm·피벗 ±92°·스위블 ±15°·틸트 −3~22°, VESA 100×100. 미국 정가 349.99달러, 할인가 269.99달러로 적었습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "랩톱미디어는 화면 찢어짐을 막는 동기화 기술과 <b>스탠드 조절 폭</b>을 장점으로 꼽았고, 화면 메뉴(OSD)를 대신할 PC 프로그램이 없다는 점을 아쉬워했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "카날테크(브라질, 2022-09-21)도 240Hz 화면, 인체공학 스탠드, 가볍고 설치가 쉬운 점을 장점으로, <b>스피커 없음과 값</b>을 단점으로 들었습니다. 이 리뷰는 단자에 USB-A 3.0 두 개를 적었는데 랩톱미디어 사양표에는 서비스용 USB 하나뿐이라, 나라별 판마다 다를 수 있습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "영국 공식 페이지는 G40B 25형을 '더 이상 판매하지 않음'으로 표시하고 있었습니다(2026-11 저장본).",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "[[since]] 이후 'Samsung Odyssey G4'로 적힌 기록은 [[C]]명(모니터 [[N]]명 중 [[R]]위)이고 전체 기간으로는 [[AC]]명입니다. 전체 기간 발로란트 [[AGC:val]]명, 로켓 리그 [[AGC:rl]]명이지만 로켓 리그 기록은 [[since]] 이후 [[GC:rl]]명입니다([[today]] 집계).",
+   "최근 2년 발로란트 모니터 기록 [[GN:val]]명 중에서는 [[GC:val]]명([[GR:val]]위)입니다. 우리 기록에는 크기·주사율이 적혀 있지 않아 240Hz G40B인지, 300Hz G40H인지, 27형인지는 알 수 없습니다. 그래서 이 페이지 숫자는 'G4라는 이름'을 쓴 프로 수로 읽어야 합니다."
+  ],
+  "skip": [
+   "어느 판을 사는지 모른 채 주문하려면: 같은 G4라도 240Hz·300Hz, 25형·27형이 따로 있습니다. 모델 번호(LS25BG400… / LS25HG400…)를 먼저 확인하세요.",
+   "모니터 스피커가 필요하면: 두 리뷰 모두 스피커가 없다고 했습니다.",
+   "CS2 프로 기록이 많은 모니터를 원하면: 최근 2년 CS2 모니터 기록이 가장 많은 제품은 <a href='/gear/zowie-xl2566k/'>조위 XL2566K</a>입니다.",
+   "설정을 PC 프로그램으로 바꾸고 싶다면: 리뷰는 화면 메뉴를 대신할 프로그램이 없다고 했습니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 판을 확인하지 못해 검색 결과로 연결됩니다. 'Odyssey G4' 검색에는 27형이나 다른 주사율 판이 섞일 수 있으니 <b>모델 번호와 주사율</b>을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Samsung UK(공식 제품 페이지)",
+    "title": "25\" G40B 240Hz Odyssey Gaming Monitor",
+    "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-g4-g40b-25-inch-ls25bg400euxxu/",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "Samsung NZ(공식 제품 페이지)",
+    "title": "25\" Odyssey G4 G40H FHD 300Hz Gaming Monitor",
+    "url": "https://www.samsung.com/nz/monitors/gaming/odyssey-g4-g40h-25-inch-300hz-fhd-ls25hg400eexxy/",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "LaptopMedia",
+    "title": "Samsung Odyssey G4 25BG400 quick review – A breath of fresh air",
+    "url": "https://laptopmedia.com/review/samsung-odyssey-g4-25bg400-quick-review-a-breath-of-fresh-air/",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "Canaltech",
+    "title": "Review Samsung Odyssey G4 | Um monitor gamer com 240 Hz",
+    "url": "https://canaltech.com.br/produto/samsung/odyssey-g40/analise/",
+    "date": "2022-09-21"
+   }
+  ]
+ },
+ "razer-viper-mini": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "톰스하드웨어(2020-03-04) 사양: <b>61g</b>, 118.3×53.5×38.3mm, 픽스아트 3359 센서 최대 8,500CPI, 1,000Hz, 버튼 6개, 2m 스피드플렉스 케이블(유선). 값은 39.99달러였습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어는 어떤 그립에도 편하고 케이블이 부드럽고 PTFE 피트가 크다는 점을 좋게 봤고, <b>DPI 표시등이 없고</b> 모양이 밋밋하며 버튼 배치가 FPS에 치우쳤다는 점을 단점으로 꼽았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "PC월드(2020-03-18)는 '작은 손에 맞는 몇 안 되는 선택지'이고 싸다고 했지만, <b>보통 크기 손에는 너무 좁고</b> 큰 바이퍼보다 그리 가볍지 않으며 새 보급형 센서가 아직 검증이 덜 됐다고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "게임스레이더(2020-08-19)는 광학 스위치와 값을 칭찬하고 8,500DPI 상한을 단점으로 들었습니다. 양손 사용은 평가가 엇갈립니다. 톰스하드웨어는 '(거의) 양손용'이라고 했고, 게임스레이더는 '오른손용, 양손용 아님'이라고 적었습니다.",
+    [
+     1,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "바이퍼 미니 기록은 전체 기간 [[AC]]명(마우스 [[AR]]위)으로 발로란트 [[AGC:val]]명, 에이펙스 [[AGC:apex]]명, 퀘이크 [[AGC:qk]]명입니다. 마우스 기록에서 차지하는 비율은 2020년 [[Y:2020]]%, 2022년 [[Y:2022]]%에서 2025년 [[Y:2025]]%, 2026년 [[Y:2026]]%로 줄었고 [[since]] 이후는 [[C]]명([[R]]위)입니다([[today]] 집계).",
+   "같은 바이퍼 이름의 큰 모델과 견주면 무선 <a href='/gear/razer-viper-ultimate/'>바이퍼 얼티메이트</a>가 전체 기간 [[AC:Razer Viper Ultimate]]명, 요즘 판 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>가 [[since]] 이후 [[C:Razer Viper V3 Pro]]명입니다. 바이퍼 미니는 값이 싼 유선 소형 마우스를 찾는 쪽의 선택이었습니다."
+  ],
+  "skip": [
+   "손이 보통 크기 이상이라면: PC월드는 보통 손에는 너무 좁다고 했습니다. 크기는 <a href='/mouse-size/'>마우스 크기 비교</a>로 먼저 대 보세요.",
+   "무선이 필요하면: 이 판은 유선 전용입니다. 무선 판은 이름이 다른 <a href='/gear/razer-viper-mini-signature-edition/'>바이퍼 미니 시그니처 에디션</a>입니다.",
+   "왼손으로 쓰려면: 한 리뷰는 '양손용 아님'이라고 했으니 버튼 위치를 먼저 확인하세요.",
+   "DPI 표시등이나 높은 DPI가 필요하면: 표시등이 없고 최대 8,500CPI입니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 다른 회사의 소형 마우스나 무선 <b>시그니처 에디션</b>(다른 제품)이 섞일 수 있으니 상품명을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer Viper Mini Gaming Mouse Review: Small but Feisty",
+    "url": "https://www.tomshardware.com/reviews/razer-viper-mini-gaming-mouse",
+    "date": "2020-03-04"
+   },
+   {
+    "outlet": "PCWorld",
+    "title": "Razer Viper Mini review: At 61 grams, this is one of the lightest gaming mice ever made",
+    "url": "https://www.pcworld.com/article/3530135/razer-viper-mini-review-at-61-grams-this-is-one-of-the-lightest-gaming-mice-ever-made.html",
+    "date": "2020-03-18"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Razer Viper Mini review",
+    "url": "https://gamesradar.com/razer-viper-mini-review",
+    "date": "2020-08-19"
+   }
+  ]
+ },
+ "zowie-xl2411p": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "톰스하드웨어(2020-01-20) 사양: 24형 <b>TN</b> 1920×1080 144Hz, 1ms(GtG), 350니트, 명암비 1,000:1, DP 1.2·HDMI 2.0·DVI 각 하나와 헤드폰 단자, USB 없음, 5.8kg. 스탠드는 높이 5인치·스위블 45°·뒤로 20° 틸트·세로 90° 회전이 됩니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 리뷰 제목대로 <b>FreeSync·G-Sync가 없습니다</b>. 잔상 줄이기(백라이트 깜빡임)는 144Hz까지 되지만 켜면 밝기가 절반쯤(약 180니트)으로 떨어진다고 했습니다. 장점은 보정 뒤 색 정확도·만듦새·잔상 줄이기, 단점은 부정확한 감마와 가변 주사율 없음이고, 당시 값은 200달러였습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "더 가제티어(2019-08-13)는 리퍼 제품을 써 보고 블랙 이퀄라이저(어두운 곳 밝히기)·높은 주사율·튼튼한 받침을 장점으로, 기본 색 설정과 케이블 정리를 아쉬운 점으로 꼽았습니다. 값은 새 제품 199달러·리퍼 187달러로 적었습니다. 높이 조절은 4.5인치로 적어 톰스하드웨어(5인치)와 조금 다릅니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "XL2411P 기록은 전체 기간 [[AC]]명(모니터 [[AR]]위)으로 CS [[AGC:cs]]명, 발로란트 [[AGC:val]]명, 레인보우 식스 [[AGC:r6]]명, 오버워치 [[AGC:ow]]명입니다. 모니터 기록에서 차지하는 비율은 2019년 [[Y:2019]]% → 2021년 [[Y:2021]]% → 2023년 [[Y:2023]]% → 2025년 [[Y:2025]]% → 2026년 [[Y:2026]]%로 해마다 줄었습니다([[today]] 집계).",
+   "[[since]] 이후는 [[N]]명 중 [[C]]명([[R]]위)입니다. 같은 기간 조위 <a href='/gear/zowie-xl2566k/'>XL2566K</a>는 [[C:ZOWIE XL2566K]]명([[R:ZOWIE XL2566K]]위)이라, 프로 기록은 이미 다른 조위 모델로 옮겨 갔습니다. 이 페이지는 '예전 대회 표준 144Hz 모니터'를 싸게 구하려는 분께 더 맞습니다."
+  ],
+  "skip": [
+   "가변 주사율(FreeSync·G-Sync)로 화면 찢어짐을 막고 싶다면: 이 모니터에는 없습니다.",
+   "밝은 방에서 잔상 줄이기를 켜고 쓰려면: 켜면 밝기가 절반쯤으로 떨어진다고 했습니다.",
+   "사진·영상 편집도 할 거라면: TN 패널이고 리뷰는 감마와 기본 색 설정을 단점으로 꼽았습니다.",
+   "요즘 프로 기록을 따라 고르려면: 최근 2년 이 모델 기록은 적습니다. 모니터 쪽 사용 순위는 <a href='/report/pro-monitor-refresh-rate-size/'>프로 모니터 주사율·크기 리포트</a>에서 보세요."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 XL2411P를 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 <b>XL2411K</b> 등 이름이 비슷한 다른 판이 섞일 수 있으니 모델명을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "BenQ Zowie XL2411P Gaming Monitor Review: 144Hz but no Adaptive-Sync",
+    "url": "https://www.tomshardware.com/reviews/benq-zowie-XL2411P",
+    "date": "2020-01-20"
+   },
+   {
+    "outlet": "The Gadgeteer",
+    "title": "BenQ ZOWIE XL2411P 144Hz 24-inch e-Sports Monitor review",
+    "url": "https://the-gadgeteer.com/2019/08/13/benq-zowie-xl2411p-144hz-24-inch-e-sports-monitor-review",
+    "date": "2019-08-13"
+   }
+  ]
  }
 }
