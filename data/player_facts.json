@@ -446,7 +446,7 @@
   ]
  },
  "valorant:aspas": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "브라질의 타격대(듀얼리스트)입니다. 챔피언스 성적은 2022 이스탄불 <b>우승</b>(LOUD, 결승 MVP) → 2023 로스앤젤레스 3위(LOUD) → 2024 서울 3위(Leviatán) → 2025 파리 5~6위(MIBR)입니다.",
@@ -511,8 +511,51 @@
     "title": "MIBR coloca aspas e time inteiro de VALORANT na reserva",
     "url": "https://www.thespike.gg/br/valorant/news/mibr-coloca-aspas-e-time-inteiro-de-valorant-na-reserva/9096",
     "date": "2026-10-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "aspas Valorant Settings",
+    "url": "https://prosettings.net/players/aspas",
+    "date": "2026-12-14 갱신"
    }
-  ]
+  ],
+  "now": {
+   "date": "2026-12-14",
+   "src": 6,
+   "items": [
+    [
+     "mouse",
+     "Logitech G Pro X Superlight 2",
+     "블랙 · 2026-07-15부터 (4월에는 화이트, 잠깐 G Pro X2 SUPERSTRIKE)"
+    ],
+    [
+     "keyboard",
+     "ATK RS6 Ultra Aspas Edition",
+     "본인 이름을 단 판 · 2025-02-10부터 (그 전 우팅 60HE+, 로지텍 G915 TKL 화이트)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK",
+     "Large 블랙 · 2026-07-15부터 (4월 바시 PA, 그 전 아티산 닌자 FX 제로 소프트를 오래 씀)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "블랙 · 2026-11-03부터 (4월에는 레이저 블랙샤크 V3 프로)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X",
+     "1920×1080 · 540Hz · 2024-06-12부터 (그 전 XL2566K)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.4",
+    "hz": "1,000Hz"
+   },
+   "note": "같은 출처 프로필은 소속을 FUT Esports로 적었습니다(이적 발표 원문은 따로 확인하지 못해 위 경력 문단에는 넣지 않았습니다). 패드는 크기(Large)까지 이 출처 표기 그대로이고, 키보드는 본인 이름 판이라 쿠팡 버튼을 달지 않았습니다."
+  }
  },
  "apexlegends:obly": {
   "checked": "2026-12-23",
@@ -692,7 +735,7 @@
   }
  },
  "valorant:tenz": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "본명 타이슨 응오, 2001년 5월 5일생 캐나다 선수입니다. CS:GO로 시작해 발로란트에서 센티널스 소속으로 <b>2021년 마스터스 레이캬비크</b>(결승 MVP)와 <b>2024년 마스터스 마드리드</b>를 우승했습니다.",
@@ -755,8 +798,51 @@
     "title": "Pulsar TenZ Signature Edition Review",
     "url": "https://techpowerup.com/review/pulsar-tenz-signature-edition/single-page.html",
     "date": "2026-12-23 확인"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "TenZ Valorant Settings",
+    "url": "https://prosettings.net/players/tenz",
+    "date": "2026-12-14 갱신"
    }
-  ]
+  ],
+  "now": {
+   "date": "2026-12-14",
+   "src": 5,
+   "items": [
+    [
+     "mouse",
+     "Pulsar TenZ Signature Edition 2.0",
+     "2026-10-05부터 (그 전 첫 시그니처 에디션, 2025-03-24 기록)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE TenZ Edition",
+     "본인 이름 판 · 시작 날짜는 원문에서 확인하지 못함"
+    ],
+    [
+     "pad",
+     "Artisan Ninja FX Zero TenZ",
+     "24×21cm·두께 3mm 본인 판 · 2026-10-05부터 (2월에는 닌자 FX 제로 XSoft 블랙)"
+    ],
+    [
+     "headset",
+     "SONY INZONE H9 II",
+     "블랙 · 시작 날짜는 원문에서 확인하지 못함"
+    ],
+    [
+     "monitor",
+     "SONY INZONE M10S II",
+     "27형 2560×1440 · 540Hz OLED · 시작 날짜는 원문에서 확인하지 못함"
+    ]
+   ],
+   "set": {
+    "dpi": "1600",
+    "sens": "0.275",
+    "hz": "2,000Hz"
+   },
+   "note": "이 출처에는 이어폰(소니 INZONE E9)도 적혀 있습니다. 발로란트 해상도는 1920×1440입니다. 마우스·패드·키보드가 모두 본인 이름 판이라 일반판 쿠팡 버튼을 달지 않았습니다."
+  }
  },
  "counterstrike:zywoo": {
   "checked": "2026-12-23",
