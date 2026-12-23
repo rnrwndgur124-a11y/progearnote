@@ -6,6 +6,7 @@ from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
 import guides as GUIDES
 from chair_lck import BODY as CHAIR_LCK
 import recent as RECENT
+import facts_stats as FSTAT
 import rtkb
 import cost as COST
 
@@ -230,7 +231,7 @@ def pfacts_html(x):
     if not f: return ''
     sup = lambda ns: ''.join(f"<sup><a href='#psrc{n}'>[{n}]</a></sup>" for n in ns)
     li = ''.join(f"<li>{t}{sup(ns)}</li>" for t, ns in f['facts'])
-    rc = ''.join(f"<p>{t}</p>" for t in f.get('record', []))
+    rc = ''.join(f"<p>{FSTAT.render(sys.modules[__name__], x, t)}</p>" for t in f.get('record', []))   # 숫자 표시([[C]] 등)는 사이트 기준으로 빌드 때 계산(2026-12-24)
     def _alt(m):   # 판매(2026-12-23 04시): '안 사도 되는 조건'의 대체품 링크 옆에 그 제품의 쿠팡 조회가(날짜)를 붙여 바로 비교하게. 쿠팡 링크는 늘리지 않음.
         y = next((v for v in PRODUCTS.values() if v['slug'] == m.group(1)), None); c = cp(y['name']) if y else None
         if not c or not c.get('p') or norm(y['name']) in DISCONTINUED: return m.group(0)
@@ -1645,7 +1646,7 @@ def rivals_html(nm, k, users, all_ps):
     l = SLOT_KO[k]
     for g, _ in collections.Counter(p['game'] for p in users).most_common():
         if (g, k) not in _RV:
-            new = [p for p in RECENT.split(sys.modules[__name__], [p for p in all_ps if p['game'] == g])[0] if k in p['gear']]
+            new = [p for p in RECENT.split(sys.modules[__name__], [p for p in all_ps if p['game'] == g])[0] if p['gear'].get(k, {}).get('full')]   # 분모 = 제품 이름이 적힌 기록(손글 [[GN]] 과 같은 셈법, 2026-12-24)
             _RV[g, k] = (gear_counts(new, k), len(new)) if len(new) >= 30 else None
         if _RV[g, k]: break
     else: return ''
