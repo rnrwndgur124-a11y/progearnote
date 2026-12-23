@@ -376,7 +376,7 @@ def player_guides(p):
 def player_guides_html(p):
     ds = player_guides(p)
     if not ds: return ''
-    return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 세팅 따라 하기 전에 읽어 볼 글</h2><p>같은 게임 프로 기록을 직접 세어 본 리포트</p></div></div><div class='gposts'>"
+    return (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 세팅 따라 하기 전에 읽어 볼 글</h2></div></div><div class='gposts'>"
             + ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in ds) + "</div></section>")
 
 def report_sec(k=None):
@@ -673,10 +673,11 @@ GAME_CLS = {'valorant': 'g-val', 'counterstrike': 'g-cs', 'pubg': 'g-pubg', 'ove
 # 은퇴 등 기록 뒤에 생긴 일 — 출처를 확인한 것만 (2026-12-22)
 STATUS_NOTE = {('valorant', 'flashback'): ('2026-01-08', 'DRX가 은퇴를 발표했습니다. 아래 장비·감도는 은퇴 전 2024-02-03 기록이고, 은퇴 뒤 본인이 장비를 새로 공개한 자료는 찾지 못했습니다.', 'https://www.sheepesports.com/us/articles/flashback-retires-drx-confirm-hermes-as-his-replacement/en', 'Sheep Esports')}
 
-def age_note(p):
+def age_note(p, top_old=False):
     sn = STATUS_NOTE.get((p['game'], p['slug']))
     if sn:
         return f"<p class='note warn'><b>{sn[0]} 은퇴</b> · {esc(sn[1])} <a href='{sn[2]}' rel='nofollow noopener' target='_blank'>{esc(sn[3])} 기사 ↗</a></p>"
+    if top_old: return ''   # 첫 화면에 '과거 장비 기록' 경고가 이미 있음
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
     if not yr:
         return "<p class='note warn'>확인 날짜가 없는 정보입니다. 지금 쓰는 장비와 다를 수 있어요.</p>"
@@ -1246,12 +1247,14 @@ def player_page(p, by_mouse, teammates):
     elif st_ and (st_.get('edpi') or st_.get('dpi')):
         _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']:g}" if st_.get('sens') else '', (f"한 바퀴 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm" if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"eDPI {st_['edpi']:g}") if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
-    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>")) if _qc else ''
+    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 Liquipedia</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>"))) if _qc else ''
+    # 2026-12-23 14시(두 AI 공통 '선수 페이지 틀 축소'): 첫 화면 '과거 장비 기록 · 날짜 기준이라 다를 수 있음'이 이미 보이면, 같은 날짜·같은 경고를 사용 장비 칸과 출처 줄에서 다시 쓰지 않는다(정보 삭제가 아니라 같은 뜻 중복 제거).
+    _top_old = bool(_oldtag and _qc)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
-<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{facts_html(p)}{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p)}<div class="gear">{''.join(cards)}</div>
-<p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0). 선수는 장비를 자주 바꿉니다. 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
+<main class="wrap"><section class="sec"><p class="psum">{('<b>' + esc(v2_first) + '</b> ') if v2_first else ''}{summary}</p></section>{facts_html(p)}{pstory}{self_html}<section class="sec"><div class="sec-h"><div><h2>사용 장비</h2><p>확인 날짜 {esc(p['date'] or '미상')}</p></div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>
+<p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
