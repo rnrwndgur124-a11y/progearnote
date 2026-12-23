@@ -216,6 +216,12 @@ def pages(shell, write, root, origin):
         body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{lowsec or gsec}"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
                 f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께 · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
+        # 목록 한 쪽에 구매 버튼이 100개 넘게 몰리던 것(스트리머 156개) → 앞쪽 40개만. 나머지는 사람 페이지에서 출처와 함께 본다(2026-12-23)
+        _nb = [0]
+        def _lim(m):
+            _nb[0] += 1
+            return m.group(0) if _nb[0] <= 40 else ''
+        body = re.sub(r'<a\b[^>]*coupang\.com[^>]*>.*?</a>', _lim, body, flags=re.S)
         write(path, shell((f"{f['title']} | 프로장비노트" if '실제로 쓰는' in f['title'] else f"{f['title']} — 프로가 실제로 쓰는 것 | 프로장비노트"), f"{f['intro'][:140]}", path, body))
         urls.append(path)
         rows.append([path[len(root):], f['title'], f['name'], '', '분야', ''])

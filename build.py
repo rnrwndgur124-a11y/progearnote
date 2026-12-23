@@ -1259,8 +1259,8 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         _nb = [0]
         def _one(m):
             _nb[0] += 1
-            return m.group(0) if _nb[0] == 1 and p['kr'] else ''
-        if not p['kr']: body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
+            return ''   # 영구 원칙(2026-12-23): 선수 페이지는 정보, 구매는 제품·순위·가이드 페이지에서. 방문·클릭이 있는 선수와 유명 선수만 버튼 유지
+        body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
     if _stale or not index_worthy(p):   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
@@ -1510,10 +1510,10 @@ def static_pages():
 <h2>프로장비노트가 직접 만드는 것</h2><p>장비 순위, 게임별·부위별 사용 비율, 한국 선수 모음, 해상도·주사율 통계, 비슷한 세팅 선수 찾기, 내 장비와 같은 프로 찾기, 선수 1:1 비교, 감도 변환기, 연도별 장비 트렌드, 마우스 크기·무게 비교와 손 크기 추천, 인기 장비 1:1 비교, 게임별 프로 감도 분석과 내 감도 비교, 장비 용어 사전, 오늘의 퀴즈, 주간 투표, 그리고 이 데이터를 바탕으로 직접 쓰는 <a href="GUIDE">장비 가이드</a>는 프로장비노트가 직접 계산하고 작성합니다. 장비 무게·크기·주사율 같은 스펙은 제조사 공식 페이지에서 확인한 값만 쓰고 출처를 답니다.</p>
 <h2>편집 원칙</h2><p>확인된 사실만 싣고, 확인되지 않은 정보는 추측해서 채우지 않습니다. 자세한 기준은 <a href="EDITORIAL">편집 원칙</a>에 적어 두었습니다.</p>
 <h2>수익과 광고</h2><p>운영비는 쿠팡 파트너스 제휴 링크와 광고로 마련합니다. 제휴 링크가 있는 페이지에는 그 사실을 표시하며, 제휴 여부는 순위와 내용에 영향을 주지 않습니다. 순위는 오직 프로들이 실제로 쓰는 인원으로 정해집니다.</p>
-<h2>라이선스</h2><p>선수 장비 정보 정리본은 원 출처와 같은 CC BY-SA 3.0 조건을 따릅니다. 가이드 글은 프로장비노트가 직접 썼습니다.</p>"""),
+<h2>라이선스</h2><p>선수 장비 정보 정리본은 원 출처와 같은 CC BY-SA 3.0 조건을 따릅니다. 가이드 글은 프로장비노트가 자체 집계와 출처 확인을 거쳐 만듭니다. 만드는 방법은 <a href="/editorial/">편집 원칙</a>에 적었습니다.</p>"""),
      'editorial': ('편집 원칙', """<p>프로장비노트가 정보를 싣고 고치는 기준입니다.</p>
-<h2>1. 확인된 사실만</h2><p>선수 장비는 공개 자료에 기록된 것만 싣습니다. 선수 방송이나 소문으로 떠도는 정보, 확인되지 않은 정보는 추측해서 넣지 않습니다. 그래서 자료가 없는 게임(예: 리그 오브 레전드 대부분 선수)은 일부러 비워 둡니다.</p>
-<h2>2. 출처와 날짜 표시</h2><p>선수 페이지마다 원 자료 링크와 확인 날짜를, 팀·대회 공식 의자처럼 따로 조사한 정보에는 공식 발표 링크를 답니다. 선수는 장비를 자주 바꾸므로 날짜가 오래된 정보는 현재와 다를 수 있다는 점도 함께 알립니다.</p>
+<h2>1. 확인된 사실만</h2><p>선수 장비는 공개 자료에 기록된 것과 선수 본인이 공개한 것(유튜브 영상 설명란, 방송, 본인 계정)만 싣습니다. 소문이나 확인되지 않은 정보는 추측해서 넣지 않습니다. 출처끼리 내용이 다르면 둘 다 적거나 싣지 않습니다. 그래서 자료가 없는 게임(예: 리그 오브 레전드 대부분 선수)은 일부러 비워 둡니다.</p>
+<h2>2. 출처와 날짜 표시</h2><p>선수 페이지마다 원 자료 링크와 확인 날짜를 표시합니다. 경력, 발언, 제품 사양처럼 따로 조사한 내용에는 제조사 발표, 팀·대회 공지, 독립 리뷰, 기사 링크를 번호로 답니다. 선수는 장비를 자주 바꾸므로 날짜가 오래된 정보는 현재와 다를 수 있다는 점도 함께 알립니다.</p>
 <h2>3. 순위는 숫자로만</h2><p>장비 순위와 HOT·인기 표시는 실제 프로 사용 인원으로만 정합니다. 제휴나 광고 때문에 순위나 표시를 바꾸지 않습니다. "오늘 많이 보는 페이지"도 실제 조회 기록만 씁니다. 꾸며낸 조회수나 후기는 싣지 않습니다.</p>
 <h2>4. 정정</h2><p>틀린 정보는 <a href="CONTACT">문의 페이지</a>로 알려 주시면 근거를 확인해 고칩니다. 원 자료(Liquipedia)가 틀린 경우에는 원 자료에도 수정이 반영되도록 안내합니다.</p>
 <h2>5. 이미지</h2><p>선수 사진, 팀 로고, 게임 공식 이미지는 쓰지 않습니다. 제품 사진은 판매처(쿠팡)가 제휴 파트너에게 제공하는 상품 이미지를 쓰고, 없는 경우 프로장비노트가 직접 그린 그림을 씁니다.</p>"""),
@@ -1550,11 +1550,12 @@ def faq(qas):
 def crumbs_ld(items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": ORIGIN + u} for i, (n, u) in enumerate(items, 1)]}
 
-def rank_table(c, n=30, show_ko=True):
+def rank_table(c, n=30, show_ko=True, buy_n=10):
+    # 구매 버튼은 순위 위쪽 buy_n개만(2026-12-23): 순위표는 정보가 먼저, 나머지는 제품 페이지에서 산다. 브랜드 페이지는 0개.
     rows = []
     for i, (name, v) in enumerate(c.most_common(n), 1):
         ko = prod_ko(name)
-        rows.append(f"<tr><td class='n'>{i}</td><td><div class='rt'>{img_for(name, SLOT_OF.get(norm(name), 'mouse'), 'rimg')}<div>{glink(name)} {badge(name)}{f'<div class=sub style=color:var(--mut);font-size:12.5px>{esc(ko)}</div>' if show_ko and ko != name else ''}</div></div></td><td class='c'>{v}명</td><td>{buy(name, True)}</td></tr>")
+        rows.append(f"<tr><td class='n'>{i}</td><td><div class='rt'>{img_for(name, SLOT_OF.get(norm(name), 'mouse'), 'rimg')}<div>{glink(name)} {badge(name)}{f'<div class=sub style=color:var(--mut);font-size:12.5px>{esc(ko)}</div>' if show_ko and ko != name else ''}</div></div></td><td class='c'>{v}명</td><td>{buy(name, True) if i <= buy_n else ''}</td></tr>")
     return "<div class='tw'><table class='tbl'><thead><tr><th>순위</th><th>제품</th><th>쓰는 선수</th><th></th></tr></thead><tbody>" + ''.join(rows) + "</tbody></table></div>"
 
 GSP_OK = set()
@@ -1931,7 +1932,7 @@ def brand_page(b, all_ps, pages_set):
     rows = []
     for k, l in SLOTS:
         c = collections.Counter({n: v for n, v in gear_counts(all_ps, k).items() if n.lower().startswith(b.lower())})
-        if c: rows.append(f"<section class='sec'><div class='sec-h'><div><h2>프로가 쓰는 {esc(bk)} {l}</h2><p>{sum(c.values())}명</p></div></div>{rank_table(c, 15, False)}</section>")
+        if c: rows.append(f"<section class='sec'><div class='sec-h'><div><h2>프로가 쓰는 {esc(bk)} {l}</h2><p>{sum(c.values())}명</p></div></div>{rank_table(c, 15, False, 0)}</section>")
     ul = [p for p in all_ps if any(p['gear'][k]['full'].lower().startswith(b.lower()) for k in p['gear'] if p['gear'][k] and p['gear'][k].get('full'))]
     users = len(ul)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a> / {esc(bk)}</div><h1>{esc(bk)} <small class=ak>{esc(b)}</small></h1>
