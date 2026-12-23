@@ -1211,6 +1211,27 @@ def player_page(p, by_mouse, teammates):
         self_html = (f"<section class='sec' id='latest'><div class='sec-h'><div><h2>{esc(p['id'])} 최신 장비 — 본인이 직접 밝힌 목록</h2><p>본인 {esc(_s['type'])} · {esc(_sg['date'])} 공개 · {esc(_sg.get('checked', ''))} 확인</p></div></div>"
                      f"<div class='gear'>{''.join(_sc)}</div>" + (f"<div class='tw' style='margin-top:12px'><table class='tbl'><tbody>{_str}</tbody></table></div>" if _str else '')
                      + f"<p class='note' style='margin-top:12px'>출처: <a href='{esc(_s['url'])}' rel='nofollow noopener' target='_blank'>{esc(_s['outlet'])}</a> ({esc(_s['date'])}){(' · ' + esc(_sg['also'])) if _sg.get('also') else ''}. 본인이 적은 목록을 그대로 옮겼고, 이후에 바뀌었을 수 있습니다.</p></section>")
+    # 2026-12-23 21시: player_facts 'now' = 제3자 출처(프로세팅스 등)가 날짜와 함께 정리한 최근 장비. 본인 발표(self_gear)가 없을 때만 쓴다.
+    # 리퀴피디아 기준 집계(gear_counts·순위)와 출처가 달라 집계에는 섞지 않고, 쿠팡 API에서 같은 상품이 확인된 제품에만 버튼을 단다.
+    _pfk = f"{p['game']}:{p['slug']}"
+    _nw = None if _sg else (PLAYER_FACTS.get(_pfk) or {}).get('now')
+    now_html = ''
+    if _nw:
+        _ns = PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]
+        _ni = {x[0]: x for x in _nw['items']}
+        _nc = []
+        for k, l in SLOTS:
+            if k not in _ni: continue
+            _f, _n = _ni[k][1], _ni[k][2]
+            _b = buy(_f) if cp(_f) and norm(_f) not in DISCONTINUED else ''
+            _nc.append(f"<div class='gc'>{img_for(_f, k, 'gimg')}<div class='gc-ic'><span>{ICON[k]}</span>{l}</div><div class='m'>{glink(_f)}</div>{f'<div class=d>{_n}</div>' if _n else ''}{_b}</div>")
+        _nst = _nw.get('set') or {}
+        _ntr = ''.join(f"<tr><td class='mut'>{a}</td><td><b>{esc(str(b))}</b></td></tr>" for a, b in (('DPI', _nst.get('dpi')), ('게임 감도', _nst.get('sens')), ('eDPI', f"{float(_nst['dpi']) * float(_nst['sens']):g}" if _nst.get('dpi') and _nst.get('sens') else None), ('폴링', _nst.get('hz'))) if b)
+        now_html = (f"<section class='sec' id='latest'><div class='sec-h'><div><h2>{esc(p['id'])} 최근 확인 장비 — 출처·날짜</h2><p>{esc(_ns['outlet'])} {esc(_nw['date'])} 갱신 기준 · {esc(PLAYER_FACTS[_pfk]['checked'])} 원문 확인</p></div></div>"
+                    f"<div class='gear'>{''.join(_nc)}</div>" + (f"<div class='tw' style='margin-top:12px'><table class='tbl'><tbody>{_ntr}</tbody></table></div>" if _ntr else '')
+                    + f"<p class='note' style='margin-top:12px'>출처: <a href='{esc(_ns['url'])}' rel='nofollow noopener' target='_blank'>{esc(_ns['outlet'])} 「{esc(_ns['title'])}」</a>. 선수 본인 발표가 아니라 해당 매체가 정리한 목록이며, 이후에 바뀌었을 수 있습니다. "
+                    + (f"{_nw['note']} " if _nw.get('note') else '')
+                    + f"아래 '과거 장비 기록'(Liquipedia {esc(p['date'] or '날짜 미상')})과 출처가 달라 우리 사이트의 사용자 수·순위 집계에는 넣지 않았습니다. 쿠팡 버튼은 쿠팡에서 같은 상품이 확인된 제품에만 달았습니다.</p></section>")
     pstory = player_story.story(sys.modules[__name__], p) if index_worthy(p) and not _sg else ''   # 본인이 밝힌 더 새 장비가 있으면 옛 기록과 섞이지 않게 뺀다
     if _spec_s and '비슷한 모양의 대체 마우스' in set_html: parts.remove(_spec_s)   # 아래 대체 마우스 표 머리말에 같은 사양이 있음
     summary = '' if (pstory and v2_first) else ' '.join(parts[:1] if (pstory and not _sg) else parts)   # 눈에 띄는 점이 있으면 장비 순위를 읽어 주던 문장을 대신한다
@@ -1268,8 +1289,8 @@ def player_page(p, by_mouse, teammates):
     _nog_html = f"<p class='mut' style='font-size:13px;margin-top:8px'>{'·'.join(_nog) if len(_nog) < len(SLOTS) else '장비'} 기록은 없습니다.</p>" if _nog else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
-{quick_html}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
-<main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{facts_html(p)}{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>사용 장비</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
+{quick_html}{(f"<p class='qsrc'><a href='#latest'>→ {esc(_nw['date'][:4])}년 최근 확인 장비 보기({esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} {esc(_nw['date'])})</a></p>") if _nw else ''}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
+<main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{facts_html(p)}@@NOWHTML@@{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>{'과거 장비 기록 (Liquipedia)' if _nw else '사용 장비'}</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
 {sim_html}{tm_html}{faq_html}
@@ -1289,6 +1310,10 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
     if _stale or not index_worthy(p) or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}", {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
+        body = re.sub(r'<div class="cpp">.*?</div>', '', body, flags=re.S)   # 버튼을 뺀 자리에 남던 쿠팡 조회가 표시도 함께 뺀다(2026-12-23 21시)
+    if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
+        now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
+    body = body.replace('@@NOWHTML@@', now_html)
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},

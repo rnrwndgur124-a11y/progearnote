@@ -652,7 +652,44 @@
     "date": "2026-12-23 확인"
    }
   ],
-  "oldgear": true
+  "oldgear": true,
+  "now": {
+   "date": "2026-08-31",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Pulsar BUZZ-X",
+     "본인 이름을 딴 펄사 마우스 · 2026-07-23부터 (그 전 레이저 바이퍼 V3 프로)"
+    ],
+    [
+     "keyboard",
+     "커스텀 키보드",
+     "모델은 공개되지 않음 · 직전 기록은 스틸시리즈 Apex Pro TKL Gen 3 화이트(2026-03-09부터)"
+    ],
+    [
+     "pad",
+     "X-raypad Aqua Control+",
+     "PORON(두께 4mm) 판 · 2026-08-31부터"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III S Wireless",
+     "화이트 · 2026-08-31부터 (6월에는 소니 INZONE H9 II)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2546K",
+     "1920×1080 · 240Hz · 2022-09-12 기록부터 그대로"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "0.57",
+    "hz": "1,000Hz"
+   },
+   "note": "패드는 같은 아쿠아 컨트롤+라도 PORON 판이라 일반판과 두께·바닥이 다를 수 있어 쿠팡 버튼을 달지 않았습니다."
+  }
  },
  "valorant:tenz": {
   "checked": "2026-12-23",
@@ -1127,7 +1164,44 @@
     "url": "https://www.thespike.gg/player/mint/61529",
     "date": "2026-12-23 확인"
    }
-  ]
+  ],
+  "now": {
+   "date": "2026-06-22",
+   "src": 2,
+   "items": [
+    [
+     "mouse",
+     "Logitech PRO X SUPERLIGHT 2c",
+     "화이트 · 2025-11-24부터 (그 전 2025-07 레이저 바이퍼 V3 프로)"
+    ],
+    [
+     "keyboard",
+     "커스텀 키보드",
+     "모델은 공개되지 않음 · 직전 기록은 우팅 80HE(2025-12-08부터)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK",
+     "Large 블랙 · 2025-12-08부터 (그 전 레이저 기간투스 V2)"
+    ],
+    [
+     "headset",
+     "Razer Blackshark V3 Pro",
+     "블랙 · 2025-08-18부터"
+    ],
+    [
+     "monitor",
+     "Sony INZONE M10S",
+     "2560×1440 · 480Hz · 2025-12-08부터 (그 전 조위 XL2566K)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.25",
+    "hz": "4,000Hz"
+   },
+   "note": "패드는 크기(Large)까지, 마우스·헤드셋은 색까지 이 출처에 적힌 그대로입니다."
+  }
  },
  "overwatch:clestyn": {
   "checked": "2026-12-23",
