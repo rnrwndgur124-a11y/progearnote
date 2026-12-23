@@ -980,7 +980,7 @@
   }
  },
  "counterstrike:yekindar": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "본명 마렉스 갈린스키스, 라트비아 선수입니다. 2024년 12월 팀 리퀴드에서 벤치로 밀린 뒤 번아웃에서 회복하려고 쉬었다고 밝혔습니다.",
@@ -1023,9 +1023,52 @@
     "title": "마렉스 갈린스키스 인터뷰 기사",
     "url": "https://www.lsm.lv/raksts/sports/e-sports/28.07.2026-no-rezervista-solina-lidz-pasaules-cempionata-finalam-mareks-galinskis-atgriezas-e-sporta-virsotne.a656590/",
     "date": "2026-07-28"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "YEKINDAR CS2 Settings",
+    "url": "https://prosettings.net/players/yekindar/",
+    "date": "2026-12-15 갱신"
    }
   ],
-  "oldgear": true
+  "oldgear": true,
+  "now": {
+   "date": "2026-12-15",
+   "items": [
+    [
+     "mouse",
+     "ZOWIE EC2-DW",
+     "블랙 · 2026-03-27부터 (그 전 출시 전 회색 판, 2025-11-10부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE",
+     "고스트 · 2025-08-29부터 (그 전 레이저 헌츠맨 V3 프로 TKL 화이트)"
+    ],
+    [
+     "pad",
+     "ZOWIE G-SR III",
+     "2025-08-13부터 (그 전 VAXEE PA 블랙)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud II",
+     "2022-09-12부터 그대로 · 이어폰 KZ ZS10 Pro X도 적혀 있음(2025-07-29부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "24.5형 · 360Hz · 2023-05-17부터 (그 전 XL2546K)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "1.2",
+    "hz": "1,000Hz"
+   },
+   "note": "2024년 3월 이후 마우스 기록 8번 가운데 5번이 조위 EC2 무선(CW·DW)이고, 레이저 데스애더 V3 프로·VAXEE E1·조위 S2-DW는 잠깐 썼다가 다시 EC2로 돌아왔습니다.",
+   "src": 3
+  }
  },
  "overwatch:carpe": {
   "checked": "2026-12-23",
@@ -1487,7 +1530,7 @@
   ]
  },
  "valorant:laz": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "facts": [
    [
     "본명은 우시다 고지(牛田 浩二)입니다. 카운터스트라이크 시절 Absolute 소속이었고, 2020년 4월 Absolute JUPITER로 발로란트를 시작했습니다. 이 팀이 2021년 7월 ZETA DIVISION으로 이름을 바꾼 뒤 2024년 8월까지 주전으로 뛰었습니다.",
@@ -1541,8 +1584,51 @@
     "title": "Laz — player profile",
     "url": "https://www.vlr.gg/player/999/laz",
     "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Laz Valorant Settings",
+    "url": "https://prosettings.net/players/laz/",
+    "date": "2026-06-26 갱신"
    }
-  ]
+  ],
+  "now": {
+   "date": "2026-06-26",
+   "items": [
+    [
+     "mouse",
+     "VAXEE NP-01S",
+     "Ergo 블루 · 2025-08-20부터 (그 전 슈퍼라이트 2 덱스 블랙, 2025-03-10부터)"
+    ],
+    [
+     "keyboard",
+     "ZENAIM Keyboard",
+     "2023-05-02부터 (그 전 로지텍 G915)"
+    ],
+    [
+     "pad",
+     "VAXEE PD150",
+     "2025-05-28부터 (그 전 VAXEE PB 블랙)"
+    ],
+    [
+     "headset",
+     "Logitech G Pro X Wireless",
+     "2022-09-12부터 그대로"
+    ],
+    [
+     "monitor",
+     "SONY INZONE M10S",
+     "27형 · 2560×1440 · 480Hz · 2026-02-04부터 (그 전 XL2566K)"
+    ]
+   ],
+   "set": {
+    "dpi": "1600",
+    "sens": "0.136",
+    "hz": "4,000Hz"
+   },
+   "note": "2022년 9월 이후 마우스 기록 8번 중 6번이 VAXEE 제품입니다. 이 출처는 덱스를 2025-03-10부터로 적어, 아래 장비표 날짜(2023-10-16)보다 뒤에 바뀐 것이라는 위 설명과 맞습니다.",
+   "src": 4
+  }
  },
  "overwatch:meko": {
   "checked": "2026-12-23",
