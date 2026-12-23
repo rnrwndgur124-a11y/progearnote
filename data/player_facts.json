@@ -2398,5 +2398,283 @@
    },
    "note": "이어폰 7Hz 타임리스 II도 적혀 있습니다(2026-08-17부터). 모니터는 2022년 이후 조위 XL2546 → XL2566K → XL2586X+ 세 번뿐이라 가장 덜 바뀐 장비입니다."
   }
+ },
+ "counterstrike:donk": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "러시아 라이플러로 본명은 다닐 크리슈코베츠, 프로세팅스 기준 생일은 <b>2007년 1월 25일</b>이고 지금 팀은 <b>팀 스피릿</b>입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2026년 가을은 흔들렸습니다. 플레이는 10월 25일 기사에서 스피릿이 ESL 프로 리그 시즌 24 준결승(MOUZ)·3위 결정전(오로라)에 이어 PGL 마스터스 부쿠레슈티 첫 경기(BetBoom)까지 지며 '2023년 이후 가장 나쁜 흐름'이었다고 썼고, BetBoom전에서 그는 서버에서 가장 낮은 레이팅이었습니다. 다음 경기 TYLOO전 2:0(미라지 13-5, 아누비스 13-3)에서는 킬·데스 <b>36-18</b>, ADR 96.3으로 팀 1위였습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "12월 PGL 싱가포르 메이저 3단계에서는 FUT에 1:2(더스트2 8-13, 캐시 13-4, 아누비스 9-13), 다음 날 G2에 0:2로 졌다가 MOUZ를 2:1로 이겨 3승 2패로 8강(상대 FURIA)에 올랐습니다. 플레이는 3단계 12맵 레이팅을 <b>1.28</b>로 적었고, 그가 팀 브이로그에서 자기가 작전을 부를 때만 다 같이 움직이는 것 같다며 팀 소통 문제를 꺼냈다고 전했습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2024-02-03 기록(로지텍 G PRO X 슈퍼라이트 2·G PRO 키보드·QcK+·클라우드 II·XL2566K)입니다. 프로세팅스 이력은 정반대로 <b>잘 안 바꾸는 선수</b>를 보여 줍니다. 2023년 2월 이후 마우스 기록은 5번뿐(슈퍼라이트 블랙·화이트·마젠타 → 2026-01-23 하루 조위 U3-DW → 01-24부터 아직 팔지 않는 '조위 × donk 마우스')이고, 패드는 2023-02-27부터 <b>QcK+ 한 번도 안 바뀌었습니다</b>. 2026년에 바뀐 것은 키보드(우팅 80HE+ 두 판)와 헤드셋(클라우드 II → III)뿐입니다.",
+   "감도는 두 출처 모두 800 DPI × 1.25(eDPI 1000)이고 폴링만 리퀴피디아 2,000Hz, 프로세팅스 1,000Hz로 다릅니다. 2024년 12월 이후 CS2 감도 기록 218명의 중앙값은 800이고 1000보다 빠른 사람은 40명(약 18%)이라 <b>빠른 쪽</b>입니다. CS2 기본 회전값(감도 1당 0.022도)으로 계산하면 한 바퀴에 약 41.6cm로, 중앙값 800(약 52cm)보다 10cm쯤 짧습니다. 모니터는 리퀴피디아가 XL2566K, 프로세팅스가 2025년 7월 전까지 XL2546K로 적어 출처끼리 다릅니다.",
+   "지금 장비 가운데 다른 CS2 프로에게도 흔한 것은 하이퍼엑스 클라우드 III(2024년 12월 이후 헤드셋 218명 중 유선 16명·무선 18명)와 QcK+(패드 211명 중 10명, 가장 많은 QcK 헤비는 29명)입니다. 조위 XL2586X+는 모니터 219명 중 2명(XL2586X 5명)이고, 마우스는 판매 전 제품이라 따라 살 수 없습니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "donk CS2 Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/donk/",
+    "date": "2026-12-11 갱신"
+   },
+   {
+    "outlet": "Pley.gg",
+    "title": "Spirit end their worst run since 2023 and leave TYLOO's Major place hanging",
+    "url": "https://pley.gg/cs2/spirit-end-their-worst-run-since-2023-and-leave-tyloo-s-major-place-hanging/",
+    "date": "2026-10-25"
+   },
+   {
+    "outlet": "Pley.gg",
+    "title": "donk: \"It's like we're not playing together\"",
+    "url": "https://pley.gg/cs2/its-like-were-not-playing-together-donk-on-spirits-comms/",
+    "date": "2026-12-08"
+   }
+  ],
+  "now": {
+   "date": "2026-12-11",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "ZOWIE x donk Mouse",
+     "판매 전 제품 · 2026-01-24부터 (그 전 하루 조위 U3-DW 블랙, 로지텍 G Pro X 슈퍼라이트 마젠타 2023-12-13부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE+",
+     "donk 커스텀 판(레커 티켄 미디엄 스위치) · 2026-10-24부터 (그 전 80HE+ 프로스트 2026-06-23부터, 로지텍 G Pro X 키보드 2023-12-11부터)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK+",
+     "2023-02-27부터 바뀐 적 없음"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "블랙 · 2026-07-30부터 (그 전 클라우드 II, 2023-02-27부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "2025-12-13부터 (2025년 7~12월 XL2546K와 세 번 오감)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "1.25",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰 슈어 SE215 클리어(2024-02-13부터)도 적혀 있습니다. 키보드는 donk 커스텀 판이라 쿠팡의 일반 80HE+와 스위치가 다를 수 있습니다."
+  }
+ },
+ "valorant:derke": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "핀란드 듀얼리스트로 본명은 니키타 시르미테프, 프로세팅스 기준 생일은 <b>2003년 2월 6일</b>입니다. 프로세팅스는 그가 CS:GO에서 KOVA 등과 2·3부 대회를 뛰다가 2021년 2월 발로란트로 완전히 옮겼다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "VLR은 그가 프나틱을 거쳐 '2년 전' 비탈리티 재건의 중심이 됐고, 국제 무대에 12번 나가 <b>국제 대회 우승 2번·트로피 5개</b>를 모았다고 썼습니다. 더 스파이크는 그가 비탈리티와 <b>VALORANT 챔피언스 2026 결승</b>까지 간 뒤 팀을 떠났다고 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "2026년 10월 29일 VLR에 따르면 오로라 게이밍이 발로란트에 처음 들어오며 그를 Boo(IGL)·trexx·B1SK·chiwa와 함께 영입했고, 11월 EMEA 오픈 예선(상위 2팀이 2027 킥오프 진출)부터 뛰기로 했습니다. 두 매체 모두 계약 기간은 밝히지 않았습니다. 프로세팅스 12월 14일 갱신본도 팀을 오로라로 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2025-08-20 기록이라 마우스가 레이저 데스애더 V4 프로, 모니터가 ASUS ROG PG27AQDM입니다. 프로세팅스에는 2022년 9월 이후 마우스 기록이 13번이고 그중 8번이 로지텍(슈퍼라이트 계열 7번)입니다. <b>2026년에만 6번</b>(슈퍼라이트 2 → 펄사 X2N 크레이지라이트 → 바이퍼 V4 프로 두 색 → 슈퍼라이트 2 → 10월 7일부터 G Pro X3 슈퍼스트라이크) 바꿨고, 모니터도 2026년에 4번(소니 인존 M10S → 필립스 에브니아 → 조위 XL2566X+ → 12월 14일 ASUS PG259QWS Ace) 바뀌었습니다. 패드는 2022년부터 로지텍 G640으로 자주 돌아옵니다.",
+   "감도는 두 출처 모두 400 DPI × 0.74(eDPI 296)이고 폴링만 리퀴피디아 2,000Hz, 프로세팅스 1,000Hz로 다릅니다. 2024년 12월 이후 발로란트 감도 기록 182명의 중앙값은 224.5라 296은 <b>빠른 쪽</b>(더 빠른 사람 29명, 약 16%)이고, 400 DPI를 쓰는 사람도 17명뿐입니다(800 DPI 79명, 1600 DPI 78명). 같은 eDPI를 1600 DPI로 맞추면 게임 감도 0.185가 됩니다.",
+   "지금 장비는 발로란트 프로 사이에서 드문 조합입니다. 2024년 12월 이후 우리 기록에서 우팅 80HE+는 키보드 220명 중 1명(80HE는 14명), 로지텍 G640은 패드 207명 중 4명, ASUS ROG 델타 II는 헤드셋 206명 중 3명, PG259QWS Ace는 모니터 198명 중 0명입니다. G Pro X3 슈퍼스트라이크는 마우스 221명 중 3명(앞 세대 X2 슈퍼스트라이크 11명)입니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Derke VALORANT Settings, Keybinds, Crosshair & Setup",
+    "url": "https://prosettings.net/players/derke/",
+    "date": "2026-12-14 갱신"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "Aurora Gaming enters Valorant with star-studded roster",
+    "url": "https://www.vlr.gg/781628/aurora-gaming-enters-valorant-with-star-studded-roster",
+    "date": "2026-10-29"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Derke, Boo, and trexx join Aurora Gaming ahead of VCT EMEA 2027",
+    "url": "https://www.thespike.gg/valorant/news/derke-boo-and-trexx-join-aurora-gaming-ahead-of-vct-emea-2027/9133",
+    "date": "2026-10-28 갱신"
+   }
+  ],
+  "now": {
+   "date": "2026-12-14",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G Pro X3 Superstrike",
+     "마젠타 이클립스 · 2026-10-07부터 (그 전 G Pro X 슈퍼라이트 2 화이트, 2026-04-27부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE+",
+     "프로스트 · 2026-12-07부터 (그 전 ASUS ROG 팔카타, 2026-01-26부터)"
+    ],
+    [
+     "pad",
+     "Logitech G640",
+     "오리지널 · 2026-10-19부터 (그 전 G640 블랙 04-07부터, 펄사 eS 주피터 프로 03-05부터)"
+    ],
+    [
+     "headset",
+     "ASUS ROG Delta II",
+     "블랙 · 2025-05-07부터 (그 전 하이퍼엑스 클라우드 II 건메탈)"
+    ],
+    [
+     "monitor",
+     "ASUS ROG Swift PG259QWS Ace",
+     "2026-12-14부터 (그 전 조위 XL2566X+, 2026-10-05부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "0.74",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰 문드롭 블레싱 3(2024-06-04부터)도 적혀 있습니다. 모니터는 갱신 당일 바뀐 것이라 오래 쓸지는 아직 알 수 없습니다."
+  }
+ },
+ "valorant:demon1": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "미국 선수로 본명은 맥스 마자노프, 프로세팅스 기준 생일은 <b>2002년 9월 7일</b>입니다. 시프 이스포츠는 그가 2023년 이블 지니어스에서 <b>챔피언스 2023 로스앤젤레스 우승과 대회 MVP</b>를 차지한 뒤 2024년 NRG에서 주전에서 밀렸고, 2024년 말 레비아탄에 갔다가 2025년 5월 9경기 만에 주전에서 빠졌으며, 9월 챔피언스 파리에는 DRG의 임시 대체로 나갔다고 정리했습니다(esports.gg는 레비아탄 기간을 '1년'으로 적어 둘이 다릅니다).",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "시프 이스포츠 2025년 12월 기사에서 그는 2026년에 팀을 못 구하면 2027년엔 대회에 나가지 않고 방송 쪽으로 갈 것 같다고 했습니다. esports.gg 2026년 4월 7일 인터뷰에 따르면 클라우드9 대체 출전 한 달쯤 뒤 <b>엔비와 2026 시즌까지</b> 계약했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "2026년 9월 9일 그는 X에 2027 시즌 다른 팀을 알아봐도 된다고 알렸고, 닷 이스포츠·긴엑스는 엔비가 9월 10일 keznit·GLYPH·코치 WKN과 함께 그에게 <b>다른 팀과 협상할 권한</b>을 줬지만 권리는 엔비가 갖는다고 썼습니다. 프로세팅스 11월 30일 갱신본은 소속을 '자유계약(Free Agent)'으로 적었습니다.",
+    [
+     1,
+     4,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2025-08-06 기록(ASUS 하프 에이스 2 미니·팔시온 에이스 HFX·유키 에임 × Demon1·펠타·XL2586X+)입니다. 프로세팅스에는 2023년 4월 이후 마우스 기록이 <b>19번</b>이고 2024년에만 11번인데, 지-울브스 하티 S+ 4K가 7번, 레이저 바이퍼 미니 시그니처가 4번, ASUS 하프 계열이 4번으로 같은 몇 개를 계속 오갔습니다. 2026년 11월 16일부터는 자기 이름이 붙은 <b>ASUS ROG 하프 II 에이스 미니 Demon1 판</b>입니다.",
+   "감도는 리퀴피디아(2025-08-08)와 프로세팅스 모두 1600 DPI × 0.1(eDPI 160)·4,000Hz로 같습니다. 2024년 12월 이후 발로란트 감도 기록 182명의 중앙값 224.5보다 훨씬 느리고, 160보다 느린 사람은 14명, 같은 사람은 16명(<a href=\"/val/kaajak/\">kaajak</a>도 160)입니다. 4,000Hz는 38명이 쓰고 1,000Hz가 97명으로 가장 많습니다.",
+   "지금 장비는 따라 사기 어려운 쪽입니다. 마우스·패드가 자기 이름 판이고, 2024년 12월 이후 우리 기록에서 유키 에임 × Demon1 패드·ASUS ROG 펠타 헤드셋·팔시온 에이스 75 HE 키보드는 각각 본인 1명뿐입니다. 다른 프로와 겹치는 것은 조위 XL2586X+(모니터 198명 중 6명) 정도입니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Demon1 VALORANT Settings, Keybinds, Crosshair & Setup",
+    "url": "https://prosettings.net/players/demon1/",
+    "date": "2026-11-30 갱신"
+   },
+   {
+    "outlet": "Esports.gg",
+    "title": "ENVY Demon1: \"I'll always find my way back\" – VCT Americas 2026 interview",
+    "url": "https://esports.gg/news/valorant/envy-demon1-vct-americas-2026-stage-1-interview",
+    "date": "2026-04-07"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "Demon1 may retire if he's without a team in 2026",
+    "url": "https://www.sheepesports.com/articles/valorant-demon1-may-retire-if-he-s-without-a-team-in-2026/en",
+    "date": "2025-12"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "ENVY's VALORANT roster is almost gone: Demon1, keznit, GLYPH, and WKN all cleared to find new teams",
+    "url": "https://dotesports.com/general/news/envy-releases-demon1-keznit-glyph-wkn",
+    "date": "2026-09-10"
+   },
+   {
+    "outlet": "GINX TV",
+    "title": "ENVY Lets Four VALORANT Names Explore 2027 Options",
+    "url": "https://www.ginx.tv/en/envy-valorant-roster",
+    "date": "2026-09-11"
+   }
+  ],
+  "now": {
+   "date": "2026-11-30",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "ASUS ROG Harpe II Ace Mini",
+     "Demon1 판 · 2026-11-16부터 (그 전 하프 에이스 2 블랙, 2026-01-26부터)"
+    ],
+    [
+     "keyboard",
+     "ASUS ROG Falchion Ace 75 HE",
+     "블랙 · 2026-04-13부터 (그 전 화이트, 04-07부터)"
+    ],
+    [
+     "pad",
+     "Yuki Aim x Demon1 (Cloth)",
+     "2025-07-18부터 (그 전 조위 G-SR-SE 루즈, 2025-03-24부터)"
+    ],
+    [
+     "headset",
+     "ASUS ROG Pelta",
+     "2025-01-06부터 (그 전 하이퍼엑스 클라우드 II)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "2026-04-13부터 (3월에 잠깐 XL2566X+)"
+    ]
+   ],
+   "set": {
+    "dpi": "1600",
+    "sens": "0.1",
+    "hz": "4,000Hz"
+   },
+   "note": "의자 ASUS ROG 코서(2026-05-18부터)도 적혀 있습니다. 갱신 시점에 소속 팀이 없어 대회에서 쓰는 장비라기보다 마지막으로 확인된 목록입니다."
+  }
  }
 }
