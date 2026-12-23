@@ -3587,5 +3587,429 @@
     "date": "2018-07-03"
    }
   ]
+ },
+ "zowie-xl2566x": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "조위의 <b>400Hz</b> 1080p TN 모니터로, 잔상 줄이기 기능은 DyAc 2입니다. 단자는 HDMI 2.0 세 개와 DisplayPort 1.4 하나, 헤드폰 단자이고 USB 포트·스피커는 없습니다. 트윅타운은 <b>HDMI는 240Hz까지라 400Hz는 DisplayPort로만</b> 나온다고 적었습니다. 화면 크기 표기는 톰스하드웨어·트윅타운 사양표 25인치, 트윅타운 본문 24.1인치, 프로세팅스 표 24인치로 출처마다 다릅니다.",
+    [
+     1,
+     3,
+     2
+    ]
+   ],
+   [
+    "톰스하드웨어(2024-12-15)는 649.99달러 기준으로 '최근 본 LCD 가운데 이보다 나은 영상 처리는 없었다', '지금까지 본 가장 좋은 백라이트 스트로브'라며 OLED의 대안이 될 수 있다고 했습니다. DyAc 2를 켜도 밝기는 10% 안쪽으로만 줄었다고 합니다. 단점으로는 <b>감마가 밝게 나오는 점</b>(가장 어두운 설정도 2.2보다 밝음), HDR·넓은 색역 없음, 스피커·USB 없음, 조준점·프레임 카운터 없음을 들었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "프로세팅스(2024-10-01, 제조사 제공 샘플)는 5점 만점에 5점을 주고 '지금까지 나온 조위 모니터 중 최고'라고 했지만, 1080p TN치고 비싸다(700달러)는 점과 <b>240Hz를 넘기면 들리는 작은 고주파 소음</b>을 단점으로 적었습니다. 조위는 이 소음이 '있으면 안 된다'고 답했다고 합니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "트윅타운(날짜 표기 없음, 가격은 2026-01-05 기준 649.99달러)은 79%를 줬습니다. 움직임 선명도와 마감은 좋게 봤지만 가치 점수가 65%로 가장 낮았고, 색감과 화면 선명도를 아쉬운 점으로 꼽으며 같은 돈이면 다른 고주사율 모니터(삼성 오디세이 G6, LG 27GS93Q3)도 보라고 했습니다. 밝기 표기도 320니트(톰스하드웨어, 제조사 수치)와 400니트(트윅타운 표)로 다릅니다.",
+    [
+     3,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 55명 가운데 52명이 2024년 12월 이후에 확인된, 기록 대부분이 최근인 제품입니다. 모니터 기록 비율은 2024년 0.3% → 2025년 3.8% → 2026년 11.1%로 해마다 커졌습니다.",
+   "2024년 12월 이후 모니터 기록 819건 중 52건으로 3위이고, 앞의 두 자리는 같은 회사 XL2566K(95건)와 XL2546K(73건)입니다. 게임별로는 발로란트(198건 중 22건)와 CS2(219건 중 21건) 모두 3위로 비슷합니다. 한국 선수 기록은 아직 없습니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "콘솔이나 HDMI로만 연결한다면: HDMI는 240Hz까지라 이 모니터의 400Hz를 쓸 수 없습니다. 240Hz 모델 비교 → <a href='/gear/zowie-xl2546k/'>XL2546K</a>.",
+   "360Hz면 충분하다면: 최근 기록 1위는 <a href='/gear/zowie-xl2566k/'>XL2566K</a>입니다. 다만 쿠팡의 XL2566K 상품명에는 '신제품 XL2566X+ 발송'이 적혀 있어(2026-12-22 조회) 실제로 받는 모델과 값이 이 제품과 같을 수 있습니다.",
+   "게임 말고 영상·사진 작업도 같은 화면에서 한다면: 세 리뷰 모두 TN 색감과 HDR 없음을 한계로 봤습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "BenQ Zowie XL2566X+ 400 Hz 25-inch gaming monitor review: Raw performance for esports",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/benq-zowie-xl2566x-400-hz-25-inch-gaming-monitor-review",
+    "date": "2024-12-15"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "ZOWIE XL2566X+ Review",
+    "url": "https://prosettings.net/reviews/zowie-xl2566x/",
+    "date": "2024-10-01"
+   },
+   {
+    "outlet": "TweakTown",
+    "title": "BenQ Zowie XL2566X+ Gaming Monitor Review - 1080p 400Hz for $649",
+    "url": "https://www.tweaktown.com/reviews/11261/benq-zowie-xl2566x-plus-gaming-monitor-1080p-400hz-for-dollars649/index.html",
+    "date": "날짜 표기 없음"
+   }
+  ]
+ },
+ "zowie-xl2546": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "2018년에 리뷰가 나온 <b>원래 XL2546</b>(이름 끝에 K가 없는 판)입니다. 조위 공식 사양표 기준 24.5인치 TN 240Hz, 320니트, 명암비 1000:1이고 DyAc·Black eQualizer·Color Vibrance, S Switch(유선 메뉴 조작기)와 양옆 가림판(쉴드)이 들어 있습니다. 높이 조절 140mm, 기울기 -5~20°, 좌우 회전 45°, 본체 7.2kg입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "단자는 같은 공식 페이지 안에서도 엇갈립니다. 사양표는 HDMI 2.0·HDMI 1.4·DisplayPort 1.2 각 1개, 비교표는 DVI-DL·HDMI 2개·DP 1.2로 적었습니다. 응답 속도는 B&H 판매 페이지에 0.5ms로 적혀 있지만, 조위 고객지원 페이지는 XL 시리즈의 응답 속도를 따로 공개하지 않는다고 설명합니다.",
+    [
+     1,
+     4,
+     5
+    ]
+   ],
+   [
+    "<b>단종 모델</b>입니다. 조위 호주 공식 페이지 비교표에 'Discontinued', B&H에는 '더 이상 판매하지 않음'으로 나옵니다. 같은 비교표 기준 후속 XL2546K와의 차이는 DyAc → DyAc+, S Switch 3방향 → 5방향, 설정 공유(XL Setting to Share) 추가, HDMI 2.0 세 개, 콘솔 120Hz 지원(원판은 엑스박스 시리즈 X만, K판은 PS5까지)입니다.",
+    [
+     2,
+     4,
+     1
+    ]
+   ],
+   [
+    "프로세팅스(2018-06-24)는 5점 만점에 4.5점을 주고 'TN치고 화면이 정말 좋다', 240Hz가 144Hz보다 확실히 낫고 DyAc도 광고대로 작동한다고 했습니다. 단점은 TN 화질과 좁은 시야각 두 가지였습니다. 리뷰 기준으로 왼쪽에 USB 3.0 두 개와 마이크·헤드폰 단자, 헤드셋 걸이가 있습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 <b>가장 많은 프로가 쓴 모니터</b>(1,004명)이고, 그중 604명이 CS 선수입니다. 기록에 'K'가 붙지 않은 이름만 셌고, XL2546K는 554명으로 따로 셉니다.",
+   "다만 지금은 빠르게 줄고 있습니다. 모니터 기록 비율은 2021년 31.6%가 가장 높았고 2024년 12.8%, 2026년 2.3%입니다. 2024년 12월 이후 819건 중 38건으로 4위이고(CS2 16·발로란트 12), 같은 기간 한국 선수는 MaKo·Spectra·rexi 3명입니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "지금 새로 산다면: 단종이라 이 판은 새 제품을 사기 어렵습니다. 같은 24.5인치 240Hz 후속 → <a href='/gear/zowie-xl2546k/'>XL2546K</a>.",
+   "PS5를 120Hz로 연결하려면: 공식 비교표 기준 원판은 엑스박스 시리즈 X만 120Hz입니다.",
+   "240Hz보다 높은 주사율을 원하면: 최근 기록이 많은 XL2566K(360Hz)나 <a href='/gear/zowie-xl2566x/'>XL2566X+</a>(400Hz)와 비교해 보세요. 쿠팡의 XL2566K 상품은 'XL2566X+ 발송'으로 적혀 있습니다(2026-12-22 조회)."
+  ],
+  "succ": "ZOWIE XL2546K",
+  "src": [
+   {
+    "outlet": "ZOWIE UK (공식)",
+    "title": "XL2546 240Hz 24.5 inch Gaming Monitor for Esports",
+    "url": "https://zowie.benq.eu/en-uk/monitor/xl2546.html",
+    "date": "날짜 표기 없음, 2026-12-23 열람"
+   },
+   {
+    "outlet": "ZOWIE Australia (공식)",
+    "title": "XL2546 240Hz 24.5 inch Gaming Monitor for Esports",
+    "url": "https://zowie.benq.com/en-au/monitor/xl2546.html",
+    "date": "날짜 표기 없음, 2026-12-23 열람"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "ZOWIE XL2546 Review",
+    "url": "https://prosettings.net/reviews/zowie-xl2546",
+    "date": "2018-06-24"
+   },
+   {
+    "outlet": "B&H Photo",
+    "title": "BenQ ZOWIE XL2546 24.5\" LED Monitor",
+    "url": "https://www.bhphotovideo.com/c/product/1330807-REG/benq_zowie_xl2546_zowie_24_5_led_monitor.html",
+    "date": "2026-12-23 열람"
+   },
+   {
+    "outlet": "ZOWIE Canada 고객지원 (공식)",
+    "title": "XL2546 FAQ",
+    "url": "https://zowie.benq.com/en-ca/support/products/monitor/xl2546.html",
+    "date": "2026-12-23 열람"
+   }
+  ]
+ },
+ "razer-blackshark-v2-pro": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "리뷰가 많은 것은 <b>2023년판</b>입니다. 50mm TriForce Titanium 드라이버, 12Hz~28kHz, 320g, 2.4GHz 무선과 블루투스 5.2, 배터리 70시간(15분 충전에 6시간)이고 출시가는 199.99달러였습니다. 2020년 첫 판과 비교하면 블루투스가 생기고, 마이크가 32kHz 'HyperClear Super Wideband'로 바뀌고, micro-USB가 USB-C로, 배터리가 24시간에서 70시간으로 늘었습니다. 대신 <b>3.5mm 유선 단자가 없어졌습니다</b>.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "네 리뷰가 모두 가장 높게 본 것은 <b>마이크</b>입니다. 톰스하드웨어(2023-04-27)는 동료가 '실제 목소리보다 좋게 들린다'고 했다고 적었고, 테크레이더는 '놀라운 마이크', 게임스레이더+는 '무선 헤드셋 중 최고의 마이크', 프로세팅스는 '게이밍 헤드셋 중 손꼽히는 마이크'라고 했습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "소리, 특히 저음은 의견이 갈립니다. 테크레이더(2023-04-27, 4.5점)는 '저음이 다소 약하다', 톰스하드웨어는 중음 위주에 저음은 깊지만 힘이 조금 모자라고 고음이 가끔 얇다고 했습니다. 게임스레이더+(2023-07-14)는 '레이저 헤드셋 중 가장 좋은 소리'라고 했고, 프로세팅스(2024-03-27, 4.5점)는 기본 소리는 날카롭고 저음이 흐리지만 EQ를 맞추면 괜찮다고 했습니다.",
+    [
+     2,
+     1,
+     3,
+     4
+    ]
+   ],
+   [
+    "단점으로는 블루투스와 2.4GHz 소리를 동시에 들을 수 없는 점, 유선 연결 없음, 이어컵이 돌아가지 않아 들고 다니기 불편한 점(톰스하드웨어), 엑스박스 미지원(게임스레이더+), 귀가 더워지는 쿠션과 큰 블루투스 지연(프로세팅스)이 나왔습니다. 게임스레이더+는 2025년 갱신에서 후속 V3 Pro에 ANC와 동시 연결이 생겼다면서도 V2 Pro가 있으면 바꿀 필요는 없다고 했습니다.",
+    [
+     1,
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 77명 중 49명이 발로란트 선수로, 발로란트 쪽에 크게 몰려 있습니다. 2024년 12월 이후 헤드셋 기록 840건 중 33건으로 전체 5위지만, 발로란트만 보면 206건 중 24건으로 <b>2위</b>(1위 하이퍼엑스 클라우드 2, 33건)입니다. CS2는 같은 기간 218건 중 5건입니다.",
+   "한국 선수 10명 중 6명(free1ng·MaKo·BeYN·Athan·Yong·ZynX)이 2024년 12월 이후 기록입니다. 우리 기록은 2020년판과 2023년판을 구분하지 않으므로, 위 리뷰 내용이 기록 속 선수의 판과 같다고 단정할 수는 없습니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "PC에 선으로 꽂아 쓰고 싶다면: 2023년판은 3.5mm 유선 연결이 없습니다. 유선 비교 → <a href='/gear/hyperx-cloud-ii/'>하이퍼엑스 클라우드 2</a>.",
+   "엑스박스에서 쓰려면: 게임스레이더+ 기준 지원하지 않습니다.",
+   "폰 통화를 들으면서 게임 소리도 들으려면: 동시 재생이 안 됩니다. 이 기능이 있는 후속 → <a href='/gear/razer-blackshark-v3-pro/'>블랙샤크 V3 프로</a>."
+  ],
+  "buynote": "쿠팡 상품명에 <b>'2023'</b>이 적혀 있어 아래 리뷰와 같은 판입니다(2026-12-18 조회).",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer BlackShark V2 Pro (2023) Review: Same Great Headset, but Better",
+    "url": "https://www.tomshardware.com/reviews/razer-blackshark-v2-pro-2023",
+    "date": "2023-04-27"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Razer BlackShark V2 Pro (2023) review: a fantastic update but where's the bass?",
+    "url": "https://www.techradar.com/reviews/razer-blackshark-v2-pro-2023",
+    "date": "2023-04-27"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Razer BlackShark V2 Pro (2023) review",
+    "url": "https://www.gamesradar.com/razer-blackshark-v2-pro-2023-review",
+    "date": "2023-07-14 (2025-09-29 갱신)"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "Razer BlackShark V2 Pro Review",
+    "url": "https://prosettings.net/reviews/razer-blackshark-v2-pro/",
+    "date": "2024-03-27"
+   }
+  ]
+ },
+ "logitech-g-pro-x-wireless": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "2020년에 나온 <b>첫 무선 PRO X 헤드셋</b>입니다. 50mm PRO-G 드라이버, LIGHTSPEED 2.4GHz 동글 전용(네 리뷰 모두 블루투스 없음), 분리형 마이크, Blue VO!CE 마이크 보정, 인조가죽 패드에 벨루어 패드 동봉입니다. 배터리는 제조사 20시간이고 사운드가이즈 실측은 21시간 33분, 무선 거리는 제조사 기준 13m 이상입니다. USB-C는 충전용이라 <b>선을 꽂아도 소리는 나오지 않습니다</b>(사운드가이즈).",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "무게는 PC 게이머 370g, 톰스하드웨어 0.7파운드(약 317g)로 출처끼리 다릅니다. 출시가는 199~200달러였고, 사운드가이즈가 본 상자에는 229.99달러로 적혀 있었습니다.",
+    [
+     2,
+     1,
+     4
+    ]
+   ],
+   [
+    "평가는 엇갈립니다. 톰스하드웨어(2020-07-28)는 좋은 소리와 강한 무선 신호를 장점으로, 비싼 값과 몇 시간 뒤의 불편함을 단점으로 들었습니다. PC 게이머(2020-08-20)는 <b>68점</b>으로 소리는 보통, 마이크는 실망스럽고 값이 너무 높아 권하기 어렵다고 했습니다. 테크레이더(2022-10-06 갱신)는 소리·마감·착용감을 좋게 보면서도 '마이크가 약하다'고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "사운드가이즈(2022-03-01, 2025-02-27 갱신)는 7.3점으로 '유선 G PRO X에 무선만 더하고 70달러 비싼 제품'이라면서 배터리와 Blue VO!CE 소프트웨어를 장점으로, 콘솔에서 쓰기 불편한 점을 단점으로 꼽았습니다. 같은 글에서 후속 PRO X 2 LIGHTSPEED가 나왔다고 알립니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 100명은 CS 33명·발로란트 31명이 대부분입니다. 헤드셋 기록 비율은 2021년 1.9%부터 2026년 1.4%까지 1~3% 사이에서 크게 오르내리지 않았습니다.",
+   "2024년 12월 이후 헤드셋 840건 중 18건(7위)입니다. 같은 기간 유선 G PRO X가 61건(2위), 후속 PRO X 2가 35건(4위, 표기가 다른 몇 건 제외)이라 같은 회사 안에서는 유선판과 새 무선판 쪽이 더 많습니다. 한국 선수는 오버워치 F4zE·Spectra 2명입니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "폰·노트북에 블루투스로 연결하려면: 이 헤드셋은 블루투스가 없습니다.",
+   "선으로도 소리를 듣고 싶다면: USB-C는 충전용입니다. 유선판 → <a href='/gear/logitech-g-pro-x/'>G PRO X</a>.",
+   "지금 무선으로 새로 산다면: 후속 → <a href='/gear/logitech-g-pro-x-2-lightspeed/'>G PRO X 2 LIGHTSPEED</a>."
+  ],
+  "succ": "Logitech G PRO X 2 LIGHTSPEED",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G Pro X Lightspeed Wireless Gaming Headset Review: Refined, Long-Range Audio",
+    "url": "https://www.tomshardware.com/reviews/logitech-g-pro-x-lightspeedf-wireless-gaming-headset",
+    "date": "2020-07-28"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech G Pro X Wireless gaming headset review",
+    "url": "https://www.pcgamer.com/logitech-g-pro-x-wireless-gaming-headset-review/",
+    "date": "2020-08-20"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Logitech Pro X Wireless Lightspeed review",
+    "url": "https://www.techradar.com/reviews/logitech-pro-x-wireless-lightspeed",
+    "date": "2022-10-06 갱신"
+   },
+   {
+    "outlet": "SoundGuys",
+    "title": "Logitech G Pro X Wireless review",
+    "url": "https://www.soundguys.com/logitech-g-pro-x-wireless-review-40137/",
+    "date": "2022-03-01 (2025-02-27 갱신)"
+   }
+  ]
+ },
+ "wooting-two-he": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "우팅의 <b>풀배열</b> 홀 이펙트(자석 감지) 아날로그 키보드입니다. 게이트론이 만든 Lekker 리니어 스위치(60cN), 작동점 0.1~4.0mm를 0.1mm 단위로 키마다 조절, 래피드 트리거, 1,000Hz(PC 게이머)이고, 핫스왑은 Lekker 스위치끼리만 됩니다. 크기 460×150×39mm, 무게 950g, 1.8m USB-C 케이블, 보증 2년입니다.",
+    [
+     2,
+     1,
+     3,
+     4
+    ]
+   ],
+   [
+    "값은 톰스하드웨어(2021-10-08) 본문 184달러, PC 게이머(2021-12-13)·테크스팟(2022-02-25) 195달러로 적혀 있고, 손목 받침은 따로 약 29~30달러입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "가장 큰 주의점은 <b>아날로그 입력을 게임이 받아 줘야 한다</b>는 점입니다. 톰스하드웨어는 포르자·포트나이트에서는 잘 됐지만 콜 오브 듀티 블랙 옵스 콜드 워에서는 아날로그를 켜면 마우스가 멈췄다며, 하려는 게임이 지원하지 않으면 살 이유가 없다고 했습니다. 테크스팟은 직접 해 본 게임 가운데 포르자 호라이즌 5·파 크라이 6 등은 잘 됐고, 사이버펑크 2077은 게임 안에서 WASD 설정을 풀어야 했으며 화면 안내 아이콘이 패드와 키보드 사이를 오가는 문제가 있었다고 적었습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "점수는 PC 게이머 91점, 테크스팟 85점입니다. 단점으로 톰스하드웨어는 플라스틱 케이스의 삐걱거림과 싼 키캡을, 테크스팟은 매크로 키·잠금 표시등·USB 통과 단자가 없는 점과 게임별 프로필 자동 전환이 안 되는 점을 들었습니다. 키캡 재질은 ABS(톰스하드웨어·PC 게이머)와 PBT(테크스팟)로, 매크로 지원은 '있음'(테크파워업 사양표)과 '없음'(테크스팟)으로 출처끼리 다릅니다.",
+    [
+     2,
+     3,
+     1,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 30명 가운데 CS 12명, osu! 9명입니다. 2024년 12월 이후 확인된 13명 중에는 osu! 선수가 6명으로 가장 많고, osu! 키보드 기록 96건 중 4위(우팅 80HE·60HE 12건씩, 우팅 UwU 9건 다음)입니다.",
+   "키보드 전체로 보면 같은 기간 947건 중 13건(12위)이고, 같은 회사의 60HE(120건)·80HE(68건)·60HE+(56건) 같은 작은 배열이 훨씬 많습니다. 한국 선수 기록은 없습니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "숫자 키패드가 필요 없다면: FPS 프로 기록은 작은 배열이 대부분입니다. 비교 → <a href='/gear/wooting-80he/'>우팅 80HE</a> · <a href='/gear/wooting-60he-v2/'>우팅 60HE v2</a>.",
+   "단단한 금속 케이스·고급 키캡을 원하면: 톰스하드웨어가 케이스 삐걱거림과 키캡 품질을 아쉽다고 했습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Wooting Two HE Review: Doesn't Play Well with Everything",
+    "url": "https://www.tomshardware.com/reviews/wooting-two-he",
+    "date": "2021-10-08"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Wooting Two HE gaming keyboard review",
+    "url": "https://www.pcgamer.com/wooting-two-he-review/",
+    "date": "2021-12-13"
+   },
+   {
+    "outlet": "TechSpot",
+    "title": "Revisiting Analog Keyboards: Wooting two HE Review",
+    "url": "https://www.techspot.com/review/2399-wooting-two-he-keyboard",
+    "date": "2022-02-25"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Wooting two HE Keyboard Review",
+    "url": "https://techpowerup.com/review/wooting-two-he",
+    "date": "날짜 표기 없음 (사양표만)"
+   }
+  ]
+ },
+ "logitech-g-pro": {
+  "checked": "2026-12-23",
+  "facts": [
+   [
+    "이 페이지는 <b>키보드</b> G PRO입니다(같은 이름의 마우스·헤드셋과 다른 제품). 2017년에 나온 숫자 키패드 없는 텐키리스 배열이고, 분리되는 micro-USB 케이블, 키마다 RGB, 펑션 키 12개에 매크로를 넣는 방식, 각도 다리(평평·4°·8°)가 있습니다. 출시가는 129.99달러였습니다(디지털 트렌드).",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "<b>스위치가 두 세대</b>입니다. 처음 판은 로지텍 자체 Romer-G로, 디지털 트렌드(2017-04-05) 기준 1.5mm 작동·전체 3.0mm·45g입니다. 나중 판은 GX 스위치로, 지금 로지텍 공식 페이지는 GX Blue(딸깍)와 GX Red(리니어) 중 고르게 되어 있고, 트러스티드 리뷰는 GX Blue를 약 60cN·4mm로 적었습니다. 우리 기록은 두 판을 나누지 않습니다.",
+    [
+     1,
+     4,
+     2
+    ]
+   ],
+   [
+    "디지털 트렌드는 에디터스 초이스로 '이스포츠 선수와 일반 PC 게이머 모두에게 필수'라고 하면서도 매크로가 펑션 키에만 들어가는 점, USB 통과 단자와 미디어 키가 없는 점을 단점으로 들었습니다. 프로세팅스(2019-04-04, Romer-G 판)는 3.5점으로 게임 성능·타자감은 좋지만 <b>전용 스위치라 키캡을 바꿀 수 없다</b>고 했습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "트러스티드 리뷰(GX Blue 판, 날짜 표기 없음, 119.99파운드)는 작고 들고 다니기 좋으며 키감과 조명이 훌륭하다고 했지만, 게임 환경에 따라 소리가 클 수 있고 스위치가 체리 MX를 그대로 닮았다는 점을 단점으로 적었습니다. 로지텍 공식 페이지는 '키보드 매크로는 대회에서 대개 허용되지 않는다'고 따로 밝힙니다.",
+    [
+     2,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록 345명은 CS 139명, 오버워치 78명, 발로란트 50명 순입니다. 오버워치에서는 키보드 기록 457건 중 78건으로 <b>전 기간 1위</b>이고, 한국 선수 41명 중 39명이 오버워치 선수입니다(한국 오버워치 키보드 기록 93건 중 39건).",
+   "하지만 최근에는 거의 보이지 않습니다. 키보드 기록 비율은 2023년 7.7% → 2026년 0.6%이고, 2024년 12월 이후 오버워치 키보드 71건 중 G PRO는 1건, 1위는 우팅 60HE(14건)입니다. 같은 기간 전체로는 947건 중 16건입니다(2026-12-23 집계)."
+  ],
+  "skip": [
+   "래피드 트리거(누르는 깊이 조절)를 원하면: 이 키보드는 일반 기계식 스위치입니다. 최근 오버워치 1위 → <a href='/gear/wooting-60he/'>우팅 60HE</a>.",
+   "키캡을 바꿔 꾸미고 싶다면: 처음 판(Romer-G)은 키캡 교체가 안 됩니다. 판을 꼭 확인하세요.",
+   "조용한 키보드가 필요하면: GX Blue는 딸깍 소리가 나는 스위치라 GX Red 판을 고르세요."
+  ],
+  "searchnote": "쿠팡 검색 결과에는 같은 이름의 <b>G PRO 마우스·헤드셋</b>, PRO X 키보드가 섞일 수 있습니다. '텐키리스 기계식 키보드'와 스위치 종류(GX Blue/Red)를 확인하세요.",
+  "src": [
+   {
+    "outlet": "Digital Trends",
+    "title": "Logitech G Pro Mechanical Gaming Keyboard Review",
+    "url": "https://digitaltrends.com/computing/logitech-g-pro-mechanical-gaming-keyboard-review",
+    "date": "2017-04-05 (2019-08-23 갱신)"
+   },
+   {
+    "outlet": "Trusted Reviews",
+    "title": "Logitech G Pro Keyboard Review",
+    "url": "https://www.trustedreviews.com/reviews/logitech-g-pro-keyboard/",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "Logitech G Pro Mechanical Keyboard Review",
+    "url": "https://prosettings.net/review/logitech-g-pro-mechanical-keyboard/",
+    "date": "2019-04-04"
+   },
+   {
+    "outlet": "Logitech G (공식)",
+    "title": "PRO Mechanical Gaming Keyboard",
+    "url": "https://www.logitechg.com/en-ph/products/gaming-keyboards/pro-mechanical-gaming-keyboard.920-010074.html",
+    "date": "2026-12-23 열람"
+   }
+  ]
  }
 }

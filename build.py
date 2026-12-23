@@ -527,7 +527,7 @@ def gear_counts(ps, slot):
             nm.setdefault(k, collections.Counter())[g['full']] += 1
     return collections.Counter({nm[k].most_common(1)[0][0]: v for k, v in c.items()})
 
-DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20')}   # 단종품: 구매 버튼을 달지 않는다
+DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 
 def buy(full, small=False):
     u = LINKS.get(norm(full))
@@ -1659,9 +1659,10 @@ def product_page(x, pages_set, all_ps):
 {f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
-    _hasspec = bool(MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or MONSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())) or KBSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower())))
+    _nk = re.sub(r'[^a-z0-9]', '', nm.lower())   # 2026-12-23 17시: 같은 이름의 다른 부위(예: 'Logitech G PRO' 키보드 페이지에 마우스 무게) 스펙이 제목에 붙던 오류 → 부위별로만 찾는다
+    _hasspec = bool(MSPEC.get(_nk) if k == 'mouse' else (MONSPEC.get(_nk) if k == 'monitor' else KBSPEC.get(_nk) if k in ('keyboard', 'pad', 'headset') else None))
     title = f"{nm} 쓰는 프로게이머 {len(users)}명{f' — {alias.split(chr(44))[0]}' if alias else (f' — {ko}' if ko != nm else '')}{' · 스펙' if _hasspec else ''} ({SITE})"
-    _ms = MSPEC.get(re.sub(r'[^a-z0-9]', '', nm.lower()))
+    _ms = MSPEC.get(_nk) if k == 'mouse' else None
     if _ms and _ms.get('g'):   # "지슈라2 무게" 같은 스펙 검색용: 무게를 제목 앞에
         _kn = alias.split(chr(44))[0].strip() if alias else (ko if ko != nm else nm)
         title = f"{_kn} 무게 {_ms['g']:g}g" + (f"·크기 {_ms['l']:g}×{_ms['w']:g}mm" if _ms.get('l') and _ms.get('w') else '') + f" — 프로 {len(users)}명 사용 ({nm})"
@@ -2493,20 +2494,27 @@ def _body_chars(h):
     return len(re.sub(r'\s+', '', html.unescape(re.sub(r'<[^>]+>', '', b))))
 
 THIN_GATE = []
+THIN_NOBUY = []
 def thin_player_gate(pages, limit=800):
     # 애드센스 관문(2026-12-22): 색인 중인 선수 페이지의 본문(메뉴·푸터 제외)이 800자 미만이면 noindex,follow + 사이트맵 제외.
     # 서치콘솔 노출이 있었던 주소(GSC_KEEP)는 지키고 글을 보강한다. 글이 늘면 다음 빌드에서 자동으로 풀린다.
     out = set()
     for p in pages:
         u = url(p)
-        if u in GA_VISITED or not index_worthy(p): continue
+        if not index_worthy(p): continue
         f = os.path.join(OUT, u[len(ROOT):], 'index.html')
         try: h = open(f, encoding='utf-8').read()
         except OSError: continue
+        if u in GA_VISITED:   # 2026-12-23 17시(16시 두 AI 토론): 방문 기록이 있어 색인은 지키지만 본문이 800자 미만인 선수 페이지는 구매 버튼을 두지 않는다(영구 기준, 글이 늘면 자동으로 돌아옴)
+            if 'name="robots"' not in h and _body_chars(h) < limit and 'coupang.com' in h:
+                h2 = re.sub(r'<div class="cpp">.*?</div>', '', h, flags=re.S)
+                h2 = re.sub(r'<a\b[^>]*coupang\.com[^>]*>.*?</a>', '', h2, flags=re.S)
+                if h2 != h: open(f, 'w', encoding='utf-8').write(h2); THIN_NOBUY.append(u)
+            continue
         if 'name="robots"' in h or _body_chars(h) >= limit: continue
         h = h.replace('<meta name="google-adsense-account"', '<meta name="robots" content="noindex,follow" data-qg="1"><meta name="google-adsense-account"', 1)
         open(f, 'w', encoding='utf-8').write(h); out.add(u); THIN_GATE.append(u)
-    print('thin_gate', len(out), sorted(out)[:10])
+    print('thin_gate', len(out), sorted(out)[:10], 'thin_nobuy', THIN_NOBUY)
     return out
 
 def compare_pages(ps):
