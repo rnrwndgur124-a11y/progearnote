@@ -5893,5 +5893,293 @@
     "date": "2019-08-13"
    }
   ]
+ },
+ "razer-blackshark-v2-x": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "톰스하드웨어(2020-08-22) 사양은 <b>50mm 트라이포스 드라이버</b>, 32Ω, 12Hz~28kHz, 무게 240g입니다. 선은 3.5mm 하나(1.3m)뿐이고 마이크는 떼어지지 않습니다. 당시 권장가는 59.99달러로, USB 사운드카드가 들어 있는 형제 모델 블랙샤크 V2(99.99달러)보다 40달러 쌌습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "상자에 적힌 <b>7.1 서라운드는 그대로는 안 됩니다</b>. 같은 리뷰에 따르면 윈도우 10(64비트)에서만, USB로 연결해야 하고 따로 받는 앱에 코드를 넣어 켜야 하는데, 이 제품에는 USB 어댑터가 없습니다. 단점 첫 줄이 'USB 어댑터 없음'이었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "만듦새 평가는 두 매체가 반대입니다. 톰스하드웨어는 금속 받침이 휠 것 같고, 이어컵이 돌아가지 않고 선이 드러나 있어 '싸게 만든 느낌'이라고 했습니다. 하드웨어캐넉스(2020-07-30)는 길이 조절 레일이 V2보다 부드럽고 만듦새가 '오히려 V2보다 낫다'고 봤습니다. 대신 하드웨어캐넉스는 이어컵 속이 비어 있고, 케이블을 끝까지 당기면 고장 날 수 있으며 케이블 소음이 조금 더 난다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "착용감과 소리는 두 곳 모두 좋게 봤습니다. 톰스하드웨어는 '매우 편하다', 하드웨어캐넉스는 6시간 써도 눌리는 곳이 없었다고 했습니다. 하드웨어캐넉스는 V2와 같은 드라이버라 소리가 '거의 같고' 저음은 조금 더 풍부하며, 메인보드에 꽂아 비교한 마이크 소리도 V2와 같았다고 했습니다. 톰스하드웨어는 기본 상태에서 고음이 조금 먹먹하고 옆 사람에게 소리가 새는 편이라고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 이 이름으로 적힌 선수는 전체 기간 [[AC]]명이고, 그중 [[C]]명이 [[since]] 이후 기록입니다. 기록이 최근에 몰린 편이라 헤드셋 [[N]]명 가운데 [[R]]위입니다. 'Wired'를 붙여 적은 기록 [[C:Razer BlackShark V2 X Wired]]명은 따로 셌습니다.",
+   "같은 기간 같은 블랙샤크 계열은 무선 <a href='/gear/razer-blackshark-v2-pro/'>V2 Pro</a>가 [[C:Razer BlackShark V2 Pro]]명([[R:Razer BlackShark V2 Pro]]위), USB 카드가 있는 <a href='/gear/razer-blackshark-v2/'>V2</a>가 [[C:Razer BlackShark V2]]명입니다. 프로 기록은 무선 Pro 쪽에 훨씬 많이 몰려 있고, V2 X는 '계열 가운데 가장 싼 유선 판'으로 보는 편이 맞습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "가상 7.1 서라운드를 꼭 쓰려면: USB 사운드카드가 따로 필요합니다. 카드가 들어 있는 <a href='/gear/razer-blackshark-v2/'>블랙샤크 V2</a>를 보세요.",
+   "선 없이 쓰고 싶다면: 이 제품은 3.5mm 유선뿐입니다. 프로 기록이 가장 많은 같은 계열 무선 판은 <a href='/gear/razer-blackshark-v2-pro/'>V2 Pro</a>입니다.",
+   "가방에 넣고 다니며 험하게 쓸 거라면: 톰스하드웨어가 받침과 드러난 선을 약점으로 꼽았고, 이어컵이 접히거나 돌아가지 않습니다."
+  ],
+  "buynote": "아래 쿠팡 상품은 상품명에 <b>'벌크'</b>가 적혀 있습니다(2026-12 조회). 정품 상자 포장이 아닐 수 있으니 보증(국내 A/S) 조건을 판매자에게 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer BlackShark V2 X Review: Affordable Surround Sound",
+    "url": "https://www.tomshardware.com/reviews/razer-blackshark-v2-x-review-affordable-surround-sound",
+    "date": "2020-08-22"
+   },
+   {
+    "outlet": "Hardware Canucks",
+    "title": "Razer NAILED IT – BlackShark V2 & V2 X Gaming Headset Review",
+    "url": "https://hardwarecanucks.com/gaming-headsets/razer-blackshark-v2-v2-x-review/",
+    "date": "2020-07-30"
+   }
+  ]
+ },
+ "logitech-g733": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "무게는 두 리뷰 모두 <b>278g</b>, 드라이버는 40mm 프로-G입니다. 연결은 2.4GHz 라이트스피드 USB 수신기 방식이고 두 리뷰 모두 블루투스는 언급하지 않았습니다. 마이크는 떼어 낼 수 있습니다. 값은 톰스하드웨어(2020-08-25) 129.99달러, PC게이머(2020-10-23) 130달러로 같습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "배터리는 로지텍 발표 기준 기본 조명 켜고 최대 20시간, 끄면 최대 29시간입니다. 톰스하드웨어 리뷰어가 조명 밝기 100%로 6시간 쓰자 66%가 남았고, 지헙(G Hub)은 약 15시간이 더 남았다고 표시했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "<b>마이크는 두 매체 모두 약점으로 봤습니다.</b> 톰스하드웨어는 단점에 '아쉬운 마이크 음질'을 넣었고, 동료들이 '먹먹하고 콧소리가 난다'고 했다고 적었습니다. PC게이머의 결론은 '듣기보다 보기가 훨씬 낫다'였고 단점으로 약한 저음과 어색한 조명 위치를 꼽았습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "좋은 점은 갈립니다. 톰스하드웨어는 균형 잡힌 소리와 지헙 설정, 가벼움을 장점으로 들며 DTS 헤드폰:X 2.0을 칭찬했습니다. PC게이머는 편한 착용감, 색상 고르는 재미, 괜찮은 방향감을 장점으로 꼽았습니다. 톰스하드웨어는 이어컵이 어느 쪽으로도 돌아가지 않아 '맞으면 편하고 안 맞으면 끝'이라고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 'Logitech G733'으로 적힌 선수는 [[AC]]명이고, 'G733 Lightspeed Wireless'처럼 이름을 길게 적은 기록 [[AC:Logitech G733 Lightspeed Wireless]]명은 <a href='/gear/logitech-g733-lightspeed/'>따로 페이지</a>에 셌습니다. 'K/DA'·'KDA EDITION'처럼 한정판 이름으로 적힌 기록도 1명씩 있습니다.",
+   "[[since]] 이후 헤드셋 [[N]]명 중 [[C]]명으로 [[R]]위입니다. 같은 로지텍 무선 헤드셋 가운데 프로 기록이 많은 것은 <a href='/gear/logitech-g-pro-x-2-lightspeed/'>G PRO X 2 라이트스피드</a>([[C:~^logitechgprox2lightspeed]]명, 'Wireless'를 붙인 표기까지 합친 수)입니다. G733은 대회 장비라기보다 가볍고 색이 다양한 무선 헤드셋으로 고르는 경우가 맞습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "방송·디스코드에서 마이크 소리가 중요하면: 두 리뷰 모두 마이크를 단점으로 꼽았습니다. 따로 마이크를 쓰는 편이 낫습니다.",
+   "저음이 단단한 소리를 원하면: PC게이머가 단점에 '약한 저음'을 넣었습니다(톰스하드웨어는 베이스 부스트를 켜면 나아졌다고 했습니다).",
+   "조명보다 소리·마이크가 먼저라면: 같은 값대에서 PC게이머는 '보기가 듣기보다 낫다', 톰스하드웨어는 마이크가 아쉽다고 했습니다. 프로 기록이 많은 로지텍 무선 헤드셋은 <a href='/gear/logitech-g-pro-x-2-lightspeed/'>G PRO X 2 라이트스피드</a>입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G733 Lightspeed Review: Athleisure Audio",
+    "url": "https://www.tomshardware.com/reviews/logitech-g733-lightspeed-review-athleisure-audio",
+    "date": "2020-08-25"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech G733 Lightspeed Wireless RGB gaming headset review",
+    "url": "https://www.pcgamer.com/logitech-g733-lightspeed-wireless-rgb-gaming-headset-review/",
+    "date": "2020-10-23"
+   }
+  ]
+ },
+ "asus-tuf-gaming-vg259qm": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "에이수스 공식 페이지는 이 모델을 <b>Fast IPS</b>, '오버클럭으로 280Hz', 1ms(GTG), 명암비 1,000:1, DisplayHDR 400, G-Sync 호환 인증으로 소개합니다. 단자는 DisplayPort 1.2 하나, HDMI 2.0 둘, 이어폰 단자입니다. 받침은 높이 0~130mm, 좌우 회전 ±90°, 세로 회전 ±90°, 기울기 -5°~+33°까지 됩니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "톰스하드웨어(2020-09-14, 에디터스 초이스) 기준 기본 주사율은 240Hz이고, 화면 메뉴에서 오버클럭을 켜야 280Hz가 됩니다. <b>280Hz는 DisplayPort에서만</b> 나오고 HDMI는 240Hz까지입니다. 리뷰어의 제품은 280Hz에서 안정적으로 돌았다고 했습니다. USB 단자는 없습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "이 모니터의 가장 큰 특징은 <b>잔상 줄이기(ELMB)와 가변 주사율을 동시에</b> 켤 수 있다는 점입니다. 에이수스는 이를 ELMB Sync라고 부르고, 톰스하드웨어는 280Hz에서 둘을 함께 켜고 쓸 수 있다며 장점 첫 줄에 올렸습니다. 다만 ELMB를 켜면 오버드라이브 설정은 잠기고, HDR을 켜면 ELMB는 꺼집니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "단점은 '밝게 뜨는 감마', 넓은 색 영역 없음(sRGB까지), 'HDR이 살지 않음'이었습니다. 리뷰어는 HDR을 켜도 SDR과 거의 같아 보여 꺼 두라고 권했습니다. 화면 크기는 사양표에 24.5형, 본문에 '25형'으로 다르게 적혀 있습니다. 당시 값은 320~430달러로 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "에이수스 공식 페이지에는 이 모델의 보안 업데이트 지원 기간이 <b>2026년 12월 31일까지</b>로 적혀 있습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 이 모니터는 이름이 여러 가지로 적혀 있습니다. 'ASUS TUF Gaming VG259QM' [[AC]]명, 'ASUS VG259QM' [[AC:ASUS VG259QM]]명, 'ASUS TUF VG259QM' [[AC:ASUS TUF VG259QM]]명을 합치면 전체 기간 [[AC:~vg259qm$]]명입니다. 표기가 달라 사이트에는 페이지가 따로 있고, 이 페이지 숫자는 첫 번째 표기 기준입니다.",
+   "[[since]] 이후에는 표기를 합쳐 [[C:~vg259qm$]]명이고, 그중 'ASUS VG259QM' 표기가 [[C:ASUS VG259QM]]명으로 가장 많습니다. 이 페이지 표기('ASUS TUF Gaming VG259QM')만 보면 모니터 [[N]]명 가운데 [[C]]명([[R]]위)입니다. 리뷰가 나온 지 6년이 넘었지만, 표기를 합치면 최근 기록에도 꾸준히 남아 있는 280Hz 모니터입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "색이 정확하거나 HDR이 화사한 화면을 원하면: 리뷰가 sRGB까지만, HDR은 SDR과 거의 같다고 했습니다.",
+   "HDMI로 콘솔·노트북을 연결해 280Hz를 쓰려면: HDMI는 240Hz까지입니다.",
+   "360Hz 이상이 필요하면: 이 모델은 오버클럭 280Hz가 끝입니다. 주사율별 프로 사용 순위는 <a href='/report/pro-monitor-refresh-rate-size/'>프로 모니터 주사율·크기 리포트</a>에서 보세요."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 VG259QM을 확인하지 못해 검색 결과로 연결됩니다. 이름이 비슷한 <b>VG259QMY·VG259Q</b> 같은 다른 판이 섞일 수 있으니 모델명을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Asus TUF VG259QM Monitor Review: Ultimate 280Hz Gaming",
+    "url": "https://www.tomshardware.com/reviews/asus-tuf-vg259qm",
+    "date": "2020-09-14"
+   },
+   {
+    "outlet": "ASUS 공식 페이지",
+    "title": "TUF Gaming VG259QM | Monitors | ASUS USA",
+    "url": "https://www.asus.com/us/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg259qm/",
+    "date": "2026-12-24 확인"
+   }
+  ]
+ },
+ "razer-huntsman-v2": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "톰스하드웨어(2021-09-16) 사양은 풀배열, 2세대 광축 <b>리니어</b>(시험품, 4mm 이동·1.2mm 작동·45g) 또는 클릭 광축, 더블샷 PBT 키캡, 알루미늄 상판, 1,210g입니다. 리니어·클릭 판 모두 흡음재가 들어가 리니어는 스페이스바 말고는 스테빌 잡소리가 거의 없었다고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "레이저 첫 <b>8,000Hz</b> 키보드이고 시냅스에서 125~4,000Hz로 낮출 수 있습니다. 하지만 리뷰어는 1,000Hz 키보드보다 화면에 입력이 빨리 나온다고 느끼지 못했고, 단점에 '8,000Hz는 알아채기 어렵다'를 넣었습니다. 8,000Hz로 타자를 칠 때 CPU 사용률은 9~13%로 1,000Hz와 큰 차이가 없었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "자석식 손목 받침은 푹신한 인조가죽이라 장점에 들었지만, 꽉 누르면 폼과 플라스틱이 '바스락거려' 오래 쓰면 닳을 수 있다고 했습니다. USB 연결 통로(패스스루)와 매크로 키는 없고, 비슷한 값의 경쟁 제품에 비해 매크로 키가 없다는 점을 단점으로 꼽았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스가이드(2021-10-01, 에디터스 초이스, 클릭 판 시험)는 결론을 '전작보다 조금 나아진 정도'로 냈습니다. 장점은 편한 키·스위치, RGB, 깔끔한 디자인, 전보다 싼 값, 단점은 큰 변화가 적고 여전히 비싸다는 점이었습니다. 값은 두 매체 모두 스위치에 따라 190~200달러로 적었는데, 톰스하드웨어는 어느 스위치가 190달러인지 본문 두 곳에 서로 다르게 적었습니다.",
+    [
+     2,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "이 풀배열 판은 우리 기록 전체 기간 [[AC]]명입니다. 같은 V2의 텐키리스는 'TKL' [[AC:Razer Huntsman V2 TKL]]명·'Tenkeyless' [[AC:Razer Huntsman V2 Tenkeyless]]명으로 이름이 둘로 적혀 있어 따로 셌습니다.",
+   "[[since]] 이후 키보드 [[N]]명 중 [[C]]명([[R]]위)입니다. 같은 기간 V2 텐키리스는 두 표기를 합쳐 [[C:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]명, 후속 <a href='/gear/razer-huntsman-v3-pro-tkl/'>헌츠맨 V3 프로 TKL</a>은 [[C:Razer Huntsman V3 Pro TKL]]명입니다. 프로 기록 전체에서 풀배열 비중이 해마다 줄어든 흐름은 <a href='/report/pro-keyboard-size-shift-2020-2026/'>프로 키보드 크기 리포트</a>에 정리했습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "8,000Hz 때문에 사려는 것이라면: 리뷰어도 1,000Hz와 차이를 느끼지 못했다고 했습니다.",
+   "책상이 좁거나 마우스를 크게 휘두르는 FPS 위주라면: 풀배열이라 자리를 많이 차지합니다. 같은 V2의 <a href='/gear/razer-huntsman-v2-tkl/'>TKL</a>이 있습니다.",
+   "매크로 키나 USB 연결 통로가 필요하면: 이 제품에는 둘 다 없습니다."
+  ],
+  "buynote": "아래 쿠팡 상품은 상품명이 <b>'Huntsman V2 Linear KR 유선 일반형'</b>(리니어 광축·한글 자판·풀배열)입니다. 클릭 광축을 원하면 다른 판을 찾아야 합니다.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer Huntsman V2 8,000 Hz Keyboard Review: Everything but the Kitchen Sink",
+    "url": "https://www.tomshardware.com/reviews/razer-huntsman-v2-8000-hz-keyboard",
+    "date": "2021-09-16"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Razer Huntsman V2 review",
+    "url": "https://www.tomsguide.com/reviews/razer-huntsman-v2",
+    "date": "2021-10-01"
+   }
+  ]
+ },
+ "alienware-aw2521h": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "세 매체가 적은 사양은 24.5형 IPS, 1920×1080, <b>360Hz</b>, 1ms(GTG), 400니트, 명암비 1,000:1이고, G-Sync 모듈이 들어 있어 <b>FreeSync는 지원하지 않습니다</b>. 마우스를 모니터 USB 단자에 꽂으면 엔비디아 리플렉스 지연 측정기를 쓸 수 있는데, 디스플레이닌자는 '지연을 재기만 할 뿐 줄여 주지는 않는다'고 덧붙였습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "360Hz와 240Hz 차이는 톰스하드웨어(2021-01-17, 에디터스 초이스)가 '그냥 봐도 보인다'고 했고, 디스플레이닌자(2024-02-07)는 '보이지만 144→240Hz만큼 크지는 않다'고 했습니다. 잔상 줄이기(ULMB)는 144Hz·240Hz 고정에서만, G-Sync 없이 켜지고 밝기가 떨어집니다. 톰스하드웨어는 'G-Sync가 필요 없다면 360Hz보다 240Hz+ULMB가 더 낫다'고까지 썼습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "톰스가이드(2021-02-19)가 잰 값은 평균 밝기 397니트, sRGB 105%, 색 오차(Delta-E) 0.32입니다. 디스플레이닌자는 명암비를 약 1,200:1, 입력 지연을 2ms 조금 아래로 적었고, 오버드라이브는 'Fast' 단계를 권하며 나머지 두 단계는 역잔상이 생긴다고 했습니다. IPS 빛 번짐과 백라이트 새는 현상도 언급했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "값 평가는 셋 다 박합니다. 톰스가이드는 출시 때 725달러로 '아주 비싼 값'과 '좁은 대상'을 단점으로 꼽았고, 톰스하드웨어도 '평범한 SDR 명암비·FreeSync 없음·비쌈'을 단점에 넣었습니다. 디스플레이닌자는 같은 급 360Hz 모니터가 처음 700달러 안팎에서 약 400달러로 내려왔다며, 가격·가치 점수 2.5점에 '크게 할인하지 않으면 더 나은 대안이 있다'고 결론지었습니다.",
+    [
+     2,
+     1,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 'Alienware AW2521H'로 적힌 선수는 전체 기간 [[AC]]명(모니터 [[AR]]위)입니다. 연도별로 보면 2021년 [[YC:2021]]명, 2022년 [[YC:2022]]명, 2023년 [[YC:2023]]명, 2024년 [[YC:2024]]명, 2025년 [[YC:2025]]명, 2026년 [[YC:2026]]명입니다.",
+   "[[since]] 이후는 모니터 [[N]]명 중 [[C]]명([[R]]위)입니다. 톰스하드웨어가 240Hz FreeSync 판이라고 소개한 <a href='/gear/alienware-aw2521hf/'>AW2521HF</a>는 전체 기간 [[AC:Alienware AW2521HF]]명으로 따로 적혀 있습니다. 이름이 비슷해도 주사율과 동기화 방식이 다른 제품이라 합치지 않았습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "AMD 그래픽카드를 쓴다면: G-Sync 모듈 제품이라 FreeSync가 되지 않습니다.",
+   "그래픽카드가 360fps 근처를 못 낸다면: 240Hz와 차이가 크지 않다는 평가가 있고, 잔상 줄이기는 240Hz에서만 됩니다.",
+   "정가 가까이 주고 사려면: 리뷰 한 곳은 크게 할인하지 않으면 더 나은 대안이 있다고 했습니다. 요즘 프로 기록이 많은 모니터는 <a href='/report/pro-monitor-refresh-rate-size/'>프로 모니터 주사율·크기 리포트</a>에서 보세요."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 AW2521H를 확인하지 못해 검색 결과로 연결됩니다. 240Hz <b>AW2521HF</b>나 후속 AW2523HF처럼 이름이 비슷한 다른 모델이 섞일 수 있으니 모델명과 주사율을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Alienware AW2521H 360Hz Monitor Review: Motion Blur Be Gone",
+    "url": "https://www.tomshardware.com/reviews/alienware-aw2521h-360hz-monitor",
+    "date": "2021-01-17"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Alienware 25 Gaming Monitor AW2521H review",
+    "url": "https://www.tomsguide.com/reviews/alienware-25-gaming-monitor-aw2521h",
+    "date": "2021-02-19"
+   },
+   {
+    "outlet": "DisplayNinja",
+    "title": "Dell Alienware AW2521H Review: 1080p 360Hz 1ms IPS G-SYNC Gaming Monitor",
+    "url": "https://www.displayninja.com/dell-alienware-aw2521h-review/",
+    "date": "2024-02-07"
+   }
+  ]
  }
 }
