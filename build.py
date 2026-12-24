@@ -67,6 +67,8 @@ CAPI = {}
 try:
     _cutoff = (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=7)).isoformat()
     for _k, _v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang_api.json'), encoding='utf-8')).items():
+        # 2026-12-24 23시: '(신제품 XL2566X+ 발송)'처럼 다른 모델을 보내는 상품은 같은 제품이 아니라서 쓰지 않는다(XL2566K·XL2540K 버튼이 실제로는 X+ 모델로 감).
+        if re.search(r'신제품\s*\S+\s*(대체)?\s*발송', _v.get('n', '')): continue
         if _v.get('ok') and _v.get('p') and _v.get('u') and _v.get('d', '') >= _cutoff:
             CAPI[norm(_k)] = _v
 except Exception:
