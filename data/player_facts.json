@@ -4364,5 +4364,187 @@
    },
    "note": "화면은 1680×1050(16:10)을 늘려(Fill) 쓰고, 줌 감도는 1.14입니다."
   }
+ },
+ "valorant:governor": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "미국 선수로 본명은 Peter No입니다(에스포츠 인사이더 'The American player'). 2024년부터 퍼시픽 리그의 TALON에서 뛰었고, 시프 e스포츠에 따르면 TALON은 그가 뛰던 시즌에 킥오프 7~9위, 스테이지 1 5~6위, 스테이지 2 4위로 서킷 포인트를 모아 챔피언스에 나갔지만 조별 리그에서 떨어졌습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2025년은 짧은 이적이 이어졌습니다. TALON은 퍼시픽 킥오프 4위(패자조 4강에서 젠지에 0:2, 마스터스 방콕 진출 실패) 뒤인 <b>2025년 2월 21일</b> ban과 함께 그를 명단에서 뺐고, 본인은 '이번 킥오프의 부진을 팬들께 사과한다'며 잠시 쉬겠다고 했습니다(우리 말 요약). 3월 19일에는 EMEA의 Apeks에 hype 대신 들어갔는데, VLR은 TALON에서 듀얼리스트였던 그가 Apeks에서는 테호·소바 같은 척후대(이니시에이터)를 주로 맡았다고 적었습니다.",
+    [
+     3,
+     6,
+     2,
+     4
+    ]
+   ],
+   [
+    "Apeks는 스테이지 1에서 한 시리즈도 이기지 못하고 조별 리그에서 떨어졌고, 곧 그의 무기한 휴식을 발표했습니다(VLR 2025-04-29, 에스포츠 인사이더 2025-04-30로 날짜가 하루 다름). 이유는 <b>오래 이어진 손 저림·통증</b>이었고, 본인은 '몸과 마음 모두에 영향을 줬다', '참고 뛰려 했던 것, 더 일찍 쉬지 않은 것을 후회한다'고 밝혔습니다(우리 말 요약).",
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    "두 달 뒤 북미 대학 팀으로 돌아왔습니다. 앱트리거(2025-07-16)에 따르면 사우스캐롤라이나의 윈스럽 대학교가 6월 29일 영입을 발표했고, 7월 8일 챌린저스 북미 스테이지 3 프로스페리티전에서 32킬 22데스 13어시스트로 복귀 첫 승을 거뒀습니다. 2부 대회 출전은 2023년 Turtle Troop 이후 처음입니다. 더 스파이크 선수 페이지에서 그의 마지막 경기는 2026-11-22 윈스럽 대 와일드카드(0:2)로, 그때까지 윈스럽 소속입니다.",
+    [
+     6,
+     1,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "더 스파이크에 적힌 감도는 1200 DPI × 0.4, <b>eDPI 480</b>(폴링 4,000Hz, 줌 1, 윈도 6)입니다. 날짜가 없는 표라 언제 값인지는 모릅니다. 2024년 12월 이후 우리 발로란트 감도 기록 182명 가운데 이보다 빠른 사람은 <b>3명</b>, 같은 480은 1명뿐이고, 중앙값 225의 두 배가 넘습니다. 한 바퀴 도는 거리로 바꾸면 약 27cm로 중앙값(약 58cm)의 절반도 안 됩니다. 손목만으로 크게 돌 수 있지만 그만큼 작은 손 떨림도 조준점에 크게 실리니, 따라 해 본다면 지금 감도에서 한 번에 두 배로 올리기보다 조금씩 올려 보는 편이 안전합니다. 폴링 4,000Hz는 같은 182명 중 38명이 쓰고, 1,000Hz가 97명으로 가장 많습니다.",
+   "우리 기록(리퀴피디아 2025-03-04)은 레이저 바이퍼 V3 프로·헌츠맨 V3 프로 미니·블랙샤크 V2 프로 세 가지입니다. 2024년 12월 이후 발로란트 기록에서 바이퍼 V3 프로는 221명 중 42명으로 1위, 블랙샤크 V2 프로는 206명 중 24명으로 2위, 헌츠맨 V3 프로 미니는 220명 중 11명으로 4위라 하나하나는 흔한 제품입니다. 다만 <b>같은 날(2025-03-04) 이 세 가지가 똑같이 적힌 선수가 그를 포함해 5명</b>(free1ng·Zellsis·BeYN·Athan)이라, 이 묶음은 한꺼번에 정리된 기록일 수 있어 개인이 하나씩 골랐다고 읽기에는 조심스럽습니다.",
+   "더 스파이크의 장비 목록도 같은 레이저 세 가지에 모니터 조위 XL2566K, 패드 리설 게이밍 기어 새턴 프로를 더해 적고 있습니다(날짜 없음). XL2566K는 같은 기간 발로란트 모니터 198명 중 27명으로 1위, 새턴 프로는 패드 207명 중 12명으로 3위입니다. 날짜가 확인된 더 새로운 목록을 찾지 못해 '최근 확인 장비' 표는 따로 두지 않았습니다(2026-12-25 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "Sheep Esports",
+    "title": "After playing in VCT Pacifc and VCT EMEA Governor returns to NA",
+    "url": "https://www.sheepesports.com/articles/valorant-governor-joins-winthrop-esports-in-the-challengers-north-america/en",
+    "date": "2025년 (날짜 표기 없음)"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "Apeks announces Governor hiatus from VCT EMEA",
+    "url": "https://esportsinsider.com/2025/04/apeks-governor-valorant-hiatus",
+    "date": "2025-04-30"
+   },
+   {
+    "outlet": "TalkEsport",
+    "title": "Talon Removes Ban & Governor From Valorant Roster",
+    "url": "https://www.talkesport.com/news/valorant/talon-removes-ban-governor-from-valorant-roster/",
+    "date": "2025-02-21"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "Apeks' Governor to take health-related hiatus",
+    "url": "https://www.vlr.gg/481557/apeks-governor-to-take-health-related-hiatus",
+    "date": "2025-04-29"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Governor (선수 페이지)",
+    "url": "https://www.thespike.gg/player/governor/5194",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "App Trigger",
+    "title": "Former VCT pro makes their debut with Winthrop University",
+    "url": "https://apptrigger.com/former-vct-pro-makes-their-debut-with-winthrop-university-01k0a6r8y3re",
+    "date": "2025-07-16"
+   }
+  ]
+ },
+ "counterstrike:divine-brazilian-player": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "브라질 라이플러로 본명은 Gustavo Santicioli Altapini, <b>2004년 12월 6일생</b>입니다(프로세팅스·escharts). 앙시게임의 팀 이력으로는 2023년 10월 9z 아카데미(2024년 12월까지)에서 시작해 2025년 Galorys, 2025년 가을부터 LP(Largados y Pelados)를 거쳐 <b>2026년 10월 15일 BARCA</b>에 들어왔습니다. 이스포츠어닝스 페이지는 아직 9z 아카데미까지만 적혀 있어 그 뒤 이적이 반영되지 않았습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "LP 시절 2026년 5월에 남미 지역 대회를 잇달아 이겼습니다. 앙시게임 기록으로 CCT 남미 시리즈 #1(05-09), 베트붐 스톰 시즌 3(05-25), 서킷 X 헤시피(05-31)가 모두 1위입니다. BARCA로 옮긴 뒤에는 CCT 남미 2026 시리즈 #8에서 2위를 했고(상금 4,000달러, escharts), 앙시게임은 12월 19일 ESL 챌린저 리그 시즌 52 남미 결승에서 DENDELE CS에 1:3으로 져 2위라고 적었습니다. escharts에는 이 결승 대신 12월 11일 같은 시즌 남미 컵 #4 4위가 올라 있어 두 사이트 목록이 다릅니다.",
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    "상금은 아직 작습니다. 이스포츠어닝스 저장본 기준 개인 상금은 5개 대회 584.24달러이고, 가장 큰 것은 Galorys로 이긴 2025년 4월 게이머스 클럽 리가 세리 A(281.66달러)입니다. escharts 기준 BARCA 팀 상금은 4개 대회 9,000달러입니다. 프로세팅스는 팀 동료로 zmb·happ·pancc·Alisson을 적고 있습니다.",
+    [
+     5,
+     4,
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 400 DPI × 2로 <b>eDPI 800</b>(줌 1.1, 윈도 6), 화면은 1280×960(4:3) 늘이기입니다(프로세팅스 2026-12-17 갱신, 리퀴피디아 2026-01-02 기록도 400×2). 2024년 12월 이후 우리 CS2 감도 기록 218명 가운데 같은 800이 35명, 더 느린 사람 77명, 더 빠른 사람 106명이라 <b>딱 중앙값</b>이고, 한 바퀴에 약 52cm입니다. 해상도도 216명 중 146명이 쓰는 1280×960이라, 어느 쪽으로도 튀지 않는 '가장 흔한 CS2 세팅'에 가깝습니다. 처음 CS2 감도를 잡는 사람이 출발점으로 삼기 좋은 값이지만, 유명 선수 감도라서가 아니라 많은 프로가 모인 값이라서 그렇다는 점은 구분해 둘 만합니다.",
+   "장비는 9월 초에 한꺼번에 바뀌었습니다. 우리 기록(리퀴피디아 2026-01-02)은 로지텍 슈퍼라이트 2·G 프로 X TKL 래피드·G 프로 X 헤드셋에 아티산 FX 닌자 소프트, 조위 XL2566K입니다. 프로세팅스 이력(2026-04-22부터)은 마우스를 'G 프로 X 슈퍼라이트'(2 표기 없음)로 적어 리퀴피디아와 다르고, <b>2026-09-02 하루에 마우스는 레이저 바이퍼 V4 프로, 헤드셋은 블랙샤크 V3 프로, 키보드는 헌츠맨 V3 프로 TKL 8KHz</b>로 바뀝니다. 키보드는 이틀 뒤(09-04) 그 전에 한 번 썼던 우팅 80HE 고스트(08-24 처음)로 돌아갔습니다. 패드 아티산 닌자 FX 제로 소프트와 모니터 XL2566K는 04-22부터 그대로입니다.",
+   "지금 장비가 우리 CS2 기록에서 얼마나 흔한지 보면 갈립니다. 2024년 12월 이후 CS2 기록에서 바이퍼 V4 프로는 마우스 221명 중 아직 <b>0명</b>, 블랙샤크 V3 프로는 헤드셋 218명 중 3명으로 드뭅니다. 반대로 우팅 80HE는 키보드 220명 중 13명으로 2위, XL2566K는 모니터 219명 중 50명으로 1위입니다. 프로세팅스 마우스 설정표는 폴링을 1,000Hz로, 같은 페이지 마우스 사양표는 8,000Hz로 적고 있어 실제 쓰는 값은 확인되지 않습니다(2026-12-25 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "divine CS2 Settings",
+    "url": "https://prosettings.net/players/divine/",
+    "date": "2026-12-17 갱신"
+   },
+   {
+    "outlet": "Ensigame",
+    "title": "divine (Gustavo Santicioli Altapini)",
+    "url": "https://ensigame.com/players/cs-2/divine",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "divine – Team History",
+    "url": "https://www.esportsearnings.com/players/135687-divine-gustavo-santicioli-altapini/team-history",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "escharts",
+    "title": "BARCA esports (CS2 팀)",
+    "url": "https://escharts.com/teams/csgo/barca-esports",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Gustavo \"divine\" Santicioli Altapini",
+    "url": "https://www.esportsearnings.com/players/135687-divine-gustavo-santicioli-altapini",
+    "date": "2026-12-25 확인"
+   }
+  ],
+  "now": {
+   "date": "2026-12-17",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Razer Viper V4 Pro",
+     "검정 · 2026-09-02부터 (그 전 G 프로 X 슈퍼라이트 검정, 04-22부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE",
+     "고스트 · 2026-09-04부터 (08-24 처음 → 09-02 헌츠맨 V3 프로 TKL 8KHz → 이틀 뒤 다시)"
+    ],
+    [
+     "headset",
+     "Razer BlackShark V3 Pro",
+     "검정 · 2026-09-02부터 (그 전 G 프로 X 무선, 04-22부터)"
+    ],
+    [
+     "pad",
+     "Artisan Ninja FX Zero Soft",
+     "검정 · 2026-04-22(이력 시작)부터 그대로"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "360Hz · 2026-04-22(이력 시작)부터 그대로"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "2",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1280×960(4:3) 늘이기, 줌 감도 1.1이고, 같은 페이지 마우스 사양표에는 폴링 8,000Hz로 적혀 있습니다."
+  }
  }
 }

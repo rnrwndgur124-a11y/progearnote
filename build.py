@@ -1347,7 +1347,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             return ''   # 영구 원칙(2026-12-23): 선수 페이지는 정보, 구매는 제품·순위·가이드 페이지에서. 방문·클릭이 있는 선수와 유명 선수만 버튼 유지
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
-    if _stale or not index_worthy(p) or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}", {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
+    if _stale or not index_worthy(p) or (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}") or {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
         body = re.sub(r'<div class="cpp">.*?</div>', '', body, flags=re.S)   # 버튼을 뺀 자리에 남던 쿠팡 조회가 표시도 함께 뺀다(2026-12-23 21시)
