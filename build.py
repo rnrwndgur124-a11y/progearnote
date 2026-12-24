@@ -582,20 +582,24 @@ def buy_card(full):
             f'<span class="cpd">{"🚀 로켓배송 · " if c.get("r") else ""}{d} 쿠팡 조회가 · 바뀔 수 있음</span>'
             f'<span class="cpb">쿠팡에서 가격·재고 확인 ↗</span></span></a>')
 
-def now_used_sec(gk, slots, title, lead):
+def now_used_sec(gk, slots, title, lead, ps=None, note=None):
     """2026-12-24 19시(판매): 검색 방문은 있는데 장비 기록이 오래돼 그 장비로는 구매를 권하지 않는 페이지용.
     옛 장비 대신 최근 24개월 기록에서 가장 많이 쓰는 것 가운데 쿠팡에서 같은 상품이 확인된 것만 부위별 1개. 3명 미만이면 넣지 않는다."""
-    ps = [p for p in ALL_PS if (gk is None or p['game'] == gk) and p['date'] >= _months_ago(24)]
-    out, base = [], 0
+    ps = ps or [p for p in ALL_PS if (gk is None or p['game'] == gk) and p['date'] >= _months_ago(24)]
+    out = []
     for sl, lab in slots:
         c = gear_counts(ps, sl); tot = sum(c.values())
         for rk, (n, v) in enumerate(c.most_common(12), 1):
             if v < 3: break
-            if not cp(n) or norm(n) in DISCONTINUED: continue
+            sc_ = SUCC_OF.get(norm(n)) if not cp(n) else None   # 같은 판이 쿠팡에 없으면 확인된 후속 모델 카드(후속이라고 밝힘)
+            if sc_ and (not cp(sc_) or norm(sc_) in DISCONTINUED): sc_ = None
+            if (not cp(n) and not sc_) or norm(n) in DISCONTINUED: continue
             nm = glink(n) if gear_url(n) else esc(prod_ko(n))
+            if sc_:
+                out.append(f"<div class='gc'><div class='gc-ic'>{lab} {rk}위 · {tot}명 중 {v}명</div><div class='m'>{nm}</div><p class='mut' style='font-size:13px;margin:6px 0'>같은 판은 쿠팡에서 확인하지 못했습니다. 아래는 지금 파는 후속 <b>{esc(prod_ko(sc_))}</b>입니다.</p>{buy_card(sc_)}</div>"); break
             out.append(f"<div class='gc'><div class='gc-ic'>{lab} {rk}위 · {tot}명 중 {v}명</div><div class='m'>{nm}</div>{buy_card(n)}</div>"); break
     if not out: return ''
-    return f"<section class='sec' id='nowused'><div class='sec-h'><div><h2>{title}</h2><p>{lead} 순위는 최근 2년 안에 확인된 기록을 센 자체 집계이고, 쿠팡에서 같은 상품이 확인된 것만 골랐습니다.</p></div></div><div class='gear'>{''.join(out)}</div></section>"
+    return f"<section class='sec' id='nowused'><div class='sec-h'><div><h2>{title}</h2><p>{lead} {note or '순위는 최근 2년 안에 확인된 기록을 센 자체 집계이고'}, 쿠팡에서 같은 상품이나 후속 모델이 확인된 것만 골랐습니다.</p></div></div><div class='gear'>{''.join(out)}</div></section>"
 
 SUCC_OF = {}
 def succ_card(nm, x):
@@ -1348,7 +1352,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
     if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
     body = body.replace('@@NOWHTML@@', now_html)
-    if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'coupang.com' not in body:
+    if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
         _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"지금 {esc(g)} 프로가 많이 쓰는 장비", f"위 {esc(p['id'])} 장비는 지금 쓰는 장비와 다를 수 있거나 쿠팡에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다. 새로 산다면 이쪽을 참고하세요.")
         _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
         if _nu and _i > 0: body = body[:_i + 10] + _nu + body[_i + 10:]
@@ -1364,20 +1368,33 @@ def rank_panels(ps, slots):
     tot = len(ps)
     return ''.join(f"<div class='panel'><h3>{ICON[k]}{l}</h3>{bars(gear_counts(ps, k), tot, k)}</div>" for k, l in slots)
 
+KR_NOTE = {'pubg': f" 한국 선수는 <a href='{ROOT}report/pubg-pro-gear-list/'><b>헤븐·살루트·피오·이노닉스 등 8명의 감도 비교표</b></a>에 따로 정리했습니다."}
+KR_DESC = {'pubg': ' 헤븐·살루트·피오·이노닉스 등 한국 선수 감도 비교표 연결.'}
 def game_page(gk, ps):
     g = GAMES[gk]
     kr = sorted([p for p in ps if p['kr']], key=lambda p: p['id'].lower())
     act = sorted([p for p in ps if not p['kr'] and p['status'].lower() == 'active'], key=lambda p: p['id'].lower())
     tot = len(ps)
+    # 2026-12-24 21시(판매·정확성): 순위를 옛 기록까지 섞은 '페이지 있는 선수' 대신 최근 기록으로 센다(순위 페이지와 같은 기준). 최근 기록이 적은 게임은 3년까지 넓히고, 그래도 적으면 예전처럼.
+    n_all = sum(1 for p in ALL_PS if p['game'] == gk) or tot
+    rps, rnote = ps, f"{tot}명 기준 · 정보가 있는 선수만 집계"
+    for m_, need_ in ((24, 40), (36, 15)):
+        L_ = [p for p in ALL_PS if p['game'] == gk and p['date'] >= _months_ago(m_)]
+        if len(L_) >= need_:
+            rps, rnote = L_, f"최근 {m_ // 12}년 안에 장비가 확인된 선수 {len(L_)}명 기준 · 부위마다 기록이 있는 선수만 집계"; break
+    sh_ = GAME_SEARCH.get(gk, g)
+    rk_links = ''.join(f"<a href='{ROOT}{GAME_SHORT[gk]}/{k}/'>{esc(sh_)} 프로 {l} 순위</a>" for k, l in SLOTS if gsp_ok(gk, k))
+    rk_links = f"<div class='chips' style='margin-top:14px'>{rk_links}</div>" if rk_links else ''
+    buy_top = now_used_sec(gk, [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드')], f"{esc(sh_)} 장비, 하나씩만 고른다면", '부위마다 가장 많이 쓰는 것부터 봤습니다.', rps, '순위는 위 집계와 같고') if rps is not ps else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
-<p class="lead">{esc(g)} 프로 선수 {tot}명이 실제로 쓰는 마우스·키보드·마우스패드·헤드셋·모니터. 한국 선수 {len(kr)}명은 따로 모았습니다.{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
-<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{tot}명 기준 · 정보가 있는 선수만 집계</p></div></div><div class="rank">{rank_panels(ps, SLOTS[:3])}</div>
-<div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(ps, SLOTS[3:])}</div></section>
-{game_guides(ps)}<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
+<p class="lead">{esc(g)} 프로 선수 {n_all}명의 장비 기록을 모아 마우스·키보드·마우스패드·헤드셋·모니터 순위를 냈습니다.{f' 한국 선수 {len(kr)}명은 따로 모았습니다.' if len(kr) >= 3 else ''}{KR_NOTE.get(gk, '')}{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
+<main class="wrap"><section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{rnote}</p></div></div><div class="rank">{rank_panels(rps, SLOTS[:3])}</div>
+<div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(rps, SLOTS[3:])}</div>{rk_links}</section>
+{buy_top}{game_guides(ps)}<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>활동 중인 해외 선수</h2><p>{len(act)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in act)}</div></section></main>"""
     path = f"{ROOT}{GAME_SHORT[gk]}/"
-    write(path, shell(f"{GAME_SEARCH.get(gk, g)} 프로 장비 모음 — 마우스·키보드·패드 순위와 선수별 감도 ({SITE})", f"{g} 프로게이머 {tot}명이 쓰는 마우스·키보드·마우스패드·헤드셋·모니터와 가장 많이 쓰는 장비 순위. 한국 선수 {len(kr)}명.", path, body))
+    write(path, shell(f"{GAME_SEARCH.get(gk, g)} 프로 장비 모음 — 마우스·키보드·패드 순위와 선수별 감도 ({SITE})", f"{g} 프로게이머 {n_all}명의 마우스·키보드·마우스패드·헤드셋·모니터 기록과 가장 많이 쓰는 장비 순위." + (f" 한국 선수 {len(kr)}명." if len(kr) >= 3 else '') + KR_DESC.get(gk, ''), path, body))
 
 SEARCH_SVG = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
