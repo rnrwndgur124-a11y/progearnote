@@ -166,6 +166,12 @@ try:
     GA_VISITED = {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'ga_visited.txt'), encoding='utf-8').read().split() if k.startswith('/')}
 except Exception:
     GA_VISITED = set()
+def _paths(fn):
+    try: return {k for k in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', fn), encoding='utf-8').read().split() if k.startswith('/')}
+    except Exception: return set()
+# 2026-12-24 19시: GA4 방문 목록이 서치콘솔에서 실제로 클릭된 주소를 놓쳐서, 검색으로 사람이 들어오던 페이지의 색인·구매 버튼까지 빠졌다(12/23 쿠팡 클릭 5). 두 목록을 합친다.
+GSC_CLICKED = _paths('gsc_clicked.txt'); GA_VISITED |= GSC_CLICKED
+GSC_DEMAND = _paths('gsc_demand.txt')   # 검색 노출이 있는 선수 페이지: 버튼만 유지
 def _months_ago(n):
     y, m = int(TODAY[:4]), int(TODAY[5:7]) - n
     while m < 1: y, m = y - 1, m + 12
@@ -1313,7 +1319,7 @@ var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textConte
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
 b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
-    if not _stale and url(p) not in GA_VISITED and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
+    if not _stale and url(p) not in GA_VISITED and url(p) not in GSC_DEMAND and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
         _nb = [0]
         def _one(m):
             _nb[0] += 1
