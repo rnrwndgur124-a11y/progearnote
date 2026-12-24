@@ -217,6 +217,9 @@ def facts_html(p):
     li = ''.join(f"<li>{t}{sup(ns)}</li>" for t, ns in f['facts'])
     tk = ''.join(f"<p>{x}</p>" for x in f.get('take', []))
     sr = ''.join(f"<li id='fsrc{i}'>{esc(x['outlet'])} 「<a href='{esc(x['url'])}' rel='nofollow noopener' target='_blank'>{esc(x['title'])}</a>」 ({esc(x['date'])})</li>" for i, x in enumerate(f['src'], 1))
+    if not f['facts']:   # 2026-12-24: 기사 원문을 못 구한 선수는 리퀴피디아 장비 기록을 우리가 직접 센 분석만 싣는다(경력·발언 없음)
+        return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 장비 기록 분석</h2><p>리퀴피디아 장비 기록을 프로장비노트가 직접 센 값 · {esc(f['checked'])} 집계</p></div></div><div class='panel'>{tk}"
+                + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>경력·발언은 확인된 기사를 찾지 못해 싣지 않았습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
     return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 경력과 확인된 사실</h2><p>기사·공식 발표 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
             + (f"<h3 style='margin-top:16px'>이 세팅의 장단점</h3>{tk}" if tk else '')
             + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>기사 내용은 우리 말로 짧게 요약했습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
