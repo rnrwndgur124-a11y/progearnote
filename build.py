@@ -1046,7 +1046,9 @@ def head_v2(p, lead, alt, sg=None):
     m, kb = (prod_ko(p['gear'].get(k, {}).get('full', '')) for k in ('mouse', 'keyboard'))
     d = (st.get('date') or p['date'] or '') if st else p['date']
     gear = ', '.join(f"{l} {prod_ko(p['gear'][k]['full'])}" for k, l in SLOTS if k in p['gear'])
-    if sg:
+    nw = None if sg else (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now')   # 2026-12-25: 제목·첫 문단도 원문 확인한 최근 장비(now)를 쓴다(제목이 몇 년 전 값으로 남아 페이지 본문과 어긋나던 것)
+    if sg or nw:
+        sg = sg or nw
         _it = {x[0]: x[1] for x in sg['items']}
         m, kb = prod_ko(_it.get('mouse', '')) or m, prod_ko(_it.get('keyboard', '')) or kb
         gear = ', '.join(f"{l} {prod_ko(_it[k])}" for k, l in SLOTS if _it.get(k))
@@ -1058,7 +1060,7 @@ def head_v2(p, lead, alt, sg=None):
     old = f" {y}년" if y and int(y) < int(TODAY[:4]) else ''
     if st.get('dpi') and st.get('sens'):
         t = f"{g} {who}{old} 감도·세팅 — DPI {st['dpi']} · {st['sens']:g}" + (f", {m}" if m else '')
-        first = f"{who}의 {g} 감도는 DPI {st['dpi']}, 게임 감도 {st['sens']:g}" + (f"(DPI 800이면 {pubg_800(st['dpi'], st['sens'])}, 한 바퀴 약 {pubg_cm(st['dpi'], st['sens']):.0f}cm)입니다." if p['game'] == 'pubg' else f"(eDPI {st['edpi']:g})입니다.") + ((f" {sg['date']} 본인이 {sg['src']['type']}에 직접 적은 값입니다.") if sg else (f" {st['date']}에 기록된 값입니다." if st.get('date') else (f" 감도 확인 날짜는 없고, 장비는 {p['date']} 기록입니다." if p['date'] else '')))
+        first = f"{who}의 {g} 감도는 DPI {st['dpi']}, 게임 감도 {st['sens']:g}" + (f"(DPI 800이면 {pubg_800(st['dpi'], st['sens'])}, 한 바퀴 약 {pubg_cm(st['dpi'], st['sens']):.0f}cm)입니다." if p['game'] == 'pubg' else f"(eDPI {st['edpi']:g})입니다.") + ((f" {sg['date']} 갱신 {(PLAYER_FACTS[p['game'] + ':' + p['slug']]['src'][sg['src'] - 1]['outlet'])}에 날짜와 함께 적힌 값입니다.") if nw else (f" {sg['date']} 본인이 {sg['src']['type']}에 직접 적은 값입니다.") if sg else (f" {st['date']}에 기록된 값입니다." if st.get('date') else (f" 감도 확인 날짜는 없고, 장비는 {p['date']} 기록입니다." if p['date'] else '')))
     else:
         t = f"{g} {who}{old} 세팅 — " + ', '.join(x for x in (m, kb) if x)
         first = f"{who}의 {g} 장비를 {d + ' 기록' if d else '날짜가 없는 기록'}으로 정리했습니다. 감도는 아직 확인된 기록이 없습니다."
@@ -1130,7 +1132,7 @@ def player_page(p, by_mouse, teammates):
     _lead = nk or _kl
     _yr = (p.get('date') or '')[:4]
     _sg = self_gear(p)
-    _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 and not _sg else ''
+    _oldtag = f' ({_yr}년 기록)' if _yr.isdigit() and int(_yr) <= int(TODAY[:4]) - 2 and not _sg and not (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now') else ''   # 원문 확인한 최근 장비(now)가 있으면 '몇 년 기록' 꼬리표를 달지 않는다
     title = (f"{_lead}({'·'.join(dict.fromkeys(x for x in [p['id'], kn] if x))})" if p['kr'] and _lead else f"{p['id']}{f'({alt})' if alt else ''}") + f"{(' (' + (p['name'] or p['team']) + ')') if dup_ else ''} {'감도·' if p.get('set') else ('카메라 설정·' if p['game'] == 'rocketleague' and p.get('cam') else '')}마우스 장비 세팅 — {g} 프로{_oldtag} ({SITE})"
     _who = (f"{_lead}({p['id']})" if p['kr'] and _lead else nm)
     desc = (f"{_who}의 {g} " + (('마우스 감도·DPI·한 바퀴 거리와 ' if p['game'] == 'pubg' else '마우스 감도·DPI·eDPI와 ') if p.get('set') else '') + "장비: " + ', '.join(f"{l} {p['gear'][k]['full']}" for k, l in SLOTS if k in p['gear'])[:130]
