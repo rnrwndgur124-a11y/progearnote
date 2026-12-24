@@ -4856,5 +4856,220 @@
     "date": "2026년 12월 표기"
    }
   ]
+ },
+ "counterstrike:rain": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "노르웨이 선수로 본명은 Håvard Nygaard입니다. 프로세팅스 소개 글은 그가 킨구인·G2를 거쳐 FaZe에서 뛰었고, <b>PGL 메이저 앤트워프 2022</b>에서 우승해 27세로 '메이저를 우승한 가장 나이 많은 선수'가 됐다고 적습니다. 에스포츠 인사이더는 FaZe에서의 9년을 '카운터스트라이크 역사에서 한 팀에 가장 오래 머문 기록 중 하나'라고 썼고, 2023년 3월 인텔 그랜드 슬램(상금 100만 달러), ESL 프로 리그 시즌 17, CS 아시아 챔피언십 2023, 썬더픽 월드 챔피언십 2023 우승을 꼽았습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "2025년 11월 13일 100 Thieves가 카운터스트라이크로 돌아오며 <b>첫 영입으로 rain을 발표</b>했습니다(에스포츠 인사이더·핫스폰 같은 날). 핫스폰은 그가 2025년 초 FaZe 주전에서 빠진 뒤 IGL(작전 지휘)도 맡을 수 있다고 밝혀 왔고, 팀이 유튜브 발표에서 '경력 처음으로 IGL을 맡는다'고 했다고 전합니다. 다만 프로세팅스 소개 글은 그를 '라이플러'로 적어 역할 표기가 다릅니다.",
+    [
+     2,
+     3,
+     1
+    ]
+   ],
+   [
+    "팀 구성은 이렇게 이어졌습니다. esports.gg(2025-12-20)는 선수 은퇴를 밝힌 gla1ve가 100 Thieves에서 첫 코치직(헤드 코치)을 맡는다고 보도했고, 게임리액터(2026-01-06)는 rain에 poiii(Alliance 출신)·sirah(Ecstatic)·Ag1l(SAW)·fl0m(Mythic) 네 명이 더해진 명단을 전했습니다. 프로세팅스 팀원 칸(2026-12-13 갱신)에는 device·sirah·Gizmy·poiii가 올라 있어 그 뒤 명단이 바뀐 것으로 보이지만, 언제 바뀌었는지는 원문으로 확인하지 못했습니다.",
+    [
+     4,
+     5,
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 프로세팅스 기준 800 DPI × 0.92 = <b>eDPI 736</b>, 화면은 1600×1024(16:10) 늘이기입니다. 2024년 12월 이후 우리 CS2 감도 기록 215명과 비교하면 더 느린 사람이 66명, 더 빠른 사람이 149명이라 <b>느린 쪽에서 3분의 1쯤</b>에 들고, 한 바퀴에 약 56cm입니다. 리퀴피디아 표(2022-05)는 400 × 1.65 = 660이었으니 3년 사이 조금 빨라졌습니다. 1600×1024는 같은 기간 해상도 기록 216명 중 한 명도 없는 드문 값입니다(1280×960이 146명).",
+   "마우스는 사실상 한 줄기입니다. 프로세팅스 이력을 보면 2024년 4월 레이저 바이퍼 V3 프로로 옮긴 뒤 2025년 4월 9일 하루(LAMZU Maya X)를 빼고는 색과 한정판(페이커 에디션·드래곤 로어 에디션)만 바꿔 가며 바이퍼 V3 프로를 썼고, <b>2026년 3월 2일 바이퍼 V4 프로</b>로 넘어갔습니다. 키보드는 스틸시리즈 에이펙스 프로 TKL과 우팅 80HE를 몇 차례 오가다 2026년 2월 우팅 80HE+ 프로스트로, 헤드셋은 같은 달 레이저 블랙샤크 V3 프로로 바꿨습니다. 우리 최근 2년 CS2 기록에서는 바이퍼 V4 프로가 마우스 221명 중 0명, 블랙샤크 V3 프로가 헤드셋 218명 중 3명이라 흔한 조합은 아니고, 모니터 XL2566K만 219명 중 50명으로 1위입니다(2026-12-25 집계).",
+   "주의할 점: 프로세팅스는 감도 표의 폴링을 1,000Hz로, 마우스 사양 칸을 8,000Hz로 따로 적습니다. specs.gg(2026년 12월 표기)는 마우스를 바이퍼 V3 프로 페이커 에디션, 키보드를 에이펙스 프로 TKL 3세대, 헤드셋을 아크티스 노바 프로 무선, 감도를 800 × 0.9 = 720·1280×800으로 적는데, 이 장비들은 프로세팅스 이력에서 2025년에 쓰던 것과 같습니다. 그래서 날짜가 붙은 프로세팅스 목록을 '최근 확인 장비'로 쓰고, 아래 리퀴피디아 표(2022년 5월)는 과거 기록으로만 두었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "rain CS2 Settings",
+    "url": "https://prosettings.net/players/rain/",
+    "date": "2026-12-13 갱신"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "Rain signs with 100 Thieves after long tenure with FaZe Clan",
+    "url": "https://esportsinsider.com/2025/11/rain-signs-with-100-thieves-after-long-tenure-with-faze-clan",
+    "date": "2025-11-13"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "100 Thieves CS2 confirms rain as first signing",
+    "url": "https://www.hotspawn.com/counter-strike/news/100-thieves-cs2-confirms-rain-as-first-signing",
+    "date": "2025-11-13"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "100 Thieves signs gla1ve",
+    "url": "https://esports.gg/news/counter-strike-2/100-thieves-signs-gla1ve/",
+    "date": "2025-12-20"
+   },
+   {
+    "outlet": "Gamereactor",
+    "title": "100 Thieves reveals updated Counter-Strike 2 roster made up of four new stars",
+    "url": "https://www.gamereactor.eu/100-thieves-reveals-updated-counter-strike-2-roster-made-up-of-four-new-stars-1656753/",
+    "date": "2026-01-06"
+   },
+   {
+    "outlet": "specs.gg",
+    "title": "rain CS2 Settings & Equipment",
+    "url": "https://specs.gg/rain",
+    "date": "2026년 12월 표기"
+   }
+  ],
+  "now": {
+   "date": "2026-12-13",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Razer Viper V4 Pro",
+     "검정 · 2026-03-02부터 (2월 22일 바이퍼 V3 프로 흰색, 2024-04부터 하루를 빼고 바이퍼 V3 프로 계열)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE+",
+     "프로스트 · 2026-02-22부터 (1월 6일 80HE 검정, 그 전 스틸시리즈 에이펙스 프로 TKL 3세대)"
+    ],
+    [
+     "headset",
+     "Razer Blackshark V3 Pro",
+     "검정 · 2026-02-13부터 (2025-01-17부터 스틸시리즈 아크티스 노바 프로 무선)"
+    ],
+    [
+     "pad",
+     "Pulsar eS Saturn Pro",
+     "검정 · 50×50cm · 2025-06-21부터"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "24.5인치 · 360Hz · 2023-05-17부터"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.92",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1600×1024(16:10) 늘이기, 줌 감도 0.9, 윈도 감도 6입니다. 마우스 사양 칸의 폴링은 8,000Hz로 적혀 있어 설정 표(1,000Hz)와 다릅니다. 이어폰은 AceZone STAGE-01(2026-09-28부터)로 적혀 있습니다."
+  }
+ },
+ "counterstrike:tn1r": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "벨라루스 선수로 본명은 Andrey Tatarinovich, 2001년 2월 14일생입니다(프로세팅스). 톡이스포츠 선수 정리는 PLATOON Alpha(2022-04) → GoodJob → Websterz(2022-10~2023-08) → FORZE(2023-08~2024-05) → GUN5(2024-05~2025-01) → <b>HEROIC(2025-01~08)</b> → 팀 스피릿(2025-09~)으로 적습니다.",
+    [
+     1,
+     6
+    ]
+   ],
+   [
+    "HEROIC에서 반년 남짓 만에 팔렸습니다. 팁스지지(2025-08-13)는 HLTV 소식통을 인용해 그가 e스포츠 월드컵 2025 뒤 스피릿에 간다고 전했고, HEROIC는 '이름을 밝히지 않은 팀'에 팔았다고만 발표했습니다. HEROIC e스포츠 이사 Robin Nymann은 바이아웃 조항 때문에 <b>여러 차례 제안을 거절하다</b> 결국 받아들였다고 말했습니다. HEROIC에서의 마지막 경기는 2025년 8월 20일 리야드에서 공교롭게도 스피릿과 맞붙은 경기였습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "2025년 9월 8일 스피릿이 zont1x를 개인 사정으로 후보로 돌리고 tN1R 영입을 공식 발표했습니다(에스포츠 인사이더). 이적료는 두 팀 모두 밝히지 않았습니다. 셰인더게이머는 엑스(옛 트위터) 계정 CS2 News를 인용해 <b>약 150만 달러</b>, 여덟 달 전 HEROIC 영입 때는 30만 달러였다고 적었지만, 이는 보도 인용일 뿐 공식 확인된 숫자가 아닙니다.",
+    [
+     2,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 출처마다 크게 다릅니다. 프로세팅스(2026-12-18 갱신)는 400 DPI × 0.75 = <b>eDPI 300</b>, specs.gg는 800 × 0.5 = 400, 리퀴피디아 표(2022-11)는 400 × 1.51 = 604입니다. 프로세팅스 쪽은 댓글에서 DPI·감도 정정 요청이 여러 번 있었던 값이라 그대로 믿기 어렵습니다. 다만 300이든 400이든 2024년 12월 이후 우리 CS2 감도 기록 215명 중 가장 느린 값(416)보다도 낮아, 맞다면 한 바퀴에 104~139cm를 쓰는 <b>아주 느린 감도</b>입니다. 해상도 1280×960(4:3, 늘이기)은 같은 기간 해상도 기록 216명 중 146명이 쓰는 흔한 값입니다.",
+   "장비는 최근에 자주 바뀌었습니다. 마우스는 2026년 8월 12일 레이저 바이퍼 V4 프로(흰색) → 10월 26일 로지텍 G 프로 X3 슈퍼스트라이크(검정) → 11월 15일 같은 모델 마젠타 이클립스, 키보드는 10월 19일 우팅 60HE v2 → 10월 24일 본인 커스텀판, 패드는 11월 8일 아티산 닌자 FX 제로 소프트 → 12월 10일 FX 제로 TenZ판입니다. 우리 2024년 12월 이후 기록 전체(모든 게임 마우스 969명)에서 X3 슈퍼스트라이크는 표기 두 가지를 합쳐 5명, CS2 221명 중에는 0명이라 아주 새 모델입니다. 반대로 헤드셋 하이퍼X 클라우드 III(2026-02-05부터)는 CS2 헤드셋 218명 중 16명(무선판 18명 따로), 모니터 XL2566K(2025-05-01부터)는 219명 중 50명으로 흔합니다.",
+   "주의할 점: specs.gg(2026년 12월 표기)는 마우스를 출시 전 'ZOWIE x donk', 키보드를 우팅 80HE, 헤드셋을 클라우드 III 무선, 패드를 FX 제로 소프트 XL로 적어 프로세팅스와 거의 모든 칸이 다릅니다. 날짜가 붙어 있는 프로세팅스 목록을 '최근 확인 장비'로 쓰고, 아래 리퀴피디아 표(2022년 11월)는 과거 기록으로만 보시길 권합니다. 톡이스포츠의 성적 표에는 같은 이름 팀 스피릿의 도타2 결과까지 섞여 있어 우승 횟수는 옮기지 않았습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "tN1R CS2 Settings",
+    "url": "https://prosettings.net/players/tn1r/",
+    "date": "2026-12-18 갱신"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "Team Spirit signs TN1R, Zont1x moves to inactive roster",
+    "url": "https://esportsinsider.com/2025/09/team-spirit-signs-tn1r-zont1x-inactive-roster",
+    "date": "2025-09-08"
+   },
+   {
+    "outlet": "tips.gg",
+    "title": "tN1R set to join Spirit after Esports World Cup 2025",
+    "url": "https://tips.gg/article/tn1r-set-to-join-spirit-after-esports-world-cup-2025/",
+    "date": "2025-08-13"
+   },
+   {
+    "outlet": "ShaneTheGamer",
+    "title": "tN1R Replaces zont1x in Huge $1.5M CS2 Move to Team Spirit",
+    "url": "https://www.shanethegamer.com/esports-news/tn1r-replaces-zont1x-in-huge-1-5m-cs2-move-to-team-spirit/",
+    "date": "2025-08-13"
+   },
+   {
+    "outlet": "specs.gg",
+    "title": "tN1R CS2 Settings & Equipment",
+    "url": "https://specs.gg/tN1R",
+    "date": "2026년 12월 표기"
+   },
+   {
+    "outlet": "TalkEsport",
+    "title": "tN1R player wiki",
+    "url": "https://www.talkesport.com/wiki/players/tn1r/",
+    "date": "2026-12-22 갱신"
+   }
+  ],
+  "now": {
+   "date": "2026-12-18",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G Pro X3 SUPERSTRIKE",
+     "마젠타 이클립스 · 2026-11-15부터 (10-26 같은 모델 검정, 08-12 레이저 바이퍼 V4 프로 흰색)"
+    ],
+    [
+     "keyboard",
+     "Wooting 60HE v2",
+     "본인 커스텀판 · 2026-10-24부터 (10-19 검정 60HE v2)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "2026-02-05부터"
+    ],
+    [
+     "pad",
+     "Artisan Ninja FX Zero TenZ",
+     "2026-12-10부터 (11-08 FX 제로 소프트 검정)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "360Hz · 2025-05-01부터 (그 전 XL2546K)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "0.75",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1280×960(4:3) 늘이기, 줌 감도 1, 윈도 감도 6입니다. 이 페이지 댓글에서 DPI·감도 정정 요청이 여러 번 있었고, specs.gg는 800 DPI × 0.5로 적어 값이 다릅니다."
+  }
  }
 }
