@@ -3706,5 +3706,147 @@
    },
    "note": "화면은 1920×1080(16:9)입니다. 팀은 2027 시즌부터 페이퍼 렉스(2026-11-19 발표)입니다."
   }
+ },
+ "overwatch:shu": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "ZETA DIVISION의 <b>서포트</b> 선수입니다. 2026년 8월 미드시즌 챔피언십 기사에 실린 명단에는 탱커 Bernar(신세원), 같은 서포트 Viol2t(박민기)와 함께 Proper(김동현)·KNIFE(이선우)·Mealgaru(이정환)가 올라 있습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "2026 e스포츠 월드컵 안에서 열린 <b>OWCS 미드시즌 챔피언십</b> 결승에서 ZETA DIVISION이 트위스티드 마인즈를 4:2로 이겼습니다. 스트레이프는 이 우승을 ZETA의 첫 메이저 OWCS 트로피로 소개했습니다(2026-08-02). 총상금은 100만 달러였고, 팀별 정확한 상금은 기사에 나오지 않습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "이 대회 MVP(Sony MVP)가 shu였습니다. 대회 주최 측 기사는 '대표 영웅 아나'와 수비적인 운영을 이유로 꼽았고, esports.gg는 MVP 상금 2만 5천 달러가 따로 주어졌다고 적었습니다. 스트레이프 기사에는 키리코도 함께 언급됩니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "우승 소감으로는 '보이지 않는 곳에서 애쓴 Crusty(박대희) 감독 덕분에 이길 수 있었다'는 취지로 말했고(우리 말 요약), 다른 인터뷰에서는 CEO·단장·감독 세 사람에게 고맙다고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "12월 2~6일 중국 광저우 <b>OWCS 월드 파이널</b>에서는 결승에서 T1에 3:4로 져 준우승했습니다. 대회 MVP는 T1의 Proud였고, 이 결과 기사에는 shu 개인 기록이 나오지 않습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "우리 장비 기록은 리퀴피디아 2026-03-06 판입니다. 미드시즌 우승(8월)과 월드 파이널(12월) 때도 같은 장비였는지는 이번에 연 자료에서 확인하지 못했으니 날짜를 감안해 보세요.",
+   "마우스 <b>레이저 데스애더 V4 프로</b>(공식 56g, 오른손 인체공학)는 2024년 12월 이후 장비가 확인된 오버워치 프로 82명 가운데 2명만 씁니다. 같은 기간 가장 많은 것은 로지텍 슈퍼라이트 2와 첫 슈퍼라이트(각 10명)라 좌우 대칭 모양이 대세인 게임에서 드문 선택입니다. 반대로 패드 <b>아티산 하야테 오츠 소프트</b>는 같은 기간 69명 중 4명으로 오버워치 프로 패드 가운데 가장 많습니다.",
+   "감도는 800 DPI × 5 = <b>eDPI 4,000</b>(한 바퀴 약 34.6cm)으로, 같은 기간 오버워치 감도 기록 69명의 중앙값 4,000과 정확히 같습니다(30명이 더 빠르고 32명이 더 느림). 따라 하기 부담이 적은 감도라는 뜻이지만, 데스애더처럼 손바닥을 받쳐 주는 모양은 손 크기에 따라 맞고 안 맞음이 크게 갈리니 크기 비교로 먼저 재 보는 편이 안전합니다.",
+   "키보드 ASUS ROG 아조스 익스트림은 71명 중 1명, 헤드셋 AZLA Ares는 51명 중 1명입니다. 오버워치 프로 키보드는 우팅 60HE·80HE 계열이 26명으로 몰려 있어 그쪽과는 다른 선택입니다. 모니터는 BenQ 360Hz라고만 적혀 있고 모델 이름은 없습니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "Esports World Cup",
+    "title": "OWCS MSC Champions: ZETA DIVISION Prevails",
+    "url": "https://esportsworldcup.com/en/news/owcs-msc-champions-zeta-division-prevails",
+    "date": "2026-08"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "ZETA DIVISION wins OWCS MSC 2026: This is why I play as a pro",
+    "url": "https://esports.gg/news/overwatch/zeta-division-wins-owcs-msc-2026-this-is-why-i-play-as-a-pro-this-is-why-i-compete/",
+    "date": "2026-08-02"
+   },
+   {
+    "outlet": "Strafe",
+    "title": "ZETA DIVISION Wins Overwatch Midseason Clash 2026 to Secure First Major OWCS Trophy",
+    "url": "https://www.strafe.com/news/read/zeta-division-wins-overwatch-midseason-clash-2026-to-secure-first-major-owcs-trophy/",
+    "date": "2026-08-02"
+   },
+   {
+    "outlet": "Saiga NAK",
+    "title": "T1 Wins the OWCS 2026 World Finals! They Defeated ZETA DIVISION 4-3",
+    "url": "https://saiganak.com/event/overwatch-owcs-2026-world-finals-results/amp/",
+    "date": "2026-12-07"
+   }
+  ]
+ },
+ "overwatch:jaewoo": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "2025년에는 <b>버투스 프로</b>에서 뛰며 OWCS EMEA 스테이지 1 우승, 스테이지 2 3위, 메이저 대회 두 번 진출을 기록했습니다. 다만 OWTV는 그해 후반에는 출전 시간이 줄었다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2026년 사우디 팀 <b>트위스티드 마인즈</b>로 옮겨, 방출된 Seicoe 대신 Youbi와 함께 뛰는 두 번째 플렉스 딜러를 맡았습니다(2026-01-10 명단 발표). 같은 팀의 Simple(김지성)에 이은 두 번째 한국 선수입니다.",
+    [
+     1,
+     3,
+     2
+    ]
+   ],
+   [
+    "팀 성적: 2월 서울 프리시즌 부트캠프에서 T1(3:0)·팀 리퀴드(3:2)·크레이지 라쿤(4:1)을 연달아 꺾어 우승했고, EMEA 스테이지 1 정규 시즌은 한 맵도 내주지 않은 채 마친 뒤 결승에서도 버투스 프로에 맵 하나만 내줬습니다. OWTV는 그를 파라·벤데타·트레이서 등으로 경기를 지배할 수 있는 선수로 소개했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "8월 e스포츠 월드컵 OWCS 미드시즌 챔피언십 결승에서는 ZETA DIVISION에 2:4로 져 준우승했습니다(우승팀 MVP는 shu).",
+    [
+     4
+    ]
+   ],
+   [
+    "이번에 연 기사들에는 JaeWoo 본인의 인터뷰나 발언이 없었습니다. 장비를 고른 이유도 밝힌 자료를 찾지 못했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "우리 기록(리퀴피디아 2026-03-28)의 마우스 <b>로지텍 G 프로 X 슈퍼라이트 2</b>(공식 60g)는 2024년 12월 이후 오버워치 프로 82명 가운데 10명으로, 첫 슈퍼라이트(10명)와 함께 가장 많이 쓰는 마우스입니다. 숫자로만 보면 가장 '무난한' 선택이라 처음 따라 사기에는 고르기 쉬운 쪽입니다.",
+   "감도는 800 DPI × 6 = <b>eDPI 4,800</b>, 한 바퀴 약 28.9cm로 꽤 빠릅니다. 같은 기간 오버워치 감도 기록 69명 중 이보다 빠른 사람은 15명뿐이고 47명이 더 느립니다(중앙값 4,000). 파라·트레이서처럼 시야를 크게 돌리는 영웅에는 편하지만, 작은 머리를 정확히 맞추는 데는 손끝 제어가 더 필요하니 감도를 그대로 옮기기보다 지금 감도에서 조금씩 올려 보는 편이 무리가 적습니다.",
+   "나머지는 오버워치 프로 사이에서 드문 조합입니다. 패드 스틸시리즈 QcK 헤비(라지, 두꺼운 천 패드)는 69명 중 1명, 키보드 에이펙스 프로 TKL은 71명 중 2명입니다. 키보드는 우팅 60HE·80HE 계열이 26명으로 가장 많습니다. 에이펙스 프로 TKL은 세대마다 스위치가 달라(3세대부터 홀 효과) 기록만으로는 어느 판인지 알 수 없습니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "OWTV",
+    "title": "Twisted Minds announce roster for 2026",
+    "url": "https://owtv.gg/news/twisted-minds-announce-roster-for-2026",
+    "date": "2026-01-10"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "Twisted Minds are on the hunt for back to backs",
+    "url": "https://owtv.gg/news/twisted-minds-are-on-the-hunt-for-back-to-backs",
+    "date": "2026-05-19"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "OWCS 2026 Stage 1 EMEA preview",
+    "url": "https://owtv.gg/news/owcs-2026-stage-1-emea-preview",
+    "date": "2026-03-19"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "ZETA DIVISION wins OWCS MSC 2026: This is why I play as a pro",
+    "url": "https://esports.gg/news/overwatch/zeta-division-wins-owcs-msc-2026-this-is-why-i-play-as-a-pro-this-is-why-i-compete/",
+    "date": "2026-08-02"
+   }
+  ]
  }
 }
