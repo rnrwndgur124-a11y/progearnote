@@ -16,7 +16,7 @@ def body_chars(h):
 idx, noidx, thin, cp, bl, titles, files = 0, 0, [], 0, 0, collections.defaultdict(list), set()
 links = collections.defaultdict(set)
 raw = []
-RAW = re.compile(r'\d\.\d{10,}|\bNone\b|\bnan\b|\[\[[^\]]{1,30}\]\]|\{[a-z_]{1,20}\}')
+RAW = re.compile(r'\d\.\d{10,}|\bNone\b|\bnan\b|\[\[[^\]]{1,30}\]\]|\{[a-z_]{1,20}\}|<!--|&lt;!--|\{\{')   # 2026-12-24: 위키 주석·틀 찌꺼기도
 def vis(h):
     b = re.sub(r'<(script|style)\b.*?</\1>', '', h[h.find('<body'):], flags=re.S)
     return html.unescape(re.sub(r'<[^>]+>', ' ', b))

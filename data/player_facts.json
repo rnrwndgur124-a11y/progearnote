@@ -2676,5 +2676,385 @@
    },
    "note": "의자 ASUS ROG 코서(2026-05-18부터)도 적혀 있습니다. 갱신 시점에 소속 팀이 없어 대회에서 쓰는 장비라기보다 마지막으로 확인된 목록입니다."
   }
+ },
+ "counterstrike:s1mple": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "우크라이나 AWP 선수로 본명은 올렉산드르 코스틸료우, 프로세팅스 기준 생일은 <b>1997년 10월 2일</b>이고 지금 팀은 <b>BC.Game</b>입니다. 프로세팅스 소개글은 그가 2016년 8월 나투스 빈체레에 들어가 우승 대부분을 그 팀에서 거뒀다고 정리합니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2026년 1월 BC.Game은 SAW의 포르투갈 선수 셋(MUTiRiS·krazy·aragornN)을 데려와 그와 electroNic을 합친 팀으로 IEM 크라쿠프(1월 27일 시작)에 나갔습니다. 토크이스포츠 3월 23일 기사에 따르면 크라쿠프에서는 2단계에서 비탈리티·FaZe에 져 탈락했고, 이후 예선에서도 부진해 VRS 41위로 마지막 예선 LAN을 기권하면서 <b>IEM 쾰른 메이저에 나가지 못했습니다</b>.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "여름에 팀을 다시 짰습니다. Senzu를 바이아웃으로 데려오고(6월 23일 발표) 7월 9일 mzinho가 합류해 s1mple·electroNic·Senzu·mzinho·Magisk(작전 지휘), 감독 TaZ 체제가 됐습니다. 에스포츠 인사이더는 8월 18일까지 이 로스터가 공식 9경기 <b>8승</b>(17맵 중 3맵 패)이었고, 엘리사 브레이크아웃 시리즈 #1은 한 맵도 내주지 않고 결승에서 ENCE를 2:0으로 이겼다고 썼습니다. 유일한 패배는 EWC 2026 마지막 예선 16강 100 Thieves전 1:2(인페르노 13-7, 누크 12-16, 아누비스 11-13)였고, 인사이더 게이밍은 이 경기 시청자를 에스포츠 차트 기준 337,421명으로 적었습니다(기사에 넣은 트윗의 최고 시청자 수는 315,852명이라 서로 다릅니다).",
+    [
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2021-12-12 기록(로지텍 G PRO X 슈퍼라이트·G915 TKL·하토르 패드·G PRO X 헤드셋·XL2546K)이라 오래됐습니다. 프로세팅스에는 2022년 9월 이후 마우스 기록이 <b>18번</b> 있는데 모두 로지텍이고, 그중 17번은 슈퍼라이트 1·2세대의 색만 바꾼 것입니다. 다른 모델은 2026년 3월 18일 G PRO X2 슈퍼스트라이크 한 번뿐이고 4월 4일 슈퍼라이트 2로 돌아갔습니다. 키보드 기록 19번도 전부 로지텍(G715·G915 TKL·PRO X TKL을 오감)이라, 2026년 4월 12일 헤드셋까지 로지텍에서 스틸시리즈 아크티스 노바 프로 무선으로 바뀌면서 마우스·키보드·헤드셋 가운데 처음으로 다른 브랜드가 들어왔습니다(패드는 2025년부터 스틸시리즈 QcK와 하토르를 오감).",
+   "감도는 리퀴피디아와 프로세팅스 모두 400 DPI × 3.09(eDPI 1236)·1,000Hz로 같습니다. 2024년 12월 이후 CS2 감도 기록 218명의 중앙값은 800이고, 1236보다 빠른 사람은 <b>21명</b>(약 10%)뿐입니다. CS2 기본 회전값(감도 1당 0.022도)으로 계산하면 한 바퀴가 약 33.6cm로 중앙값(약 52cm)의 3분의 2 정도라, 손을 적게 움직이는 대신 작은 떨림도 화면에 크게 나타납니다.",
+   "따라 사기 쉬운 것은 마우스입니다. 로지텍 G PRO X 슈퍼라이트 2는 2024년 12월 이후 CS2 마우스 기록 221명 중 74명으로 1위입니다(DEX 판 10명은 따로). 반대로 아크티스 노바 프로 무선은 헤드셋 218명 중 흰색 1명뿐이고, 패드는 자기 이름이 들어간 하토르 패드로 2022년부터 네 번째 돌아왔습니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "s1mple CS2 Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/s1mple/",
+    "date": "2026-12-20 갱신"
+   },
+   {
+    "outlet": "TalkEsport",
+    "title": "s1mple will miss IEM Cologne Major after BC.Game withdraws from last qualifying LAN",
+    "url": "https://www.talkesport.com/news/s1mple-missing-iem-cologne-major-2026-bcgame-withdraws/",
+    "date": "2026-03-23"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "S1mple returns to Tier-1 LANs as BC.Game acquire SAW core",
+    "url": "https://dotesports.com/counter-strike/news/s1mple-bc-game-saw-core",
+    "date": "2026-01-04"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "Why s1mple's BC.Game deserves to be taken seriously",
+    "url": "https://esportsinsider.com/2026/08/why-s1mples-bc-game-deserves-to-be-taken-seriously",
+    "date": "2026-08-18"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "s1mple Interest Dominates EWC CS2 LCQ Viewership Despite BC.Game Loss",
+    "url": "https://insider-gaming.com/s1mple-bc-game-ewc-cs2-lcq/",
+    "date": "2026-08-11"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "s1mple's BC.Game roster has quietly become one of CS2's most dangerous lineups",
+    "url": "https://dotesports.com/general/news/s1mple-bcgame-cs2-contender",
+    "date": "2026-08-18"
+   }
+  ],
+  "now": {
+   "date": "2026-12-20",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X SUPERLIGHT 2",
+     "블랙 · 2026-12-20부터 (그 전 시안, 2026-04-04부터)"
+    ],
+    [
+     "keyboard",
+     "Logitech G PRO X TKL",
+     "블랙 · GX 브라운 택타일 · 2026-02-01부터 (그 전 G715)"
+    ],
+    [
+     "pad",
+     "Hator It's nice to be S1mple",
+     "본인 이름 판 · 2026-11-24부터 (그 전 스틸시리즈 QcK 퍼포먼스 스피드, 2026-01-13부터)"
+    ],
+    [
+     "headset",
+     "SteelSeries Arctis Nova Pro Wireless",
+     "2026-04-12부터 (그 전 로지텍 G PRO X 2 화이트, 2025-04-02부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "2025-07-17부터 (2025년 4월 XL2566X+와 하루씩 오감)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "3.09",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰 레이저 모레이(2026-11-28부터)도 적혀 있습니다. 해상도는 1280×960 늘림입니다."
+  }
+ },
+ "counterstrike:ropz": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "에스토니아 라이플러로 본명은 로빈 쿨, 프로세팅스 기준 생일은 <b>1999년 12월 22일</b>이고 지금 팀은 <b>팀 비탈리티</b>입니다. 프로세팅스는 그의 HLTV 올해의 선수 최고 순위를 2023년과 2025년의 3위로 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2026년 상반기 비탈리티는 2월 22일 PGL 클루지나포카 결승에서 PARIVISION을 3:0(오버패스 13-10, 더스트2 13-4, 인페르노 연장 16-13)으로 이겼고, 4월 IEM 리우 결승에서 팀 스피릿을 3:0으로 꺾어 <b>ESL 그랜드슬램을 두 번 딴 첫 팀</b>이 됐습니다. 인사이더 게이밍은 ropz가 FaZe 시절(2023)을 더해 그랜드슬램을 세 번 딴 첫 선수라고 썼습니다. 5월 BLAST 인터뷰에서 그는 리우 뒤 쉬느라 연습을 못 해 '녹슬었다'면서도, 결승 첫 맵 누크에서 0-11로 지다가 뒤집어 시리즈를 따낸 경기를 두고 '우리는 늘 믿는다'고 말했습니다.",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "하반기에는 ESL 프로 리그 시즌 24 결승에서 MOUZ를 3:0으로 이겨 개인 <b>6번째 프로 리그 우승</b>(최다 기록)을 했지만, 12월 PGL 싱가포르 메이저는 8강에서 The One에 졌습니다. 핫스폰 12월 14일 기사는 비탈리티가 2026년 트로피 7개로 그해 가장 많이 땄지만 쾰른에 이어 싱가포르 메이저도 8강에서 멈췄고, 최근 3개월 레이팅은 ZywOo 1.34 다음으로 ropz가 1.19, 팀 T 진영 승률은 53.38%(9/14~10/31)에서 37.86%(11/1~12/14)로 떨어졌다고 정리했습니다. 그사이 apEX·mezii의 육아 휴가로 jL이 대신 뛰었습니다.",
+    [
+     2,
+     6
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2022-01-03 기록(조위 EC2·헌츠맨 토너먼트 에디션·QcK 헤비·아크티스 프로 화이트·XL2546S)입니다. 프로세팅스에는 2022년 9월 이후 마우스 기록이 7번뿐이고, <b>2024년 8월 10일부터 레이저 데스애더 V3 하이퍼스피드</b>(프로세팅스 사양 55g)를 2년 넘게 그대로 씁니다. 그 전 바이퍼 V3 프로는 11일(2024-04-27~05-08)만 썼습니다. 패드는 12번 바뀌었지만 VAXEE PA로 다섯 번 돌아왔습니다(2023-03·2023-11·2024-02·2024-10·2026-03-29).",
+   "감도는 400 DPI × 1.77(eDPI 708)이고 폴링만 리퀴피디아 1,000Hz, 프로세팅스 2,000Hz로 다릅니다. 2024년 12월 이후 CS2 감도 기록 218명의 중앙값 800보다 <b>느린 쪽</b>으로, 708보다 느린 사람은 49명입니다. 한 바퀴는 약 58.7cm로 중앙값(약 52cm)보다 7cm쯤 깁니다. 해상도는 1920×1080 원래 비율이라 눈에 띕니다. 같은 기간 해상도 기록 216명 중 1920×1080은 12명(약 6%)이고 1280×960이 146명입니다.",
+   "가장 최근 바뀐 것은 모니터입니다. 2026년 12월 15일 ASUS ROG 스위프트 PG259QWS 에이스(프로세팅스 사양 24.5형 OLED·720Hz)로 바꿨는데, 다른 팀의 <a href=\"/cs/kyousuke/\">kyousuke</a>도 11월 19일부터 같은 모니터로 적혀 있습니다. 우리 리퀴피디아 기록에는 아직 이 모델을 쓰는 프로가 없습니다. 헤드셋 아크티스 노바 프로 무선과 키보드 팔시온 에이스 75 HE는 CS2 기록에서 각각 1명뿐이고, 데스애더 V3 하이퍼스피드는 마우스 221명 중 3명입니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "ropz CS2 Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/ropz/",
+    "date": "2026-12-15 갱신"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "Is the Vitality era officially over?",
+    "url": "https://www.hotspawn.com/counter-strike/news/is-the-vitality-era-officially-over",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "Vitality's Dominance Shows No Signs of Stopping Following Second Grand Slam at IEM Rio 2026",
+    "url": "https://insider-gaming.com/vitality-iem-rio-grand-slam/",
+    "date": "2026-04-20"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Vitality survive Inferno scare to lift PGL Cluj-Napoca trophy over PARIVISION",
+    "url": "https://dotesports.com/counter-strike/news/vitality-parivision-pgl-cluj-napoca",
+    "date": "2026-02-22"
+   },
+   {
+    "outlet": "BLAST.tv",
+    "title": "ropz: \"You never think you're going to win a series after one map\"",
+    "url": "https://blast.tv/cs/news/ropz-you-never-think-youre-going-to-win-a-series-after-one-map",
+    "date": "2026-05-03"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "Vitality Re-establishes Dominance in ropz's Sixth Pro League Title",
+    "url": "https://insider-gaming.com/vitality-ropz-esl-pro-league-record/",
+    "date": "날짜 표기 없음"
+   }
+  ],
+  "now": {
+   "date": "2026-12-15",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Razer DeathAdder V3 HyperSpeed",
+     "2024-08-10부터 (그 전 조위 EC2-CW, 2024-05-08부터)"
+    ],
+    [
+     "keyboard",
+     "ASUS ROG Falchion Ace 75 HE",
+     "화이트 · 2025-12-08부터 (그 전 팔시온 에이스 HFX 블랙, 2025-01-25부터)"
+    ],
+    [
+     "pad",
+     "VAXEE PA",
+     "블랙 · 2026-03-29부터 (그 전 조위 G-SR 4, 2026-03-04부터)"
+    ],
+    [
+     "headset",
+     "SteelSeries Arctis Nova Pro Wireless",
+     "2025-08-24부터 (그 전 같은 제품 흰색, 2025-01-16부터)"
+    ],
+    [
+     "monitor",
+     "ASUS ROG Swift PG259QWS Ace",
+     "2026-12-15부터 (그 전 조위 XL2586X+, 2025-10-26부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "1.77",
+    "hz": "2,000Hz"
+   },
+   "note": "이어폰 레이저 해머헤드 프로 V2(2025-02-01부터)도 적혀 있습니다. 해상도는 1920×1080 원래 비율입니다."
+  }
+ },
+ "counterstrike:kyousuke": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "러시아 선수로 본명은 막심 루킨, 프로세팅스 기준 생일은 <b>2008년 1월 30일</b>입니다. 에스포츠 인사이더에 따르면 팀 팔콘스는 2025년 6월 23일 Magisk를 벤치로 보내고 팀 스피릿 아카데미 출신인 그(당시 17세)의 영입을 확정했고, 첫 대회는 IEM 쾰른 2025였습니다. rdy.gg는 스피릿 마케팅 이사의 말을 빌려 이적료를 <b>약 200만 유로</b>로 적었습니다.",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "2026년 1월 BLAST 바운티 시즌 1에서는 온라인 단계 레이팅 1.28을 기록하고도 비자를 제때 못 받아 플레이오프에 빠졌고, 아카데미의 NucleonZ가 대신 뛰었습니다. 4월 FaZe에서 온 karrigan이 작전 지휘를 맡은 뒤 두 달 만에 팔콘스는 <b>IEM 쾰른 메이저에서 팀 첫 메이저 우승</b>을 했습니다.",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "12월 PGL 싱가포르 메이저는 3단계에서 1승 3패(마지막 경기 오로라전 1:2)로 12~14위에 그쳤고, 팔콘스는 12월 9일 karrigan과 함께 그를 벤치로 보냈습니다. 인사이더 게이밍은 감독 zonic이 HLTV 인터뷰에서 '태도나 프로 의식 때문이 아니라' 역할을 다시 맞추려는 것이라며 언어 장벽에 더 일찍 신경 썼어야 했다고 말했다고 전했습니다. 프로세팅스 12월 10일 갱신본도 그를 '팔콘스 벤치'로 적었습니다.",
+    [
+     1,
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2025-09-19 기록(슈퍼라이트 2 마젠타·G PRO X 키보드·QcK 헤비·XL2566K)입니다. 프로세팅스에는 마우스가 2024년 10월 10일부터 <b>로지텍 G PRO X 슈퍼라이트 2 한 모델</b>이고 색만 네 번 바뀌었습니다(블랙 2026-05-19 → 시안 08-12 → 마젠타 10-04 → 블랙 11-02). 반대로 패드는 2026년 10~11월 5주 사이에 네 번(G-SR III → G-SR-SE 루즈 II → QcK 헤비 → QcK 라지) 바뀌었고, 키보드는 4월 로지텍에서 우팅 80HE, 6월 80HE+로 옮겼습니다. 헤드셋 하이퍼엑스 클라우드 II는 2024년 8월부터 그대로입니다.",
+   "감도는 두 출처 모두 800 DPI × 1.28(eDPI 1024)·1,000Hz입니다. 2024년 12월 이후 CS2 감도 기록 218명(본인 포함) 중 이보다 빠른 사람은 37명이라 <b>빠른 편</b>이고, 한 바퀴는 약 40.6cm로 중앙값 800(약 52cm)보다 11cm쯤 짧습니다. 모니터 주사율은 리퀴피디아 기록이 360Hz(XL2566K)인데, 프로세팅스에는 2026년 3월 XL2586X+, 11월 19일부터 ASUS ROG 스위프트 PG259QWS 에이스(사양 720Hz OLED)로 두 번 올라갔습니다.",
+   "지금 장비 중 마우스와 헤드셋은 CS2에서 가장 흔한 쪽입니다. 2024년 12월 이후 기록에서 슈퍼라이트 2는 마우스 221명 중 74명, 클라우드 II는 헤드셋 218명 중 53명으로 둘 다 1위입니다. PG259QWS 에이스는 우리 리퀴피디아 기록에 아직 쓰는 프로가 없고, 프로세팅스에서는 <a href=\"/cs/ropz/\">ropz</a>가 12월 15일 같은 모니터로 바꾼 것으로 나옵니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "kyousuke CS2 Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/kyousuke/",
+    "date": "2026-12-10 갱신"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "Team Falcons benches Magisk, officially confirms Kyosuke signing",
+    "url": "https://esportsinsider.com/2025/06/team-falcons-bench-magisk-kyousuke-signing",
+    "date": "2025-06-23"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "kyousuke misses BLAST Bounty Season 1 2026 Playoffs following visa issues",
+    "url": "https://www.hotspawn.com/counter-strike/news/kyousuke-misses-blast-bounty-season-1-2026-playoffs",
+    "date": "2026-01-18"
+   },
+   {
+    "outlet": "rdy.gg",
+    "title": "Falcons bench karrigan and kyousuke six months after CS2 Major win",
+    "url": "https://rdy.gg/en/cs2/news/falcons-bench-karrigan-and-kyousuke-after-cs2-major-exit",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "The Loadout",
+    "title": "Falcons Bench karrigan and kyousuke After Major Exit",
+    "url": "https://theloadout.com/falcons-bench-karrigan-and-kyousuke-after-major-exit",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "Opinion: Team Falcons' kyousuke Failure is as Damning as it is Predictable",
+    "url": "https://insider-gaming.com/opinion-team-falcons-kyousuke-failure-is-as-damning-as-it-is-predictable/",
+    "date": "2026-12-11"
+   }
+  ],
+  "now": {
+   "date": "2026-12-10",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X SUPERLIGHT 2",
+     "블랙 · 2026-11-02부터 (그 전 마젠타, 2026-10-04부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE+",
+     "프로스트 · 레커 티켄 미디엄 스위치 · 2026-06-12부터 (그 전 80HE 블랙, 2026-04-29부터)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK Large",
+     "2026-11-08부터 (그 전 QcK 헤비, 2026-11-02부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud II",
+     "2024-08-15부터 바뀐 적 없음"
+    ],
+    [
+     "monitor",
+     "ASUS ROG Swift PG259QWS Ace",
+     "2026-11-19부터 (그 전 조위 XL2586X+, 2026-03-09부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "1.28",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰 7HZ 타임리스 II(2026-08-23부터)도 적혀 있습니다. 12월 9일 벤치로 옮겨져 다음 대회에서 쓸 장비라기보다 마지막으로 확인된 목록입니다."
+  }
+ },
+ "warcraft:lucifer": {
+  "checked": "2026-12-24",
+  "facts": [
+   [
+    "서울 출신 언데드 선수로 본명은 노재욱, 리퀴피디아 기준 생일은 <b>1986년 8월 19일</b>입니다. 리퀴피디아는 그를 <b>게라컵을 딴 첫 언데드 선수</b>로 소개하고, 2019년 1월 Sweet를 넘어 대회 상금이 가장 많은 언데드 선수가 됐다가 뒤에 Happy가 앞질렀다고 적었습니다. 누적 상금은 약 142,542달러입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "고수게이머 기사들에 따르면 그는 2006년 Meet Your Makers(MYM) 소속으로 ESWC에서 우승하며 이름을 알렸고 ESWC·WC3L·NGL 우승 경력을 가진 채 2009년 은퇴해 군에 들어갔습니다. 입대 소식 기사에서 그는 1월 말 MYM을 떠난 뒤 새 팀을 찾지 않았다며, ZOTAC 컵 상금 100유로로는 한국에서 살 수 없다고 말했습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "전역 뒤에는 스타크래프트 2 프로토스로 마스터 리그 2,500점까지 갔다가 '벽'을 만났다며 워크래프트 3로 돌아와 중국 팀 TyLoo에 들어갔고(리퀴피디아 2011-03-02~06-24), 당시 실력을 전성기의 50% 정도로 봤습니다. 그 뒤 리퀴피디아 팀 기록은 mTw(2019), 비전 스트라이커즈·RAPTOR(2021), DRX(2022), 썬더 덕스(2022-08~2023-11), 브레멘 이스포츠(2023-12~2024-12)로 이어지고, 2026년 상금은 약 925달러로 적혀 있습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "아래 장비는 리퀴피디아 2025-01-16 기록으로 <b>마우스 로지텍 G PRO X 슈퍼라이트 2</b>와 <b>키보드 레이저 헌츠맨 V2</b> 두 가지뿐이고, 감도·모니터·헤드셋 기록은 없습니다. 2024년 12월 이후 워크래프트 3 마우스 기록 87명 중 슈퍼라이트 2는 5명으로 2위(1위 레이저 데스애더 V2 6명), 키보드 85명 중 헌츠맨 V2는 4명으로 공동 1위입니다. 같은 한국 선수 <a href=\"/wc3/lawliet/\">Lawliet</a>도 헌츠맨 V2로 적혀 있습니다.",
+   "워크래프트 3 프로의 장비는 FPS보다 훨씬 흩어져 있습니다. 1위 마우스가 87명 중 6명이고, 로지텍 G102·MX518처럼 값싸거나 오래된 마우스도 각각 3명이 씁니다. 그래서 이 조합을 그대로 사기보다 손 크기에 맞는 마우스와 단축키를 누르기 편한 키보드를 먼저 고르는 편이 낫습니다. 슈퍼라이트 2는 60g 안팎의 가벼운 무선 마우스라 오래 쥐는 손에 부담이 적은 쪽입니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "Liquipedia",
+    "title": "Lucifer",
+    "url": "https://liquipedia.net/warcraft/Lucifer",
+    "date": "장비 2025-01-16 갱신"
+   },
+   {
+    "outlet": "GosuGamers",
+    "title": "The Return of the Devil",
+    "url": "https://www.gosugamers.net/news/14781-the-return-of-the-devil",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "GosuGamers",
+    "title": "Military service puts Lucifer's career on hold",
+    "url": "https://www.gosugamers.net/warcraft3/news/9719-military-service-puts-lucifer-s-career-on-hold",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "GosuGamers",
+    "title": "Lucifer announces a sensational comeback in 2011",
+    "url": "https://www.gosugamers.net/warcraft3/news/11990-lucifer-announces-a-sensational-comeback-in-2011",
+    "date": "날짜 표기 없음"
+   }
+  ]
  }
 }

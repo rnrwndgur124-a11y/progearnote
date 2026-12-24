@@ -83,6 +83,7 @@ def won(x):
 
 def clean(v):
     v = re.sub(r'<!--.*?-->', '', v or '', flags=re.S)
+    v = re.sub(r'<!--.*', '', v, flags=re.S)   # 2026-12-24: 닫히지 않은 위키 주석(예: 'Canada\n<!--', 'Custom IROK FE87 <!--')이 화면에 '&lt;!--'로 보이던 것
     v = re.sub(r'\[\[(?:[^|\]]*\|)?([^\]]*)\]\]', r'\1', v)
     v = re.sub(r'\{\{[^{}]*\}\}', '', v)
     v = re.sub(r'<[^>]+>', '', v)
@@ -462,6 +463,7 @@ def norm_set(raw):
         if 'mouse' not in tname.lower() and 'sens' not in ' '.join(d.keys()).lower() and 'dpi' not in ' '.join(d.keys()).lower():
             continue
         for k, v in d.items():
+            v = clean(v) if isinstance(v, str) else v   # 설정 값의 위키 주석(예: '<!--6-->') 제거
             kl = k.lower().replace(' ', '').replace('_', '').replace('-', '')
             if kl in ('dpi', 'mousedpi', 'cpi'): o.setdefault('dpi', v)
             elif kl == 'edpi': o.setdefault('edpi', v)
@@ -486,6 +488,7 @@ def norm_set(raw):
 def page_worthy(p):
     # 얇은 페이지를 만들지 않는다: 한국 선수, 또는 활동 중이면서 장비 3칸 이상
     yr = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
+    if (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now'): return True   # 2026-12-24: 리퀴피디아 기록이 오래돼도 원문으로 확인한 최근 장비·손글 분석이 있으면 페이지를 만든다(예: s1mple 2021 기록)
     return p['kr'] or (p['status'].lower() == 'active' and len(p['gear']) >= 3 and yr >= 2022)
 
 def url(p):
@@ -1298,7 +1301,7 @@ def player_page(p, by_mouse, teammates):
 {quick_html}{(f"<p class='qsrc'><a href='#latest'>→ {esc(_nw['date'][:4])}년 최근 확인 장비 보기({esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} {esc(_nw['date'])})</a></p>") if _nw else ''}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{facts_html(p)}@@NOWHTML@@{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>{'과거 장비 기록 (Liquipedia)' if _nw else '사용 장비'}</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
-{change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}<section class="sec"><div class="cta2"><a href="{ROOT}vs/?a={GAME_SHORT[p['game']]}/{p['slug']}"><b>⚔ {esc(p['id'])} vs ?</b><span>다른 프로와 장비를 나란히 비교</span></a><a href="{ROOT}match/"><b>🎯 내 장비는 누구랑 같을까?</b><span>내 마우스·키보드 고르면 같은 프로 찾기</span></a></div></section>
+{change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}
 {sim_html}{tm_html}{faq_html}
 <section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}

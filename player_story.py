@@ -18,14 +18,21 @@ def _g(B, g):
         if p['team']: D['team'][p['team']].append(p)
     D['w'].sort(); _C[g] = D; return D
 
+def _ro(x):   # 숫자 뒤 '로/으로'(2026-12-24: 'eDPI 1236로' → '1236으로')
+    t = f"{x:g}".rstrip('0').rstrip('.') if '.' in f"{x:g}" else f"{x:g}"
+    if '.' in t: d = t[-1]
+    else:
+        z = len(t) - len(t.rstrip('0')); d = t.rstrip('0')[-1:] if z == 0 else 'z'
+    return '으로' if d in '36z' else '로'
+
 def story(B, p):
     D = _g(B, p['game']); g = B.GAMES[p['game']]; me = E(p['id']); F = []
     s = p.get('set') or {}; e = s.get('edpi'); pool = B.GEDPI.get(p['game'], [])
     if e and len(pool) >= 60:
         lo = sum(x < e for x in pool) / len(pool) * 100; med = sorted(pool)[len(pool) // 2]
-        if lo <= 12: F.append((3 - lo / 10, 'sens', f"<b>감도가 아주 낮은 편입니다.</b> eDPI {e:g}로, {g} 프로 {len(pool):,}명 가운데 이보다 낮은 사람은 {lo:.0f}%뿐입니다. 중앙값 {med:g}의 {e / med:.2f}배라 같은 각도를 돌리려면 손을 더 많이 움직여야 합니다."))
-        elif lo >= 88: F.append((3 - (100 - lo) / 10, 'sens', f"<b>감도가 아주 높은 편입니다.</b> eDPI {e:g}로, {g} 프로 {len(pool):,}명 가운데 {lo:.0f}%가 이보다 낮은 감도를 씁니다. 중앙값 {med:g}의 {e / med:.2f}배라 손을 조금만 움직여도 화면이 크게 돕니다."))
-        elif abs(e / med - 1) <= .06: F.append((1.0, 'sens', f"<b>감도는 거의 한가운데입니다.</b> eDPI {e:g}로 {g} 프로 {len(pool):,}명의 중앙값 {med:g}와 비슷합니다. 처음 감도를 정할 때 기준으로 삼기 좋은 값입니다."))
+        if lo <= 12: F.append((3 - lo / 10, 'sens', f"<b>감도가 아주 낮은 편입니다.</b> eDPI {e:g}{_ro(e)}, {g} 프로 {len(pool):,}명 가운데 이보다 낮은 사람은 {lo:.0f}%뿐입니다. 중앙값 {med:g}의 {e / med:.2f}배라 같은 각도를 돌리려면 손을 더 많이 움직여야 합니다."))
+        elif lo >= 88: F.append((3 - (100 - lo) / 10, 'sens', f"<b>감도가 아주 높은 편입니다.</b> eDPI {e:g}{_ro(e)}, {g} 프로 {len(pool):,}명 가운데 {lo:.0f}%가 이보다 낮은 감도를 씁니다. 중앙값 {med:g}의 {e / med:.2f}배라 손을 조금만 움직여도 화면이 크게 돕니다."))
+        elif abs(e / med - 1) <= .06: F.append((1.0, 'sens', f"<b>감도는 거의 한가운데입니다.</b> eDPI {e:g}{_ro(e)} {g} 프로 {len(pool):,}명의 중앙값 {med:g}와 비슷합니다. 처음 감도를 정할 때 기준으로 삼기 좋은 값입니다."))
     m = p['gear'].get('mouse', {}).get('full'); ms = B.MSPEC.get(SK(m or ''))
     if ms and ms.get('g') and len(D['w']) >= 60:
         lt = sum(x < ms['g'] for x in D['w']) / len(D['w']) * 100; mw = D['w'][len(D['w']) // 2]
