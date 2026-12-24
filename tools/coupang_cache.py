@@ -154,7 +154,10 @@ QKO = {'ARTISAN ZERO': '아티산 FX 제로 마우스패드', 'Artisan Hayate Ot
 
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
-    keys.sort(key=lambda k: (OUT.get(k, {}).get('d', '0000'), pos[k]))   # 오래된 것부터(처음엔 인기순)
+    # 2026-12-25: 하루 80개 × 7일 = 560개라 961개 전체를 오래된 순으로 돌리면 인기 제품도 7일을 넘겨 사진·가격 카드가 빠졌다.
+    # 호출 수는 그대로 두고 순서만 바꾼다: 받은 지 6일 이상 된 것(내일이면 7일 기준을 넘김)을 인기순(coupang.json 순서)으로 먼저, 나머지는 오래된 순.
+    _cut = (KST - datetime.timedelta(days=6)).strftime('%Y-%m-%d')
+    keys.sort(key=lambda k: (0, pos[k]) if OUT.get(k, {}).get('d', '0000') <= _cut else (1, OUT.get(k, {}).get('d', '0000'), pos[k]))
     _low = {k.lower(): k for k in keys}; first = [_low[q.lower()] for q in QKO if q.lower() in _low]
     first = [k for k in first if not OUT.get(k, {}).get('ok') or '콜라보' in OUT[k].get('n', '')]
     keys = first + [k for k in keys if k not in first]; _q = {a.lower(): b for a, b in QKO.items()}
