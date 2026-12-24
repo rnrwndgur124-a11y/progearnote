@@ -1,5 +1,6 @@
 # 애드센스 점검(매 실행): python3 tools/audit.py /tmp/pgsite
 # ① 색인·noindex 수 ② 본문(메뉴·푸터 제외) 800자 미만 색인 페이지 ③ 제목 중복 ④ 깨진 내부 링크 ⑤ 쿠팡 링크 페이지 ⑥ 필수 페이지·ads.txt
+# ⑦ raw: 화면 글에 코드 찌꺼기(소수 10자리 이상 — 감도 원값 0.865909·R6 회전값 0.00572958 같은 진짜 숫자는 제외·None·nan·[[표시]]·{변수}) — 2026-12-24 product_story 변수 겹침으로 147쪽에 '1.0766744281605258'이 찍힌 사고 뒤 추가. 0이 아니면 배포하지 않는다.
 import os, re, sys, html, collections, json
 D = sys.argv[1] if len(sys.argv) > 1 else '/tmp/pgsite'
 
@@ -14,6 +15,11 @@ def body_chars(h):
 
 idx, noidx, thin, cp, bl, titles, files = 0, 0, [], 0, 0, collections.defaultdict(list), set()
 links = collections.defaultdict(set)
+raw = []
+RAW = re.compile(r'\d\.\d{10,}|\bNone\b|\bnan\b|\[\[[^\]]{1,30}\]\]|\{[a-z_]{1,20}\}')
+def vis(h):
+    b = re.sub(r'<(script|style)\b.*?</\1>', '', h[h.find('<body'):], flags=re.S)
+    return html.unescape(re.sub(r'<[^>]+>', ' ', b))
 for r, _, fs in os.walk(D):
     for f in fs:
         if f.endswith('.html'):
@@ -23,6 +29,8 @@ for rel in sorted(files):
     h = open(D + rel, encoding='utf-8').read()
     hc = 'coupang.com' in h
     for u in re.findall(r'''href=["'](/[^"'#?]*)''', h): links[u].add(rel)
+    m = RAW.search(vis(h))
+    if m: raw.append((rel, m.group(0)))
     if re.search(r'name="robots"[^>]*noindex', h): noidx += 1; continue
     idx += 1; cp += hc; bl += bool(re.search(r'''href=["']https?://link\.coupang\.com''', h))   # bl = 실제 구매 버튼(쿠팡 제휴 링크)이 있는 페이지. cp 는 글자 'coupang.com'만 있어도 셈
     t = re.search(r'<title>(.*?)</title>', h, re.S); titles[t.group(1).strip() if t else ''].append(rel)
@@ -37,8 +45,9 @@ broken = {u: sorted(v)[:2] for u, v in links.items() if '${' not in u and not ok
 dup = {t: v for t, v in titles.items() if len(v) > 1}
 req = {k: os.path.exists(f'{D}/{k}/index.html') for k in ('about', 'editorial', 'privacy', 'terms', 'contact')}
 req['ads.txt'] = os.path.exists(f'{D}/ads.txt')
-res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), coupang_pages_indexed=cp, buy_link_pages_indexed=bl, required=req)
+res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), raw=len(raw), coupang_pages_indexed=cp, buy_link_pages_indexed=bl, required=req)
 print(json.dumps(res, ensure_ascii=False))
 for n, r in sorted(thin): print('  thin', n, r)
 for t, v in list(dup.items())[:10]: print('  dup', t, v[:3])
 for u, v in list(broken.items())[:15]: print('  broken', u, v)
+for r, m in raw[:15]: print('  raw', r, m)
