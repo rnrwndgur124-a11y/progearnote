@@ -582,6 +582,21 @@ def buy_card(full):
             f'<span class="cpd">{"🚀 로켓배송 · " if c.get("r") else ""}{d} 쿠팡 조회가 · 바뀔 수 있음</span>'
             f'<span class="cpb">쿠팡에서 가격·재고 확인 ↗</span></span></a>')
 
+def now_used_sec(gk, slots, title, lead):
+    """2026-12-24 19시(판매): 검색 방문은 있는데 장비 기록이 오래돼 그 장비로는 구매를 권하지 않는 페이지용.
+    옛 장비 대신 최근 24개월 기록에서 가장 많이 쓰는 것 가운데 쿠팡에서 같은 상품이 확인된 것만 부위별 1개. 3명 미만이면 넣지 않는다."""
+    ps = [p for p in ALL_PS if (gk is None or p['game'] == gk) and p['date'] >= _months_ago(24)]
+    out, base = [], 0
+    for sl, lab in slots:
+        c = gear_counts(ps, sl); tot = sum(c.values())
+        for rk, (n, v) in enumerate(c.most_common(12), 1):
+            if v < 3: break
+            if not cp(n) or norm(n) in DISCONTINUED: continue
+            nm = glink(n) if gear_url(n) else esc(prod_ko(n))
+            out.append(f"<div class='gc'><div class='gc-ic'>{lab} {rk}위 · {tot}명 중 {v}명</div><div class='m'>{nm}</div>{buy_card(n)}</div>"); break
+    if not out: return ''
+    return f"<section class='sec' id='nowused'><div class='sec-h'><div><h2>{title}</h2><p>{lead} 순위는 최근 2년 안에 확인된 기록을 센 자체 집계이고, 쿠팡에서 같은 상품이 확인된 것만 골랐습니다.</p></div></div><div class='gear'>{''.join(out)}</div></section>"
+
 SUCC_OF = {}
 def succ_card(nm, x):
     """판매(2026-12-23 05시): 손글 분석(product_facts)에 후속 모델(succ)이 적힌 제품이고, 이 판은 쿠팡 API에서 같은 상품을 못 찾아 검색 링크(엉뚱한 상품이 섞임)만 있을 때
@@ -1333,6 +1348,10 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
     if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
     body = body.replace('@@NOWHTML@@', now_html)
+    if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'coupang.com' not in body:
+        _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"지금 {esc(g)} 프로가 많이 쓰는 장비", f"위 {esc(p['id'])} 장비는 기록이 오래됐거나 나온 지 오래된 모델이라 구매 버튼을 달지 않았습니다. 새로 산다면 이쪽을 참고하세요.")
+        _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
+        if _nu and _i > 0: body = body[:_i + 10] + _nu + body[_i + 10:]
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
@@ -2432,7 +2451,7 @@ def trend_page(ps):
 <div class="gc"><div class="mut">자석·아날로그축 키보드</div><div class="m" style="font-size:28px">{f[5]}% → {l[5]}%</div><p class="mut"><a href="{ROOT}guide/rapid-trigger-keyboard/">래피드 트리거가 뭐예요?</a></p></div>
 <div class="gc"><div class="mut">로지텍 마우스 비율</div><div class="m" style="font-size:28px">{f[6]}% → {l[6]}%</div><p class="mut">마우스 1위 브랜드의 흐름</p></div></div></section>
 <section class="sec"><div class="sec-h"><div><h2>연도별 표</h2><p>최근 3년 사이 가장 크게 오른 마우스는 {glink(rise[0])}입니다</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>연도</th><th>선수</th><th>마우스 TOP 3</th><th>240Hz+</th><th>360Hz+</th><th>자석축 키보드</th><th>로지텍</th></tr></thead><tbody>{tr}</tbody></table></div></section>
-{dpi_trend_html(ps)}{report_sec()}{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
+{now_used_sec(None, [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드')], '지금 프로가 많이 쓰는 장비', '변화를 봤다면, 지금은 이렇습니다.')}{dpi_trend_html(ps)}{report_sec()}{fh}<section class="sec"><div class="chips"><a href="{ROOT}best/mouse/">지금 프로 마우스 순위</a><a href="{ROOT}guide/240hz-vs-360hz/">240Hz vs 360Hz</a><a href="{ROOT}guide/pro-gear-brand-share/">브랜드 점유율</a><a href="{ROOT}new/">최근 장비 변경</a></div></section></main>"""
     write(path, shell(f"프로게이머 장비 트렌드 {yrs[0]}–{yrs[-1]} — 연도별 마우스 1위·360Hz·래피드 트리거 변화 ({SITE})",
         f"프로 선수 장비 기록을 연도별로 나눈 트렌드. 해마다 1위 마우스, 240Hz·360Hz 모니터 비율, 래피드 트리거 키보드 비율 변화를 {yrs[-1]}년까지 정리.", path, body,
         ld=[fld, crumbs_ld([(SITE, ROOT), ("장비 트렌드", path)])], keywords="프로게이머 장비 트렌드, 게이밍 마우스 트렌드, 360Hz 모니터 비율, 래피드 트리거 유행, 지슈라 점유율, 프로 마우스 변화"))
