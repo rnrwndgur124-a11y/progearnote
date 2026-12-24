@@ -7228,5 +7228,420 @@
    }
   ],
   "noshop": "쿠팡 조회(2026-12-17)에서 이 판(2015년, 빨간색 불빛의 첫 스트레이프)을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 첫 상품은 키캡 세트)."
+ },
+ "zowie-g-sr-iii": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품은 470×390mm(L) G-SR III입니다. 50×50cm 큰 판은 'H-SR III'라는 다른 이름으로 나오니 크기를 먼저 정하세요.",
+  "facts": [
+   [
+    "조위 공식 페이지 사양은 <b>470×390mm(±10mm), 두께 3.5mm</b>, 박음질 가장자리, '중간 경도'의 고밀도 고무 바닥입니다. 새로 바뀐 점으로 습기·내구성을 높인 천 표면, 미끄럼 방지 바닥, 그리고 '자주 쓴 뒤 미끄러짐이 고르지 않던 문제'를 줄이는 더 촘촘한 짜임을 들었습니다. 50×50cm 판은 H-SR III라는 이름으로 따로 나옵니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "가격은 영국 34.99파운드, 캐나다 34.99캐나다달러로 적혀 있습니다. 영국 페이지에는 가격 옆에 'Discontinued' 글자가 함께 보이지만 캐나다 페이지에는 없어, 실제로 판매가 끝났는지는 공식 페이지만으로 확인하지 못했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2025-02-27, <b>4.5/5</b>)는 정지 마찰·움직임 마찰이 모두 높은 '아주 잘 멈추는' 컨트롤 패드로 분류했습니다. G-SR II보다 '조금 느리고', II·III 모두 원조 G-SR보다는 특히 출발할 때 조금 빠르다고 합니다. 장점은 새 바닥, 고른 폼, 박음질, 단점은 <b>구김에 약하고 펴지는 데 오래 걸린다</b>는 것과, 같은 표면의 G-TR처럼 평평하게 포장해 주지 않는다는 것입니다(리뷰용 제품은 제조사가 무료로 제공).",
+    [
+     1
+    ]
+   ],
+   [
+    "습기는 '꽤 잘 견뎠고 느려지는 곳이 없었다'고 했지만, 시험한 때가 겨울이라 덥고 습한 곳에서는 다를 수 있다고 스스로 단서를 달았습니다. 비교로는 VAXEE PA Black과 '꽤 가깝고', 출발할 때의 마찰은 G-SR-SE·VAXEE PA·아티산 제로와 비슷하며, 같은 표면에 폼이 더 무른 G-TR은 '훨씬 느리다'고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "공식 설명과 리뷰가 엇갈리는 곳도 있습니다. 조위는 '내구성 향상'을 내세우지만 리뷰는 구김 면에서는 II보다 '조금 뒷걸음쳤다'고 했고, 바닥도 조위는 '중간 경도', 리뷰는 '단단하다'고 적었습니다. 재는 대상이 달라 어느 한쪽이 틀렸다고 보기는 어렵습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'G-SR III'로 적힌 기록은 [[AC]]명이고 [[since]] 이후 확인된 것은 [[C]]명입니다. 카운터스트라이크가 [[AGC:cs]]명으로 거의 전부이고, 그중 브라질 선수가 5명(decenty·card·deemo·ltz·clon7)입니다. 나머지 [[AGC:ow]]명은 오버워치 한국 선수 Skewed(2026년 11월 기록)입니다. deemo와 ltz는 마우스도 <a href='/gear/zowie-ec2-dw/'>조위 EC2-DW</a>로 적혀 있어 조위 마우스·패드를 함께 씁니다([[today]] 집계).",
+   "최근 2년 이름에 G-SR이 들어간 조위 패드 기록은 [[C:~^zowiegsr]]명이고, 그중 SE 계열이 [[C:~^zowiegsrse]]명, 원조 표기 'G-SR'이 [[C:ZOWIE G-SR]]명, II가 [[C:ZOWIE G-SR II]]명, III가 [[C]]명입니다. CS 패드 기록 [[GN:cs]]명 중 III는 [[GC:cs]]명([[GR:cs]]위)으로, 같은 회사 SE 쪽이 아직 더 많이 쓰입니다."
+  ],
+  "skip": [
+   "빠르게 미끄러지는 패드를 원하면: 리뷰가 정지 마찰·움직임 마찰을 모두 '높음'으로 잰 컨트롤 패드입니다.",
+   "패드를 말아서 들고 다닌다면: 리뷰 단점대로 구김에 약하고 다시 펴지는 데 오래 걸립니다.",
+   "이미 <a href='/gear/zowie-g-sr-ii/'>G-SR II</a>를 잘 쓰고 있다면: 리뷰는 III가 조금 느려졌고 구김은 오히려 약해졌다고 했습니다. 바뀐 점은 바닥과 천의 습기 대응입니다.",
+   "조금 덜 멈추는 조위 패드를 찾는다면: 리뷰가 출발 마찰이 비슷하다고 한 <a href='/gear/zowie-g-sr-se/'>G-SR-SE</a>나 <a href='/gear/artisan-zero/'>아티산 제로</a>와 비교해 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "ZOWIE G-SR III Review (Lars)",
+    "url": "https://prosettings.net/reviews/zowie-g-sr-iii",
+    "date": "2025-02-27"
+   },
+   {
+    "outlet": "ZOWIE(공식, 영국)",
+    "title": "G-SR III",
+    "url": "https://zowie.benq.eu/en-uk/mouse-pad/g-sr-iii.html",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "ZOWIE(공식, 캐나다)",
+    "title": "G-SR III Large Esports Gaming Mouse Pad",
+    "url": "https://zowie.benq.com/en-ca/mouse-pad/g-sr.html",
+    "date": "확인 2026-12-24"
+   }
+  ]
+ },
+ "steelseries-qck-performance": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품은 <b>'QcK Performance Speed' L 크기</b>입니다. 세 표면 가운데 가장 미끄러운 쪽이라, Balance·Control을 원하면 옵션이나 상품명을 꼭 확인하세요.",
+  "facts": [
+   [
+    "2025년 3월 첫 리뷰들이 나온 QcK 퍼포먼스는 표면이 세 가지입니다. PC게이머 기준 <b>Speed는 매끄러운 나일론, Balance는 약간 질감이 있는 폴리에스터, Control은 질감이 강한 폴리에스터</b>입니다(톰스하드웨어는 Speed·Control을 '혼방'으로 적음). 세 리뷰가 적은 두께는 모두 3.5mm이고, L 490×420mm · XL 900×400mm, 낮게 박은 가장자리, 39.99·49.99달러로 같습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "바닥 소재는 출처마다 다릅니다. PC게이머와 톰스하드웨어는 <b>네오프렌</b>, 게임즈레이더는 '미끄럼 방지 고무'라고 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "PC게이머(2025-03-14, <b>91점</b>)는 Control과 Speed가 경쟁 게임용으로 최고 수준이라고 했지만 Balance는 '조금 남는 판'이라고 봤습니다. 단점은 비싼 값과, 무거운 물건을 올려 두면 눌린 자국이 남는다는 것(몇 시간 뒤 돌아옴)입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어(2025-05-01, 직접 써 본 글)는 반대로 <b>Balance가 셋 중 가장 좋았다</b>며 'QcK 헤비와 거의 같은데 박음질이 있는 판'이라고 했습니다. 아쉬운 점은 1.5주쯤 가는 새 패드 냄새, 먼지 낀 책상에서 밀림, 자국이 잘 남는 Speed 표면(물과 극세사 천으로 지워짐), 손으로 털어서는 먼지가 안 빠지는 Control 표면입니다. 같은 글은 QcK 헤비 24.99달러, 기본 QcK 14.99달러와 값을 비교했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "게임즈레이더(2025-03-11)는 거친 Control이 가장 마음에 들었고, Speed는 '대부분에게 조금 너무 미끄러울 수 있다'고 했습니다. 장점으로 이전 세대보다 튼튼한 가장자리, 단점으로 출시 때 L·XL 두 크기뿐인 점과 RGB가 없는 점을 꼽았습니다. 세 매체가 가장 좋아한 표면이 Control·Balance·Control로 갈린 셈이라, 표면은 취향을 먼저 정하고 고르는 편이 낫습니다.",
+    [
+     3,
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'QcK Performance'로만 적힌 기록 [[AC]]명은 모두 [[since]] 이후 기록이고, 최근 2년 패드 [[N]]명 가운데 [[R]]위입니다. 카운터스트라이크 [[AGC:cs]]명(러시아 선수 2명, 2025년 5월)과 발로란트 [[AGC:val]]명인데, 발로란트 4명은 2026-03-26 같은 날 확인된 기록이라 각자 따로 골랐다고 읽기는 어렵습니다([[today]] 집계).",
+   "이 이름에는 표면이 적혀 있지 않습니다. 'Speed'까지 적은 기록 [[C:~^steelseriesqckperformancespeed]]명을 합친 퍼포먼스 계열은 최근 2년 [[C:~^steelseriesqckperformance]]명이고, Balance·Control로 적힌 기록은 아직 없습니다. 같은 회사의 <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>는 같은 기간 [[C:~^steelseriesqckheavy]]명입니다."
+  ],
+  "skip": [
+   "작은 패드가 필요하면: 리뷰 시점 크기는 L(490×420mm)과 XL 두 가지뿐이었습니다.",
+   "두툼한 쿠션을 원하면: 3.5mm입니다. 톰스하드웨어가 비교한 <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>가 더 두껍고 값도 쌉니다.",
+   "냄새나 먼지에 예민하다면: 톰스하드웨어는 새 패드 냄새가 1.5주 갔고, 먼지 낀 책상에서는 밀렸다고 적었습니다.",
+   "Speed 판을 처음 써 본다면: 게임즈레이더는 대부분에게 너무 미끄러울 수 있다고 했고, PC게이머도 지나쳐 버리기 쉽다고 했습니다."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer",
+    "title": "SteelSeries QcK Performance mouse pad review (Jacob Fox)",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/steelseries-qck-performance-mouse-pad-review/",
+    "date": "2025-03-14"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "SteelSeries QCK Performance Series mousepad hands-on: pick your flavor (Sarah Jacobsson Purewal)",
+    "url": "https://www.tomshardware.com/peripherals/mice/steelseries-qck-performance-series-mousepad-hands-on",
+    "date": "2025-05-01"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "SteelSeries QCK Performance review (Tabitha Baker)",
+    "url": "https://www.gamesradar.com/hardware/gaming-mice/steelseries-qck-performance-review",
+    "date": "2025-03-11"
+   }
+  ]
+ },
+ "zowie-ec2-dw": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품명은 '벤큐 재팬 … EC2-DW'입니다. 일본 판매용 상품일 수 있으니 판매처와 국내 보증 여부를 확인하세요.",
+  "facts": [
+   [
+    "조위 공식 사양: <b>60g</b>, 2.4GHz 무선, 보고율 125~4000Hz, DPI 400~3200 여섯 단계, 24단 광학 휠, 드라이버 없음. 배터리는 <b>1000Hz 80시간 · 2000Hz 30시간 · 4000Hz 24시간</b>입니다. 충전 거치대를 겸하는 '강화 수신기'와 일반 수신기가 함께 들어 있습니다. 같은 모양의 크기별 무게는 EC1-DW 63g, EC3-DW 59g입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2025-07-23, <b>5/5</b>)는 센서 PAW3950, 크기 12.3×6.5×4.2cm, 후아노 기계식 스위치, 빠름·컨트롤 두 벌의 발을 적었습니다. 'CW 라인에서 사람들이 불만이던 점을 대부분 고쳤다'고 했고, 그전 조위 무선은 1000Hz까지였습니다. 단점은 광축이 아닌 기계식 스위치를 싫어할 사람이 있다는 것과 코팅이 쉽게 지저분해 보인다는 것입니다(성능은 괜찮다고 함).",
+    [
+     2
+    ]
+   ],
+   [
+    "PC게이머(2026-05-19, <b>82점</b>)는 '전술 FPS를 하는 팜 그립 사용자에게 딱'이라고 했습니다. 장점은 튼튼함·편한 모양·코팅·거치대 충전·드라이버 없음, 단점은 설정 폭이 좁고, 가장 가볍지 않고(실측 59g), 비싸고(150달러), 지문이 잘 묻는다는 것입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "설정은 밑면 버튼과 불빛으로 DPI·리프트오프 거리·클릭 반응·보고율을 바꾸는 방식이고, 프로세팅스는 <b>매크로와 버튼 재배치는 안 된다</b>며 웹 설정이 있었으면 좋겠다고 했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "출처끼리 다른 숫자: 배터리를 조위·PC게이머는 1000Hz에서 80시간이라 하고, 프로세팅스는 보고율을 밝히지 않고 '게임 약 24시간'이라고 적었습니다(조위 표의 4000Hz 값과 같음). 버튼 수도 PC게이머는 5개, 조위 표는 7개입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "'EC2-DW'로 적힌 기록은 [[AC]]명, 그중 [[since]] 이후는 [[C]]명이고 카운터스트라이크 [[AGC:cs]]명·발로란트 [[AGC:val]]명입니다. 2026년 기록 가운데 3명이 브라질 선수(deemo·cld·ltz, 5~6월)이고, deemo·ltz는 패드도 <a href='/gear/zowie-g-sr-iii/'>G-SR III</a>입니다([[today]] 집계).",
+   "최근 2년 이름에 EC2가 들어간 기록은 [[C:~^zowieec2]]명인데, 바로 앞 무선판 <a href='/gear/zowie-ec2-cw/'>EC2-CW</a>가 [[C:~^zowieec2cw]]명으로 DW와 비슷합니다. 최근 2년 CS 마우스 [[GN:cs]]명 가운데 DW는 [[GC:cs]]명입니다. 같은 모양의 두 무선판이 프로 기록 안에서 아직 비슷한 수로 섞여 있습니다."
+  ],
+  "skip": [
+   "버튼 재배치·매크로가 필요하면: 드라이버가 없어 기본으로는 안 된다고 프로세팅스가 적었습니다.",
+   "50g대 가벼운 무선을 찾는다면: 60g이고 PC게이머도 '가장 가볍지는 않다'고 했습니다. 비슷한 오른손 모양의 <a href='/gear/razer-deathadder-v3-hyperspeed/'>데스애더 V3 하이퍼스피드</a>는 55g입니다.",
+   "광축 클릭을 원하면: 메인 스위치가 기계식(후아노)입니다.",
+   "이미 EC2-CW를 1000Hz로 잘 쓰고 있다면: 가장 큰 변화는 4000Hz와 충전 거치대 수신기입니다. 4000Hz에서는 조위 표 기준 배터리가 24시간으로 줄어듭니다."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer",
+    "title": "Zowie EC2-DW review (Jacob Fox)",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/zowie-ec2-dw-review/",
+    "date": "2026-05-19"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "ZOWIE EC2-DW Review (Lars)",
+    "url": "https://prosettings.net/reviews/zowie-ec2-dw/",
+    "date": "2025-07-23"
+   },
+   {
+    "outlet": "ZOWIE(공식 제품 페이지)",
+    "title": "ZOWIE EC2-DW 4K Wireless Mouse for Esports",
+    "url": "https://zowie.benq.com/en-us/mouse/ec2.html",
+    "date": "확인 2026-12-24"
+   }
+  ]
+ },
+ "razer-deathadder-v3-hyperspeed": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품은 기본 구성(무선 동글·케이블)입니다. 8000Hz용 하이퍼폴링 동글은 따로 파는 것이라 들어 있는지 상품 설명을 확인하세요.",
+  "facts": [
+   [
+    "세 리뷰가 똑같이 적은 기본 사양: <b>55g</b>, 포커스 X 26K 센서(최대 26,000 DPI), 상자 그대로 1000Hz, 2.4GHz 무선과 유선만 지원, 1000Hz에서 배터리 100시간, 99.99달러. 테크레이더는 <b>블루투스가 없다</b>고 따로 짚었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "8000Hz는 별매 하이퍼폴링 동글을 꽂아야 됩니다. PC게이머는 동글이 30달러 별도이고 바이퍼 V3 프로에 딸린 동글은 이 마우스에 맞지 않는다고 했고, 프로세팅스는 8000Hz에서는 배터리가 최대 20시간이라고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "PC게이머(2024-06-28, <b>91점</b>)는 'V3 프로의 싼 판 이상'이라며 V3 프로보다 60달러(약 40%) 싸다고 했습니다. 장점은 빠르고 정확함·편한 손맛·값, 단점은 게임 밖에서 덜컹거리는 휠, 큰 클릭 소리, 손때가 잘 묻는 플라스틱입니다. 레이저는 버튼 8개라고 하지만 실제 버튼은 5개라고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "프로세팅스(2024-08-15, <b>5/5</b>, 리뷰용 제품은 제조사 무료 제공)는 크기를 12.2×6.4×4.1cm로 적고 V3 프로보다 작고 가볍지만 센서 사양은 낮다고 했습니다. 코팅은 바이퍼처럼 매끈한 쪽이고, 발은 큰 조각 두 개에 센서 둘레 링입니다. 단점은 땀에 약한 코팅과 상자 그대로는 1000Hz뿐이라는 점이고, 옆 버튼은 메인 버튼보다 눈에 띄게 물렁하다고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "테크레이더(2025년 4월 리뷰, 5월 갱신, <b>4/5</b> · 가치 3.5)는 가볍고 잘 만든 몸체, 쓸 만한 소프트웨어, 게임 성능을 장점으로, 모양이 모두에게 맞지는 않는 점·블루투스 없음·오른손 전용을 단점으로 꼽았습니다. 휠과 클릭은 평이 갈립니다: 휠은 PC게이머 '덜컹', 프로세팅스 '거의 완벽', 클릭은 PC게이머 '시끄럽다', 프로세팅스 '아주 가볍다'.",
+    [
+     3,
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'V3 HyperSpeed'로 적힌 기록은 [[AC]]명이고 [[since]] 이후 [[C]]명입니다. 카운터스트라이크 [[AGC:cs]]명·발로란트 [[AGC:val]]명·오버워치 [[AGC:ow]]명이고, 오버워치 1명은 한국 선수 vigilante(2025년 6월 기록)입니다([[today]] 집계).",
+   "최근 2년 데스애더 V3 계열 기록 [[C:~^razerdeathadderv3]]명 가운데 <a href='/gear/razer-deathadder-v3-pro/'>V3 프로</a> 표기가 [[C:~^razerdeathadderv3pro]]명, 유선 <a href='/gear/razer-deathadder-v3/'>V3</a>가 [[C:~^razerdeathadderv3$]]명, 이 하이퍼스피드가 [[C]]명입니다. 무선 데스애더를 쓰는 프로는 값이 더 비싼 V3 프로를 훨씬 많이 적었습니다. 최근 2년 마우스 [[N]]명 중 하이퍼스피드는 [[R]]위입니다."
+  ],
+  "skip": [
+   "블루투스로 노트북·태블릿에 함께 쓰려면: 2.4GHz 동글과 유선뿐입니다.",
+   "왼손잡이라면: 오른손 전용 비대칭 모양입니다.",
+   "8000Hz를 바로 쓰고 싶다면: 동글을 따로 사야 하고 배터리는 최대 20시간으로 줄어듭니다. PC게이머 비교에서 8000Hz가 기본 사양에 들어간 쪽은 <a href='/gear/razer-deathadder-v3-pro/'>V3 프로</a>입니다.",
+   "손에 땀이 많다면: 프로세팅스는 코팅이 땀에 약하다고 했습니다. 표면이 다른 <a href='/gear/zowie-ec2-dw/'>조위 EC2-DW</a>도 비교해 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer",
+    "title": "Razer DeathAdder V3 HyperSpeed review (Nick Evanson)",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/razer-deathadder-v3-hyperspeed-review",
+    "date": "2024-06-28"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Razer DeathAdder V3 HyperSpeed Review (Lars)",
+    "url": "https://prosettings.net/reviews/razer-deathadder-v3-hyperspeed/",
+    "date": "2024-08-15"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Razer DeathAdder V3 HyperSpeed review (Lewis Maddison)",
+    "url": "https://www.techradar.com/computing/mice/razer-deathadder-v3-hyperspeed-review",
+    "date": "2025-05-19"
+   }
+  ]
+ },
+ "pulsar-pcmk-2-he-tkl": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품은 <b>ANSI(미국식 영문) 배열</b> 텐키리스입니다. 한글 각인이 있는지는 상품 페이지에서 확인하세요.",
+  "facts": [
+   [
+    "펄사 공식 사양: 게이트론×펄사 자석축, 작동점 <b>0.1~4mm를 0.1mm 단위</b>로 조절, 8000Hz, 963g, 355×127×37mm, 알루미늄 보강판에 투명 몸체, PBT 이중사출 키캡, 파라코드 USB-C 케이블, 159.95달러. 미국 배열은 87키, ISO판은 88키입니다. 설정은 설치 없이 웹 프로그램 'Bibimbap'(크롬 129 이상 등)으로 합니다. 펄사가 내세운 '지연 0.125ms'는 제조사 주장입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "LTT 랩스 측정값: 키를 누르기 시작하는 힘 29.45gf, 작동 33.27gf, 바닥 43.51gf, 작동 전 이동 1.35mm·전체 4.06mm, 무게 963g. 핫스왑·공장 윤활이 되고, 유선 전용이며, QMK·VIA는 지원하지 않습니다. 좋은 점으로 스위치 호환과 지연을, 나쁜 점은 '작성 시점 기준 없음'으로 적었습니다(지연 측정 숫자는 페이지에서 불러와지지 않아 옮기지 않음).",
+    [
+     1
+    ]
+   ],
+   [
+    "AOL에 실린 리뷰(작성자·날짜 표기 없음)는 게임 성능이 '훌륭하다', 가볍고 통통 튀는 매끈한 리니어라고 했습니다. 단점은 유선 전용, 동시대 제품보다 <b>시끄럽다</b>, 몸체가 생각만큼 단단하지 않다, 꽤 비싸다는 것이고, 키보드에서 8000Hz의 이점은 '미미하다'고 봤습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "출처끼리 다른 곳: 소음은 펄사가 흡음 구조로 '조용하다'고 하고 AOL은 '시끄럽다'고 했습니다. 키캡 글자로 불빛이 비치는지도 LTT는 '예', AOL은 '아니오'로 달라, 판(색상)마다 다를 수 있습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "기록 [[AC]]명은 모두 [[since]] 이후이고, 카운터스트라이크 [[AGC:cs]]명·발로란트 [[AGC:val]]명·osu! [[AGC:osu]]명·더 파이널스 [[AGC:tf]]명으로 게임이 고르게 흩어져 있습니다. 나라도 브라질·미국·인도·스웨덴으로 겹치지 않는 편이라, 한 팀이 한꺼번에 받은 장비로 보이지는 않습니다([[today]] 집계).",
+   "최근 2년 키보드 [[N]]명 가운데 이 TKL은 [[C]]명([[R]]위)입니다. 같은 회사 자석축 계열은 [[C:~^pulsarpcmk]]명이고, 그중 60% 크기 <a href='/gear/pulsar-pcmk-3-he-60/'>PCMK 3 HE 60</a> 표기가 [[C:~^pulsarpcmk3]]명으로 TKL과 비슷합니다."
+  ],
+  "skip": [
+   "무선 키보드를 원하면: 세 출처 모두 유선 전용입니다.",
+   "조용한 키보드를 찾는다면: AOL 리뷰는 동시대 제품보다 시끄럽다고 했습니다.",
+   "마우스 칠 자리가 좁다면: 숫자패드 없는 TKL이라도 폭 355mm입니다. 더 작은 <a href='/gear/pulsar-pcmk-3-he-60/'>PCMK 3 HE 60</a>이나 <a href='/gear/wooting-60he-v2/'>우팅 60HE v2</a>를 비교하세요.",
+   "QMK·VIA로 키를 직접 짜고 싶다면: LTT 랩스 표에 둘 다 지원 안 함으로 적혀 있습니다."
+  ],
+  "src": [
+   {
+    "outlet": "LTT Labs",
+    "title": "Pulsar PCMK 2 HE TKL — Test results and review",
+    "url": "https://www.lttlabs.com/articles/keyboard/pulsar-pcmk-2-he-tkl",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "Pulsar(공식 제품 페이지)",
+    "title": "[ANSI] PCMK 2HE TKL Mechanical Gaming Keyboard",
+    "url": "https://www.pulsar.gg/products/ansi-pcmk-2he-tkl-mechanical-gaming-keyboard",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "AOL",
+    "title": "Pulsar's PCMK 2 HE TKL Does Magnetic Gaming Keyboards Right",
+    "url": "https://www.aol.com/pulsar-pcmk-2-tkl-does-215123580.html",
+    "date": "확인 2026-12-24"
+   }
+  ]
+ },
+ "asus-rog-falchion-ace-hfx": {
+  "checked": "2026-12-24",
+  "buynote": "쿠팡에서 확인된 상품명에는 <b>'ZywOo'</b>가 들어 있어 일반판이 아니라 협업 디자인판일 수 있습니다. 디자인·가격을 일반판과 비교하고 키캡 재질(지역마다 PBT 또는 ABS)도 확인하세요.",
+  "facts": [
+   [
+    "에이수스 공식 사양: 65% 배열, ROG HFX 자석축, <b>작동점 0.1~4.0mm</b>, 전체 이동 4.0mm, 누르는 힘 40gf(끝까지 55gf), 수명 1억 회, 8000Hz. 래피드 트리거는 뒤쪽 스위치로 켜고 <b>기본으로는 WASD만</b> 적용되며 나머지 키는 Armoury Crate에서 정합니다. 스피드 탭은 기본 꺼짐(Fn+Tab)입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "양쪽 끝에 USB-C 단자가 하나씩 있어 PC 두 대를 버튼으로 오가고, 터치 패널로 소리 크기 같은 미디어 조작을 합니다. 덮개 케이스가 들어 있고 받침으로도 씁니다. 키캡은 PBT 이중사출 또는 UV 코팅 ABS로 지역마다 다릅니다. 에이수스는 8000Hz 유선 클릭 지연을 1.1ms로 적고 이름을 밝히지 않은 경쟁 키보드 두 개(1.2·1.9ms)와 비교했습니다(이론값이라는 주석).",
+    [
+     3
+    ]
+   ],
+   [
+    "테크파워업 사양표: 68키, 315×115×35mm, <b>643g</b>, ABS 몸체에 강철 보강판, 케이블 1.8m, 보증 1년, 손목 받침 없음. 2021년 첫 팔치온의 후속이라고 소개했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "테크레이더(2025-03-02, <b>4.5/5</b>)는 자석축·두 기기 전환·터치 미디어 조작을 장점으로, <b>비싼 값(199달러)·무선판 없음·핫스왑 안 됨</b>을 단점으로 꼽았고, 65% 크기에 자석축을 단 몇 안 되는 선택지라고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "OC3D(2024-12-23, 혁신상)는 스위치가 '가장 부드러운 것들과 같은 급'이고 체리 적축 같은 리니어라고 했지만, 값이 비싸고 풀배열판이 나왔으면 좋겠다고 했습니다. 또 스피드 탭 같은 기능은 <b>대부분의 경쟁 슈팅 게임이 이미 감지해 막고 있다</b>고 주의를 줬습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "기록 [[AC]]명은 모두 [[since]] 이후입니다. 발로란트 [[AGC:val]]명(<a href='/val/demon1/'>Demon1</a>·Derke·Less, 모두 2025년 8월 기록)과 카운터스트라이크 [[AGC:cs]]명(<a href='/cs/zywoo/'>ZywOo</a> 2025년 12월, sm3t)입니다. 쿠팡 상품명에 이름이 들어간 ZywOo가 실제 기록에도 이 키보드로 적혀 있습니다([[today]] 집계).",
+   "'Ace 75 HE'·'HFX RGB' 표기까지 합친 팔치온 계열은 최근 2년 [[C:~^asusrogfalchion]]명입니다. 최근 2년 키보드 [[N]]명 중 이 제품은 [[C]]명([[R]]위)이고, 같은 자석축 소형 키보드인 우팅 60HE 계열은 [[C:~^wooting60he]]명이라 아직 차이가 큽니다."
+  ],
+  "skip": [
+   "스위치를 바꿔 끼우고 싶다면: 테크레이더가 핫스왑이 안 된다고 단점으로 적었습니다.",
+   "무선이 꼭 필요하면: 유선 전용입니다(OC3D·테크레이더).",
+   "스피드 탭 때문에 고른다면: OC3D는 대부분의 경쟁 슈팅 게임이 이런 기능을 막는다고 했습니다. 쓰는 게임의 규정을 먼저 확인하세요.",
+   "방향키 외에 F열·편집키가 필요하면: 65% 배열입니다. 숫자패드만 없는 쪽은 <a href='/gear/pulsar-pcmk-2-he-tkl/'>펄사 PCMK 2 HE TKL</a>이나 <a href='/gear/razer-huntsman-v3-pro-tkl/'>헌츠맨 V3 프로 TKL</a>을 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechRadar",
+    "title": "Asus ROG Falchion Ace HFX review (Zachariah Kelly)",
+    "url": "https://www.techradar.com/computing/keyboards/asus-rog-falchion-ace-hfx-review",
+    "date": "2025-03-02"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "ASUS ROG Falchion Ace HFX Hall Effect Keyboard Review",
+    "url": "https://techpowerup.com/review/asus-rog-falchion-ace-hfx-hall-effect-keyboard/",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "ASUS ROG(공식 제품 페이지)",
+    "title": "ROG Falchion Ace HFX Gaming Keyboard",
+    "url": "https://rog.asus.com/keyboards/keyboards/compact/rog-falchion-ace-hfx/",
+    "date": "확인 2026-12-24"
+   },
+   {
+    "outlet": "OC3D",
+    "title": "ASUS ROG Falchion Ace HFX Keyboard Review (Von Blade)",
+    "url": "https://overclock3d.net/reviews/input_devices/asus-rog-falchion-ace-hfx-keyboard-review/5/",
+    "date": "2024-12-23"
+   }
+  ]
  }
 }
