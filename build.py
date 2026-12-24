@@ -1243,7 +1243,8 @@ def player_page(p, by_mouse, teammates):
                     + f"아래 '과거 장비 기록'(Liquipedia {esc(p['date'] or '날짜 미상')})과 출처가 달라 우리 사이트의 사용자 수·순위 집계에는 넣지 않았습니다. 쿠팡 버튼은 쿠팡에서 같은 상품이 확인된 제품에만 달았습니다.</p></section>")
     pstory = player_story.story(sys.modules[__name__], p) if index_worthy(p) and not _sg else ''   # 본인이 밝힌 더 새 장비가 있으면 옛 기록과 섞이지 않게 뺀다
     if _spec_s and '비슷한 모양의 대체 마우스' in set_html: parts.remove(_spec_s)   # 아래 대체 마우스 표 머리말에 같은 사양이 있음
-    summary = '' if (pstory and v2_first) else ' '.join(parts[:1] if (pstory and not _sg) else parts)   # 눈에 띄는 점이 있으면 장비 순위를 읽어 주던 문장을 대신한다
+    # 2026-12-24 12시: 출처·날짜 있는 최근 장비(now)가 있으면 맨 위 요약에 날짜 없는 옛 리퀴피디아 값(예: 화면 1920x1080)이 최근 값과 엇갈려 보여서 뺀다.
+    summary = '' if (pstory and v2_first) or _nw else ' '.join(parts[:1] if (pstory and not _sg) else parts)   # 눈에 띄는 점이 있으면 장비 순위를 읽어 주던 문장을 대신한다
     _dl = deep_links([p['gear'][k]['full'] for k in ('mouse', 'keyboard', 'monitor') if k in p['gear']])
     deep_html = f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 장비, 사기 전에 비교하기</h2><p>같은 값대의 다른 제품과 나란히 놓고 봤어요</p></div></div><div class='gposts'>{_dl}</div></section>" if _dl else ''
     tc = TEAM_CHAIR.get((p['team'] or '').lower())

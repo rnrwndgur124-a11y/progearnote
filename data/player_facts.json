@@ -3056,5 +3056,208 @@
     "date": "날짜 표기 없음"
    }
   ]
+ },
+ "valorant:zmjjkk": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "중국 선수로 본명은 정융캉(Zheng Yongkang)입니다. 스트레이프에 따르면 에드워드 게이밍(EDG)은 <b>2026년 11월 18일</b> 그가 상호 합의로 팀을 떠난다고 발표했고, 다음 팀은 밝히지 않았습니다. 입단 시점은 스트레이프가 2021년 9월, 시프 이스포츠가 2022년부터라고 적어 출처마다 다릅니다. 더 스파이크는 그가 EDG와 국제 대회에 12번 나갔다고 정리했습니다.",
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "가장 큰 기록은 2024년 챔피언스입니다. 스트레이프는 EDG가 한국에서 열린 결승에서 팀 헤레틱스를 3:2로 꺾었고 그가 다섯 맵에서 111킬을 올려 대회 MVP가 됐다고 적었습니다. 더 스파이크는 이 우승을 '중국의 첫, 그리고 지금까지 유일한 국제 대회 우승'이라고 했습니다. 시프 이스포츠에 따르면 5판 3선승 최다 킬이던 111킬은 2026년 킥오프에서 <a href=\"/val/marteen/\">marteen</a>이 126킬로 넘어섰습니다.",
+    [
+     3,
+     2,
+     4
+    ]
+   ],
+   [
+    "EDG에서 딴 VCT 중국 우승은 2024년 킥오프·스테이지 1·스테이지 2, 2025년 킥오프, 2026년 스테이지 1까지 다섯 번입니다(스트레이프). 하지만 2026년 상하이 챔피언스에서는 더 스파이크 표현으로 '중국 팀 모두 조 최하위'로 끝났습니다. 다음 행선지는 공식 발표가 없고, 시프 이스포츠는 관계자 말을 빌려 2027년 <b>시라이 게이밍(XLG)</b> 합류가 예정돼 있으며 <a href=\"/val/d4v41/\">d4v41</a>·happywei·WsLeo가 함께한다고 보도했습니다(확정 발표 아님).",
+    [
+     3,
+     2,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2025-03-04 기록(로지텍 슈퍼라이트 2·레이저 헌츠맨 V3 프로 미니·VAXEE 패드·블랙샤크 V2 프로)입니다. 프로세팅스(2026-12-02 갱신)에서는 2026년에 <b>모니터를 빼고 네 가지가 모두 바뀌었습니다</b>. 헤드셋은 2월 16일 레이저 블랙샤크 V3 프로에서 하이퍼엑스 클라우드 III 무선, 마우스는 4월 7일 VAXEE NP-01S V3 블랙(7월 20일 핑크로 색만 교체), 키보드는 4월 27일 우팅 60HE+, 패드는 6월 아티산 Type-99 소프트 블랙 뒤 8월 31일 Type-99 그레이입니다. 모니터 조위 XL2566X+만 2025년 4월 8일부터 그대로입니다.",
+   "감도는 두 출처가 다릅니다. 리퀴피디아(2025-03)는 1600 DPI × 0.1(eDPI 160), 프로세팅스는 800 DPI × 0.395(eDPI 316)·조준 감도 1.3·폴링 4,000Hz·1280×960(4:3) 화면입니다. 2024년 12월 이후 발로란트 감도 기록 182명(본인 2025년 기록 포함) 중 316보다 빠른 사람은 24명이라 <b>빠른 편</b>이고, 한 바퀴는 약 41cm로 중앙값 225(약 58cm)보다 17cm쯤 짧습니다. 따라 하려면 손목을 조금만 움직여도 화면이 크게 도는 점에 먼저 익숙해져야 하고, 팔 전체로 조준하던 사람에게는 맞지 않을 수 있습니다. 1280×960은 같은 기간 화면 기록 198명 중 16명뿐이고 131명이 1920×1080입니다.",
+   "지금 장비가 흔한지는 제품마다 다릅니다. 2024년 12월 이후 우리 기록에서 우팅 60HE+는 키보드 220명 중 24명(60HE 56명 다음), XL2566X+는 모니터 198명 중 22명으로 흔한 쪽입니다. 반대로 VAXEE NP-01S V3를 쓰는 프로는 아직 리퀴피디아 기록에 없고, Type-99는 패드 207명 중 4명입니다. 마우스 모양을 따라가기보다 키보드·모니터처럼 많이 검증된 쪽부터 고르는 편이 실패가 적습니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "ZmjjKK Valorant Settings",
+    "url": "https://prosettings.net/players/zmjjkk",
+    "date": "2026-12-02 갱신"
+   },
+   {
+    "outlet": "The Spike",
+    "title": "A historic chapter closes as ZmjjKK departs EDward Gaming",
+    "url": "https://www.thespike.gg/valorant/news/zmjjkk-leaves-edg/9261",
+    "date": "2026-11-18 갱신"
+   },
+   {
+    "outlet": "Strafe",
+    "title": "VALORANT World Champion ZmjjKK Leaves EDward Gaming After Five Years",
+    "url": "https://www.strafe.com/news/read/valorant-world-champion-zmjjkk-leaves-edward-gaming-after-five-years/",
+    "date": "2026-11-18"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "Sources: ZmjjKK set to join Xi Lai Gaming ahead of 2027 VCT season",
+    "url": "https://www.sheepesports.com/fr/articles/sources-zmjjkk-kk-set-to-join-xi-lai-gaming-ahead-of-2027-vct-season/en",
+    "date": "날짜 표기 없음"
+   }
+  ],
+  "now": {
+   "date": "2026-12-02",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "VAXEE NP-01S V3",
+     "핑크 · 2026-07-20부터 (그 전 블랙, 2026-04-07부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 60HE+",
+     "2026-04-27부터"
+    ],
+    [
+     "pad",
+     "Artisan Type-99",
+     "그레이 · 2026-08-31부터 (그 전 소프트 블랙, 2026-06-15부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III Wireless",
+     "2026-02-16부터 (그 전 레이저 블랙샤크 V3 프로, 2025-08-13부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566X+",
+     "2025-04-08부터 바뀐 적 없음"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.395",
+    "hz": "4,000Hz"
+   },
+   "note": "11월 18일 EDG를 떠나 다음 팀이 발표되기 전의 목록입니다."
+  }
+ },
+ "counterstrike:molodoy": {
+  "checked": "2026-12-24",
+  "oldgear": true,
+  "facts": [
+   [
+    "카자흐스탄 선수로 본명은 다닐 골루벤코, 생일은 <b>2005년 1월 10일</b>이고 FURIA의 AWP 담당입니다(프로세팅스·핫스폰). 이전 팀은 AMKAL이었고, FURIA 입단은 esports.ru가 2025년 4월, 핫스폰 인터뷰가 '2025년 초', 핫스폰 세팅 글이 '2025년 중반'으로 적어 조금씩 다릅니다. esports.ru는 첫해에 FISSURE 플레이그라운드 #2·썬더픽 월드 챔피언십 2025·IEM 청두 2025·BLAST 라이벌스 가을 2025 네 대회를 우승했고 HLTV 2025년 선수 순위 6위였다고 정리했습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "2026년에는 결승까지 가고도 우승을 못 했습니다. esports.ru는 IEM 크라쿠프 준우승을, 핫스폰(2026-08-25)은 쾰른 메이저 준우승과 EWC 4강(FUT에 패배)을 적었고, 그 시점까지 지난해 BLAST 라이벌스 뒤 우승이 없었습니다. 화이트 마켓(2026-04-29)에 따르면 FalleN은 2026년을 끝으로 은퇴하겠다고 팀에 알렸고, 그는 IEM 리우 전날 이 소식을 들었다며 자신을 FURIA로 부른 FalleN을 스승이자 아버지 같은 사람이라고 했습니다.",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "본인 말도 남아 있습니다. 3월 더스트2 브라질 인터뷰(esports.ru 정리)에서는 생각하는 방식이 바뀌었고 영어가 늘었으며, 첫해 네 번 우승은 예상하지 못했지만 더 이기고 싶다고 했습니다. 4월에는 '팀만을 위해 경기한다는 생각을 바꾸려 한다'고 했고, 8월 BLAST 오픈 포르투 인터뷰에서는 자신이 떠날 수 있다는 소문에 신경 쓰지 않는다며, 팀 동료 <a href=\"/cs/yekindar/\">YEKINDAR</a>는 IGL(작전 지휘)을 맡지 않는 편이 낫다고 말했습니다.",
+    [
+     3,
+     5,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2025-11-07 기록(조위 EC2-DW 4K 화이트·로지텍 G PRO X·G-SR III·G PRO X 2 라이트스피드·XL2566K)입니다. 프로세팅스(2026-12-13 갱신)를 보면 <b>마우스를 2026년에만 일곱 번</b> 바꿨습니다. 2월 로지텍 프로 X2 슈퍼스트라이크 → 5월 조위 EC2-DW → 9월 EC3-EW(미출시) → 10월 U2-DW 글로시 → 11월 3일 EC2-DW 글로시 → 11월 15일 EC3-EW → 12월 11일 EC2-EW(무선 비대칭형, 사양 52g) 순서입니다. 키보드도 6월 로지텍 PRO X TKL 래피드 → 7월 우팅 80HE+ → 11월 로지텍 G Pro X2 RAPID로 돌아왔고, 패드는 G-SR-SE 오렌지 → G-SR III → 11월 6일 G-SR-SE 블루 II입니다. 모니터는 프로세팅스가 2025-07-26부터 XL2586X+(600Hz)라고 적었지만 리퀴피디아 2025-11 기록은 XL2566K라 출처가 다릅니다.",
+   "감도는 프로세팅스가 400 DPI × 1.9(eDPI 760)·줌 감도 1·1,000Hz, 리퀴피디아가 400 × 2(eDPI 800)로 거의 같습니다. 2024년 12월 이후 CS2 감도 기록 216명(본인 포함) 중 760보다 빠른 사람이 142명이라 <b>조금 느린 쪽</b>이고, 한 바퀴는 약 54.7cm로 중앙값 800(약 52cm)과 3cm쯤 차이입니다. AWP 담당이지만 감도는 평균에 가깝다는 뜻입니다. 화면은 1280×960(4:3) 늘이기로, 같은 기간 화면 기록 216명 중 146명이 쓰는 가장 흔한 설정입니다.",
+   "마우스를 이렇게 자주 바꾸는 선수의 '지금 마우스'는 한 달 뒤에 다를 수 있습니다. 그래서 따라 산다면 마우스보다 1년 넘게 그대로인 쪽이 낫습니다. 헤드셋 하이퍼엑스 클라우드 III는 2026년 9월 5일부터 그대로이고, 2024년 12월 이후 CS2 헤드셋 218명 중 16명(무선판은 따로 18명)이 씁니다. 조위 EC 계열은 같은 기간 CS2 마우스 221명 중 10명 남짓으로, 1위 슈퍼라이트 2(74명)보다 훨씬 적은 '손 모양을 타는' 선택입니다(2026-12-24 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "molodoy CS2 Settings",
+    "url": "https://prosettings.net/players/molodoy",
+    "date": "2026-12-13 갱신"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "molodoy CS2 Settings: Mouse, Crosshair, Viewmodel & More",
+    "url": "https://www.hotspawn.com/counter-strike/guide/molodoy-cs2-settings",
+    "date": "2026-01-20 (05-07 수정)"
+   },
+   {
+    "outlet": "esports.ru",
+    "title": "molodoy rasskazal, kak on izmenilsya v sostave FURIA",
+    "url": "https://esports.ru/counter-strike-2/news/molodoy-rasskazal-kak-on-izmenilsya-v-sostave-furia/",
+    "date": "2026-03-18"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "molodoy on YEKINDAR's future",
+    "url": "https://www.hotspawn.com/counter-strike/news/molodoy-blast-open-porto-2026-interview",
+    "date": "2026-08-25"
+   },
+   {
+    "outlet": "White Market News",
+    "title": "Molodoy refocuses on team to help FalleN's final year",
+    "url": "https://news.white.market/latest/molodoy-refocuses-team-to-back-fallen-final-year/",
+    "date": "2026-04-29"
+   }
+  ],
+  "now": {
+   "date": "2026-12-13",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "ZOWIE EC2-EW",
+     "2026-12-11부터 (그 전 EC3-EW 미출시판, 11-15부터)"
+    ],
+    [
+     "keyboard",
+     "Logitech G Pro X2 RAPID",
+     "화이트 · 2026-11-03부터 (그 전 우팅 80HE+ 프로스트, 07-23부터)"
+    ],
+    [
+     "pad",
+     "ZOWIE G-SR-SE BLUE II",
+     "2026-11-06부터 (그 전 G-SR III, 09-20부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "블랙 · 2026-09-05부터 (그 전 로지텍 G PRO X 2 마젠타, 01-24부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "2025-07-26부터"
+    ]
+   ],
+   "set": {
+    "dpi": "400",
+    "sens": "1.9",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰 보스 QC20(2026-09-05부터)도 적혀 있습니다."
+  }
  }
 }
