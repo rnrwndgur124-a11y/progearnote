@@ -4546,5 +4546,151 @@
    },
    "note": "화면은 1280×960(4:3) 늘이기, 줌 감도 1.1이고, 같은 페이지 마우스 사양표에는 폴링 8,000Hz로 적혀 있습니다."
   }
+ },
+ "valorant:vora": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "캐나다 선수로 본명은 Jordan Pulwer, <b>2004년 9월 1일생</b>입니다(프로세팅스·더 스파이크·escharts). 나라는 출처마다 달라 VLR·escharts는 캐나다, 프로세팅스·더 스파이크는 미국으로 적습니다. 2021년 Waverunners(9~11월), Project VII(2022년 12월까지)를 거쳤고, escharts 기준 <b>2025년 1월 27일~11월 3일 TSM</b>, <b>2025년 11월 6일부터 100 Thieves</b>입니다. VLR 소식(2025-11-06)은 Nbs·d00mbros·Timotino와 함께 입단했다고 적었습니다.",
+    [
+     2,
+     6,
+     1,
+     5
+    ]
+   ],
+   [
+    "2026년이 1부 리그 첫해였습니다. 핫스폰 인터뷰(2026-02-11, 킥오프 하위 대진 EG전 승리 뒤)에서 본인은 랭크 1위를 하다 TSM 제의가 왔고 2025년 어센션 2위까지 갔다고 말했고, 2부와 1부의 차이를 '1부에서는 사람들이 실수를 바로 잡아낸다, 실수하면 바로 죽는다'고 설명했습니다. 팀 호흡은 '연습 때마다 서로 말하는 것을 연습한다'고 했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "VLR 대회 기록으로 2026년 킥오프 5위, 스테이지 1 4위 뒤 <b>e스포츠 월드컵 2026 우승(12만 달러)</b>과 아메리카스 스테이지 2 우승을 했고, 챔피언스 2026은 3위(5만 달러), 12월 레드불 홈 그라운드 7~8위, 12월 20일 SEN 시티 클래식 우승입니다. 스포츠그리드 기사(2026-09-07)는 그를 '신인 IGL'로 소개하며 '챔스에 데려가겠다고 약속한다'는 말을 옮겼습니다. 상금 합계는 VLR 201,490달러, 더 스파이크 201,387달러, escharts 194,800달러로 조금씩 다릅니다.",
+    [
+     2,
+     4,
+     5,
+     6
+    ]
+   ],
+   [
+    "요원은 VLR 표 기준 페이드 13맵(72%), 소바 3맵, 스카이 2맵으로 정보 수집형 이니시에이터에 몰려 있습니다. 더 스파이크 통산 기록은 레이팅 1.02, ACS 196.2, 8,978라운드입니다.",
+    [
+     2,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 1600 DPI × 0.12로 <b>eDPI 192</b>입니다(프로세팅스 2026-11-30, 리퀴피디아 2026-12-14 기록도 같음). 2024년 12월 이후 우리 발로란트 감도 기록 182명 중 더 느린 사람 53명, 같은 값 1명(본인 제외), 더 빠른 사람 127명이라 느린 쪽에 속하고, 한 바퀴에 약 68cm입니다. 발로 중앙값보다 느린 감도는 큰 패드가 필요하므로 이 값을 따라 하려면 패드 크기부터 확인하는 것이 순서입니다.",
+   "프로세팅스 이력(2026-09-10부터)을 보면 마우스는 닌자수 소라 V2 → 09-28 소라 V3 → <b>11-30 라무 아틀란티스 미니 프로</b>로, 석 달 동안 세 번 바뀌었습니다. 패드는 아티산 타입-99 그레이에서 09-28 같은 제품 말차 색으로, 키보드는 우팅 투 HE에서 10-19 우팅 80HE로 바뀌었습니다. 모니터는 프로세팅스가 11-30부터 조위 XL2566X+로 적었는데, 그보다 날짜가 늦은 리퀴피디아 기록(12-14)은 에일리언웨어 AW2725·360Hz여서 두 출처를 같이 둡니다.",
+   "이 조합이 우리 발로 기록에서 얼마나 흔한지 보면 갈립니다. 2024년 12월 이후 발로 기록에서 아틀란티스 미니 프로는 마우스 221명 중 본인 1명뿐이고, 타입-99 계열(소프트·FX·색상 표기 모두 합침)도 패드 207명 중 10명입니다. 반대로 우팅 80HE는 키보드 220명 중 14명으로 3위, XL2566X+는 모니터 198명 중 22명으로 3위입니다. 마우스는 '드문 선택', 패드는 중간, 키보드·모니터는 '많이 쓰는 선택'인 셈이라, 따라 산다면 마우스는 손 크기에 맞는지부터 보는 편이 안전합니다(2026-12-25 집계)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "vora Valorant Settings",
+    "url": "https://prosettings.net/players/vora/",
+    "date": "2026-11-30 갱신"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "vora (Jordan Pulwer)",
+    "url": "https://www.vlr.gg/player/20140/vora",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "100T Vora: 'There's No Room For Errors In Tier One' - VCT Americas Kickoff Interview",
+    "url": "https://www.hotspawn.com/valorant/news/100t-vora-interview-vct-americas-kickoff",
+    "date": "2026-02-11"
+   },
+   {
+    "outlet": "SportsGrid",
+    "title": "How Rookie IGL vora led 100 Thieves to the VALORANT World Championships",
+    "url": "https://www.sportsgrid.com/esports/article/how-rookie-igl-vora-led-100-thieves-to-the-valorant-world-championships",
+    "date": "2026-09-07"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "vora",
+    "url": "https://www.thespike.gg/player/vora/26273",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "escharts",
+    "title": "vora",
+    "url": "https://escharts.com/players/vora",
+    "date": "2026-12-25 확인"
+   }
+  ]
+ },
+ "valorant:looxie": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "프랑스 여성 선수로 본명은 Léa Loustau이고, 여성 리그인 VCT 게임 체인저스(GC) EMEA에서 뜁니다. 생일은 더 스파이크만 <b>2000년 7월 7일</b>로 적고 다른 곳에는 없습니다. 쉽에스포츠의 Zerance Holy Mint 입단 기사는 그를 DVM Miss의 IGL이었던 이니시에이터(소바·페이드)로 소개하며 새 팀에서도 IGL로 적었고, VLR 요원 표도 소바 53%·페이드 32%·오멘 11%입니다.",
+    [
+     4,
+     1,
+     5
+    ]
+   ],
+   [
+    "팀 이력은 출처마다 날짜가 다릅니다. 이스포츠어닝스는 <b>NASR Ignite 2023-03-30~2024-10-29</b>로, VLR은 NASR를 '2025년 1월에 떠남'으로 적습니다. 그 뒤 VLR 기준 DVM Miss(2025년 1월), Zerance Mint(2025년 8월), Erah Esport(2026년 1~2월)를 거쳐 지금 팀은 ORA Esport GC입니다. 더 스파이크는 현재 팀으로 Mom Said No·ORA Esport GC·Discodance2000을 함께 적고, 2026년 11월 경기는 ZennIT Orange GC 이름으로 올라 있어 '지금 소속'은 한 곳으로 확인되지 않습니다.",
+    [
+     2,
+     1,
+     5
+    ]
+   ],
+   [
+    "성적은 NASR Ignite로 <b>GC 2023 EMEA 컨텐더스 시리즈 2 우승</b>(2023-08-05, 771.80달러)과 GC 2024 EMEA 스테이지 2 4위(2024-06-17)가 가장 크고, DVM Miss로 GC 2025 EMEA 컨텐더스 시리즈 1 공동 1~2위, Zerance Mint로 시리즈 2 3~4위를 했습니다(VLR·이스포츠어닝스). 상금 합계는 VLR 5,672달러, 더 스파이크 4,299달러, 이스포츠어닝스 2,282~2,732달러로, 이스포츠어닝스는 2024년 결과까지만 반영돼 가장 적습니다.",
+    [
+     1,
+     3,
+     2,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "감도 기록은 리퀴피디아 2025-05-31 것 하나뿐입니다. 1600 DPI × 0.121로 <b>eDPI 193.6</b>, 폴링 4,000Hz, 1920×1080입니다. 2024년 12월 이후 우리 발로 감도 기록 182명 중 더 느린 사람 55명, 더 빠른 사람 126명이라 느린 편이고(중앙값 224.5), 한 바퀴에 약 67cm입니다. 해상도는 198명 중 131명이 쓰는 1920×1080, 폴링 4,000Hz는 173명 중 38명입니다. 왜 이 감도를 쓰는지에 대한 본인 설명은 찾지 못했습니다.",
+   "장비 기록(2025-05-31)은 레이저 바이퍼 V3 프로, 스틸시리즈 에이펙스 프로 미니, 래설 게이밍 기어 새턴 프로, 하이퍼X 클라우드 II 무선, 조위 XL2546X입니다. 우리 발로 기록에서 바이퍼 V3 프로는 마우스 221명 중 42명으로 1위, 새턴 프로는 패드 207명 중 12명으로 공동 2위라 흔한 선택입니다. 반대로 에이펙스 프로 미니는 키보드 220명 중 2명(우팅이 56명으로 1위), 클라우드 II 무선은 헤드셋 206명 중 3명(유선 클라우드 II는 33명), XL2546X는 모니터 198명 중 2명으로 드뭅니다(2026-12-25 집계).",
+   "주의할 점: 이 장비 기록은 1년 반 전 것이고 그 뒤 팀을 세 번 이상 옮겼습니다. 이번에 연 VLR·더 스파이크·이스포츠어닝스·쉽에스포츠 어디에도 더 새로운 장비·감도 정보가 없어(더 스파이크 설정 칸은 모두 '알 수 없음') 지금도 같은 장비인지는 확인하지 못했습니다. 그래서 이 페이지의 장비 표는 '2025년 5월 기록'으로만 보시길 권합니다."
+  ],
+  "src": [
+   {
+    "outlet": "VLR.gg",
+    "title": "Looxie (Léa Loustau)",
+    "url": "https://www.vlr.gg/player/20761/looxie",
+    "date": "2026-10-14 저장본"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Léa \"Looxie\" Loustau – Team History",
+    "url": "https://www.esportsearnings.com/players/129088-looxie-lea-loustau/team-history",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Léa \"Looxie\" Loustau",
+    "url": "https://esportsearnings.com/players/129088-looxie-lea-loustau",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "A new chapter begins for Zerance Holy Mint",
+    "url": "https://www.sheepesports.com/articles/valorant-gc-nelo-and-looxie-join-zerance-holy-mint/en",
+    "date": "2025년(기사 날짜 표기 없음)"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Looxie",
+    "url": "https://www.thespike.gg/jp/player/looxie/33898",
+    "date": "2026-12-25 확인"
+   }
+  ]
  }
 }
