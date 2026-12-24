@@ -4692,5 +4692,169 @@
     "date": "2026-12-25 확인"
    }
   ]
+ },
+ "counterstrike:makazze": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "코소보 출신 라이플러로 본명은 Drin Shaqiri, 생일은 <b>2006년 12월 21일</b>입니다(프로세팅스·리퀴피디아). 리퀴피디아 팀 이력은 KS-(2023-07-14~09-03) → <b>NAVI 주니어</b>(2023-10-15부터, 2024년 5~8월은 후보) → <b>NAVI 본팀 2025-07-08부터</b>입니다. 스킨클럽 기사(2025-12-29 수정)는 그 전에 M1X·KS·BNE AC 같은 지역·세미프로 팀을 거쳤다고 적고 있어, 초기 이력은 출처마다 조금 다릅니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "리퀴피디아 성적표로 본팀 합류 뒤 우승은 <b>스타래더 스타시리즈 가을 2025</b>(2025-09-21, 2:0), <b>ESL 프로 리그 시즌 23</b>(2026-03-15, 3:1), <b>IEM 애틀랜타 2026</b>(2026-05-17, 3:0) 세 번이고, 같은 곳은 그를 ESL 프로 리그 23의 HLTV MVP로 적습니다. 그 밖에 썬더픽 월드 챔피언십 2025 준우승, 스타래더 부다페스트 메이저 2025 3~4위가 있습니다. 상금 합계는 리퀴피디아 약 241,334달러이고, 2025년 기사인 스킨클럽은 '5만 4천 달러 이상'이라고 적었습니다. 주니어 시절 YaLLa 컴퍼스 우승 상금도 스킨클럽 75,000달러, 리퀴피디아 150,000달러로 다릅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "핫스폰 인터뷰(2025-10-14, 몰타 썬더픽 월드 챔피언십)에서 그는 주니어 팀에서는 혼자 찾아다니는 플레이가 많았고 지금은 팀으로 맞춰 하려 한다고 말했고, 직전 스타시리즈 우승이 자신감을 줬다고 했습니다. ESL 프로 리그 우승 뒤 HLTV 인터뷰를 옮긴 호크 라이브 기사(2026-03-16)에서는 '역사에 이름을 쓰는 느낌'이라고 말했습니다.",
+    [
+     4,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 프로세팅스(2026-12-13 갱신) 기준 800 DPI × 1.28 = <b>eDPI 1024</b>, 폴링 1,000Hz, 1280×960 4:3 늘이기입니다. 리퀴피디아 기록(2024-03-29)은 400 DPI × 1.66 = 664, 1152×864라서 주니어 시절보다 약 1.5배 빨라졌습니다. 2024년 12월 이후 우리 CS2 감도 기록 218명 중 더 느린 사람이 180명, 더 빠른 사람이 37명이라 <b>빠른 쪽 약 17%</b>에 들고(중앙값 800), 한 바퀴에 약 41cm입니다. 1280×960은 해상도 기록 216명 중 146명이 쓰는 가장 흔한 값입니다. 스킨클럽 기사(2025-12-29)는 감도 1.3(eDPI 1040)으로 적어 조금 다릅니다.",
+   "프로세팅스 이력을 보면 마우스는 2024-08-02부터 지금까지 로지텍 슈퍼라이트·슈퍼라이트 2 안에서 색(검정·흰색·마젠타·빨강)만 일곱 번 바꿨습니다. 우리 기록에서도 슈퍼라이트 2는 최근 2년 CS2 마우스 221명 중 74명으로 1위라 흔한 선택입니다. 반대로 패드는 G640 NAVI → 2025-07-27 QcK 헤비 → <b>2025-12-16 조위 G-TR</b>로 바꿨는데, 우리 최근 CS2 패드 기록 211명 중 G-TR은 0명(1위는 QcK 헤비 29명)이고, 모니터 XL2586X도 219명 중 5명(XL2586X+ 2명 별도)이라 드뭅니다(2026-12-25 집계).",
+   "주의할 점: 위 최근 장비는 프로세팅스가 정리한 목록이지 본인 발표가 아닙니다. 헤드셋 G 프로 X 무선의 사용 시작일과 키보드의 올해 전체 이력(G 프로 X TKL·TKL 래피드·우팅 80HE+ 6월 23일 기록이 보임)은 원문에서 끝까지 확인하지 못해 날짜를 적지 않았습니다. 아래 리퀴피디아 표는 2024년 3월 기록이라 지금 장비와 다릅니다."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "makazze CS2 Settings",
+    "url": "https://prosettings.net/players/makazze/",
+    "date": "2026-12-13 갱신"
+   },
+   {
+    "outlet": "Liquipedia",
+    "title": "Makazze",
+    "url": "https://liquipedia.net/counterstrike/Makazze",
+    "date": "2026-12-25 확인"
+   },
+   {
+    "outlet": "Skin.Club",
+    "title": "Everything you need to know about makazze, a new NAVI CS2 player",
+    "url": "https://community.skin.club/en/news/everything-you-need-to-know-about-makazze-a-new-navi-cs2-player",
+    "date": "2025-12-29 수정"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "makazze on NAVI improvement (Thunderpick World Championship 2025 interview)",
+    "url": "https://www.hotspawn.com/counter-strike/news/makazze-thunderpick-world-championship-2025-interview",
+    "date": "2025-10-14"
+   },
+   {
+    "outlet": "Hawk Live",
+    "title": "makazze shared thoughts on NAVI's triumphant victory in the grand final",
+    "url": "https://hawk.live/posts/makazze-shared-thoughts-navi-triumphant-victory-grand-final",
+    "date": "2026-03-16"
+   }
+  ],
+  "now": {
+   "date": "2026-12-13",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X SUPERLIGHT 2",
+     "마젠타 · 2026-04-30부터 (3월 15일에는 첫 슈퍼라이트 빨강, 2024-08-02부터 슈퍼라이트 계열만 사용)"
+    ],
+    [
+     "keyboard",
+     "Logitech G PRO X2 RAPID",
+     "흰색 TKL · 2026-10-25부터"
+    ],
+    [
+     "headset",
+     "Logitech G PRO X Wireless",
+     "사용 시작일은 원문에서 확인 못 함 · 이어폰은 AceZone STAGE-01도 함께 적혀 있음"
+    ],
+    [
+     "pad",
+     "ZOWIE G-TR",
+     "2025-12-16부터 (G640 NAVI → 2025-07-27 QcK 헤비 → 지금)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X",
+     "24인치 · 540Hz"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "1.28",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1280×960(4:3) 늘이기, 줌 감도 1, 윈도 감도 6입니다. 마우스 사양 칸의 폴링은 2,000Hz로 적혀 있어 설정 표(1,000Hz)와 다릅니다."
+  }
+ },
+ "counterstrike:magixx": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "러시아 선수로 본명은 Boris Vorobiev입니다(CS2펄스). 고수게이머스 기사에 따르면 2019년 9월 팀 스피릿에 들어와 6년을 뛰었고, <b>퍼펙트 월드 상하이 메이저 2024 우승</b>의 핵심이었으며 FaZe와의 결승에서 레이팅 1.58·69킬을 기록했습니다. 같은 기사는 2025년 7월 팀이 그를 후보로 돌리고 네미가 게이밍의 zweih를 대신 데려왔다고 전합니다(기사는 발표일을 '7월 6일 월요일'로 적지만 2025-07-06은 일요일입니다).",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "다섯 달 만에 돌아왔습니다. 핫스폰(2025-12-18)은 스피릿이 chopper와 zweih를 주전에서 빼고 zont1x와 magixx를 다시 불렀으며, magixx가 <b>경력에서 처음으로 IGL(작전 지휘)</b>을 맡는다고 보도했습니다. 2026 시즌을 앞둔 '첫 대형 이동'이라고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "핫스폰 인터뷰(2026-06-16, IEM 쾰른 메이저 2026 8강 G2전 앞)에서 그는 2단계부터 시작해 몸을 풀고 3단계에 들어간 것이 도움이 됐다고 했고, 연장 세 번 경기 뒤에는 소통이 잘 안 되고 힘이 빠졌다고 털어놨습니다. 무엇이 달라졌느냐는 질문에는 '선수 개개인의 컨디션', 코치 없이 하는 어려움으로는 준비와 팀 음성 대화를 꼽으며 '집중을 유지하기 어려울 때가 있다'고 했습니다. 지난 대회 우승팀이라는 부담은 '전혀 없다'고 답했습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 출처마다 다릅니다. 리퀴피디아 기록(2022-05-21)은 400 DPI × 2.0 = eDPI 800, CS2펄스(2026-12-10 갱신)는 400 × 1.5 = <b>600</b>·폴링 2,000Hz·1920×1080 16:9, 스펙스GG(2026년 12월 표기)는 400 × 1.42 = 568입니다. CS2펄스는 같은 페이지 소개 글에서 감도 1.9·1280×960이라고도 적어 스스로 엇갈립니다. 600으로 보면 2024년 12월 이후 우리 CS2 감도 기록 218명 중 더 느린 사람이 17명뿐이라 <b>느린 쪽 약 8%</b>에 들고, 한 바퀴에 약 69cm입니다. 1920×1080 화면은 해상도 기록 216명 중 12명으로 드뭅니다(1280×960이 146명).",
+   "최근 장비는 두 정리 사이트가 헤드셋 하나만 같습니다. 둘 다 <b>하이퍼X 클라우드 II(분홍)</b>로 적었고, 우리 최근 2년 CS2 헤드셋 기록 218명 중 53명으로 1위인 흔한 모델입니다. 마우스는 CS2펄스가 엔드게임 기어 OP1 8k v2, 스펙스GG가 박시 아웃셋 AX 무선(2022년 리퀴피디아 기록도 아웃셋 AX)으로 다르고, 키보드도 우팅 80HE+ 커스텀 vs 레이저 헌츠맨 V3 프로 TKL, 모니터도 조위 XL2566X+ vs XL2546K로 갈립니다. 우리 최근 CS2 마우스 기록 221명 중 OP1 8k v2는 1명, 아웃셋 AX 무선은 2명이라 어느 쪽이든 드문 선택입니다(2026-12-25 집계).",
+   "주의할 점: 스펙스GG 장비 목록 옆 스피릿 명단에는 이미 빠진 chopper가 남아 있어 더 오래된 정보일 수 있습니다. 본인이 직접 밝힌 장비 목록을 찾지 못해 '지금 장비' 표와 구매 버튼은 달지 않았고, 아래 리퀴피디아 표(2022년 5월)는 과거 기록으로만 보시길 권합니다."
+  ],
+  "src": [
+   {
+    "outlet": "GosuGamers",
+    "title": "Team Spirit bench magixx, acquire rising star zweih as replacement",
+    "url": "https://www.gosugamers.net/counterstrike/news/75976-team-spirit-bench-magixx-acquire-rising-star-zweih-as-replacement",
+    "date": "2025-07"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "Team Spirit bring back magixx and zont1x, bench chopper and zweih",
+    "url": "https://www.hotspawn.com/counter-strike/news/team-spirit-bring-back-magixx-zont1x-bench-chopper-zweih-cs2-roster-moves",
+    "date": "2025-12-18"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "magixx IEM Cologne Major 2026 interview",
+    "url": "https://www.hotspawn.com/counter-strike/news/magixx-iem-cologne-major-2026-interview",
+    "date": "2026-06-16"
+   },
+   {
+    "outlet": "CS2Pulse",
+    "title": "magixx – Team Spirit",
+    "url": "https://cs2pulse.com/players/magixx/",
+    "date": "2026-12-10 갱신"
+   },
+   {
+    "outlet": "specs.gg",
+    "title": "magixx CS2 Settings & Equipment",
+    "url": "https://specs.gg/magixx",
+    "date": "2026년 12월 표기"
+   }
+  ]
  }
 }
