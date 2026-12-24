@@ -1349,7 +1349,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
     body = body.replace('@@NOWHTML@@', now_html)
     if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'coupang.com' not in body:
-        _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"지금 {esc(g)} 프로가 많이 쓰는 장비", f"위 {esc(p['id'])} 장비는 기록이 오래됐거나 나온 지 오래된 모델이라 구매 버튼을 달지 않았습니다. 새로 산다면 이쪽을 참고하세요.")
+        _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"지금 {esc(g)} 프로가 많이 쓰는 장비", f"위 {esc(p['id'])} 장비는 지금 쓰는 장비와 다를 수 있거나 쿠팡에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다. 새로 산다면 이쪽을 참고하세요.")
         _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
         if _nu and _i > 0: body = body[:_i + 10] + _nu + body[_i + 10:]
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
