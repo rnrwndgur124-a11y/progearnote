@@ -48,11 +48,24 @@ for k, v in pf.items():
             if not p: print(f'{k}: 선수 데이터 없음(표시 계산 불가) [[{tok}]]'); bad += 1; continue
             try: PS.value(B, p, tok)
             except Exception as e: print(f'{k}: 계산 오류 [[{tok}]] {e!r}'); bad += 1
+            if tok.startswith('@'):   # 장비 표시의 제품 이름이 그 부위 기록에 실제로 있는지(오타면 0명으로 찍혀 틀린 문장이 됨)
+                slot, rest = tok[1:].split(':', 1); a = rest.split(':')
+                nm = ':'.join(a[3:]) if a[0] in ('GYC', 'GYR') else ':'.join(a[2:]) if a[0] in ('GC', 'GR', 'GP', 'AGC', 'AGR', 'AGP') else ':'.join(a[1:]) if a[0] in ('C', 'R', 'P', 'AC', 'AR', 'AP') else ''
+                if nm and not nm.startswith('~'):
+                    S_ = allnames.get(slot, set())
+                    if not all(B.norm(n) in S_ for n in nm.split('|')):
+                        print(f'{k}: 기록에 없는 이름 [[{tok}]]'); bad += 1
         plain = re.sub(r'\[\[[^\]]+\]\]', '#', re.sub('<[^>]+>', '', t))
         for m in re.finditer(r'(감도 기록|감도가 (확인|기록)된 [^ ]+ 프로|해상도 기록|화면 기록) (\d[\d,]*)명', plain):
             if '한국' in plain[max(0, m.start() - 12):m.start()]: continue   # 한국 선수 묶음은 아직 표시가 없다
             print(f'{k}: 손으로 적은 집계 {m.group(0)} — [[E:…]]·[[R:…]] 표시로 바꿀 것'); bad += 1
         for m in re.finditer(r'20\d\d년[^.]{0,30}(감도|기록)[^.]{0,30}중앙값[^.#]{0,6}?(\d[\d,.]*)', plain):
             print(f'{k}: 연도별 중앙값을 손으로 적음 {m.group(0)[:50]} — [[E:med:y….]] 표시로'); bad += 1
+        # 장비 개수 문장(2026-12-25 15시 추가): '마우스 221명 중 42명' 같은 손 숫자는 [[@부위:GN/GC/GR…]] 표시로.
+        # 표시로 셀 수 없는 숫자(한국 선수 묶음·주사율 등)는 문장 안에 '… 확인)' 날짜를 붙여 둔다.
+        for m in re.finditer(r'(\d[\d,]*)명 (중|가운데)(에는|에도)? (\d[\d,]*)명', plain):
+            end = plain.find('.', m.end()); seg = plain[m.end(): end if end > 0 else len(plain)]
+            if '확인)' in seg or '확인)' in plain[m.end():m.end() + 40]: continue
+            print(f'{k}: 손으로 적은 장비 개수 {m.group(0)} — [[@부위:GN:…]]·[[@부위:GC:…]] 표시로 바꿀 것'); bad += 1
 print('문제', bad)
 sys.exit(1 if bad else 0)

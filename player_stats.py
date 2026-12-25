@@ -11,7 +11,10 @@
       dpi 그 DPI 를 쓰는 사람(값=DPI) · hzn 폴링이 적힌 사람 · hz 그 폴링을 쓰는 사람(값=Hz)
 해상도 표시 [[R:n:기간]] 해상도가 적힌 기록 수 · [[R:res:기간:1280x960]] 그 해상도 수 (장비 날짜 기준)
 장비 표시 [[@부위:제품 표시]] — facts_stats.py 의 제품 표시를 그대로 쓴다(예: [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT 2]]).
-  그 게임 그해 장비: [[@부위:GYN:ow:2021]] [[@부위:GYC:ow:2021:Name]] (장비 날짜 기준)
+  그 게임 그해 장비: [[@부위:GYN:ow:2021]] [[@부위:GYC:ow:2021:Name]] [[@부위:GYR:ow:2021:Name]](순위) [[@부위:GYTOP:ow:2021]](1위 수) (장비 날짜 기준,
+  해는 '2018-2019'처럼 범위도 됨, Name 은 'A|B' 또는 '~정규식')
+  그 게임 1위 제품 사용자 수: [[@부위:GTOP:wc3]](최근 2년) [[@부위:AGTOP:wc3]](전체 기간)
+  (2026-12-25 15시: 선수 손글의 '마우스 221명 중 42명(1위)' 같은 장비 개수 문장 121곳을 모두 이 표시로 바꿈)
 """
 import re
 import statistics
@@ -69,13 +72,34 @@ def value(B, p, tok):
     if tok.startswith('@'):
         slot, rest = tok[1:].split(':', 1)
         a = rest.split(':')
-        if a[0] in ('GYN', 'GYC'):
+        if a[0] in ('GYN', 'GYC', 'GYR', 'GYTOP'):
             game = {v: k for k, v in B.GAME_SHORT.items()}[a[1]]
-            sub = [q for q in B.ALL_PS if q['game'] == game and q['date'][:4] == a[2] and q['gear'].get(slot, {}).get('full')]
+            y0, _, y1 = a[2].partition('-')   # '2021' 또는 '2018-2019'(두 해 포함)
+            y1 = y1 or y0
+            sub = [q for q in B.ALL_PS if q['game'] == game and y0 <= q['date'][:4] <= y1 and q['gear'].get(slot, {}).get('full')]
             if a[0] == 'GYN':
                 return f"{len(sub):,}"
-            names = {B.norm(n) for n in ':'.join(a[3:]).split('|')}
-            return f"{sum(1 for q in sub if B.norm(q['gear'][slot]['full']) in names):,}"
+            c = B.gear_counts(sub, slot)
+            rows = {}
+            for n, v in c.items():
+                rows[B.norm(n)] = rows.get(B.norm(n), 0) + v
+            rk = [v for n, v in c.most_common() if B.RECENT.model_like(n)]
+            if a[0] == 'GYTOP':
+                return f"{max(rk) if rk else 0:,}"
+            nm = ':'.join(a[3:])
+            if nm.startswith('~'):
+                r = re.compile(nm[1:]); v = sum(x for k, x in rows.items() if r.search(k))
+            else:
+                v = sum(rows.get(B.norm(n), 0) for n in nm.split('|'))
+            if a[0] == 'GYC':
+                return f"{v:,}"
+            return F._rank(v, rk)
+        if a[0] in ('GTOP', 'AGTOP'):   # 그 게임 안 1위 제품의 사용자 수(최근 2년 / 전체 기간)
+            F._ctx(B)
+            game = {v: k for k, v in B.GAME_SHORT.items()}[a[1]]
+            base = [q for q in (F._S['new'] if a[0] == 'GTOP' else F._S['all']) if q['game'] == game]
+            n, rows, rk = F._count(B, (a[0] == 'AGTOP', game, slot), base, slot)
+            return f"{max(rk) if rk else 0:,}"
         F._ctx(B)
         return F.value(B, {'slot': slot, 'name': ''}, rest)
     a = tok.split(':')
