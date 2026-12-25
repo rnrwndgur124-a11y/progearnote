@@ -128,7 +128,8 @@ def main():
                     if _d:
                         st[_nm] = _d
                 rows.append({'t': p['title'], 'id': inf.get('id', p['title']), 'set': st, 'name': inf.get('name', ''), 'rom': inf.get('romanized_name', ''),
-                             'lid': inf.get('localid', ''), 'country': inf.get('country', ''), 'status': inf.get('status', ''), 'team': inf.get('team', ''), 'hw': hw})
+                             'lid': inf.get('localid', ''), 'country': inf.get('country', ''), 'status': inf.get('status', ''), 'team': inf.get('team', ''), 'hw': hw,
+                             'role': ','.join(x for x in [inf.get('role', ''), inf.get('role2', ''), inf.get('roles', '')] if x)[:60]})
         out[wiki] = rows
     if sum(len(v) for v in out.values()) < 500:
         sys.exit('too few players, keeping old data')
