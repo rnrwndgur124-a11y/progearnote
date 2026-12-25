@@ -374,6 +374,16 @@ def kb_spec_html(nm):
     return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{(x['srcname'] if x.get('srcname') != '리뷰' else 'PC Gamer 리뷰') if x.get('srcname') else '제조사 페이지'} ↗</a> · 용어가 어렵다면 <a href='{ROOT}glossary/'>장비 용어 사전</a></p></section>")
 
+def mon_err(p):
+    """선수 기록의 모니터 주사율이 그 모델 제조사 최대 주사율(monitor_specs.json)보다 높으면 그 최대값, 아니면 0. 원천 값은 고치지 않는다(2026-12-25)."""
+    g = p['gear'].get('monitor') or {}
+    x = MONSPEC.get(skey(g.get('full', ''))) if g.get('full') else None
+    r = p.get('refresh') or ''
+    try:
+        return int(x['hz']) if x and r.isdigit() and int(r) > int(x['hz']) else 0
+    except (TypeError, ValueError):
+        return 0
+
 def mon_spec_html(nm):
     x = MONSPEC.get(skey(nm))
     if not x: return ''
@@ -1225,11 +1235,14 @@ def player_page(p, by_mouse, teammates):
             d = esc(x['desc'])
             if k == 'monitor' and (p['refresh'] or p['res']):
                 d = ' · '.join(v for v in [d, esc(p['res']), esc(p['refresh'] + 'Hz' if p['refresh'] else '')] if v)
+            _err = mon_err(p) if k == 'monitor' else 0
+            if _err:   # 2026-12-25 21시(두 AI 합의): 기록 주사율이 제조사 최대값보다 높으면 원천 값은 그대로 두고 표시 + 그 칸 구매 버튼 제외
+                d += f"<span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: 이 모델의 제조사 최대 주사율은 {_err}Hz인데 기록은 {esc(p['refresh'])}Hz입니다. 모델명이나 주사율 중 하나가 잘못 적혔을 수 있습니다.</span>"
             cnt, tot = GSTAT.get((p['game'], k), (collections.Counter(), 0))
             nk_ = norm(x['full']); n_ = cnt.get(nk_, 0)
             rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1 if n_ else 0
             share = f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
-            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'])} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else buy(x['full'])}</div>")
+            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'])} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full']))}</div>")
         else:
             _nog.append(l)   # 2026-12-23 16시: 기록 없는 칸은 '확인 중' 빈 카드 대신 한 줄로(데이터 없는 블록 안 그리기)
     same = [q for q in by_mouse.get(norm(mouse), []) if q is not p][:12] if mouse else []
