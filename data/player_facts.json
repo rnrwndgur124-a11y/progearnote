@@ -5466,5 +5466,155 @@
    },
    "note": "화면 1920×1080(16:9, 채우기), 스코프 감도 1, 윈도 감도 6입니다. 이어폰은 문드롭 Rays(2026-05-11부터, 그 전 Blessing 3), PC는 RTX 3070·라이젠 9 5900X(2022-09부터)로 적혀 있습니다."
   }
+ },
+ "valorant:chronicle": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "프로세팅스에는 이름이 Timofeyy Khromov, 생일이 2002년 8월 16일로 적혀 있습니다. 2022년 11월 감빗 이스포츠가 해체된 뒤 <b>프나틱</b>에 들어갔습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "2025년 10월 더 스파이크는 <b>팀 비탈리티</b>가 2026 VCT 시즌을 위해 그를 영입했고, 선수와 팀이 모두 엑스(X)로 확인했다고 전했습니다. 계약 조건은 기사에 나오지 않습니다. 비탈리티가 2025년 11월 24일 발표한 명단은 Chronicle·Jamppi(IGL)·PROFEK·Sayonara·Derke 다섯 명이고, 당시 17세였던 Sayonara는 2026년 3월 이후 합류한다고 적었습니다. 감독은 PAL, 전략 코치는 Scuttt입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "에스포츠 인사이더 인터뷰(2026-01-23)에서 그는 시즌 목표를 '기대 없음(No expectations)'이라고 표현하고, 게임에서 가장 중요한 것은 즐기는 것이라고 말했습니다. 이때 비탈리티는 EMEA 킥오프 첫 경기에서 ULF 이스포츠를 2:0으로 이겼고, 18세 생일 전까지 뛸 수 없던 Sayonara 자리는 UNFAKE가 대신했습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "2026년 4월 16일 EMEA 스테이지 1 그룹 오메가 3주차에서는 이터널 파이어에 0:2로 졌습니다. 경기 뒤 그는 '팀플레이 면에서는 오늘 정말 형편없었다'고 말했습니다(더 스파이크).",
+    [
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 프로세팅스(2026-12-09 갱신) 기준 1600 DPI × 0.175 = <b>eDPI 280</b>, 스코프 감도 0.95, 화면 1920×1080(16:9, 채우기)입니다. 우리 사이트의 리퀴피디아 기록(2025-10-04)은 같은 1600 DPI에 0.125(eDPI 200), 화면 2368×1332, 폴링 2,000Hz라 두 출처 사이에 감도가 1.4배 빨라졌습니다. 2024년 12월 이후 우리 발로란트 감도 기록 182명과 견주면 eDPI 280보다 느린 사람이 137명, 같은 사람이 9명, 빠른 사람이 36명으로 <b>빠른 쪽 5분의 1쯤</b>이고, 한 바퀴에 약 47cm입니다(eDPI 200이면 약 65cm, 중앙값 224.5는 약 58cm). 폴링은 설정표에 1,000Hz로 적혀 있지만 같은 페이지 댓글에는 경기 화면에서 4,000Hz를 봤다는 글이 있어, 어느 쪽인지는 확인하지 못했습니다.",
+   "마우스는 2022년 9월부터 프로세팅스에 <b>28번</b> 바뀐 기록이 있습니다(같은 마우스로 돌아간 것 포함). 2024년까지는 데스애더 V3 프로·바이퍼 V3 프로·백시 XE·프나틱×람주 손 등을 오갔고, 2025년 8월 20일 ATK 블레이징 스카이 F1부터 지금까지 9번은 모두 <b>ATK</b> 마우스였습니다. 2026년 9월 28일부터는 이름이 붙은 'ATK A9 Chronicle Edition'(PAW3955 센서, 무선)을 씁니다. 2024년 12월 이후 우리 발로란트 마우스 기록 221명 가운데 ATK 마우스는 3명이고 모델도 셋 다 다릅니다. 1위는 바이퍼 V3 프로(42명)로, 그도 2024년 4월에 잠깐 썼습니다.",
+   "패드는 18번 바뀌었고 지금은 2026년 7월 30일부터 <b>유리 패드</b> 펄사 Meiy Glass(50×45cm)입니다. 그 전에는 아티산 하야테 오츠 V2 소프트, 펄사 새턴 프로, 라온다 QCW 같은 천 패드를 몇 주~몇 달 단위로 바꿨습니다. 우리 발로란트 패드 기록 207명 중 유리 패드는 하치웨어 하나비 글래스 1명뿐이라 아주 드문 선택입니다. 유리 패드는 표면이 단단하고 잘 미끄러지는 대신 멈추는 힘은 천 패드보다 약한 편이라, 감도가 빠른 사람에게 맞을지는 직접 써 봐야 압니다.",
+   "키보드는 9번 바뀌었습니다. 우팅 60HE+(2023년 7월, 2025년 9월)와 헌츠맨 V3 프로 TKL을 오가다 2026년 1월 ASUS ROG 팔시온 에이스 75 HE, 9월 28일 마우스와 같은 날 'ATK x QK Hex80'(텐키리스)으로 옮겼습니다. 우리 기록 220명에서는 우팅 60HE가 56명으로 1위이고 팔시온 에이스 계열은 4명, ATK 키보드는 3명입니다. 헤드셋은 베이어다이나믹 MMX 300(2023-07) → 소니 인존 H9(2024-08) → ROG 델타 II(2026-01) → 아스트로 A50 X(2026-10-05) → 로지텍 G 프로 X3 라이트스피드(2026-10-14) 순입니다. 모니터는 소니 인존 M10S(2025-01)를 오래 쓰다 2026년 10월 ROG 스위프트 XG27AQM, 12월 9일 ROG 스위프트 PG259QWS 에이스로 바꿨습니다. 아래 리퀴피디아 표(2025-10-04)는 헤드셋 MMX 300·모니터 조위 XL2566K로 적혀 있어 같은 시기 프로세팅스 이력과 맞지 않습니다. 날짜가 더 최근이고 이력이 자세한 프로세팅스 값을 위에 두었습니다(2026-12-25 집계)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Chronicle VALORANT Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/chronicle/",
+    "date": "2026-12-09 갱신"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Chronicle joins Team Vitality for 2026 VCT season",
+    "url": "https://www.thespike.gg/valorant/news/chronicle-joins-team-vitality-for-2026-vct-season/7058",
+    "date": "2025-10-25"
+   },
+   {
+    "outlet": "Team Vitality",
+    "title": "Team Vitality unveils its new VALORANT roster",
+    "url": "https://vitality.gg/en/blogs/presse/team-vitality-devoile-sa-nouvelle-equipe-valorant",
+    "date": "2025-11-24"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "“No expectations”: Chronicle on his VCT 2026 run with Team Vitality",
+    "url": "https://esportsinsider.com/2026/01/team-vitality-chronicle-interview-vct-emea-kickoff-2026",
+    "date": "2026-01-23"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "\"In terms of teamplay, we played absolutely awful\" — Chronicle after loss against Eternal Fire",
+    "url": "https://www.thespike.gg/valorant/news/in-terms-of-teamplay-we-played-absolutely-awful-chronicle-after-loss-against-eternal-fire/7969",
+    "date": "2026-04-20"
+   }
+  ],
+  "now": {
+   "date": "2026-12-09",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "ATK A9 Chronicle Edition",
+     "2026-09-28부터 (06-22부터 ATK 드래곤플라이 A9 에어)"
+    ],
+    [
+     "keyboard",
+     "ATK x QK Hex80",
+     "텐키리스 · 2026-09-28부터 (그 전 ASUS ROG 팔시온 에이스 75 HE 검정, 2026-01-26부터)"
+    ],
+    [
+     "pad",
+     "Pulsar Meiy Glass",
+     "유리 · 50×45cm · 2026-07-30부터 (그 전 아티산 하야테 오츠 V2 소프트 검정, 05-18부터)"
+    ],
+    [
+     "headset",
+     "Logitech G Pro X3 LIGHTSPEED",
+     "마젠타 · 2026-10-14부터 (10-05부터 아스트로 A50 X, 그 전 ROG 델타 II, 2026-01-12부터)"
+    ],
+    [
+     "monitor",
+     "ASUS ROG Swift PG259QWS Ace",
+     "2026-12-09부터 (10-05부터 ROG 스위프트 XG27AQM, 그 전 소니 인존 M10S, 2025-01-07부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "1600",
+    "sens": "0.175",
+    "hz": "1,000Hz"
+   },
+   "note": "화면 1920×1080(16:9, 채우기), 스코프 감도 0.95, 윈도 감도 6입니다. 의자는 시크릿랩 타이탄 에보 비탈리티 에디션(2026-04-21부터)으로 적혀 있습니다."
+  }
+ },
+ "valorant:fns": {
+  "checked": "2026-12-25",
+  "oldgear": true,
+  "facts": [
+   [
+    "2025년 5월 9일, 33세에 <b>경쟁전 은퇴</b>를 발표했고, 스트레이프는 그가 전업 스트리머로 활동을 옮긴다고 전했습니다. 그래서 아래 장비는 지금 쓰는 장비가 아니라 마지막 기록입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 기사에 따르면 첫 프로 팀은 2020년 6월 Together We Are Terrific이고, 첫 대회(피츠버그 나이츠 토너먼트 시리즈)에서 2위를 했습니다. 이후 ENVY를 거쳐 OpTic Gaming에서 2022년 마스터스 레이캬비크 우승, 같은 해 2단계 마스터스 3위, 발로란트 챔피언스 2022 2위를 기록했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "은퇴 뒤에도 방송에서 리그 이야기를 이어 갑니다. 2026년 1월 VCT 아메리카스 킥오프에서 센티널즈가 FURIA에 진 뒤, 그는 방송에서 '이번 센티널즈는 국제 대회에 못 나갈 것'이라고 했고, 이유로는 센티널즈가 약해서가 아니라 다른 팀들이 아주 강하다는 점을 들었습니다(더 스파이크 브라질판, 2026-01-19).",
+    [
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "우리 사이트의 마지막 기록은 은퇴 4개월여 전인 리퀴피디아 2024-12-27입니다. 400 DPI × 0.55 = <b>eDPI 220</b>, 폴링 1,000Hz, 윈도 감도 6, 화면 1920×1080입니다. 2024년 12월 이후 우리 발로란트 감도 기록 182명과 견주면 더 느린 사람 82명, 같은 사람 2명, 더 빠른 사람 98명으로 <b>거의 한가운데</b>(중앙값 224.5)이고, 한 바퀴에 약 59cm를 움직입니다. 다만 DPI 400은 183명 중 17명뿐이고 800(80명)·1600(78명)이 대부분이라, 같은 속도를 따라 하려면 800 DPI에서는 0.275로 맞추면 됩니다(계산값).",
+   "가장 눈에 띄는 것은 모니터입니다. ASUS ROG 스위프트 프로 PG248QP(540Hz)로 적혀 있는데, 주사율이 기록된 발로란트 선수 191명 중 540Hz 이상은 8명(600Hz 3명·540Hz 5명)이고 이 모델은 그 한 명뿐입니다. 나머지는 흔한 조합입니다. 마우스 로지텍 G 프로 X 슈퍼라이트 2는 221명 중 25명(표기가 다른 2명을 합치면 27명), 키보드 우팅 60HE는 220명 중 56명으로 1위입니다. 패드 아티산 히엔 XSoft는 이 표기로는 1명이지만 표기가 다른 히엔 계열을 모두 합치면 207명 중 12명이고, 헤드셋 하이퍼엑스 클라우드 II 무선은 206명 중 3명입니다(2026-12-25 집계).",
+   "은퇴한 선수의 기록이라 이 페이지에는 구매 버튼을 달지 않았습니다. 같은 장비가 궁금하면 각 제품 이름을 눌러 지금 프로들이 얼마나 쓰는지부터 보는 편이 낫습니다."
+  ],
+  "src": [
+   {
+    "outlet": "STRAFE",
+    "title": "Legendary VALORANT IGL FNS steps down from competitive VALORANT",
+    "url": "https://www.strafe.com/news/read/fns-retires-from-competitive-valorant",
+    "date": "2025-05-09"
+   },
+   {
+    "outlet": "THESPIKE.GG (브라질판)",
+    "title": "FNS: \"Essa Sentinels não vai se classificar pra um internacional\"",
+    "url": "https://www.thespike.gg/br/valorant/news/fns-essa-sentinels-nao-vai-se-classificar-pra-um-internacional/7516",
+    "date": "2026-01-19"
+   }
+  ]
  }
 }
