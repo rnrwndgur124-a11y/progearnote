@@ -22,6 +22,7 @@ TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours
 GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈', 'starcraft2': '스타크래프트 2', 'starcraft': '스타크래프트', 'warcraft': '워크래프트 3', 'ageofempires': '에이지 오브 엠파이어', 'stormgate': '스톰게이트', 'dota2': '도타 2', 'rocketleague': '로켓 리그', 'fortnite': '포트나이트', 'callofduty': '콜 오브 듀티', 'marvelrivals': '마블 라이벌즈', 'deadlock': '데드락', 'worldofwarcraft': '월드 오브 워크래프트', 'osu': 'osu!', 'fighters': '격투 게임', 'smash': '대난투', 'trackmania': '트랙매니아', 'hearthstone': '하스스톤', 'halo': '헤일로', 'leagueoflegends': '리그 오브 레전드', 'quake': '퀘이크', 'thefinals': '더 파이널스', 'naraka': '나라카', 'crossfire': '크로스파이어', 'teamfortress': '팀 포트리스 2', 'paladins': '팔라딘스', 'smite': '스마이트', 'pubgmobile': '배그 모바일', 'mobilelegends': '모바일 레전드', 'freefire': '프리 파이어', 'wildrift': '와일드 리프트', 'easportsfc': 'EA FC', 'simracing': '심레이싱', 'splitgate': '스플릿게이트', 'heroes': '히어로즈', 'artifact': '아티팩트', 'arenaofvalor': '펜타스톰', 'brawlstars': '브롤스타즈', 'clashroyale': '클래시 로얄', 'chess': '체스'}
 GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6', 'starcraft2': 'sc2', 'starcraft': 'sc', 'warcraft': 'wc3', 'ageofempires': 'aoe', 'stormgate': 'sg', 'dota2': 'dota', 'rocketleague': 'rl', 'fortnite': 'fn', 'callofduty': 'cod', 'marvelrivals': 'mr', 'deadlock': 'dl', 'worldofwarcraft': 'wow', 'osu': 'osu', 'fighters': 'fgc', 'smash': 'smash', 'trackmania': 'tm', 'hearthstone': 'hs', 'halo': 'halo', 'leagueoflegends': 'lol', 'quake': 'qk', 'thefinals': 'tf', 'naraka': 'nk', 'crossfire': 'cf', 'teamfortress': 'tf2', 'paladins': 'pal', 'smite': 'smite', 'pubgmobile': 'pubgm', 'mobilelegends': 'mlbb', 'freefire': 'ff', 'wildrift': 'wr', 'easportsfc': 'fc', 'simracing': 'sim', 'splitgate': 'spg', 'heroes': 'hots', 'artifact': 'art', 'arenaofvalor': 'aov', 'brawlstars': 'bs', 'clashroyale': 'cr', 'chess': 'chess'}
 SLOTS = [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드'), ('headset', '헤드셋'), ('monitor', '모니터')]
+SLOT_KO_ = dict(SLOTS)
 COUNTRY_KO = {'India': '인도', 'South Africa': '남아프리카공화국', 'England': '잉글랜드', 'Belarus': '벨라루스', 'Colombia': '콜롬비아', 'Peru': '페루', 'Uruguay': '우루과이', 'Kosovo': '코소보', 'Egypt': '이집트', 'Scotland': '스코틀랜드', 'Iceland': '아이슬란드', 'United Arab Emirates': '아랍에미리트', 'cn': '중국', 'Slovenia': '슬로베니아', 'Pakistan': '파키스탄', 'Algeria': '알제리', 'North Macedonia': '북마케도니아', 'Greece': '그리스', 'Guatemala': '과테말라', 'Wales': '웨일스', 'Puerto Rico': '푸에르토리코', 'Venezuela': '베네수엘라', 'Réunion': '레위니옹', 'Iraq': '이라크', 'Syria': '시리아', 'Lebanon': '레바논', 'Czechia': '체코', 'vn': '베트남', 'Sri Lanka': '스리랑카', 'Tunisia': '튀니지', 'Costa Rica': '코스타리카', 'UK': '영국', 'uk': '영국', 'Northern Ireland': '북아일랜드', 'us': '미국', 'USA': '미국', 'Albania': '알바니아', 'Dominican Republic': '도미니카공화국', 'Paraguay': '파라과이', 'Jordan': '요르단', 'Kyrgyzstan': '키르기스스탄', 'Montenegro': '몬테네그로', 'Iran': '이란', 'Moldova': '몰도바', 'ca': '캐나다', 'Cuba': '쿠바', 'Qatar': '카타르', 'Bahrain': '바레인', 'Palestine': '팔레스타인', 'Brunei': '브루나이', 'Honduras': '온두라스', 'Azerbaijan': '아제르바이잔', 'Luxembourg': '룩셈부르크', 'Yemen': '예멘', 'kr': '대한민국', 'Panama': '파나마', 'Bolivia': '볼리비아', 'Bangladesh': '방글라데시', 'South Korea': '대한민국', 'Korea': '대한민국', 'Japan': '일본', 'China': '중국', 'Taiwan': '대만', 'United States': '미국',
   'Canada': '캐나다', 'Brazil': '브라질', 'France': '프랑스', 'Germany': '독일', 'United Kingdom': '영국', 'Russia': '러시아', 'Ukraine': '우크라이나',
   'Denmark': '덴마크', 'Sweden': '스웨덴', 'Finland': '핀란드', 'Norway': '노르웨이', 'Poland': '폴란드', 'Spain': '스페인', 'Turkey': '튀르키예',
@@ -183,6 +184,19 @@ def norm_date(v):
     a, b, y = m.groups()
     return f'{y}-{int(b):02d}-{int(a):02d}' if int(a) > 12 else y   # 일·월 순서를 알 수 없으면 연도만
 
+# 2026-12-25 22시 장비 기록 오류 검사 2단계(ChatGPT·Gemini 합의): 다른 부위 제품이 들어간 칸. 손으로 확인한 확실한 이름만.
+# 이름(norm) → 그 제품의 실제 부위. 다른 칸에 적힌 기록은 원천 값을 그대로 보여 주되 '기록 오류 가능' 표시, 순위·사용자 수 집계·구매 버튼·제품 페이지 연결에서 뺀다.
+TRUE_SLOT = {'logitechg640': 'pad', 'logitechgprowireless': 'mouse', 'logitechgproxwireless': 'headset', 'logitechgprox2lightspeed': 'headset',
+             'logitechgprox2': 'headset', 'logitechg403': 'mouse', 'razervipermini': 'mouse', 'xraypadaquacontrolii': 'pad', 'vaxeepazygen': 'pad',
+             'logitechg430': 'headset', 'logitechg713tkl': 'keyboard', 'logitechgprox2superlight': 'mouse', 'logitechg100s': 'mouse',
+             'lamzumaya': 'mouse', 'gigabyteg27q': 'monitor', 'hyperxfury': 'pad', 'hyperxpulsefire': 'mouse'}
+# 그 부위에 그 이름의 제품이 없는 것(같은 이름은 다른 부위에만 있음)
+NO_SUCH = {('mouse', 'logitechgprox'): "로지텍 마우스 중에는 'G PRO X'만으로 된 이름이 없습니다(같은 이름은 헤드셋·키보드). 'G PRO X SUPERLIGHT'를 줄여 적었을 수 있습니다."}
+# 같은 이름이 부위마다 다른 제품인 것: 사용자가 가장 많은 부위(지금 제품 페이지 주소)는 그대로 두고, 나머지 부위는 이름 뒤에 부위를 붙여 따로 센다.
+# 이걸 안 하면 'G PRO X' 키보드 181명 기록이 헤드셋 페이지로 이어지고 같은 검색 구매 버튼을 썼다.
+SPLIT_NAME = {('keyboard', 'logitechgprox'): 'Keyboard', ('mouse', 'logitechgpro'): 'Mouse', ('headset', 'logitechgpro'): 'Headset'}
+SLOT_ERR = collections.Counter()
+
 def load():
     raw = json.load(open(DATA, encoding='utf-8'))
     players, seen = [], set()
@@ -207,6 +221,16 @@ def load():
                         gear[k] = {'brand': b, 'model': m, 'desc': '', 'full': f'{b} {m}'.strip()}
             if len(gear) < 2:
                 continue
+            gerr = {}
+            for k in list(gear):
+                n_ = norm(gear[k]['full']); t_ = TRUE_SLOT.get(n_)
+                if t_ and t_ != k:
+                    _f = gear[k]['full']; gerr[k] = (gear.pop(k), f"{SLOT_KO_[k]} 칸에 보통 {SLOT_KO_[t_]} 제품에 쓰는 이름(「{_f}」)이 적혀 있어, 부위가 잘못 적혔을 수 있습니다.")
+                elif (k, n_) in NO_SUCH:
+                    gerr[k] = (gear.pop(k), NO_SUCH[(k, n_)])
+                elif (k, n_) in SPLIT_NAME:
+                    gear[k]['model'] += ' ' + SPLIT_NAME[(k, n_)]; gear[k]['full'] += ' ' + SPLIT_NAME[(k, n_)]
+            for k in gerr: SLOT_ERR[k] += 1
             rr = clean(hw.get('refresh-rate'))
             w, h = clean(hw.get('w')), clean(hw.get('h'))
             pid = clean(r.get('id')) or r['t']
@@ -224,10 +248,13 @@ def load():
                 'ko': clean(r.get('lid')), 'name': clean(r.get('name')), 'rom': clean(r.get('rom')),
                 'country': country, 'kr': country in ('South Korea', 'Korea', 'kr'),
                 'status': norm_status(r.get('status')), 'team': clean(r.get('team')),
-                'gear': gear, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
+                'gear': gear, 'gear_err': gerr, 'refresh': rr, 'res': f'{w}x{h}' if w and h else '',
                 'date': norm_date(clean(hw.get('date'))), 'set': st_ok, 'set_old': st_old, 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
+    for p in players:   # 주사율 기록 오류(제조사 최대값 초과)는 표시만 하고 주사율 통계에서는 뺀다(2026-12-25 22시, ChatGPT 21:30 권고)
+        e = mon_err(p)
+        if e: p['hz_err'] = e; p['refresh_rec'] = p['refresh']; p['refresh'] = ''
     return players
 
 # 애드센스 심사 대비: 정보가 적은 자동 페이지는 검색 색인에서 뺀다(페이지는 그대로 둠). 승인 뒤 False로 되돌릴 수 있음.
@@ -730,7 +757,7 @@ def prod_ko(full):
     parts = full.split(' ', 1)
     for key in sorted(BRAND_KO, key=len, reverse=True):
         if full.lower().startswith(key):
-            return (b + ' ' + full[len(key):].strip()).strip()
+            return re.sub(r' (Keyboard|Mouse|Headset)$', lambda m: ' ' + {'Keyboard': '키보드', 'Mouse': '마우스', 'Headset': '헤드셋'}[m.group(1)], (b + ' ' + full[len(key):].strip()).strip())   # SPLIT_NAME 으로 붙인 부위 이름은 한글로
     return full
 
 try:
@@ -766,8 +793,9 @@ def fbuy(key, small=False):
     pr = FURN['products'][key]
     return buy(pr['name'], small)
 
-def gear_url(full):
+def gear_url(full, slot=None):
     x = PRODUCTS.get(norm(full))
+    if x and slot and x['slot'] != slot: return ''   # 2026-12-25 22시: 다른 부위 제품 페이지로 잇지 않는다
     return f"{ROOT}gear/{x['slug']}/" if x else ''
 
 def badge(full):
@@ -777,8 +805,8 @@ def badge(full):
     if r[0] <= 10: return "<span class='bdg pop'>인기</span>"
     return ''
 
-def glink(full):
-    u = gear_url(full)
+def glink(full, slot=None):
+    u = gear_url(full, slot)
     return f'<a href="{u}">{esc(full)}</a>' if u else esc(full)
 
 def nick(p):
@@ -1233,16 +1261,20 @@ def player_page(p, by_mouse, teammates):
         ic = f"<div class='gc-ic'><span>{ICON[k]}</span>{l}</div>"
         if x:
             d = esc(x['desc'])
-            if k == 'monitor' and (p['refresh'] or p['res']):
-                d = ' · '.join(v for v in [d, esc(p['res']), esc(p['refresh'] + 'Hz' if p['refresh'] else '')] if v)
-            _err = mon_err(p) if k == 'monitor' else 0
-            if _err:   # 2026-12-25 21시(두 AI 합의): 기록 주사율이 제조사 최대값보다 높으면 원천 값은 그대로 두고 표시 + 그 칸 구매 버튼 제외
-                d += f"<span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: 이 모델의 제조사 최대 주사율은 {_err}Hz인데 기록은 {esc(p['refresh'])}Hz입니다. 모델명이나 주사율 중 하나가 잘못 적혔을 수 있습니다.</span>"
+            _rr = p.get('refresh_rec') or p['refresh']
+            if k == 'monitor' and (_rr or p['res']):
+                d = ' · '.join(v for v in [d, esc(p['res']), esc(_rr + 'Hz' if _rr else '')] if v)
+            _err = p.get('hz_err', 0) if k == 'monitor' else 0
+            if _err:   # 2026-12-25 21시(두 AI 합의): 기록 주사율이 제조사 최대값보다 높으면 원천 값은 그대로 두고 표시 + 그 칸 구매 버튼 제외(22시: 주사율 통계에서도 뺌)
+                d += f"<span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: 이 모델의 제조사 최대 주사율은 {_err}Hz인데 기록은 {esc(_rr)}Hz입니다. 모델명이나 주사율 중 하나가 잘못 적혔을 수 있습니다. 이 주사율은 사이트의 주사율 통계에 넣지 않았습니다.</span>"
             cnt, tot = GSTAT.get((p['game'], k), (collections.Counter(), 0))
             nk_ = norm(x['full']); n_ = cnt.get(nk_, 0)
             rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1 if n_ else 0
             share = f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
-            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'])} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full']))}</div>")
+            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'], k)} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full']))}</div>")
+        elif k in p.get('gear_err', {}):   # 2026-12-25 22시: 다른 부위 제품이 적힌 칸 — 원래 기록은 보여 주되 표시하고 집계·구매 버튼·제품 페이지 연결에서 뺀다
+            ge, why = p['gear_err'][k]
+            cards.append(f"<div class='gc'>{ic}<div class='m'>{esc(ge['full'])}</div><div class=d><span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: {esc(why)} 원래 기록은 그대로 보여 주고, 이 칸은 순위·사용자 수 집계와 구매 버튼에서 뺐습니다.</span></div></div>")
         else:
             _nog.append(l)   # 2026-12-23 16시: 기록 없는 칸은 '확인 중' 빈 카드 대신 한 줄로(데이터 없는 블록 안 그리기)
     same = [q for q in by_mouse.get(norm(mouse), []) if q is not p][:12] if mouse else []

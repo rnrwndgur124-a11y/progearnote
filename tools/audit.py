@@ -16,7 +16,8 @@ def body_chars(h):
 idx, noidx, thin, cp, bl, titles, files = 0, 0, [], 0, 0, collections.defaultdict(list), set()
 links = collections.defaultdict(set)
 raw = []
-recerr = [0, 0]   # ⑨ 2026-12-25 21시: 모니터 주사율 기록 오류 가능 표시(전체 쪽, 색인 쪽)
+recerr = [0, 0]   # ⑨ 2026-12-25 21시: 기록 오류 가능 표시(주사율+부위)(전체 쪽, 색인 쪽)
+slerr = [0, 0]   # ⑩ 2026-12-25 22시: 다른 부위 제품이 적힌 칸 표시(전체 쪽, 색인 쪽)
 mism = []   # ⑧ 2026-12-25(ChatGPT 권고): 선수 페이지 제목의 DPI·감도·마우스 = 맨 위 카드 값. 다르면 제목과 본문이 어긋난 것.
 def _card(h):
     m = re.search(r"<div class='qk'>(.*?)</div></div>", h, re.S)
@@ -38,6 +39,7 @@ for rel in sorted(files):
     if m: raw.append((rel, m.group(0)))
     _re = "class='recerr'" in h
     recerr[0] += _re
+    _se = '부위가 잘못 적혔을' in h or "'G PRO X'만으로" in h; slerr[0] += _se
     if re.search(r'name="robots"[^>]*noindex', h): noidx += 1; continue
     _t = re.search(r'<title>(.*?)</title>', h, re.S); _t = html.unescape(_t.group(1)) if _t else ''
     _tm = re.search(r'DPI (\d+) · ([\d.]+)(?:, (.+?))?(?: \(| \||$)', _t)
@@ -49,7 +51,7 @@ for rel in sorted(files):
             _mw = [w for w in re.findall(r'[A-Za-z0-9][A-Za-z0-9+\-]*', _tm.group(3)) if len(w) > 1]
             if _mw and not any(w.lower() in _c.lower() for w in _mw[-2:]): _bad.append('마우스')
         if _bad: mism.append((rel, '·'.join(_bad)))
-    recerr[1] += _re
+    recerr[1] += _re; slerr[1] += _se
     idx += 1; cp += hc; bl += bool(re.search(r'''href=["']https?://link\.coupang\.com''', h))   # bl = 실제 구매 버튼(쿠팡 제휴 링크)이 있는 페이지. cp 는 글자 'coupang.com'만 있어도 셈
     t = re.search(r'<title>(.*?)</title>', h, re.S); titles[t.group(1).strip() if t else ''].append(rel)
     n = body_chars(h)
@@ -63,7 +65,7 @@ broken = {u: sorted(v)[:2] for u, v in links.items() if '${' not in u and not ok
 dup = {t: v for t, v in titles.items() if len(v) > 1}
 req = {k: os.path.exists(f'{D}/{k}/index.html') for k in ('about', 'editorial', 'privacy', 'terms', 'contact')}
 req['ads.txt'] = os.path.exists(f'{D}/ads.txt')
-res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), raw=len(raw), title_card_mismatch=len(mism), monitor_hz_flag=recerr, coupang_pages_indexed=cp, buy_link_pages_indexed=bl, required=req)
+res = dict(indexed=idx, noindex=noidx, thin800=len(thin), dup_titles=len(dup), broken=len(broken), raw=len(raw), title_card_mismatch=len(mism), record_flag=recerr, slot_err_flag=slerr, coupang_pages_indexed=cp, buy_link_pages_indexed=bl, required=req)
 print(json.dumps(res, ensure_ascii=False))
 for n, r in sorted(thin): print('  thin', n, r)
 for t, v in list(dup.items())[:10]: print('  dup', t, v[:3])
