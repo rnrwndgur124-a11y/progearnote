@@ -130,6 +130,8 @@ def norm(full):
     s = re.sub(r'^logitech g pro x lightspeed$', 'logitech g pro x wireless', s)
     s = re.sub(r'^logitech g pro x 2$', 'logitech g pro x 2 lightspeed', s)
     s = s.replace('logitech g pro superlight', 'logitech g pro x superlight').replace('logitech pro x superlight', 'logitech g pro x superlight')
+    s = re.sub(r'^logitech superlight\b', 'logitech g pro x superlight', s)   # 2026-12-26 08시: 'Logitech Superlight(2)' 표기 20건이 슈퍼라이트(2) 페이지와 따로 세이던 것
+    s = re.sub(r'^artisan (ninja fx zero|zero fx|fx zero)\b', 'artisan fx zero', s)   # 2026-12-26 08시: 아티산 공식이 'NINJA FX ZERO'를 FX 제로 줄로 안내 — 'Ninja FX Zero Soft'·'Zero FX Soft'가 'FX Zero Soft'와 따로 세이던 것
     s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
@@ -357,7 +359,7 @@ def pfacts_html(x):
     sr = ''.join(f"<li id='psrc{i}'>{esc(s['outlet'])} 「<a href='{esc(s['url'])}' rel='nofollow noopener' target='_blank'>{esc(s['title'])}</a>」 ({esc(s['date'])})</li>" for i, s in enumerate(f['src'], 1))
     nm = esc(prod_ko(x['name']))
     return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{nm} 한눈에 — 발표·리뷰에서 확인한 것</h2><p>제조사 발표와 독립 리뷰 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
-            + (f"<h3 style='margin-top:16px'>우리 기록으로 보면</h3>{rc}" if rc else '')
+            + (f"<h3 style='margin-top:16px'>프로 장비 기록으로 보면</h3>{rc}" if rc else '')
             + (f"<h3 style='margin-top:16px'>이런 분은 안 사도 됩니다</h3><ul class='facts'>{sk}</ul>" if sk else '')
             + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>리뷰 내용은 우리 말로 짧게 요약했습니다. 출처끼리 숫자가 다르면 둘 다 적었습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
 
