@@ -6775,5 +6775,110 @@
     "date": "조회 2026-12-26"
    }
   ]
+ },
+ "overwatch:alphayi": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "2002년 11월 27일생 한국 선수입니다. 이게이머즈월드는 역할을 <b>딜러·지원가</b>로 적습니다. 2026년 1월 23일 OWTV 기사는 사우디아라비아 팀 <b>기카이 e스포츠(Geekay Esports)</b>가 EMEA 지역에 참가하며 꾸린 새 명단에서 그를 딜러로 소개하고, 트레이서가 특히 뛰어나 보였다고 적었습니다. 같은 기사에는 잠깐 메인 지원가로 뛴 적이 있다는 내용도 있습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "팀 이력이 깁니다. 2018년 한국 팀(GC 부산 WAVE 등)에서 시작해 2021년 빌리빌리 게이밍·항저우 스파크(중국), 2023년 워싱턴 저스티스(미국), 2024년 6월부터 ZETA DIVISION(일본), 2026년 1월 기카이 e스포츠로 옮겼습니다. 날짜는 리퀴피디아 표, 팀 이름은 이게이머즈월드 기준입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "큰 대회 성적: 오버워치 리그 2022 플레이오프 4위(2022-11-04), <b>e스포츠 월드컵 2024 3~4위</b>(2024-07-28, ZETA), OWCS 2024 코리아 스테이지 2 준우승(2024-09-15), OWCS 2025 코리아 스테이지 1 준우승(2025-03-02), 사우디 e리그 2026 챔피언십 준우승(2026-05-17, 3:4). 2021년에는 컨텐더스 중국 정규 시즌 네 번을 모두 1위로 마쳤습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "통산 상금은 출처마다 다릅니다. 리퀴피디아는 약 89,073달러, 이게이머즈월드는 99,073달러로 적습니다. 이게이머즈월드는 OWCS 2026 미드시즌 챔피언십 5~8위(2026-08-01)도 적었지만 리퀴피디아 표에는 없어, 두 숫자 차이가 이 대회 몫일 수 있습니다(확인하지 못함).",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "기록된 감도는 DPI 800 × 감도 4.6, eDPI 3,680입니다(2023-06-17 기록). 같은 2023년 감도가 기록된 오버워치 프로 [[E:n:y2023]]명의 중앙값은 [[E:med:y2023]]이고, 그보다 느린(낮은) 사람은 [[E:slow:y2023:3680]]명입니다. 2024년 12월 이후 기록 [[E:n:m2024-12]]명의 중앙값은 [[E:med:m2024-12]]입니다. 트레이서처럼 빠르게 움직이며 가까이서 쏘는 영웅은 감도가 낮으면 크게 돌아볼 때 팔을 많이 써야 하니, 따라 할 때는 패드 폭이 넉넉한지 먼저 확인하세요.",
+   "장비는 로지텍 지슈라(1세대)·G PRO X 키보드·G733 헤드셋에 아티산 제로 미드 패드입니다. 그해 오버워치 마우스 기록 [[@mouse:GYN:ow:2023]]명 중 지슈라 1세대는 [[@mouse:GYC:ow:2023:Logitech G PRO X SUPERLIGHT]]명([[@mouse:GYR:ow:2023:Logitech G PRO X SUPERLIGHT]]위)이었습니다. 2024년 12월 이후에는 오버워치 마우스 기록 [[@mouse:GN:ow]]명 중 [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT]]명([[@mouse:GR:ow:Logitech G PRO X SUPERLIGHT]]위)으로 비율은 줄었고, 같은 모양의 후속작 지슈라2 도 [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT 2]]명([[@mouse:GR:ow:Logitech G PRO X SUPERLIGHT 2]]위)입니다. 두 세대를 합치면 지금도 오버워치에서 가장 많이 보이는 모양입니다.",
+   "주의할 점: 이 장비·감도 기록은 워싱턴 저스티스 시절인 2023년 6월 한 번뿐이라, ZETA DIVISION·기카이 e스포츠로 옮긴 뒤 무엇을 쓰는지는 확인하지 못했습니다. 지금 사려면 단종 여부를 보고, 같은 모양이 필요하면 후속작을 고르는 편이 무난합니다."
+  ],
+  "src": [
+   {
+    "outlet": "Liquipedia",
+    "title": "AlphaYi - Liquipedia Overwatch Wiki",
+    "url": "https://liquipedia.net/overwatch/AlphaYi",
+    "date": "조회 2026-12-26"
+   },
+   {
+    "outlet": "EGamersWorld",
+    "title": "AlphaYi (Kim Jun) - Overwatch player",
+    "url": "https://egamersworld.com/overwatch/player/alphayi-N1J6rVMxLqu",
+    "date": "조회 2026-12-26"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "Geekay Esports reveal new roster and join EMEA",
+    "url": "https://owtv.gg/news/geekay-esports-reveal-new-roster-and-join-emea",
+    "date": "2026-01-23"
+   }
+  ]
+ },
+ "overwatch:f4ze": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "2000년 1월 11일생 한국 출신으로, 지금은 선수보다 <b>코치</b>로 활동합니다. 2026년 6월 3일 OWTV 기사에 따르면 팀 리퀴드가 OWCS 2026 북미 스테이지 2(6월 13일~7월 5일)를 앞두고 그를 코치로 영입했습니다. 기사는 그가 직전 스테이지 1 동안 RØDE 온사이드 게이밍의 <b>헤드 코치</b>였고, 한국 무대의 코칭 경험을 가져온다고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "그때 팀 리퀴드 명단은 딜러 TR33·zeruhh, 돌격 Infekted·Attack, 지원 Vega·KIVIS, 헤드 코치 Casores, 보조 코치 Danny, 코치 F4zE 였습니다. 이 사이트에 손글 분석이 있는 <a href='../tr33/'>TR33</a>·<a href='../zeruhh/'>zeruhh</a> 와 같은 팀입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "ES차트의 팀 기록은 2018년 EXL-CLEA, 2019~2021년 RunAway, 2021~2022년 O2 Blast, 2024년 원저우 X 풀하우스, 2025~2026년 온사이드 게이밍, 2026년 6월 2일부터 팀 리퀴드(코치) 순입니다. 다만 같은 쪽에 팀 리퀴드 기간의 끝을 2026년 12월 11일로 적으면서 '현재 팀'은 원저우 X 풀하우스로 적어, 지금 소속은 서로 맞지 않습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "ES차트는 그가 참가한 최근 대회로 OWCS 2026 미드시즌 챔피언십(7월 29일~8월 2일)과 12월 월드 파이널을 적고, 월드 파이널에서 팀 리퀴드가 TSM 2:0, VARREL 2:1, 팀 펩스 3:2로 이기고 T1·ZETA DIVISION에 0:3으로 진 경기를 남겼습니다. 통산 상금은 31,474달러로 적혀 있습니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "기록된 감도는 DPI 800 × 감도 6, eDPI 4,800입니다(2023-12-07, 선수 시절 기록). 같은 2023년 감도가 기록된 오버워치 프로 [[E:n:y2023]]명의 중앙값은 [[E:med:y2023]]이고, 그보다 빠른(높은) 사람은 [[E:fast:y2023:4800]]명입니다. 2024년 12월 이후 기록 [[E:n:m2024-12]]명의 중앙값은 [[E:med:m2024-12]]입니다. 감도가 높으면 손목만으로 크게 돌아볼 수 있는 대신 작은 떨림도 조준에 그대로 드러나니, 따라 할 때는 몇 단계 나눠 올려 보세요.",
+   "장비는 로지텍 지슈라(1세대)·G640 패드·G PRO X 키보드·G PRO X 무선 헤드셋으로 로지텍 한 브랜드에 모니터만 조위 XL2546(240Hz)입니다. 그해 오버워치 마우스 기록 [[@mouse:GYN:ow:2023]]명 중 지슈라 1세대는 [[@mouse:GYC:ow:2023:Logitech G PRO X SUPERLIGHT]]명([[@mouse:GYR:ow:2023:Logitech G PRO X SUPERLIGHT]]위)으로 그해 가장 많이 쓰인 마우스였습니다. 2024년 12월 이후 오버워치 패드 기록 [[@pad:GN:ow]]명 중 G640 은 [[@pad:GC:ow:Logitech G640]]명입니다.",
+   "주의할 점: 이 기록은 선수로 뛰던 2023년 것이고, 코치로 옮긴 뒤 장비는 확인하지 못했습니다. ES차트도 같은 장비 목록만 보여 줍니다. 코치 장비를 따라 사기보다, 같은 역할 현역 선수의 최근 기록과 비교해 보고 고르세요."
+  ],
+  "src": [
+   {
+    "outlet": "ESCharts",
+    "title": "F4zE - Overwatch player",
+    "url": "https://escharts.com/players/f4ze",
+    "date": "조회 2026-12-26"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "KIVIS and Attack complete Team Liquid Stage 2 roster",
+    "url": "https://owtv.gg/news/kivis-and-attack-complete-team-liquid-stage-2-roster",
+    "date": "2026-06-03"
+   }
+  ]
  }
 }
