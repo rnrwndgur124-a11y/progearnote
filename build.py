@@ -1297,7 +1297,7 @@ def player_page(p, by_mouse, teammates):
         qas_.append((f"{p['id']} 감도는 얼마인가요?", (f"DPI {st_['dpi']}, 일반 감도 {st_['sens']:g}입니다. DPI 800을 쓴다면 {pubg_800(st_['dpi'], st_['sens'])}{'으로' if str(pubg_800(st_['dpi'], st_['sens']))[-1] in '036' else '로'} 맞춰야 같은 속도이고, 한 바퀴에 마우스를 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm 움직입니다(계산값)." if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"DPI {esc(str(st_.get('dpi')))}, 게임 감도 {esc(str(st_.get('sens')))}로 eDPI는 {st_['edpi']:g}입니다.") + (f" 줌 감도는 {esc(str(st_['zoom']))}입니다." if st_.get('zoom') else '') + (f" 폴링 레이트는 {esc(str(st_['hz']))}{'Hz' if str(st_['hz']).strip().isdigit() else ''}입니다." if st_.get('hz') else '')))
     _o = [f"{SLOT_KO[k]} {prod_ko(p['gear'][k]['full'])}" for k in ('keyboard', 'monitor', 'headset', 'pad') if p['gear'].get(k, {}).get('full')]
     if _o: qas_.append((f"{p['id']} 키보드·모니터 등 다른 장비는?", esc(' · '.join(_o)) + '.'))
-    cost_html, _cq = COST.block(p, norm, TODAY)
+    cost_html, _cq = COST.block(dict(p, gear={x[0]: {'full': x[1]} for x in _nw['items']}) if _nw else p, norm, TODAY)   # 2026-12-25: now 표가 있으면 장비 값도 now 장비로(전에는 몇 년 전 리퀴피디아 장비 값이라 맨 위 카드와 어긋남)
     if _cq: qas_.append((f"{p['id']} 장비를 다 맞추면 얼마인가요?", _cq))
     faq_html, faq_ld = '', None   # 2026-12-23: 위에 이미 나온 마우스·감도·장비·합계를 되풀이하는 질문이라 뺌(한 페이지 안 반복 제거)
     _stale = not index_worthy(p) and p['date'] < _months_ago(24)
@@ -1306,23 +1306,24 @@ def player_page(p, by_mouse, teammates):
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(STATUS_KO.get(p['status'], p['status']))}</span>" if p['status'].lower() != 'active' else '')
     _qc = []
     # 첫 화면 대표 마우스 큰 카드(쿠팡 API 사진·오늘 가격이 있을 때만, 2026-12-19)
-    _big = _ms_full = _sgi['mouse'][1] if 'mouse' in _sgi else p['gear'].get('mouse', {}).get('full', '')
+    _nwi = {x[0]: x[1] for x in _nw['items']} if _nw else {}   # 2026-12-25 09시: now 표가 있으면 맨 위 카드도 now 값(제목·설명과 같은 값). 전에는 제목은 2026 값, 맨 위 카드는 2023 리퀴피디아 값이라 어긋났다(36쪽).
+    _big = _ms_full = _sgi['mouse'][1] if 'mouse' in _sgi else (_nwi.get('mouse') or p['gear'].get('mouse', {}).get('full', ''))
     _big = buy_card(_ms_full) if _ms_full and cp(_ms_full) and norm(_ms_full) not in DISCONTINUED else ''
     if _big:
         _big = f"<div class='bigm'><div class='mut' style='font-size:13px'>🖱 {esc(p['id'])}{'의 기록 속' if _oldtag else '이(가) 쓰는'} 마우스 · {esc(prod_ko(_ms_full))}</div>{_big}</div>"
     for _k in ('mouse',) if p['gear'] or _sgi else ():   # 2026-12-23 16시(두 AI 1순위): 키보드·패드는 바로 아래 '사용 장비' 표 한 곳에만. 첫 화면은 대표 마우스·감도만.
-        _x = {'full': _sgi[_k][1]} if _k in _sgi else p['gear'].get(_k)
+        _x = {'full': _sgi[_k][1]} if _k in _sgi else ({'full': _nwi[_k]} if _nwi.get(_k) else p['gear'].get(_k))
         if _x and _x.get('full'):
             _l = dict(SLOTS).get(_k, _k)
             _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{'' if (_k == 'mouse' and _big) else buy(_x['full'], small=True)}</div>")
-    _ss_ = (_sg or {}).get('set') or {}
+    _ss_ = (_sg or _nw or {}).get('set') or {}
     if _ss_.get('dpi') and _ss_.get('sens'):
         _sv2 = f"DPI {_ss_['dpi']} · 감도 {_ss_['sens']}"
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv2)}</span><a class='ql' href='#latest'>최신 장비 ↓</a></div>")
     elif st_ and (st_.get('edpi') or st_.get('dpi')):
         _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']:g}" if st_.get('sens') else '', (f"한 바퀴 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm" if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"eDPI {st_['edpi']:g}") if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
-    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 Liquipedia</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>"))) if _qc else ''
+    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 {esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} · {esc(_nw['date'])} 갱신 (Liquipedia {esc(p['date'] or '날짜 미상')} 기록은 아래 사용 장비 표)</p>" if _nw else (f"출처 Liquipedia</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>")))) if _qc else ''
     # 2026-12-23 14시(두 AI 공통 '선수 페이지 틀 축소'): 첫 화면 '과거 장비 기록 · 날짜 기준이라 다를 수 있음'이 이미 보이면, 같은 날짜·같은 경고를 사용 장비 칸과 출처 줄에서 다시 쓰지 않는다(정보 삭제가 아니라 같은 뜻 중복 제거).
     _top_old = bool(_oldtag and _qc)
     _mg = p['gear'].get('mouse', {}).get('full', '')
@@ -1331,7 +1332,7 @@ def player_page(p, by_mouse, teammates):
     _nog_html = f"<p class='mut' style='font-size:13px;margin-top:8px'>{'·'.join(_nog) if len(_nog) < len(SLOTS) else '장비'} 기록은 없습니다.</p>" if _nog else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
-{quick_html}{(f"<p class='qsrc'><a href='#latest'>→ {esc(_nw['date'][:4])}년 최근 확인 장비 보기({esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} {esc(_nw['date'])})</a></p>") if _nw else ''}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
+{quick_html}{(f"<p class='qsrc'><a href='#latest'>→ {esc(_nw['date'][:4])}년 최근 확인 장비 보기({esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} {esc(_nw['date'])})</a></p>") if _nw and not _qc else ''}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
 <main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{facts_html(p)}@@NOWHTML@@{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>{'과거 장비 기록 (Liquipedia)' if _nw else '사용 장비'}</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}
