@@ -6286,7 +6286,9 @@
     "url": "https://www.techradar.com/in/reviews/hyperx-cloud-flight",
     "date": "2018-01-08"
    }
-  ]
+  ],
+  "succ": "HyperX Cloud Flight S",
+  "searchnote": "쿠팡 상품 검색(2026-12 확인)에서 나온 것은 후속 <b>'Cloud Flight S'</b>였습니다. 이 페이지의 2018년 첫 판과는 다른 판이라, 아래 버튼의 검색 결과는 위 사양·리뷰 내용과 맞지 않을 수 있습니다."
  },
  "razer-blackshark-v2": {
   "checked": "2026-12-24",
@@ -6818,7 +6820,8 @@
     "date": "2023-09-28"
    }
   ],
-  "buynote": "쿠팡 상품은 후속 'Cloud Earbuds II'입니다. 아래 리뷰 중 톰스가이드는 첫 판, 사운드가이즈는 II를 다뤘습니다."
+  "buynote": "쿠팡 상품은 후속 'Cloud Earbuds II'입니다. 아래 리뷰 중 톰스가이드는 첫 판, 사운드가이즈는 II를 다뤘습니다.",
+  "searchnote": "쿠팡 상품 검색(2026-12 확인)에서 나온 것은 후속 <b>'Cloud Earbuds II'</b>였습니다. 아래 리뷰 중 톰스가이드는 첫 판, 사운드가이즈는 II를 다뤘습니다."
  },
  "artisan-hayate-otsu": {
   "checked": "2026-12-24",
@@ -8498,7 +8501,8 @@
     "title": "BenQ「ZOWIE」G-SR-SE ROUGE II など4種を2月6日に発売",
     "url": "https://game.watch.impress.co.jp/docs/news/1658864.html"
    }
-  ]
+  ],
+  "succ": "ZOWIE G-SR-SE Rouge II"
  },
  "x-raypad-aqua-control": {
   "checked": "2026-12-25",

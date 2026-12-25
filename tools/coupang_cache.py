@@ -54,10 +54,12 @@ SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2',
         # 2026-12-23 전수 확인: 이름은 걸리지만 다른 모델이 붙던 키(카드 대신 쿠팡 검색 버튼만 남는다)
         'Razer DeathAdder', 'Razer Kraken', 'SteelSeries Rival', 'Corsair K65', 'Corsair Virtuoso', 'ASUS ROG Strix',
         'Logitech G435', 'Logitech G PRO X TKL', 'Logitech PRO X TKL',
+        # 2026-12-25 card_check: 'HyperX Cloud'에 클라우드 스팅어 2 코어, 'HyperX Alloy FPS'(단종 첫 판)에 다른 모델 Alloy FPS RGB가 붙던 것
+        'HyperX Cloud', 'HyperX Alloy FPS',
         'Wooting 80HE',      # 788,200원 — 후속 80HE+(379,000원)의 두 배, 지금 살 만한 값이 아님
         '캐논 EOS R5'}       # 2,078,820원 — 새 제품인지 확인 안 됨
 _SKIPL = {x.lower() for x in SKIP}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
-VAR = re.compile(r'\+|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
+VAR = re.compile(r'\+|ii|iii|s|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
 try:
