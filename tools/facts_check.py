@@ -35,5 +35,24 @@ for s, v in d.items():
         for m in re.finditer(r'(\d[\d,]{2,})(명|건) (중|가운데)', t):
             if '확인)' in t[m.end():m.end() + 30]: continue   # 조합 집계처럼 표시로 못 쓰는 숫자는 확인 날짜를 붙여 둔다
             print(f'{s}: 손으로 적은 분모 {m.group(0)} — 표시로 바꿀 것'); bad += 1
+# 선수 손글(data/player_facts.json, 2026-12-25 추가): 표시가 계산되는지 + 감도 집계 숫자를 손으로 적은 곳이 남았는지
+import player_stats as PS
+pf = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'player_facts.json'), encoding='utf-8'))
+PBY = {f"{p['game']}:{p['slug']}": p for p in B.ALL_PS}
+for k, v in pf.items():
+    if not isinstance(v, dict): continue
+    p = PBY.get(k) or next((q for q in B.ALL_PS if f"{q['game']}:{q['id'].lower()}" == k), None)
+    texts = [t[0] if isinstance(t, list) else t for part in ('facts', 'take') for t in v.get(part, [])]
+    for t in texts:
+        for tok in re.findall(r'\[\[([^\]]+)\]\]', t):
+            if not p: print(f'{k}: 선수 데이터 없음(표시 계산 불가) [[{tok}]]'); bad += 1; continue
+            try: PS.value(B, p, tok)
+            except Exception as e: print(f'{k}: 계산 오류 [[{tok}]] {e!r}'); bad += 1
+        plain = re.sub(r'\[\[[^\]]+\]\]', '#', re.sub('<[^>]+>', '', t))
+        for m in re.finditer(r'(감도 기록|감도가 (확인|기록)된 [^ ]+ 프로|해상도 기록|화면 기록) (\d[\d,]*)명', plain):
+            if '한국' in plain[max(0, m.start() - 12):m.start()]: continue   # 한국 선수 묶음은 아직 표시가 없다
+            print(f'{k}: 손으로 적은 집계 {m.group(0)} — [[E:…]]·[[R:…]] 표시로 바꿀 것'); bad += 1
+        for m in re.finditer(r'20\d\d년[^.]{0,30}(감도|기록)[^.]{0,30}중앙값[^.#]{0,6}?(\d[\d,.]*)', plain):
+            print(f'{k}: 연도별 중앙값을 손으로 적음 {m.group(0)[:50]} — [[E:med:y….]] 표시로'); bad += 1
 print('문제', bad)
 sys.exit(1 if bad else 0)

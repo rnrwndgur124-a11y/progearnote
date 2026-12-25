@@ -1,0 +1,115 @@
+"""선수 손글 분석(data/player_facts.json) 문장의 숫자를 빌드할 때 계산해 채운다(2026-12-25).
+왜: '2024년 12월 이후 발로란트 감도 기록 182명' 같은 숫자를 손으로 적었더니 매일 선수 데이터가 갱신되면서 179·181·182명으로
+어긋났고, 연도별 중앙값을 다른 해 값으로 잘못 적은 일도 있었다(overwatch:rascal, 2020년 중앙값 4,440을 4,000으로).
+그래서 take·facts 문장 안의 집계 숫자는 아래 표시로 적고, 숫자는 사이트 감도 리포트와 같은 기준으로 센다.
+
+감도 표시 [[E:op:기간]] [[E:op:기간:값]] — 그 선수 게임 안에서, eDPI 가 있고 한 바퀴 8~150cm(자릿수 오류 제외, build.sens_recent 와 같음)인 기록만.
+  기간: a = 전체 기간(build.GEDPI 와 같은 기준) / m2024-12 = 감도 날짜가 2024년 12월 이후 / f2025 = 2025년 이후 / y2020 = 2020년 한 해
+        (감도 날짜가 없으면 장비 날짜, build.sens_year 와 같은 규칙)
+  op: n 기록 수 · med 중앙값 · slow 값보다 낮은 사람 · fast 값보다 높은 사람 · eq 같은 사람 · fastpct·slowpct 비율(%, 반올림)
+      le·ge 값 이하·이상 · lepct·gepct 그 비율
+      dpi 그 DPI 를 쓰는 사람(값=DPI) · hzn 폴링이 적힌 사람 · hz 그 폴링을 쓰는 사람(값=Hz)
+해상도 표시 [[R:n:기간]] 해상도가 적힌 기록 수 · [[R:res:기간:1280x960]] 그 해상도 수 (장비 날짜 기준)
+장비 표시 [[@부위:제품 표시]] — facts_stats.py 의 제품 표시를 그대로 쓴다(예: [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT 2]]).
+  그 게임 그해 장비: [[@부위:GYN:ow:2021]] [[@부위:GYC:ow:2021:Name]] (장비 날짜 기준)
+"""
+import re
+import statistics
+import facts_stats as F
+
+
+def _sdate(p):
+    for d in (p['set'].get('date') or '', p['date'] or ''):
+        m = re.match(r'(20\d\d)-(0?[1-9]|1[0-2])-', d)
+        if m:
+            return f"{m.group(1)}-{int(m.group(2)):02d}"
+    return ''
+
+
+def _pool(B, game, win):
+    key = ('E', id(B.ALL_PS), game, win)
+    if key in F._S:
+        return F._S[key]
+    out = []
+    if win == 'a':   # 전체 기간: 선수 페이지 '○○ 프로 N명 중' 문장과 같은 build.GEDPI 기준(날짜 없어도 포함, 중앙값의 1/6~6배만)
+        L = sorted(p['set']['edpi'] for p in B.ALL_PS if p['game'] == game and p['set'].get('edpi'))
+        m = L[len(L) // 2] if L else 0
+        out = [p for p in B.ALL_PS if p['game'] == game and p['set'].get('edpi') and m / 6 <= p['set']['edpi'] <= m * 6]
+        F._S[key] = out
+        return out
+    for p in B.ALL_PS:
+        if p['game'] != game or not p['set'].get('edpi'):
+            continue
+        if game in B.YAW and not (8 <= B.sens_cm(p) <= 150):
+            continue
+        d = _sdate(p)
+        if not d:
+            continue
+        if win[0] == 'm' and d >= win[1:]:
+            out.append(p)
+        elif win[0] == 'f' and d[:4] >= win[1:]:
+            out.append(p)
+        elif win[0] == 'y' and d[:4] == win[1:]:
+            out.append(p)
+    F._S[key] = out
+    return out
+
+
+def _fmt(v):
+    v = float(v)
+    return f"{v:,.0f}" if v == int(v) else f"{v:,.1f}".rstrip('0')
+
+
+def _hz(p):
+    m = re.match(r'\s*(\d[\d,]*)', str(p['set'].get('hz') or ''))
+    return int(m.group(1).replace(',', '')) if m else None
+
+
+def value(B, p, tok):
+    if tok.startswith('@'):
+        slot, rest = tok[1:].split(':', 1)
+        a = rest.split(':')
+        if a[0] in ('GYN', 'GYC'):
+            game = {v: k for k, v in B.GAME_SHORT.items()}[a[1]]
+            sub = [q for q in B.ALL_PS if q['game'] == game and q['date'][:4] == a[2] and q['gear'].get(slot, {}).get('full')]
+            if a[0] == 'GYN':
+                return f"{len(sub):,}"
+            names = {B.norm(n) for n in ':'.join(a[3:]).split('|')}
+            return f"{sum(1 for q in sub if B.norm(q['gear'][slot]['full']) in names):,}"
+        F._ctx(B)
+        return F.value(B, {'slot': slot, 'name': ''}, rest)
+    a = tok.split(':')
+    if a[0] == 'R':   # 해상도: 장비 날짜 기준, 해상도가 적힌 기록
+        win = a[2]
+        L = [q for q in B.ALL_PS if q['game'] == p['game'] and q.get('res') and q['date'] and (win == 'a' or (win[0] == 'm' and q['date'][:7] >= win[1:]) or (win[0] == 'f' and q['date'][:4] >= win[1:]))]
+        if a[1] == 'n':
+            return f"{len(L):,}"
+        return f"{sum(1 for q in L if q['res'] == a[3]):,}"
+    if a[0] != 'E':
+        raise KeyError(tok)
+    op, win = a[1], a[2]
+    L = _pool(B, p['game'], win)
+    e = sorted(q['set']['edpi'] for q in L)
+    if op == 'n':
+        return f"{len(e):,}"
+    if op == 'med':
+        return _fmt(statistics.median(e))
+    if op == 'min':
+        return _fmt(e[0])
+    if op == 'hzn':
+        return f"{sum(1 for q in L if _hz(q)):,}"
+    x = float(a[3])
+    if op == 'dpi':
+        return f"{sum(1 for q in L if q['set'].get('dpi') == int(x)):,}"
+    if op == 'hz':
+        return f"{sum(1 for q in L if _hz(q) == int(x)):,}"
+    c = {'slow': sum(v < x for v in e), 'fast': sum(v > x for v in e), 'eq': sum(v == x for v in e), 'le': sum(v <= x for v in e), 'ge': sum(v >= x for v in e)}
+    if op in c:
+        return f"{c[op]:,}"
+    if op in ('fastpct', 'slowpct', 'lepct', 'gepct'):
+        return f"{round(c[op[:-3]] / len(e) * 100)}"
+    raise KeyError(tok)
+
+
+def render(B, p, text):
+    return re.sub(r'\[\[([^\]]+)\]\]', lambda m: value(B, p, m.group(1)), text)

@@ -7,6 +7,7 @@ import guides as GUIDES
 from chair_lck import BODY as CHAIR_LCK
 import recent as RECENT
 import facts_stats as FSTAT
+import player_stats as PSTAT
 import rtkb
 import cost as COST
 
@@ -222,8 +223,9 @@ def facts_html(p):
     f = PLAYER_FACTS.get(f"{p['game']}:{p['slug']}")
     if not f: return ''
     sup = lambda ns: ''.join(f"<sup><a href='#fsrc{n}'>[{n}]</a></sup>" for n in ns)
-    li = ''.join(f"<li>{t}{sup(ns)}</li>" for t, ns in f['facts'])
-    tk = ''.join(f"<p>{x}</p>" for x in f.get('take', []))
+    R_ = lambda t: PSTAT.render(sys.modules[__name__], p, t)   # [[E:…]]·[[R:…]]·[[@…]] 집계 숫자는 빌드 때 계산(player_stats.py)
+    li = ''.join(f"<li>{R_(t)}{sup(ns)}</li>" for t, ns in f['facts'])
+    tk = ''.join(f"<p>{R_(x)}</p>" for x in f.get('take', []))
     sr = ''.join(f"<li id='fsrc{i}'>{esc(x['outlet'])} 「<a href='{esc(x['url'])}' rel='nofollow noopener' target='_blank'>{esc(x['title'])}</a>」 ({esc(x['date'])})</li>" for i, x in enumerate(f['src'], 1))
     if not f['facts']:   # 2026-12-24: 기사 원문을 못 구한 선수는 리퀴피디아 장비 기록을 우리가 직접 센 분석만 싣는다(경력·발언 없음)
         return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 장비 기록 분석</h2><p>리퀴피디아 장비 기록을 프로장비노트가 직접 센 값 · {esc(f['checked'])} 집계</p></div></div><div class='panel'>{tk}"
