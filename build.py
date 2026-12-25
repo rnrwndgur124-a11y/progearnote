@@ -231,7 +231,7 @@ def facts_html(p):
         return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 장비 기록 분석</h2><p>리퀴피디아 장비 기록을 프로장비노트가 직접 센 값 · {esc(f['checked'])} 집계</p></div></div><div class='panel'>{tk}"
                 + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>경력·발언은 확인된 기사를 찾지 못해 싣지 않았습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
     return (f"<section class='sec' id='facts'><div class='sec-h'><div><h2>{esc(p['id'])} 경력과 확인된 사실</h2><p>기사·공식 발표 원문을 열어 확인한 내용만 · {esc(f['checked'])} 확인</p></div></div><div class='panel'><ul class='facts'>{li}</ul>"
-            + (f"<h3 style='margin-top:16px'>이 세팅의 장단점</h3>{tk}" if tk else '')
+            + (f"<h3 style='margin-top:16px'>이 세팅의 장단점</h3><p class='note'>숫자는 리퀴피디아 장비 기록을 프로장비노트가 직접 센 값입니다. 역할·영웅에 따른 득실은 위 기사 내용이 아니라 편집자의 해석입니다.</p>{tk}" if tk else '')   # 2026-12-25 19:30 ChatGPT: 확인된 사실과 편집자 해석을 구분
             + f"<ol class='note' style='margin-top:12px;padding-left:20px'>{sr}</ol><p class='note'>기사 내용은 우리 말로 짧게 요약했습니다. 틀린 곳은 문의로 알려 주시면 고칩니다.</p></div></section>")
 
 # 제품 페이지 손으로 쓴 고유 분석(data/product_facts.json): 제조사 발표·독립 리뷰 원문 확인 사실 + 우리 기록 + 사지 않아도 되는 조건. 2026-12-23
