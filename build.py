@@ -1074,7 +1074,7 @@ def popular_extra(p, st_):
     g, yw, e = GAMES[p['game']], YAW[p['game']], st_['edpi']
     cm = lambda x: 360 / (yw * x) * 2.54
     out = [f"<p>{esc(p['id'])}의 감도(eDPI {e:g})를 {esc(g)} 회전값(1카운트당 {yw:g}도)으로 계산하면, 화면을 한 바퀴(360도) 돌리는 데 마우스를 <b>약 {cm(e):.1f}cm</b> 움직입니다. "
-           + ("손목만 까딱해도 한 바퀴를 도는 빠른 감도라 작은 패드로도 충분하지만, 멀리 있는 작은 머리를 맞히는 미세 조준은 그만큼 어렵습니다." if cm(e) <= 20 else "마우스패드 가로가 45cm 안팎인 보통 크기 패드라면 한 번 쓸어서 한 바퀴를 돌 수 있는 감도입니다." if cm(e) <= 40 else "한 바퀴에 40cm 넘게 움직이는 느린 감도라 팔 전체를 쓰게 되고, 가로가 넓은 큰 패드를 쓰는 편이 편합니다.") + " 계산값이라 게임 안 FOV·가속 설정에 따라 체감은 조금 다를 수 있습니다.</p>"]
+           + ("손목만 까딱해도 한 바퀴를 도는 빠른 감도라 작은 패드로도 충분하지만, 멀리 있는 작은 머리를 맞히는 미세 조준은 그만큼 어렵습니다." if cm(e) <= 20 else "마우스패드 가로가 45cm 안팎인 보통 크기 패드라면 한 번 쓸어서 한 바퀴를 돌 수 있는 감도입니다." if cm(e) <= 40 else "한 바퀴에 40cm 넘게 움직이는 느린 감도라 팔 전체를 쓰게 되고, 가로가 넓은 큰 패드를 쓰는 편이 편합니다.") + f" <a href='{ROOT}editorial/#method'>(계산 방법)</a></p>"]
     kr = sorted([q for q in PAGES_LIST if q['game'] == p['game'] and q['kr'] and (q.get('set') or {}).get('edpi')], key=lambda q: q['set']['edpi'])
     if len(kr) >= 5:
         ks = [q['set']['edpi'] for q in kr]; md = ks[len(ks) // 2]
@@ -1096,7 +1096,7 @@ def popular_extra(p, st_):
             if n: cand[x['name']] = (n, x)
         alts = sorted(cand.values(), key=lambda t: -t[0])[:3]
         if alts:
-            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}와(과) 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 무게·길이가 비슷해도 높이·뒷부분 곡선·표면 재질이 달라 실제로 쥐는 느낌은 다를 수 있으니, 매장에서 직접 쥐어 보거나 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요.</p>"
+            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}와(과) 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 손에 맞는지는 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요(<a href='{ROOT}editorial/#method'>표를 읽는 법</a>).</p>"
                        + "<div class='tw'><table class='tbl'><thead><tr><th>마우스</th><th>쓰는 프로</th><th>무게</th><th>길이</th><th>연결</th></tr></thead><tbody>"
                        + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
     return f"<div class='sec-h' style='margin-top:22px'><div><h3 style='margin:0'>{esc(p['id'])} 감도·마우스, 숫자로 비교하면</h3></div></div>" + ''.join(out)
