@@ -130,6 +130,7 @@ def norm(full):
     s = re.sub(r'^logitech g pro x lightspeed$', 'logitech g pro x wireless', s)
     s = re.sub(r'^logitech g pro x 2$', 'logitech g pro x 2 lightspeed', s)
     s = s.replace('logitech g pro superlight', 'logitech g pro x superlight').replace('logitech pro x superlight', 'logitech g pro x superlight')
+    s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
@@ -767,6 +768,7 @@ except Exception:
 
 def _simple_key(full):
     s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', (full or '').lower())
+    s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
