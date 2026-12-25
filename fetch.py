@@ -27,7 +27,15 @@ def api(wiki, params):
         except Exception as e:
             _last[0] = time.time()
             print(f'  retry {attempt + 1}: {e}', file=sys.stderr)
-            time.sleep(10 * (attempt + 1))
+            # 2026-12-26: 12/25 예약 실행이 첫 요청부터 429(요청 과다)로 10·20·30초 재시도 뒤 실패 → 429 는 Retry-After 를 따르고 없으면 1·2·3분 쉰다(최대 5분)
+            if getattr(e, 'code', None) == 429:
+                try:
+                    ra = int(e.headers.get('Retry-After') or 0)
+                except Exception:
+                    ra = 0
+                time.sleep(min(300, max(ra, 60 * (attempt + 1))))
+            else:
+                time.sleep(10 * (attempt + 1))
     raise RuntimeError('API failed')
 
 def tpl(w, name):

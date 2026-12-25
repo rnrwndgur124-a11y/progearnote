@@ -22,6 +22,7 @@ jobs:
           python-version: '3.12'
       - name: 리퀴피디아 자료 받기
         if: github.event_name != 'push' || hashFiles('data/players.json') == ''
+        continue-on-error: true   # 2026-12-26: 리퀴피디아가 429 로 막아도 이미 저장된 자료로 사이트는 만든다(실패는 Actions 기록에 남음)
         run: python fetch.py
       - name: 자료 저장
         run: |
