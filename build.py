@@ -1738,6 +1738,8 @@ def product_page(x, pages_set, all_ps):
         c = gear_counts(users, k2)   # 표기(대소문자 등)만 다른 같은 제품을 합쳐서 센다
         if c: pair[l2] = c.most_common(3)
     pair_html = ''.join(f"<div class='panel'><h3>{ICON[k2]}{l2}</h3>" + ''.join(f"<div class='ri'><span class='n'>{i}</span><span class='t'>{glink(n)}</span><span class='c'>{v}명</span></div>" for i, (n, v) in enumerate(pair[l2], 1)) + "</div>" for k2, l2 in SLOTS if l2 in pair)
+    _pc = pair_buy.cards(sys.modules[__name__], users, k) if prod_index_worthy(x) else ''
+    pair_sec = f"<section class='sec' id='pair'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2>{'<p>카드는 최근 2년, 아래 표는 전체 기록입니다.</p>' if _pc else ''}</div></div>{_pc}<div class='rank'>{pair_html}</div></section>" if pair_html else ''
     games_txt = ', '.join(f"{GAMES[g]} {v}명" for g, v in by_game.most_common())
     lead = f"{esc(ko)}{f' ({esc(alias)})' if alias else ''}은(는) 프로게이머 {len(users)}명이 쓰는 {l}입니다. 정보가 있는 프로 {tot_slot:,}명 중 {share}%로, 프로 {l} 순위 {rk}위입니다."
     qas = [(f"{ko} 쓰는 프로게이머는 몇 명인가요?", f"프로장비노트가 모은 {len(GAMES)}개 게임 프로 선수 중 {len(users)}명입니다({games_txt})."),
@@ -1750,11 +1752,10 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
+<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:12]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
-{f"<section class='sec'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2></div></div><div class='rank'>{pair_html}</div></section>" if pair_html else ''}
 {fh}<p class="note">선수 장비 정보 출처: Liquipedia (CC BY-SA 3.0). 제품 사양과 가격은 판매처에서 확인하세요.</p></main>"""
     _nk = skey(nm)   # 2026-12-23 17시: 같은 이름의 다른 부위(예: 'Logitech G PRO' 키보드 페이지에 마우스 무게) 스펙이 제목에 붙던 오류 → 부위별로만 찾는다
     _hasspec = bool(MSPEC.get(_nk) if k == 'mouse' else (MONSPEC.get(_nk) if k == 'monitor' else KBSPEC.get(_nk) if k in ('keyboard', 'pad', 'headset') else None))
@@ -1829,14 +1830,14 @@ def best_page(k, all_ps):
     _ld = f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 프로 {_t:,}명 가운데 {_rw[0][1]}명({_rw[0][2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} 1위입니다. 2위는 {slot_pick.kname(_B, _rw[1][0])}({_rw[1][1]}명)입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead on">{esc(_ld)} 예전 기록까지 모두 더하면 {tot:,}명입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
+<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{pair_buy.pad_section(sys.modules[__name__], all_ps) if k == 'pad' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 게이밍 {l} 추천, 1위 {_k1} ({SITE})"
     desc = f"{_ld} 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
 
-import slot_pick
+import slot_pick, pair_buy
 def game_slot_page(gk, k, ps):
     g, l = GAMES[gk], SLOT_KO[k]; gs = GAME_SEARCH.get(gk, g); path = f"{ROOT}{GAME_SHORT[gk]}/{k}/"
     c = gear_counts(ps, k); tot = sum(1 for p in ps if k in p['gear'])
@@ -1863,7 +1864,7 @@ def game_slot_page(gk, k, ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / {l} 순위</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(gs)} 프로 {l} 순위</h1>
 <p class="lead on">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
-<main class="wrap">{slot_pick.section(_B, ps, k, gs, l)}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
+<main class="wrap">{slot_pick.section(_B, ps, k, gs, l)}{pair_buy.pad_section(_B, ps, gs) if k == 'pad' else ''}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{gs} 프로 {l} 순위·추천{" " + TODAY[:4] if _fresh else ""} — 1위 {_k1}{f" {_n1[2]:.0f}%" if _n1[2] >= 10 else ""} ({SITE})"
     desc = _lead + f" 많이 쓰는 것·값싼 것·요즘 늘고 있는 것으로 나눠 가격과 함께 보여 줍니다." 
