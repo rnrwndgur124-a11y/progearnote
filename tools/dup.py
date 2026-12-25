@@ -12,7 +12,11 @@ for d,_,fs in os.walk(R):
         for s in re.split(r'\n|(?<=[다요]\.)\s',t):
             s=s.strip()
             if len(s)<15:continue
-            k=re.sub(r'[A-Za-z0-9.,·%()\-/ ]+','#',s);S[rel].append((k,len(s)));ex.setdefault(k,s)
+            s0=s
+            for a,b in (('와(과)','와'),('은(는)','은'),('이(가)','이'),('을(를)','을'),('(으)로','로')):s0=s0.replace(a,b)   # 2026-12-25: 조사를 받침에 맞게 고른 뒤에도 틀 문장 판정이 같도록(조사만 달라진 문장을 다른 문장으로 세지 않음)
+            k=re.sub(r'[A-Za-z0-9.,·%()\-/ ]+','#',s0)
+            for a,b in (('과','와'),('는','은'),('가','이'),('를','을'),('으로','로')):k=re.sub('#'+a+'(?=#|$)','#'+b,k)
+            S[rel].append((k,len(s)));ex.setdefault(k,s)
         for k in {k for k,_ in S[rel]}:cnt[k]+=1
 G=collections.defaultdict(list)
 for r,L in S.items():

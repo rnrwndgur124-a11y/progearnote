@@ -36,8 +36,8 @@ def story(B, p):
     m = p['gear'].get('mouse', {}).get('full'); ms = B.MSPEC.get(SK(m or ''))
     if ms and ms.get('g') and len(D['w']) >= 60:
         lt = sum(x < ms['g'] for x in D['w']) / len(D['w']) * 100; mw = D['w'][len(D['w']) // 2]
-        if lt >= 85: F.append((2.2 + (lt - 85) / 20, 'w', f"<b>무거운 마우스를 씁니다.</b> {B.glink(m)}은(는) 공식 무게 {ms['g']:g}g으로, 무게를 아는 {g} 프로 {len(D['w']):,}명 중 {lt:.0f}%가 더 가벼운 마우스를 씁니다(중앙값 {mw:g}g)."))
-        elif lt <= 15: F.append((2.2 + (15 - lt) / 20, 'w', f"<b>가벼운 마우스를 고른 쪽입니다.</b> {B.glink(m)}은(는) 공식 무게 {ms['g']:g}g이고, 이보다 가벼운 마우스를 쓰는 {g} 프로는 {lt:.0f}%입니다(중앙값 {mw:g}g)."))
+        if lt >= 85: F.append((2.2 + (lt - 85) / 20, 'w', f"<b>무거운 마우스를 씁니다.</b> {B.glink(m)}{B.jo(m, '은')} 공식 무게 {ms['g']:g}g으로, 무게를 아는 {g} 프로 {len(D['w']):,}명 중 {lt:.0f}%가 더 가벼운 마우스를 씁니다(중앙값 {mw:g}g)."))
+        elif lt <= 15: F.append((2.2 + (15 - lt) / 20, 'w', f"<b>가벼운 마우스를 고른 쪽입니다.</b> {B.glink(m)}{B.jo(m, '은')} 공식 무게 {ms['g']:g}g이고, 이보다 가벼운 마우스를 쓰는 {g} 프로는 {lt:.0f}%입니다(중앙값 {mw:g}g)."))
     rare = []; pop = []
     for k, _ in B.SLOTS:
         f = p['gear'].get(k, {}).get('full'); c, n, rk = D['gear'][k]
@@ -47,8 +47,8 @@ def story(B, p):
         if rk.get(B.norm(f)) == 1: pop.append((k, f, v / n * 100))
     if rare:
         rare.sort(key=lambda t: t[0]); v, k, f, n = rare[0]
-        F.append((2.6 - v / 5, 'rare', f"<b>{B.SLOT_KO[k]}는 흔치 않은 선택입니다.</b>" .replace('셋는', '셋은').replace('스는', '스는') + f" {B.glink(f)}을(를) 쓰는 {g} 프로는 {n:,}명 중 {v}명" + ("으로, 우리 기록에서는 이 선수뿐입니다." if v == 1 else "뿐입니다.") + (f" {B.SLOT_KO[rare[1][1]]}({B.glink(rare[1][2])})도 {rare[1][0]}명만 씁니다." if len(rare) > 1 else '')))
-    if len(pop) >= 3: F.append((1.6 + len(pop) / 4, 'pop', f"<b>가장 많이 쓰는 제품을 골라 모은 구성입니다.</b> " + ', '.join(f"{B.SLOT_KO[k]} {B.glink(f)}({x:.0f}%)" for k, f, x in pop) + f"이(가) 모두 {g} 프로 사용 1위입니다. 무난한 조합을 찾는다면 참고하기 좋습니다."))
+        F.append((2.6 - v / 5, 'rare', f"<b>{B.SLOT_KO[k]}는 흔치 않은 선택입니다.</b>" .replace('셋는', '셋은').replace('스는', '스는') + f" {B.glink(f)}{B.jo(f, '을')} 쓰는 {g} 프로는 {n:,}명 중 {v}명" + ("으로, 우리 기록에서는 이 선수뿐입니다." if v == 1 else "뿐입니다.") + (f" {B.SLOT_KO[rare[1][1]]}({B.glink(rare[1][2])})도 {rare[1][0]}명만 씁니다." if len(rare) > 1 else '')))
+    if len(pop) >= 3: F.append((1.6 + len(pop) / 4, 'pop', f"<b>가장 많이 쓰는 제품을 골라 모은 구성입니다.</b> " + ', '.join(f"{B.SLOT_KO[k]} {B.glink(f)}({x:.0f}%)" for k, f, x in pop) + f"{B.jo(pop[-1][1], '이')} 모두 {g} 프로 사용 1위입니다. 무난한 조합을 찾는다면 참고하기 좋습니다."))
     br = collections.Counter(x['full'].split()[0].lower() for x in p['gear'].values() if x.get('full'))
     if br and br.most_common(1)[0][1] >= 4:
         b, v = br.most_common(1)[0]; nm = next(x['full'].split()[0] for x in p['gear'].values() if x['full'].lower().startswith(b))
@@ -63,11 +63,11 @@ def story(B, p):
             if len(same) >= 2 and len(same) / len(a) >= .5 and (not best or len(same) > best[0]): best = (len(same), len(a), k, f, same)
         if best:
             v, n, k, f, same = best
-            F.append((2.0 + v / 10, 'team', f"<b>팀 동료와 같은 {B.SLOT_KO[k]}입니다.</b> 기록이 있는 {E(p['team'])} 동료 {n}명 중 {v}명({', '.join(E(q['id']) for q in same[:4])})도 {B.glink(f)}을(를) 씁니다."))
+            F.append((2.0 + v / 10, 'team', f"<b>팀 동료와 같은 {B.SLOT_KO[k]}입니다.</b> 기록이 있는 {E(p['team'])} 동료 {n}명 중 {v}명({', '.join(E(q['id']) for q in same[:4])})도 {B.glink(f)}{B.jo(f, '을')} 씁니다."))
         ed = [q for q in tm if (q.get('set') or {}).get('edpi')]
         if e and len(ed) >= 2:
             ab = sum(q['set']['edpi'] < e for q in ed)
-            if ab in (0, len(ed)): F.append((1.9, 'tsens', f"<b>팀에서 감도가 가장 {'낮습니다' if ab == 0 else '높습니다'}.</b> 감도 기록이 있는 {E(p['team'])} 동료 {len(ed)}명은 eDPI {min(q['set']['edpi'] for q in ed):g}~{max(q['set']['edpi'] for q in ed):g}이고, {me}은(는) {e:g}입니다."))
+            if ab in (0, len(ed)): F.append((1.9, 'tsens', f"<b>팀에서 감도가 가장 {'낮습니다' if ab == 0 else '높습니다'}.</b> 감도 기록이 있는 {E(p['team'])} 동료 {len(ed)}명은 eDPI {min(q['set']['edpi'] for q in ed):g}~{max(q['set']['edpi'] for q in ed):g}이고, {me}{B.jo(me, '은')} {e:g}입니다."))
     hz = re.match(r'\d+', str(p.get('refresh') or '')); T = sum(D['hz'].values())
     if hz and T >= 80:
         h = int(hz.group(0)); up = sum(v for x, v in D['hz'].items() if x >= h) / T * 100

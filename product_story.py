@@ -39,7 +39,7 @@ def story(B, x, ps, l):
     # 2026-12-23 12시: 제품이 기록에 나타나기 전 해(0.0%, 0/N명) 줄은 정보가 없어 표에서 뺀다(240쪽에 같은 줄이 반복되던 것). 남는 해가 2개 미만이면 그대로 둔다.
     show = [y for y in ys if y >= first] if len([y for y in ys if y >= first]) >= 2 else ys
     bars = ''.join(f"<div style='display:grid;grid-template-columns:46px 1fr 118px;gap:10px;align-items:center;margin:7px 0'><span class='mut'>{y}</span><span style='background:var(--ln);border-radius:6px;height:14px;overflow:hidden'><i style='display:block;height:14px;border-radius:6px;background:var(--tx);width:{max(sh[y] / mx * 100, 1 if c[y] else 0):.0f}%'></i></span><span style='font-size:14px'><b>{sh[y]:.1f}%</b> <span class='mut'>({c[y]}/{T[y]}명)</span></span></div>" for y in show)
-    out.append(f"<p>{l} 기록이 있는 프로를 확인된 해별로 나눠, 그해 사람들 가운데 {name}을(를) 쓴 비율을 구했습니다. <b>{E(head)}.</b></p>{bars}")
+    out.append(f"<p>{l} 기록이 있는 프로를 확인된 해별로 나눠, 그해 사람들 가운데 {name}{B.jo(name, '을')} 쓴 비율을 구했습니다. <b>{E(head)}.</b></p>{bars}")
     # 자리를 이어받은 제품
     older = [y for y in ys if y <= pk][-1:]
     gain = []
@@ -49,7 +49,7 @@ def story(B, x, ps, l):
         if N[last][n] + N[prev][n] >= 10: gain.append((a - b, a, b, n))
     gain.sort(reverse=True)
     if tag == 'down' and gain and gain[0][0] > 1:
-        out.append(f"<p>같은 기간에 비중이 가장 많이 늘어난 {J(l, '은', '는')} " + ', '.join(f"{B.glink(nm[n])}({b:.1f}% → {a:.1f}%)" for d, a, b, n in gain[:3] if d > 1) + f"입니다. {name}을(를) 새로 사려는 분은 이 제품들과 값을 비교해 보세요. 다만 같은 사람이 옮겨 갔다는 뜻은 아니고, 해마다 확인된 사람이 다릅니다.</p>")
+        out.append(f"<p>같은 기간에 비중이 가장 많이 늘어난 {J(l, '은', '는')} " + ', '.join(f"{B.glink(nm[n])}({b:.1f}% → {a:.1f}%)" for d, a, b, n in gain[:3] if d > 1) + f"입니다. {name}{B.jo(name, '을')} 새로 사려는 분은 이 제품들과 값을 비교해 보세요. 다만 같은 사람이 옮겨 갔다는 뜻은 아니고, 해마다 확인된 사람이 다릅니다.</p>")
     elif tag in ('new', 'up'):
         los = sorted((((N[last][n] + N[prev][n]) / (T[last] + T[prev]) * 100 - N[ys[0]][n] / T[ys[0]] * 100), n) for n in N[ys[0]] if n != me and N[ys[0]][n] >= 20)[:2]
         if los and los[0][0] < -2: out.append(f"<p>반대로 {ys[0]}년과 비교해 비중이 가장 줄어든 {J(l, '은', '는')} " + ', '.join(f"{B.glink(nm[n])}({d:+.1f}%p)" for d, n in los if d < -2) + "입니다.</p>")
