@@ -8686,5 +8686,377 @@
     "url": "https://www.t3.com/tech/monitors/sony-inzone-m10s-ii-review"
    }
   ]
+ },
+ "logitech-g703": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "로지텍 공식 페이지(호주)는 지금 파는 판을 <b>G703 LIGHTSPEED HERO</b>로 소개합니다. 센서는 HERO 25K(100~25,600 DPI, 400 IPS 이상), 버튼 6개, 파워플레이 무선 충전 패드 호환(패드는 따로 판매)이고 값은 199.95호주달러입니다. 배터리 시간과 무게는 이 페이지에 적혀 있지 않습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "무게는 출처마다 다릅니다. 테크레이더(2025-04-02)는 <b>95g</b>에 10g 추를 더할 수 있다고 했고, 프로세팅스(2019-04-17 원판 리뷰)는 105g으로 적었습니다. 추를 넣는 바닥 칸은 파워플레이 모듈 자리와 같아서, 파워플레이로 충전하려면 추를 빼야 합니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "두 리뷰 모두 충전 단자를 <b>마이크로 USB</b>로 적었고 폴링은 최대 1,000Hz입니다. 배터리는 테크레이더가 로지텍 표기 '35시간, 조명을 끄면 60시간'을 옮기며 며칠 쓰고 약 15% 줄었다고 했고, 프로세팅스는 원판에서 조명을 켜면 24시간 조금 못 되게, 끄면 약 30시간이었다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "평가는 둘 다 5점 만점에 3점대입니다. 테크레이더는 3점을 주며 만듦새와 '케이블을 꽂는 구조'를 장점으로, <b>오른쪽으로 기운 모양과 불룩한 오른쪽 앞부분</b>이 손에 안 맞았다는 점, 너무 쉽게 넘어가는 휠, 경쾌하지 않은 클릭을 단점으로 꼽았습니다. 프로세팅스는 3.5점으로 센서·무선 연결·버튼은 칭찬했지만 '조금 무겁고 다루기 어렵다', 뒤쪽 혹 때문에 사람에 따라 쥐기 어색하다고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'Logitech G703'으로 적힌 기록은 [[AC]]명이고, 'G703 HERO'처럼 판을 적은 기록이 따로 [[AC:Logitech G703 HERO|Logitech G703h|Logitech G703 Hero Wireless|Logitech G703 Wireless|Logitech G G703 LIGHTSPEED]]명 더 있습니다. 게임별로는 CS [[AGC:cs]] · 오버워치 [[AGC:ow]] · 발로란트 [[AGC:val]] · 에이펙스 [[AGC:apex]]명입니다.",
+   "마우스 기록 가운데 비율은 2018년 [[Y:2018]]%가 가장 높았고 2020년 [[Y:2020]]% → 2023년 [[Y:2023]]% → 2025년 [[Y:2025]]%로 내려왔습니다. [[since]] 이후 확인은 [[C]]명(워크래프트 3 선수 둘)뿐입니다. 대신 감도 페이지의 '10만 원 이하 중 1위' 카드는 전체 기록으로 세기 때문에 이 마우스가 자주 나옵니다([[today]] 집계)."
+  ],
+  "skip": [
+   "대칭형이나 작은 마우스가 손에 맞는다면: 테크레이더가 가장 크게 꼽은 단점이 기운 모양이었습니다. 같은 HERO 계열 대칭형 <a href='/gear/logitech-g305/'>G305</a>는 건전지식입니다.",
+   "가벼운 무선이 목표라면: 95~105g입니다. 최근 2년 마우스 기록 1위권 <a href='/gear/logitech-g-pro-x-superlight/'>PRO X SUPERLIGHT</a>는 무게가 이보다 훨씬 가볍습니다.",
+   "USB-C 충전이나 4,000Hz 이상 폴링이 필요하면: 두 리뷰 모두 마이크로 USB·최대 1,000Hz로 적었습니다."
+  ],
+  "src": [
+   {
+    "date": "2025-04-02",
+    "outlet": "TechRadar",
+    "title": "The Logitech G703 Lightspeed is a competent gaming mouse, but I couldn't get on with its shape (Lewis Maddison)",
+    "url": "https://www.techradar.com/computing/mice/the-logitech-g703-lightspeed-is-a-competent-gaming-mouse-but-i-couldnt-get-on-with-its-shape"
+   },
+   {
+    "date": "2019-04-17",
+    "outlet": "ProSettings",
+    "title": "Logitech G703 Review (Lars)",
+    "url": "https://prosettings.net/reviews/logitech-g703/"
+   },
+   {
+    "date": "2026-12-25 확인",
+    "outlet": "Logitech G (호주 공식)",
+    "title": "G703 LIGHTSPEED Wireless Gaming Mouse",
+    "url": "https://www.logitechg.com/en-au/products/gaming-mice/g703-hero-wireless-gaming-mouse.html"
+   }
+  ]
+ },
+ "logitech-g305": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "충전식이 아니라 <b>AA 건전지 한 개</b>로 움직입니다. 로지텍 표기는 건전지 하나로 최대 250시간이고, 테크레이더(2021-11-09)는 하루 네 시간쯤 게임하면 한 알에 약 두 달이라고 계산했습니다. 남은 양은 15%가 되면 불빛으로 알려 줍니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "톰스하드웨어(2020-09-23) 사양표는 HERO 센서 최대 12,000 CPI, 1,000Hz, 버튼 6개, <b>116.6×62.2×38.2mm · 99g</b>입니다. 모양은 좌우 대칭이지만 옆 버튼이 왼쪽에만 있어 오른손용이라고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "세 리뷰가 같은 점을 지적했습니다. 톰스하드웨어는 '비슷한 값의 경쟁 제품은 충전식'이라는 점과 큰 손에는 작다는 점, 테크레이더는 블루투스가 없고 DPI 시프트 기능이 짜증스럽다는 점, 톰스가이드(2024-09-13)는 유선 USB·블루투스 연결이 모두 없는 점을 들어 '<b>훌륭한 저가 마우스가 될 수 있었던 기회를 놓쳤다</b>'고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "좋은 점도 같은 쪽입니다. 테크레이더는 '싼 무선 게이밍 마우스치고 성능이 환상적'이라 했고, 톰스가이드는 HERO 센서를 '흠잡을 데 없다'고 했습니다. 값은 출시가 59.99달러에서 리뷰 시점마다 30~40달러대 할인으로 내려와 있었습니다(톰스가이드 당시 39달러).",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "기록은 [[AC]]명으로 에이펙스 [[AGC:apex]] · 오버워치 [[AGC:ow]] · CS [[AGC:cs]] · osu! [[AGC:osu]] · 발로란트 [[AGC:val]]명입니다. 한 게임에 몰리지 않고 여러 게임에 흩어진 것이 G703(CS가 절반 가까이)과 다른 점입니다.",
+   "마우스 기록 비율은 2019년 [[Y:2019]]%가 가장 높았고 2021년부터는 1%를 넘은 해가 없습니다(2021년 [[Y:2021]]%, 2024년 [[Y:2024]]%). [[since]] 이후 확인은 [[C]]명(osu! 선수)입니다. 국내 상품명 '로지텍 G304'로 적힌 기록은 따로 [[AC:Logitech G304]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "손이 크다면: 세 리뷰 모두 작거나 좁다고 했습니다.",
+   "충전식·유선 겸용이 필요하면: 건전지 전용이고 유선으로 쓸 수 없습니다(톰스가이드).",
+   "쿠팡에서 살 때: 이 페이지와 이어진 쿠팡 상품 이름은 'G304 LIGHTSPEED … 벌크 (G305)'입니다. 벌크(간이 포장) 상품인지, 같은 사이트의 <a href='/gear/logitech-g304/'>G304</a> 페이지 값과 비교해 보세요."
+  ],
+  "src": [
+   {
+    "date": "2020-09-23",
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G305 Lightspeed Review: A Wireless Mouse for a G (Junae Benne)",
+    "url": "https://www.tomshardware.com/uk/reviews/logitech-g305-lightspeed"
+   },
+   {
+    "date": "2021-11-09",
+    "outlet": "TechRadar",
+    "title": "Logitech G305 Lightspeed Wireless review (Michelle Rae Uy)",
+    "url": "https://www.techradar.com/reviews/logitech-g305-lightspeed-wireless"
+   },
+   {
+    "date": "2024-09-13",
+    "outlet": "Tom's Guide",
+    "title": "Logitech G305 Lightspeed review: So close to greatness (Eve Butt)",
+    "url": "https://www.tomsguide.com/computing/peripherals/Logitech-G305-Lightspeed-review"
+   }
+  ]
+ },
+ "beyerdynamic-dt-990-pro": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "게이밍 헤드셋이 아니라 <b>오픈형 스튜디오 헤드폰</b>입니다. 마이크가 없고, 베이어다이나믹 공식 페이지는 80옴·250옴 두 가지를 팔며 무게는 케이블 빼고 250g, 재생 범위 5Hz~35kHz, 이어패드는 벨루어로 교체할 수 있다고 적었습니다. 공식 페이지 표시가는 169유로(할인 159유로)입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "케이블은 떼어 낼 수 없습니다. 뮤직레이더(2022-03-02)는 왼쪽 컵에 붙은 3m 꼬인 케이블이라고 했고, 공식 페이지는 사양표에 '곧은 케이블'을, 선택 항목에는 '80옴 곧은 케이블 · 250옴 꼬인 케이블'을 적어 한 페이지 안에서도 표기가 다릅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "헤드폰닷컴(2020-05-27, 250옴 리뷰)은 '<b>앰프가 반드시 필요하다</b>'고 했고, 뮤직레이더도 휴대폰·태블릿으로는 힘이 부족했다며 앰프를 단점으로 들었습니다. 공식 페이지에는 앰프가 필요하다는 말이 없습니다. 뮤직레이더는 250옴만 판다고 적었지만 지금 공식 페이지에는 80옴이 있습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "소리 평가는 좋은 점과 나쁜 점이 뚜렷합니다. 헤드폰닷컴은 넓은 공간감과 정확한 위치감이 경쟁 FPS에 잘 맞고 발소리·총소리를 잘 가려낸다고 하면서도 '<b>고음이 너무 많고 찌른다</b>'(6k·8.5k·13k 봉우리), EQ 없이는 듣기 힘들다고 했습니다. 뮤직레이더는 착용감과 입체감을 칭찬했지만 중고음이 조금 쏘고, 오픈형이라 시끄러운 카페 소리를 거의 막지 못했다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'DT 990 Pro'로 적힌 기록은 [[AC]]명이고 로켓리그 [[AGC:rl]] · 레인보우 식스 [[AGC:r6]] · 에이펙스 [[AGC:apex]] · 오버워치 [[AGC:ow]]명입니다. 다른 제품과 달리 CS·발로란트보다 <b>로켓리그</b> 기록이 가장 많습니다. 'Pro'를 뺀 'DT 990' 표기 [[AC:beyerdynamic DT 990|Beyerdynamics DT990]]명, 윗급 <a href='/gear/beyerdynamic-dt-1990-pro/'>DT 1990 PRO</a> [[AC:beyerdynamic DT 1990 PRO]]명은 따로 셉니다.",
+   "헤드셋 기록 비율은 2019년 [[Y:2019]]% → 2022년 [[Y:2022]]% → 2025년 [[Y:2025]]%입니다. [[since]] 이후 확인은 [[C]]명(헤드셋 [[N]]명 중 [[R]]위)이고, 같은 회사 밀폐형 <a href='/gear/beyerdynamic-dt-770-pro/'>DT 770 Pro</a>는 같은 기간 [[C:Beyerdynamic DT 770 Pro]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "음성 채팅 마이크가 같이 필요하면: 마이크가 없어서 따로 사야 합니다. 공식 페이지는 마이크와 같이 쓸 때 소리가 새어 들어갈 수 있어 밀폐형을 권합니다(같은 회사 <a href='/gear/beyerdynamic-dt-770-pro/'>DT 770 Pro</a>).",
+   "휴대폰·노트북 단자에 바로 꽂아 쓸 생각이면: 두 리뷰가 250옴에는 앰프가 필요하다고 했습니다. 공식 페이지의 80옴 판이 있는지 상품 옵션을 확인하세요.",
+   "고음에 예민하다면: 헤드폰닷컴이 가장 크게 지적한 점입니다. 같은 오픈형 <a href='/gear/sennheiser-hd-560s/'>젠하이저 HD 560S</a>와 비교해 보세요.",
+   "조용한 곳이 아니라면: 오픈형이라 밖의 소리가 들어오고 소리도 샙니다."
+  ],
+  "src": [
+   {
+    "date": "2020-05-27",
+    "outlet": "Headphones.com",
+    "title": "Beyerdynamic DT-990 Pro (250 ohm) Review - Budget gaming headphones?",
+    "url": "https://headphones.com/blogs/reviews/beyerdynamic-dt-990-pro-250-ohm-review-budget-gaming-headphones"
+   },
+   {
+    "date": "2022-03-02",
+    "outlet": "MusicRadar",
+    "title": "Beyerdynamic DT 990 PRO review (Dave Clews)",
+    "url": "https://www.musicradar.com/reviews/beyerdynamic-dt-990-pro-review"
+   },
+   {
+    "date": "2026-12-25 확인",
+    "outlet": "beyerdynamic (공식)",
+    "title": "DT 990 PRO",
+    "url": "https://global.beyerdynamic.com/p/dt-990-pro"
+   }
+  ]
+ },
+ "hyperx-alloy-origins-core": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "풀사이즈 <a href='/gear/hyperx-alloy-origins/'>Alloy Origins</a>에서 숫자패드를 뺀 <b>텐키리스(87키)</b>입니다. 메이크유즈오브(2021-02-23)는 값 89달러, 항공기용 알루미늄 틀, 떼어 낼 수 있는 USB-C 케이블, 무게 약 900g, 보증 2년으로 적었습니다. 트윅타운도 89.99달러·900g·약 1.8m(6피트 가까이) 꼰 케이블이라고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "스위치는 하이퍼엑스 레드(리니어)와 아쿠아(택타일) 두 가지로 나왔습니다. 프로세팅스(2020-10-28)는 작동점 1.8mm·총 이동 3.8mm라고 했고, 트윅타운은 아쿠아가 표기 45g보다 <b>60g 가까이 무겁게 느껴졌다</b>고 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "점수는 엇갈립니다. 메이크유즈오브 9.8/10, 트윅타운 100%였지만 프로세팅스는 5점 만점에 3.5점을 줬습니다. 세 곳 모두 '튼튼하다'(트윅타운 '탱크처럼 만들었다')는 데는 같았고, 프로세팅스는 레드 스위치를 '정말 좋은 리니어'라고 하면서 <b>ABS 키캡이 아쉽다</b>(PBT가 낫다)를 유일한 단점으로 들었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "메이크유즈오브의 단점은 NGENUITY 소프트웨어가 급하게 만든 느낌(당시 베타, 윈도우 전용)이고 무선이 없다는 점, 트윅타운은 매크로 메뉴 선택지가 적다는 점입니다. 프로세팅스는 소프트웨어를 깔지 않아도 키보드는 잘 동작한다고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "기록은 [[AC]]명이고 CS [[AGC:cs]] · 발로란트 [[AGC:val]] · 레인보우 식스 [[AGC:r6]] · osu! [[AGC:osu]]명으로 CS가 절반을 넘습니다. 키보드 기록 비율은 2021년 [[Y:2021]]%, 2023년 [[Y:2023]]%로 두 번 올랐다가 2025년 [[Y:2025]]%로 줄었습니다.",
+   "[[since]] 이후 확인은 [[C]]명(키보드 [[N]]명 중 [[R]]위)입니다. 같은 하이퍼엑스 풀사이즈 Alloy Origins는 전체 [[AC:HyperX Alloy Origins]]명, 이보다 오래된 <a href='/gear/hyperx-alloy-fps-pro/'>Alloy FPS Pro</a>는 [[AC:HyperX Alloy FPS Pro]]명입니다. 최근 2년 CS 키보드 기록 [[GN:cs]]명 가운데 이 키보드는 [[GC:cs]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "무선이 필요하면: 케이블로만 씁니다(메이크유즈오브).",
+   "키캡 감촉을 따진다면: 프로세팅스가 ABS 키캡을 단점으로 꼽았습니다. PBT로 바꿀 계획까지 값에 넣어 보세요.",
+   "래피드 트리거 같은 자석식 기능을 원하면: 일반 기계식 스위치입니다. 최근 2년 CS 1위권인 <a href='/gear/logitech-pro-x-tkl-rapid/'>PRO X TKL RAPID</a>와 비교해 보세요.",
+   "숫자패드가 필요하면: 같은 계열 풀사이즈 <a href='/gear/hyperx-alloy-origins/'>Alloy Origins</a>가 있습니다."
+  ],
+  "src": [
+   {
+    "date": "2021-02-23",
+    "outlet": "MakeUseOf",
+    "title": "HyperX Alloy Origins Core review (Matt L. Hall)",
+    "url": "https://www.makeuseof.com/hyperx-alloy-origins-core-review/"
+   },
+   {
+    "date": "날짜 표시 없음",
+    "outlet": "TweakTown",
+    "title": "HyperX Alloy Origins Core Mechanical Gaming Keyboard Review",
+    "url": "https://www.tweaktown.com/reviews/9543/hyperx-alloy-origins-core-mechanical-gaming-keyboard/index.html"
+   },
+   {
+    "date": "2020-10-28",
+    "outlet": "ProSettings",
+    "title": "HyperX Alloy Origins Core Review (Lars)",
+    "url": "https://prosettings.net/reviews/hyperx-alloy-origins-core/"
+   }
+  ]
+ },
+ "razer-viper-ultimate": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "2019년 가을에 나온 바이퍼의 무선판입니다. 윈도우센트럴(2019-10-29)은 <b>74g</b>, 포커스+ 광학 센서 20,000 DPI, 광학 마우스 스위치, 버튼 8개, 배터리 70시간(레이저 표기), 충전 독이 상자에 들어 있다고 적었고, 유선 바이퍼보다 5g만 무거워졌다고 했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "충전은 독 말고 <b>마이크로 USB</b> 케이블로도 됩니다. 윈도우센트럴은 'USB-C가 아니라 아쉽다'고 했습니다. PC게이머(2019-11-07)는 격하게 게임할 때 한 시간에 2~3%쯤 줄어 대략 35~50시간으로 봤습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "PC게이머는 89점을 주고 '20K 센서는 본 것 가운데 최고', 가볍고 잘 잡히는 표면, 좌우 대칭을 장점으로 들었지만 <b>왼쪽·오른쪽 클릭이 조금 가볍고 허술하게 느껴진다</b>, 비싸다(150달러·150파운드), 경쟁 제품보다 프로그래밍 버튼이 적다를 단점으로 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어(2019-12-07)는 기술과 성능은 인상적이지만 작고 가벼운 몸체 때문에 <b>클로 그립에 가장 잘 맞는다</b>고 결론 냈습니다. 윈도우센트럴은 '유선 바이퍼와 성능 차이를 못 느꼈다'며 단점으로 일반 바이퍼보다 꽤 비싸다는 점 하나만 들었습니다.",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "기록은 [[AC]]명으로 전체 마우스 순위 [[AR]]위입니다. 게임별로는 발로란트 [[AGC:val]] · 에이펙스 [[AGC:apex]] · CS [[AGC:cs]] · 레인보우 식스 [[AGC:r6]] · 에이지 오브 엠파이어 [[AGC:aoe]]명으로 고르게 퍼져 있습니다.",
+   "마우스 기록 비율은 2020년 [[Y:2020]]% · 2021년 [[Y:2021]]% · 2022년 [[Y:2022]]%로 3년 동안 비슷하게 유지되다 2023년 [[Y:2023]]%로 떨어졌습니다. 같은 시기 후속 <a href='/gear/razer-viper-v2-pro/'>바이퍼 V2 프로</a>는 2022년 [[Y:2022:Razer Viper V2 Pro]]% → 2023년 [[Y:2023:Razer Viper V2 Pro]]% → 2024년 [[Y:2024:Razer Viper V2 Pro]]%로 늘었습니다. [[since]] 이후 확인은 [[C]]명이고, 같은 기간 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>는 [[C:Razer Viper V3 Pro]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "손이 크거나 팜 그립이라면: 톰스하드웨어는 클로 그립에 가장 맞는다고 했습니다.",
+   "지금 새로 산다면: 이 페이지에는 쿠팡에서 같은 판이 확인된 상품이 없습니다. 같은 계열 후속 <a href='/gear/razer-viper-v2-pro/'>바이퍼 V2 프로</a>나 <a href='/gear/razer-viper-v3-pro/'>V3 프로</a>를 보세요.",
+   "클릭감을 중요하게 본다면: PC게이머가 좌우 클릭이 허술하게 느껴진다고 했습니다."
+  ],
+  "src": [
+   {
+    "date": "2019-11-07",
+    "outlet": "PC Gamer",
+    "title": "Razer Viper Ultimate wireless gaming mouse review (Samuel Horti)",
+    "url": "https://www.pcgamer.com/uk/razer-viper-ultimate-wireless-gaming-mouse-review/"
+   },
+   {
+    "date": "2019-12-07",
+    "outlet": "Tom's Hardware",
+    "title": "Razer Viper Ultimate Review: Best for Claw Grippers (Nate Rand)",
+    "url": "https://www.tomshardware.com/uk/reviews/razer-viper-ultimate-wireless-gaming-mouse"
+   },
+   {
+    "date": "2019-10-29",
+    "outlet": "Windows Central",
+    "title": "Razer Viper Ultimate review (Richard Devine)",
+    "url": "https://www.windowscentral.com/razer-viper-ultimate-review"
+   }
+  ]
+ },
+ "razer-huntsman-v2-tkl": {
+  "checked": "2026-12-25",
+  "facts": [
+   [
+    "광학 스위치 텐키리스로 <b>리니어(레드)와 클릭(퍼플)</b> 두 가지로 나왔습니다. 톰스하드웨어(2021-10-25)는 작동점 1.5mm·45g, 8,000Hz 폴링, 이중사출 PBT 키캡, 떼어 낼 수 있는 USB-C 꼰 케이블, 인조가죽 손목 받침을 적었고, 값은 160달러로 전 세대보다 30달러 비싸다고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어 제목이 '<b>클릭 버전은 건너뛰어라</b>'입니다. 퍼플 스위치로 써 보니 안쪽 흡음 폼이 있는데도 통 울림과 스태빌라이저 잡음이 남아 옆방 동생에게 시끄럽다는 말을 들었다고 했습니다. 레드로 써 본 테크레이더(2022-04-05)는 반대로 '광학 키보드치고 조용하다'고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "8,000Hz 폴링은 두 리뷰가 다르게 봤습니다. 테크레이더는 '믿을 수 없이 빠른 성능'을 장점 첫머리에 두었고, 톰스하드웨어는 '꼭 필요하다기보다 눈길 끄는 기능에 가깝다'고 했습니다. 레이저 공식 페이지는 이 라인을 회사에서 가장 빠른 게이밍 키보드라고 소개합니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "공통 단점은 <b>전용 미디어 키가 없다</b>는 것입니다(Fn 조합으로 대신함). 톰스하드웨어는 손목 받침이 자석식이 아니라는 점, 테크레이더는 매크로 설정이 번거롭고 작은 크기에 비해 비싸며(160달러·160파운드·260호주달러) LED 상태 표시가 없다는 점을 더했습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'Huntsman V2 TKL'과 'Huntsman V2 Tenkeyless'는 같은 제품이라 합치면 [[AC:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]명입니다(이 페이지 제목 표기 [[AC]]명). 풀사이즈 'Huntsman V2'로 적힌 기록 [[AC:Razer Huntsman V2]]명은 따로 셉니다. 합친 기록은 CS [[AGC:cs:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]] · 발로란트 [[AGC:val:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]명입니다.",
+   "두 표기를 합친 기준으로 키보드 기록 비율은 2022년 [[Y:2022:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]% · 2024년 [[Y:2024:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]%에서 2025년 [[Y:2025:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]%로 줄었습니다. 같은 기준으로 [[since]] 이후 확인은 [[C:Razer Huntsman V2 TKL|Razer Huntsman V2 Tenkeyless]]명이고 한국 오버워치 Spectra 기록이 있습니다. 같은 회사 후속 <a href='/gear/razer-huntsman-v3-pro-tkl/'>Huntsman V3 Pro TKL</a>은 같은 기간 [[C:Razer Huntsman V3 Pro TKL]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "밤에 쓰거나 같이 사는 사람이 있다면: 클릭(퍼플) 대신 리니어(레드)인지 상품 옵션을 확인하세요. 톰스하드웨어가 가장 크게 지적한 점입니다.",
+   "래피드 트리거(작동점 조절)를 원하면: 이 키보드는 고정 작동점 광학 스위치입니다. 값이 비슷한 후속 <a href='/gear/razer-huntsman-v3-pro-tkl/'>Huntsman V3 Pro TKL</a>과 비교해 보세요.",
+   "볼륨 휠·미디어 키를 자주 쓰면: 두 리뷰 모두 전용 미디어 키가 없다고 했습니다."
+  ],
+  "src": [
+   {
+    "date": "2021-10-25",
+    "outlet": "Tom's Hardware",
+    "title": "Razer Huntsman V2 TKL Review: Skip the Clicky Version (Myles Goldman)",
+    "url": "https://www.tomshardware.com/reviews/razer-huntsman-v2-tkl"
+   },
+   {
+    "date": "2022-04-05",
+    "outlet": "TechRadar",
+    "title": "Razer Huntsman V2 TKL review: Flagship performance in a tiny package (Michelle Rae Uy)",
+    "url": "https://www.techradar.com/reviews/razer-huntsman-v2-tkl"
+   },
+   {
+    "date": "2026-12-25 확인",
+    "outlet": "Razer (호주 공식)",
+    "title": "Razer Huntsman V2 Tenkeyless",
+    "url": "https://www.razer.com/au-en/store/razer-huntsman-v2-tenkeyless"
+   }
+  ]
  }
 }
