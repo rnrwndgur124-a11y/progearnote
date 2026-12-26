@@ -72,3 +72,7 @@ for t, v in list(dup.items())[:10]: print('  dup', t, v[:3])
 for u, v in list(broken.items())[:15]: print('  broken', u, v)
 for r, m in raw[:15]: print('  raw', r, m)
 for r, m in mism[:15]: print('  mismatch', r, m)
+
+# ⑨ 디자인 고정 규칙(회장님 지시 2026-12-26: 검정+빨강 테마, 구매 버튼 전부 빨강). '테마 문제'가 0이 아니면 배포하지 않는다.
+import subprocess
+sys.stdout.flush(); subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme_check.py')])
