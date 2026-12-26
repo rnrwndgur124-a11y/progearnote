@@ -49,7 +49,7 @@ def page(B, ps):
         nm = f"<a href='{P[i]['s']}' style='text-decoration:underline'>{E(x[0])}</a>" if P[i]['s'] else E(x[0])
         tot = sum(D[g]['u'][i] for g in GS)
         prow += f"<tr><td>{nm}</td><td class='c'>{x[1]}×{x[2]}cm</td><td class='c'>{x[3]:g}mm</td><td class='c'>{FEEL[x[4]]}</td><td class='c'>{tot}명</td><td>{B.buy(x[7], True) if x[7] else ''}</td></tr>"
-    allr = sum(D[g]['r'] for g in GS); st = 'font-size:17px;padding:9px;border-radius:10px;border:1px solid var(--ln2);background:var(--card,#fff);color:inherit'
+    allr = sum(D[g]['r'] for g in GS); st = 'font-size:17px;padding:9px;border-radius:10px;border:1px solid var(--ln2);background:var(--s2);color:inherit'
     slow = max(GS, key=lambda g: med(D[g]['w'])); fast = min(GS, key=lambda g: med(D[g]['w']))
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{R}">홈</a> / 마우스패드 찾기</div><h1>내 감도에 맞는 마우스패드 찾기</h1>
 <p class="lead on">게임과 DPI, 감도를 넣으면 뒤를 한 번에 돌아보는 데 필요한 <b>가로 폭</b>을 계산하고, 그 폭에 맞는 패드를 골라 드립니다. 패드는 좁으면 아무리 비싸도 불편하니 크기를 먼저, 느낌을 나중에 고르세요.</p></div></section>
