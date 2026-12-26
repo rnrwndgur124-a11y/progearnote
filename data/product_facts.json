@@ -12794,5 +12794,331 @@
     "date": "2025-12-08"
    }
   ]
+ },
+ "logitech-g-mx518": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "2005년 원판을 2019년에 다시 낸 모델입니다. 게임즈레이더(2019-03-07, 앨런 브래들리)에 따르면 원판의 1,800CPI 센서를 로지텍 <b>HERO 16,000CPI</b> 센서로 바꾸고, 버튼 8개와 원판 모양은 거의 그대로 두었습니다. 출시가는 59.99달러, 무게는 101g으로 적었습니다(무게는 이 리뷰 하나에서만 확인).",
+    [
+     1
+    ]
+   ],
+   [
+    "바뀐 겉모습(게임즈레이더): 원판의 금속 질감 무늬 대신 광택 있는 'Nightfall' 마감, 더 잘 잡히는 옆면, 뒤로 옮겨 누르기 쉬워진 DPI 버튼입니다. 안에는 32비트 ARM 프로세서와 프로필 5개를 담는 내장 메모리가 있고 보증은 2년입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "테크파워업 센서 시험: CPI는 100~16,000에서 50 단위로 고르고 폴링은 125·250·500·1,000Hz(기본 1,000Hz)입니다. 흔들림(지터)과 스무딩이 없고 설정값과 실제 CPI 차이도 작았습니다. 다만 클릭 지연은 기준 마우스보다 <b>약 4.2ms 느렸습니다</b>.",
+    [
+     2
+    ]
+   ],
+   [
+    "게임즈레이더는 'HERO 센서 성능, 차분한 디자인, 모든 버튼·CPI 설정 가능'을 장점으로, '손이 큰 사람에게는 조금 좁다'를 단점으로 들었습니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "[[since]] 이후 확인된 [[C]]건은 모두 워크래프트 3 선수(Playing Ducks의 Edo·ReiGn, Spail)입니다. 전체 기간 [[AC]]건 가운데 CS가 [[AGC:cs]]건으로 가장 많지만 2019~2023년 기록이고(kennyS 2022-01 등), 한국 선수 기록은 없습니다.",
+   "우리 기록의 'MX518'·'MX-518' 표기는 2005년 원판과 2019년 재출시판을 나누지 않습니다. 그래서 이 숫자에는 원판을 계속 쓴 선수가 섞여 있을 수 있습니다. 같은 회사 HERO 센서 마우스 <a href='/gear/logitech-g403-hero/'>G403 HERO</a>는 전체 기간 [[AC:Logitech G403 Hero]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "손이 큰 편이라면: 게임즈레이더가 '조금 좁다'를 유일한 단점으로 들었습니다.",
+   "60g대 가벼운 마우스를 찾는다면: 리뷰 표기 101g입니다. 가벼운 쪽은 <a href='/gear/logitech-g-pro-x-superlight/'>G PRO X SUPERLIGHT</a> 같은 모델과 비교해 보세요.",
+   "클릭 반응을 가장 중시한다면: 테크파워업 측정에서 기준 마우스보다 약 4.2ms 늦었습니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 이름이 비슷한 다른 로지텍 마우스가 섞일 수 있으니 상품명이 <b>G MX518</b>인지 확인하세요.",
+  "src": [
+   {
+    "outlet": "GamesRadar+",
+    "title": "Logitech MX518 gaming mouse review (Alan Bradley)",
+    "url": "https://gamesradar.com/logitech-mx518-review",
+    "date": "2019-03-07"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Logitech G MX518 (Legendary) Review — Sensor and Performance",
+    "url": "https://techpowerup.com/review/logitech-g-mx518/5.html",
+    "date": "날짜 표시 확인 못 함, 2026-12-27 확인"
+   }
+  ]
+ },
+ "logitech-g402": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "2014년 8월에 리뷰가 나온 FPS용 유선 마우스입니다. 테크스팟(2014-08-20, 스티븐 월턴)은 <b>90점</b>, PC 게이머(2014-08-22, 데이브 제임스)는 <b>87점</b>을 줬고, 테크스팟은 당시 값을 60달러로 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "이름의 '퓨전 엔진'은 광 센서가 빠른 움직임을 놓칠 때 <b>가속도계·자이로</b>가 움직임을 예측해 메우는 방식입니다(PC 게이머). 로지텍은 '초당 500인치(IPS) 넘는 추적'을 내세우고 버튼 8개·1ms 보고율·DPI 4단계(예: 250~4,000)를 적었습니다. 최대 DPI는 PC 게이머 기준 4,000입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "센서 이름은 출처마다 다릅니다. 테크스팟은 G100s와 같은 AM010 센서로 초속 2.5m를 넘으면 추적에 문제가 있었다고 했고, 로지텍은 'Delta Zero 기술' 광 센서라고만 적었습니다. 같은 부품인지는 확인하지 못했습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "효과에 대한 평은 갈립니다. PC 게이머는 '가장 꾸준히 정확한 FPS 경험 중 하나'라고 했지만, 테크스팟 실측은 낮은 감도 162IPS, 3,000DPI 약 150IPS, 퓨전 엔진을 끄면 140IPS로 차이가 크지 않았고 '최대 추적 속도는 조금 과장일 수 있다'고 적었습니다.",
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    "모양: 테크스팟은 굽은 모양이 G502보다 손에 잘 맞고 가볍게 미끄러진다고 했고(본인은 무게가 좀 있는 쪽을 좋아한다고 덧붙임), 케이블이 G502처럼 꼰 케이블은 아니라고 했습니다. PC 게이머는 길고 가는 몸통에 G502 같은 엄지 받침이 없어 클로 그립에는 아쉽다고 봤습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건이 다섯 게임에 흩어져 있고 에이지 오브 엠파이어가 [[AGC:aoe]]건입니다. 가장 오래된 기록은 2018년(오버워치 KarvaRausku, CS RandomRambo)입니다.",
+   "[[since]] 이후는 마우스 [[N]]건 중 [[C]]건으로, 2025년 1월 워크래프트 3 선수 두 명(RaZZoRMaN·atheistP)과 2025년 7월 CS Missy입니다. 2014년에 나온 마우스가 아직 기록에 남아 있다는 점은 눈에 띄지만, 같은 회사 <a href='/gear/logitech-g502/'>G502</a>(전체 [[AC:Logitech G502]]건)보다 적습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "높은 DPI나 요즘 센서를 원한다면: 최대 4,000DPI인 2014년 설계입니다. 같은 회사 HERO 센서 <a href='/gear/logitech-g403-hero/'>G403 HERO</a>와 비교해 보세요.",
+   "클로 그립으로 엄지를 받치고 싶다면: PC 게이머가 엄지 받침이 없는 점을 아쉬워했습니다.",
+   "꼰(직물) 케이블을 원한다면: 테크스팟 기준 일반 케이블입니다."
+  ],
+  "buynote": "쿠팡에서는 G402 단품이 아니라 <b>마우스패드(MP2)와 묶은 세트</b> 상품으로 조회됩니다(12/26 조회). 옵션 이름을 확인하세요.",
+  "src": [
+   {
+    "outlet": "TechSpot",
+    "title": "Logitech G402 Hyperion Fury Review — Performance & Conclusion (Steven Walton)",
+    "url": "https://www.techspot.com/review/867-logitech-g402-hyperion-fury/page3.html",
+    "date": "2014-08-20"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech G402 Hyperion Fury review (Dave James)",
+    "url": "https://www.pcgamer.com/logitech-g402-hyperion-fury-review",
+    "date": "2014-08-22"
+   },
+   {
+    "outlet": "Logitech (뉴질랜드 공식 스토어)",
+    "title": "G402 Hyperion Fury FPS Gaming Mouse",
+    "url": "https://logitech.com/en-nz/shop/p/g402-hyperion-fury-fps-gaming-mouse",
+    "date": "2026-12-27 확인"
+   }
+  ]
+ },
+ "acer-predator-x25": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "탐스하드웨어(2021-04-26, 크리스천 에벌) 기준 사양: 24.5형 <b>IPS</b>, 1920×1080, <b>360Hz</b>, 엔비디아 G-Sync 모듈(1~360Hz), 제조사 응답속도 0.3ms(GtG), DisplayHDR 400, 2W 스피커 둘, 무게 5.9kg입니다. 받침대는 높이 4.5인치, 기울기 −5~25도, 좌우 20도씩 돌아갑니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "단자: DP 1.4 하나로 360Hz가 되고, <b>HDMI 2.0b 둘은 240Hz까지</b>입니다. USB는 사양표가 업스트림 1·다운스트림 4로 적었는데 본문은 왼쪽 2개·아래 3개로 적어 서로 맞지 않습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "좋은 평: 출고 상태 색이 정확해 따로 보정할 필요가 없고, 움직이는 화면의 선명도와 처리 속도는 '다른 360Hz 모니터와만 견줄 만하다'고 했습니다. 엔비디아 리플렉스 지연 측정 기능도 들어 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "아쉬운 평: 값이 비싸고, 잔상 줄이는 ULMB는 <b>G-Sync를 끄고 240Hz로 낮춰야</b> 쓸 수 있으며, 리플렉스 측정은 맞는 마우스가 있어야 합니다. 색역은 sRGB만이고, 명암비는 아수스 <a href='/gear/asus-rog-swift-pg259qn/'>PG259QN</a>보다 조금 낮다고 했습니다. 400니트는 최대 밝기 모드에서만 나오고 그 밖에는 약 220니트였습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "값: 리뷰 당시 베스트바이 표시가 800달러였고, 결론 페이지는 360Hz 모니터 전반을 700~800달러대로 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건 가운데 레인보우식스가 [[AGC:r6]]건이고, 2021년 기록(Doki·Aqui·Shaiiko, 발로란트 Boaster)이 많습니다. 한국 선수 기록은 없습니다.",
+   "[[since]] 이후 [[C]]건은 사실 <b>한 사람</b>입니다. Anishared 선수의 2026년 4월 기록이 발로란트와 CS2에 똑같이 올라 있어 두 번 셌습니다. 같은 360Hz인 조위 <a href='/gear/zowie-xl2566k/'>XL2566K</a>는 같은 기간 [[C:ZOWIE XL2566K]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "PC가 360fps 가까이 못 낸다면: 그 장점을 다 쓰기 어렵습니다. 240Hz 모니터와 비교해 보세요.",
+   "HDMI로 콘솔·노트북을 연결한다면: HDMI는 240Hz까지입니다.",
+   "360Hz에서 잔상 줄이기(ULMB)를 쓰고 싶다면: 240Hz로 낮추고 G-Sync를 꺼야 합니다.",
+   "사진·영상 작업에 넓은 색역이 필요하면: sRGB만 지원합니다."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Acer Predator X25 360 Hz Monitor Review: Raw Power and Speed for eSports (Christian Eberle)",
+    "url": "https://www.tomshardware.com/reviews/acer-predator-x25-360-hz-gaming-monitor-review",
+    "date": "2021-04-26"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Acer Predator X25 Review — Conclusion",
+    "url": "https://www.tomshardware.com/reviews/acer-predator-x25-360-hz-gaming-monitor-review/6",
+    "date": "2021-04-26"
+   }
+  ]
+ },
+ "sayodevice-o3c": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "osu!·지오메트리 대시 같은 리듬 게임용 작은 키패드입니다. <b>키 3개</b>와 돌리는 노브, 0.96형 컬러 화면(키 눌린 깊이·누른 횟수·원하는 글이나 그림)이 달려 있습니다. CNX 소프트웨어는 크기를 약 65×50mm로 적었고, 무게는 두 기사 모두 적지 않았습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "스위치는 자석(홀 효과) 방식이고 <b>래피드 트리거</b>와 0.05mm 단위 작동점 설정, 8,000Hz 폴링을 지원합니다. 스위치는 교체형이며, CNX는 OUTEMU 핑크만, 노트북체크는 OUTEMU 핑크·게이트론 KS-20 화이트·게이트론 제이드 프로 그린 세 가지 판을 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "설정은 드라이버 없이 공식 사이트의 <b>웹 설정 도구</b>로 합니다. 펌웨어 업데이트, 스위치 보정, 작동·복귀 지점, 래피드 트리거, 키 바꾸기, RGB, 화면 내용까지 여기서 바꿉니다. CNX는 개조 펌웨어도 있지만 안정성을 위해 공식 펌웨어를 권했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "값: CNX(2026-03-09)는 알리익스프레스 26.92달러·아마존 36.99달러, 노트북체크(2026-03-03)는 알리익스프레스 약 29.13달러(정가 표기 68.37달러)로 적었습니다. CNX는 알리익스프레스에서 1만 개 넘게 팔렸다고 했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "주의: 두 글은 같은 기자(데바시시 다스)가 쓴 제품 소개 기사이고 직접 써 본 리뷰가 아닙니다. 노트북체크는 알리익스프레스·레딧 사용자 평이 '엇갈린다'며, 8,000Hz 효과를 다 보려면 키를 읽는 속도(스캔 속도)도 맞아야 한다는 지적을 옮겼습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건이 모두 osu! 선수입니다. 2023년 11월 중국 선수(Callionet·Cyanus)가 먼저 나타났고, [[since]] 이후 [[C]]건은 러시아 VoProSSoFF(2025-07), 스웨덴 melwem(2026-04), 루마니아 Lucrise(2026-09)입니다.",
+   "osu! 선수 '키보드' 기록 [[AGN:osu]]건 가운데 [[AGC:osu]]건이라 아직 적은 편입니다. 우리 기록은 이 패드를 일반 키보드와 같은 칸에 적기 때문에, 이 선수들이 일반 키보드를 함께 썼는지는 알 수 없습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "FPS·일반 타자용 키보드를 찾는다면: 키 3개짜리 리듬 게임 전용 패드입니다.",
+   "8,000Hz 체감을 크게 기대한다면: 사용자 평이 엇갈린다는 보도가 있습니다.",
+   "써 본 사람 리뷰를 보고 사고 싶다면: 이 페이지 출처는 제품 소개 기사뿐입니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 키 수가 다른 SayoDevice 패드나 모양이 비슷한 다른 회사 패드가 섞일 수 있으니 모델명 <b>O3C</b>를 확인하세요.",
+  "src": [
+   {
+    "outlet": "CNX Software",
+    "title": "SayoDevice O3C 3-Key Hall-effect keypad boasts 8,000Hz polling rate for playing rhythm games (Debashis Das)",
+    "url": "https://www.cnx-software.com/2026/03/09/sayodevice-o3c-3-key-hall-effect-keypad-boasts-8000hz-polling-rate-for-playing-rhythm-games/",
+    "date": "2026-03-09"
+   },
+   {
+    "outlet": "Notebookcheck",
+    "title": "SayoDevice O3C mini: A Hall effect keypad for rhythm games like osu! and Geometry Dash (Debashis Das)",
+    "url": "https://www.notebookcheck.net/SayoDevice-O3C-mini-A-Hall-effect-keypad-for-rhythm-games-like-osu-and-Geometry-Dash.1239375.0.html",
+    "date": "2026-03-03 (2026-10-05 수정)"
+   }
+  ]
+ },
+ "zowie-xl2740": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "2018년 2월에 나온 조위의 <b>27형 TN 1080p 240Hz</b> 모니터입니다(구루3D 2018-02-08 출시 소식). 출시가는 구루3D가 699달러·599유로·524.99파운드, 게임랜트(2019-10-14)는 549달러로 적었습니다.",
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    "단자별 최대 주사율(구루3D): DP 240Hz, HDMI 2번 240Hz, <b>HDMI 1번은 120Hz</b>, DVI 144Hz입니다. 벤큐 고객지원은 240Hz에 HDMI 2.0 또는 DP 1.2a 케이블이 필요하고 HDMI는 2.0 단자에 꽂으라고 안내합니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "기능: 블랙 이퀄라이저, 컬러 바이브런스(20단계), 단축 리모컨 S-Switch, 양옆 가림막이 있습니다. 모니터너즈(2019-09-24)는 잔상 줄이는 DyAc·ULMB 같은 <b>깜빡임(스트로브) 기능이 없다</b>는 점을 이상하다고 지적했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "좋은 평: 게임랜트는 '입력 지연이 느껴지지 않고 매끄럽다', 모니터너즈는 '입력 지연 4ms 아래', 기본 sRGB 약 98%, 조정 후 색 오차(ΔE) 평균 약 1.9로 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "아쉬운 평: 두 리뷰 모두 27형에 1080p라 <b>약 81PPI로 화면이 거칠다</b>고 했습니다. 게임랜트는 24.5형을, 모니터너즈는 1440p를 권했습니다. TN이라 조금만 비껴 봐도 색이 바뀌고, 블랙 이퀄라이저는 화면 전체를 밝게 띄운다고 했습니다. 밝기 표기는 구루3D 400니트, 모니터너즈 320니트로 다릅니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건이 여러 게임에 흩어져 있고 2018~2019년 오버워치 기록에 한국 선수(YeChan Park·Whybe)가 있습니다. 대부분 2018~2024년 기록입니다.",
+   "[[since]] 이후는 모니터 [[N]]건 중 [[C]]건(발로란트 pryxi 2025-01, 로켓 리그 Gamble 2025-04)뿐입니다. 같은 조위 240Hz인 24.5형 <a href='/gear/zowie-xl2546k/'>XL2546K</a>는 같은 기간 [[C:ZOWIE XL2546K]]건으로 훨씬 많습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "화면 선명도를 중시한다면: 27형 1080p라 두 리뷰 모두 거칠다고 했습니다.",
+   "잔상 줄이는 깜빡임 기능을 원한다면: 이 모델에는 없습니다(모니터너즈).",
+   "HDMI로 연결한다면: 1번 HDMI는 120Hz까지라 2번 단자를 써야 합니다.",
+   "새 제품을 사려면: 벤큐 유럽 지원 페이지에 단종 표시는 없지만, 같은 페이지 제품 메뉴에는 XL2740이 보이지 않았습니다(2026-12-27). 판매 여부를 먼저 확인하세요."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 2018년 모델이라 다른 조위 모니터(XL2546K·XL2566K 등)가 섞일 수 있으니 모델명 <b>XL2740</b>을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Game Rant",
+    "title": "BenQ ZOWIE XL2740 27-Inch 240Hz Gaming Monitor Review (Rory Young)",
+    "url": "https://gamerant.com/benq-zowie-monitor-review-xl2740/",
+    "date": "2019-10-14"
+   },
+   {
+    "outlet": "MonitorNerds",
+    "title": "BenQ Zowie XL2740 Review (Paolo Reva)",
+    "url": "https://monitornerds.com/benq-zowie-xl2740-review/",
+    "date": "2019-09-24"
+   },
+   {
+    "outlet": "Guru3D",
+    "title": "BenQ launches the ZOWIE XL2740 monitor (Hilbert Hagedoorn)",
+    "url": "https://www.guru3d.com/story/benq-launches-the-zowie-xl2740-monitor/",
+    "date": "2018-02-08"
+   },
+   {
+    "outlet": "BenQ ZOWIE (유럽 고객지원)",
+    "title": "XL2740 support / FAQ",
+    "url": "https://zowie.benq.eu/en-eu/support/products/monitor/xl2740.html",
+    "date": "2026-12-27 확인"
+   }
+  ]
  }
 }
