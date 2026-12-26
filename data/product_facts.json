@@ -11350,5 +11350,384 @@
     "date": "날짜 표기 없음 · 2026-12-26 확인"
    }
   ]
+ },
+ "asus-rog-swift-oled-pg27aqdp": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "에이수스의 27형(실제 화면 26.5형) <b>2560×1440 480Hz OLED</b> 모니터입니다. 티에프티센트럴과 디지털트렌드 모두 패널을 LG디스플레이 WOLED로 적었고, 응답 속도 사양은 0.03ms(GtG)입니다. 단자는 DP 1.4 하나와 HDMI 2.1 둘, USB-A 허브 두 칸이며 스피커·USB-C 입력·KVM은 없습니다. 보증은 탐스하드웨어 사양표에 3년, 티에프티센트럴은 '번인까지 포함한 3년'으로 적었습니다. 디지털트렌드는 480Hz를 쓰려면 DSC(손실 없는 압축)를 켜야 한다고 했고, 티에프티센트럴은 DSC를 끄면 1440p 240Hz까지라고 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "탐스하드웨어(크리스천 에벌, 2024-09-04)는 에디터스 초이스를 주며 '27형 16:9 게이밍 모니터로 이보다 나은 것을 떠올리기 어렵다'고 했습니다. 잰 값은 SDR·HDR 하이라이트 약 400니트, DCI-P3 97% 넘게, 전체 입력 지연 15ms, 밝기 균일도 편차 2.4%이고, 단점 칸에는 '중요한 결점 없음'만 적었습니다. 리뷰 당시 가격은 998달러(월마트)였습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "티에프티센트럴(사이먼 베이커, 2024-09-02)은 <b>팬이 없는</b> 구조라고 했고, 응답 속도를 평균 0.44ms(가장 빠른 값 0.29ms)로 쟀습니다. 아쉬운 점은 더 자세히 적었습니다. 무광 코팅이 IPS보다 조금 거칠어 보여 QD-OLED의 반광 코팅을 더 좋아한다고 했고, 글자 선명도는 나아졌지만 흰 서브픽셀 때문에 '완벽하지는 않다'고 했습니다(탐스하드웨어는 글자 번짐이 '전혀 없다'고 봐 의견이 갈립니다). SDR 최대 425니트도 화면 전체가 흰색이면 255니트로 떨어지고, 외곽을 어둡게 하는 기능(CPC)은 눈에 띄는 비네팅을 만들며, 다른 회사 테스트 프로그램에서 가변 주사율 깜빡임이 가끔 보였다고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "디지털트렌드(제이컵 로치, 2024-09-07 게재·10-04 갱신, 에디터스 초이스)는 HDR 1% 창에서 1,146니트를 재고 '내가 잰 값 중 가장 높다'고 했지만, 그 밝기를 오래 유지하지는 못한다고 덧붙였습니다. 색 영역은 sRGB 100%·DCI-P3 97%·어도비RGB 88%였습니다(티에프티센트럴은 어도비RGB 95.7%로 달라 둘 다 적습니다). 장점으로 480Hz의 움직임 선명도와 24.5형 크기로 줄여 쓰는 모드, 번인 방지 설정을, 단점으로 USB-C 입력과 KVM이 없는 점을 들었습니다. 출고가는 999달러입니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "이 모니터의 기록은 전체 기간 [[AC]]건이고 그중 osu! [[AGC:osu]]건(mrekk 2024-10, enri 2025-06, BTMC 2026-06)이 가장 많습니다. 발로란트·마블 라이벌즈에 한 건씩이고 한국 선수 기록은 없습니다. 기록된 선수 대부분이 키보드로 <a href='/gear/wooting-80he/'>우팅 80HE</a> 같은 우팅 제품을 함께 적었습니다([[today]] 확인).",
+   "최근 2년 모니터 기록 [[N]]명 가운데 [[C]]명입니다. 같은 기간 1위는 <a href='/gear/zowie-xl2566k/'>조위 XL2566K</a>로 [[C:ZOWIE XL2566K]]명이고, 같은 OLED인 <a href='/gear/sony-inzone-m10s/'>소니 인존 M10S</a>는 [[C:Sony INZONE M10S]]명입니다."
+  ],
+  "skip": [
+   "대회장과 같은 24~25형 화면에 익숙해지려면: 최근 2년 기록 1위 <a href='/gear/zowie-xl2566k/'>조위 XL2566K</a>는 24형대이고 이 모니터는 27형입니다(디지털트렌드가 장점으로 든 24.5형 크기 모드는 있습니다).",
+   "노트북을 USB-C 선 하나로 연결하려면: 디지털트렌드·티에프티센트럴 모두 USB-C 입력이 없다고 했습니다.",
+   "흰 바탕 문서를 하루 종일 띄운다면: 화면 전체가 흰색이면 255니트로 떨어진다고 했고(티에프티센트럴), OLED라 픽셀 이동·로고 밝기 조절 같은 번인 방지 기능도 신경 써야 합니다.",
+   "360Hz로 충분하다면: 같은 회사 27형 1440p 360Hz <a href='/gear/asus-rog-pg27aqn/'>PG27AQN</a> 페이지와 견줘 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Asus ROG Swift PG27AQDP OLED 480 Hz gaming monitor review: Raising the bar (Christian Eberle)",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-swift-pg27aqdp-oled-480-hz-gaming-monitor-review",
+    "date": "2024-09-04"
+   },
+   {
+    "outlet": "TFTCentral",
+    "title": "Asus ROG Swift PG27AQDP (Simon Baker)",
+    "url": "https://tftcentral.co.uk/reviews/asus-rog-swift-pg27aqdp",
+    "date": "2024-09-02"
+   },
+   {
+    "outlet": "Digital Trends",
+    "title": "Asus ROG Swift OLED PG27AQDP review (Jacob Roach)",
+    "url": "https://www.digitaltrends.com/computing/asus-rog-swift-oled-pg27aqdp-review",
+    "date": "2024-09-07 · 2024-10-04 갱신"
+   }
+  ]
+ },
+ "aoc-ag254fg": {
+  "checked": "2026-12-26",
+  "noshop": "국내 쿠팡에서 이 모니터를 확인하지 못했습니다(2026-12-18 쿠팡 조회, 검색 결과 맨 위는 다른 회사 모니터). 리뷰 당시 값은 750달러·700파운드(2022년)였고 지금 판매 여부는 확인하지 못했습니다. 대신 볼 만한 모니터는 아래 '이런 분은 안 사도 됩니다'에 적었습니다.",
+  "facts": [
+   [
+    "AOC 아곤 프로 라인의 24.5형 <b>1920×1080 360Hz IPS</b> 모니터입니다. 피시모니터스는 패널을 AUO의 AHVA(IPS 계열, 8비트는 디더링)로, 하드웨어버스터스는 패널 번호 M250HAN03까지 적었습니다. 엔비디아 G-SYNC 모듈(피시모니터스: e스포츠 모듈)과 리플렉스 지연 측정 기능(초록색 USB 포트에 맞는 마우스를 꽂아야 함), 5W 스피커 두 개가 들어 있습니다. <b>HDMI 2.0으로는 240Hz까지</b>라 360Hz는 DP 1.4로만 됩니다(피시모니터스·하드웨어버스터스).",
+    [
+     1,
+     3,
+     4
+    ]
+   ],
+   [
+    "탐스하드웨어(크리스천 에벌, 2022-06-05)는 SDR 최고 밝기를 446니트, 명암비를 1,252.7:1로 재고 '내가 잰 IPS 모니터 중 손꼽힌다'고 했습니다. 출고 상태 색도 정확하다고 했고, 단점으로는 색 영역이 sRGB에 그친다는 점을 들었습니다. 오버드라이브는 가장 약한 단계(Weak)가 낫고, 더 빠른 단계는 잔상이 지나치게 생긴다고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "명암비는 출처끼리 다릅니다. 피시모니터스(애덤 시먼스, 2022-04-22)는 정적 명암비 평균 1,090:1로 '이 패널 종류치고 평범하다'고 했고, sRGB 96%·DCI-P3 71%를 쟀습니다. 익스퍼트리뷰(윌 조지아디스, 2022-05-06, 700파운드)는 sRGB 91%·DCI-P3 64%, 평균 색 오차(델타E) 0.98로 재고, 높이 130mm·세로 회전이 되는 스탠드와 많은 단자를 칭찬했지만 '뻔한 디자인'과 좁은 색 영역, 비싼 값을 단점으로 들었습니다. 피시모니터스는 스탠드가 단단한 편이지만 화면을 톡 치면 꽤 흔들린다고 했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "하드웨어버스터스(2022-08-03)는 쓸 만한 스피커, 6mm 얇은 테두리, 충전되는 USB 3.2 허브를 장점으로, 비싼 값(750달러)·HDMI 240Hz 제한·아쉬운 색 영역·검은색 표현을 단점으로 들었습니다. 리플렉스 측정 기능은 '모니터에 넣은 장난감'에 가깝다고 했습니다. 보증 기간은 하드웨어버스터스 3년, 탐스하드웨어 사양표 4년으로 다르게 적혀 있어 판매 지역마다 다를 수 있습니다.",
+    [
+     4,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "이 모니터의 기록 [[AC]]건은 모두 발로란트 선수입니다(2022-06 Petra부터 2026-06 OXY까지). 2025-02-19에는 mimi·amy 두 선수가 같은 날 함께 기록됐습니다. 한국 선수 기록은 없습니다.",
+   "최근 2년은 모니터 기록 [[N]]명 가운데 [[C]]명입니다. 같은 기간 발로란트 안에서는 [[GC:val]]명이고, 전체 1위 <a href='/gear/zowie-xl2566k/'>조위 XL2566K</a>는 [[C:ZOWIE XL2566K]]명, <a href='/gear/alienware-aw2523hf/'>에일리언웨어 AW2523HF</a>는 [[C:Alienware AW2523HF]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "사진·영상 색 작업을 함께 한다면: 네 리뷰 모두 색 영역이 sRGB 수준이라고 했습니다.",
+   "콘솔이나 HDMI 선으로 360Hz를 쓰려면: HDMI 2.0이라 240Hz까지입니다.",
+   "깊은 검은색과 명암비가 중요하다면: 탐스하드웨어는 좋다고 했지만 피시모니터스·하드웨어버스터스는 평범하다고 봤습니다. OLED인 <a href='/gear/asus-rog-swift-oled-pg27aqdp/'>PG27AQDP</a> 페이지도 보세요.",
+   "국내에서 바로 사려면: 쿠팡에서 확인되지 않아, 최근 2년 기록 1위 <a href='/gear/zowie-xl2566k/'>조위 XL2566K</a> 페이지를 먼저 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "AOC Agon AG254FG Review: Blinding Speed, Accurate Color (Christian Eberle)",
+    "url": "https://www.tomshardware.com/reviews/aoc-agon-ag254fg-monitor",
+    "date": "2022-06-05"
+   },
+   {
+    "outlet": "Expert Reviews",
+    "title": "AOC AGON Pro AG254FG review: A 360Hz monitor perfect for gaming pros (Will Georgiadis)",
+    "url": "https://www.expertreviews.co.uk/technology/monitors/aoc-agon-pro-ag254fg-review",
+    "date": "2022-05-06"
+   },
+   {
+    "outlet": "PC Monitors",
+    "title": "AOC AG254FG (Adam Simmons)",
+    "url": "https://pcmonitors.info/reviews/aoc-ag254fg/",
+    "date": "2022-04-22"
+   },
+   {
+    "outlet": "Hardware Busters",
+    "title": "AOC AG254FG Monitor Review",
+    "url": "https://hwbusters.com/monitors/aoc_ag254fg_monitor_review/",
+    "date": "2022-08-03"
+   }
+  ]
+ },
+ "steelseries-apex-pro-tkl-wireless-gen-3": {
+  "checked": "2026-12-26",
+  "noshop": "쿠팡 조회(2026-12-18)에서 이 무선 3세대 판을 확인하지 못했습니다(검색 결과 맨 위는 마우스패드). 같은 이름의 여러 세대를 모은 <a href='/gear/steelseries-apex-pro-tkl/'>에이펙스 프로 TKL</a> 페이지에서 쿠팡 상품을 확인할 수 있습니다. 상품명에 세대(Gen 3)가 적혔는지 꼭 보세요.",
+  "facts": [
+   [
+    "스틸시리즈 에이펙스 프로 TKL 3세대의 <b>무선판</b>입니다. 자석(홀 효과) 방식 OmniPoint 3.0 스위치라 키마다 눌리는 지점을 0.1~4mm 사이에서 정할 수 있고(테크레이더), 래피드 트리거, 한 키에 두 동작, 옆 키가 잘못 눌리지 않게 막는 보호 모드가 있습니다. 연결은 2.4GHz 수신기와 블루투스(기기 3대), 크기 355×129×42mm, 이중 사출 PBT 키캡, 자석 손목 받침, 오른쪽 위 흑백 OLED 화면입니다. 배터리는 테크레이더가 2.4GHz 37.5시간·블루투스 40시간, 스터프 사양표는 37.5시간·45시간으로 적었습니다(스터프 본문은 '약 35시간').",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "테크레이더(루이스 매디슨, 2025-01-13)는 5점 만점에 4점(가치 3, 디자인 4, 성능 4.5)을 줬습니다. 출시가는 269달러·259파운드입니다. 게임 성능과 아날로그 스위치, 고급스러운 만듦새를 장점으로 들었고, 단점은 비싼 값, 게임패드 흉내 같은 아날로그 조정 기능이 부족한 점, 두꺼운 키캡 때문에 '타자는 최고가 아니다'라는 점이었습니다. 손목 받침은 자석이 약하고 끝이 뚝 끊겨 손바닥이 걸친다고 했습니다. 배터리는 적힌 시간과 맞았다고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "스터프(톰 모건프릴랜더, 2024-11-01)는 같은 무선판에 5점 만점을 주며 '비싸지만 쓰는 재미가 있고 만듦새는 커스텀 키보드 브랜드 못지않다'고 했습니다. 0.1mm로 두면 '숨만 쉬어도 눌린다'며 본인은 0.8mm에 맞췄다고 했습니다. 단점은 무선판 값(260파운드·270달러), 스틸시리즈 GG 프로그램이 복잡하고 다른 제품을 권하는 점, 배터리였습니다. 무게는 본문 974g, 사양표 1.038kg로 같은 글 안에서도 다릅니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "랩톱맥(스티비 보니필드, 2025-01-12, 에디터스 초이스)은 <b>유선 TKL</b>을 리뷰해 무선판과 같지는 않습니다. 값은 유선 219달러·무선 269달러로 적었고, 기능 키 줄과 일부 키는 홀 효과가 아닌 게이트론 적축이라고 했습니다. 볼륨 휠이 작고 키캡보다 낮게 들어가 있어 쓰기 불편하고, OLED 화면이 좁다고 했습니다. 스위치는 다른 홀 효과 스위치로 갈아 끼울 수 있다고 했습니다(스터프도 '쉽게 바꿀 수 있다').",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'Apex Pro TKL Wireless Gen 3'로 적힌 기록은 [[AC]]건입니다. 최근 2년 [[C]]건은 모두 발로란트 선수(Zyppan·Vince·samed)로 2026-03-26 같은 날 함께 적혔고, 세 사람 모두 모니터로 조위 XL2586X+를 적었습니다. 배그 TheTab 기록은 2019-02-18인데 3세대 리뷰가 2024년 11월부터 나와, 날짜나 제품 이름이 잘못 적혔을 가능성이 있습니다. 한국 선수 기록은 없습니다.",
+   "최근 2년 키보드 기록 [[N]]명 기준으로 세대를 적지 않은 'SteelSeries Apex Pro TKL'은 [[C:SteelSeries Apex Pro TKL]]명이고, 1위 <a href='/gear/wooting-60he/'>우팅 60HE</a>는 [[C:Wooting 60HE]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "선 연결로 충분하다면: 랩톱맥이 적은 유선판 값은 219달러로 무선판(269달러)보다 50달러 낮습니다.",
+   "게임보다 타자를 더 많이 친다면: 테크레이더는 두꺼운 키캡 때문에 타자감이 아쉽다고 했습니다(스터프와 랩톱맥은 타자도 좋았다고 해 의견이 갈립니다).",
+   "충전을 자주 하기 싫다면: 2.4GHz 기준 약 35~37.5시간입니다.",
+   "세대가 섞여도 괜찮다면: 같은 이름의 여러 세대를 모은 <a href='/gear/steelseries-apex-pro-tkl/'>에이펙스 프로 TKL</a> 페이지를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechRadar",
+    "title": "SteelSeries Apex Pro TKL Wireless Gen 3 review (Lewis Maddison)",
+    "url": "https://www.techradar.com/computing/keyboards/steelseries-apex-pro-tkl-wireless-gen-3-review",
+    "date": "2025-01-13"
+   },
+   {
+    "outlet": "Laptop Mag",
+    "title": "SteelSeries Apex Pro Gen 3 TKL review (Stevie Bonifield, 유선판)",
+    "url": "https://www.laptopmag.com/gaming/gaming-keyboards-mice/steelseries-apex-pro-gen-3-tkl-review",
+    "date": "2025-01-12"
+   },
+   {
+    "outlet": "Stuff",
+    "title": "Steelseries Apex Pro Gen 3 review: my new Hall effect hero (Tom Morgan-Freelander)",
+    "url": "https://www.stuff.tv/review/steelseries-apex-pro-gen-3-review-my-new-hall-effect-hero",
+    "date": "2024-11-01"
+   }
+  ]
+ },
+ "hitscan-hyperlight": {
+  "checked": "2026-12-26",
+  "noshop": "국내 쿠팡 상품으로 확인된 것이 없어 구매 버튼을 달지 않았습니다. PC월드·엘로셰입스가 적은 값은 히트스캔 판매가 89.99달러이고, 8,000Hz 수신기는 약 25달러(24.99달러)에 따로 팝니다.",
+  "facts": [
+   [
+    "미국 신생 회사 히트스캔의 첫 마우스입니다(엘로셰입스 '새로 생긴 회사', 테크파워업 '게이밍 주변기기 시장의 새 이름'). 크기 118×61×38mm의 대칭형이고, 공식 무게는 발(피트)을 뺀 39g인데 테크파워업 저울로는 약 40g(±1g)이었습니다. 센서는 PAW3395(최대 26,000CPI), 메인 스위치는 옴론 광 스위치(테크파워업: D2FP-FN2), 옆 버튼은 TTC, 휠은 TTC 골드 인코더입니다. 바닥만 뚫려 있고 윗면은 막혀 있습니다. 기본 수신기는 1,000Hz이고 8,000Hz는 별매 수신기로 됩니다. 연결은 2.4GHz뿐이라 <b>블루투스가 없습니다</b>(PC월드).",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "PC월드(프리드리히 슈티머, 2026-01-16, 독일 PC-WELT 리뷰 번역)는 성능과 낮은 지연, 가볍고 안정된 몸체, 모양과 살짝 고무 느낌의 무광 코팅, PTFE 발 두 벌, 약 90달러 값을 장점으로 들었습니다. 단점은 버튼 5개뿐, 블루투스 없음, 뚫린 바닥에 먼지가 들어가는 점, 8K 수신기가 따로이고 배터리를 크게 줄이는 점(1,000Hz 약 75시간 → 8K 약 15~20시간 추정)이었습니다. 8K 수신기는 지연이 '측정상 줄지만 차이는 작다'고 했고, 소재가 비싼 마우스보다 덜 단단하며 팜 그립에는 덜 편하고 구하기가 조금 어렵다고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "엘로셰입스(2024-10-27)는 만듦새를 'superb', 코팅을 'phenomenal'이라 하고 땀에도 잘 버틴다고 했습니다(PC월드의 '덜 단단하다'와 엇갈립니다). 아쉬운 점으로 PAW3395 대신 PAW3950 센서였으면 좋겠다는 점, 휠의 걸리는 느낌이 약한 점, 엄지로 세게 누르면 밑판이 조금 휘는 점을 들었습니다. 히트스캔 프로그램에서 모션싱크·디바운스·각도 보정·리프트오프 거리를 바꿀 수 있다고 했습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "기록 [[AC]]건 가운데 최근 2년은 [[C]]건(발로란트 Jade 2025-12, 오버워치 ferusky 2026-08, 발로란트 Sato 2026-12)입니다. 에이펙스 Albralelie 기록은 2022-01-11인데 엘로셰입스가 2024년 10월에 '새 회사의 첫 제품'으로 소개해, 날짜나 이름이 잘못 적혔을 가능성이 있습니다. 한국 선수 기록은 없습니다.",
+   "최근 2년 기록 세 명은 키보드로 모두 우팅 60HE 계열을 적었습니다. 같은 기간 마우스 기록 [[N]]명 중 1위 <a href='/gear/logitech-g-pro-x-superlight-2/'>G PRO X SUPERLIGHT 2</a>는 [[C:Logitech G PRO X SUPERLIGHT 2]]명, [[R:Lamzu Maya X]]위 <a href='/gear/lamzu-maya-x/'>람주 마야 X</a>는 [[C:Lamzu Maya X]]명입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "노트북·태블릿과 블루투스로 같이 쓰려면: 2.4GHz 전용입니다.",
+   "MMO처럼 버튼이 많이 필요하다면: 버튼이 5개뿐입니다(PC월드).",
+   "8,000Hz로 쓰면서 배터리도 오래 가길 바란다면: PC월드는 8K에서 약 15~20시간으로 봤습니다.",
+   "국내에서 바로 사고 수리도 받고 싶다면: 쿠팡에서 확인되지 않았고 PC월드도 구하기가 조금 어렵다고 했습니다. 프로 기록이 가장 많은 <a href='/gear/logitech-g-pro-x-superlight-2/'>G PRO X SUPERLIGHT 2</a> 페이지도 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Hitscan Hyperlight Review",
+    "url": "https://www.techpowerup.com/review/hitscan-hyperlight/",
+    "date": "날짜 표기 없음 · 2026-12-26 확인"
+   },
+   {
+    "outlet": "PCWorld",
+    "title": "Hitscan Hyperlight review: An ultra-light gaming mouse with 8K turbo (Friedrich Stiemer)",
+    "url": "https://www.pcworld.com/article/3014704/hitscan-hyperlight-review.html",
+    "date": "2026-01-16"
+   },
+   {
+    "outlet": "EloShapes",
+    "title": "Hitscan Hyperlight Review",
+    "url": "https://www.eloshapes.com/mouse/review/hitscan-hyperlight",
+    "date": "2024-10-27"
+   }
+  ]
+ },
+ "dark-project-kd87a": {
+  "checked": "2026-12-26",
+  "noshop": "국내 쿠팡에서 이 키보드를 확인하지 못했습니다(2026-12-23 쿠팡 조회, 검색 결과 맨 위는 다른 회사 키보드). 리뷰에 적힌 값은 폴란드 권장가 199즈워티(퓨어PC)입니다.",
+  "facts": [
+   [
+    "87키 텐키리스 기계식 키보드인데, <b>색과 스위치가 다른 판이 여럿</b>이라 리뷰마다 사양이 다릅니다. 큐빅(2022-08-27)이 본 판은 검은 케이스에 공장 윤활된 게이트론 '캡 틸' 리니어 스위치(50g·2mm), PBT 키캡, 3·5핀 스위치를 꽂아 바꾸는 핫스왑, 떼어 낼 수 있는 USB-C 선 1.8m, 바닥과 기판·보강판 사이 두 겹 흡음재였습니다. 치프(2023-06-10)가 본 흰색·보라색 'One KD87A'는 공장 윤활된 G3ms 사파이어 리니어(이동 4mm, 2mm에서 입력, 약 50g)이고 크기 357×130×23mm, 무게 855g입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "퓨어PC(세바스티안 옥타바)는 같은 흰색·보라색 판을 권장가 199즈워티로 적고 '이 값에 기적을 바라기는 어렵다'고 했습니다. 사양표에는 1,000Hz, N키 롤오버가 있지만 이 판은 <b>핫스왑과 내장 프로필 메모리가 없다</b>고 했습니다(큐빅의 검은 판은 핫스왑 지원 → 판마다 다름). 검은 판은 일반 게이트론 스위치라 조금 더 비싸다고 했습니다. 이 리뷰는 본문 일부만 열려 게재일과 최종 평가는 확인하지 못했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "치프(마테우시 우이손)는 추천 배지를 주며 '싸고 특이하지만 흠잡기 어렵다'고 했습니다. 장점은 싼 값, 색 조합, 윤활된 스태빌라이저, 밝은 조명, 나사만 풀면 속을 열 수 있는 구조, 문제없이 되는 매크로였습니다. 단점은 위에서 봐야 보이는 키캡 몇 개의 거스러미, 스위치 높이 편차(0.4~0.5mm)에 대한 의심, 그리고 '곳곳이 실습생이 만든 것 같은' 프로그램이었습니다. 가게마다 'KD87A Skeleton'과 이름을 섞어 판다고도 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "큐빅(AXXID)은 편집부 추천을 주며 '믿기 어려울 만큼 조용하다'고 했고, 윤활된 스태빌라이저·흡음재, 세밀한 조명, 쓸 만한 프로그램을 장점으로 들었습니다(프로그램은 치프와 평가가 엇갈립니다). 단점은 키캡에 Fn 기능 표시가 없다는 점이었습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "이 키보드의 기록 [[AC]]건은 CS [[AGC:cs]]건과 배그 [[AGC:pubg]]건이고, 기록된 선수의 국적은 모두 러시아로 적혀 있습니다([[today]] 확인). 한국 선수 기록은 없습니다.",
+   "최근 2년은 키보드 기록 [[N]]명 가운데 [[C]]명(CS sosya 2025-05 등)으로 최근 2년 순위 [[R]]위입니다. 그중 Djon8·takanashi·yuramyata 세 명은 2024-12-06 같은 날 함께 적혔습니다. 같은 기간 1위 <a href='/gear/wooting-60he/'>우팅 60HE</a>는 [[C:Wooting 60HE]]명입니다."
+  ],
+  "skip": [
+   "스위치를 직접 바꿔 끼우고 싶다면: 판마다 핫스왑 지원이 다릅니다(큐빅 판은 지원, 퓨어PC 판은 없음). 사려는 판의 사양을 먼저 확인하세요.",
+   "프로그램으로 세밀하게 설정하려면: 치프는 프로그램이 미완성처럼 보인다고 했습니다.",
+   "무선으로 쓰려면: 세 리뷰가 본 판은 모두 유선입니다.",
+   "국내에서 바로 사려면: 쿠팡에서 확인되지 않아, 최근 2년 키보드 기록 1위 <a href='/gear/wooting-60he/'>우팅 60HE</a> 페이지를 먼저 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "PurePC",
+    "title": "Recenzja klawiatury Dark Project KD87A o nietypowej kolorystyce (Sebastian Oktaba)",
+    "url": "https://www.purepc.pl/recenzja-klawiatury-dark-project-kd87a-o-nietypowej-kolorystyce-prawdopodobnie-najlepszy-mechanik-do-200-zlotych",
+    "date": "게재일 미확인 · 2026-12-26 확인"
+   },
+   {
+    "outlet": "CHIP.pl",
+    "title": "Test klawiatury Dark Project One KD87A (Mateusz Łysoń)",
+    "url": "https://www.chip.pl/2023/06/dark-project-one-kd87a-skeleton-test-recenzja-opinia",
+    "date": "2023-06-10"
+   },
+   {
+    "outlet": "Cubiq.ru",
+    "title": "Dark Project KD87A review (AXXID)",
+    "url": "https://cubiq.ru/dark-project-kd87a-review/",
+    "date": "2022-08-27"
+   }
+  ]
+ },
+ "razer-viper-v3": {
+  "checked": "2026-12-26",
+  "noshop": "쿠팡 조회(2026-12-18) 검색 결과 맨 위가 바이퍼 V3 프로용 마우스 발(액세서리)이라 버튼을 달지 않았습니다. 프로 기록이 훨씬 많은 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a> 페이지에서 쿠팡 상품을 확인할 수 있습니다.",
+  "facts": [
+   [
+    "기록에는 'Razer Viper V3'로만 적혀 있어 <b>바이퍼 V3 하이퍼스피드</b>인지 V3 프로를 줄여 쓴 것인지 알 수 없습니다. 아래는 이름이 가장 가까운 V3 하이퍼스피드 리뷰에서 옮긴 사실이고, V3 프로는 따로 된 페이지가 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "V3 하이퍼스피드는 <b>AA 건전지 하나</b>로 1,000Hz에서 최대 280시간 쓰는 무선 마우스입니다. 무게는 건전지를 넣어 82g, 빼면 59g(윈도우센트럴)이고, 센서 포커스 프로 30K, 2세대 기계식 스위치(6천만 번), 크기 127.1×63.9×39.9mm, 왼쪽 옆 버튼 2개입니다. 연결은 2.4GHz뿐이라 <b>선 연결 모드와 블루투스가 없습니다</b>. 값은 69.99달러, 하이퍼폴링 수신기 묶음 84.99달러였습니다. 하이퍼폴링 최고 보고율은 세 리뷰가 4,000Hz(배터리 약 75시간)로 적었고, 지금 레이저 공식 페이지는 '8,000Hz'로 적고 있어 둘 다 옮깁니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "탐스하드웨어(세라 제이컵슨 퓨어월, 2023-09-14)는 편하고 무게보다 가볍게 느껴지며 프로그램 없이도 쓸 수 있다는 점을 장점으로, '그래도 70달러'·충전식이 아님·그리 가볍지 않음을 단점으로 들었습니다. 2세대 스위치는 '더 뻑뻑하고 또렷한(더 시끄러운) 클릭'이고 V2 프로의 광 스위치보다 조금 느리며, 센서가 약 12mm 앞쪽에 있고 지문이 잘 묻는다고 했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "윈도우센트럴(재커리 보디, 2023-09-14)은 가치·성능 5점, 배터리 4점(5점 만점)을 줬지만 건전지 뚜껑이 잘 안 열리고 레이저 시냅스 프로그램이 무겁다고 했습니다. 수신기는 따로 사면 29.99달러이고 필요한 케이블은 들어 있지 않다고 했습니다. 트러스티드리뷰는 '오른손 전용'이라며 충전식 배터리나 비상용 유선 연결이 없는 점이 '결정적 단점일 수 있다'고 했습니다(탐스하드웨어는 '반쯤 양손형'이라 해 모양 평가가 갈립니다).",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "'Razer Viper V3'로만 적힌 기록은 [[AC]]건으로 모두 2024년 10월 이후입니다([[today]] 확인). 발로란트 [[AGC:val]]건, CS·워크래프트 3·마블 라이벌즈가 한 건씩이고, 워크래프트 3 LawLiet(2025-01)은 한국 선수입니다.",
+   "최근 2년 마우스 기록 [[N]]명 가운데 이 표기는 [[C]]명이고, <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>는 [[C:Razer Viper V3 Pro]]명([[R:Razer Viper V3 Pro]]위)입니다. 프로 기록만 보면 V3 프로 쪽이 훨씬 많습니다."
+  ],
+  "skip": [
+   "충전식이나 유선 겸용을 원한다면: V3 하이퍼스피드는 AA 건전지를 쓰고 선 연결 모드가 없습니다.",
+   "60g 안팎으로 가벼운 마우스를 찾는다면: 건전지를 넣으면 82g입니다.",
+   "블루투스로 노트북과 같이 쓰려면: 블루투스가 없습니다.",
+   "프로가 많이 쓰는 판을 원한다면: 최근 2년 기록이 많은 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a> 페이지를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Razer Viper V3 HyperSpeed review (Sarah Jacobsson Purewal)",
+    "url": "https://www.tomshardware.com/reviews/razer-viper-v3-hyperspeed",
+    "date": "2023-09-14"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "Razer Viper V3 HyperSpeed review (Zachary Boddy)",
+    "url": "https://www.windowscentral.com/accessories/mice/razer-viper-v3-hyperspeed-review",
+    "date": "2023-09-14"
+   },
+   {
+    "outlet": "Trusted Reviews",
+    "title": "Razer Viper V3 HyperSpeed Review",
+    "url": "https://www.trustedreviews.com/reviews/razer-viper-v3-hyperspeed",
+    "date": "날짜 표기 없음 · 2026-12-26 확인"
+   },
+   {
+    "outlet": "Razer(공식 제품 페이지)",
+    "title": "Razer Viper V3 HyperSpeed",
+    "url": "https://www.razer.com/mena-en/gaming-mice/razer-viper-v3-hyperspeed",
+    "date": "2026-12-26 확인"
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 """프로장비노트 정적 사이트 생성기.
 data/players.json (리퀴피디아 Hardware table 수집본) -> OUT 폴더에 index, 선수 페이지, 도구, 사이트맵을 만든다."""
-import math, json, os, re, sys, html, datetime, collections, shutil, functools, statistics
+import math, hashlib, json, os, re, sys, html, datetime, collections, shutil, functools, statistics
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo_ko import BRAND_KO, PRODUCT_KO, NICK_KO, GAME_ALIAS
 import guides as GUIDES
@@ -1839,7 +1839,19 @@ def rivals_html(nm, k, users, all_ps):
     mine = next((v for a, v in c.items() if norm(a) == me), 0)
     note = f"이 제품은 {mine}명입니다." if mine else "이 제품은 최근 2년에 확인된 선수가 없습니다. 지금 새로 산다면 아래 제품과 비교해 보세요."
     more = f"<div class='chips' style='margin-top:12px'>{f'<a href={ROOT}{GAME_SHORT[g]}/{k}/>{esc(GAMES[g])} 프로 {l} 전체 순위 →</a>' if gsp_ok(g, k) else ''}<a href='{ROOT}now/'>최근 2년 장비 순위 →</a></div>"
-    rc = report_cards(g, k)
+    # 2026-12-26 20시: 같은 게임·부위 리포트 카드 전부(발로란트 마우스 3장, 약 570자)가 그 게임 제품 페이지마다 똑같이 붙어 반복 문장이 됐다 → 제품마다 1장만(slug 로 고정 배정해 리포트마다 고르게 연결)
+    _rs = [d for d in REPORTS if g in d['games'] and k in d.get('slots', [d['slot']])]
+    # 관련성 우선(두 AI 권고): 리포트 제목·설명·본문에 이 제품 이름이 가장 많이 나오는 1편, 언급이 없으면 브랜드가 나오는 1편, 그것도 없으면 slug 로 고정 배정
+    def _rel(d, w):
+        t = (d.get('title', '') + ' ' + d.get('desc', '') + ' ' + re.sub(r'<[^>]+>', ' ', str(d.get('body', '')))).lower()
+        return t.count(w.lower()) if w else 0
+    _r1 = None
+    for _w in (nm, nm.split()[0] if nm.split() else ''):
+        _sc = [(_rel(d, _w), d) for d in _rs]
+        _best = max(_sc, key=lambda z: z[0], default=(0, None))
+        if _best[0] > 0: _r1 = _best[1]; break
+    if _r1 is None and _rs: _r1 = _rs[int(hashlib.md5(slug(nm).encode('utf-8')).hexdigest(), 16) % len(_rs)]
+    rc = (f"<a class='gpost' href='{ROOT}report/{_r1['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(_r1['title'])}</b></a>" if _r1 else report_cards(g, k))
     return (f"<section class='sec'><div class='sec-h'><div><h2>요즘 {esc(GAMES[g])} 프로가 많이 쓰는 {l} TOP {len(top)}</h2><p>최근 2년에 확인된 {n}명 기준 · {note}</p></div></div><div class='tw'><table class='tbl'><tbody>{rows}</tbody></table></div>{more}{f'<div class=gposts style=margin-top:12px>{rc}</div>' if rc else ''}</section>")
 
 def product_page(x, pages_set, all_ps):
