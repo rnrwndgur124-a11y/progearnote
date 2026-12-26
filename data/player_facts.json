@@ -7102,5 +7102,196 @@
     "date": "조회 2026-12-26"
    }
   ]
+ },
+ "valorant:xan": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "말레이시아 선수 Xan Ng Wei Chuin으로, 프로세팅스는 생일을 <b>2007년 1월 2일</b>로 적습니다. VLR 선수 페이지의 팀 이력은 이니그마 게이밍(2023년 7월까지) → NAOS(2025년 3~10월) → 모티브 이스포츠(2026년 1~5월) → <b>렉스 레검 퀀(RRQ, 2026년 6~9월)</b> 순서이고, VLR 뉴스 목록에는 2026년 10월 6일 'RRQ를 떠난다'는 소식이 있습니다. 떠난 이유는 원문으로 확인하지 못했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "RRQ 영입 기사(VLR, 2026-06-26)는 그를 <b>타격대(듀얼리스트)</b> 경력의 19세, RRQ에서 가장 어린 선수로 소개하고, 영입으로 선수가 6명이 됐다고 적습니다. 같은 기사에 따르면 모티브에서 챌린저스 SEA 스플릿 1 우승을, NAOS에서 2025 퍼시픽 어센션 5~6위를 했습니다. VLR 성적 칸에는 RRQ로 VCT 2026 퍼시픽 스테이지 2 그룹 9~10위·플레이인 9~12위, EWC 2026 그룹 13~16위가 있고, 8월 경기 기록에서 쓴 요원은 대부분 네온이고 레이즈가 한 번 있습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "2026년 11월 23일 VLR은 BOOM과 팀 시크릿이 발로란트 팀을 합쳐 <b>'BOOM Team Secret'(BTS)</b> 첫 명단을 냈다고 전했습니다. 명단은 NcSlasher(척후대·IGL), natz(전략가), Xan·Iceyyy(타격대 둘), kellyS(감시자)이고, 프레데터 리그 인도네시아 결승 우승으로 2027년 1월 호찌민 아시아·태평양 본선에 나간다고 적습니다. 기사는 Xan이 프레데터 리그에서 네온·웨이레이·레이즈를 했다고 씁니다. 프로세팅스(2026-12-02 갱신)도 소속을 BOOM Esports로 적어 서로 맞습니다.",
+    [
+     4,
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 프로세팅스 기준 800 DPI × 0.21 = <b>eDPI 168</b>입니다. 아래 리퀴피디아 표(2024-06)는 800 × 0.5 = eDPI 400이라, 두 출처를 그대로 믿으면 2년 반 사이에 감도를 절반 아래로 낮춘 셈입니다(같은 출처의 변경 이력은 아니어서 언제 바꿨는지는 모릅니다). 2024년 12월 이후 우리 발로란트 감도 기록 [[E:n:m2024-12]]명과 비교하면 168보다 느린 사람이 [[E:slow:m2024-12:168]]명, 빠른 사람이 [[E:fast:m2024-12:168]]명이고, 중앙값은 [[E:med:m2024-12]]입니다. 화면도 1280×1024에서 1920×1080(16:9 레터박스)으로 바뀌었는데, 1920×1080은 같은 기간 해상도 기록 [[R:n:m2024-12]]명 중 [[R:res:m2024-12:1920x1080]]명이 쓰는 값입니다. 폴링은 1,000Hz로 적혀 있습니다.",
+   "장비는 프로세팅스 이력의 다섯 줄이 모두 <b>2026년 8월 10일</b> 하루 날짜라, RRQ에서 스테이지 2를 치르던 무렵 한 번에 정리된 목록입니다. 그 전 리퀴피디아 표(2024-06)와 비교하면 마우스 데스애더 V3 프로 → 바이퍼 V3 프로, 키보드 우팅 60HE → 60HE v2, 헤드셋 문드롭 이어폰 → 하이퍼X 클라우드 III, 모니터 에이서 XV271(240Hz) → XL2566X+(400Hz)로 패드(엑스레이패드 아쿠아 컨트롤 II)만 빼고 다 바뀌었습니다. 가운데 기간은 기록이 없어 몇 번 거쳐 바꿨는지는 모릅니다.",
+   "우리 최근 2년 발로란트 기록에서 바이퍼 V3 프로는 마우스 [[@mouse:GN:val]]명 중 [[@mouse:GC:val:~viperv3pro]]명으로 [[@mouse:GR:val:~viperv3pro]]위, 60HE 계열은 키보드 [[@keyboard:GN:val]]명 중 [[@keyboard:GC:val:~wooting60he]]명, XL2566X+는 모니터 [[@monitor:GN:val]]명 중 [[@monitor:GC:val:~xl2566x\\+]]명이라 지금 목록은 흐름과 거의 같은 '표준 구성'입니다. 남과 다른 점은 패드(아쿠아 컨트롤 계열 [[@pad:GN:val]]명 중 [[@pad:GC:val:~aquacontrol]]명)와 감도 쪽이라, 따라 할 때는 장비보다 eDPI 168이 내 손에 맞는지를 먼저 보는 편이 낫습니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Xan VALORANT Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/xan/",
+    "date": "2026-12-02 갱신"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "RRQ adds former Motiv, NAOS player Xan",
+    "url": "https://www.vlr.gg/706652/rrq-adds-former-motiv-naos-player-xan",
+    "date": "2026-06-26"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "Xan — player profile",
+    "url": "https://www.vlr.gg/player/11737",
+    "date": "조회 2026-12-26(2026-10 저장본)"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "BOOM and Team Secret merge, announce first BTS roster",
+    "url": "https://www.vlr.gg/793903/boom-and-team-secret-merge-announce-first-bts-roster",
+    "date": "2026-11-23"
+   }
+  ],
+  "now": {
+   "date": "2026-12-02",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Razer Viper V3 Pro",
+     "검정 · 2026-08-10부터"
+    ],
+    [
+     "keyboard",
+     "Wooting 60HE v2",
+     "검정 · 2026-08-10부터"
+    ],
+    [
+     "pad",
+     "X-Raypad Aqua Control II",
+     "검정 · 40×45cm · 4mm · 2026-08-10부터"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "2026-08-10부터"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566X+",
+     "24인치 · 400Hz · 2026-08-10부터"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.21",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1920×1080(16:9) 레터박스, 스코프 감도 1, 윈도 감도 6입니다. 마우스 사양 칸의 폴링은 8,000Hz(제품 최대값)로 적혀 있어 설정 표(1,000Hz)와 다릅니다. 이력에 2026-08-10 이전 장비는 없습니다."
+  }
+ },
+ "valorant:gsr": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "세르비아 선수 Ognjen Bondžić으로, VLR 선수 페이지의 팀 이력은 <b>팀 리퀴드 아카데미(2025년 1월~2026년 8월)</b> → 팀 리퀴드(2026년 8월~)이고, 2026년 6월부터 세르비아 국가대표 기록도 있습니다. 통산 상금은 13,117달러로 적혀 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "승격은 두 단계였습니다. VLR 기사(2026-08-15)는 리퀴드가 발표 없이 라이엇 VCT 계약 명단에 그를 <b>후보(Reserve)</b>로 올렸고 계약은 2029년까지라고 적습니다. 그 전 EWC 예선에서 사이퍼·피닉스로 리퀴드 경기에 나왔고(젠틀 메이트에 0:2), 주로 하는 역할은 타격대와 정찰 없는 척후대라고 씁니다. 그 뒤 더 스파이크(2026-09-09)는 리퀴드가 챔피언스 상하이를 앞두고 purp0를 후보로 내리고 GSR을 주전으로 올렸다고 전했습니다. 같은 기사는 그가 18세가 된 지 한 달 만이라고 적고, purp0를 내린 이유는 따로 밝히지 않습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "챔피언스 2026에서 리퀴드는 C조 첫 경기 페이퍼 렉스에 1:2, 탈락전 TYLOO에 2:1, 최종전 G2에 0:2로 져 9~12위(팀 상금 6,000달러)였습니다(VLR). TYLOO전 뒤 인터뷰(더 스파이크, 2026-10-02)에서 그는 첫 LAN이라고 말하며, 초반엔 상대 대비 전략을 너무 많이 했고 3세트 전에 '우리 경기를 하자'고 정리한 뒤 나아졌다고 했습니다. 남의 평가를 신경 쓰는 건 건강하지 않다며 '나는 충분히 잘한다'고 했고, 팀 동료 nAts가 말을 더 하라고 하자 그렇게 해서 자리 잡기가 좋아졌다고 돌아봤습니다. 가장 최근 기록은 2026년 12월 19일 프로젝트 블렌더 준결승 젠틀 메이트전 1:2입니다.",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 장비·감도 표는 리퀴피디아 <b>2025-02-17</b> 기록이라 아카데미 1년 차 때 것입니다. 주전 승격 뒤의 장비 목록은 원문으로 확인하지 못해(프로세팅스 페이지를 열지 못함) 지금도 같다고 단정하지 않습니다. 감도는 1600 DPI × 0.145 = <b>eDPI 232</b>로, 2024년 12월 이후 우리 발로란트 감도 기록 [[E:n:m2024-12]]명 중 더 느린 사람이 [[E:slow:m2024-12:232]]명, 더 빠른 사람이 [[E:fast:m2024-12:232]]명입니다(중앙값 [[E:med:m2024-12]]). 1600 DPI는 같은 기간 [[E:dpi:m2024-12:1600]]명이 쓰는 값입니다.",
+   "장비는 레이저 바이퍼 V2 프로, 아티산 닌자 FX 제로 소프트, 엑스트리파이 K5 콤팩트, 레이저 블랙샤크 V2 프로, 에일리언웨어 AW2523HF(360Hz)입니다. 최근 2년 발로란트 기록에서 FX 제로 소프트는 패드 [[@pad:GN:val]]명 중 [[@pad:GC:val:~zerosoft]]명으로 [[@pad:GR:val:~zerosoft]]위인 흔한 선택이지만, 바이퍼 V2 프로는 마우스 [[@mouse:GN:val]]명 중 [[@mouse:GC:val:~viperv2pro]]명, K5는 키보드 [[@keyboard:GN:val]]명 중 [[@keyboard:GC:val:~k5]]명입니다. 바이퍼 V2 프로는 2024년 4월 V3 프로가 나온 뒤라 기록 당시 이미 한 세대 전 마우스였습니다. 모니터 AW2523HF는 [[@monitor:GN:val]]명 중 [[@monitor:GC:val:~aw2523hf]]명입니다([[@mouse:today]] 집계, 리퀴피디아 기준).",
+   "따라 산다면 패드와 감도 범위가 기준으로 낫습니다. 마우스는 기록이 2년 가까이 지났고 후속(<a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>·V4 프로)이 나와, 같은 모양을 원하면 후속 제품을 함께 보는 편이 맞습니다."
+  ],
+  "src": [
+   {
+    "outlet": "VLR.gg",
+    "title": "GSR — player profile",
+    "url": "https://www.vlr.gg/player/50813/gsr",
+    "date": "조회 2026-12-26"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "Team Liquid quietly promotes GSR to main roster as reserve",
+    "url": "https://www.vlr.gg/737559/team-liquid-quietly-promotes-gsr-to-main-roster-as-reserve",
+    "date": "2026-08-15"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Team Liquid benches purp0, promotes GSR ahead of VALORANT Champions 2026",
+    "url": "https://www.thespike.gg/valorant/news/team-liquid-benches-purp0-promotes-gsr-ahead-of-valorant-champions-2026/8818",
+    "date": "2026-09-09"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "GSR embraces pressure at Champions Shanghai: 'I know that I'm good enough'",
+    "url": "https://www.thespike.gg/valorant/news/gsr-embraces-pressure-at-champions-shanghai-i-know-that-i-m-good-enough/8951",
+    "date": "2026-10-02"
+   }
+  ]
+ },
+ "counterstrike:executor": {
+  "checked": "2026-12-26",
+  "facts": [
+   [
+    "러시아 선수 일리야 베버(Ilya Weber)로, 이게이머즈월드는 지금 팀을 <b>'33'</b>으로 적습니다(합류 날짜는 없음). 이스포츠어닝스 상금 기록은 16개 대회 14,086.19달러(2023년 1,307달러 · 2024년 7,379달러 · 2025년 5,400달러)인데 팀 칸이 모두 '무소속'으로 묶여 있고 페이지 확인 날짜가 2024-11-03이라, 팀 이력을 이 자료로는 알 수 없습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "상금 순위 위쪽은 2부·3부 대회입니다. 윈라인 프로 리그 시즌 1 우승(2024-06-09, 2,683달러), RESF 오픈컵 2024 준우승(2024-12-15), ESEA EU 어드밴스드 시즌 53 우승(2025-06-15), 엑소트 시리즈 #13 우승(2025-07-16)이 있고, ESL 챌린저 리그는 시즌 47 5~6위, 시즌 49 7~8위입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "가장 최근 경기는 2026년 12월 ESL 챌린저 리그 시즌 52 유럽 컵 14입니다. 12월 7일 Private에 0:2로 졌다가 같은 날 Nice Try를 2:1, 8일 Private를 2:0, KOI를 2:1로 이겼고, 9일 magic과 WBT 아카데미에 1:2로 연달아 졌습니다. 그 전에는 12월 3~4일 G2 아레스·Hype Tech를 2:0, Infinite Gaming을 2:1로 이겼고, 6일 CCT 유럽 2026 시리즈 #15에서 Nuclear TigeRES에 0:2로 졌습니다(이게이머즈월드 경기 기록).",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "아래 장비·감도 표는 리퀴피디아 <b>2024-06-28</b> 기록으로 2년 반 전 것이고, 그 뒤 목록은 원문으로 찾지 못했습니다. 감도는 400 DPI × 2.5 = <b>eDPI 1,000</b>입니다. 2024년 12월 이후 우리 CS2 감도 기록 [[E:n:m2024-12]]명 중 더 느린 사람이 [[E:slow:m2024-12:1000]]명, 더 빠른 사람이 [[E:fast:m2024-12:1000]]명이고 중앙값은 [[E:med:m2024-12]]입니다. 400 DPI는 같은 기간 [[E:dpi:m2024-12:400]]명, 화면 1024×768은 해상도 기록 [[R:n:m2024-12]]명 중 [[R:res:m2024-12:1024x768]]명이 쓰는 값으로, 1280×960([[R:res:m2024-12:1280x960]]명)보다 드문 저해상도 4:3입니다.",
+   "장비는 조위 EC3-CW, 2HP 소라시티 패드, 다얼유 A98 프로 키보드, 스틸시리즈 아크티스 프로, 조위 XL2566K(360Hz)입니다. 최근 2년 CS2 기록에서 XL2566K는 모니터 [[@monitor:GN:cs]]명 중 [[@monitor:GC:cs:~xl2566k]]명으로 [[@monitor:GR:cs:~xl2566k]]위인 흔한 선택이지만, EC 시리즈는 마우스 [[@mouse:GN:cs]]명 중 [[@mouse:GC:cs:~zowieec]]명, 2HP 패드는 [[@pad:GC:cs:~2hp]]명, 다얼유 키보드도 [[@keyboard:GC:cs:~dareu]]명(이 선수 기록은 2024년 6월이라 이 기간 밖)이라 나머지는 드문 쪽입니다. EC3는 EC 시리즈 중 가장 작은 오른손 모양이라, 같은 모양을 원하면 크기부터 확인해야 합니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "EGamersWorld",
+    "title": "executor (Ilya Weber)",
+    "url": "https://egamersworld.com/cs2/players/executor-hElN3DwnzY",
+    "date": "조회 2026-12-26"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Ilya \"executoR\" Weber",
+    "url": "https://www.esportsearnings.com/players/133810-executor-ilya-weber",
+    "date": "확인 2024-11-03 판"
+   }
+  ]
  }
 }
