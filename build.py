@@ -898,6 +898,12 @@ footer{background:#f7f7f7;border-top:0;color:#777}
 /* === 구매 버튼: 계속 움직이던 빛 번짐을 없애고 단색으로 (2026-12-23) === */
 a.buy,.ri a.buy,.ri a.buy.sm{animation:none!important;box-shadow:none}
 a.buy{background:#e0242f}a.buy:hover{background:#b91822;color:#fff}.ri a.buy:hover{background:none;color:var(--tx)}
+/* 2026-12-26 회장님 지적: 12/23 00:56 에 홈 버튼이 빨강→흰색, 카드 버튼이 검정이던 것을 전부 빨강으로 되돌림. 움직임은 페이지마다 첫 구매 카드 1개만 약하게. */
+.cpc .cpb{background:#e0242f!important;color:#fff!important;font-weight:800;padding:10px 16px;font-size:14.5px}.cpc:hover .cpb{background:#b91822!important}
+.ri a.buy,.ri a.buy.sm{color:#d01f2a!important;font-weight:700}
+@keyframes buyBeat{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.phero .cpc .cpb,.phero>div>a.buy,#pick3 .gc:first-child .cpb,#nowused .gc:first-child .cpb{animation:buyBeat 1.8s ease-in-out infinite!important}
+@media(prefers-reduced-motion:reduce){.cpc .cpb,.phero a.buy{animation:none!important}}
 /* === 홈 === */
 .wrap{max-width:1200px}
 .hx-hero{padding:34px 0 30px}.hx-hero .hx-w{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center}
@@ -918,7 +924,7 @@ a.buy{background:#e0242f}a.buy:hover{background:#b91822;color:#fff}.ri a.buy:hov
 .hx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 14px}
 .hx-card{display:flex;flex-direction:column}.hx-card>a:first-child{position:relative;display:block;flex:1}.hx-card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid #ececec;border-radius:8px;padding:12px}.hx-card i{position:absolute;left:10px;top:8px;font-style:normal;font-weight:800;font-size:17px}
 .hx-card b{display:block;font-size:15px;line-height:1.35;margin:10px 0 3px;word-break:keep-all}.hx-card span{font-size:13.5px;color:#666}.hx-card strong{color:#000}
-.hx-card a.buy{margin-top:9px;background:#fff;color:#000;border:1px solid #bbb;justify-content:center;min-height:40px;border-radius:7px;font-size:13.5px;font-weight:700}.hx-card a.buy span{color:#000}.hx-card a.buy:hover{background:#000;color:#fff;border-color:#000}.hx-card a.buy:hover span{color:#fff}
+.hx-card a.buy{margin-top:9px;background:#e0242f;color:#fff;border:0;justify-content:center;min-height:40px;border-radius:7px;font-size:13.5px;font-weight:700}.hx-card a.buy span{color:#fff}.hx-card a.buy:hover{background:#b91822;color:#fff}.hx-card a.buy:hover span{color:#fff}
 .hx-note{font-size:13.5px;color:#666;margin:18px 0 0}.hx-note a{color:#000;font-weight:700;white-space:nowrap}
 .hx-gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 16px}.hx-g{display:block}.hx-gp{background:#f5f5f5;border-radius:8px;height:168px;display:grid;place-items:center;overflow:hidden}.hx-gp img{height:138px;width:80%;object-fit:contain;mix-blend-mode:multiply}.hx-g span{display:block;font-size:13px;color:#666;margin:11px 0 3px}.hx-g b{font-size:17px;line-height:1.42;word-break:keep-all}.hx-g:hover b{text-decoration:underline;text-underline-offset:4px}
 .hx-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:0 24px}.hx-games a{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #e6e6e6;font-size:15px}.hx-games span{color:#666;font-size:13.5px;font-variant-numeric:tabular-nums}.hx-games a:hover b,.hx-tools a:hover b{text-decoration:underline;text-underline-offset:4px}
@@ -932,7 +938,7 @@ a.buy{background:#e0242f}a.buy:hover{background:#b91822;color:#fff}.ri a.buy:hov
 #pick3 .gear{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){#pick3 .gear{grid-template-columns:1fr}}
 .hx .feed>*:nth-child(n+8){display:none}.hx .feed .av,.hx .pc .av{background:#eee;color:#000}
 .hx .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}.hx .pc{border:0;border-bottom:1px solid #e6e6e6;border-radius:0;padding:12px 0;background:none}.hx .feed a{border:0;border-bottom:1px solid #e6e6e6;border-radius:0;padding:12px 0;background:none}.hx .feed{gap:0}
-.hx-ppl .buy{background:#fff!important;color:#000!important;border:1px solid #bbb;font-weight:700}.hx-ppl .buy span{color:#000}.hx-ppl .buy:hover{background:#000!important;color:#fff!important}.hx-ppl .pcard{height:100%}.hx-ppl .pb{flex:1}.hx-ppl .cpp{margin-top:auto}.hx-ppl .fit{display:none}
+.hx-ppl .buy{background:#e0242f!important;color:#fff!important;border:0;font-weight:700}.hx-ppl .buy span{color:#fff}.hx-ppl .buy:hover{background:#b91822!important;color:#fff!important}.hx-ppl .pcard{height:100%}.hx-ppl .pb{flex:1}.hx-ppl .cpp{margin-top:auto}.hx-ppl .fit{display:none}
 @media(max-width:1000px){.hx .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}}
 @media(max-width:640px){.hx .feed>*:nth-child(n+6){display:none}.hx-ban{grid-template-columns:1fr 84px;min-height:104px;padding:12px 10px 12px 16px}.hx-ban img{width:80px;height:80px}.hx-ban b{font-size:17px}.hx-ban span{font-size:13px}.hx-bans{grid-template-columns:repeat(3,264px);padding-top:20px}.hx-grid>*:nth-child(5){display:none}.hx-hero .search{margin-top:14px}}
 '''
