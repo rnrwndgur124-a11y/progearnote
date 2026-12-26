@@ -120,6 +120,7 @@ def norm(full):
     s = s.replace('ⅱ', 'ii').replace('ⅲ', 'iii')   # 2026-12-24: 로마 숫자 글자(Ⅱ)로 적힌 'HyperX Cloud Ⅱ'가 첫 클라우드로 합쳐지던 문제
     s = re.sub(r'zowie by benq|benq zowie|zowie benq', 'zowie', s)
     s = re.sub(r'^benq (xl\d)', r'zowie \1', s)
+    s = re.sub(r'^zowie xl2566x$', 'zowie xl2566x+', s)   # 2026-12-27 04시: 'XL2566X'(+ 없음) 7건이 'XL2566X+' 페이지와 따로 나뉘어 같은 리뷰 세 곳을 두 페이지에 적고 있었음. 리뷰 세 곳 모두 제품명을 XL2566X+로만 적음(기존 두 손글)
     s = re.sub(r'^dell alienware', 'alienware', s); s = re.sub(r'^kingston hyperx', 'hyperx', s); s = re.sub(r'^hyper x ', 'hyperx ', s)
     s = re.sub(r'^logitech pro\b', 'logitech g pro', s); s = re.sub(r'^logitech g mx518', 'logitech mx518', s)
     s = re.sub(r'^asus rog (pg25\d)', r'asus \1', s)
@@ -699,9 +700,34 @@ UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
                                  'Logitech G713')}   # 2026-12-26 21시: 쿠팡 상품명이 '무선 게이밍 키보드'(G713 은 유선, 무선판은 G715) — 같은 상품인지 확인될 때까지 보류(ChatGPT 권고)   # 2026-12-26 21시: 쿠팡 카드 97,390원('Speed Pro L' = 스피드 에디션)·78,500원(크기 표기 없음) — 리뷰의 2018년 미국 값(XL 29.99달러)의 2배가 넘고 판·크기를 확인 못 함
 DISCONTINUED |= UNVERIFIED   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 
+# 2026-12-27 04시(구매 링크 정합성): 쿠팡 API로 같은 상품을 못 찾아 검색 링크만 남은 제품 중, 쿠팡 파트너스 검색 첫 결과가
+# 아예 다른 종류의 물건(아이크림·탄산음료·자동차 부품·충전기·레이싱휠 등)인 것은 검색 버튼을 달지 않는다. 검색 결과 기록(coupang_api.json 'top')만 쓴다.
+_SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard|키패드', 'headset': '헤드셋|헤드폰|이어폰|이어버드|headset|headphone|earbud', 'monitor': '모니터|monitor', 'pad': '패드|pad|매트|mat'}
+_SB = {}
+try:
+    for _k, _v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang_api.json'), encoding='utf-8')).items():
+        _SB.setdefault(norm(_k), []).append(_v)
+except Exception:
+    pass
+def search_bad(full):
+    """쿠팡 검색 첫 결과가 이 제품과 다른 종류의 물건이면 (날짜, 첫 결과 이름), 아니면 None."""
+    n = norm(full or ''); vs = _SB.get(n) or []; x = PRODUCTS.get(n)
+    if not vs or not x or x.get('slot') not in _SLOTW or any(v.get('ok') for v in vs): return None
+    tops = [v.get('top') or '' for v in vs]
+    if not all(tops): return None   # 첫 결과 기록이 없으면(검색을 안 했거나 결과 0개인지 모름) 그대로 둔다
+    if any(re.search(_SLOTW[x['slot']], t, re.I) for t in tops): return None
+    # 첫 결과에 모델 이름(4자 이상이거나 숫자가 든 3자 이상, 브랜드·색 제외)이 들어 있으면 같은 계열 상품일 수 있어 그대로 둔다(기록은 60자에서 잘림)
+    _b = (full or '').split()[0].lower() if (full or '').split() else ''
+    toks = [t for t in re.split(r'[^a-z0-9]+', (full or '').lower()) if t and t != _b and t not in ('black', 'white', 'gaming', 'wireless', 'edition', 'mouse', 'pro') and (len(t) >= 4 or (len(t) >= 3 and re.search(r'\d', t)))]
+    if any(t in tp.lower() for t in toks for tp in tops): return None
+    v = max(vs, key=lambda v: v.get('d', ''))
+    return (v.get('d', ''), v.get('top') or '')
+
 def buy(full, small=False):
     u = LINKS.get(norm(full))
     if not u or norm(full) in DISCONTINUED:
+        return ''
+    if not cp(full) and search_bad(full) and not (SUCC_OF.get(norm(full)) and cp(SUCC_OF[norm(full)])):
         return ''
     cls = 'buy sm' if small else 'buy'
     c = cp(full)
@@ -760,10 +786,15 @@ def succ_card(nm, x):
     if f.get('searchnote') and not cp(nm) and not (sc and cp(sc)) and buy(nm):   # 2026-12-23 15시: 쿠팡 API로 같은 상품을 확인 못 해 검색 링크만 있는 제품 → 검색 결과에 섞이는 다른 판을 버튼 바로 위에 알린다(버튼 수 그대로)
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['searchnote']}</p>" + buy_card(nm)
     if not sc or cp(nm) or not cp(sc) or norm(sc) in DISCONTINUED:
+        _sb = None if cp(nm) else search_bad(nm)
+        if _sb and LINKS.get(norm(nm)) and norm(nm) not in DISCONTINUED:
+            _d = _sb[0][5:].replace('-', '/')
+            return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>쿠팡 파트너스 상품 검색({_d})에서 이 제품을 찾지 못했고 첫 결과가 다른 종류의 물건이라 구매 버튼을 달지 않았습니다. 판매처는 제조사 공식 페이지에서 확인하세요.</p>"
         return buy_card(nm)
     return (f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>이 판은 쿠팡에서 같은 상품을 확인하지 못했습니다. 아래는 지금 판매 중인 <b>후속 모델 {esc(prod_ko(sc))}</b>입니다(차이는 아래 '한눈에' 참고).</p>" + buy_card(sc))
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
+OLD_SLUG = {'zowie-xl2566x-monitor': norm('ZOWIE XL2566X+')}   # 2026-12-27: 이름만 다른 같은 제품을 합쳐 없어진 주소(색인돼 있던 것)
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
 ALLP = []
 PAGES_LIST = []
@@ -3356,6 +3387,11 @@ def main():
                 used_sl.add(sa)
                 to = f"{ROOT}gear/{x['slug']}/"
                 write(f"{ROOT}gear/{sa}/", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{esc(x["name"])}</title><meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(x["name"])} 페이지로 이동</a></body></html>')
+    for sa, nk in OLD_SLUG.items():   # 합친 뒤 주소가 사라진 옛 제품 페이지 → 합친 페이지로 이동
+        x = PRODUCTS.get(nk)
+        if x and sa not in used_sl:
+            used_sl.add(sa); to = f"{ROOT}gear/{x['slug']}/"
+            write(f"{ROOT}gear/{sa}/", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{esc(x["name"])}</title><meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(x["name"])} 페이지로 이동</a></body></html>')
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
     extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
     extra_urls += [u for gk in GAMES for u in [game_sens_page(gk, ps)] if u]

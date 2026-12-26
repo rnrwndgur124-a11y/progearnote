@@ -12,7 +12,7 @@ for p in B.ALL_PS:
     for k, g in p['gear'].items():
         if g.get('full'): allnames.setdefault(k, set()).add(B.norm(g['full']))
 for s, v in d.items():
-    if not isinstance(v, dict): continue
+    if not isinstance(v, dict) or s.startswith('_'): continue   # '_' 로 시작 = 합친 뒤 보관한 옛 손글(빌드는 안 씀)
     x = BY_SLUG.get(s)
     if not x:
         print('제품 페이지 없음:', s); bad += 1; continue

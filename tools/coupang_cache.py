@@ -167,7 +167,11 @@ def run(limit):
     # 2026-12-25: 하루 80개 × 7일 = 560개라 961개 전체를 오래된 순으로 돌리면 인기 제품도 7일을 넘겨 사진·가격 카드가 빠졌다.
     # 호출 수는 그대로 두고 순서만 바꾼다: 받은 지 6일 이상 된 것(내일이면 7일 기준을 넘김)을 인기순(coupang.json 순서)으로 먼저, 나머지는 오래된 순.
     _cut = (KST - datetime.timedelta(days=6)).strftime('%Y-%m-%d')
-    keys.sort(key=lambda k: (0, pos[k]) if OUT.get(k, {}).get('d', '0000') <= _cut else (1, OUT.get(k, {}).get('d', '0000'), pos[k]))
+    # 2026-12-27 04시: 그래도 12/17~19에 확인된 맞는 상품 94개가 7일을 넘겨 카드가 빠지고 검색 버튼(엉뚱한 상품이 섞임)으로 돌아갔다.
+    # 6일 넘은 것 중 이미 맞는 상품으로 확인된 것(ok)을 먼저(지금 카드가 붙어 있는 것), 그다음 못 찾았던 것을 인기순으로. 호출 수는 그대로.
+    def _old(k): return OUT.get(k, {}).get('d', '0000') <= _cut
+    def _ok(k): return bool(OUT.get(k, {}).get('ok')) and not OUT.get(k, {}).get('via')
+    keys.sort(key=lambda k: ((0, OUT[k].get('d', ''), pos[k]) if _ok(k) else (1, 0, pos[k])) if _old(k) else (2, OUT.get(k, {}).get('d', '0000'), pos[k]))
     _low = {k.lower(): k for k in keys}; first = [_low[q.lower()] for q in QKO if q.lower() in _low]
     first = [k for k in first if not OUT.get(k, {}).get('ok') or '콜라보' in OUT[k].get('n', '')]
     keys = first + [k for k in keys if k not in first]; _q = {a.lower(): b for a, b in QKO.items()}
