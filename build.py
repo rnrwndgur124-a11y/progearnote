@@ -136,6 +136,8 @@ def norm(full):
     s = re.sub(r'^asus (?:tuf gaming |tuf )(vg2[57]9qm)$', r'asus \1', s)   # 2026-12-26 19시: 'ASUS TUF Gaming VG259QM'·'ASUS TUF VG259QM'·'Asus VG259QM'(VG279QM 도)가 같은 모니터인데 페이지가 따로 나뉘어 같은 리뷰를 두 번 적던 것(에이수스 공식 이름 = TUF Gaming VG259QM)
     s = re.sub(r'^sony (?:inzone )?m10s$', 'sony inzone m10s', s)   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
     s = re.sub(r'^bose (?:qc ?20|quietcomfort ?20)$', 'bose quietcomfort 20', s)   # 2026-12-26 19시: 'BOSE QC20' = 'Bose QuietComfort 20'
+    s = re.sub(r'^hyperx fury ?s(?: pro)?(?: (?:- size )?(?:s|m|l|xl|large|\(extra large\)))?$', 'hyperx fury s', s)   # 2026-12-26 21시: 'FURY S Pro' 상품 번호가 HX-MPFS(= FURY S)라 같은 패드인데 페이지가 둘(88·22명)로 갈려 있던 것. 표면이 다른 'Speed Edition' 표기는 그대로 둔다
+    s = re.sub(r'^logitech g713 tkl$', 'logitech g713', s)   # 2026-12-26 21시: G713 은 원래 텐키리스(87키)라 'G713 TKL' 표기는 같은 키보드
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
@@ -671,7 +673,9 @@ def gear_counts(ps, slot):
 DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}
 # 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
 UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
-                                 'ZOWIE XL2411K')}   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
+                                 'ZOWIE XL2411K',   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
+                                 'HyperX FURY S',
+                                 'Logitech G713')}   # 2026-12-26 21시: 쿠팡 상품명이 '무선 게이밍 키보드'(G713 은 유선, 무선판은 G715) — 같은 상품인지 확인될 때까지 보류(ChatGPT 권고)   # 2026-12-26 21시: 쿠팡 카드 97,390원('Speed Pro L' = 스피드 에디션)·78,500원(크기 표기 없음) — 리뷰의 2018년 미국 값(XL 29.99달러)의 2배가 넘고 판·크기를 확인 못 함
 DISCONTINUED |= UNVERIFIED   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 
 def buy(full, small=False):
@@ -1192,7 +1196,10 @@ def popular_extra(p, st_):
         near = sorted([q for q in kr if q is not p], key=lambda q: abs(q['set']['edpi'] - e))[:6]
         yrs = sorted(y for y in ((q['set'].get('date') or q.get('date') or '')[:4] for q in kr) if y.isdigit())
         per = f"(기록 연도 {yrs[0]}~{yrs[-1]}년, 우리 사이트 자체 집계)" if yrs else '(우리 사이트 자체 집계)'
-        out.append(f"<p>감도 기록이 있는 한국 {esc(g)} 프로 {len(kr)}명{per}의 eDPI 중앙값은 {md:g}(한 바퀴 약 {cm(md):.1f}cm)입니다. {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다. 감도가 가까운 한국 선수 {len(near)}명을 같이 놓고 보면 아래와 같습니다.</p>")
+        # 2026-12-26 21시: '한국 ○○ 프로 N명의 eDPI 중앙값은 …' 문장은 선수와 관계없이 82쪽(ow)·34쪽(cs)에 글자 하나 다르지 않게 똑같이 붙어 있었다 → 그 선수 값과의 비교만 남기고 전체 분포는 리포트·감도 표 링크로
+        rep = f"{ROOT}report/overwatch-korean-pro-sensitivity/" if p['game'] == 'overwatch' and any(d['slug'] == 'overwatch-korean-pro-sensitivity' for d in REPORTS) else f"{ROOT}{GAME_SHORT[p['game']]}/sens/"
+        side = f"가운데 값({md:g})보다 {'낮은' if e < md else '높은'} 쪽이고" if e != md else f"가운데 값({md:g})과 같고"
+        out.append(f"<p>{esc(p['id'])}의 eDPI({e:g})는 감도 기록이 있는 한국 선수 {len(kr)}명{per}의 {side}, {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다(<a href='{rep}'>전체 분포 보기</a>). 감도가 가까운 한국 선수 {len(near)}명:</p>")
         out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
                    + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
     ms = MSPEC.get(skey(p['gear'].get('mouse', {}).get('full', '')))
