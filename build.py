@@ -1466,8 +1466,12 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
     if _stale or not index_worthy(p) or (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}") or {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
-        body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
+        # 2026-12-26 15시(상위 방문 쪽 점검): 첫 화면 큰 카드가 'now'(출처·날짜 있는 최근 장비, 갱신 6개월 이내) 마우스면 지금 장비이므로 남긴다. 전에는 oldgear 라는 이유로 MaKo·Rb 처럼 2026 하반기 목록의 마우스 카드까지 지워 첫 구매 버튼이 4,000px 아래에 있었다.
+        _keepbig = bool(_nw and 'mouse' in _nwi and 'mouse' not in _sgi and not _stale and index_worthy(p) and _nw['date'] >= _months_ago(6))
+        _bm = re.search(r"<div class='bigm'>.*?</a></div>", body, flags=re.S) if _keepbig else None
+        body = re.sub(r"<div class='bigm'>.*?</a></div>", '@@BIGM@@' if _bm else '', body, count=1 if _bm else 0, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
+        if _bm: body = body.replace('@@BIGM@@', _bm.group(0))
         body = re.sub(r'<div class="cpp">.*?</div>', '', body, flags=re.S)   # 버튼을 뺀 자리에 남던 쿠팡 조회가 표시도 함께 뺀다(2026-12-23 21시)
     if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
@@ -1854,17 +1858,18 @@ def product_page(x, pages_set, all_ps):
     _pc = pair_buy.cards(sys.modules[__name__], users, k) if prod_index_worthy(x) else ''
     pair_sec = f"<section class='sec' id='pair'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2>{'<p>카드는 최근 2년, 아래 표는 전체 기록입니다.</p>' if _pc else ''}</div></div>{_pc}<div class='rank'>{pair_html}</div></section>" if pair_html else ''
     games_txt = ', '.join(f"{GAMES[g]} {v}명" for g, v in by_game.most_common())
-    lead = f"{esc(ko)}{f' ({esc(alias)})' if alias else ''}{jo(alias + ')' if alias else ko, '은')} 프로게이머 {len(users)}명이 쓰는 {l}입니다. 정보가 있는 프로 {tot_slot:,}명 중 {share}%로, 프로 {l} 순위 {rk}위입니다."
+    _al = alias if alias and alias.strip() != ko.strip() else ''   # 2026-12-26: '조위 FK2 (조위 FK2)는'처럼 같은 이름이 괄호에 한 번 더 나오던 17쪽
+    lead = f"{esc(ko)}{f' ({esc(_al)})' if _al else ''}{jo(_al + ')' if _al else ko, '은')} 프로게이머 {len(users)}명이 쓰는 {l}입니다. 정보가 있는 프로 {tot_slot:,}명 중 {share}%로, 프로 {l} 순위 {rk}위입니다."
     qas = [(f"{ko} 쓰는 프로게이머는 몇 명인가요?", f"프로장비노트가 모은 {len(GAMES)}개 게임 프로 선수 중 {len(users)}명입니다({games_txt})."),
            (f"{ko} 쓰는 한국 프로게이머는 누구인가요?", (', '.join(disp(p) for p in kr[:12]) + (f" 등 {len(kr)}명입니다." if len(kr) > 12 else ' 입니다.')) if kr else "지금 자료에는 이 장비를 쓰는 한국 선수가 없습니다."),
            (f"{ko}와 같이 많이 쓰는 장비는?", ' / '.join(f"{l2}: {pair[l2][0][0]}" for l2 in pair) + '.' if pair else '자료가 부족합니다.')]
     fh, fld = '', None   # 2026-12-23: 위 표를 되풀이하는 문답이라 뺌
     story_html, _short = product_story.story(sys.modules[__name__], x, all_ps, l)
-    if _short: lead += f" 연도별로 보면 {esc(_short)}입니다."
+    if _short: lead += f" 연도별로 보면 {esc(_short)}입니다." if not _short.endswith('없음') else f" 연도별로 보면 {esc(_short[:-2].rstrip())}가 없습니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{succ_card(nm, x)}
-<div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div><div><b>{len(kr)}명</b>한국 선수</div></div></div>{img_for(nm, k, 'himg')}</div></div></section>
+<div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div>{f"<div><b>{len(kr)}명</b>한국 선수</div>" if kr else f"<div><b>{len({p_['game'] for p_ in users})}개</b>쓰는 게임</div>"}</div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:12]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
@@ -1877,7 +1882,7 @@ def product_page(x, pages_set, all_ps):
     if _ms and _ms.get('g'):   # "지슈라2 무게" 같은 스펙 검색용: 무게를 제목 앞에
         _kn = alias.split(chr(44))[0].strip() if alias else (ko if ko != nm else nm)
         title = f"{_kn} 무게 {_ms['g']:g}g" + (f"·크기 {_ms['l']:g}×{_ms['w']:g}mm" if _ms.get('l') and _ms.get('w') else '') + f" — 프로 {len(users)}명 사용 ({nm})"
-    desc = f"{ko}{f'({alias})' if alias else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위, 한국 선수 {len(kr)}명, 같이 쓰는 장비."
+    desc = f"{ko}{f'({_al})' if _al else ''} 쓰는 프로 선수 {len(users)}명: {games_txt}. 프로 {l} 순위 {rk}위{f', 한국 선수 {len(kr)}명' if kr else ''}, 같이 쓰는 장비."
     keys = kw(f"{nm}, {ko}", alias, f"{ko} 프로게이머, {ko} 쓰는 프로, {nm} pro, {ko} 후기, {ko} 최저가", SLOT_KW[k])
     if prod_index_worthy(x) and path not in GA_VISITED and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
     if not prod_index_worthy(x):   # 색인에서 뺀 제품 페이지에는 구매 버튼을 두지 않는다(두 AI 공통 지적)
