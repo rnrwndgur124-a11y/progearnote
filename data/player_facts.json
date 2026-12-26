@@ -8888,5 +8888,202 @@
     "date": "2026-11-09 갱신 · 2026-12-26 저장본"
    }
   ]
+ },
+ "valorant:kingg": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "칠레 선수 Francisco Alberto Aravena로, 더스파이크는 그를 레비아탄(LEVIATÁN)의 <b>인게임 리더(IGL)</b>로 소개합니다. 레비아탄이 아직 라틴아메리카 챌린저스 팀이던 <b>2021년</b>에 합류해 5년을 뛰었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "레비아탄과 함께 2022년 처음 국제 대회(마스터스 코펜하겐·챔피언스)에 나갔고, 2023년은 부진했습니다. 2024년에는 VCT 아메리카 스테이지 2 결승에서 G2를 꺾고 우승해 <b>챔피언스 2024 3위</b>까지 올랐습니다. 당시 ESPN 인터뷰에서 그는 라틴아메리카 팀으로 이 자리에 선 것이 큰 자부심이라고 말했습니다. 더스파이크가 적은 가장 큰 성적은 <b>2026 마스터스 런던 우승</b>입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "떠나는 과정은 두 단계였습니다. 더스파이크에 따르면 9월 16일 Sheep Esports가 'kiNgg와 Sato가 2027년 G2로 간다, kiNgg는 valyn 대신 IGL'이라고 먼저 보도했고, 그때는 G2도 선수도 말을 하지 않았습니다. 이후 레비아탄이 X에 결별을 알렸고(더스파이크 2026-11-13 갱신), <b>12월 4일</b> G2 보도자료에서 2027 명단(kiNgg·HYUNMIN·trent·leaf·Sato, 감독 JoshRT)이 공식 발표됐습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "아래 장비표(리퀴피디아 2026-12-13)는 레이저 바이퍼 V3 프로(초록), 아티산 닌자 FX 제로 소프트 블랙, 멜긱 MADE68 Ultra V2, 블랙샤크 V2 프로, 에이수스 TUF VG259QM(240Hz), 1600 DPI × 0.1(eDPI 160), 4,000Hz, 1920×1080입니다. 우리 매일 비교에서는 12월 15일 마우스·키보드·패드·헤드셋 네 칸이 한꺼번에 바뀌었는데, 그 전 값(G PRO X SUPERLIGHT·Varmilo MA87M·X-raypad Aqua Control+·HyperX Cloud II)이 언제 기준이었는지는 기록에 없어 실제로 바꾼 날짜는 알 수 없습니다. 프로세팅스 페이지는 이번에 열지 못했습니다.",
+    []
+   ]
+  ],
+  "take": [
+   "감도 eDPI 160을 2024년 12월 이후 발로란트 감도 기록 [[E:n:m2024-12]]명(중앙값 [[E:med:m2024-12]])과 견주면, 더 낮은 사람 [[E:slow:m2024-12:160]]명, 같은 사람 [[E:eq:m2024-12:160]]명, 더 높은 사람 [[E:fast:m2024-12:160]]명입니다.",
+   "<b>모니터가 눈에 띕니다.</b> 최근 2년 발로란트 모니터 기록 [[@monitor:GN:val]]명 중 에이수스 VG259QM 표기는 [[@monitor:GC:val:~vg259qm]]명이고, 발로란트 기록 상위는 조위 XL 계열(XL2566K·XL2546K·XL2566X+ 등)입니다. 국제 대회 우승 팀 IGL의 집 장비가 240Hz로 기록돼 있다는 점은 '프로는 모두 최고 주사율'이라는 생각과 다릅니다. 대회장에서는 주최 측 장비를 쓰므로, 이 칸은 연습용 장비 기록으로 보세요.",
+   "패드는 최근 2년 발로란트 기록 [[@pad:GN:val]]명 중 [[@pad:GC:val:~fxzero]]명이 쓰는 아티산 닌자 FX 제로 계열로, 발로란트 프로에게 흔한 선택입니다. 아티산 공식은 같은 제로라도 <b>색에 따라 미끄럼과 결이 다를 수 있다</b>고 밝히므로, 따라 산다면 경도(소프트)와 색(블랙)을 함께 맞추세요."
+  ],
+  "src": [
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "kiNgg leaves LEVIATÁN after five years",
+    "url": "https://www.thespike.gg/valorant/news/kingg-leaves-leviatan/9246",
+    "date": "2026-11-13 갱신 · 2026-12-27 확인"
+   },
+   {
+    "outlet": "ESPN Deportes",
+    "title": "KiNgg y Mazino: el histórico logro con Leviatán, el VALORANT Champions y la chance levantar el título Mundial",
+    "url": "https://espndeportes.espn.com/gaming/nota/_/id/13937483/leviatan-campeon-vct-americas-kingg-mazino-valorant-champions-2024",
+    "date": "2024-07-21"
+   },
+   {
+    "outlet": "Inven Global",
+    "title": "G2 Esports reveals new VALORANT roster for 2027 VCT Americas season",
+    "url": "https://www.invenglobal.com/articles/29602/g2-esports-reveals-new-valorant-roster-for-2027-vct-americas-season",
+    "date": "2026-12-04"
+   }
+  ]
+ },
+ "valorant:zander": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "캐나다 선수 Alexander Dituri로, 이스포츠 어닝스는 생일을 <b>2001년 10월 1일</b>로 적었습니다. 역할은 연막을 맡는 <b>컨트롤러</b>이고, VLR 프로필의 요원 비율은 바이퍼 41%·아스트라 25%·오멘 22%·하버 13%입니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "2021년 SoaR, 짧게 Version1을 거쳐 2022년 말 M80에 들어갔고, M80에서 <b>VCT 아메리카 어센션 결승에 2023·2024년 연속 올랐지만 두 번 다 졌습니다</b>. 100 Thieves는 bang이 센티널즈로 떠난 자리에 그를 데려왔습니다. 영입 발표 날짜는 Strafe가 2024년 9월 9일, VLR 팀 이력은 10월로 적어 서로 다릅니다. Esports Insider는 2025 스테이지 2 때 그가 IGL까지 맡았다고 적었고, 100 Thieves는 2025년 11월 그와 결별했습니다.",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "2026년에는 2부 팀 쇼피파이 레벨리온 블랙에서 챌린저스 NA 세 스테이지 모두 2위, 아메리카 라스트 찬스 예선 2위를 했습니다. VLR 기사(2026-10-13)는 팀이 그에게 다른 팀을 알아보도록 허락했다고 전했지만, 같은 사이트 프로필에는 11월부터 다시 같은 팀으로, 12월 경기 기록과 '2027 아메리카 킥오프 NA 예선 1위'가 올라 있어 <b>지금 소속은 확정하기 어렵습니다</b>.",
+    [
+     4,
+     5
+    ]
+   ],
+   [
+    "상금은 집계하는 곳마다 다릅니다. 이스포츠 어닝스는 18개 대회 31,190달러(가장 큰 상금은 2022년 FaZe Smeag 올스타 우승·2023 어센션 2위 각 5,000달러), VLR은 48,432달러입니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "아래 장비표(리퀴피디아 2026-12-10)는 로지텍 G Pro X2 SUPERSTRIKE, 우팅 80HE, 아티산 TYPE-99, HyperX Cloud III 무선, 벤큐 조위 XL2566X+(400Hz), 1600 DPI × 0.1(eDPI 160), 4,000Hz입니다. 우리 매일 비교에서는 12월 15일 G PRO SUPERLIGHT·HyperX Alloy FPS TKL·아티산 소프트 XL·XL2546K에서 지금 값으로 바뀌었는데, 이전 값이 오래된 기록이었는지는 알 수 없습니다.",
+    []
+   ]
+  ],
+  "take": [
+   "<b>SUPERSTRIKE:</b> 최근 2년 발로란트 마우스 기록 [[@mouse:GN:val]]명 중 G Pro X2 SUPERSTRIKE 표기는 [[@mouse:GC:val:~x2superstrike]]명입니다. 2026년 2월에 나온 마우스라 기록이 쌓인 기간이 짧고, 이 선수도 우리 기록에서는 G PRO SUPERLIGHT에서 바로 넘어왔습니다. 클릭을 진동 모터로 만드는 방식이라 버튼 느낌이 일반 마우스와 다르니, 사기 전에 매장에서 눌러 보는 편이 좋습니다(사양은 아래 제품 페이지).",
+   "패드 아티산 TYPE-99는 최근 2년 발로란트 기록 [[@pad:GN:val]]명 중 [[@pad:GC:val:~type99]]명이 쓰는 드문 제품입니다. 같은 아티산이라도 흔한 제로·히엔과 표면이 다르니 '아티산이면 다 같다'고 보지 마세요.",
+   "eDPI 160은 1600 × 0.1이나 800 × 0.2로 맞추기 쉬운 숫자라, 2024년 12월 이후 발로란트 감도 기록 [[E:n:m2024-12]]명 중 같은 값이 [[E:eq:m2024-12:160]]명 있습니다. 그래도 이보다 낮게 쓰는 사람은 [[E:slowpct:m2024-12:160]]%뿐이라 낮은 감도 쪽입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Esports Insider",
+    "title": "100 Thieves parts ways with Zander",
+    "url": "https://esportsinsider.com/2025/11/100-thieves-releases-zander-valorant",
+    "date": "2025-11-05"
+   },
+   {
+    "outlet": "Strafe Esports",
+    "title": "100 Thieves announce Zander to round out VCT 2025 roster",
+    "url": "https://www.strafe.com/news/read/100-thieves-announce-zander-for-2025-roster/",
+    "date": "2024-09-09"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Alexander \"Zander\" Dituri - VALORANT Player",
+    "url": "https://www.esportsearnings.com/players/91573-zander-alexander-dituri",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "zander (Alexander Dituri) 선수 프로필",
+    "url": "https://www.vlr.gg/player/8082",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "zander set to leave Shopify Rebellion Black after one year",
+    "url": "https://www.vlr.gg/772672/zander-set-to-leave-shopify-rebellion-black-after-one-year",
+    "date": "2026-10-13"
+   }
+  ]
+ },
+ "valorant:crazyguy": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "베트남 선수 Ngô Công Anh(응오 꽁 아인)으로, VLR은 그를 <b>1996년생</b> 인게임 리더로 소개합니다. 2026년에는 컨트롤러·척후대·감시자를 오가며 오더를 맡았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2020년 Team Big BAAM·Nigma Galaxy로 데뷔했고, BLEED에서 <b>어센션 퍼시픽 2023 우승</b>으로 2024 VCT 퍼시픽 리그에 올랐습니다. BLEED 합류 시점은 VLR이 '2022년 대체 선수로 들어와 주전', 더스파이크가 '2023 우승 명단'으로 적어 조금 다릅니다. 2024 스테이지 1에는 벤치에 있다가 스테이지 2에 돌아왔고, BLEED가 리그 파트너에서 빠진 뒤에는 2부 팀에서 뛰었습니다.",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "2025년 3월, 퍼시픽 스테이지 1 하루 전 Estrella 대신 RRQ의 새 IGL로 들어갔고(더스파이크 2025-03-21), 그 스테이지 1 결승에서 젠지를 꺾고 <b>우승</b>했습니다. 2025년은 스테이지 2 준우승·마스터스 토론토 7~8위·챔피언스 파리 9~12위였고, 2026년에는 킥오프 4위 뒤 스테이지 1에서 T1에, 스테이지 2에서 샤퍼·풀센스에 져 국제 대회에 나가지 못했습니다(VLR).",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "Sheep Esports가 2026년 11월 9일 GAM Esports행을 먼저 보도했고, VLR은 11월 27일 GAM의 공식 발표를 전했습니다. GAM은 2027~2028년 VCT 퍼시픽 파트너로 처음 발로란트에 들어오는 팀입니다. Pley(2026-12-22)에 따르면 명단은 전원 베트남 선수 5명(crazyguy·mihloggg·gin·Suka·K1LLERS)이고, 감독은 글로벌 이스포츠에서 스테이지 2 우승을 함께한 Platoon·Aimix Strange입니다. 첫 경기는 1월 11일 방콕 퍼시픽 킥오프, 상대는 친정 RRQ입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "아래 장비표(리퀴피디아, 장비 날짜 2025-12-29)는 레이저 바이퍼 V3 프로, 우팅 60HE, 조위 H-SR-SE 블루, HyperX Cloud III 무선, XL2566X+(400Hz), 800 DPI × 0.245(eDPI 196), 1728×1080입니다. 우리 매일 비교에서는 12월 22일 마우스가 바이퍼 V4 프로로, 헤드셋이 소니 인존 H9로 바뀌었다가 <b>다음 날 그대로 되돌아갔습니다</b>. 장비 날짜는 그대로였으니 편집이 되돌려진 것으로 보이며, 실제로 장비를 바꿨다고 보지 않습니다. 프로세팅스 페이지는 이번에 열지 못했습니다.",
+    []
+   ]
+  ],
+  "take": [
+   "<b>1728×1080:</b> 2024년 12월 이후 해상도가 적힌 발로란트 기록 [[R:n:m2024-12]]명 중 [[R:res:m2024-12:1728x1080]]명이 쓰는 해상도입니다. 16:10 비율이라 16:9 모니터에서는 늘리기나 검은 띠가 생기니, 따라 하기 전에 그래픽 카드 설정에서 화면 맞춤 방식부터 정하세요.",
+   "감도 eDPI 196(800 × 0.245)은 2024년 12월 이후 발로란트 감도 기록 [[E:n:m2024-12]]명의 중앙값([[E:med:m2024-12]])보다 낮고, 이보다 높게 쓰는 사람이 [[E:fastpct:m2024-12:196]]%입니다. 왜 이 감도를 쓰는지 본인이 밝힌 자료는 찾지 못했습니다.",
+   "패드 조위 H-SR-SE 블루는 최근 2년 발로란트 기록 [[@pad:GN:val]]명 중 SR-SE 이름이 붙은 [[@pad:GC:val:~srse]]명 가운데 하나입니다. 조위 SR-SE는 판(세대)이 바뀔 때마다 느낌이 조금씩 달라졌다고 정리돼 있어(G-SR-SE 제품 페이지 참고), 같은 이름을 사더라도 기록 날짜와 지금 파는 판이 같은지 먼저 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "VLR.gg",
+    "title": "GAM Esports kicks off Valorant venture by signing crazyguy",
+    "url": "https://www.vlr.gg/795371/gam-esports-kicks-off-valorant-venture-by-signing-crazyguy",
+    "date": "2026-11-27"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "Sources: crazyguy set to join GAM Esports for VCT Pacific 2027",
+    "url": "https://www.sheepesports.com/us/articles/sources-crazyguy-set-to-join-gam-esports-for-vct-pacific-2027/en",
+    "date": "2026-11-09"
+   },
+   {
+    "outlet": "Pley.gg",
+    "title": "GAM name all-Vietnamese five and two title-winning coaches",
+    "url": "https://pley.gg/valorant/gam-name-all-vietnamese-five-and-two-title-winning-coaches/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "Rex Regum Qeon Sign crazyguy as New IGL Ahead of VCT Pacific Stage 1",
+    "url": "https://www.thespike.gg/valorant/news/rex-regum-qeon-sign-crazyguy-as-new-igl-ahead-of-vct-pacific-stage-1/5962",
+    "date": "2025-03-21"
+   }
+  ]
  }
 }
