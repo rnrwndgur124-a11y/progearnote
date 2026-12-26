@@ -145,6 +145,11 @@ def norm(full):
     s = re.sub(r'^(steelseries qck heavy) \(?(?:xxl|large)\)?$', r'\1', s)   # 크기만 다른 판(공식 페이지 Medium·Large·XXL, steelseries-qck-heavy 손글)
     s = re.sub(r'^(artisan (?:fx )?(?:zero|hien) (?:xsoft|soft|mid)) (?:xs|s|m|l|xl|xxl)$', r'\1', s)   # 아티산 패드 크기(S~XXL)만 덧붙인 표기. 색 표기는 공식이 '색에 따라 미끄럼이 다를 수 있다'고 해 합치지 않음
     s = re.sub(r'^vaxee pa zygen$', 'vaxee pa', s)   # 2026-12-26 23시: 프로세팅스 VAXEE PA 리뷰가 '지그젠·아웃셋 무늬 판은 겉모습만 다르고 미끄러짐은 같다'고 밝힘 — 같은 패드인데 페이지가 둘(70·19명)로 갈려 있던 것. 표면이 다른 'PA Black'은 그대로
+    # 2026-12-27 00시: 같은 제품이 이름만 달라 페이지가 갈린 것(이번에 연 원문으로 확인)
+    s = re.sub(r'^logitech (?:g102|g203)(?: lightsync(?: rgb)?)?$', 'logitech g102', s)   # 로지텍 공식 설명서 제목이 'G102 | G203 LIGHTSYNC' 한 권이고 말레이시아 G102 판매 페이지 본문이 G203 으로 소개(아시아 이름 G102). '프로디지'(앞 세대)는 그대로 둔다
+    s = re.sub(r'^logitech (?:g )?g91[35](?: lightspeed)?(?: wireless)?$', 'logitech g915', s)   # 로지텍 말레이시아 공식 페이지 주소·제목은 G913, 본문 이름은 G915(풀사이즈). TKL 은 확인 전이라 그대로
+    s = re.sub(r'^alienware aw2521hf(?:a|l|la)$', 'alienware aw2521hf', s)   # 피씨모니터스: AW2521HF 는 영국·유럽에서 'AW2521HFA'로 이름이 바뀜, HFL 은 밝은 색 판(디스플레이닌자: 색만 다르고 값 같음)
+    s = re.sub(r'^lamzu (?:thorn 4k|thorn fanatic edition|thorn x fnatic|x fnatic thorn)$', 'lamzu thorn', s)   # '쏜 4K'·퓨나틱 특별판은 4K 수신기를 넣은 같은 쏜(테크파워업·프로세팅스, 기존 lamzu-thorn-4k 손글)
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 

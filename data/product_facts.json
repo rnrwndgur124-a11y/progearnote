@@ -3405,8 +3405,15 @@
   ]
  },
  "logitech-g102": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "facts": [
+   [
+    "<b>G102와 G203은 같은 마우스의 다른 이름</b>으로 봅니다. 로지텍 공식 설명서는 표지가 'G102 | G203 LIGHTSYNC' 한 권이고 본문도 'G102 / G203 LIGHTSYNC'로 함께 적었습니다. 말레이시아 공식 판매 페이지는 제목이 G102인데 소개 글은 G203으로 썼습니다. 그래서 이 페이지에 G203 기록을 합쳤습니다. 앞 세대인 '프로디지' 표기는 따로 둡니다.",
+    [
+     5,
+     1
+    ]
+   ],
    [
     "로지텍의 <b>입문용 유선</b> 게이밍 마우스입니다. 로지텍G 공식 말레이시아 몰의 G102 페이지는 200~8,000DPI, 버튼 6개, 약 1,680만 색 LIGHTSYNC RGB, G HUB로 설정 5개 저장을 적고 있는데, 설명 글은 'G203' 이름으로 쓰여 있습니다. 무게·크기는 그 페이지에 없었습니다.",
     [
@@ -3430,10 +3437,27 @@
     [
      4
     ]
+   ],
+   [
+    "값은 출시 때 40달러(PC 게이머 40달러·35파운드)였고, 톰스하드웨어는 '가끔 30달러에 팔린다', 게임즈레이더(2022-05-25)는 '자주 훨씬 싸게 할인한다'고 적었습니다. 게임즈레이더는 제목에 '값 대비 가장 좋은 선택'이라는 평을 달았고, PC 게이머(2020-05-06)는 80점을 주며 '믿을 만하고, 반응이 빠르고, 가볍다'고 했습니다.",
+    [
+     6,
+     7,
+     8
+    ]
+   ],
+   [
+    "아쉬운 점은 <b>모양이 납작하다</b>는 것이 가장 많이 겹쳤습니다. 톰스하드웨어(2020-08-25)는 '너무 납작하다', 게임즈레이더는 '꽤 납작한 편이라 큰 손에는 안 맞을 수 있다'고 했습니다. 톰스하드웨어는 고무 케이블과 받은 제품에서 온보드 메모리가 작동하지 않은 점을, PC 게이머는 앞 모델 G203 프로디지와 거의 같고 옆 버튼을 반대쪽으로 옮길 수 없다는 점을 들었습니다. 톰스가이드는 '완전한 좌우 대칭이 아니다'라고 적었습니다.",
+    [
+     6,
+     7,
+     8,
+     9
+    ]
    ]
   ],
   "record": [
-   "우리 기록 [[AC]]명은 오버워치 [[AGC:ow]]·워크래프트 3 [[AGC:wc3]]·osu! [[AGC:osu]]명입니다. 워크래프트 3 프로 [[AGN:wc3]]명 중 [[AGC:wc3]]명([[AGP:wc3]]%)으로 전체 평균([[AP]]%)보다 훨씬 높습니다. 한국 선수는 오버워치 Pine·Assassin(2020~2021년 기록)입니다.",
+   "G102·G203 표기를 합친 우리 기록 [[AC]]명은 오버워치 [[AGC:ow]]·워크래프트 3 [[AGC:wc3]]·osu! [[AGC:osu]]명입니다. 워크래프트 3 프로 [[AGN:wc3]]명 중 [[AGC:wc3]]명([[AGP:wc3]]%)으로 전체 평균([[AP]]%)보다 훨씬 높습니다. 한국 선수는 오버워치 Pine·Assassin(2020~2021년 기록)입니다.",
    "[[since]] 이후 마우스 기록 [[N]]건 중 [[C]]건(워크래프트 3 [[GC:wc3]]건·osu! [[GC:osu]]건)입니다. 최근 2년 워크래프트 3 순위에서는 [[GN:wc3]]명 중 [[GC:wc3]]명으로 데스애더 V2([[GC:wc3:Razer DeathAdder V2]]명)·지슈라 2([[GC:wc3:Logitech G PRO X SUPERLIGHT 2]]명)와 함께 [[GR:wc3]]위라, 값싼 유선 마우스가 이 종목에서는 아직 위쪽에 있습니다([[today]] 집계)."
   ],
   "skip": [
@@ -3465,6 +3489,36 @@
     "title": "Logitech G102 Light Sync Review",
     "url": "https://www.geekman.in/logitech-g102-light-sync-review",
     "date": "2022-02-14(2023-12-11 갱신)"
+   },
+   {
+    "outlet": "Logitech(공식 설명서)",
+    "title": "G102 | G203 LIGHTSYNC Setup Guide",
+    "url": "https://logitech.com/assets/66171/2/g102--g203-lightsync-web-qsg.pdf",
+    "date": "2020, 2026-12-27 확인"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G203 Lightsync Review: Basic Cutie",
+    "url": "https://www.tomshardware.com/reviews/logitech-g203-lightsync-mouse-review-basic-cutie",
+    "date": "2020-08-25"
+   },
+   {
+    "outlet": "PC Gamer",
+    "title": "Logitech G203 Lightsync gaming mouse review",
+    "url": "https://www.pcgamer.com/logitech-g203-lightsync-review-performance/",
+    "date": "2020-05-06"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Logitech G203 Lightsync review",
+    "url": "https://www.gamesradar.com/logitech-g203-lightsync-review",
+    "date": "2022-05-25"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Logitech G203 Lightsync review",
+    "url": "https://www.tomsguide.com/reviews/logitech-g203-lightsync",
+    "date": "2022-09-30 갱신"
    }
   ]
  },
@@ -9046,8 +9100,15 @@
   "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 믹스앰프 포함 여부, A40·A50·A10 같은 다른 아스트로 제품이 섞이지 않았는지 확인하세요."
  },
  "alienware-aw2521hf": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "facts": [
+   [
+    "이름이 넷으로 적힙니다. 피씨모니터스는 AW2521HF가 <b>영국·유럽에서 'AW2521HFA'로 이름이 바뀌었다</b>고 적었고, 'AW2521HFL'은 밝은 색(루나 라이트) 판이라고 했습니다. 디스플레이닌자도 HFL은 색만 다르고 값이 같다고 적었습니다. 그래서 이 페이지는 AW2521HF·HFA·HFL·HFLA 기록을 함께 셉니다. 숫자 하나 다른 AW2521H(360Hz)는 다른 모니터입니다.",
+    [
+     1,
+     4
+    ]
+   ],
    [
     "24.5인치 1080p <b>IPS 240Hz</b> 모니터입니다. 피씨모니터스(2020-07-10)는 AUO AHVA 패널, 단자는 DisplayPort 1.2a 하나와 HDMI 2.0 두 개, USB 3.0 허브와 헤드폰 단자, 받침대는 높이 130mm·세로 회전까지 된다고 적었습니다. 프리싱크는 DP·HDMI 모두, 엔비디아 지싱크 호환은 DP에서만 된다고 했습니다.",
     [
@@ -9077,11 +9138,17 @@
      3,
      1
     ]
+   ],
+   [
+    "디스플레이닌자(2022)는 종합 4.7점(디자인 5.0·화면 4.6·성능 4.7·값 4.5)에 당시 약 300달러로 '값에 비해 훌륭하다'고 했습니다. 오버드라이브는 빠름 4ms·아주 빠름 2ms·익스트림 1ms이고, 빠름이 잘 맞으며 위 두 단계는 역잔상이 생긴다고 했습니다. 입력 지연 약 2ms, 단점은 잔상 줄이기(모션 블러 감소) 기능이 없고 IPS 빛 번짐·평범한 명암비입니다.",
+    [
+     4
+    ]
    ]
   ],
   "record": [
-   "우리 기록에는 AW2521HF로 [[AC]]명, 색만 다른 'AW2521HFA·HFL·HFLA'까지 합치면 [[AC:Alienware AW2521HF|Alienware AW2521HFA|Alienware AW2521HFL|Alienware AW2521HFLA]]명입니다(각 표기는 사이트에 따로 페이지가 있습니다). 발로란트 [[AGC:val]]명·카운터스트라이크 [[AGC:cs]]명·로켓리그 [[AGC:rl]]명·레인보우식스 [[AGC:r6]]명이고, 한국 기록으로는 발로란트 Wavy가 있습니다.",
-   "모니터 기록 비율은 2021년 [[Y:2021]]%, 2023년 [[Y:2023]]%에서 2025년 [[Y:2025]]%로 줄었습니다. [[since]] 이후 이 표기로 확인된 사람은 [[C]]명(모니터 [[N]]명 중 [[R]]위), 네 가지 표기를 합치면 [[C:Alienware AW2521HF|Alienware AW2521HFA|Alienware AW2521HFL|Alienware AW2521HFLA]]명입니다. 같은 회사 360Hz 후속 <a href='/gear/alienware-aw2523hf/'>AW2523HF</a>는 같은 기간 [[C:Alienware AW2523HF]]명입니다([[today]] 집계)."
+   "AW2521HF·HFA·HFL·HFLA 네 표기를 합치면 우리 기록은 [[AC]]명이고 발로란트 [[AGC:val]]명·카운터스트라이크 [[AGC:cs]]명·로켓리그 [[AGC:rl]]명·레인보우식스 [[AGC:r6]]명입니다. 한국 기록으로는 발로란트 Wavy가 있습니다.",
+   "모니터 기록 비율은 2021년 [[Y:2021]]%, 2023년 [[Y:2023]]%에서 2025년 [[Y:2025]]%로 줄었습니다. [[since]] 이후 확인된 사람은 [[C]]명(모니터 [[N]]명 중 [[R]]위)이고, 같은 회사 360Hz 후속 <a href='/gear/alienware-aw2523hf/'>AW2523HF</a>는 같은 기간 [[C:Alienware AW2523HF]]명입니다([[today]] 집계)."
   ],
   "skip": [
    "어두운 게임·영화를 많이 본다면: 리뷰 세 곳 중 두 곳이 명암비·검은색 표현을 단점으로 들었고 HDR도 없습니다.",
@@ -9106,6 +9173,12 @@
     "title": "Alienware AW2521HF review: A great monitor with a very specific audience (Ford James)",
     "url": "https://www.gamesradar.com/alienware-aw2521hf-review-gaming-monitor/",
     "date": "2020-06-29"
+   },
+   {
+    "outlet": "Display Ninja",
+    "title": "Dell AW2521HF Review: 1080p 240Hz IPS FreeSync Gaming Monitor (Rob Shafer)",
+    "url": "https://www.displayninja.com/dell-aw2521hf-review/",
+    "date": "2022-02-04, 2022-11-24 갱신"
    }
   ],
   "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 AW2521H·AW2523HF처럼 이름이 비슷한 다른 에일리언웨어 모니터가 섞일 수 있으니 모델명 <b>AW2521HF</b>를 확인하세요."
@@ -9831,81 +9904,6 @@
     "title": "Dell AW2720HF Review (Rob Shafer)",
     "url": "https://www.displayninja.com/dell-aw2720hf-review/",
     "date": "2020-11-30 (2022-02-04 수정)"
-   }
-  ]
- },
- "lamzu-thorn-4k": {
-  "checked": "2026-12-26",
-  "facts": [
-   [
-    "'쏜 4K'는 따로 나온 새 모델이 아니라 <b>4K 수신기를 쓴 쏜</b>을 부르는 이름으로 쓰입니다. 테크파워업은 4K 수신기 없는 기본 쏜만 리뷰하면서 4,000Hz 결과는 '쏜 4K'에도 그대로 해당한다고 적었고, RTINGS 비교 페이지는 원판이 '따로 사는 수신기로 4,000Hz를 지원한다'고 했습니다. 반면 주황색 <b>퓨나틱×람주 쏜 4K 특별판</b>은 4K 수신기가 상자에 들어 있습니다. 우리 기록에는 어느 쪽인지 적혀 있지 않습니다.",
-    [
-     1,
-     2,
-     3,
-     4
-    ]
-   ],
-   [
-    "테크파워업 사양(기본판): 람주의 첫 <b>오른손 인체공학</b> 모양(앞서 나온 아틀란티스는 좌우 대칭)으로, 바시 아웃셋 AX와 비슷하지만 조금 길고 낮습니다. 119×66×42mm, <b>54g</b>, 픽스아트 PAW3395(50~26,000CPI), 기본 수신기 1,000Hz·4K 수신기 4,000Hz, 라에샤 광 스위치, TTC 실버 휠, 배터리 최대 80시간(람주 표기), 91.99달러입니다.",
-    [
-     1
-    ]
-   ],
-   [
-    "특별판 숫자는 조금 다릅니다. 프로세팅스(2023-12-05) 표는 52g·119×65×42, 정가 99.99달러이고 1,000Hz에서 80시간, 4,000Hz로는 2~3일마다 충전했다고 했습니다. 마우스로그는 52g, 출시 2023-11-08, 15,672엔으로 적었는데 모양을 '좌우 대칭'으로 적어 다른 두 곳(오른손 인체공학·'매우 비대칭')과 맞지 않습니다.",
-    [
-     3,
-     4
-    ]
-   ],
-   [
-    "프로세팅스는 <b>5/5</b>(Staff's Choice)를 주며 4K 수신기 포함, 독특한 인체공학 모양, 기본 발, 가벼움을 장점으로, 까다로운 소프트웨어 내려받기와 힘을 주면 나는 삐걱 소리를 단점으로 들었습니다. 뒤쪽 볼록한 부분이 가팔라 클로·팜 그립에 맞고 손가락 끝 그립에는 권하지 않았습니다.",
-    [
-     3
-    ]
-   ],
-   [
-    "후속 '쏜 V2'와 차이(RTINGS 비교 요약): V2는 조금 더 길고 옆면을 더 깎아 손을 잘 받쳐 주며, 광학 휠 인코더와 막힌 바닥판, <b>8,000Hz 수신기 포함</b>이 바뀐 점입니다. 대신 센서 추적 정확도는 조금 떨어지고 시험한 마감이 쉽게 긁혔다고 했습니다.",
-    [
-     2
-    ]
-   ]
-  ],
-  "record": [
-   "[[since]] 이후 확인 [[C]]건 가운데 발로란트가 [[GC:val]]건으로, 멕시코 선수 두 명(같은 날 확인)과 코스타리카 선수 한 명이고 나머지는 에이펙스입니다. 이보다 앞선 2023년 터키 CS 선수 기록이 하나 더 있어 전체 기간은 [[AC]]건입니다.",
-   "4K 표기 없이 적힌 <a href='/gear/lamzu-thorn/'>람주 쏜</a>은 같은 기간 [[C:Lamzu Thorn]]건이라, 둘을 합치면 [[C:Lamzu Thorn|Lamzu Thorn 4k]]건입니다. 마우스 [[N]]건 중 '쏜 4K' 이름만의 순위는 [[R]]위입니다([[today]] 집계)."
-  ],
-  "skip": [
-   "왼손잡이라면: 오른손 전용 모양입니다.",
-   "손가락 끝으로 잡는다면: 프로세팅스는 이 그립에 권하지 않았습니다.",
-   "기본판을 사면서 4,000Hz를 쓰려면: 기본 상자 수신기는 1,000Hz라 4K 수신기가 들었는지 상품명을 먼저 확인하세요.",
-   "8,000Hz가 꼭 필요하면: 8K 수신기가 함께 오는 후속 V2를 보세요."
-  ],
-  "src": [
-   {
-    "outlet": "TechPowerUp",
-    "title": "LAMZU Thorn Review",
-    "url": "https://techpowerup.com/review/lamzu-thorn",
-    "date": "2026-12-26 확인"
-   },
-   {
-    "outlet": "RTINGS",
-    "title": "LAMZU THORN vs THORN V2 (공개 요약)",
-    "url": "https://www.rtings.com/mouse/tools/compare/lamzu-thorn-lamzu-thorn-v2/37882/148509",
-    "date": "2026-12-26 확인"
-   },
-   {
-    "outlet": "ProSettings.net",
-    "title": "Fnatic x Lamzu Thorn Review",
-    "url": "https://prosettings.net/reviews/fnatic-lamzu-thorn/",
-    "date": "2023-12-05 (2024-11-20 수정)"
-   },
-   {
-    "outlet": "マウスログ(MouseLog)",
-    "title": "Fnatic x Lamzu THORN 4K Special Edition",
-    "url": "https://mouselog.jp/en/products/Fnatic-x-Lamzu-THORN-4K-Special-Edition",
-    "date": "2026-12-26 확인"
    }
   ]
  },
@@ -12317,6 +12315,473 @@
     "outlet": "Best Buy(판매 페이지 후기)",
     "title": "Logitech G440 Cloth Gaming Mouse Pad with Rubber Base Black",
     "url": "https://www.bestbuy.com/product/logitech-g440-cloth-gaming-mouse-pad-with-rubber-base-black/J7H7ZY8YTJ/sku/6514578/reviews",
+    "date": "2026-12-26 확인"
+   }
+  ]
+ },
+ "logitech-g915": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "이 페이지는 <b>풀사이즈(숫자 키패드 있음)</b> G915입니다. 로지텍 말레이시아 공식 페이지는 주소와 제목이 'G913'이고 본문 제목은 'G915'라, 아시아에서 G913으로 적힌 기록을 여기에 합쳤습니다. 숫자 키패드를 뺀 <a href='/gear/logitech-g915-tkl/'>G915 TKL</a>은 따로 봅니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "로우프로필 GL 스위치(리니어·택타일·클리키, 말레이시아 공식은 리니어·택타일만 표시)를 쓰고, 톰스하드웨어 기준 1.5mm에서 입력, 총 이동 2.7mm, 누르는 힘 50g입니다. 두께 22mm, 475×150mm, 무게 1,025g이고 라이트스피드 무선·블루투스·유선으로 쓸 수 있습니다. 미디어 키와 볼륨 휠이 따로 있습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "배터리는 출처마다 다르게 적었습니다. 톰스가이드(2019-08-15)는 'RGB를 켜고 하루 8시간씩 12일, 끄면 135일', PCGamesN은 'RGB 최대 밝기로 30시간'이라고 적고 직접 써 보니 하루 종일 켜서 약 3일이었다고 했습니다. 둘 다 적어 둡니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "평은 좋습니다. 톰스가이드는 에디터스 초이스를 주며 '타협 없는 최고급 무선 게이밍 키보드'라고 했고, 톰스하드웨어(2019-12-28 리뷰, 2020-06-02 갱신)는 게임과 타자 사이의 '훌륭한 중간점'이라고 했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "단점은 세 매체가 거의 같습니다. <b>비싸다(250달러)</b>, 손목 받침이 없다는 것이고, 톰스하드웨어는 키에 자국이 잘 남고 USB 연결 단자(패스스루)가 없다는 점도 들었습니다.",
+    [
+     2,
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "G913·G915 표기를 합쳐 전체 기간 [[AC]]건이고 CS [[AGC:cs]]건, 발로란트 [[AGC:val]]건, 에이펙스 [[AGC:apex]]건 순입니다. 2022년 기록이 가장 많고, 한국 선수 기록은 없습니다.",
+   "같은 회사 텐키리스 <a href='/gear/logitech-g915-tkl/'>G915 TKL</a>은 전체 기간 [[AC:Logitech G915 TKL]]건으로, 프로는 숫자 키패드 없는 쪽을 훨씬 많이 씁니다. 최근 2년([[since]] 이후) 풀사이즈 G915는 키보드 [[N]]건 중 [[C]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "마우스를 크게 움직이는 FPS 위주라면: 풀사이즈라 폭이 475mm입니다. 프로가 더 많이 쓰는 <a href='/gear/logitech-g915-tkl/'>G915 TKL</a>을 보세요.",
+   "손목 받침이 꼭 필요하다면: 상자에 들어 있지 않다는 지적이 세 매체 모두에서 나왔습니다.",
+   "무선이 필요 없다면: 리뷰들이 비싸다는 점을 가장 큰 단점으로 들었습니다. 유선 키보드가 더 싸게 나옵니다.",
+   "키가 깊게 눌리는 느낌을 좋아한다면: 총 이동 2.7mm인 얇은 스위치입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Logitech G(공식, 말레이시아)",
+    "title": "G913 (본문 제목 G915 Wireless Low Profile Gaming Keyboard)",
+    "url": "https://www.logitechg.com/en-my/shop/p/g913-low-profile-wireless-mechanical-gaming-keyboard",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G915 Lightspeed Mechanical Gaming Keyboard Review: Wireless Mechanical Prowess",
+    "url": "https://www.tomshardware.com/reviews/logitech-g915-lightspeed-mechanical-gaming-keyboard",
+    "date": "2019-12-28, 2020-06-02 갱신"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "Logitech G915 Review: The Wireless Gaming Keyboard, Evolved",
+    "url": "https://www.tomsguide.com/reviews/logitech-g915",
+    "date": "2019-08-15"
+   },
+   {
+    "outlet": "PCGamesN",
+    "title": "Logitech G915 리뷰(원문 제목을 받지 못해 주소로 표시: g915-lightspeed-gaming-keyboard-review-performance)",
+    "url": "https://pcgamesn.com/logitech/g915-lightspeed-gaming-keyboard-review-performance",
+    "date": "날짜 표시 없음, 2026-12-27 확인"
+   }
+  ]
+ },
+ "audio-technica-ath-m50x": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "게이밍 헤드셋이 아니라 <b>마이크가 없는 밀폐형 모니터 헤드폰</b>입니다. 사운드기어스(2024-08-06)는 '없다, 마이크가 있는 것은 무선판 M50xBT2'라고 답했습니다. 게임에서 음성 채팅을 하려면 따로 마이크가 필요해 방송·녹음을 하는 사람이 같이 고르는 경우가 많은 제품입니다.",
+    [
+     5
+    ]
+   ],
+   [
+    "45mm 드라이버, 감도 99dB(애플인사이더). 케이블은 <b>떼어 낼 수 있고</b> 돌려 잠그는 방식이며, 상자에 1.2m 일자·1.2~3m 꼬임·3m 일자 세 가닥이 들어 있습니다(애플인사이더·테크레이더). 다만 단자가 이 회사 전용이라 사운드기어스는 교체 케이블이 약 20달러라고 적었습니다. 이어컵은 돌아가고 접힙니다.",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "소리 평은 갈립니다. 사운드온사운드(2014-05)는 고음이 '피곤하지 않을 만큼 절제됐다', 저음이 다른 스튜디오 헤드폰보다 두드러진다고 했고, 테크레이더(2018-05-04)는 '생기 있지만 평탄하지는 않다', 왓하이파이(2014-12-11)는 '조금 두껍게 들린다'고 했습니다. 반대로 사운드기어스는 저음이 기준 곡선보다 '꽤 약하다'고 해, 매체마다 저음 판단이 다릅니다.",
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ],
+   [
+    "착용감과 차음: 사운드기어스는 6.6점(차음 3.1·착용감 6.9·내구성 6.9·가치 8.0/10)을 주며 '두어 시간은 편하다', 안경을 쓰면 불편하다고 했고, 테크레이더와 사운드기어스 모두 <b>귀가 덥다</b>를 단점으로 들었습니다. 차음은 사운드온사운드 '대부분 용도에 괜찮다', 테크레이더 '차음이 거의 없다'로 갈립니다. 애플인사이더(2023-02-15)는 4/5에 '플라스틱이 많다'를 단점으로 적었습니다.",
+    [
+     1,
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "값: 사운드온사운드 출시가 169달러(159파운드), 애플인사이더 169달러, 사운드기어스 정가 159달러로 적었습니다.",
+    [
+     1,
+     4,
+     5
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건으로 로켓 리그 [[AGC:rl]]건이 가장 많고 CS·에이펙스·오버워치가 [[AGC:cs]]건씩입니다. 가장 늦은 기록은 osu! overdahedge2014(2025-04)이고 한국 선수 기록은 없습니다.",
+   "최근 2년([[since]] 이후)은 헤드셋 기록 [[N]]건 중 [[C]]건입니다. 같은 밀폐형 스튜디오 헤드폰 <a href='/gear/beyerdynamic-dt-770-pro/'>DT 770 PRO</a>는 전체 기간 [[AC:Beyerdynamic DT 770 PRO]]건, 개방형 <a href='/gear/beyerdynamic-dt-990-pro/'>DT 990 PRO</a>는 [[AC:Beyerdynamic DT 990 PRO]]건으로 프로 기록은 그쪽이 많습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "마이크 달린 헤드셋 하나로 끝내고 싶다면: 마이크가 없습니다. 프로가 가장 많이 쓰는 <a href='/gear/hyperx-cloud-ii/'>HyperX Cloud II</a>를 보세요.",
+   "안경을 오래 쓴다면: 사운드기어스가 안경에 불편하다고 했습니다.",
+   "여름에 오래 쓴다면: 귀가 덥다는 지적이 두 매체에서 나왔습니다.",
+   "평탄한 소리가 꼭 필요하다면: 테크레이더는 '평탄하지 않다'고 했습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Sound On Sound",
+    "title": "Audio-Technica ATH M50x",
+    "url": "https://www.soundonsound.com/reviews/audio-technica-ath-m50x",
+    "date": "2014-05"
+   },
+   {
+    "outlet": "What Hi-Fi?",
+    "title": "Audio Technica ATH-M50x review",
+    "url": "https://www.whathifi.com/audio-technica/ath-m50x/review",
+    "date": "2014-12-11"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Audio-Technica ATH-M50X review",
+    "url": "https://www.techradar.com/reviews/audio-technica-ath-m50x",
+    "date": "2018-05-04"
+   },
+   {
+    "outlet": "AppleInsider",
+    "title": "Audio Technica ATH-M50x Review: Still great in 2023",
+    "url": "https://appleinsider.com/articles/23/02/16/audio-technica-ath-m50x-review-still-great-in-2023",
+    "date": "2023-02-15"
+   },
+   {
+    "outlet": "SoundGuys",
+    "title": "Audio-Technica ATH-M50x review",
+    "url": "https://www.soundguys.com/audio-technica-ath-m50x-592/",
+    "date": "2024-08-06"
+   }
+  ]
+ },
+ "steelseries-arctis-nova-pro-wireless": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "이 페이지는 이름에 '무선'이 확실히 적힌 기록만 모읍니다. 유선판과 무선판이 함께 섞일 수 있는 <a href='/gear/steelseries-arctis-nova-pro/'>Arctis Nova Pro</a> 페이지에 톰스하드웨어 리뷰를 정리해 두었으니, 여기서는 다른 매체 네 곳의 평가를 옮깁니다.",
+    []
+   ],
+   [
+    "네 매체 모두 <b>배터리 두 개를 갈아 끼우는 방식</b>을 적었고, 랩톱매그·프로세팅스는 이를 장점 목록 맨 앞에 두었습니다. 랩톱매그(2025-04-25)는 하나에 최대 22시간, 둘을 합쳐 44시간이라고 했고, 윈도우센트럴은 '무선 44시간, 블루투스 22시간'으로 적었습니다. PC 게이머(2022-11-08 갱신) 사양표는 30시간이고, 직접 써 보니 하나로 이틀 반은 쓴다고 했습니다. 프로세팅스(2022-11-23)는 '사실상 끝없는 배터리'라고 했습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "PC 게이머는 <b>88점</b>을 주며 저음과 음질, 착용감, 남은 배터리를 충전하는 베이스 스테이션을 좋게 봤고, 노이즈 캔슬링은 마이크 4개 하이브리드 방식에 주변 소리 듣기 3단계라고 적었습니다. 2.4GHz와 블루투스를 동시에 쓸 수 있고 무게는 338g(프로세팅스 337)입니다. 윈도우센트럴은 '모든 걸 다 잘한다'고 했고 주파수 응답을 유선 10~40,000Hz, 무선 10~22,000Hz로 나눠 적었습니다.",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "단점: PC 게이머는 범위를 벗어날 때 '놀랄 만큼 큰 잡음'이 나고 마이크 AI 소음 제거가 약하다고 했습니다. 랩톱매그는 노이즈 캔슬링·마이크·동시 연결은 좋지만 <b>오래 쓰면 불편하고 무겁다</b>(1.14파운드 표기), 블루투스·전원 버튼이 헷갈린다며 '주력 헤드셋은 아니다'라고 했습니다. 윈도우센트럴은 비싼 값, 앱, 왼쪽 이어컵 노이즈 캔슬링 마이크 돌기가 튀어나온 점을 들었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "값: 출시가 349~350달러(PC 게이머 350달러·330파운드), 유선판은 249~250달러입니다(랩톱매그·윈도우센트럴). 랩톱매그는 PS5용과 엑스박스용이 따로 있고 둘 다 PC에서 쓸 수 있다고 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건으로 기록 수 자체가 적습니다. 로켓 리그·에이펙스가 [[AGC:rl]]건씩이고, 한국 선수로는 발로란트 pr0xy(2023-01) 기록이 있습니다. 가장 늦은 기록은 로켓 리그 Burn(2026-03)입니다.",
+   "최근 2년([[since]] 이후) 헤드셋 기록 [[N]]건 중 [[C]]건입니다. 같은 회사 <a href='/gear/steelseries-arctis-nova-7-wireless-gen-2/'>Arctis Nova 7 Wireless Gen 2</a>는 전체 기간 [[AC:SteelSeries Arctis Nova 7 Wireless Gen 2]]건이고, 프로 헤드셋 1위 <a href='/gear/hyperx-cloud-ii/'>HyperX Cloud II</a>는 [[AC:HyperX Cloud II]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "오래 쓰면 머리가 무거운 게 싫다면: 랩톱매그가 무겁고 오래 쓰면 불편하다고 했습니다.",
+   "무선이 필요 없다면: 유선판이 출시가 기준 약 100달러 쌉니다. 두 판의 상자 구성 차이는 <a href='/gear/steelseries-arctis-nova-pro/'>Arctis Nova Pro</a> 페이지에 정리했습니다.",
+   "무선 수신 범위를 자주 벗어나는 방이라면: PC 게이머가 범위 밖에서 큰 잡음을 들었다고 했습니다.",
+   "PS5와 엑스박스를 모두 쓴다면: 판이 따로 나오니 상품명에서 어느 판인지 먼저 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer",
+    "title": "SteelSeries Arctis Nova Pro review",
+    "url": "https://www.pcgamer.com/steelseries-arctis-nova-pro-wireless-review/",
+    "date": "2022-11-08 갱신"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "SteelSeries Arctis Nova Pro review: A multi-platform monster that sits at the apex of all gaming headsets",
+    "url": "https://www.windowscentral.com/steelseries-arctis-nova-pro-review",
+    "date": "2022-06-02, 2024-10-29 갱신"
+   },
+   {
+    "outlet": "Laptop Mag",
+    "title": "ANC and hot-swappable batteries are great, but here's why the SteelSeries Arctis Nova Pro isn't my go-to gaming headset",
+    "url": "https://www.laptopmag.com/gaming/gaming-headsets/steelseries-arctis-nova-pro-review",
+    "date": "2025-04-25"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "SteelSeries Arctis Nova Pro Wireless Review",
+    "url": "https://prosettings.net/reviews/steelseries-arctis-nova-pro-wireless/",
+    "date": "2022-11-23"
+   }
+  ]
+ },
+ "zowie-ec2-c": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "EC2-C는 유선 EC2의 'C 버전'입니다. 조위 공식 사양표를 EC2와 나란히 보면 바뀐 것은 <b>케이블(고무 → 패러코드)</b>, <b>무게(일반 → 가볍게, 케이블 빼고 73g)</b>, <b>휠(16단 → 24단)</b>이고, 센서 3360·무광 코팅·DPI 400/800/1600/3200·125/500/1000Hz·드라이버 없이 쓰는 방식은 같습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "거루3D(2021-12-17) 발표 기사는 C 버전이 옛 모델보다 13~17g 가벼워졌고 케이블이 약 2m라고 적었습니다. 크기는 거루3D가 123mm·61~65mm·33~42mm로 적었고, 일로셰이프스 표는 길이 123·폭 65·높이 42.1mm입니다. 같은 C 시리즈 소형 EC3-C를 리뷰한 테크파워업은 C 시리즈의 바뀐 점으로 휠·더 부드러운 케이블과 함께, 작은 발 네 개가 큰 발 두 개로 바뀐 점과 클릭 지연을 낮게 설정할 수 있는 점을 들었습니다(EC2-C 자체 리뷰는 아님).",
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "크기는 EC1-C(대, 80g)·EC2-C(중, 73g)·EC3-C(소, 70g) 셋이고 모두 <b>오른손 전용</b>입니다(조위 공식). 공식 페이지는 손 크기 추천을 따로 적지 않았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "출처끼리 다른 점: EC3-C 무게를 조위는 케이블 빼고 70g, 테크파워업 사양표는 78g으로 적어, 케이블 포함 여부에 따라 숫자가 다릅니다. 유럽 공식 페이지에는 품절 알림 신청 창과 '단종' 문구가 있었지만 판매 상태를 확정하는 문장은 아니어서 판매 중인지는 판매처에서 확인하세요.",
+    [
+     2,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "EC2-C로 적힌 기록은 전체 기간 [[AC]]건이고 그중 CS가 [[AGC:cs]]건입니다. C 버전이 나온 뒤인 2022년 기록이 가장 많고, 가장 늦은 기록은 오버워치 SkizGravity(2026-10)입니다.",
+   "같은 모양의 판별로 보면 판 표시 없는 <a href='/gear/zowie-ec2/'>EC2</a> [[AC:ZOWIE EC2]]건, <a href='/gear/zowie-ec2-a/'>EC2-A</a> [[AC:ZOWIE EC2-A]]건, 무선 <a href='/gear/zowie-ec2-cw/'>EC2-CW</a> [[AC:ZOWIE EC2-CW]]건입니다. 최근 2년([[since]] 이후)은 마우스 [[N]]건 중 EC2-C가 [[C]]건, EC2-CW가 [[C:ZOWIE EC2-CW]]건으로 무선판 쪽이 많습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "왼손잡이라면: 오른손 전용 모양입니다.",
+   "선이 거슬린다면: 같은 모양 무선판 <a href='/gear/zowie-ec2-cw/'>EC2-CW</a>를 보세요. 최근 기록은 그쪽이 많습니다.",
+   "60g 아래 가벼운 마우스를 찾는다면: 공식 73g(케이블 제외)입니다.",
+   "4,000Hz 같은 높은 보고율이 필요하다면: 최대 1,000Hz입니다."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 싱가포르",
+    "title": "ZOWIE EC2-C Ergonomic eSports Gaming Mouse; New C Version",
+    "url": "https://zowie.benq.com/en-sg/mouse/ec2-c.html",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 유럽",
+    "title": "ZOWIE EC2-C Ergonomic eSports Gaming Mouse; New C Version",
+    "url": "https://zowie.benq.eu/en-eu/mouse/ec2-c.html",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "Guru3D",
+    "title": "ZOWIE Pixart 3360 EC1-C mouses",
+    "url": "https://www.guru3d.com/news-story/zowie-pixart-3360-ec1-c-mouses.html",
+    "date": "2021-12-17"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Zowie EC3-C Review (같은 C 시리즈 소형)",
+    "url": "https://techpowerup.com/review/zowie-ec3-c/single-page.html",
+    "date": "날짜 표시 없음, 2026-12-27 확인"
+   },
+   {
+    "outlet": "EloShapes",
+    "title": "Zowie EC2-C: Weight, Size and Specs",
+    "url": "https://www.eloshapes.com/mouse/compare?p=zowie-ec2-c",
+    "date": "2026-12-27 확인"
+   }
+  ]
+ },
+ "pulsar-xlite-v3": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "V2에서 바뀐 점(RTINGS 비교 요약·테크파워업): 몸통의 알약 모양 구멍을 없앤 <b>막힌 껍데기</b>, 조금 더 가벼운 무게, 새 센서(픽스아트 PAW3395, 26,000CPI), 따로 파는 4K 수신기를 쓰면 <b>4,000Hz</b>까지 올라가는 점입니다. 바닥은 V2처럼 열린 구조이고 발은 순수 PTFE로 그대로입니다. RTINGS는 V2가 센서 지연이, V3가 클릭 지연이 낫다고 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "크기는 소(1)·중(2)·대(3) 세 가지이고 오른손 인체공학 모양입니다. 테크파워업이 리뷰한 것은 <b>대(3) 59g</b>이고 다른 크기의 무게는 적지 않았습니다. 값은 99.95달러, 4K 수신기는 19.95달러를 따로 냅니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "배터리: 펄사 표기는 최대 100시간인데 테크파워업은 1,000Hz에서 약 70~75시간, 4,000Hz에서 약 15시간으로 추정해 표기보다 짧았습니다. 기본 수신기는 1,000Hz 밑에서 안정적이지 않았고 4K 수신기는 2,000·4,000Hz에서 안정적이었으며, 4,000Hz 클릭 지연은 0.8ms 이하였습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "테크파워업은 '추천'을 주면서 성능·클릭 지연·가벼움·휠·부드러운 충전 케이블을 장점으로, <b>껍데기 삐걱거림</b>, 뒤쪽 옆 버튼 품질, 한 번에 수신기 하나에만 연결되는 점을 단점으로 들었습니다. V2보다 버튼 눌림 전 유격이 크고 등 볼록한 부분이 낮아졌다고도 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "비슷한 이름 <a href='/gear/pulsar-xlite-v3-es/'>Xlite V3 eS</a>는 다른 판입니다. 테크파워업 기준 중(2) 크기 하나, 122×66×43mm·65g, 수신기 없이도 4,000Hz 무선·8,000Hz 유선, 마우스에 작은 화면과 바닥 버튼이 있어 소프트웨어 없이 설정하고, 값은 129.95달러입니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건 가운데 CS가 [[AGC:cs]]건이고, 2024년 7~10월에 확인된 CS 선수(Case Esports yepz 등)가 대부분입니다. 가장 늦은 기록은 에이펙스 Crazyface(2025-04)이고 한국 선수 기록은 없습니다.",
+   "최근 2년([[since]] 이후)은 마우스 [[N]]건 중 [[C]]건입니다. 같은 회사 앞 세대 <a href='/gear/pulsar-xlite-v2/'>Xlite V2</a>는 [[AC:Pulsar Xlite V2]]건, eS 판은 [[AC:Pulsar Xlite v3 eS]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "손이 작아 소(1)·중(2)을 볼 생각이라면: 리뷰된 무게(59g)와 평가는 대(3) 기준입니다.",
+   "4,000Hz를 바로 쓰고 싶다면: 기본 수신기는 1,000Hz라 4K 수신기를 따로 사야 합니다(4K가 기본인 eS 판도 있습니다).",
+   "삐걱거림에 예민하다면: 테크파워업이 대(3) 크기에서 껍데기 소리를 단점으로 들었습니다.",
+   "왼손잡이라면: 오른손 전용 모양입니다."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar Xlite V3 Review",
+    "url": "https://techpowerup.com/review/pulsar-xlite-v3",
+    "date": "날짜 표시 없음, 2026-12-27 확인"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar Xlite V3 Review — Value and Conclusion",
+    "url": "https://techpowerup.com/review/pulsar-xlite-v3/8.html",
+    "date": "날짜 표시 없음, 2026-12-27 확인"
+   },
+   {
+    "outlet": "RTINGS",
+    "title": "Pulsar Xlite V2 vs Xlite V3 (공개 요약)",
+    "url": "https://www.rtings.com/mouse/tools/compare/pulsar-xlite-v2-pulsar-xlite-v3/31512/37958",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar Xlite V3 eS Review",
+    "url": "https://techpowerup.com/review/pulsar-xlite-v3-es",
+    "date": "날짜 표시 없음, 2026-12-27 확인"
+   }
+  ]
+ },
+ "lamzu-thorn": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "'쏜 4K'는 따로 나온 새 모델이 아니라 <b>4K 수신기를 쓴 쏜</b>을 부르는 이름으로 쓰입니다. 테크파워업은 4K 수신기 없는 기본 쏜만 리뷰하면서 4,000Hz 결과는 '쏜 4K'에도 그대로 해당한다고 적었고, RTINGS 비교 페이지는 원판이 '따로 사는 수신기로 4,000Hz를 지원한다'고 했습니다. 반면 주황색 <b>퓨나틱×람주 쏜 4K 특별판</b>은 4K 수신기가 상자에 들어 있습니다. 그래서 이 페이지는 '쏜'·'쏜 4K'·퓨나틱판 표기를 한곳에 합쳐 셉니다. 우리 기록에는 4K 수신기를 실제로 썼는지까지는 적혀 있지 않습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "테크파워업 사양(기본판): 람주의 첫 <b>오른손 인체공학</b> 모양(앞서 나온 아틀란티스는 좌우 대칭)으로, 바시 아웃셋 AX와 비슷하지만 조금 길고 낮습니다. 119×66×42mm, <b>54g</b>, 픽스아트 PAW3395(50~26,000CPI), 기본 수신기 1,000Hz·4K 수신기 4,000Hz, 라에샤 광 스위치, TTC 실버 휠, 배터리 최대 80시간(람주 표기), 91.99달러입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "특별판 숫자는 조금 다릅니다. 프로세팅스(2023-12-05) 표는 52g·119×65×42, 정가 99.99달러이고 1,000Hz에서 80시간, 4,000Hz로는 2~3일마다 충전했다고 했습니다. 마우스로그는 52g, 출시 2023-11-08, 15,672엔으로 적었는데 모양을 '좌우 대칭'으로 적어 다른 두 곳(오른손 인체공학·'매우 비대칭')과 맞지 않습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "프로세팅스는 <b>5/5</b>(Staff's Choice)를 주며 4K 수신기 포함, 독특한 인체공학 모양, 기본 발, 가벼움을 장점으로, 까다로운 소프트웨어 내려받기와 힘을 주면 나는 삐걱 소리를 단점으로 들었습니다. 뒤쪽 볼록한 부분이 가팔라 클로·팜 그립에 맞고 손가락 끝 그립에는 권하지 않았습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "후속 '쏜 V2'와 차이(RTINGS 비교 요약): V2는 조금 더 길고 옆면을 더 깎아 손을 잘 받쳐 주며, 광학 휠 인코더와 막힌 바닥판, <b>8,000Hz 수신기 포함</b>이 바뀐 점입니다. 대신 센서 추적 정확도는 조금 떨어지고 시험한 마감이 쉽게 긁혔다고 했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'쏜'·'쏜 4K'·퓨나틱판 표기를 합치면 전체 기간 [[AC]]건이고 발로란트가 [[AGC:val]]건으로 가장 많습니다. 2023년 처음 나타난 뒤 2024~2025년 기록이 대부분이고 한국 선수 기록은 없습니다.",
+   "최근 2년([[since]] 이후)은 마우스 [[N]]건 중 [[C]]건이고, 가장 늦은 기록은 에이펙스 somnus3(2026-08)입니다. 모양을 비교한 <a href='/gear/vaxee-outset-ax/'>VAXEE Outset AX</a>는 전체 기간 [[AC:VAXEE Outset AX]]건입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "왼손잡이라면: 오른손 전용 모양입니다.",
+   "손가락 끝으로 잡는다면: 프로세팅스는 이 그립에 권하지 않았습니다.",
+   "기본판을 사면서 4,000Hz를 쓰려면: 기본 상자 수신기는 1,000Hz라 4K 수신기가 들었는지 상품명을 먼저 확인하세요.",
+   "8,000Hz가 꼭 필요하면: 8K 수신기가 함께 오는 후속 V2를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "LAMZU Thorn Review",
+    "url": "https://techpowerup.com/review/lamzu-thorn",
+    "date": "2026-12-26 확인"
+   },
+   {
+    "outlet": "RTINGS",
+    "title": "LAMZU THORN vs THORN V2 (공개 요약)",
+    "url": "https://www.rtings.com/mouse/tools/compare/lamzu-thorn-lamzu-thorn-v2/37882/148509",
+    "date": "2026-12-26 확인"
+   },
+   {
+    "outlet": "ProSettings.net",
+    "title": "Fnatic x Lamzu Thorn Review",
+    "url": "https://prosettings.net/reviews/fnatic-lamzu-thorn/",
+    "date": "2023-12-05 (2024-11-20 수정)"
+   },
+   {
+    "outlet": "マウスログ(MouseLog)",
+    "title": "Fnatic x Lamzu THORN 4K Special Edition",
+    "url": "https://mouselog.jp/en/products/Fnatic-x-Lamzu-THORN-4K-Special-Edition",
     "date": "2026-12-26 확인"
    }
   ]
