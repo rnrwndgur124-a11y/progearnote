@@ -7293,5 +7293,349 @@
     "date": "확인 2024-11-03 판"
    }
   ]
+ },
+ "counterstrike:sh1ro": {
+  "checked": "2026-12-26",
+  "oldgear": true,
+  "facts": [
+   [
+    "러시아 선수 드미트리 소콜로프로, 프로세팅스(2026-12-15 갱신)는 생일을 <b>2001년 7월 15일</b>, 소속을 팀 스피릿, 역할을 <b>AWP 담당</b>으로 적습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "메타레이팅스(2026-12-16)에 따르면 팀 스피릿의 2026년 마지막 대회는 PGL 메이저 싱가포르로, 8강에서 FURIA에 1:2로 져 5~8위였습니다. 같은 기사는 여름 IEM 쾰른 메이저에서는 4강에서 팀 팔콘스에 졌고, 올해 대회 우승이 세 번이라고 적었습니다(어느 대회인지는 기사에 없습니다).",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 기사가 옮긴 PGL 공식 유튜브 브이로그에서 그는 '이번 시즌 나 자신에게 만족하지 못했다', 최근 네 대회가 이런저런 이유로 잘 안 풀렸고 더 잘할 수 있었다고 말했습니다. 그러면서도 세 번 우승하고 여름 메이저를 잘 치렀으니 시즌 전체로는 괜찮았다고 덧붙였습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2021년 1월 기록(엑스트파이 M4·K4 TKL·G-SR·클라우드 II·XL2546)이라 오래됐습니다. 프로세팅스 마우스 이력은 2022년 9월부터 22줄인데, 그중 <b>9줄이 로지텍 슈퍼라이트 2</b>(색만 다름)입니다. 펄사 X2 V2(2024-10~2025-05)와 조위 EC2-DW·U2-DW·U3-DW(2025-12)를 거쳤고, 2026년에는 슈퍼스트라이크를 두 번 써 봤지만(X2 5월 19일~9월 7일, X3 10월 26일~11월 15일) 두 번 모두 슈퍼라이트 2로 돌아왔습니다. 지금은 12월 11일부터 시안 색입니다.",
+   "패드는 퀵 헤비와 조위 G-SR 계열을 오갑니다(2025-04 G-SR → 2025-12 G-SR 4 → 2026-02 G-SR III → 04-19 G-SR → 05-19 퀵 헤비 → 10-26 G-SR → 11-15 퀵 헤비). 2026년 4월 19일·5월 19일·10월 26일·11월 15일에는 마우스와 패드가 같은 날짜로 바뀌어 있는데, 프로세팅스가 확인한 날 한꺼번에 적었을 수도 있어 실제로 바꾼 날과는 다를 수 있습니다.",
+   "감도는 프로세팅스 기준 800 DPI × 1.04 = <b>eDPI 832</b>, 1,000Hz이고, 리퀴피디아 2021년 3월 표(800 × 1 = 800)와 거의 같습니다. 마우스는 여러 번 바꿨어도 감도는 5년 넘게 크게 손대지 않은 셈입니다. 한 바퀴는 약 50cm로, 2024년 12월 이후 CS2 감도 기록 [[E:n:m2024-12]]명의 중앙값 [[E:med:m2024-12]]보다 조금 빠르고 832보다 빠른 사람은 [[E:fast:m2024-12:832]]명입니다. 같은 AWP 담당인 FURIA <a href=\"/cs/molodoy/\">molodoy</a>(eDPI 760)보다도 조금 빠릅니다. 화면은 1152×864(4:3) 늘이기로, 같은 기간 해상도 기록 [[R:n:m2024-12]]명 중 [[R:res:m2024-12:1152x864]]명만 쓰는 값입니다.",
+   "따라 산다면 오래 그대로인 것부터 보는 편이 낫습니다. 모니터 조위 XL2586X+(600Hz)는 2025년 7월 27일부터 그대로이고, 최근 2년 CS2 모니터 기록 [[@monitor:GN:cs]]명 중 XL2586X 계열은 [[@monitor:GC:cs:~xl2586x]]명입니다. 슈퍼라이트 2는 CS2 마우스 [[@mouse:GN:cs]]명 중 [[@mouse:GC:cs:Logitech G PRO X SUPERLIGHT 2]]명, 퀵 헤비 계열은 패드 [[@pad:GN:cs]]명 중 [[@pad:GC:cs:~qckheavy]]명이 씁니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "sh1ro CS2 Settings",
+    "url": "https://prosettings.net/players/sh1ro/",
+    "date": "2026-12-15 갱신"
+   },
+   {
+    "outlet": "Metaratings (Cybersport)",
+    "title": "sh1ro: я остался недоволен собой в этом сезоне (Konstantin Smirnov)",
+    "url": "https://cybersport.metaratings.ru/news/sh1ro-ya-ostalsya-nedovolen-soboi-v-etom-sezone-681526/",
+    "date": "2026-12-16"
+   }
+  ],
+  "now": {
+   "date": "2026-12-15",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X SUPERLIGHT 2",
+     "시안 · 2026-12-11부터 (그 전 같은 제품 흰색, 11-15부터)"
+    ],
+    [
+     "keyboard",
+     "Logitech G PRO X2 RAPID",
+     "마젠타 · TKL · 2026-10-26부터 (그 전 우팅 80HE+ 프로스트, 08-28부터)"
+    ],
+    [
+     "pad",
+     "SteelSeries QcK Heavy",
+     "블랙 · 39.7×44.5cm · 6mm · 2026-11-15부터 (그 전 조위 G-SR, 10-26부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "블랙 · 2026-11-15부터 (그 전 클라우드 II, 2025-04-05부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2586X+",
+     "24인치 · 600Hz · 2025-07-27부터 (그 전 XL2566K, 2023-05-15부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "1.04",
+    "hz": "1,000Hz"
+   },
+   "note": "이어폰은 조위 이어폰(미출시, 2026-12-11부터)으로 적혀 있습니다. 화면은 1152×864(4:3) 늘이기입니다. 마우스 사양 칸의 폴링 2,000Hz는 제품 값이라 설정 표(1,000Hz)와 다릅니다."
+  }
+ },
+ "counterstrike:b1t": {
+  "checked": "2026-12-26",
+  "oldgear": true,
+  "facts": [
+   [
+    "우크라이나 선수로 생일은 <b>2003년 1월 5일</b>, 소속은 나투스 빈체레(NAVI)입니다. 본명 성은 프로세팅스(2026-12-13 갱신)가 바호우스키(Vakhovskyi), 핫스폰(2026-01-02)이 'Yevheniiovych'로 다르게 적습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "프로세팅스에 따르면 2021년 이스포츠 어워즈 올해의 신인이었고, HLTV 선수 순위에서 2021년 9위·2022년 16위·2024년 9위에 올랐습니다. 핫스폰은 그를 'NAVI의 미스터 컨시스턴트'라고 부르며, 23세에 CS:GO와 CS2에서 메이저를 한 번씩, 모두 두 번 우승했다고 적습니다. NAVI 전에는 NAVI 주니어에서 뛰었습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2021년 12월 기록(첫 슈퍼라이트·G-SR·XL2546·G PRO X)입니다. 감도는 그때 400 DPI × 1.42 = eDPI 568이었고, 지금 프로세팅스는 800 × 0.825 = <b>eDPI 660</b>·2,000Hz입니다. 핫스폰(2026-01)은 400 × 1.65로 적었는데 이것도 eDPI 660이라, DPI만 400에서 800으로 올리면서 실제 감도는 그대로 맞춘 것으로 보입니다. 한 바퀴는 약 63cm로, 2024년 12월 이후 CS2 감도 기록 [[E:n:m2024-12]]명의 중앙값 [[E:med:m2024-12]]보다 느리고 660보다 느린 사람은 [[E:slow:m2024-12:660]]명입니다.",
+   "장비는 손에 닿는 것 가운데 키보드만 자주 바뀝니다. 마우스는 2022년 9월부터 이력 6줄이 모두 로지텍 슈퍼라이트(첫 판·2)의 색만 다른 것이고, 모니터 조위 XL2566K(360Hz)는 2023년 4월 29일부터, 헤드셋 G PRO X 2는 2023년 8월 30일부터(2026년 1월 블랙 → 마젠타) 그대로입니다. 키보드는 2026년에만 네 줄입니다(2월 G Pro X TKL 래피드 → 7월 G Pro X TKL → 9월 TKL 래피드 → 10월 16일 G Pro X2 래피드 화이트).",
+   "패드는 프로세팅스가 2025년 9월 9일부터 조위 G-TR(47×39cm·3.5mm·박음질)로 적지만, 핫스폰(2026-01) 표에는 로지텍 G640 NAVI 크로스헤어 패드와 우팅 80HE 키보드로 적혀 있어 출처끼리 다릅니다. 최근 2년 CS2 기록에서 슈퍼라이트 2는 마우스 [[@mouse:GN:cs]]명 중 [[@mouse:GC:cs:Logitech G PRO X SUPERLIGHT 2]]명, XL2566K는 모니터 [[@monitor:GN:cs]]명 중 [[@monitor:GC:cs:ZOWIE XL2566K]]명, G PRO X 2 헤드셋은 [[@headset:GN:cs]]명 중 [[@headset:GC:cs:Logitech G PRO X 2 LIGHTSPEED]]명입니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "b1t CS2 Settings",
+    "url": "https://prosettings.net/players/b1t/",
+    "date": "2026-12-13 갱신"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "b1t CS2 Settings: Mouse, Crosshair, Viewmodel & More (Daniel Morris)",
+    "url": "https://www.hotspawn.com/counter-strike/guide/b1t-cs2-settings",
+    "date": "2026-01-02 (09-28 수정)"
+   }
+  ],
+  "now": {
+   "date": "2026-12-13",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X SUPERLIGHT 2",
+     "시안 · 2026-06-12부터 (그 전 같은 제품 블랙, 2024-09-24부터)"
+    ],
+    [
+     "keyboard",
+     "Logitech G PRO X2 RAPID",
+     "화이트 · TKL · 2026-10-16부터 (그 전 G Pro X TKL 래피드 블랙, 09-19부터)"
+    ],
+    [
+     "pad",
+     "ZOWIE G-TR",
+     "47×39cm · 3.5mm · 2025-09-09부터 (그 전 G-SR II, 2023-11-23부터)"
+    ],
+    [
+     "headset",
+     "Logitech G PRO X 2 LIGHTSPEED",
+     "마젠타 · 2026-01-17부터 (그 전 같은 제품 블랙, 2023-08-30부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566K",
+     "24.5인치 · 360Hz · 2023-04-29부터"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.825",
+    "hz": "2,000Hz"
+   },
+   "note": "이어폰 젠하이저 CX 300S(2025-02-09부터)도 적혀 있습니다. 화면은 1280×960(4:3) 늘이기입니다."
+  }
+ },
+ "valorant:alfajer": {
+  "checked": "2026-12-26",
+  "oldgear": true,
+  "facts": [
+   [
+    "튀르키예 선수 에미르 알리 베데르로, 프로세팅스(2026-11-30 갱신)는 생일을 <b>2005년 6월 10일</b>로 적습니다. 스트레이프(2026-11-05)에 따르면 2022년 5월 9일 16세에 서리얼 이스포츠에서 FNATIC으로 옮겼고(Enzo와 함께), 4년 넘게 뛴 뒤 FNATIC이 떠난다고 발표했습니다. 떠난 이유는 기사에 없습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "같은 기사가 정리한 FNATIC 시절 성적은 2023년 VCT 록인 상파울루·마스터스 도쿄 우승(국제 대회 2회), 2024년 EMEA 스테이지 두 번 우승, 2025년 스테이지 1 지역 우승입니다. 2025년에는 마스터스 토론토와 챔피언스 파리에서 준우승했고, 챔피언스 결승은 NRG에 2:3으로 졌습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "VLR(2026-11-25)은 젠틀 메이츠의 2027년 명단을 Boaster·Alfajer·Ruxic·kozzy·MAGNUM으로 전했습니다. Boaster·Alfajer와 보조 코치 Desmo가 FNATIC 출신이고, Boaster와 Alfajer는 록인·마스터스 도쿄를 함께 우승한 짝이라고 적습니다. 첫 무대는 1월 EMEA 킥오프입니다. 프로세팅스도 소속을 젠틀 메이츠로 적지만, specs.gg(2026-12 표기)는 아직 FNATIC으로 적고 있습니다.",
+    [
+     3,
+     1,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 '과거 장비 기록'은 리퀴피디아 2023년 8월 기록(데스애더 V3 프로 화이트·FNATIC 미니스트리크·FX 제로 소프트·INZONE H9·XL2566K)입니다. 프로세팅스 마우스 이력은 데스애더 V3 프로(2025-01) → 데스애더 V4 프로(2025-04~, 블랙·화이트·그린) → 로지텍 슈퍼스트라이크 X2(2026-07-27) → <b>X3(2026-11-09)</b> 순서라, 2026년 하반기에 레이저에서 로지텍으로 바꿨습니다. specs.gg는 아직 데스애더 V4 프로로 적어 출처끼리 다릅니다.",
+   "감도는 프로세팅스 기준 1600 DPI × 0.112 = <b>eDPI 179.2</b>입니다. 리퀴피디아(2023)와 specs.gg는 400 × 0.45 = 180이라, 출처마다 DPI는 달라도 실제 감도는 사실상 같습니다. 한 바퀴는 약 73cm로, 2024년 12월 이후 발로란트 감도 기록은 [[E:n:m2024-12]]명, 중앙값은 [[E:med:m2024-12]]이고, 179보다 느린 사람이 [[E:slow:m2024-12:179]]명, 빠른 사람이 [[E:fast:m2024-12:179]]명입니다. 마우스는 레이저에서 로지텍으로 바뀌었어도 감도는 2023년 기록과 지금이 사실상 같습니다.",
+   "남과 가장 다른 것은 모니터입니다. 2025년 1월 7일부터 소니 INZONE M10S(27인치·2560×1440·480Hz OLED)를 쓰는데, 최근 2년 발로란트 모니터 기록 [[@monitor:GN:val]]명 중 M10S는 [[@monitor:GC:val:~m10s]]명입니다. 키보드도 소니 INZONE KBD-H75(2026-04-07부터, 그 전 1~4월에는 우팅 60HE v2와 오갔음)이고, 헤드셋은 유선 하이퍼엑스 클라우드 II가 2023년 7월부터 그대로입니다. 패드는 FX 제로 소프트 오렌지(42×49cm·3.5mm, 2026-05-11부터)와 펄사 새턴 프로를 오갔습니다. 슈퍼스트라이크 계열은 발로란트 마우스 [[@mouse:GN:val]]명 중 [[@mouse:GC:val:~superstrike]]명입니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Alfajer VALORANT Settings",
+    "url": "https://prosettings.net/players/alfajer/",
+    "date": "2026-11-30 갱신"
+   },
+   {
+    "outlet": "STRAFE",
+    "title": "FNATIC Part Ways With Alfajer After Four Years (Bruno Rodrigues)",
+    "url": "https://www.strafe.com/news/read/fnatic-part-ways-with-alfajer-after-four-years/",
+    "date": "2026-11-05"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "Gentle Mates unveil 2027 roster with Boaster, Alfajer, Ruxic, kozzy, and MAGNUM",
+    "url": "https://www.vlr.gg/794381/gentle-mates-unveil-2027-roster-with-boaster-alfajer-ruxic-kozzy-and-magnum",
+    "date": "2026-11-25"
+   },
+   {
+    "outlet": "specs.gg",
+    "title": "Alfajer VALORANT Settings & Equipment",
+    "url": "https://specs.gg/Alfajer",
+    "date": "2026-12 표기(조회 2026-12-26)"
+   }
+  ],
+  "now": {
+   "date": "2026-11-30",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Logitech G PRO X3 SUPERSTRIKE",
+     "마젠타 이클립스 · 59g · 2026-11-09부터 (그 전 G Pro X2 슈퍼스트라이크, 07-27부터)"
+    ],
+    [
+     "keyboard",
+     "Sony INZONE KBD-H75",
+     "75% · 2026-04-07부터 (그 전 우팅 60HE v2 실버, 02-02부터)"
+    ],
+    [
+     "pad",
+     "Artisan FX Zero Soft",
+     "오렌지 · 42×49cm · 3.5mm · 2026-05-11부터 (그 전 펄사 eS 새턴 프로 블랙, 05-03부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud II",
+     "유선 · 2023-07-13부터"
+    ],
+    [
+     "monitor",
+     "Sony INZONE M10S",
+     "27인치 · 2560×1440 · 480Hz OLED · 2025-01-07부터 (그 전 XL2566K, 2023-02-10부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "1600",
+    "sens": "0.112",
+    "hz": "1,000Hz"
+   },
+   "note": "화면은 1920×1080(16:9) 레터박스입니다. specs.gg(2026-12 표기)는 마우스를 데스애더 V4 프로, 감도를 400 × 0.45로 적어 다릅니다."
+  }
+ },
+ "valorant:f0rsaken": {
+  "checked": "2026-12-26",
+  "oldgear": true,
+  "facts": [
+   [
+    "인도네시아 선수 제이슨 수산토로, 프로세팅스(2026-11-23 갱신)는 생일을 <b>2004년 3월 25일</b>, 소속을 페이퍼 렉스(PRX)로 적습니다. 원래 CS:GO 선수로 BOOM 이스포츠 등에서 주로 3부 대회를 뛰었고, CS:GO 팀이던 페이퍼 렉스가 발로란트로 바꿀 때 함께 넘어왔다고 적습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "인사이더 게이밍(2026-11-19)은 PRX 2027년 명단을 f0rsakeN·something·invy·PatMen·Primmie로 전하며, <b>2021년 첫 명단 가운데 남은 사람은 f0rsakeN 한 명</b>이라고 적었습니다. Jinggg는 떠났고 d4v41은 벤치로 갔습니다. 기사는 팀이 2022년 이후 VCT 퍼시픽 스플릿을 네 번 우승했다고 씁니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "2027 잔류를 먼저 보도한 시프 이스포츠 기사(페이지에 날짜 표기 없음)는 PRX가 2025년 마스터스 토론토에서 첫 국제 대회 우승, 챔피언스 파리 4위를 했고, 2026년에는 마스터스 산티아고 결승에서 농심 레드포스에, 마스터스 런던 결승에서 LEV에 져 국제 대회 준우승이 두 번이었다고 정리합니다. 2026년 스테이지 1 지역 우승은 'f0rsakeN과 something이 이끌었다'고 적었고, 챔피언스 상하이는 8강에서 LOUD, 패자조에서 T1에 져 7~8위였습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "마우스는 자기 이름을 단 <b>펄사 수산토-X</b>(프로세팅스 사양 50g)를 2025년 9월 1일부터 1년 넘게 그대로 씁니다. 그 전 2024년 8월~2025년 3월에는 이력이 여섯 줄(닌주츠 소라 V2 → 슈퍼라이트 2 → 라므주 마야 X 화이트 → 엔드게임 기어 OP1 8k → 마야 X 블랙 → 마야 X 화이트)이나 됐던 것과 대조적입니다. 다만 우리 리퀴피디아 감도 표(2023-12)에도 'Susanto-X Pro Series'라는 이름이 이미 적혀 있어, 언제부터 썼는지는 출처마다 다릅니다.",
+   "감도는 출처마다 셋 다 다릅니다. 프로세팅스 800 DPI × 0.55 = <b>eDPI 440</b>(2,000Hz), specs.gg(2026-12 표기) 800 × 0.645 = 516(4,000Hz), 리퀴피디아(2023-12) 800 × 0.712 = 약 570입니다. 셋 다 빠른 쪽이라는 점은 같습니다. 440이면 한 바퀴가 약 30cm이고, 2024년 12월 이후 발로란트 감도 기록 [[E:n:m2024-12]]명(중앙값 [[E:med:m2024-12]]) 가운데 440보다 빠른 사람은 [[E:fast:m2024-12:440]]명뿐입니다. 화면은 1440×900(16:10) 꽉 채우기인데, 같은 기간 리퀴피디아 해상도 기록 [[R:n:m2024-12]]명 가운데 1440×900은 [[R:res:m2024-12:1440x900]]명입니다.",
+   "나머지는 흐름에 가까운 구성입니다. 모니터 XL2566X+(400Hz)는 2024년 11월부터, 키보드 우팅 60HE v2는 2026년 1월부터(2월 실버로), 패드 펄사 eS 새턴 프로 레드(50×50cm·4mm)는 2026년 4월부터, 헤드셋은 11월 23일 클라우드 III 무선에서 유선 화이트로 바꿨습니다. 최근 2년 발로란트 기록에서 수산토-X는 마우스 [[@mouse:GN:val]]명 중 [[@mouse:GC:val:~susanto]]명(리퀴피디아 장비 표에 적힌 수), 새턴 프로 계열은 패드 [[@pad:GN:val]]명 중 [[@pad:GC:val:~saturnpro]]명, 60HE 계열은 키보드 [[@keyboard:GN:val]]명 중 [[@keyboard:GC:val:~wooting60he]]명입니다([[@mouse:today]] 집계, 리퀴피디아 기준)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "f0rsakeN VALORANT Settings",
+    "url": "https://prosettings.net/players/f0rsaken/",
+    "date": "2026-11-23 갱신"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "Paper Rex full roster for VCT 2027 confirmed, Primmie joins PRX (Darragh Harbinson)",
+    "url": "https://insider-gaming.com/paper-rex-full-roster-for-vct-2027-confirmed-primmie-joins-prx/",
+    "date": "2026-11-19"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "Sources: Paper Rex set to retain f0rsakeN and something for 2027 VCT season",
+    "url": "https://www.sheepesports.com/en/articles/sources-paper-rex-set-to-retain-f0rsaken-and-something-for-2027-vct-season/en",
+    "date": "날짜 표기 없음(조회 2026-12-26)"
+   },
+   {
+    "outlet": "specs.gg",
+    "title": "f0rsakeN VALORANT Settings & Equipment",
+    "url": "https://specs.gg/f0rsakeN/valorant",
+    "date": "2026-12 표기(조회 2026-12-26)"
+   }
+  ],
+  "now": {
+   "date": "2026-11-23",
+   "src": 1,
+   "items": [
+    [
+     "mouse",
+     "Pulsar Susanto-X",
+     "50g · 2025-09-01부터 (그 전 라므주 마야 X 화이트, 2025-03-31부터)"
+    ],
+    [
+     "keyboard",
+     "Wooting 60HE v2",
+     "실버 · 2026-02-02부터 (그 전 같은 제품 블랙, 01-06부터)"
+    ],
+    [
+     "pad",
+     "Pulsar eS Saturn Pro",
+     "레드 · 50×50cm · 4mm · 2026-04-07부터 (그 전 펄사×LGG 새턴 프로 블랙, 03-02부터)"
+    ],
+    [
+     "headset",
+     "HyperX Cloud III",
+     "화이트 · 2026-11-23부터 (그 전 클라우드 III 무선, 02-02부터)"
+    ],
+    [
+     "monitor",
+     "ZOWIE XL2566X+",
+     "24인치 · 400Hz · 2024-11-12부터 (그 전 XL2546K, 09-04부터)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "0.55",
+    "hz": "2,000Hz"
+   },
+   "note": "화면은 1440×900(16:10) 꽉 채우기입니다. specs.gg(2026-12 표기)는 감도 0.645·4,000Hz, 키보드 60HE+로 적어 다릅니다."
+  }
  }
 }
