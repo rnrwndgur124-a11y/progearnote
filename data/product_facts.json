@@ -13120,5 +13120,234 @@
     "date": "2026-12-27 확인"
    }
   ]
+ },
+ "logitech-g304": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "로지텍 말레이시아 공식 페이지는 제목 칸에 G305, 본문 제목에 G304를 함께 씁니다. 적힌 사양(HERO 센서·200~12,000 DPI·400 IPS 이상·LIGHTSPEED 무선·AA 건전지 하나로 250시간)이 탐스하드웨어가 리뷰한 G305와 같아 <b>같은 마우스를 지역마다 다른 이름으로 파는 것</b>으로 보입니다. 다만 두 이름이 같은 제품이라고 직접 밝힌 문장은 찾지 못했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "탐스하드웨어(2020-09-23, 주내 베네)는 무게 99g, 버튼 6개, 1,000Hz, 크기 116.6×62.2×38.1mm(4.59×2.45×1.50인치), 정가 59.99달러로 적었습니다. 결론은 '게임과 일상 작업 모두 좋고 들고 다니기 쉽다'입니다. 단점으로는 <b>충전식이 아님</b>, 큰 손에는 작게 느껴질 수 있음, 같은 값 경쟁작이 많음을 꼽았고, 옆 버튼을 반대쪽으로 바꿀 수 없어 오른손잡이에 맞춘 제품이라고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "AA 건전지를 넣어 쓰는 구조라는 점이 요즘 충전식 경량 마우스와 가장 다른 점입니다. 노트북체크(2025-12-27, 하네스 브레허)는 후속 <b>G304 X</b>가 무게를 42% 줄이고(2온스 남짓) USB-C 충전식으로 바뀌었으며, 대신 배터리 시간은 250시간에서 106시간으로 줄었다고 전했습니다. 같은 기사는 HERO 센서가 12,000에서 25,600 DPI로 올라갔다고 적었습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "G304 X를 써 본 가젯 필리피나스(2026-12-14, 지안카를로 비테르보)는 57g, 106시간, 10분 충전에 11시간 넘게 사용, 주 버튼 2천만 회(옛 G304의 두 배)라고 적고 10점 만점에 8.6점을 줬습니다. 단점은 1kHz 폴링만 지원, 블루투스 없음, 작은 옆 버튼입니다. 두 기사 모두 모양은 G304와 거의 같다고 봤습니다.",
+    [
+     4,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건이 워크래프트 3·osu!·발로란트·에이펙스 등에 흩어져 있고, 확인 연도는 2020~2025년입니다.",
+   "[[since]] 이후는 마우스 [[N]]건 중 [[C]]건으로 둘 다 2025년 11월 워크래프트 3 선수입니다. FPS 대회 선수의 최근 기록에는 남아 있지 않습니다. 프로 기록 수는 판매량과 다르니 인기 척도로 읽지 마세요([[today]] 집계). 우리 기록 'G304'는 2025년 말 나온 G304 X와 구분되지 않을 수 있습니다."
+  ],
+  "skip": [
+   "충전식 무선을 원한다면: G304는 AA 건전지를 씁니다(탐스하드웨어 단점 1번). 충전식은 G304 X입니다.",
+   "70g 아래 가벼운 마우스를 원한다면: 탐스하드웨어 사양표 무게가 99g입니다.",
+   "손이 크다면: 탐스하드웨어가 '큰 손에는 작게 느껴질 수 있다'고 했습니다. 왼손잡이도 옆 버튼 위치가 맞지 않습니다."
+  ],
+  "buynote": "지금은 <b>G304(AA 건전지)</b>와 <b>G304 X(충전식·57g)</b>가 함께 팔릴 수 있습니다. 상품명에 'X'가 있는지, 충전 방식이 무엇인지 확인하세요.",
+  "src": [
+   {
+    "outlet": "Logitech G (말레이시아 공식)",
+    "title": "G304 LIGHTSPEED Wireless Gaming Mouse",
+    "url": "https://www.logitechg.com/en-my/shop/p/g305-lightspeed-wireless-gaming-mouse",
+    "date": "2026-12-27 확인"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Logitech G305 Lightspeed Review (Junae Benne)",
+    "url": "https://tomshardware.com/reviews/logitech-g305-lightspeed",
+    "date": "2020-09-23"
+   },
+   {
+    "outlet": "Notebookcheck",
+    "title": "Logitech G304 X Lightspeed: Cheap and ultralight gaming mouse with 106 hours of battery life emerges (Hannes Brecher)",
+    "url": "https://www.notebookcheck.net/Logitech-G304-X-Lightspeed-Cheap-and-ultralight-gaming-mouse-with-106-hours-of-battery-life-emerges.1192818.0.html",
+    "date": "2025-12-27"
+   },
+   {
+    "outlet": "Gadget Pilipinas",
+    "title": "Logitech G304 X review (Giancarlo Viterbo)",
+    "url": "https://www.gadgetpilipinas.net/2026/12/logitech-g304-x-review/",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ "logitech-g213": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "G213 Prodigy는 <b>기계식이 아닌 멤브레인(러버돔) 키보드</b>입니다. 로지텍은 이를 'Mech-Dome'이라 부르며, 두 리뷰 모두 키 이동 4mm·입력 힘 50g으로 적었습니다. 풀배열이고 손목 받침은 떼어지지 않습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "평가는 시기에 따라 갈렸습니다. PC월드(2017-04-28, 헤이든 딩먼)는 정가 70달러에 '러버돔치고 괜찮은 타건감'을 인정하면서도, 진짜 기계식 값에 가까운 가격·약한 만듦새·큰 크기 때문에 '다른 제품을 보는 게 낫다'고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "테크레이더(2020-05-25, 마이크 제닝스)는 값이 50달러(40파운드)로 내려간 뒤 리뷰해 '만족스러운 타건감'과 많은 미디어 키(볼륨 롤러·게임 모드·조명 끄기 버튼)를 장점으로 꼽았습니다. 단점은 평범한 만듦새, 약하고 고르지 않은 조명, 경쟁작보다 큰 크기(452×218mm)입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "조명은 키마다가 아니라 <b>5구역 RGB</b>입니다(테크레이더). 테크레이더는 음료를 쏟았을 때 버티도록 만든 구조(spill-resistant)와 꼰 케이블을 적었고, 동시 입력 수는 로지텍이 밝히지 않아 '최소 10개'로 추정했습니다. PC월드도 구역 조명이 비싼 로지텍 키보드보다 고르지 않다고 봤습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건이고 에이지 오브 엠파이어가 [[AGC:aoe]]건으로 가장 많습니다. 발로란트·오버워치·배그 기록도 있습니다.",
+   "[[since]] 이후는 키보드 [[N]]건 중 [[C]]건(2025년 워크래프트 3 hankk, 2026년 osu! HenNEET)입니다. FPS 프로 키보드 기록은 대부분 기계식·자석축이라, 이 제품은 '프로 장비'보다 값싼 입문용으로 보는 편이 맞습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "기계식 타건감을 원한다면: 멤브레인(러버돔)입니다.",
+   "책상이 좁다면: 손목 받침이 붙어 있어 깊이 218mm, 폭 452mm입니다.",
+   "키마다 다른 색 조명을 원한다면: 5구역 조명입니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 로지텍 <b>기계식 키보드(PRO TKL 등)</b>가 섞여 나올 수 있으니 상품명에 'G213'이 있는지 확인하세요.",
+  "src": [
+   {
+    "outlet": "TechRadar",
+    "title": "Logitech G213 Prodigy review (Mike Jennings)",
+    "url": "https://www.techradar.com/reviews/logitech-g213-prodigy",
+    "date": "2020-05-25"
+   },
+   {
+    "outlet": "PCWorld",
+    "title": "Logitech G213 Prodigy review: An ambitious keyboard that's oversized and overpriced (Hayden Dingman)",
+    "url": "https://www.pcworld.com/article/406542/logitech-g213-prodigy-review-an-ambitious-keyboard-thats-oversized-and-overpriced.html",
+    "date": "2017-04-28"
+   }
+  ]
+ },
+ "razer-viper-mini-signature-edition": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "레이저가 2023년 2월 2일 발표한 <b>마그네슘 합금 외골격</b> 무선 마우스입니다. 값은 279.99달러(319.99유로)이고, 처음에는 레이저 공식 몰에서만 팔았습니다. 모양은 기존 바이퍼 미니와 같고 크기는 약 119×62×39mm입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "공식 사양: 무게 49g(케이블 제외), 포커스 프로 30K 센서(750IPS·70G), 3세대 광 스위치 9천만 회, 하이퍼폴링 동글로 무선 4,000Hz, 배터리 최대 60시간, 90분 안 완충, 유리 소재 마우스 피트, 보증 3년.",
+    [
+     1
+    ]
+   ],
+   [
+    "윈도우 센트럴(2023-02-02, 대니얼 루비노)은 같은 회사 바이퍼 V2 프로(58g)보다 9g 가볍다고 비교했고, 장점으로 49g·4,000Hz·튼튼한 마그네슘 몸체를, 단점으로 <b>매우 비싼 값·한정 생산·오른손 전용</b>을 꼽았습니다. 이 리뷰는 무게·지연 같은 측정값을 싣지 않았고, 평가가 매우 호의적이라는 점을 감안해 읽어야 합니다.",
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    "외골격은 구멍을 뚫은 것이 아니라 뼈대 사이를 크게 비운 구조입니다. 윈도우 센트럴은 구멍을 내면 강도가 떨어지기 때문에 금속 뼈대 방식으로 만들었다고 설명했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건으로 발로란트·오버워치·레인보우식스·에이펙스에 흩어져 있고, 한국 선수 기록도 2건 있습니다. 확인 연도는 2023~2025년입니다.",
+   "[[since]] 이후는 마우스 [[N]]건 중 [[C]]건(2025년 오버워치 Noxious, 레인보우식스 Gugger)입니다. 49g짜리 초고가 한정판이 프로 기록에 꾸준히 남아 있다는 점은 눈에 띄지만, 같은 시기 바이퍼 계열 전체에서는 작은 몫입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "왼손잡이라면: 오른손 전용입니다.",
+   "값을 먼저 본다면: 발표가 279.99달러로 같은 센서·폴링의 일반 플라스틱 마우스보다 훨씬 비쌉니다.",
+   "측정값으로 고르고 싶다면: 이번에 연 리뷰에는 클릭 지연 같은 측정값이 없었습니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 <b>일반 바이퍼 미니</b>가 함께 나올 수 있으니 상품명에 '시그니처 에디션'이 있는지 확인하세요.",
+  "src": [
+   {
+    "outlet": "Razer Newsroom",
+    "title": "Razer unveils the Viper Mini Signature Edition – a magnesium alloy gaming masterpiece",
+    "url": "https://www.razer.com/newsroom/product-news/razer-unveils-the-viper-mini-signature-edition-a-magnesium-alloy-gaming-masterpiece",
+    "date": "2023-02-02"
+   },
+   {
+    "outlet": "Windows Central",
+    "title": "Razer's Viper Mini Signature Edition is a $279 mouse unlike anything you've seen (Daniel Rubino)",
+    "url": "https://www.windowscentral.com/accessories/mice/razers-viper-mini-signature-edition-is-a-batsht-crazy-dollar279-mouse-unlike-anything-youve-seen",
+    "date": "2023-02-02"
+   }
+  ]
+ },
+ "steelseries-sensei-ten": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "2019년 11월에 리뷰가 나온 스틸시리즈의 유선 마우스로, 테크파워업은 <b>옛 센세이와 똑같은 모양</b>을 다시 낸 제품이라고 소개했습니다. 사양표: 126×68×39mm, 케이블 빼고 92g, 버튼 8개(휠 클릭 포함), 2m 고무 케이블, 값 69.99달러.",
+    [
+     2
+    ]
+   ],
+   [
+    "센서는 트루무브 프로로 50~18,000CPI, 450IPS, 폴링 125~1,000Hz이고, 주 버튼 스위치는 6천만 회 기준입니다(테크파워업 사양표). 탐스하드웨어(2019-11-16, 너새니얼 모트)도 리뷰 제목과 결론에서 이 센서를 가장 먼저 꼽았습니다.",
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    "양손 사용 여부는 조심해서 봐야 합니다. 모양은 옛 센세이와 같지만 테크파워업은 <b>'부분적 양손용(옆 버튼은 왼쪽에만)'</b>으로 적었습니다. 왼손잡이라면 옆 버튼을 엄지로 누를 수 없다는 뜻입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "탐스하드웨어 결론은 '마우스를 새로 발명하지는 않았지만, 값을 생각하는 사람이라면 새 센서·차분한 디자인·편한 몸체를 반길 것'입니다. 리뷰 제목도 '조용한 숙련(Quiet Mastery)'으로, 화려한 기능보다 기본기를 높게 본 평가입니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]건 중 CS가 [[AGC:cs]]건으로 가장 많고, 워크래프트 3·에이지 오브 엠파이어·발로란트 기록도 있습니다. 확인 연도는 2019~2025년입니다.",
+   "[[since]] 이후는 마우스 [[N]]건 중 [[C]]건으로 둘 다 2025년 워크래프트 3 선수(Miezhiko, hailua)입니다. CS 기록은 2019~2022년에 몰려 있어 지금 CS 프로 사이에서 쓰인다고 볼 근거는 약합니다([[today]] 집계)."
+  ],
+  "skip": [
+   "왼손으로 옆 버튼을 쓰려면: 옆 버튼이 왼쪽에만 있습니다(테크파워업).",
+   "가벼운 무선 마우스를 원한다면: 92g 유선이며 케이블은 고무 케이블입니다."
+  ],
+  "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 2019년 제품이라 판매처가 적을 수 있으니 상품명에 '센세이 텐(Sensei Ten)'이 있는지, 새 상품인지 확인하세요.",
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "SteelSeries Sensei Ten Gaming Mouse Review: Quiet Mastery (Nathaniel Mott)",
+    "url": "https://www.tomshardware.com/reviews/steelseries-sensei-ten",
+    "date": "2019-11-16"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "SteelSeries Sensei Ten Review",
+    "url": "https://techpowerup.com/review/steelseries-sensei-ten/single-page.html",
+    "date": "날짜 표기 없음"
+   }
+  ]
  }
 }
