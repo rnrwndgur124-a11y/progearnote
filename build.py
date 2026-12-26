@@ -134,26 +134,41 @@ def norm(full):
     s = re.sub(r'^artisan (ninja fx zero|zero fx|fx zero)\b', 'artisan fx zero', s)   # 2026-12-26 08시: 아티산 공식이 'NINJA FX ZERO'를 FX 제로 줄로 안내 — 'Ninja FX Zero Soft'·'Zero FX Soft'가 'FX Zero Soft'와 따로 세이던 것
     s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'^asus (?:tuf gaming |tuf )(vg2[57]9qm)$', r'asus \1', s)   # 2026-12-26 19시: 'ASUS TUF Gaming VG259QM'·'ASUS TUF VG259QM'·'Asus VG259QM'(VG279QM 도)가 같은 모니터인데 페이지가 따로 나뉘어 같은 리뷰를 두 번 적던 것(에이수스 공식 이름 = TUF Gaming VG259QM)
-    s = re.sub(r'^sony (?:inzone )?m10s$', 'sony inzone m10s', s)   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
+    s = re.sub(r'^(?:sony (?:inzone )?|inzone )m10s$', 'sony inzone m10s', s)   # 22시: 'INZONE M10S'(브랜드 없이) 2건도   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
     s = re.sub(r'^bose (?:qc ?20|quietcomfort ?20)$', 'bose quietcomfort 20', s)   # 2026-12-26 19시: 'BOSE QC20' = 'Bose QuietComfort 20'
     s = re.sub(r'^hyperx fury ?s(?: pro)?(?: (?:- size )?(?:s|m|l|xl|large|\(extra large\)))?$', 'hyperx fury s', s)   # 2026-12-26 21시: 'FURY S Pro' 상품 번호가 HX-MPFS(= FURY S)라 같은 패드인데 페이지가 둘(88·22명)로 갈려 있던 것. 표면이 다른 'Speed Edition' 표기는 그대로 둔다
     s = re.sub(r'^logitech g713 tkl$', 'logitech g713', s)   # 2026-12-26 21시: G713 은 원래 텐키리스(87키)라 'G713 TKL' 표기는 같은 키보드
+    # 2026-12-26 22시: 같은 제품이 표기만 달라 제품 페이지가 갈린 것(기존 손글 출처로 같은 제품임이 확인된 것만)
+    s = re.sub(r'^(wooting|logitech|artisan) \1\b ?', r'\1 ', s)   # 'Wooting Wooting 60HE'·'Logitech Logitech G PRO TKL' — 브랜드를 두 번 적은 것
+    s = re.sub(r'^logitech g715 tkl(?: mechanical wireless)?$', 'logitech g715', s)   # G715 는 87키 텐키리스 한 가지(PC 게이머 2022-08-11, logitech-g715 손글)
+    s = re.sub(r'^logitech g pro tkl$', 'logitech g pro', s)   # G PRO 키보드는 원래 텐키리스(디지털 트렌드 2017-04-05, logitech-g-pro 손글). 'G PRO X TKL'은 다른 제품이라 그대로
+    s = re.sub(r'^(steelseries qck heavy) \(?(?:xxl|large)\)?$', r'\1', s)   # 크기만 다른 판(공식 페이지 Medium·Large·XXL, steelseries-qck-heavy 손글)
+    s = re.sub(r'^(artisan (?:fx )?(?:zero|hien) (?:xsoft|soft|mid)) (?:xs|s|m|l|xl|xxl)$', r'\1', s)   # 아티산 패드 크기(S~XXL)만 덧붙인 표기. 색 표기는 공식이 '색에 따라 미끄럼이 다를 수 있다'고 해 합치지 않음
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
 try:
-    LINKS = {norm(k): v for k, v in json.load(open(LINKS_FILE, encoding='utf-8')).items()}
+    # 2026-12-26 22시: 표기만 다른 이름이 norm 으로 합쳐지면 예전에는 파일에서 뒤에 나온 것(예: 'QcK Heavy XXL' 링크)이 대표 제품 링크를 덮어썼다.
+    # 이제 대표 표기(소문자로 기호만 뺀 이름이 norm 과 같은 것)를 먼저, 없으면 먼저 나온 것을 쓴다(ChatGPT: '크기만 다른 판을 합쳐도 구매 링크 차이는 보존').
+    def _exact(k): return re.sub(r'[^a-z0-9+]', '', k.lower()) == norm(k)
+    def _pick(d, k, v):
+        n = norm(k)
+        if n not in d or (_exact(k) and not _exact(d[n][0])): d[n] = (k, v)
+    _L = {}
+    for _k, _v in json.load(open(LINKS_FILE, encoding='utf-8')).items(): _pick(_L, _k, _v)
+    LINKS = {n: kv[1] for n, kv in _L.items()}
 except FileNotFoundError:
     LINKS = {}
 # 쿠팡 공식 API로 받은 상품 사진·가격(tools/coupang_cache.py, 매일 새벽). 7일 넘은 가격은 쓰지 않는다.
-CAPI = {}
+CAPI = {}; _CA = {}
 try:
     _cutoff = (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=7)).isoformat()
     for _k, _v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'coupang_api.json'), encoding='utf-8')).items():
         # 2026-12-24 23시: '(신제품 XL2566X+ 발송)'처럼 다른 모델을 보내는 상품은 같은 제품이 아니라서 쓰지 않는다(XL2566K·XL2540K 버튼이 실제로는 X+ 모델로 감).
         if re.search(r'신제품\s*\S+\s*(대체)?\s*발송', _v.get('n', '')): continue
         if _v.get('ok') and _v.get('p') and _v.get('u') and _v.get('d', '') >= _cutoff:
-            CAPI[norm(_k)] = _v
+            _pick(_CA, _k, _v)
+    CAPI = {n: kv[1] for n, kv in _CA.items()}
 except Exception:
     CAPI = {}
 

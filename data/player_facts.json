@@ -8481,5 +8481,67 @@
     "date": "2020-08-12"
    }
   ]
+ },
+ "apexlegends:imperialhal": {
+  "checked": "2026-12-26",
+  "oldgear": true,
+  "facts": [
+   [
+    "2019년부터 에이펙스 레전드 대회에 나온 미국 선수로, 오랫동안 TSM 소속이었고 2024년에 팀 팰컨스로 옮겼습니다. 인사이더 게이밍(2026-01-14)은 그의 대표 성적으로 <b>2023 ALGS 챔피언십 우승</b>, 2024 이스포츠 월드컵 2위, 2025 ALGS 챔피언십 3위를 꼽았고, 기사 당시 나이를 26세로 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "팰컨스는 2025년 9월 10일 오래 함께한 IGL(경기 중 작전을 부르는 선수) Zer0를 후보로 내리고 ImperialHal에게 IGL을 다시 맡겼습니다(esports.gg 2025-09-11). 기사는 두 사람이 팰컨스에서 14개월 함께하며 ALGS 2025 오픈 우승, 2024 이스포츠 월드컵 2위, 2025 ALGS 챔피언십 3위, 북미 프로 리그 두 번 우승을 거뒀다고 정리했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "2026년 1월 삿포로 ALGS 챔피언십에서는 첫 경기 하루 전에 쓰던 컨트롤러(ZD Ultimate)가 대회 규정으로 금지됐습니다. 본인이 밝힌 이유는 '휴대폰으로 언제든 무선 설정을 바꿀 수 있고 끌 수 없는 매크로 기능이 있어서'였고, 이스포츠 월드컵 때는 비슷한 컨트롤러를 쓴 다른 선수들이 금지되지 않았다고 했습니다(인사이더 게이밍). 그래도 팰컨스는 첫날 세 경기 중 두 번 1위·37킬로 <b>첫날 3위</b>였습니다(esports.net 2026-01-16). 최종 순위는 이번에 연 기사에 없어 적지 않았습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "같은 대회 인터뷰(esports.gg 2026-01-16)에서 그는 '예전 마우스·키보드 때와 비교하면 <b>컨트롤러로 하는 지금</b>은 많이 다르고, 에이펙스가 지금 훨씬 어려워졌다'고 했고, IGL을 맡은 뒤로 게임이 더 재미있어졌다고 말했습니다. 다른 팀으로 갈라진 Zer0와 챔피언십에서 맞붙는 것은 '운명 같다'고 표현했습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "우리 기록(리퀴피디아)의 장비 표는 로지텍 G PRO X 슈퍼라이트(1세대) · 커스텀 키보드 · 로지텍 G640 패드 · 소니 INZONE H9 헤드셋 · 소니 INZONE M10S 모니터이고, 감도는 DPI 800 × 1.1 = eDPI 880(2023-04-04 기록)입니다. 이 eDPI는 에이펙스 감도 기록 전체 [[E:n:a]]명의 중앙값([[E:med:a]])보다 낮은 쪽으로, 그보다 낮은 사람이 [[E:slowpct:a:880]]%입니다.",
+   "<b>그대로 따라 하기 전에:</b> 위 마우스·감도는 마우스로 경기하던 때의 값입니다. 2026년 1월 본인 인터뷰와 컨트롤러 금지 기사를 보면 지금 대회에서는 컨트롤러로 경기하므로, 이 마우스 세팅을 '지금 ImperialHal이 쓰는 장비'로 보면 안 됩니다. 그래서 이 선수 장비에는 구매 버튼을 달지 않았습니다.",
+   "참고할 만한 점: 슈퍼라이트는 2023년 에이펙스 마우스 기록 [[@mouse:GYN:apex:2023]]개 중 [[@mouse:GYC:apex:2023:Logitech G PRO X SUPERLIGHT]]개였고, M10S는 최근 에이펙스 프로 모니터 기록에서 가장 많이 보이는 모니터입니다(<a href='/gear/sony-inzone-m10s/'>M10S 페이지</a>). 컨트롤러로 바꾼 정상급 선수의 예라, 마우스냐 컨트롤러냐를 고민하는 사람에게는 장비보다 이 전환 자체가 더 참고가 됩니다."
+  ],
+  "src": [
+   {
+    "outlet": "Insider Gaming",
+    "title": "ImperialHal Faces Controller Ban 12 Hours Before ALGS Championship",
+    "url": "https://insider-gaming.com/imperialhal-controller-ban-algs-championship/",
+    "date": "2026-01-14"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "team falcons bench zer0 imperialhal igl (기사 주소 제목)",
+    "url": "https://esports.gg/news/apex-legends/team-falcons-bench-zer0-imperialhal-igl",
+    "date": "2025-09-11"
+   },
+   {
+    "outlet": "esports.net",
+    "title": "ALGS Champs 2026 Day 1 Recap: ImperialHal Dominates, Liquid & Thieves Struggle",
+    "url": "https://www.esports.net/news/apex-legends/algs-champs-2026-day-1-recap-imperialhal-dominates-liquid-thieves-struggle",
+    "date": "2026-01-16"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "ImperialHal on ALGS Legend Bans, Zer0, and why Apex is “harder than ever”",
+    "url": "https://esports.gg/news/apex-legends/imperialhal-speaks-zer0-algs-and-metas-its-like-destiny",
+    "date": "2026-01-16"
+   }
+  ]
  }
 }
