@@ -43,7 +43,10 @@ BAD = re.compile(r'(?i)\bfeet\b|skates?|\bgrips?\b|\btape\b|stickers?|keycaps?|\
                  r'|키 캡|에 대한|전원 ?코드|윈드 ?스크린|실린더|액세서리|accessor|(?:키보드|마우스|모니터|의자|헤드셋|롤러)용(?![가-힣])')
 BAD = re.compile(BAD.pattern
                  # 2026-12-23: 드론 다리·쿨러 클립·키보드 스위치 묶음·모니터 어댑터·이어폰 변환 잰더가 본품으로 붙던 것
-                 + r'|한정 콜라보|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환')
+                 + r'|한정 콜라보|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환'
+                 # 2026-12-26 가격 대조: 'CORSAIR STRAFE'에 'K70 K95 … STRAFE 용 … 손목 받침대' 46,680원(공식 110달러 키보드)이 붙던 것
+                 + r'|손목 ?받침|팜 ?레스트|핸드 ?레스트|palm ?rest|wrist ?rest|[A-Za-z0-9] 용 '
+                 + r'|리뉴얼 제품|renewed')   # 'Pulsar Xlite V2 … 리뉴얼 제품'(해외 'Renewed' = 재생품 표기) — 새 제품인지 확인 안 됨
 # 정품일 수 없는 값의 상품은 카드로 달지 않는다(모조품 의심). 값은 국내 정품 시세를 확인하고 넉넉히 낮춰 잡는다.
 FLOOR = {'sm7b': 300000}   # 정품 71만~87만 원(다나와, 2026-12 확인)인데 95,240원 상품이 붙어 있었음
 def fair(key, price):
@@ -57,7 +60,12 @@ SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2',
         # 2026-12-25 card_check: 'HyperX Cloud'에 클라우드 스팅어 2 코어, 'HyperX Alloy FPS'(단종 첫 판)에 다른 모델 Alloy FPS RGB가 붙던 것
         'HyperX Cloud', 'HyperX Alloy FPS',
         'Wooting 80HE',      # 788,200원 — 후속 80HE+(379,000원)의 두 배, 지금 살 만한 값이 아님
-        '캐논 EOS R5'}       # 2,078,820원 — 새 제품인지 확인 안 됨
+        '캐논 EOS R5',       # 2,078,820원 — 새 제품인지 확인 안 됨
+        # 2026-12-26 세대·판 대조: 이름만으로 어느 판인지 정해지지 않는 키
+        'Razer Huntsman V3',            # 'V3' 뒤 판(Pro·Pro TKL·Pro Mini·HE)이 없는 표기에 'Huntsman V3 HE Magnetic TKL'이 붙던 것
+        'HyperX Origins',               # Alloy Origins(풀배열)·Core·60·65 중 어느 것인지 모르는 표기에 'Alloy Origins 65'가 붙던 것
+        'SteelSeries Arctis Nova Pro',  # 유선판(250달러)·무선판(350달러) 이름이 같은데 '무선' 상품이 붙던 것 — 무선 키(… Wireless)는 그대로
+        'beyerdynamic DT 1990 PRO'}     # 첫 판 키에 후속 'DT 1990 PRO MK II'(814,000원)가 붙던 것
 _SKIPL = {x.lower() for x in SKIP}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
 VAR = re.compile(r'\+|ii|iii|s|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
