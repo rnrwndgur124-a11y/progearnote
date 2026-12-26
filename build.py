@@ -1106,7 +1106,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
     disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if ('class="buy' in body or 'class="cpc"' in body) else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
+<title>{esc(title)}</title><link rel="preconnect" href="https://ads-partners.coupang.com"><link rel="preconnect" href="https://thumbnail.coupangcdn.com"><meta name="theme-color" content="#0a0b0e">{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var d='';try{{d=new URL(a.href).hostname}}catch(_){{}}gtag('event','affiliate_click',{{link_domain:d,item:(a.getAttribute('data-n')||a.closest('[data-n]')&&a.closest('[data-n]').getAttribute('data-n')||a.textContent||'').trim().slice(0,90),page_type:location.pathname.split('/')[1]||'home'}})}},true);</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -1592,19 +1592,19 @@ def home_img(name):
 def home_name(name):
     return PRODUCT_KO.get(norm(name), '').split(',')[0].strip() or prod_ko(name)
 
-def home_pic(name, k):
+def home_pic(name, k, now=False):
     u = home_img(name)
-    return f"<img src='{esc(u)}' alt='{esc(name)}' loading='lazy' referrerpolicy='no-referrer'>" if u else f"<img src='{ROOT}img/{k}.svg' alt='' loading='lazy'>"
+    return f"<img src='{esc(u)}' alt='{esc(name)}' {'fetchpriority=high' if now else 'loading=lazy'} referrerpolicy='no-referrer'>" if u else f"<img src='{ROOT}img/{k}.svg' alt='' loading='lazy'>"
 
 def home_hero_card():
     top, tot = home_recent('mouse', 3)
     if len(top) < 3: return ''
     n0, v0 = top[0]
-    rows = ''.join(f"<a href='{gear_url(n) or ROOT + 'best/mouse/'}'><i>{r}</i>{home_pic(n, 'mouse')}<b>{esc(home_name(n))}</b><span>{v}명</span></a>" for r, (n, v) in enumerate(top[1:], 2))
+    rows = ''.join(f"<a href='{gear_url(n) or ROOT + 'best/mouse/'}'><i>{r}</i>{home_pic(n, 'mouse', True)}<b>{esc(home_name(n))}</b><span>{v}명</span></a>" for r, (n, v) in enumerate(top[1:], 2))
     sp = MSPEC.get(skey(n0))
     spec = ' · '.join(t for t in [f"{sp['g']:g}g" if sp.get('g') else '', sp.get('conn', ''), sp.get('shape', '')] if t) if sp else ''
     return (f"<aside class='hx-top'><div class='hx-k'>프로 마우스 1위 <em>{RECENT.since_txt(sys.modules[__name__])} 이후 {tot:,}명 집계</em></div>"
-            f"<a class='hx-main' href='{gear_url(n0) or ROOT + 'best/mouse/'}'>{home_pic(n0, 'mouse')}<div><b>{esc(home_name(n0))}</b><span><strong>{v0}명</strong>이 사용 · {round(v0 / tot * 100)}%</span>{f'<span>{esc(spec)}</span>' if spec else ''}</div></a>"
+            f"<a class='hx-main' href='{gear_url(n0) or ROOT + 'best/mouse/'}'>{home_pic(n0, 'mouse', True)}<div><b>{esc(home_name(n0))}</b><span><strong>{v0}명</strong>이 사용 · {round(v0 / tot * 100)}%</span>{f'<span>{esc(spec)}</span>' if spec else ''}</div></a>"
             f"<div class='hx-rows'>{rows}</div></aside>")
 
 def home_banners():
