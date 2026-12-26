@@ -151,6 +151,7 @@ def norm(full):
     s = re.sub(r'^logitech (?:g )?g91[35](?: lightspeed)?(?: wireless)?$', 'logitech g915', s)   # 로지텍 말레이시아 공식 페이지 주소·제목은 G913, 본문 이름은 G915(풀사이즈). TKL 은 확인 전이라 그대로
     s = re.sub(r'^alienware aw2521hf(?:a|l|la)$', 'alienware aw2521hf', s)   # 피씨모니터스: AW2521HF 는 영국·유럽에서 'AW2521HFA'로 이름이 바뀜, HFL 은 밝은 색 판(디스플레이닌자: 색만 다르고 값 같음)
     s = re.sub(r'^lamzu (?:thorn 4k|thorn fanatic edition|thorn x fnatic|x fnatic thorn)$', 'lamzu thorn', s)   # '쏜 4K'·퓨나틱 특별판은 4K 수신기를 넣은 같은 쏜(테크파워업·프로세팅스, 기존 lamzu-thorn-4k 손글)
+    s = re.sub(r'^aoc ag251fz$', 'aoc agon ag251fz', s)   # 2026-12-27 08시: 'AOC AG251FZ'(16건)와 'AOC AGON AG251FZ'(16건)가 같은 모니터인데 페이지가 갈려 있던 것 — 탐스하드웨어(2017-10-15)는 'AOC AG251FZ', 테크스팟(2017-05-10)·TFT센트럴(2017-01-06)은 'AOC Agon AG251FZ'로 같은 24.5형 240Hz 프리싱크 모니터를 리뷰. 후속 'AG251FZ2'·'AG251FG'(G-Sync)는 다른 제품이라 그대로
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
@@ -690,7 +691,7 @@ def gear_counts(ps, slot):
         if g and g['full']:
             k = norm(g['full']); c[k] += 1
             nm.setdefault(k, collections.Counter())[g['full']] += 1
-    return collections.Counter({nm[k].most_common(1)[0][0]: v for k, v in c.items()})
+    return collections.Counter({(PREFER_NAME.get(k) or nm[k].most_common(1)[0][0]): v for k, v in c.items()})   # PREFER_NAME: 표기 수가 같아 대표 이름이 갈리면 제품 페이지 이름과 순위표 이름이 어긋나던 것(2026-12-27, 순위 0위로 찍힘)
 
 DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}
 # 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
@@ -794,7 +795,7 @@ def succ_card(nm, x):
     return (f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>이 판은 쿠팡에서 같은 상품을 확인하지 못했습니다. 아래는 지금 판매 중인 <b>후속 모델 {esc(prod_ko(sc))}</b>입니다(차이는 아래 '한눈에' 참고).</p>" + buy_card(sc))
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
-OLD_SLUG = {'zowie-xl2566x-monitor': norm('ZOWIE XL2566X+')}   # 2026-12-27: 이름만 다른 같은 제품을 합쳐 없어진 주소(색인돼 있던 것)
+OLD_SLUG = {'zowie-xl2566x-monitor': norm('ZOWIE XL2566X+'), 'aoc-ag251fz': norm('AOC AGON AG251FZ')}   # 2026-12-27: 이름만 다른 같은 제품을 합쳐 없어진 주소(색인돼 있던 것)
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
 ALLP = []
 PAGES_LIST = []
@@ -1858,6 +1859,7 @@ def slot_chips(prefix, cur):
     ok = lambda k: sh == 'best' or (sh, k) in GSP_OK
     return "<div class='chips'>" + ''.join(f"<a href='{prefix}{k}/'{' class=on' if k == cur else ''}>{l}</a>" for k, l in SLOTS if ok(k)) + "</div>"
 
+PREFER_NAME = {norm('AOC AGON AG251FZ'): 'AOC AGON AG251FZ'}   # 2026-12-27 08시: 두 표기가 16건씩 같아 먼저 나온 'AOC AG251FZ'(검색 제외 주소)로 이름이 정해지던 것 — 색인돼 있던 aoc-agon-ag251fz 주소를 지킨다
 def build_products(all_ps):
     groups = collections.defaultdict(list)
     names = collections.defaultdict(collections.Counter)
@@ -1871,7 +1873,7 @@ def build_products(all_ps):
     for (k, nk), users in sorted(groups.items(), key=lambda x: -len(x[1])):
         if len(users) < 4 or nk in PRODUCTS:
             continue
-        nm = names[(k, nk)].most_common(1)[0][0]
+        nm = PREFER_NAME.get(nk) or names[(k, nk)].most_common(1)[0][0]
         sl = slug(nm)
         while sl in used: sl += '-' + k
         used.add(sl)
