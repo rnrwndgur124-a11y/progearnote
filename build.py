@@ -133,6 +133,9 @@ def norm(full):
     s = re.sub(r'^logitech superlight\b', 'logitech g pro x superlight', s)   # 2026-12-26 08시: 'Logitech Superlight(2)' 표기 20건이 슈퍼라이트(2) 페이지와 따로 세이던 것
     s = re.sub(r'^artisan (ninja fx zero|zero fx|fx zero)\b', 'artisan fx zero', s)   # 2026-12-26 08시: 아티산 공식이 'NINJA FX ZERO'를 FX 제로 줄로 안내 — 'Ninja FX Zero Soft'·'Zero FX Soft'가 'FX Zero Soft'와 따로 세이던 것
     s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
+    s = re.sub(r'^asus (?:tuf gaming |tuf )(vg2[57]9qm)$', r'asus \1', s)   # 2026-12-26 19시: 'ASUS TUF Gaming VG259QM'·'ASUS TUF VG259QM'·'Asus VG259QM'(VG279QM 도)가 같은 모니터인데 페이지가 따로 나뉘어 같은 리뷰를 두 번 적던 것(에이수스 공식 이름 = TUF Gaming VG259QM)
+    s = re.sub(r'^sony (?:inzone )?m10s$', 'sony inzone m10s', s)   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
+    s = re.sub(r'^bose (?:qc ?20|quietcomfort ?20)$', 'bose quietcomfort 20', s)   # 2026-12-26 19시: 'BOSE QC20' = 'Bose QuietComfort 20'
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
