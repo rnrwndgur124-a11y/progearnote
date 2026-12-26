@@ -1,5 +1,6 @@
 # 색인 페이지의 문장 반복률: 숫자·이름을 지운 문장 틀이 같은 폴더 20쪽 이상에서 반복되면 '공통 문장'
 import os,re,sys,collections,html
+FIX='--old' not in sys.argv;sys.argv=[a for a in sys.argv if a!='--old']
 R=sys.argv[1];S=collections.defaultdict(list);cnt=collections.Counter();ex={}
 for d,_,fs in os.walk(R):
     for f in fs:
@@ -16,6 +17,7 @@ for d,_,fs in os.walk(R):
             for a,b in (('와(과)','와'),('은(는)','은'),('이(가)','이'),('을(를)','을'),('(으)로','로')):s0=s0.replace(a,b)   # 2026-12-25: 조사를 받침에 맞게 고른 뒤에도 틀 문장 판정이 같도록(조사만 달라진 문장을 다른 문장으로 세지 않음)
             k=re.sub(r'[A-Za-z0-9.,·%()\-/ ]+','#',s0)
             for a,b in (('과','와'),('는','은'),('가','이'),('를','을'),('으로','로')):k=re.sub('#'+a+'(?=#|$)','#'+b,k)
+            if FIX and not re.search(r'[^#]',k):k='@'+s.lower()   # 2026-12-26 23시 보정: 영문·숫자로만 된 줄(제품 이름 등)은 전부 '#' 하나로 뭉쳐져, 선수마다 다른 장비 이름까지 '같은 문장'으로 세던 것 → 글자 그대로 같을 때만 같은 문장으로 센다
             S[rel].append((k,len(s)));ex.setdefault(k,s)
         for k in {k for k,_ in S[rel]}:cnt[k]+=1
 G=collections.defaultdict(list)

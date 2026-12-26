@@ -144,6 +144,7 @@ def norm(full):
     s = re.sub(r'^logitech g pro tkl$', 'logitech g pro', s)   # G PRO 키보드는 원래 텐키리스(디지털 트렌드 2017-04-05, logitech-g-pro 손글). 'G PRO X TKL'은 다른 제품이라 그대로
     s = re.sub(r'^(steelseries qck heavy) \(?(?:xxl|large)\)?$', r'\1', s)   # 크기만 다른 판(공식 페이지 Medium·Large·XXL, steelseries-qck-heavy 손글)
     s = re.sub(r'^(artisan (?:fx )?(?:zero|hien) (?:xsoft|soft|mid)) (?:xs|s|m|l|xl|xxl)$', r'\1', s)   # 아티산 패드 크기(S~XXL)만 덧붙인 표기. 색 표기는 공식이 '색에 따라 미끄럼이 다를 수 있다'고 해 합치지 않음
+    s = re.sub(r'^vaxee pa zygen$', 'vaxee pa', s)   # 2026-12-26 23시: 프로세팅스 VAXEE PA 리뷰가 '지그젠·아웃셋 무늬 판은 겉모습만 다르고 미끄러짐은 같다'고 밝힘 — 같은 패드인데 페이지가 둘(70·19명)로 갈려 있던 것. 표면이 다른 'PA Black'은 그대로
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
@@ -210,7 +211,7 @@ def norm_date(v):
 # 2026-12-25 22시 장비 기록 오류 검사 2단계(ChatGPT·Gemini 합의): 다른 부위 제품이 들어간 칸. 손으로 확인한 확실한 이름만.
 # 이름(norm) → 그 제품의 실제 부위. 다른 칸에 적힌 기록은 원천 값을 그대로 보여 주되 '기록 오류 가능' 표시, 순위·사용자 수 집계·구매 버튼·제품 페이지 연결에서 뺀다.
 TRUE_SLOT = {'logitechg640': 'pad', 'logitechgprowireless': 'mouse', 'logitechgproxwireless': 'headset', 'logitechgprox2lightspeed': 'headset',
-             'logitechgprox2': 'headset', 'logitechg403': 'mouse', 'razervipermini': 'mouse', 'xraypadaquacontrolii': 'pad', 'vaxeepazygen': 'pad',
+             'logitechgprox2': 'headset', 'logitechg403': 'mouse', 'razervipermini': 'mouse', 'xraypadaquacontrolii': 'pad', 'vaxeepa': 'pad',
              'logitechg430': 'headset', 'logitechg713tkl': 'keyboard', 'logitechgprox2superlight': 'mouse', 'logitechg100s': 'mouse',
              'lamzumaya': 'mouse', 'gigabyteg27q': 'monitor', 'hyperxfury': 'pad', 'hyperxpulsefire': 'mouse'}
 # 그 부위에 그 이름의 제품이 없는 것(같은 이름은 다른 부위에만 있음)
@@ -1121,7 +1122,7 @@ def dedupe_buy(body):
         return m.group(0)
     return _BTN_RE.sub(f, body)
 
-def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=False):
+def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=False, more=True):
     body = dedupe_buy(body)
     canon = ORIGIN + path
     ldj = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>' if ld else ''
@@ -1140,7 +1141,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 {disc}
 {body}
 {'' if noindex else intro_html(path, INTRO_N)}
-{'' if path == ROOT else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
+{'' if (path == ROOT or not more) else f'<div class="wrap"><section class="sec"><div class="sec-h"><div><h2>더 둘러보기</h2></div></div><div class="cta2 cta3"><a href="{ROOT}quiz/"><b>🧩 오늘의 퀴즈</b><span>장비만 보고 프로 맞히기</span></a><a href="{ROOT}mouse-size/"><b>📏 내 손에 맞는 마우스</b><span>손 길이로 크기 추천</span></a><a href="{ROOT}compare/"><b>🆚 인기 장비 1:1 비교</b><span>공식 스펙·프로 사용 수</span></a></div></section></div>'}
 <footer><div class="wrap">프로장비노트 · 프로게이머 장비를 한국어로 정리하는 비공식 팬 사이트입니다. 선수 장비 정보는 <a href="https://liquipedia.net/">Liquipedia</a>(CC BY-SA 3.0) 자료이며 선수마다 확인 날짜를 표시합니다.
 <script src="{ROOT}stat.js?v=10" defer></script><div class="fl"><a href="{ROOT}about/">사이트 소개</a><a href="{ROOT}editorial/">편집 원칙</a><a href="{ROOT}guide/">가이드</a><a href="{ROOT}glossary/">용어 사전</a><a href="{ROOT}privacy/">개인정보처리방침</a><a href="{ROOT}terms/">이용약관</a><a href="{ROOT}contact/">문의</a></div></div></footer>
 </body></html>"""
@@ -1363,7 +1364,7 @@ def player_page(p, by_mouse, teammates):
         near_ = [q for q in near_ if f"href='{url(q)}'" not in _px]   # 2026-12-23 16시: 바로 아래 한국 선수 표에 이미 있는 선수는 칩에서 뺀다(같은 이름 두 번)
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · " + (f"한 바퀴 약 {pubg_cm(q['set']['dpi'], q['set']['sens']):.0f}cm" if _pb else f"eDPI {q['set']['edpi']:g}") + "</a>" for q in near_) + "</div>") if near_ else ''
         set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2>{('<p>확인 날짜 ' + esc(st_['date']) + '</p>') if st_.get('date') and st_['date'] != p['date'] else ''}</div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
-                    f"<div class='chips' style='margin-top:10px'><a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %? →</a><a href='{ROOT}sens/'>다른 게임 감도로 바꾸기 →</a>{sens_rep(p['game'], p['kr'])}</div>{near_html}{_px}</section>")
+                    f"{near_html}{_px}</section>")   # 2026-12-26 23시: 표 아래 도구 링크 줄은 페이지 맨 아래 '더 보기' 한 줄로 합침(두 AI: 선수 페이지마다 똑같이 붙는 블록 축소)
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
         cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
         RF = [('fov', '시야각(FOV)', cam_), ('height', '카메라 높이', cam_), ('angle', '카메라 각도', cam_), ('distance', '카메라 거리', cam_), ('stiffness', '강성', cam_), ('swivelspeed', '회전 속도', cam_), ('transitionspeed', '전환 속도', cam_),
@@ -1478,7 +1479,7 @@ def player_page(p, by_mouse, teammates):
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (CC BY-SA 3.0).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}
 {sim_html}{tm_html}{faq_html}
-<section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}best/mouse/">프로 마우스 순위</a><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a><a href="{ROOT}new/">최근 장비 소식</a><a href="{ROOT}sens/">감도 변환기</a></div></section></main>
+<section class="sec">{nav_html}<div class="chips" style="margin-top:14px"><a href="{ROOT}{GAME_SHORT[p['game']]}/mouse/">{esc(g)} 프로 마우스 순위</a>{(f"<a href='{ROOT}edpi/'>내 감도는 프로 중 몇 %?</a>" + sens_rep(p['game'], p['kr']).replace(' →', '')) if "<section class='sec' id='sens'><div class='sec-h'><div><h2>" in set_html and p['game'] != 'rocketleague' else ''}<a href="{ROOT}sens/">감도 변환기</a><a href="{ROOT}mouse-size/">손 크기로 마우스 고르기</a><a href="{ROOT}new/">최근 장비 소식</a></div></section></main>
 <script>(function(){{var K='pgn_fav',P=location.pathname,S={json.dumps('|'.join(norm(p['gear'][k]['full']) for k, _ in SLOTS if k in p['gear'] and p['gear'][k]['full']), ensure_ascii=False)},F={{}};try{{F=JSON.parse(localStorage.getItem(K)||'{{}}')}}catch(e){{}}
 var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textContent=on?'★ 즐겨찾기 중 · 장비 바뀌면 첫 화면에 알려 드려요':'☆ 즐겨찾기 · 장비 바뀌면 알려 줘요';b.style.background=on?'rgba(255,77,90,.18)':'transparent'}}
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
@@ -1512,7 +1513,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             {"@type": "ListItem", "position": 2, "name": g + " 프로 장비", "item": f"{ORIGIN}{ROOT}{GAME_SHORT[p['game']]}/"},
             {"@type": "ListItem", "position": 3, "name": p['id'] + " 장비", "item": ORIGIN + url(p)}]}]
     if faq_ld: ld.append(faq_ld)
-    write(url(p), shell(title, desc, url(p), body, ld=ld, keywords=keys, noindex=not index_worthy(p)))
+    write(url(p), shell(title, desc, url(p), body, ld=ld, keywords=keys, noindex=not index_worthy(p), more=False))   # 선수 페이지: 사이트 공통 '더 둘러보기'(퀴즈·크기·비교) 대신 맨 아래 '더 보기' 한 줄
 
 def rank_panels(ps, slots):
     tot = len(ps)
