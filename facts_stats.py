@@ -12,6 +12,7 @@
   [[AN]] [[AC]] [[AC:Name]] [[AP]]   전체 기간(모든 해) 값
   [[AGN:g]] [[AGC:g]] [[AGC:g:Name]] 전체 기간 그 게임 안
   [[AR]] [[AGR:g]] [[AGP:g]]           전체 기간 순위·게임 안 비율
+  [[KGN:g]] [[KGC:g:Name]]             최근 2년 그 게임 한국 선수(kr) 안에서만 — 기록 수·제품 수(2026-12-27 21시)
   [[YN:2026]] [[YC:2026]]              그해 그 부위가 확인된 프로 수 · 그중 이 제품 수
   [[Y:2024]] [[Y:2024:Name]]          그해 확인된 프로 가운데 비율(%) — 제품 페이지 '연도별 사용 비율' 표와 같은 셈법
   Name 자리에 'A|B|C' 를 쓰면 여러 표기를 합친 수, '~정규식' 을 쓰면 norm 이름이 그 식에 맞는 표기를 모두 합친 수(계열 합계).
@@ -71,7 +72,7 @@ def value(B, x, tok):
     if op == 'N' and len(a) > 1:
         slot = a[1]
     game = None
-    if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP'):
+    if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'KGN', 'KGC'):
         game = S['short'][a[1]]
         rest = a[2:]
     elif op in ('Y', 'YN', 'YC'):
@@ -94,11 +95,14 @@ def value(B, x, tok):
     base = S['all'] if op.startswith('A') else S['new']
     if game:
         base = [p for p in base if p['game'] == game]
-    n, rows, rk = _count(B, (op.startswith('A'), game, slot), base, slot)
+    kr = op.startswith('K')
+    if kr:
+        base = [p for p in base if p.get('kr')]
+    n, rows, rk = _count(B, (op.startswith('A'), game, slot) + (('kr',) if kr else ()), base, slot)
     v = pick(rows)
-    if op in ('N', 'GN', 'AN', 'AGN'):
+    if op in ('N', 'GN', 'AN', 'AGN', 'KGN'):
         return f"{n:,}"
-    if op in ('C', 'GC', 'AC', 'AGC'):
+    if op in ('C', 'GC', 'AC', 'AGC', 'KGC'):
         return f"{v:,}"
     if op in ('P', 'GP', 'AP', 'AGP'):
         return f"{v / n * 100:.1f}" if n else '0'
