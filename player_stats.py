@@ -107,6 +107,17 @@ def value(B, p, tok):
         F._ctx(B)
         return F.value(B, {'slot': slot, 'name': ''}, rest)
     a = tok.split(':')
+    if a[0] == 'F':   # 2026-12-28 01시: 모니터 주사율 — 장비 날짜 기준, 주사율이 적힌 기록(제조사 최대값 초과 오류·게임 출시 전 기록 제외). [[F:n:m2024-12]] [[F:ge:m2024-12:480]] [[F:eq:m2024-12:600]]
+        win = a[2]
+        def _rhz(q):
+            r = str(q.get('refresh') or '')
+            return int(r) if r.isdigit() and 60 <= int(r) <= 1000 else 0
+        L = [_rhz(q) for q in B.ALL_PS if q['game'] == p['game'] and _rhz(q) and q['date'] and not B.prerel(q)
+             and (win == 'a' or (win[0] == 'm' and q['date'][:7] >= win[1:]) or (win[0] == 'f' and q['date'][:4] >= win[1:]) or (win[0] == 'y' and q['date'][:4] == win[1:]))]
+        if a[1] == 'n':
+            return f"{len(L):,}"
+        x = int(a[3])
+        return f"{sum(1 for v in L if (v >= x if a[1] == 'ge' else v == x)):,}"
     if a[0] == 'R':   # 해상도: 장비 날짜 기준, 해상도가 적힌 기록
         win = a[2]
         L = [q for q in B.ALL_PS if q['game'] == p['game'] and q.get('res') and q['date'] and (win == 'a' or (win[0] == 'm' and q['date'][:7] >= win[1:]) or (win[0] == 'f' and q['date'][:4] >= win[1:]))]
