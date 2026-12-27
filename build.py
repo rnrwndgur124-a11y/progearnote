@@ -153,6 +153,8 @@ def norm(full):
     s = re.sub(r'^lamzu (?:thorn 4k|thorn fanatic edition|thorn x fnatic|x fnatic thorn)$', 'lamzu thorn', s)   # '쏜 4K'·퓨나틱 특별판은 4K 수신기를 넣은 같은 쏜(테크파워업·프로세팅스, 기존 lamzu-thorn-4k 손글)
     s = re.sub(r'^aoc ag251fz$', 'aoc agon ag251fz', s)   # 2026-12-27 08시: 'AOC AG251FZ'(16건)와 'AOC AGON AG251FZ'(16건)가 같은 모니터인데 페이지가 갈려 있던 것 — 탐스하드웨어(2017-10-15)는 'AOC AG251FZ', 테크스팟(2017-05-10)·TFT센트럴(2017-01-06)은 'AOC Agon AG251FZ'로 같은 24.5형 240Hz 프리싱크 모니터를 리뷰. 후속 'AG251FZ2'·'AG251FG'(G-Sync)는 다른 제품이라 그대로
     s = re.sub(r'^(?:obinslab|obins) anne pro (?:2|ii)$|^anne pro ii$', 'anne pro 2', s)   # 2026-12-27 10시: 'Obinslab Anne Pro 2'(9)·'obins Anne Pro 2'(2)·'Anne Pro II'가 'Anne Pro 2'(12)와 페이지가 갈려 있던 것 — 테크파워업·스위치앤클릭이 같은 61키 60% 키보드를 'Anne Pro 2/II'로, RTINGS 가 'Obinslab Anne Pro 2'로 리뷰. 판매사가 다른 'Epomaker Anne Pro 2'는 확인 전이라 그대로
+    s = re.sub(r'^logitech g pro x tkl (?:lightspeed|wireless)$', 'logitech g pro x tkl', s)   # 2026-12-27 11시: 'G PRO X TKL LIGHTSPEED'(5)·'Wireless'(1)가 'G PRO X TKL'(42) 페이지와 따로 세이던 것 — 기존 logitech-g-pro-x-tkl 손글이 이미 2023년 무선판(트러스티드리뷰·PC게임즈엔) 기준이고, 프로세팅스(2023-11-21)·LanOC 리뷰도 같은 키보드를 'G Pro X TKL'로 부름. 유선 래피드판('… TKL Rapid')은 그대로
+    s = re.sub(r'^logitech (?:g )?(?:pro )?(?:x\d? )?superstrike(?: lunar eclipse)?$', 'logitech g pro x2 superstrike', s)   # 2026-12-27 11시: 'G Pro X3 Superstrike'(4)·'G PRO X SUPERSTRIKE'(4)·'X3 Superstrike'·'G Pro Superstrike'·'… Lunar Eclipse'가 'PRO X2 SUPERSTRIKE' 페이지와 따로 세이던 것 — 로지텍 공식 블로그(2025-09-17 공개, 2026-02-10 출시)와 말레이시아 공식 상품 페이지에 슈퍼스트라이크 마우스는 'PRO X2 SUPERSTRIKE' 하나뿐이고 X3·X(2 없음) 모델은 없음, 'Lunar Eclipse'는 공식 페이지의 색 이름
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 

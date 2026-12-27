@@ -1279,7 +1279,7 @@
   ]
  },
  "logitech-g-pro-x2-superstrike": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "facts": [
    [
     "2026년 2월 10일에 나왔고 정가는 <b>179.99달러</b>입니다. 크기 125×63.5×40mm, 무게 <b>61g</b>, 센서는 HERO 2(최대 44,000 DPI)입니다.",
@@ -1314,7 +1314,8 @@
   ],
   "record": [
    "우리 기록에서 [[since]] 이후 마우스가 확인된 프로 [[N]]명 중 [[C]]명([[P]]%)이 써서 [[R]]위입니다. 게임별로는 발로란트 [[GC:val]]명, CS2 [[GC:cs]]명, 레인보우 식스 시즈 [[GC:r6]]명 순입니다([[today]] 집계).",
-   "2026년에 나온 제품이라 기록의 거의 전부가 올해 것입니다. 앞으로 비중이 더 바뀔 수 있습니다."
+   "2026년에 나온 제품이라 기록의 거의 전부가 올해 것입니다. 앞으로 비중이 더 바뀔 수 있습니다.",
+   "'G Pro X3 Superstrike'·'G PRO X SUPERSTRIKE'·'… Lunar Eclipse'처럼 숫자를 잘못 적거나 색 이름을 붙인 표기도 이 제품으로 합쳐 셉니다. 로지텍 공식 블로그(2025-09-17 공개, 2026-02-10 출시)와 상품 페이지에 슈퍼스트라이크 마우스는 PRO X2 SUPERSTRIKE 하나뿐이고, Lunar Eclipse는 공식 페이지의 색 이름입니다."
   ],
   "skip": [
    "마우스를 자주 들었다 놓는 저감도 이용자라면: 앞쪽 무게가 맞는지 먼저 쥐어 보세요.",
@@ -1333,6 +1334,12 @@
     "title": "Logitech G Pro X2 Superstrike review",
     "url": "https://www.techradar.com/computing/mice/logitech-g-pro-x2-superstrike-review",
     "date": "2026-05-30"
+   },
+   {
+    "outlet": "Logitech 공식 블로그",
+    "title": "Industry's first gaming mouse featuring Logitech G's revolutionary SUPERSTRIKE technology",
+    "url": "https://www.logitech.com/blog/2025/09/industrys-first-gaming-mouse-featuring-logitech-gs-revolutionary-superstrike-technology/",
+    "date": "2025-09-17"
    }
   ]
  },
@@ -4465,7 +4472,7 @@
   "buynote": "쿠팡 상품명에 <b>'신제품 XL2540X+ 대체발송'</b>이 적혀 있습니다(2026-12-18 조회). 이 페이지의 XL2540K가 아니라 후속 XL2540X+가 올 수 있으니, 주문 전에 상품 설명에서 받는 모델을 확인하세요."
  },
  "logitech-g-pro-x-tkl": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "facts": [
    [
     "이 이름의 기록은 대부분 2024년 이후라, 2023년에 나온 <b>무선판(G PRO X TKL LIGHTSPEED)</b> 리뷰를 옮겼습니다. 트러스티드리뷰는 예전 유선 G PRO X TKL과 달리 이번 판은 <b>스위치를 갈아 끼울 수 없고(핫스왑 없음)</b> 윤활도 되어 있지 않다고 적었습니다. 스위치는 GX 브라운(기본, 체리 갈축 비슷하지만 조금 더 무거움)·GX 레드(리니어)·GX 블루(클릭) 중에서 고릅니다.",
@@ -4491,11 +4498,26 @@
     [
      2
     ]
+   ],
+   [
+    "프로세팅스(2023-11-21, <b>2.5/5점</b>)는 만듦새·보관 케이스·끊김 없는 무선·기본 PBT 키캡을 좋게 봤지만, 스페이스바 쪽 <b>스태빌라이저 덜걱임</b>, 비싼 값, 핫스왑·작동점 조절 없음, 헐거운 볼륨 휠을 단점으로 들었고 블루투스는 경쟁 게임에 쓰기엔 반응이 부족하다고 했습니다. 스태빌라이저 소리는 트러스티드리뷰·LanOC 테스트에서는 없었다고 해 출처끼리 다릅니다.",
+    [
+     3,
+     1,
+     4
+    ]
+   ],
+   [
+    "LanOC(웨스 컴프턴)는 크기 352×150×34mm, 라이트스피드 수신 거리 최대 10m, 블루투스로 두 번째 기기 연결을 적었습니다. 배터리는 G HUB 표시 54시간, 한 번 충전하고 2주 뒤 63%가 남아 공식 50시간이 맞거나 조금 낮춰 잡은 값이라고 봤습니다. 흰색·분홍색은 GX 브라운(촉감형)만 있고 레드·블루는 검은색에만 있다고 적었습니다.",
+    [
+     4
+    ]
    ]
   ],
   "record": [
    "우리 기록에는 [[AC]]명이 적혀 있고, 카운터스트라이크가 [[AGC:cs]]명으로 대부분입니다(발로란트 [[AGC:val]]명, 레인보우 식스 [[AGC:r6]]명). 기록은 2024년에 몰려 있고 그 뒤로 빠르게 줄었습니다. 한국 선수 기록은 없습니다.",
-   "[[since]] 이후 확인된 키보드 기록 [[N]]명 가운데 [[C]]명으로 [[R]]위이고, CS2만 보면 [[GN:cs]]명 중 [[GC:cs]]명([[GR:cs]]위), 발로란트는 [[GN:val]]명 중 [[GC:val]]명([[GR:val]]위)입니다. 같은 기간 래피드 트리거가 들어간 같은 회사 <a href='/gear/logitech-pro-x-tkl-rapid/'>PRO X TKL RAPID</a>는 [[C:Logitech PRO X TKL Rapid]]명이고, 1위는 우팅 60HE([[C:Wooting 60HE]]명)입니다([[today]] 집계)."
+   "[[since]] 이후 확인된 키보드 기록 [[N]]명 가운데 [[C]]명으로 [[R]]위이고, CS2만 보면 [[GN:cs]]명 중 [[GC:cs]]명([[GR:cs]]위), 발로란트는 [[GN:val]]명 중 [[GC:val]]명([[GR:val]]위)입니다. 같은 기간 래피드 트리거가 들어간 같은 회사 <a href='/gear/logitech-pro-x-tkl-rapid/'>PRO X TKL RAPID</a>는 [[C:Logitech PRO X TKL Rapid]]명이고, 1위는 우팅 60HE([[C:Wooting 60HE]]명)입니다([[today]] 집계).",
+   "'G PRO X TKL LIGHTSPEED'·'G PRO X TKL Wireless'로 적힌 기록도 같은 무선판이라 이 페이지에서 함께 셉니다(2026-12-27 통합)."
   ],
   "skip": [
    "작동점을 바꾸는 래피드 트리거를 원한다면: 이 판에는 없습니다. 같은 모양의 <a href='/gear/logitech-pro-x-tkl-rapid/'>PRO X TKL RAPID</a>(유선)를 보세요.",
@@ -4514,6 +4536,18 @@
     "title": "Logitech G Pro X TKL Lightspeed wireless gaming keyboard review",
     "url": "https://www.pcgamesn.com/logitech/g-pro-x-tkl-lightspeed-wireless-gaming-keyboard-review",
     "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Logitech G Pro X TKL Review (Lars)",
+    "url": "https://prosettings.net/reviews/logitech-g-pro-x-tkl/",
+    "date": "2023-11-21(2024-11-20 수정)"
+   },
+   {
+    "outlet": "LanOC Reviews",
+    "title": "Logitech G Pro X TKL LIGHTSPEED Gaming Keyboard (Wes Compton)",
+    "url": "https://lanoc.org/review/input-devices/logitech-g-pro-x-tkl-lightspeed-gaming-keyboard?showall=1",
+    "date": "9월 15일(연도 표기 없음)"
    }
   ],
   "searchnote": "쿠팡 공식 상품 조회에서 같은 상품을 확인하지 못해 검색 결과로 연결됩니다. 검색 결과에 래피드 트리거판(PRO X TKL RAPID)이나 다른 G PRO 키보드가 섞일 수 있으니 상품명에 <b>LIGHTSPEED(무선)</b>와 스위치 종류가 있는지 확인하세요."
@@ -14244,6 +14278,423 @@
     "title": "The Anne Pro 2 is an Absolute KILLER (Jake Harrington)",
     "url": "https://switchandclick.com/anne-pro-ii-review/",
     "date": "2020-01-18(2023-09-21 수정)"
+   }
+  ]
+ },
+ "pulsar-x2-v2-mini": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "펄사 X2 V2의 작은 판입니다(테크파워업 표기 'Size 1'). 이로셰이프스 표기 크기는 <b>116×61×37mm·51g</b>으로, 보통 크기(120×63×38mm·53g)보다 4mm 짧고 2g 가볍습니다. 이로셰이프스는 손 길이 약 20cm까지 손끝 잡기에 맞는다고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "1세대 X2 미니에서 바뀐 점(테크파워업): 센서는 PAW3395 그대로이고 칩이 노르딕 nRF52840으로 바뀌어 <b>별매 4K 수신기</b>로 4,000Hz를 쓸 수 있습니다. 주 버튼은 카일 GM 8.0 기계식에서 RAESHA 광학 스위치로, 휠 인코더는 자체 'Pulsar Blue'로 바뀌었고 무게는 54g에서 51g이 됐습니다.",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "테크파워업은 추천상을 주며 껍데기 떨림·휨이 없고, 광학 스위치라 더블클릭 걱정이 없으며, 클릭 지연이 2.4ms라고 적었습니다. 반대로 디바운스를 0으로 두면 버튼을 세게 놓을 때 잘못 눌리는 현상이 있어 3ms(지연 5.4ms)로 올려야 했고, 주 버튼 아래 접착 패드가 끈적한 클릭을 만들 수 있으며, 1,000Hz 미만 무선 폴링이 불안정하다는 점을 단점으로 꼽았습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "배터리는 제조사 표기 최대 100시간이지만 테크파워업 측정은 <b>4,000Hz 약 15시간, 1,000Hz 약 70~75시간</b>(300mAh)이었습니다. 값은 99.95달러로 1세대보다 5달러 올랐고, 4K 수신기는 19.95달러를 따로 냅니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "이로셰이프스(2024-08-11, 미니 실사용)는 휨·삐걱임 없는 만듦새, 옆면이 납작한 무난한 모양, 처음부터 매끄러운 피트를 좋게 봤습니다. 아쉬운 점은 무게가 뒤쪽에 쏠려 손끝으로 휙 돌릴 때 느껴지는 것, 주 버튼의 앞뒤 유격, 조위·백시보다 덜 미끄럼 방지되는 코팅이었습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'Pulsar X2V2 Mini'처럼 붙여 쓴 표기도 같은 제품으로 셉니다. [[since]] 이후 마우스가 확인된 프로 [[N]]명 가운데 [[C]]명이 써서 [[R]]위이고, 레인보우 식스 시즈 [[GC:r6]]명·발로란트 [[GC:val]]명입니다([[today]] 집계).",
+   "모양이 같은 1세대 <a href='/gear/pulsar-x2-mini/'>X2 미니</a>는 전체 기간 [[AC:Pulsar X2 Mini]]건, 최근 2년 [[C:Pulsar X2 Mini]]명입니다."
+  ],
+  "skip": [
+   "4,000Hz로 오래 쓰려면: 4K 수신기는 따로 사야 하고, 이 수신기를 연결하면 기본 수신기 연결이 풀립니다(테크파워업). 4,000Hz에서는 배터리가 약 15시간입니다.",
+   "손이 크고 손바닥으로 덮어 잡는다면: 이로셰이프스는 중간~큰 손의 갈퀴·손바닥 잡기에는 보통 크기를 권했습니다.",
+   "또렷한 기계식 클릭을 좋아한다면: 테크파워업은 남은 앞 유격 때문에 광학 클릭이 '어색하게' 느껴질 수 있다고 적었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar X2V2 Review — 소개(1쪽)",
+    "url": "https://techpowerup.com/review/pulsar-x2v2/",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "EloShapes",
+    "title": "Pulsar X2V2 Review",
+    "url": "https://www.eloshapes.com/mouse/review/pulsar-x2v2",
+    "date": "2024-08-11"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar X2V2 Review — 결론(8쪽)",
+    "url": "https://techpowerup.com/review/pulsar-x2v2/8.html",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Pulsar X2V2 Review — 구성·사양(2쪽)",
+    "url": "https://techpowerup.com/review/pulsar-x2v2/2.html",
+    "date": "날짜 표시 없음"
+   }
+  ]
+ },
+ "wlmouse-beast-x-mini-pro": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "껍데기가 <b>마그네슘 합금</b>(바닥은 ABS)인 무선 마우스로, 같은 모양 세 크기 가운데 가장 작습니다. WL마우스 공식 비교표: 미니 프로 116×58×35mm·<b>34±2g</b>(구멍 없는 옆면 판 36±2g), 프로 122×62×37mm·39g, 맥스 126×65×39mm·42g.",
+    [
+     1
+    ]
+   ],
+   [
+    "속 부품은 세 크기가 같습니다. PAW3950HS 센서, 노르딕 52840 칩, 125~8,000Hz 폴링, 옴론 광학 주 스위치와 옴론 블루닷 옆 버튼, TTC 방진 실버 휠이고, 상자에 8K 수신기와 1K 나노 수신기가 함께 들어 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "판매처 리치독 표기 배터리는 220mAh, 값은 145달러(가격 기록 137.99~145달러)입니다. 열어 본 자료 어디에도 배터리 사용 시간과 최대 감도는 적혀 있지 않았습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "이로셰이프스(2025-05-03, 세 크기를 함께 다룬 리뷰)는 휨·삐걱임·덜걱임이 없는 마그네슘 만듦새와 흠잡을 데 없는 센서 성능을 높게 봤습니다. 미니 프로는 손 크기와 관계없이 손끝 잡기용이고, 손이 작으면 갈퀴 잡기도 편하다고 했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "같은 리뷰의 아쉬운 점: 금속 특유의 차가운 감촉은 호불호가 갈리고, 옴론 광학 주 스위치는 TTC 기계식 스위치 판보다 손맛이 덜합니다. 기본 코팅이 잘 잡혀서 동봉된 그립 테이프는 굳이 붙이지 않아도 된다고 적었습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "'WL mouse'·'WLMouse'처럼 띄어 쓰거나 대문자로 적은 표기도 같은 제품으로 셉니다. [[since]] 이후 [[C]]명으로 마우스 [[N]]명 가운데 [[R]]위이며, 에이펙스 레전드가 [[GC:apex]]명으로 가장 많습니다([[today]] 집계).",
+   "같은 회사 큰 판 <a href='/gear/wlmouse-beast-x-max/'>비스트 X 맥스</a>는 같은 기간 [[C:WLMOUSE BEAST X MAX]]명, 중간 크기 비스트 X 프로는 [[C:WLMOUSE Beast X PRO]]명입니다."
+  ],
+  "skip": [
+   "손바닥으로 덮어 잡는 큰 손이라면: 길이 116mm로 세 크기 중 가장 짧습니다. 같은 속 부품의 <a href='/gear/wlmouse-beast-x-max/'>맥스</a>(126mm)를 먼저 보세요.",
+   "손에 닿는 금속의 차가운 느낌이 싫다면: 이로셰이프스가 호불호를 짚은 부분입니다.",
+   "배터리 시간을 확인하고 사고 싶다면: 공식·판매처 자료에 사용 시간이 없어 미리 비교하기 어렵습니다."
+  ],
+  "src": [
+   {
+    "outlet": "WLmouse 공식",
+    "title": "Tempered Limited Edition | Beast X Mini Pro / Beast X Pro / Beast Max — 세 크기 비교표",
+    "url": "https://wlmouse.com/products/tempered",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "Reach.dog(판매처)",
+    "title": "Beast X Mini Pro Magnesium Gaming Mouse",
+    "url": "https://reach.dog/shop/wlmouse/products/mini-pro",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "EloShapes",
+    "title": "WLmouse Beast X Pro Review",
+    "url": "https://www.eloshapes.com/mouse/review/wlmouse-beast-x-pro",
+    "date": "2025-05-03"
+   }
+  ]
+ },
+ "_pending_atk-a9-ultimate": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "ATK 드래곤플라이 A9은 이름이 비슷한 판이 많습니다. 백투게이밍 정리표 기준 <b>Ultimate</b>는 55g·PAW3950 Ultra·자체 광학 스위치·800mAh(최대 800시간), <b>Ultimate+</b>는 센서가 PAW3955 Master이고, Air는 47g·300mAh, Mini는 39g·200mAh, Ultra Max 2.0은 기계식 스위치에 블루투스를 넣은 판입니다. 이 페이지는 기록 표기대로 '+'가 없는 Ultimate를 다룹니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "출처마다 숫자가 다릅니다. 무게는 ATK 공식 몰 55±3g, 맥스게이밍 사양표 53g(설명문 53±2g)이고, 최대 감도는 공식 몰 42,000(센서 오버클럭 값)·맥스게이밍 30,000 DPI입니다. 크기 125×63.5×40mm, 유무선 8,000Hz, 노르딕 54L15 칩, TTC 골드 휠은 두 곳이 같습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "값은 맥스게이밍 미국 69.99달러(확인 때 품절), 백투게이밍 정리표 64.98달러입니다. 보증은 1년입니다.",
+    [
+     3,
+     1
+    ]
+   ],
+   [
+    "'+' 없는 Ultimate만 다룬 독립 리뷰는 찾지 못했습니다. 크기·무게·스위치가 같은 Ultimate+를 본 테크엑스리뷰(2026-11-27, 8.6점)는 광학 스위치와 나노 코팅을 장점으로, 45g 아래 경쟁 제품보다 무거운 55g을 단점으로 들었습니다. 이 리뷰 FAQ는 Ultimate가 Ultimate+보다 배터리가 크다(800 대 500mAh)고 적었습니다.",
+    [
+     5
+    ]
+   ],
+   [
+    "같은 시리즈 Air를 본 리눅스링크스(2026-07-14)와 Air+를 본 백투게이밍(2026-09-02, 8.4점)은 둘 다 클릭이 단단한 편이고 8,000Hz에서 배터리가 빨리 준다고 했습니다. 다만 Air 계열은 스위치가 달라(SwiftLight 광학) 클릭감 평가를 이 판에 그대로 옮기기는 어렵습니다.",
+    [
+     4,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "[[since]] 이후 마우스가 확인된 프로 [[N]]명 가운데 [[C]]명이 써서 [[R]]위이고, CS2 [[GC:cs]]명·발로란트 [[GC:val]]명·데드락 [[GC:dl]]명입니다. 전체 기간 [[AC]]건이 모두 최근 2년 안에 확인됐습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "블루투스로 연결하고 싶다면: 백투게이밍 정리표는 블루투스가 Ultra Max 2.0에만 있다고 적었고, ATK 공식 몰 설명은 Ultimate에도 있다고 해 출처가 엇갈립니다. 사기 전에 판매 페이지 사양을 확인하세요.",
+   "45g 아래 초경량을 찾는다면: 같은 시리즈 Air(47g)나 Mini(39g)가 더 가볍습니다.",
+   "최신 센서를 원한다면: PAW3955 Master는 Ultimate+ 쪽입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Back2Gaming",
+    "title": "ATK GEAR Dragonfly A9 Series Lightweight Wireless Mouse Review (BossMac Suba)",
+    "url": "https://www.back2gaming.com/review/atk-gear-dragonfly-a9-series-mouse/",
+    "date": "2026-09-02(2026-09-18 수정)"
+   },
+   {
+    "outlet": "ATK 공식 몰",
+    "title": "ATK Dragonfly A9 Ultimate Lightweight Wireless Mouse",
+    "url": "https://www.atk.store/it/products/atk-dragonfly-a9-ultimate-lightweight-wireless-mouse",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "MaxGaming(판매처)",
+    "title": "ATK A9 Ultimate Wireless Gaming Mouse - Black",
+    "url": "https://us.maxgaming.com/us/wireless-mouses/atk-a9-ultimate-wireless-gaming-mouse-black",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "LinuxLinks",
+    "title": "ATK Dragonfly A9 Air Ultimate Lightweight Wireless Mouse Review (Steve Emms)",
+    "url": "https://www.linuxlinks.com/atk-dragonfly-a9-air-ultimate-lightweight-wireless-mouse-review/",
+    "date": "2026-07-14"
+   },
+   {
+    "outlet": "TechXReviews",
+    "title": "ATK Dragonfly A9 Ultimate+ Review",
+    "url": "https://techxreviews.com/atk-dragonfly-a9-ultimate-plus-review/",
+    "date": "2026-11-27(2026-12-05 수정)"
+   }
+  ]
+ },
+ "_pending_endgame-gear-op1-8k-v2": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "OP1 8k의 2세대 유선 마우스입니다. RTINGS 비교 페이지 설명: 모양·카일 GX 주 스위치·따로 파는 교체 스위치 팩 호환은 그대로이고 <b>센서·칩·휠 인코더</b>가 바뀌었지만, 이 변화로 측정되거나 느껴지는 성능 차이는 없었다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "이테크닉스(2026-09-15)가 리뷰한 것은 분홍색 특별판 'Raw Input Edition'입니다. 그 사양: 약 <b>49.5g</b>, 118.2×60.5×37.2mm, PAW3950 계열 센서 최대 30,000CPI, 1,000~8,000Hz(기본 8,000Hz), 누보톤 M483 칩, 180cm 케이블, 주 스위치 카일 GX·옆 버튼 카일 GM 2.0.",
+    [
+     2
+    ]
+   ],
+   [
+    "이테크닉스는 단단하고 가벼운 껍데기, 흔들림 없는 추적, 앞 유격 없는 주 버튼, 쉽게 열어 손볼 수 있는 구조를 장점으로 들었습니다. 단점은 89.99파운드라는 값과 빠르게 굴리기엔 뻑뻑한 휠이었습니다. 이 특별판은 교체 스위치 일곱 쌍과 여분 기판 두 장이 들어 있어 일반판과 구성이 다를 수 있습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "비교용 1세대 값: 테크파워업은 1세대 OP1 8K를 49g·74.99달러로 적고 클릭 지연 평균 0.1ms(펌웨어 기준)로 에디터스 초이스를 줬습니다. 단점은 검은색 코팅에 묻는 지문과 흐느적거리는 케이블이었습니다. PCGamesN은 1세대를 50.5g·75달러, 클릭 지연 0.6ms(USB 분석기)로 적어 두 매체의 측정 방식이 다릅니다.",
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "'EndGame Gear'·'ENDGAME GEAR OP1 8K V2'처럼 대소문자만 다른 표기도 같은 제품으로 셉니다. [[since]] 이후 [[C]]명으로 마우스 [[N]]명 가운데 [[R]]위이고, 발로란트 [[GC:val]]명·에이펙스 [[GC:apex]]명·더 파이널스 [[GC:tf]]명·팀 포트리스 2 [[GC:tf2]]명으로 흩어져 있습니다([[today]] 집계).",
+   "1세대 <a href='/gear/endgame-gear-op1-8k/'>OP1 8k</a>는 같은 기간 [[C:Endgame Gear OP1 8k]]명, 전체 기간 [[AC:Endgame Gear OP1 8k]]건입니다."
+  ],
+  "skip": [
+   "1세대 OP1 8k를 이미 쓴다면: RTINGS는 2세대로 바꿔도 측정상 차이가 없었다고 했습니다.",
+   "무선이 필요하다면: 유선 전용입니다.",
+   "휠을 빠르게 굴려 쓰는 일이 많다면: 이테크닉스는 휠이 뻑뻑하다고 적었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "RTINGS",
+    "title": "Endgame Gear OP1 8k vs OP1 8k v2: Which Mouse Is Better?(비교 페이지 설명문)",
+    "url": "https://www.rtings.com/mouse/tools/compare/endgame-gear-op1-8k-endgame-gear-op1-8k-v2/50314/104630",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "eTeknix",
+    "title": "Endgame Gear OP1 8k v2 Raw Input Edition Gaming Mouse Review (Peter Donnell)",
+    "url": "https://www.eteknix.com/endgame-gear-op1-8k-v2-raw-input-edition-gaming-mouse-review/",
+    "date": "2026-09-15(2026-10-13 수정)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Endgame Gear OP1 8K Review — 결론(8쪽, 1세대)",
+    "url": "https://techpowerup.com/review/endgame-gear-op1-8k/8.html",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "PCGamesN",
+    "title": "Endgame Gear OP1 8k review(1세대)",
+    "url": "https://www.pcgamesn.com/endgame-gear/op1-8k-review",
+    "date": "날짜 표시 없음"
+   }
+  ]
+ },
+ "zowie-xl2546x-monitor": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "<b>24.1형</b> 1920×1080 TN 패널, 최대 <b>280Hz</b>(DP 1.2) 모니터입니다. PS5·엑스박스 시리즈 X/S는 HDMI 2.0으로 120Hz까지입니다. 조위 공식 사양: 밝기 320니트(보통), 명암비 1,000:1, HDMI 2.0 3개·DP 1.2 1개·헤드폰 단자, 본체 무게 5.8kg.",
+    [
+     1
+    ]
+   ],
+   [
+    "조위는 2024년 11월 20일 발표에서 주사율을 240Hz에서 280Hz로 올렸다고 밝혔습니다. 노트북체크(2024-11-21)는 미국 벤큐 직판가 <b>499.99달러</b>, 잔상 줄이기 기술 DyAc 2는 '+' 없는 XL2546X와 같고, 화면은 그 판(24.5형)보다 조금 작으며 주사율은 40Hz 높다고 정리했습니다.",
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    "받침대는 높이 155mm 조절(산업용 베어링), 앞뒤 기울기 −5~35°, 좌우 회전 45°씩이고, 높이 위치를 기억하는 K 로커, 양옆 가림막(실드), 설정 전환기 S 스위치가 들어 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "이번에 열어 본 자료는 제조사 발표와 신제품 기사뿐입니다. 이 '+' 판을 직접 재 본 독립 리뷰(응답 속도·입력 지연 측정)는 찾지 못했고, 응답 속도는 공식 사양표에도 적혀 있지 않습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "'Zowie XL2546X+' 표기도 함께 셉니다. [[since]] 이후 모니터가 확인된 프로 [[N]]명 가운데 [[C]]명([[R]]위)이고, 에이펙스 레전드 [[GC:apex]]명·발로란트 [[GC:val]]명·더 파이널스 [[GC:tf]]명입니다([[today]] 집계).",
+   "같은 회사 모니터 가운데 '+' 없는 <a href='/gear/zowie-xl2546x/'>XL2546X</a>(240Hz)는 같은 기간 [[C:ZOWIE XL2546X]]명, 400Hz <a href='/gear/zowie-xl2566x/'>XL2566X+</a>는 [[C:ZOWIE XL2566X+]]명입니다."
+  ],
+  "skip": [
+   "콘솔에 주로 연결한다면: 공식 사양 기준 PS5·엑스박스에서는 120Hz까지라 280Hz를 쓰지 못합니다.",
+   "이미 XL2546X(240Hz)를 쓴다면: 노트북체크 정리로는 DyAc 2가 같고 화면이 조금 작아지며 주사율이 40Hz 오릅니다.",
+   "측정 리뷰를 보고 고르고 싶다면: 이 판은 독립 측정 자료를 찾지 못했습니다. 측정 리뷰가 여럿 있는 <a href='/gear/zowie-xl2566x/'>XL2566X+</a>를 함께 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE 공식(APAC)",
+    "title": "XL2546X+ 280Hz Fast-TN Gaming Monitor with DyAc 2 — 사양",
+    "url": "https://zowie.benq.com/en-ap/monitor/xl2546x-plus.html",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "Notebookcheck",
+    "title": "Zowie XL2546X Plus: BenQ releases new 280 Hz Esports gaming monitor for $499.99 (Alex Alderson)",
+    "url": "https://www.notebookcheck.net/Zowie-XL2546X-Plus-BenQ-releases-new-280-Hz-Esports-gaming-monitor-for-499-99.921922.0.html",
+    "date": "2024-11-21"
+   },
+   {
+    "outlet": "ZOWIE 공식 보도자료",
+    "title": "ZOWIE Unveils XL2546X+ Gaming Monitor with Latest Fast-TN Panels and DyAc 2 Technology",
+    "url": "https://zowie.benq.com/en-us/news/2024/zowie-xl2546x-plus-press-release.html",
+    "date": "2024-11-20"
+   }
+  ]
+ },
+ "sony-inzone-h9": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "소니가 2022년에 내놓은 무선 노이즈 캔슬링 게이밍 헤드셋(1세대)입니다. 무게 약 <b>330g</b>, 40mm 드라이버이고, 2.4GHz 수신기(PC·PS5 전환 스위치)와 블루투스 5.0을 <b>동시에</b> 써서 게임 소리를 들으며 휴대폰 통화를 받을 수 있습니다. 출시가는 299달러입니다(탐스하드웨어 2022-06-28).",
+    [
+     1
+    ]
+   ],
+   [
+    "배터리는 소니 표기 32시간인데 측정은 매체마다 크게 다릅니다. 사운드가이즈는 노이즈 캔슬링을 끄고 약 75dB에서 <b>58시간 52분</b>, 트러스티드리뷰는 켜고 30~32시간이었고, 테크레이더는 실제로는 32시간에 못 미친다고만 적었습니다. 10분 충전하면 약 1시간 씁니다.",
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "붙박이 붐 마이크는 위로 올리면 꺼집니다. 마이크 평가는 갈립니다. 탐스하드웨어 동료들은 또렷하다고 했고 사운드가이즈는 게이밍 헤드셋으로 무난하다고 했지만, 트러스티드리뷰는 소리가 가늘다, 테크레이더는 먹먹하다고 평했습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "노이즈 캔슬링은 팬·키보드처럼 일정한 소음은 잘 줄이지만 가까운 말소리는 덜 막는다는 평이 많았습니다(사운드가이즈 실험 6.3/10). 소리 성향은 사운드가이즈가 70~200Hz 저음이 부풀었다고 한 반면 트러스티드리뷰는 중고음 쪽이라 저음이 묻힌다고 해 정반대입니다. 테크레이더는 <b>3/5점</b>을 주며 값에 비해 소리가 아쉽다고 했고, 사운드가이즈 점수는 6.8/10입니다.",
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "탐스하드웨어는 가볍고 편한 착용감(테크레이더도 같은 평)과 PS5 화면에 배터리·마이크 상태가 뜨는 점을 장점으로, 보관 케이스가 없고 마이크를 뗄 수 없으며 값에 비해 플라스틱이 싸 보인다는 점을 단점으로 들었습니다. PC용 INZONE Hub는 탐스·테크레이더가 쓰기 쉽다고 한 반면 트러스티드리뷰는 윈도 11에서 설치가 까다로웠다고 적었습니다.",
+    [
+     1,
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "'Sony Inzone H9'·'SONY INZONE H9'처럼 대소문자만 다른 표기를 합쳐 전체 기간 [[AC]]건이고, 발로란트 [[AGC:val]]건·에이펙스 레전드 [[AGC:apex]]건입니다. [[since]] 이후로는 헤드셋이 확인된 프로 [[N]]명 가운데 [[C]]명입니다([[today]] 집계).",
+   "같은 인존 가운데 유선 <a href='/gear/sony-inzone-h3/'>H3</a>는 같은 기간 [[C:SONY INZONE H3]]명이고, 후속 H9 II는 표기가 갈린 기록을 합쳐 [[AC:INZONE H9 II|SONY INZONE H9 II Black|SONY INZONE H9 II Wireless]]건입니다."
+  ],
+  "skip": [
+   "엑스박스에 연결하려면: 트러스티드리뷰 기준 PC·PS5용이고 엑스박스는 지원하지 않습니다.",
+   "방송·녹음용 마이크 음질이 중요하다면: 네 리뷰 가운데 둘이 마이크를 가늘거나 먹먹하다고 했습니다. 따로 마이크를 쓰는 편이 낫습니다.",
+   "선을 꽂아 쓰고 싶다면: 트러스티드리뷰는 유선 연결 방식이 없다고 적었습니다(USB-C는 충전용)."
+  ],
+  "src": [
+   {
+    "outlet": "Tom's Hardware",
+    "title": "Sony Inzone H9 and H3 Review: Double Duty Gaming Headsets (Andrew E. Freedman)",
+    "url": "https://www.tomshardware.com/reviews/sony-inzone-h9-h3-gaming-headset",
+    "date": "2022-06-28"
+   },
+   {
+    "outlet": "SoundGuys",
+    "title": "Sony INZONE H9 review (Sam Moore)",
+    "url": "https://www.soundguys.com/sony-inzone-h9-review-76703/",
+    "date": "2022-10-22(2025-01-31 수정, 본문 표기 2022-08-05 — 날짜 표기가 둘)"
+   },
+   {
+    "outlet": "Trusted Reviews",
+    "title": "Sony Inzone H9 Review",
+    "url": "https://www.trustedreviews.com/reviews/sony-inzone-h9",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Sony INZONE H9 wireless gaming headset review (Zak Storey)",
+    "url": "https://www.techradar.com/computing/computer-gaming-accessories/sony-inzone-h9-wireless-gaming-headset-review",
+    "date": "2024-04-05"
    }
   ]
  }
