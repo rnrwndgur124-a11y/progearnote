@@ -133,3 +133,13 @@ def gear_line(B, nm, k):
         if B.norm(n) == B.norm(nm):
             return f"<p class='krline' id='krline'><b>국내 사용자 {v}명</b> {names(w, 5)}</p>"
     return ''
+
+def top_table(B):
+    """최근 2년 순위(/now/) 맨 위: 부위별로 국내에서 많이 쓰는 것 2개"""
+    rows = ''
+    for k, _ in B.SLOTS:
+        L, tot = count(B, k); L = [x for x in L if x[1] >= 2 and B.norm(x[0]) not in B.DISCONTINUED][:2]
+        if not L: continue
+        c = '<br>'.join(f"{B.glink(n) if B.gear_url(n) else E(B.prod_ko(n))} <b>{v}명</b>" for n, v, w in L)
+        rows += f"<tr><td><a href='{B.ROOT}best/{k}/#krrank'>{LBL[k]}</a></td><td>{c}</td><td class='c'>{tot}명</td></tr>"
+    return (f"<section class='sec' id='krnow'><div class='sec-h'><div><h2>국내에서 많이 쓰는 장비</h2><p>한국 프로·스트리머의 최근 2년 기록 · 인원이 적어 한두 명 차이는 순위로 보기 어렵습니다</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>장비</th><th>많이 쓰는 것</th><th>밝힌 사람</th></tr></thead><tbody>{rows}</tbody></table></div></section>") if rows else ''

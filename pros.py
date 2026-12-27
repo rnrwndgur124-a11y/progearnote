@@ -84,11 +84,78 @@ def src_badge(s):
             f"<span class='sd'>{esc(s['date'])}</span></div>")
 
 
-PROMOS = [('game', '프로게이머 6천여 명의 마우스', '발로란트·CS2·롤 프로가 가장 많이 쓰는 순위', '#111111', 'best/mouse/'),
-          ('game', '프로 장비, 요즘 순위는 다르다', '최근 2년 기록만 다시 센 마우스·키보드·모니터 순위', '#5a1420', 'now/'),
-          ('game', '프로가 쓰는 모니터', '240Hz·360Hz, 프로 사용률 순위', '#1d2a44', 'best/monitor/'),
-          ('creator', '2천만 유튜버의 장비', 'MKBHD·피터 맥키넌이 직접 밝힌 카메라·마이크', '#7a4a00', 'pro/creator/'),
-          ('desk', '리눅스 창시자의 책상', '리누스 토르발스·DHH가 쓰는 PC·키보드', '#0f2f7a', 'pro/desk/')]
+# 국내 먼저(회장님 지시 2026-12-27 "모든 장르에서"): 유튜버 장비·데스크·전자기기 분야도 국내 사람이 쓰는 것을 먼저 보인다.
+# 국내 스트리머 자료(streamer.json)에 이미 확인된 마이크·의자·도킹 허브 등을 종류로 골라 각 분야로 가져온다.
+KR_CAT = {'creator': r'마이크|^카메라|웹캠|^조명|오디오 인터페이스|캡처보드|스위처|방송 컨트롤러|단축키 패드|흡음|^스피커|앰프|사운드 ?카드|^렌즈',
+          'desk': r'^의자|책상|모니터암|^작업용 모니터',
+          'tech': r'도킹 허브|^어댑터|태블릿(?! 거치)|노트북(?! 스탠드)|VR|전자책|^스마트폰'}
+KR_BAD = r'협업|협찬|받음|받은|다른 제품|버킷시트'
+KR_LEAD = {'creator': r'마이크|웹캠|^카메라|^조명|인터페이스', 'desk': r'^의자|책상|모니터|^조명', 'tech': r'도킹|어댑터|태블릿'}   # 앞쪽에 놓을 물건
+KR_NAME = {'creator': '마이크·웹캠·카메라', 'desk': '의자·책상·모니터', 'tech': '전자기기'}
+GUIDE_CAT = {'youtube-mic-guide': r'마이크', 'shure-mv7-plus-vs-rode-podmic-usb': r'마이크', 'video-lighting-guide': r'^조명', 'youtube-camera-guide': r'^카메라', 'sony-zv-e10-ii-vs-canon-eos-r50': r'^카메라',
+             'audio-interface-guide': r'오디오 인터페이스|사운드 ?카드', 'streaming-webcam-guide': r'웹캠', 'wireless-mic-guide': r'무선 마이크', 'capture-card-guide': r'캡처보드', 'youtube-gear-budget-guide': r'^마이크|웹캠|^조명',
+             'monitor-arm-guide': r'모니터암', 'desk-size-guide': r'책상', 'standing-desk-guide': r'책상', 'office-chair-guide': r'^의자', 'herman-miller-aeron-vs-sidiz-t50': r'^의자', 'gaming-desk-1m-won-set': r'^의자|책상',
+             'usb-c-hub-vs-dock-guide': r'도킹 허브', 'tablet-buying-guide': r'태블릿', 'editing-headphones-vs-monitor-speakers': r'^스피커'}
+
+
+def _q(it): return (list(it) + [''] * 4)[3]
+def _price(it): return float((CAPI.get(_q(it)) or {}).get('p') or 0)
+def _pic(it): return bool(_q(it) not in NOBUY and ((CAPI.get(_q(it)) or {}).get('i') or IMGS.get(_q(it))))
+
+
+def kr_pairs(fields, fd=None, pat=None):
+    """국내 사람이 쓰는 물건 [(사람, 그 사람 페이지 분야, 물건)] — 받은 물건·협업은 뺀다. fd: 그 분야 사람의 물건 전부 + 다른 분야 국내 사람의 같은 종류 물건"""
+    out, lo = [], (_dt.date.today() - _dt.timedelta(days=730)).isoformat()
+    for f in sorted(fields, key=lambda f: f['field'] != fd):
+        for p in f['people']:
+            if p.get('region') != 'kr' or '협업' in p['src'].get('type', ''): continue
+            if f['field'] == 'streamer' and p['src']['date'] < lo: continue
+            for it in p['items']:
+                if re.search(KR_BAD, ' '.join(map(str, it))): continue
+                if pat and not re.search(pat, it[0]): continue
+                if fd == 'desk' and re.search('^태블릿|^노트북(?! 스탠드)|^컴퓨터|보조배터리|트레드밀', it[0]): continue   # 책상 물건이 아닌 것은 전자기기 쪽에
+                if not pat and f['field'] != fd and not re.search(KR_CAT[fd], it[0]): continue
+                out.append((p, f['field'], it))
+    return out
+
+
+def _model(it):
+    n = _q(it) or re.sub(r'\s*\(.*?\)', '', it[1]).strip()
+    n = re.sub(r'(?i)\s*\d+\s?(gb|tb)\b', '', n)   # 저장 용량만 다른 폰은 같은 모델
+    if re.search(r'(?i)mk ?(ii|2)\b', it[1]) and not re.search(r'(?i)mk ?(ii|2)\b', n): n += ' mk2'   # iD14 와 iD14 MKII 는 따로 센다
+    return re.sub(r'[^0-9a-z가-힣+]', '', n.lower())
+
+
+def kr_table(pairs, root):
+    """국내에서 2명 이상 쓰는 모델 — 직접 센 인원"""
+    G = {}
+    for p, fd, it in pairs:
+        g = G.setdefault(_model(it), {'n': re.sub(r'\s*\(.*?\)|\s*\d+\s?GB', '', it[1]).strip(), 'c': re.sub(r'\s*\(.*?\)', '', it[0]).strip(), 'w': []})
+        if p['slug'] not in [a['slug'] for a, _ in g['w']]: g['w'].append((p, fd))
+    L = sorted((g for g in G.values() if len(g['w']) >= 2), key=lambda g: -len(g['w']))[:10]
+    if not L: return ''
+    rows = ''.join(f"<tr><td><b>{esc(g['n'])}</b><div class='mut' style='font-size:12.5px'>{esc(g['c'])}</div></td><td class='c'><b>{len(g['w'])}명</b></td><td>{'·'.join(f'<a href={chr(39)}{root}pro/{f}/{p[chr(115)+chr(108)+chr(117)+chr(103)]}/{chr(39)}>{esc(p[chr(110)+chr(97)+chr(109)+chr(101)])}</a>' for p, f in g['w'][:5])}</td></tr>" for g in L)
+    return (f"<section class='sec' id='krtwo'><div class='sec-h'><div><h2>국내에서 2명 이상 쓰는 것</h2><p>받은 물건·협업 제품은 빼고 센 숫자 · 이름을 누르면 출처가 나옵니다</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>제품</th><th>인원</th><th>쓰는 사람</th></tr></thead><tbody>{rows}</tbody></table></div></section>")
+
+
+def kr_cards(pairs, root, n, same=2, first=None):
+    """쓰는 사람이 많은 것 → 사진·가격이 있는 것 순. first: 그 분야의 중심 물건을 앞으로, 같은 모델은 한 번만, 같은 종류는 앞쪽에 same개까지"""
+    out, seen, cat, rest, use = [], set(), {}, [], {}
+    for p, _, it in pairs: use.setdefault(_model(it), set()).add(p['slug'])
+    for x in sorted(pairs, key=lambda x: (first is not None and not re.search(first, x[2][0]), -len(use[_model(x[2])]), not _pic(x[2]), not (_price(x[2]) or LINKS.get(_q(x[2]))), -int(x[0]['src']['date'][:7].replace('-', '')))):
+        m = _model(x[2])
+        if m in seen: continue
+        seen.add(m); c = re.sub(r'\s*\(.*?\)', '', x[2][0]).strip()
+        if cat.get(c, 0) >= same: rest.append(x); continue
+        cat[c] = cat.get(c, 0) + 1; out.append(x)
+    return (out + rest)[:n]
+
+
+def kr_section(root, pat, title, lead, n=6, more='', sid='krchair'):
+    """다른 페이지(의자·책상 등)에서 부르는 국내 사용자 묶음"""
+    L = kr_cards(kr_pairs(load_fields(), None, pat), root, n, 9)
+    if len(L) < 3: return ''
+    return (f"<section class='sec' id='{sid}'><div class='sec-h'><div><h2>{esc(title)}</h2><p>{esc(lead)}</p></div>{more}</div><div class='pgrid'>{''.join(item_card(it, root, p, fd) for p, fd, it in L)}</div></section>")
 
 NOTICE = "<p class='note'>이 페이지는 공개된 자료(대회 장비 공개·본인 발언·기사)를 정리한 비공식 정보입니다. 해당 인물·소속사·브랜드와 관계가 없으며, 광고나 추천을 받은 것이 아닙니다. 정보 수정·삭제 요청은 <a href='/contact/'>문의</a>로 보내 주세요.</p>"
 
@@ -172,6 +239,7 @@ def guide_cards(slug, root, items=()):
 def pages(shell, write, root, origin):
     """페이지를 쓰고 (urls, search_rows, home_html) 반환"""
     fields = load_fields()
+    for f in fields: f['people'].sort(key=lambda p: p.get('region') != 'kr')   # 국내 먼저(안정 정렬)
     urls, rows = [], []
     tabs = lambda cur: "<nav class='ptabs'>" + f"<a href='{root}pro/'{' class=on' if cur == '' else ''}>전체</a>" + ''.join(
         f"<a href='{root}pro/{f['field']}/'{' class=on' if cur == f['field'] else ''}>{esc(f['name'])}</a>" for f in fields) + "</nav>"
@@ -196,21 +264,32 @@ def pages(shell, write, root, origin):
             rows.append([path[len(root):], p['name'], p['en'] + ' ' + names, '', f['name'], p['role']])
         # 분야 페이지
         path = f"{root}pro/{fd}/"
-        pc = lambda p: f"<a class='pperson' href='{root}pro/{fd}/{p['slug']}/'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><b>{esc(p['name'])}</b><span>{esc(p['role'])}</span></div></a>"
-        people = ''.join(f"<h3 class='rg'>{lbl} <span>{len(L)}명</span></h3><div class='plist'>{''.join(pc(p) for p in L)}</div>" for lbl, L in [('🇰🇷 국내', [p for p in f['people'] if p.get('region') == 'kr']), ('🌍 해외', [p for p in f['people'] if p.get('region') != 'kr'])] if L)
-        _pairs = [(p, it) for p in f['people'] for it in p['items']]
+        def _krpeople(k):   # 그 분야에 따로 등록된 국내 사람이 없으면, 같은 종류 물건을 밝힌 다른 분야 국내 사람
+            o = {}
+            for p, pf, _ in kr_pairs(fields, k) if k in KR_CAT else []: o.setdefault(p['slug'], dict(p, _f=pf))
+            return list(o.values())
+        pc = lambda p: f"<a class='pperson' href='{root}pro/{p.get('_f', fd)}/{p['slug']}/'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><b>{esc(p['name'])}</b><span>{esc(p['role'])}</span></div></a>"
+        people = ''.join(f"<h3 class='rg'>{lbl} <span>{len(L)}명</span></h3><div class='plist'>{''.join(pc(p) for p in L)}</div>" for lbl, L in [('🇰🇷 국내', [p for p in f['people'] if p.get('region') == 'kr'] or _krpeople(fd)), ('🌍 해외', [p for p in f['people'] if p.get('region') != 'kr'])] if L)
+        _krp = kr_pairs(fields, fd) if fd in KR_CAT else []
+        krsec = ''
+        if _krp:
+            _krc = kr_cards(_krp, root, 24, 3 if fd == 'desk' else 2, KR_LEAD[fd]); _nk = len({p['slug'] for p, _, _ in _krp})
+            krsec = (f"<section class='sec' id='krfirst' style='padding-top:6px'><div class='sec-h'><div><h2>국내에서 실제로 쓰는 {KR_NAME[fd]}</h2><p>국내 유튜버·스트리머·개발자 등 {_nk}명이 밝힌 것 · 받은 물건·협업 제품은 뺐어요</p></div></div><div class='pgrid'>"
+                     + ''.join(item_card(it, root, p, pf) for p, pf, it in _krc) + "</div></section>" + kr_table(_krp, root))
+        _own = {(p['slug'], it[1]) for p, _, it in _krp}
+        _pairs = [(p, it) for p in f['people'] for it in p['items'] if (p['slug'], it[1]) not in _own and not (krsec and p.get('region') == 'kr')]   # 위에서 보여 준 국내 물건은 다시 싣지 않는다
         _pr = lambda it: float((CAPI.get((it + [''] * 4)[3]) or {}).get('p') or 0)
         _base = lambda it: re.sub(r'\s*\(.*?\)', '', it[0]).strip()   # '마우스 (2026-07)' → '마우스'
         _low, _seen = [], set()
-        for p, it in sorted((x for x in _pairs if _pr(x[1])), key=lambda x: _pr(x[1])):   # 종류마다 조회가가 가장 낮은 것 하나
+        for p, it in sorted((x for x in _pairs if _pr(x[1])), key=lambda x: (x[0].get('region') != 'kr', _pr(x[1]))):   # 종류마다 조회가가 가장 낮은 것 하나
             if _base(it) in _seen or _pr(it) > 400000 or re.search('협업|협찬|받음|받은', ' '.join(map(str, it))): continue   # 협업·받은 물건은 위 상자에 올리지 않음
             _seen.add(_base(it)); _low.append((p, it))
             if len(_low) == 4: break
-        if len(_low) < 2: _low = []
+        if len(_low) < 2 or krsec: _low = []
         lowsec = (f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>가격 부담이 적은 것부터</h2><p>아래 사람들이 실제로 쓰는 물건 중 종류마다 쿠팡 조회가가 가장 낮은 것 · 추천 순위나 판매량 순위가 아닙니다</p></div></div><div class='pgrid'>"
                   + ''.join(item_card(it, root, p, fd) for p, it in _low) + "</div></section>") if _low else ''
         _picked = {id(it) for _, it in _low}
-        allc = ''.join(item_card(it, root, p, fd) for p, it in sorted((x for x in _pairs if id(x[1]) not in _picked), key=lambda x: (not _pr(x[1]), _pr(x[1]))))
+        allc = ''.join(item_card(it, root, p, fd) for p, it in sorted((x for x in _pairs if id(x[1]) not in _picked), key=lambda x: (x[0].get('region') != 'kr', not _pr(x[1]), _pr(x[1]))))
         gl = [g for g in GUIDES if g['field'] == fd]
         gsec = (f"<section class='sec'><div class='sec-h'><div><h2>가이드</h2><p>실제로 쓰는 사람들의 장비로 정리한 고르는 법</p></div></div><div class='fcards'>" + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{g['slug']}/' style='--fc:{fc}'><i>📘</i><b>{esc(g['title'].split(' — ')[0])}</b><span>{esc(g['title'].split(' — ')[-1])}</span></a>" for g in gl) + "</div></section>") if gl else ''
         # 2026-12-23 판매: /pro/creator/ 는 싼 물건이 모자라 가이드 14편이 첫 화면을 다 덮었음(GA4 평균 5초) → 처음 꾸리는 순서 4편만 위에, 나머지는 아래로
@@ -219,9 +298,9 @@ def pages(shell, write, root, origin):
         if not lowsec and _st and all(k in _gs for k, _ in _st):
             lowsec = (f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>처음 꾸린다면 이 순서로</h2><p>예산을 정하고 마이크 → 조명 → 카메라 순으로 보세요 · 각 글에 실제 판매가와 고르는 기준이 있어요</p></div></div><div class='fcards'>"
                       + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{k}/' style='--fc:{fc}'><i>{t}</i><b>{esc(_gs[k]['title'].split(' — ')[0])}</b><span>{esc(_gs[k]['title'].split(' — ')[-1])}</span></a>" for k, t in _st) + "</div></section>")
-        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{lowsec or gsec}"
-                f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내·해외로 나눠 봤어요</p></div></div>{people}</section>"
-                f"<section class='sec'><div class='sec-h'><div><h2>전체 물건</h2><p>누가 썼는지와 함께 · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
+        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{krsec}{lowsec or gsec}"
+                f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내 먼저, 해외는 그 아래</p></div></div>{people}</section>"
+                f"<section class='sec'><div class='sec-h'><div><h2>{'해외에서 쓰는 것' if krsec else '전체 물건'}</h2><p>{'해외 유튜버·개발자가 밝힌 물건' if krsec else '국내 먼저'} · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
         # 목록 한 쪽에 구매 버튼이 100개 넘게 몰리던 것(스트리머 156개) → 앞쪽 40개만. 나머지는 사람 페이지에서 출처와 함께 본다(2026-12-23)
         _nb = [0]
         def _lim(m):
@@ -276,19 +355,22 @@ def pages(shell, write, root, origin):
                     seen.add((ps, it[1])); cards.append(item_card(it, root, p, pf))
                     if not nm or len([c for c in seen if c[0] == ps]) >= 2:
                         break
+        if g['slug'] in GUIDE_CAT:
+            _have = {c[1] for c in seen}
+            cards = [item_card(it, root, p, pf) for p, pf, it in kr_cards(kr_pairs(fields, None, GUIDE_CAT[g['slug']]), root, 6, 9) if it[1] not in _have] + cards
         path = f"{root}pro/{fd}/{g['slug']}/"
         body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(fname)}</a></div>"
                 f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>글 · 프로장비노트 편집팀 · {g.get('date', '2026-12-15')}</p>{_early_buys(g['body'], g.get('buys', []), root)}</article>"
                 + (f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>쿠팡에서 같은 종류의 제품을 비교해 보세요</p></div></div><div class='pgrid'>{''.join(item_card(b, root) for b in g.get('buys', []))}</div></section>" if g.get('buys') else '')
-                + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>본인 사이트·영상·인터뷰 출처</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
+                + (f"<section class='sec'><div class='sec-h'><div><h2>실제로 쓰는 사람과 장비</h2><p>국내 먼저 · 본인 영상·글·인터뷰에서 확인한 것</p></div></div><div class='pgrid'>{''.join(cards)}</div></section>" if cards else '')
                 + f"<section class='sec'>{NOTICE}</section></main>")
         write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body))
         urls.append(path)
         rows.append([path[len(root):], g['title'].split(' — ')[0], g['desc'][:60], '', '가이드', ''])
     # 허브
     path = f"{root}pro/"
-    fcards = ''.join(f"<a class='fcard' href='{root}pro/{f['field']}/' style='--fc:{FIELD_COLOR.get(f['field'], '#111')}'><i>{esc(f['name'][0])}</i><b>{esc(f['name'])}</b><span>{len(f['people'])}명 · {sum(len(p['items']) for p in f['people'])}개</span></a>" for f in fields)
-    body = (f"<main class='wrap' style='padding-top:28px'>{tabs('')}<h1>프로가 실제로 쓰는 것</h1><p class='lead'>프로게이머·유튜버·개발자가 직접 쓴다고 밝힌 게임 장비, 촬영·녹음 장비, 책상 장비, 전자기기를 출처와 함께 모았습니다. 출처가 확인된 것만 올립니다.</p>"
+    fcards = ''.join(f"<a class='fcard' href='{root}pro/{f['field']}/' style='--fc:{FIELD_COLOR.get(f['field'], '#111')}'><i>{esc(f['name'][0])}</i><b>{esc(f['name'])}</b><span>국내 {len({p['slug'] for p, _, _ in kr_pairs(fields, f['field'])}) if f['field'] in KR_CAT else sum(p.get('region') == 'kr' for p in f['people'])}명</span></a>" for f in fields)
+    body = (f"<main class='wrap' style='padding-top:28px'>{tabs('')}<h1>프로가 실제로 쓰는 것</h1><p class='lead'>국내 스트리머·유튜버·개발자와 프로게이머가 쓴다고 확인된 게임 장비, 촬영·녹음 장비, 책상 장비, 전자기기를 출처와 함께 모았습니다. 국내 사람을 먼저, 해외는 그 뒤에 보여 드립니다.</p>"
             f"<section class='sec' style='padding-top:6px'><div class='fcards'><a class='fcard' href='{root}' style='--fc:#ff4d5a'><i>게</i><b>게임</b><span>프로게이머 장비</span></a>{fcards}</div></section>"
             + ''.join(f"<section class='sec'><div class='sec-h'><div><h2>{esc(f['name'])}</h2><p>{len(f['people'])}명 · 물건 {sum(len(p['items']) for p in f['people'])}개 · 출처 확인</p></div><a class='more' href='{root}pro/{f['field']}/'>전체 →</a></div><div class='chips'>"
                       + ''.join(f"<a href='{root}pro/{f['field']}/{p['slug']}/'>{esc(p['name'])} · {esc(p['role'])} · {len(p['items'])}개</a>" for p in f['people']) + "</div></section>" for f in fields if f['people'])
@@ -296,18 +378,10 @@ def pages(shell, write, root, origin):
     write(path, shell("프로가 실제로 쓰는 것 — 게임·유튜버·데스크·전자기기 | 프로장비노트", "프로게이머·유튜버·개발자가 실제로 쓰는 게임 장비, 촬영 장비, 책상 장비, 전자기기를 출처와 함께 정리.", path, body))
     urls.append(path)
     # 첫 화면 블록
-    ppl = [(p, f['field']) for f in fields for p in f['people']]
-    feat = [(p, fd, p['items'][i]) for i in range(3) for p, fd in ppl if i < len(p['items'])][:16]
-    have = {f['field'] for f in fields}
-    _p5 = sorted(((p, f['field'], it) for f in fields if f['field'] in ('creator', 'desk', 'tech') for p in f['people'] for it in p['items'] if (CAPI.get((it + [''] * 4)[3]) or {}).get('p')), key=lambda x: float(CAPI[x[2][3]]['p']))
-    _seen, _f5 = set(), []
-    for p, fd, it in _p5:
-        if it[0] in _seen: continue
-        _seen.add(it[0]); _f5.append((p, fd, it))
-        if len(_f5) == 5: break
-    home = (f"<section class='sec'><div class='sec-h'><div><h2>유튜버·개발자의 장비</h2><p>본인 영상과 인터뷰에서 직접 밝힌 것만</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
-            f"<div class='ptabs'>{''.join(f'<a href={chr(39)}{root}pro/{f["field"]}/{chr(39)}>{esc(f["name"])} {len(f["people"])}명</a>' for f in fields)}</div>"
-            f"<div class='hx-grid hx-ppl'>{''.join(item_card(it, root, p, fd) for p, fd, it in _f5)}</div></section>")
+    _hk = [x for k in ('creator', 'desk', 'tech') for x in kr_cards([y for y in kr_pairs(fields, k) if _pic(y[2]) and (_price(y[2]) or LINKS.get(_q(y[2])))], root, {'creator': 5, 'desk': 4, 'tech': 1}[k], 2 if k == 'desk' else 1, KR_LEAD[k])]
+    home = (f"<section class='sec' id='krfields'><div class='sec-h'><div><h2>국내 유튜버·스트리머의 마이크·의자·책상</h2><p>본인 영상과 글에서 밝힌 것만 · 받은 물건은 뺐어요</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
+            f"<div class='ptabs'>{''.join(f'<a href={chr(39)}{root}pro/{f["field"]}/{chr(39)}>{esc(f["name"])}</a>' for f in fields)}</div>"
+            f"<div class='hx-grid hx-ppl'>{''.join(item_card(it, root, p, fd) for p, fd, it in _hk)}</div></section>")
     for fd in ARCHIVED:
         try:
             d = json.load(open(os.path.join(HERE, 'data', 'pros_archive', fd + '.json'), encoding='utf-8'))

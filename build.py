@@ -2368,9 +2368,9 @@ document.getElementById('cardShare').onclick=()=>{{const f=new File([b],'my-setu
 def vs_page():
     path = f"{ROOT}vs/"
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 장비 비교</div><h1>프로 장비 <em>1:1 비교</em></h1>
-<p class="lead">선수 두 명을 골라 마우스부터 모니터까지 나란히 비교하세요. 텐지 vs 아스파스, 마코 vs 스택스, 심플 vs 자이우처럼요.</p></div></section>
-<main class="wrap"><section class="sec"><div class="tool vs"><div class="dl"><label for="va">선수 1</label><input id="va" placeholder="예: 텐지, MaKo" autocomplete="off"><div class="opts" id="oa" hidden></div></div>
-<div class="dl"><label for="vb">선수 2</label><input id="vb" placeholder="예: 아스파스, s1mple" autocomplete="off"><div class="opts" id="ob" hidden></div></div></div></section>
+<p class="lead">선수 두 명을 골라 마우스부터 모니터까지 나란히 비교하세요. 마코 vs 스택스, 카르페 vs 프로핏, 텐지 vs 아스파스처럼요.</p></div></section>
+<main class="wrap"><section class="sec"><div class="tool vs"><div class="dl"><label for="va">선수 1</label><input id="va" placeholder="예: 마코, 카르페" autocomplete="off"><div class="opts" id="oa" hidden></div></div>
+<div class="dl"><label for="vb">선수 2</label><input id="vb" placeholder="예: 스택스, 텐지" autocomplete="off"><div class="opts" id="ob" hidden></div></div></div></section>
 <section class="sec"><div id="vr"></div></section>
 <section class="sec"><div class="sec-h"><div><h2>많이 보는 비교</h2></div></div><div class="chips" id="pop"></div></section></main>
 <script>{PICKER_JS}
@@ -2378,7 +2378,7 @@ def vs_page():
 const by=Object.fromEntries(D.p.map((p,i)=>[p[0],i]));let A=null,B=null;const q=new URLSearchParams(location.search);if(by[q.get('a')]!=null)A=by[q.get('a')];if(by[q.get('b')]!=null)B=by[q.get('b')];
 const ia=document.getElementById('va'),ib=document.getElementById('vb'),oa=document.getElementById('oa'),ob=document.getElementById('ob');oa._src=ob._src=()=>P;
 picker(ia,oa,x=>{{A=x.i;run()}});picker(ib,ob,x=>{{B=x.i;run()}});
-const POP=[['val/tenz','val/aspas'],['val/mako','val/stax'],['cs/s1mple','cs/zywoo'],['cs/niko','cs/m0nesy'],['ow/carpe','ow/profit'],['val/demon1','val/yay']].filter(x=>by[x[0]]!=null&&by[x[1]]!=null);
+const POP=[['val/mako','val/stax'],['ow/carpe','ow/profit'],['ow/lip','ow/profit'],['val/buzz','val/mako'],['val/tenz','val/aspas'],['cs/s1mple','cs/zywoo'],['cs/niko','cs/m0nesy']].filter(x=>by[x[0]]!=null&&by[x[1]]!=null);
 document.getElementById('pop').innerHTML=POP.map(x=>`<a href="?a=${{x[0]}}&b=${{x[1]}}">${{E(D.p[by[x[0]]][1])}} vs ${{E(D.p[by[x[1]]][1])}}</a>`).join('');
 function gl(i){{if(i<0)return '<span style=color:#5c616c>정보 없음</span>';const g=D.g[i];return g[1]?`<a href="${{R}}gear/${{g[1]}}/">${{E(g[0])}}</a>`:E(g[0])}}
 function run(){{if(A!=null)ia.value=D.p[A][1];if(B!=null)ib.value=D.p[B][1];const o=document.getElementById('vr');if(A==null||B==null){{o.innerHTML='<p class=mut>두 선수를 고르면 바로 비교해 드려요.</p>';return}}
@@ -2386,8 +2386,8 @@ function run(){{if(A!=null)ia.value=D.p[A][1];if(B!=null)ib.value=D.p[B][1];cons
  o.innerHTML=`<div class="panel" style="padding:0"><div class="vsrow" style="background:var(--s2)"><div class="k">선수</div><div><a href="${{R+a[0]}}/"><b>${{E(a[1])}}</b></a><div class=mut>${{E(D.gn[a[3]])}}${{a[4]?' · '+E(a[4]):''}}</div></div><div><a href="${{R+b[0]}}/"><b>${{E(b[1])}}</b></a><div class=mut>${{E(D.gn[b[3]])}}${{b[4]?' · '+E(b[4]):''}}</div></div></div>${{rows}}${{srow}}</div><p class="mut" style="margin-top:12px">초록색은 두 선수가 똑같이 쓰는 장비예요. 5개 중 <b>${{same}}개</b> 같아요.</p>`;
  history.replaceState(null,'','?a='+a[0]+'&b='+b[0]);document.title=a[1]+' vs '+b[1]+' 장비 비교 ({SITE})'}}
 run()}})();</script>"""
-    write(path, shell(f"프로게이머 장비 비교 — 두 선수 마우스·키보드·모니터 1:1 비교 ({SITE})", "프로 선수 두 명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 나란히 비교. 텐지 vs 아스파스, 심플 vs 자이우 등.", path, body,
-        ld=crumbs_ld([(SITE, ROOT), ("장비 비교", path)]), keywords="프로게이머 장비 비교, 텐지 아스파스 장비, 심플 자이우 장비, 프로 마우스 비교"))
+    write(path, shell(f"프로게이머 장비 비교 — 두 선수 마우스·키보드·모니터 1:1 비교 ({SITE})", "프로 선수 두 명의 마우스, 키보드, 마우스패드, 헤드셋, 모니터를 나란히 비교. 마코 vs 스택스, 카르페 vs 프로핏 등.", path, body,
+        ld=crumbs_ld([(SITE, ROOT), ("장비 비교", path)]), keywords="프로게이머 장비 비교, 마코 스택스 장비, 카르페 프로핏 장비, 프로 마우스 비교"))
     return path
 
 def recent_people(pages, n=40):
@@ -2409,14 +2409,15 @@ def recent_people(pages, n=40):
     return out
 
 def feed_html(items):
-    return "<div class='feed'>" + ''.join(f"<a href='{url(p)}'>{avatar(p)}<div><b>{esc(disp(p))}</b> <span>{esc(GAMES[p['game']])}{(' · ' + esc(p['team'])) if p['team'] else ''} · {esc(t)}</span></div><time>{esc(d[5:].replace('-', '/'))}</time></a>" for d, p, t in items) + "</div>"
+    return "<div class='feed'>" + ''.join(f"<a href='{url(p)}'>{avatar(p)}<div><b>{esc(disp(p))}</b> <span>{esc(GAMES[p['game']])}{(' · ' + esc(p['team'])) if p['team'] else ''} · {esc(t)}</span></div><time>{esc(d[5:].replace('-', '/') if d[:4] == TODAY[:4] else d[2:7].replace('-', '년 ') + '월')}</time></a>" for d, p, t in items) + "</div>"
 
 def new_page(pages):
     path = f"{ROOT}new/"
-    items = recent_people(pages, 80)
+    items = recent_people(pages, 80); _ki = recent_people([p for p in pages if p['kr']], 14)
+    _kr = f"<section class='sec' id='krnew'><div class='sec-h'><div><h2>한국 선수 최근 소식</h2><p>장비를 바꿨거나 최근 정보가 확인된 한국 선수</p></div><a class='more' href='{ROOT}kr/'>한국 선수 전체 →</a></div>{feed_html(_ki)}</section>" if len(_ki) >= 5 else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 최근 장비 소식</div><h1>프로들 <em>최근 장비</em> 소식</h1>
 <p class="lead">장비를 바꾼 선수와 최근 장비 정보가 확인된 선수입니다. 매일 새벽 새로 확인해서 바뀐 게 있으면 맨 위에 올립니다.</p></div></section>
-<main class="wrap"><section class="sec">{feed_html(items)}</section>{report_sec()}</main>"""
+<main class="wrap">{_kr}<section class="sec">{"<div class='sec-h'><div><h2>전체 소식</h2><p>해외 선수까지 날짜순</p></div></div>" if _kr else ""}{feed_html([x for x in items if not x[1]['kr']] if _kr else items)}</section>{report_sec()}</main>"""
     write(path, shell(f"프로게이머 최근 장비 변경 소식 — 누가 마우스를 바꿨나 ({SITE})", "프로게이머가 최근 바꾼 마우스·키보드·모니터와 최근 확인된 장비 정보를 날짜순으로. 매일 갱신.", path, body,
         ld=crumbs_ld([(SITE, ROOT), ("최근 장비 소식", path)]), keywords="프로게이머 장비 변경, 프로 마우스 바꿈, 프로게이머 최근 장비, 장비 교체"))
     return path
@@ -2435,7 +2436,7 @@ def home_extra(all_ps, pages):
     pool = [p for p in pages if len(p['gear']) >= 4 and p['status'].lower() == 'active']
     tp = pool[(day_i * 7919) % len(pool)]
     today_html = f"<div class='today'>{avatar(tp)}<div><div class='mut'>오늘의 프로 · {TODAY[5:].replace('-', '/')}</div><h3><a href='{url(tp)}'>{esc(disp(tp))}</a></h3><div class='mut'>{esc(GAMES[tp['game']])}{(' · ' + esc(tp['team'])) if tp['team'] else ''}</div><ul>" + ''.join(f"<li>{ICON[k].replace('<svg', '<svg width=14 height=14')} {glink(tp['gear'][k]['full'])}</li>" for k, _ in SLOTS if k in tp['gear']) + "</ul></div></div>"
-    return stars_html, tops_html, today_html, feed_html(recent_people(pages, 8))
+    return stars_html, tops_html, today_html, feed_html(recent_people([p for p in pages if p['kr']], 8))
 
 def chair_page(pages):
     path = f"{ROOT}chair/"
@@ -2459,7 +2460,7 @@ def chair_page(pages):
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 의자·책상</div><h1>젠지·T1 의자와 <em>프로게이머 의자·책상</em></h1>
 <p class="lead">LCK 팀과 세계 대회가 쓰는 의자를 공식 발표로 확인한 것만 적었습니다. 가격·치수 비교와 체격 계산기, 앉아 볼 수 있는 곳까지 담았습니다.</p><p class="mut">가격·후원 확인 2026-12-16</p></div></section>
-<main class="wrap"><article class="guide">{CHAIR_LCK.replace('{GC}', fbuy('sidizgcpro'))}</article><section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>대회 주최 쪽이 발표한 공식 의자</p></div></div><div class="tops">{ev}</div></section>
+<main class="wrap"><article class="guide">{CHAIR_LCK.replace('{GC}', fbuy('sidizgcpro'))}</article>{__import__('pros').kr_section(ROOT, r'^의자|책상', '국내 스트리머·유튜버의 의자·책상', '본인 영상에서 밝힌 것 · 받은 물건은 뺐어요', 8, f"<a class='more' href='{ROOT}pro/desk/'>데스크 셋업 전체 →</a>")}<section class="sec"><div class="sec-h"><div><h2>세계 대회 무대 의자</h2><p>대회 주최 쪽이 발표한 공식 의자</p></div></div><div class="tops">{ev}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>프로팀이 쓰는 의자·책상</h2><p>브랜드별로 어떤 팀이 쓰는지</p></div></div><div class="gear">{''.join(cards)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>팀별 공식 의자 파트너</h2><p>발표 연도 기준. 후원은 해마다 바뀔 수 있어요.</p></div></div><div class="tw"><table class="tbl"><thead><tr><th>팀</th><th>의자</th><th>발표</th><th>출처</th><th>우리 사이트 선수</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 {fh}<p class="note">팀 공식 의자는 팀이 후원사에게서 받아 쓰는 의자로, 선수 개인이 집에서 쓰는 의자와 다를 수 있습니다.</p><section class="sec"><div class="chips"><a href="{ROOT}pro/desk/herman-miller-aeron-vs-sidiz-t50/">허먼밀러 에어론 vs 시디즈 T50 비교</a><a href="{ROOT}pro/desk/office-chair-guide/">사무용 의자 고르는 법(발받침 계산기)</a><a href="{ROOT}pro/desk/desk-size-guide/">책상 크기 고르는 법</a></div></section></main>"""
@@ -3118,6 +3119,7 @@ def game_sens_page(gk, ps):
     hist_html = f"<div class='panel'><div style='display:flex;align-items:flex-end;gap:2px;height:180px'>{hist}</div><p class='mut' style='font-size:12px;margin-top:8px'>가로: eDPI · 세로: 프로 수 (양 끝 3%는 제외)</p></div>"
     famous = [p for p in sp if ((f"{p['game']}:{p['slug'].lower()}" in FAMOUS) or p['kr']) and page_worthy(p)]
     rest = sorted([p for p in sp if p not in famous and page_worthy(p)], key=lambda p: (-(int(p['date'][:4]) if p['date'][:4].isdigit() else 0)))
+    famous.sort(key=lambda p: not p['kr'])   # 한국 선수 먼저
     show = [p for p in (famous + rest) if isinstance(p['set'].get('sens'), (int, float))]
     def gm(p, k):
         x = p['gear'].get(k); return x['full'] if x and x['full'] else ''
