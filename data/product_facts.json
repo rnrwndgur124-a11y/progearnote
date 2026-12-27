@@ -13993,5 +13993,258 @@
     "date": "2022-08-15"
    }
   ]
+ },
+ "logitech-g403-hero": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "이름대로 로지텍 HERO 센서(B&H 사양 '16K HERO')를 쓴 <b>유선 오른손 마우스</b>입니다. 버튼은 6개이고, 밑면 원판에 끼우는 <b>10g 추</b>가 들어 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "무게·크기는 출처마다 조금 다릅니다. B&H 사양표는 87.3g·123×68×44mm, 토털게이밍어딕츠 리뷰는 '87g'입니다(둘 다 추를 뺀 값). 최대 감도도 B&H는 25,600DPI, 리뷰는 100~16,000DPI로 적어 둘 다 옮깁니다. 폴링 1,000Hz, 케이블 2.1m는 두 곳이 같습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "토털게이밍어딕츠(2020-09-11, <b>8.5점</b>)는 손바닥 전체로 쥐는 사람에게 맞는 굴곡이라며 '센서가 뛰어나다', '만듦새가 단단하다', '휠이 아주 좋다'를 장점으로 들었습니다. 영국 출시가는 59.99파운드였습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 리뷰의 단점: 프로그램 버튼이 6개뿐이고, 감도를 잠깐 낮추는 스나이퍼 버튼과 휠 좌우 기울이기가 없으며, 휠 클릭이 조금 뻑뻑합니다. 케이블이 두꺼워 손을 떼면 마우스가 살짝 끌려간다고도 적었습니다. 결론은 'e스포츠용으로 훌륭하지만 경쟁 제품보다 사양은 조금 부족하다'입니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "이 표기(G403 Hero)는 전체 기간 [[AC]]건, 최근 2년([[since]] 이후) [[C]]건입니다. 이름에 Hero가 없는 <a href='/gear/logitech-g403/'>G403</a> 표기는 전체 기간 [[AC:Logitech G403]]건으로 훨씬 많아, 이 모양을 쓰는 프로 기록 대부분은 'Hero'가 붙지 않은 이름으로 적혀 있습니다.",
+   "최근 2년 마우스 [[N]]명 가운데 이 제품은 [[R]]위입니다. 한국 선수로는 오버워치 skewed(스큐드) 기록이 있고, 나머지는 에이지 오브 엠파이어·CS2·로켓 리그 등으로 흩어져 있습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "100g 안쪽 가벼운 무선 마우스를 찾는다면: 이 제품은 유선이고 추 없이 87g대입니다. 최근 2년 가장 많이 쓰는 마우스는 <a href='/gear/logitech-g-pro-x-superlight-2/'>G PRO X 슈퍼라이트 2</a>입니다.",
+   "왼손잡이라면: B&H 사양표 기준 오른손 전용입니다.",
+   "버튼이 많이 필요하다면: 6개뿐이라 리뷰도 단점으로 꼽았습니다. 같은 회사 <a href='/gear/logitech-g502-hero/'>G502 Hero</a>는 버튼 11개입니다."
+  ],
+  "src": [
+   {
+    "outlet": "B&H Photo",
+    "title": "Logitech G G403 HERO Gaming Mouse (910-005630) 사양",
+    "url": "https://www.bhphotovideo.com/c/product/1486565-REG/logitech_910_005630_g403_hero_gaming_mouse.html",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "Total Gaming Addicts",
+    "title": "Logitech G403 HERO Gaming Mouse Review (Gary Teasdale)",
+    "url": "https://totalgamingaddicts.com/logitech-g403-hero-gaming-mouse-review/",
+    "date": "2020-09-11"
+   }
+  ]
+ },
+ "ducky-one-2": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "One 2는 한 가지 키보드가 아니라 <b>여러 판의 묶음</b>입니다. 테크파워업 결론 페이지는 무광 무 LED 'Skyline'(풀사이즈 99달러), 'Horizon'·'Midnight'(케이스·키캡 색이 다름), 그리고 셋 모두의 TKL판을 소개했습니다. 우리 기록의 'Ducky One 2'는 어느 판인지 적혀 있지 않습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "공통점: 체리 MX 스위치, 두꺼운 <b>PBT 이중사출 키캡</b>, 분리되는 USB-C 케이블입니다(테크스팟 요약은 '앞 세대의 마이크로 USB에서 USB-C로'). 테크파워업은 '키캡 세트만으로도 큰 장점'이라고 했고, Horizon 108키 키캡 세트가 따로 49달러에 팔린다고 적었습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "<b>설정 프로그램이 없습니다.</b> 테크파워업 성능 페이지는 전용 드라이버가 없고, 밑면 딥 스위치(N키 롤오버↔6키)와 Fn 조합으로 프로필 5개·매크로·키 바꾸기를 한다고 설명했습니다. 키 떨림은 한 키도 없었다고 했지만, 처음 몇 번은 조합이 복잡하다고도 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "PCGamesN(Horizon TKL, 102달러)은 '시험한 게이밍 키보드 중 가장 단단한 편'이라며 키캡 내구성을 칭찬했지만, 높이 다리 방향이 마음에 들지 않고 작은 다리는 '누르자마자 접힌다'고 했습니다. LED는 표시등 4개뿐입니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "테크스팟 제품 페이지(2022-01-14 갱신)는 전문 리뷰 4건을 모아 87점으로 매겼고, 단점으로 '처음 몇 번은 복잡하다', '보증 1년이 짧다'를 들었습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "'Ducky One 2'라고만 적힌 기록은 전체 기간 [[AC]]건이고, 해마다 비율은 2022년 [[Y:2022]]% → 2024년 [[Y:2024]]% → 2026년 [[Y:2026]]%로 줄었습니다. 최근 2년([[since]] 이후)은 [[C]]건입니다([[today]] 집계).",
+   "같은 회사 키보드는 크기별 표기가 따로 많습니다. 60%인 <a href='/gear/ducky-one-2-mini/'>One 2 Mini</a>가 전체 기간 [[AC:Ducky One 2 Mini]]건으로 이 표기보다 많고, One 2 TKL은 [[AC:Ducky One 2 TKL]]건, 65%인 One 2 SF는 [[AC:Ducky One 2 SF]]건입니다. 게임별로는 CS2가 [[AGC:cs]]건으로 가장 많습니다."
+  ],
+  "skip": [
+   "RGB 효과나 매크로를 프로그램 화면에서 바꾸고 싶다면: 전용 프로그램이 없고 키 조합·딥 스위치로만 설정합니다.",
+   "래피드 트리거가 목적이면: 체리 MX 기계식 접점 키보드입니다. 자석축 키보드는 <a href='/gear/wooting-60he/'>우팅 60HE</a>처럼 따로 봐야 합니다.",
+   "숫자 키가 있는 풀사이즈를 원한다면: 이 페이지 쿠팡 카드 상품은 'One 2 Seamless Bon Voyage TKL'(텐키리스 판)입니다. TKL·Mini 판이 같은 이름으로 팔리니 상품명의 크기 표기를 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Ducky One 2 Skyline Review — 결론(6쪽)",
+    "url": "https://techpowerup.com/review/ducky-one-2-skyline/6.html",
+    "date": "날짜 표시 없음(테크스팟 인용 기준 2018-05-17)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Ducky One 2 Skyline Review — 성능·설정(5쪽)",
+    "url": "https://techpowerup.com/review/ducky-one-2-skyline/5.html",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "TechSpot",
+    "title": "Ducky One 2 (제품 리뷰 모음)",
+    "url": "https://www.techspot.com/products/keyboards/ducky-one-2.183133",
+    "date": "2022-01-14"
+   },
+   {
+    "outlet": "PCGamesN",
+    "title": "Ducky One 2 Horizon gaming keyboard review",
+    "url": "https://www.pcgamesn.com/ducky-one-2-horizon-gaming-keyboard-review-performance",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   }
+  ]
+ },
+ "corsair-virtuoso": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "2019년 커세어 버추오소 RGB 와이어리스는 <b>50mm 드라이버</b>의 닫힌 귀덮개형 헤드셋입니다. 2.4GHz 무선(전용 동글)·USB·3.5mm 유선을 모두 지원하고, 떼어 내는 무지향 마이크가 달렸습니다. 테크파워업 사양 기준 무게 337g, 몸체 상당 부분이 알루미늄입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "배터리는 출처마다 다릅니다. 사양은 20시간, 테크파워업 결론은 RGB를 끄면 '25시간 넘게', 게임리액터(2019-10-02)는 실제로 '약 16시간'이었다고 적었습니다. 게임리액터는 사무실에서 약 8피트(2.4m) 거리에서 연결이 끊겼다 이어졌다고도 했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "좋은 평이 모인 곳은 <b>마이크와 만듦새</b>입니다. 테크파워업은 마이크를 '빛나는 부분'으로 꼽으며 30달러 비싼 SE판보다 낫다고 했고, 게임리액터도 떼는 마이크가 '인상적'이라고 했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "아쉬운 점: 테크파워업은 이퀄라이저 없이 들으면 '차분하고 때로 조금 둔하다', 블루투스가 있으면 좋겠다고 했습니다. 게임리액터는 '딱 맞게 고정되지 않는다', 충전 방식이 더 영리했으면 한다고 적었습니다. 출시가는 두 곳 모두 약 180달러(179~180달러)입니다.",
+    [
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "버추오소 이름은 기록마다 적는 방식이 달라, 'Corsair Virtuoso'만 적힌 이 표기는 전체 기간 [[AC]]건, 'RGB Wireless'·'SE'·'XT'까지 붙은 표기를 모두 합친 버추오소 계열은 [[AC:~^corsairvirtuoso]]건입니다. 이 표기가 어느 판(원판·SE·XT)인지는 기록만으로 정할 수 없습니다.",
+   "최근 2년([[since]] 이후) 이 표기는 [[C]]건, 계열 합계는 [[C:~^corsairvirtuoso]]건입니다. 전체 기간으로는 CS2 [[AGC:cs]]건·발로란트 [[AGC:val]]건 순이며, 최근 2년 헤드셋 [[N]]명 가운데 순위는 [[R]]위입니다([[today]] 집계)."
+  ],
+  "skip": [
+   "휴대폰·노트북에 블루투스로 붙이고 싶다면: 이 원판은 블루투스가 없어 테크파워업도 단점으로 적었습니다. 3.5mm 단자가 없는 휴대폰에는 연결할 수 없다고도 했습니다.",
+   "가벼운 헤드셋을 찾는다면: 테크파워업 사양 기준 337g입니다.",
+   "무선 동글을 멀리 두고 쓴다면: 게임리액터 시험에서 약 2.4m에서 연결이 흔들렸습니다."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Corsair Virtuoso RGB Wireless Review — 소개·사양(1쪽)",
+    "url": "https://techpowerup.com/review/corsair-virtuoso-rgb-wireless",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Corsair Virtuoso RGB Wireless Review — 결론(8쪽)",
+    "url": "https://techpowerup.com/review/corsair-virtuoso-rgb-wireless/8.html",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "Gamereactor",
+    "title": "Corsair Virtuoso RGB Wireless (Magnus Groth-Andersen)",
+    "url": "https://www.gamereactor.eu/corsair-virtuoso-rgb-wireless/",
+    "date": "2019-10-02"
+   }
+  ]
+ },
+ "anne-pro-2": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "61키 <b>60% 배열</b> 무선·유선 기계식 키보드입니다. 테크파워업 사양: 미국 ANSI 배열, ABS 케이스·PBT 키캡·강철 보강판, 무게 0.64kg, 284×97×40mm, 블루투스 5.0과 USB(유선은 전체 키 동시 입력, 블루투스는 6키), 키마다 RGB, 보증 1년. 스위치는 체리·카일·게이트론 가운데 고릅니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "방향키·F열이 따로 없어 다른 키와 함께 눌러 아래층 기능을 씁니다(스위치앤클릭). 테크파워업 결론은 한 키에 여러 기능을 넣는 <b>'탭 모드'</b> 덕분에 방향키 같은 키를 쉽게 쓸 수 있고 이 기능이 '아주 큰 차이를 만든다'고 했습니다. 다만 풀사이즈에서 넘어오면 여전히 적응이 어렵다고 덧붙였습니다.",
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    "테크파워업(2021년 초 작성)은 '2021년에도 잘 버틴다', 만듦새가 좋고 대부분 경쟁 제품보다 싸다고 평했습니다. 단점은 정식 판매처가 적고 해외 인지도가 낮으며 사후 지원이 불확실하다는 점이었습니다. 빼는 USB-C 케이블과 철사형 키캡 뽑개, 글자 없는 PBT 교체 키캡(평균 두께 1.51mm)이 들어 있습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "스위치앤클릭(2020-01-18, 2023-09-21 수정)은 기기 4대까지 블루투스로 바꿔 쓰고 '입력이 빠지지 않는다'고 했지만, <b>1,900mAh 배터리가 8시간</b>밖에 못 간다는 점, 설명서가 부실하고 RGB 색 설정이 번거로운 점을 단점으로 꼽았습니다. 윗줄 절반만 켜지는 조명 오류도 겪었다고 적었습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "앤 프로 2는 'Anne Pro 2'·'Obinslab Anne Pro 2'처럼 회사 이름을 붙이거나 빼서 적힌 기록이 많아, 같은 제품으로 보고 한 페이지에서 함께 셉니다(전체 기간 [[AC]]건). 판매사가 다른 'Epomaker Anne Pro 2' 표기 [[AC:Epomaker Anne Pro 2]]건은 같은 판인지 확인하지 못해 따로 둡니다.",
+   "최근 2년([[since]] 이후)은 [[C]]건으로 키보드 [[N]]명 가운데 [[R]]위입니다. 전체 기간으로는 발로란트 [[AGC:val]]건·에이펙스 레전드 [[AGC:apex]]건이 많고, 한국 선수로는 에이펙스 H1yaA(히야) 기록이 있습니다([[today]] 집계)."
+  ],
+  "skip": [
+   "무선으로 하루 종일 쓴다면: 스위치앤클릭 기준 배터리가 약 8시간입니다.",
+   "방향키를 따로 누르는 게임·작업이 많다면: 탭 기능이 있어도 별도 방향키는 없습니다. 같은 60%에서 자석축을 원하면 <a href='/gear/wooting-60he/'>우팅 60HE</a>를 보세요.",
+   "블루투스로 연결해 여러 키를 한꺼번에 누르는 게임을 한다면: 테크파워업 사양 기준 블루투스는 6키 동시 입력까지이고, 전체 키 동시 입력은 유선 USB일 때만입니다."
+  ],
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Anne Pro 2 Keyboard Review — 사양(1쪽)",
+    "url": "https://techpowerup.com/review/anne-pro-2",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Anne Pro 2 Keyboard Review — 결론(7쪽)",
+    "url": "https://techpowerup.com/review/anne-pro-2/7.html",
+    "date": "2021년 초(본문 표기)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Anne Pro 2 Keyboard Review — 구성품(2쪽)",
+    "url": "https://techpowerup.com/review/anne-pro-2/2.html",
+    "date": "날짜 표시 없음"
+   },
+   {
+    "outlet": "Switch and Click",
+    "title": "The Anne Pro 2 is an Absolute KILLER (Jake Harrington)",
+    "url": "https://switchandclick.com/anne-pro-ii-review/",
+    "date": "2020-01-18(2023-09-21 수정)"
+   }
+  ]
  }
 }
