@@ -9297,5 +9297,144 @@
     "date": "2026-12-27 열람"
    }
   ]
+ },
+ "overwatch:bernar": {
+  "checked": "2026-12-27",
+  "status": "Active",
+  "facts": [
+   [
+    "GG리컨 인물 기사(날짜 표기 없음, 2021 시즌을 앞둔 내용)는 그의 길을 이렇게 정리합니다. 2016년 <b>BK 스타즈</b>로 OGN 오버워치 APEX 시즌 1에 자리야 선수로 데뷔했고, WGS 로럴스 나인을 거쳐 필라델피아 퓨전의 2군인 <b>퓨전 유니버시티</b>에서 2018년부터 북미 컨텐더스를 세 시즌 휩쓸었습니다. 오버워치 리그 첫 시즌은 2020년 <b>런던 스핏파이어</b>(기사 기준 6승 15패)였고, 2021년 <b>항저우 스파크</b>로 옮겼습니다. 우리 장비 기록 날짜(2020-07-22)는 런던에서 뛰던 그 시즌 중입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "이스포츠닷지지(2023-09-25)는 그가 <b>2022 시즌이 끝난 뒤 은퇴</b>해 있었는데, 휴스턴 아웃로스가 오버워치 리그 2023 포스트시즌을 앞두고 예비 탱커로 데려왔다고 전했습니다. 기사는 그를 D.Va·자리야·시그마를 주로 하는 선수로 소개하고, 앞선 해 항저우의 플레이오프 4위에 힘을 보탰다고 적었습니다. 시즌 막판 패치로 자리야·라인하르트가 강해진 시점이었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "2024-06-13 같은 매체 기사에 따르면 <b>ZETA DIVISION</b>(전 JUPITER)이 From The Gamer 선수단을 영입하면서 BERNAR(탱커)도 함께 들어왔습니다. 팀은 일본이 아니라 한국에 자리 잡았고, 이 선수단은 OWCS 2024 아시아 스테이지 1 본선과 코리아 스테이지 1에서 3위를 했습니다. 2026-03-03 사이가낙 기사에는 메알가루·프로퍼·나이프·<a href='/ow/shu/'>슈</a>·<a href='/ow/viol2t/'>바이올렛</a>과 함께 OWCS 코리아 2026 스테이지 1(3월 20일 시작)에 나서는 명단에 그가 있습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "가장 큰 성적은 2026년 8월입니다. e스포츠 월드컵 공식 보도자료(2026-08-02)에 따르면 ZETA DIVISION은 OWCS 미드시즌 챔피언십 결승에서 트위스티드 마인즈를 <b>4:2</b>로 꺾고 팀 첫 국제 대회 우승을 했고, 상금 40만 달러를 받았습니다(대회 MVP는 같은 팀 <a href='/ow/shu/'>슈</a>). 베르나르는 우승이 '꿈 같다(surreal)'며 '이번에는 훨씬 잘했다'고 말했습니다. 같은 날 이스포츠닷지지 기사 제목의 '이래서 프로로 뛴다'도 그의 말입니다. 12월 OWCS 2026 월드 파이널스에서는 12-03 인사이더 게이밍 기사 시점까지 올 게이머스 2:0, 트위스티드 마인즈 3:1로 이겨 승자조 4강(상대 크레이지 라쿤)에 올랐습니다. 최종 순위는 확인하지 못했습니다.",
+    [
+     5,
+     6,
+     7
+    ]
+   ]
+  ],
+  "take": [
+   "우리 데이터(리퀴피디아에서 받은 값)는 상태를 '은퇴'로 적고 있었지만, 위 2026년 기사들에서 그는 ZETA DIVISION의 현역 탱커입니다. 그래서 이 페이지는 은퇴 표시를 달지 않습니다. 다만 장비·감도 기록은 <b>2020-07-22 하나뿐</b>이라 6년 전 런던 스핏파이어 시절 값이고, 지금 쓰는 장비라고 볼 수 없습니다.",
+   "그 2020년 감도는 DPI 800 × 12 = <b>eDPI 9,600</b>입니다. 같은 해 오버워치 감도 기록 [[E:n:y2020]]명(중앙값 [[E:med:y2020]]) 중 이보다 빠른 사람은 [[E:fast:y2020:9600]]명뿐이었습니다. 한 바퀴에 약 14cm라 손목만으로 도는 감도입니다. 탱커는 원래 딜러·힐러보다 빠른 편이지만(<a href='/report/overwatch-pro-sensitivity-gear-by-role/'>역할별 감도 리포트</a>), 그 안에서도 아주 빠른 쪽입니다.",
+   "마우스 로지텍 G703(무선)은 2020년 오버워치 마우스 기록 [[@mouse:GYN:ow:2020]]개 중 G703 계열을 다 합쳐도 [[@mouse:GYC:ow:2020:~g703]]개인 드문 선택이었고, 패드 로지텍 G640은 같은 해 패드 [[@pad:GYN:ow:2020]]개 중 [[@pad:GYC:ow:2020:~g640]]개(그해 [[@pad:GYR:ow:2020:~g640]]위)로 흔한 선택이었습니다. 키보드도 로지텍 G PRO라, 기록 속 세 칸이 모두 로지텍입니다.",
+   "주의할 점: 이 세팅은 탱커로 뛰던 2020년의 기록입니다. 그 뒤 은퇴와 복귀가 있었고 2024년부터 다른 팀에서 뛰고 있어, 장비가 그대로라는 근거는 없습니다. 2026년 장비를 밝힌 원문을 찾으면 고치겠습니다."
+  ],
+  "src": [
+   {
+    "outlet": "GG Recon",
+    "title": "BERNAR Battles His Roots",
+    "url": "https://www.ggrecon.com/articles/bernar-battles-his-roots",
+    "date": "날짜 표기 없음(2021 시즌 전 내용)"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "One-trick Zarya player BERNAR joins Houston Outlaws for Grand Finals run",
+    "url": "https://esports.gg/news/overwatch/one-trick-zarya-player-bernar-joins-houston-outlaws-for-grand-finals-run",
+    "date": "2023-09-25"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "ZETA DIVISION signs From The Gamer Overwatch 2 roster",
+    "url": "https://esports.gg/news/overwatch/zeta-division-signs-from-the-gamers-overwatch-2-roster",
+    "date": "2024-06-13"
+   },
+   {
+    "outlet": "saiganak",
+    "title": "ZETA DIVISION OVERWATCH 부문 새 명단(OWCS KOREA 2026 Stage 1)",
+    "url": "https://saiganak.com/news/zeta-division-overwatch-new-roster-mar2026",
+    "date": "2026-03-03"
+   },
+   {
+    "outlet": "Esports World Cup",
+    "title": "ZETA DIVISION Triumph To Take The OWCS Midseason Championship at EWC 2026",
+    "url": "https://esportsworldcup.com/en/press-releases/zeta-division-triumph-to-take-the-owcs-midseason-championship-at-ewc2026-trophy",
+    "date": "2026-08-02"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "ZETA DIVISION wins OWCS MSC 2026: 'This is why I play as a pro, this is why I compete'",
+    "url": "https://esports.gg/news/overwatch/zeta-division-wins-owcs-msc-2026-this-is-why-i-play-as-a-pro-this-is-why-i-compete/",
+    "date": "2026-08-02"
+   },
+   {
+    "outlet": "Insider Gaming",
+    "title": "Korean teams dominate early stages of OWCS 2026 World Finals",
+    "url": "https://insider-gaming.com/korean-teams-dominate-early-stages-of-owcs-2026-world-finals/",
+    "date": "2026-12-03"
+   }
+  ]
+ },
+ "valorant:akame": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "<b>크레이지 라쿤</b>이 2026년 11월 30일 VCT 퍼시픽 2027 명단을 발표했습니다. 선수는 Meiy·SugarZ3ro·CLZ·Aace·akame, 코치는 Vorz·NorthernLights입니다(스트레이프 2026-11-30, 게임위드). 스트레이프는 '일본 선수 넷, 한국 선수 하나'로 짜였고 akame가 Meiy와 계속 같은 팀이 된다고 적었습니다. 2026년 소속은 akame·Meiy와 두 코치가 디토네이션 포커스미(DFM)였고, 게임위드에 따르면 DFM은 11월 2일 이들을 포함한 선수 4명·코치 3명과 계약이 끝났다고 알렸습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "이스포츠나우(2026-12-01)는 그가 DFM에서 바로 왔고, 그 전에는 VCL(2부) 팀 <b>REJECT</b>에서 뛰었으며, VCT 퍼시픽 2025·2026에서 이름이 알려진 선수라고 소개했습니다. 더스파이크 프로필에는 DFM으로 뛴 2026년 8월 경기 다섯 개가 있습니다: 8/7 팀 시크릿 2:0, 8/15 샤퍼 1:2, 8/20 DIG 2:1, 8/22 ZETA 2:0, 8/23 T1 0:2. 크레이지 라쿤의 첫 대회는 2027년 1월 11~31일 태국 VCT 퍼시픽 킥오프로 잡혀 있습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "더스파이크 프로필의 나이는 머리글(23세)과 자주 묻는 질문(21세)이 서로 달라 적지 않았습니다. 같은 페이지의 상금 합계도 6,001달러와 6,000.67달러 두 가지로 적혀 있습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 리퀴피디아(2023-04-01)와 더스파이크(날짜 표시 없음)가 똑같이 <b>DPI 400 × 0.35 = eDPI 140</b>, 조준경 0.7, 폴링 1000Hz입니다. 2024년 12월 이후 발로란트 감도 기록 [[E:n:m2024-12]]명(중앙값 [[E:med:m2024-12]])과 비교하면 이보다 느린 사람은 [[E:slowpct:m2024-12:140]]%뿐입니다. 한 바퀴를 돌려면 팔을 크게 써야 하는 감도라, 패드도 넓은 것이 맞습니다.",
+   "장비도 두 출처가 같습니다: 로지텍 G PRO X 슈퍼라이트(1세대), 조위 G-SR-SE, 커세어 K70 TKL, BenQ XL2566K, 그리고 헤드셋 칸의 아즈라 AZEL 에디션 G(이어폰). 마우스·패드·모니터는 2023년 발로란트에서 흔한 조합이었고, 슈퍼라이트는 그해 마우스 기록 [[@mouse:GYN:val:2023]]개 중 [[@mouse:GYC:val:2023:Logitech G PRO X SUPERLIGHT]]개로 [[@mouse:GYR:val:2023:Logitech G PRO X SUPERLIGHT]]위였습니다. 남과 다른 칸은 키보드와 이어폰입니다.",
+   "주의할 점: 더스파이크 값에 날짜가 없어 2023년 기록을 그대로 옮긴 것인지 새로 확인한 것인지 알 수 없습니다. 그 뒤 2026 시즌을 DFM에서 뛰었고 이제 크레이지 라쿤으로 옮겼으니, 지금 장비는 2027 시즌 자료가 나오면 다시 보겠습니다."
+  ],
+  "src": [
+   {
+    "outlet": "STRAFE",
+    "title": "Crazy Raccoon Unveils VALORANT Roster for VCT Pacific 2027",
+    "url": "https://www.strafe.com/news/read/crazy-raccoon-unveils-valorant-roster-for-vct-pacific-2027",
+    "date": "2026-11-30"
+   },
+   {
+    "outlet": "GameWith",
+    "title": "Crazy Raccoonが2027年のVALORANTロスターを発表",
+    "url": "https://gamewith.jp/valorant/article/show/590843",
+    "date": "2026-12-01 갱신"
+   },
+   {
+    "outlet": "EsportNow",
+    "title": "Crazy Raccoon returns to VALORANT, reveals VCT 2027 roster",
+    "url": "https://esportnow.gg/valorant/news/crazy-raccoon-returns-to-valorant-reveals-vct-2027-roster",
+    "date": "2026-12-01"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "akame | VALORANT | THESPIKE.GG",
+    "url": "https://www.thespike.gg/player/akame/23486",
+    "date": "2026-12-27 열람"
+   }
+  ]
  }
 }
