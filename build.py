@@ -712,7 +712,8 @@ def gear_counts(ps, slot):
             nm.setdefault(k, collections.Counter())[g['full']] += 1
     return collections.Counter({(PREFER_NAME.get(k) or nm[k].most_common(1)[0][0]): v for k, v in c.items()})   # PREFER_NAME: 표기 수가 같아 대표 이름이 갈리면 제품 페이지 이름과 순위표 이름이 어긋나던 것(2026-12-27, 순위 0위로 찍힘)
 
-DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546')}
+DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546',
+                                 'BenQ XL2411Z', 'ZOWIE XL2411Z')}   # XL2411Z: PC Case Gear 상품 페이지 'This product has been discontinued'(2026-12-27 18시 확인)
 # 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
 UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
                                  'ZOWIE XL2411K',   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
