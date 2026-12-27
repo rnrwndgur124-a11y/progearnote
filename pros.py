@@ -45,7 +45,12 @@ def ga(name):
     c = name.rstrip(' )')[-1:] if name else ''
     if '가' <= c <= '힣':
         return '이' if (ord(c) - 0xAC00) % 28 else '가'
-    return '이(가)'
+    try:
+        import sys as _sys
+        _B = _sys.modules.get('build') or _sys.modules['__main__']
+        return _B.jn(name, '이', '님')   # 2026-12-28: 읽는 법을 모르면 'X 님이' (병기 '이(가)' 대신)
+    except Exception:
+        return '이(가)'
 
 
 def initial(p):

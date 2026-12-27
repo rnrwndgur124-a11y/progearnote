@@ -114,6 +114,14 @@ def jo(w, k):
     return a if t == 'v' else b
 
 
+
+def jn(w, k, noun):
+    """jo() 와 같지만, 읽는 법을 몰라 '와(과)'처럼 병기하게 될 때는 w 뒤에 noun(선수·제품·해상도 등)을 붙여 그 말에 맞는 조사를 단다(2026-12-28 모바일 점검: 'JJoNak와(과)' 245쪽 등 병기 조사 정리)."""
+    j = jo(w, k)
+    if '(' not in j:
+        return j
+    return ' ' + noun + jo(noun, k)
+
 @functools.lru_cache(maxsize=None)
 def norm(full):
     s = (full or '').lower()
@@ -1177,7 +1185,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}footer a{color:v
 .rt{display:flex;gap:12px;align-items:center}.rimg{width:56px;height:42px;flex:none;border-radius:8px;object-fit:cover;background:#111318}
 .phero{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:center}.himg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;border:1px solid var(--ln);background:#111318}
 @media(max-width:600px){.rimg{width:40px;height:30px}.rt{gap:8px}.tbl .sub{display:none}.tbl th:nth-child(4),.tbl td:last-child{padding-left:0}}
-@media(max-width:860px){.phero{grid-template-columns:1fr}.himg{max-width:420px;order:-1}}
+@media(max-width:860px){.phero{grid-template-columns:1fr}.himg{max-width:420px;max-height:180px;object-fit:contain}.phero:has(.cpc) .himg{display:none}.hero .phero .lead{display:block;margin-bottom:14px}}   /* 2026-12-28 두 AI 권고: 모바일 첫 화면은 제목·요약이 먼저(이미지가 맨 위 266px을 차지해 제목이 618px에서 시작했음). 같은 상품 사진이 바로 아래 쿠팡 카드에 있으면 큰 사진은 모바일에서 빼고, 없으면 제목·요약 뒤에 180px 이하로 */
 a.buy{background:linear-gradient(135deg,#ff4d5a,#e0242f);border:0;color:#fff;font-weight:800;box-shadow:0 4px 14px rgba(255,77,90,.45);animation:buyPulse 1.6s ease-in-out infinite;transform-origin:left center}
 a.buy span{color:#fff}a.buy:hover{background:linear-gradient(135deg,#ff6b76,#ff2a37);color:#fff;animation-play-state:paused;transform:scale(1.08)}
 .ri a.buy,.ri a.buy.sm{background:none;box-shadow:none;color:var(--ac2);animation:buyPulse 1.6s ease-in-out infinite}
@@ -1233,7 +1241,7 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var d='';try{{d=new URL(a.href).hostname}}catch(_){{}}gtag('event','affiliate_click',{{link_domain:d,item:(a.getAttribute('data-n')||a.closest('[data-n]')&&a.closest('[data-n]').getAttribute('data-n')||a.textContent||'').trim().slice(0,90),page_type:location.pathname.split('/')[1]||'home'}})}},true);</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=18">{extra_head}{ldj}</head><body>
+<link rel="stylesheet" href="{ROOT}style.css?v=19">{extra_head}{ldj}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a><a href="{ROOT}pro/streamer/"{on(ROOT+"pro/streamer/")}>국내 스트리머</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a></nav></div></header>
 <div class="subnav"><div class="wrap"><nav class="m"><a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a>{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in kr_games())}<a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
@@ -1317,7 +1325,11 @@ def popular_extra(p, st_):
         out.append(f"<p>{esc(p['id'])}의 eDPI({e:g})는 감도 기록이 있는 한국 선수 {len(kr)}명{per}의 {side}, {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다(<a href='{rep}'>전체 분포 보기</a>). 감도가 가까운 한국 선수 {len(near)}명(<a href='{ROOT}editorial/#method'>한 바퀴 계산 방법</a>):</p>")
         out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
                    + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
-    ms = MSPEC.get(skey(p['gear'].get('mouse', {}).get('full', '')))
+    _cur_m = p['gear'].get('mouse', {}).get('full', '')
+    _sg2 = self_gear(p)   # 2026-12-28: 본인 발표·최근 출처에 마우스가 있으면 대체 마우스 표도 그 마우스 기준(스펙이 없으면 표를 그리지 않음 — 옛 마우스 기준으로 그리지 않는다)
+    _nwm = {x[0]: x[1] for x in ((_sg2 or {}).get('items') or ((PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now') or {}).get('items') or [])}.get('mouse')
+    if _nwm: _cur_m = _nwm
+    ms = MSPEC.get(skey(_cur_m))
     if ms and ms.get('l'):
         fam = '인체공학' if '인체공학' in ms['shape'] else '대칭'
         used = collections.Counter(skey(q['gear']['mouse']['full']) for q in PAGES_LIST if q['game'] == p['game'] and 'mouse' in q['gear'])
@@ -1328,7 +1340,7 @@ def popular_extra(p, st_):
             if n: cand[x['name']] = (n, x)
         alts = sorted(cand.values(), key=lambda t: -t[0])[:3]
         if alts:
-            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}{jo(ms['name'], '와')} 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 손에 맞는지는 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요(<a href='{ROOT}editorial/#method'>표를 읽는 법</a>).</p>"
+            out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}{jn(ms['name'], '와', '모델')} 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 손에 맞는지는 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요(<a href='{ROOT}editorial/#method'>표를 읽는 법</a>).</p>"
                        + "<div class='tw'><table class='tbl'><thead><tr><th>마우스</th><th>쓰는 프로</th><th>무게</th><th>길이</th><th>연결</th></tr></thead><tbody>"
                        + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
     if not out: return ''
@@ -1402,6 +1414,9 @@ def player_page(p, by_mouse, teammates):
     if same:
         same_html = f"<section class='sec'><div class='sec-h'><div><h2>{glink(mouse)} 쓰는 다른 선수</h2><p>같은 마우스를 쓰는 선수 {len(by_mouse[norm(mouse)]) - 1}명 중 일부</p></div></div><div class='grid'>" + ''.join(pcard(q, (GAMES[q['game']] + (' · ' + q['team'] if q['team'] else ''))) for q in same) + "</div></section>"
     mine = {k: norm(p['gear'][k]['full']) for k in p['gear'] if p['gear'][k]['full']}
+    _sgx = self_gear(p)   # 2026-12-28: 본인 발표·최근 출처 장비가 있으면 '세팅이 비슷한 프로'도 그 장비로 비교(옛 리퀴피디아 장비 기준이면 맨 위 장비와 어긋남)
+    for _it in ((_sgx or {}).get('items') or ((PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now') or {}).get('items') or []):
+        if _it[0] in SLOT_KO and _it[1]: mine[_it[0]] = norm(_it[1])
     sim = []
     if len(mine) >= 2:
         for q in PAGES_LIST:
@@ -1409,7 +1424,7 @@ def player_page(p, by_mouse, teammates):
             _sm = [SLOT_KO[k] for k, v in mine.items() if k in q['gear'] and norm(q['gear'][k]['full']) == v]; m = len(_sm)
             if m >= 3 or (m == 2 and q['game'] == p['game']): sim.append((m, q['kr'] == p['kr'], q, '·'.join(_sm)))   # 다른 게임에서 2개만 같은 선수는 우연이라 뺀다
         sim.sort(key=lambda x: (-x[0], x[2]['game'] != p['game'], not x[1], x[2]['id'].lower()))
-    sim_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])}{jo(p['id'], '와')} 세팅이 비슷한 프로</h2><p>같은 게임에서 2개, 다른 게임에서 3개 이상 겹치는 선수 {len(sim)}명</p></div></div><div class='grid'>"
+    sim_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])}{jn(p['id'], '와', '선수')} 세팅이 비슷한 프로</h2><p>같은 게임에서 2개, 다른 게임에서 3개 이상 겹치는 선수 {len(sim)}명</p></div></div><div class='grid'>"
                 + ''.join(pcard(q, f"{w} 같음 · {GAMES[q['game']]}") for m, _, q, w in sim[:6]) + "</div></section>") if sim else ''
     same_game = [q for q in PAGES_LIST if q['game'] == p['game']]
     i_ = same_game.index(p)
@@ -1428,13 +1443,37 @@ def player_page(p, by_mouse, teammates):
         # 2026-12-23 16시: 'N명 중 M명이 쓰는 K번째' 문장은 바로 아래 사용 장비 카드 막대와 같은 숫자라 뺀다(같은 뜻 두 번).
         _sp = (MSPEC if k == 'mouse' else MONSPEC if k == 'monitor' else {}).get(skey(x['full']))
         if _sp and k == 'mouse':
-            _spec_s = f"마우스 {esc(x['full'])}{jo(x['full'], '은')} 제조사 기준 무게 {_sp['g']}g" + (f", 길이 {_sp['l']}mm" if _sp.get('l') else '') + f"의 {esc(_sp.get('conn', ''))} {esc(_sp.get('shape', ''))} 마우스입니다."
+            _spec_s = f"마우스 {esc(x['full'])}{jn(x['full'], '은', '제품')} 제조사 기준 무게 {_sp['g']}g" + (f", 길이 {_sp['l']}mm" if _sp.get('l') else '') + f"의 {esc(_sp.get('conn', ''))} {esc(_sp.get('shape', ''))} 마우스입니다."
             parts.append(_spec_s)
         elif _sp and k == 'monitor':
-            parts.append(f"모니터 {esc(x['full'])}{jo(x['full'], '은')} {esc(_sp.get('size', ''))} {_sp['hz']}Hz {esc(_sp.get('panel', ''))} 패널 제품입니다.")
+            parts.append(f"모니터 {esc(x['full'])}{jn(x['full'], '은', '제품')} {esc(_sp.get('size', ''))} {_sp['hz']}Hz {esc(_sp.get('panel', ''))} 패널 제품입니다.")
     if (p['refresh'].isdigit() or p['res']) and 'monitor' not in p['gear']:
-        parts.append(f"화면은 {esc(p['res'] or '')}{' · ' if p['res'] and p['refresh'] else ''}{esc(p['refresh'] + 'Hz') if p['refresh'] else ''}{jo(p['refresh'] + 'Hz' if p['refresh'] else p['res'], '로')} 설정해 씁니다.")
+        parts.append(f"화면은 {esc(p['res'] or '')}{' · ' if p['res'] and p['refresh'] else ''}{esc(p['refresh'] + 'Hz') if p['refresh'] else ''}{jn(p['refresh'] + 'Hz' if p['refresh'] else p['res'], '로', '해상도')} 설정해 씁니다.")
     st_ = p.get('set') or {}
+    # 2026-12-28 모바일 점검: 맨 위는 본인 발표(self_gear)·날짜 있는 최근 출처(player_facts now)의 감도인데, 아래 '감도·마우스 설정' 표와 비교(분위수·비슷한 선수)는
+    # 몇 년 전 리퀴피디아 값으로 계산돼 한 페이지에 감도가 두 개였음(예: 쪼낙 맨 위 DPI 1600·1.6, 아래 표 1000·2.0). 더 새 값이 있으면 표·비교를 그 값으로 하고 옛 값은 한 줄로 남긴다.
+    _st_old = ''
+    _nsrc = None
+    if _sg and (_sg.get('set') or {}).get('dpi') and _sg['set'].get('sens'):
+        _nsrc = (_sg['set'], _sg['date'], f"본인 {_sg['src']['type']}")
+    else:
+        _nw0 = (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now') or {}
+        if (_nw0.get('set') or {}).get('dpi') and _nw0['set'].get('sens'):
+            _nsrc = (_nw0['set'], _nw0['date'], PLAYER_FACTS[f"{p['game']}:{p['slug']}"]['src'][_nw0['src'] - 1]['outlet'])
+    if _nsrc and _nsrc[1] > (st_.get('date') or p['date'] or ''):
+        try:
+            _d, _s = float(str(_nsrc[0]['dpi']).replace(',', '')), float(str(_nsrc[0]['sens']).replace(',', ''))
+            _new = {'dpi': int(_d) if _d == int(_d) else _d, 'sens': _s, 'edpi': round(_d * _s, 4), 'date': _nsrc[1]}
+            if _nsrc[0].get('zoom') and p['game'] == 'overwatch': _new['zoom'] = _nsrc[0]['zoom']
+            if _nsrc[0].get('hz'): _new['hz'] = _nsrc[0]['hz']
+            if st_.get('edpi') and abs(st_['edpi'] - _new['edpi']) > 1e-6:
+                _st_old = (f"<p class='mut' style='font-size:13px;margin-top:8px'>위 값은 {esc(_nsrc[2])}({esc(_nsrc[1])}) 기준입니다. "
+                           f"리퀴피디아 기록({esc(st_.get('date') or p['date'])})은 DPI {esc(str(st_.get('dpi', '-')))} · 감도 {esc(str(st_.get('sens', '-')))}(eDPI {st_['edpi']:g})였습니다. 아래 비교는 새 값으로 계산했습니다.</p>")
+            elif not st_.get('edpi'):
+                _st_old = f"<p class='mut' style='font-size:13px;margin-top:8px'>위 값은 {esc(_nsrc[2])}({esc(_nsrc[1])}) 기준입니다.</p>"
+            st_ = dict({k: v for k, v in st_.items() if k not in ('zoom', 'win', 'hz')}, **_new)   # 줌·윈도우 감도·폴링은 새 출처에 없으면 옛 값을 새 출처 값처럼 섞지 않는다
+        except (ValueError, TypeError, KeyError):
+            pass
     set_html = ''
     if st_:
         pc_ = edpi_pct(p['game'], st_.get('edpi')); md_ = edpi_med(p['game'])
@@ -1454,7 +1493,7 @@ def player_page(p, by_mouse, teammates):
                     + ("<p class='mut' style='font-size:13px'>원문에는 감도 숫자가 이름 없이 순서대로만 적혀 있어, 첫 번째 값만 일반 감도로 읽었습니다. 나머지는 수직·조준·조준경 감도일 수 있지만 원문에 항목 이름이 없습니다.</p>" if st_.get('sraw') else ''))
             parts.append(f"마우스 감도는 DPI {st_['dpi']} · 일반 감도 {st_['sens']:g}로, DPI 800이면 {_8}에 해당하고 한 바퀴에 마우스를 약 {_cm:.0f}cm 움직입니다(계산값).")
         if pc_ is not None and md_:
-            cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}로, {esc(p['id'])}{jo(p['id'], '은')} " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
+            cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}로, {esc(p['id'])}{jn(p['id'], '은', '선수')} " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
         elif st_.get('edpi') and not _pb:
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}(eDPI {st_['edpi']:g})입니다.")
         near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
@@ -1463,7 +1502,7 @@ def player_page(p, by_mouse, teammates):
         _px = popular_extra(p, st_)
         near_ = [q for q in near_ if f"href='{url(q)}'" not in _px]   # 2026-12-23 16시: 바로 아래 한국 선수 표에 이미 있는 선수는 칩에서 뺀다(같은 이름 두 번)
         near_html = (f"<div class='sec-h' style='margin-top:18px'><div><h3 style='margin:0'>감도가 비슷한 {esc(g)} 프로</h3></div></div><div class='chips'>" + ''.join(f"<a href='{url(q)}'>{esc(q['id'])} · " + (f"한 바퀴 약 {pubg_cm(q['set']['dpi'], q['set']['sens']):.0f}cm" if _pb else f"eDPI {q['set']['edpi']:g}") + "</a>" for q in near_) + "</div>") if near_ else ''
-        set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2>{('<p>확인 날짜 ' + esc(st_['date']) + '</p>') if st_.get('date') and st_['date'] != p['date'] else ''}</div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{cmp_}"
+        set_html = (f"<section class='sec' id='sens'><div class='sec-h'><div><h2>{esc(p['id'])} 감도·마우스 설정</h2>{('<p>' + ('공개·갱신 날짜 ' if _st_old else '확인 날짜 ') + esc(st_['date']) + '</p>') if st_.get('date') and st_['date'] != p['date'] else ''}</div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>{_st_old}{cmp_}"
                     f"{near_html}{_px}</section>")   # 2026-12-26 23시: 표 아래 도구 링크 줄은 페이지 맨 아래 '더 보기' 한 줄로 합침(두 AI: 선수 페이지마다 똑같이 붙는 블록 축소)
     if not set_html and p['game'] == 'rocketleague' and p.get('cam'):
         cam_, dz_, ctl_ = p['cam'], p.get('dz') or {}, p.get('ctl') or {}
@@ -1534,17 +1573,21 @@ def player_page(p, by_mouse, teammates):
     qas_ = []
     _ms = _sgi['mouse'][1] if 'mouse' in _sgi else p['gear'].get('mouse', {}).get('full')
     _msd = _sg['date'] + ' 본인 공개' if 'mouse' in _sgi else p['date']
-    if _ms: qas_.append((f"{p['id']} 마우스는 뭔가요?", f"{esc(p['id'])}{jo(p['id'], '은')} " + (f"<a href='{gear_url(_ms)}'>{esc(prod_ko(_ms))}</a>" if gear_url(_ms) else esc(prod_ko(_ms))) + f"{jo(prod_ko(_ms), '을')} 씁니다" + (f" ({esc(_msd)} 확인)." if _msd else '.')))
+    if _ms: qas_.append((f"{p['id']} 마우스는 뭔가요?", f"{esc(p['id'])}{jn(p['id'], '은', '선수')} " + (f"<a href='{gear_url(_ms)}'>{esc(prod_ko(_ms))}</a>" if gear_url(_ms) else esc(prod_ko(_ms))) + f"{jn(prod_ko(_ms), '을', '제품')} 씁니다" + (f" ({esc(_msd)} 확인)." if _msd else '.')))
     if st_ and st_.get('edpi'):
         qas_.append((f"{p['id']} 감도는 얼마인가요?", (f"DPI {st_['dpi']}, 일반 감도 {st_['sens']:g}입니다. DPI 800을 쓴다면 {pubg_800(st_['dpi'], st_['sens'])}{'으로' if str(pubg_800(st_['dpi'], st_['sens']))[-1] in '036' else '로'} 맞춰야 같은 속도이고, 한 바퀴에 마우스를 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm 움직입니다(계산값)." if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"DPI {esc(str(st_.get('dpi')))}, 게임 감도 {esc(str(st_.get('sens')))}로 eDPI는 {st_['edpi']:g}입니다.") + (f" 줌 감도는 {esc(str(st_['zoom']))}입니다." if st_.get('zoom') else '') + (f" 폴링 레이트는 {esc(str(st_['hz']))}{'Hz' if str(st_['hz']).strip().isdigit() else ''}입니다." if st_.get('hz') else '')))
     _o = [f"{SLOT_KO[k]} {prod_ko(p['gear'][k]['full'])}" for k in ('keyboard', 'monitor', 'headset', 'pad') if p['gear'].get(k, {}).get('full')]
     if _o: qas_.append((f"{p['id']} 키보드·모니터 등 다른 장비는?", esc(' · '.join(_o)) + '.'))
-    cost_html, _cq = COST.block(dict(p, gear={x[0]: {'full': x[1]} for x in _nw['items']}) if _nw else p, norm, TODAY)   # 2026-12-25: now 표가 있으면 장비 값도 now 장비로(전에는 몇 년 전 리퀴피디아 장비 값이라 맨 위 카드와 어긋남)
+    cost_html, _cq = COST.block(dict(p, gear={x[0]: {'full': x[1]} for x in (_sg or _nw)['items']}) if (_sg or _nw) else p, norm, TODAY)   # 2026-12-28: 본인 발표(self_gear)가 있을 때도 그 장비로   # 2026-12-25: now 표가 있으면 장비 값도 now 장비로(전에는 몇 년 전 리퀴피디아 장비 값이라 맨 위 카드와 어긋남)
     if _cq: qas_.append((f"{p['id']} 장비를 다 맞추면 얼마인가요?", _cq))
     faq_html, faq_ld = '', None   # 2026-12-23: 위에 이미 나온 마우스·감도·장비·합계를 되풀이하는 질문이라 뺌(한 페이지 안 반복 제거)
     _stale = not index_worthy(p) and p['date'] < _months_ago(24)
     if _stale: cost_html = ''   # 2년 넘은 기록에 지금 값을 매기는 계산기는 쓸모가 없음
-    intro = f"{esc(nm)}" + (f"{jo(nm, '은')} {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if p['country'] and p['country'] not in ('xx', 'Non-representing') else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
+    _ctry = p['country'] and p['country'] not in ('xx', 'Non-representing')
+    if _ctry and '(' in jo(nm, '은'):   # 2026-12-28: 'X은(는) 러시아 출신' 병기 대신 '러시아 출신 CS2 선수 X입니다'
+        intro = f"{esc(COUNTRY_KO.get(p['country'], p['country']))} 출신 {esc(g)} 선수 {esc(nm)}입니다."
+    else:
+        intro = f"{esc(nm)}" + (f"{jo(nm, '은')} {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if _ctry else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(STATUS_KO.get(_pst, _pst))}</span>" if (_pst := ((PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('status') or p['status'])).lower() != 'active' else '')   # 2026-12-27: 손글에서 원문으로 확인한 상태(예: 리퀴피디아 '은퇴'인데 2026 현역인 Bernar)를 우선
     _qc = []
     # 첫 화면 대표 마우스 큰 카드(쿠팡 API 사진·오늘 가격이 있을 때만, 2026-12-19)
@@ -1552,7 +1595,7 @@ def player_page(p, by_mouse, teammates):
     _big = _ms_full = _sgi['mouse'][1] if 'mouse' in _sgi else (_nwi.get('mouse') or p['gear'].get('mouse', {}).get('full', ''))
     _big = buy_card(_ms_full) if _ms_full and cp(_ms_full) and norm(_ms_full) not in DISCONTINUED else ''
     if _big:
-        _big = f"<div class='bigm'><div class='mut' style='font-size:13px'>🖱 {esc(p['id'])}{'의 기록 속' if _oldtag else jo(p['id'], '이') + ' 쓰는'} 마우스 · {esc(prod_ko(_ms_full))}</div>{_big}</div>"
+        _big = f"<div class='bigm'><div class='mut' style='font-size:13px'>🖱 {esc(p['id'])}{'의 기록 속' if _oldtag else jn(p['id'], '이', '선수') + ' 쓰는'} 마우스 · {esc(prod_ko(_ms_full))}</div>{_big}</div>"
     for _k in ('mouse',) if p['gear'] or _sgi else ():   # 2026-12-23 16시(두 AI 1순위): 키보드·패드는 바로 아래 '사용 장비' 표 한 곳에만. 첫 화면은 대표 마우스·감도만.
         _x = {'full': _sgi[_k][1]} if _k in _sgi else ({'full': _nwi[_k]} if _nwi.get(_k) else p['gear'].get(_k))
         if _x and _x.get('full'):
@@ -2007,7 +2050,7 @@ def product_page(x, pages_set, all_ps):
     pair_sec = f"<section class='sec' id='pair'><div class='sec-h'><div><h2>{esc(nm)} 쓰는 프로들이 같이 쓰는 장비</h2>{'<p>카드는 최근 2년, 아래 표는 전체 기록입니다.</p>' if _pc else ''}</div></div>{_pc}<div class='rank'>{pair_html}</div></section>" if pair_html else ''
     games_txt = ', '.join(f"{GAMES[g]} {v}명" for g, v in by_game.most_common())
     _al = alias if alias and alias.strip() != ko.strip() else ''   # 2026-12-26: '조위 FK2 (조위 FK2)는'처럼 같은 이름이 괄호에 한 번 더 나오던 17쪽
-    lead = f"{esc(ko)}{f' ({esc(_al)})' if _al else ''}{jo(_al + ')' if _al else ko, '은')} 프로게이머 {len(users)}명이 쓰는 {l}입니다. 정보가 있는 프로 {tot_slot:,}명 중 {share}%로, 프로 {l} 순위 {rk}위입니다."
+    lead = f"{esc(ko)}{f' ({esc(_al)})' if _al else ''}{jn(_al + ')' if _al else ko, '은', '제품')} 프로게이머 {len(users)}명이 쓰는 {l}입니다. 정보가 있는 프로 {tot_slot:,}명 중 {share}%로, 프로 {l} 순위 {rk}위입니다."
     qas = [(f"{ko} 쓰는 프로게이머는 몇 명인가요?", f"프로장비노트가 모은 {len(GAMES)}개 게임 프로 선수 중 {len(users)}명입니다({games_txt})."),
            (f"{ko} 쓰는 한국 프로게이머는 누구인가요?", (', '.join(disp(p) for p in kr[:12]) + (f" 등 {len(kr)}명입니다." if len(kr) > 12 else ' 입니다.')) if kr else "지금 자료에는 이 장비를 쓰는 한국 선수가 없습니다."),
            (f"{ko}와 같이 많이 쓰는 장비는?", ' / '.join(f"{l2}: {pair[l2][0][0]}" for l2 in pair) + '.' if pair else '자료가 부족합니다.')]
@@ -2159,7 +2202,7 @@ def setup_page(all_ps):
         secs.append(f"<section class='sec' id='{GAME_SHORT[gk]}'><div class='sec-h'><div><h2>{esc(g)} 프로 해상도·주사율</h2><p>{rt}명 기준 · 비율 " + ', '.join(f"{a} {round(v / rt * 100)}%" for a, v in rat.most_common(3)) + f"</p></div>" + (f"<a class='more' href='{ROOT}{GAME_SHORT[gk]}/monitor/'>{esc(g)} 프로 모니터 →</a>" if gsp_ok(gk, 'monitor') else '') + "</div>"
                     f"<div class='tw'><table class='tbl'><thead><tr><th>순위</th><th>해상도</th><th>비율</th><th>선수</th></tr></thead><tbody>{rows}</tbody></table></div>{f'<p class=note style=margin-top:12px>주사율: {rrr}</p>' if rrr else ''}</section>")
         top = res.most_common(1)[0]
-        qas.append((f"{g} 프로들은 해상도를 뭘 쓰나요?", f"{rt}명 중 {round(top[1] / rt * 100)}%가 {top[0]}{jo(top[0], '을')} 씁니다. 4:3 비율은 {round(rat['4:3'] / rt * 100)}%입니다."))
+        qas.append((f"{g} 프로들은 해상도를 뭘 쓰나요?", f"{rt}명 중 {round(top[1] / rt * 100)}%가 {top[0]}{jn(top[0], '을', '해상도')} 씁니다. 4:3 비율은 {round(rat['4:3'] / rt * 100)}%입니다."))
     fh, fld = faq(qas)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 해상도·주사율</div><h1>프로게이머 <em>해상도·주사율</em></h1>
 <p class="lead">CS2 4:3 늘린 화면(1280x960), 발로란트 1920x1080 같은 프로 선수 화면 설정을 게임별로 모았습니다. 몇 %가 어떤 해상도와 주사율을 쓰는지 바로 볼 수 있습니다.</p>
@@ -2215,9 +2258,9 @@ def kr_page(pages):
     qas = []
     if tops:
         t0 = tops[0]
-        qas.append(("한국 프로게이머가 가장 많이 쓰는 마우스는?", f"{lab}이 있는 한국 프로 {t0[4]}명 중 {esc(t0[2])}{jo(t0[2], '을')} 쓰는 선수가 {t0[3]}명({round(t0[3] * 100 / t0[4])}%)으로 가장 많습니다." + (f" 2위는 {esc(t0[5][0])}({t0[5][1]}명)입니다." if t0[5] else '') + rec_txt))
+        qas.append(("한국 프로게이머가 가장 많이 쓰는 마우스는?", f"{lab}이 있는 한국 프로 {t0[4]}명 중 {esc(t0[2])}{jn(t0[2], '을', '제품')} 쓰는 선수가 {t0[3]}명({round(t0[3] * 100 / t0[4])}%)으로 가장 많습니다." + (f" 2위는 {esc(t0[5][0])}({t0[5][1]}명)입니다." if t0[5] else '') + rec_txt))
         _pd = [t for t in tops if t[0] == 'pad']
-        if _pd: qas.append(("한국 프로는 어떤 마우스패드를 쓰나요?", f"{lab}이 있는 한국 프로 {_pd[0][4]}명 중 {esc(_pd[0][2])}{jo(_pd[0][2], '을')} 쓰는 선수가 {_pd[0][3]}명으로 가장 많습니다. 감도에 맞는 크기 고르는 법은 <a href='{ROOT}report/pro-gamer-mousepad-guide/'>프로게이머 마우스패드 TOP 10</a>에 있습니다."))
+        if _pd: qas.append(("한국 프로는 어떤 마우스패드를 쓰나요?", f"{lab}이 있는 한국 프로 {_pd[0][4]}명 중 {esc(_pd[0][2])}{jn(_pd[0][2], '을', '제품')} 쓰는 선수가 {_pd[0][3]}명으로 가장 많습니다. 감도에 맞는 크기 고르는 법은 <a href='{ROOT}report/pro-gamer-mousepad-guide/'>프로게이머 마우스패드 TOP 10</a>에 있습니다."))
     qas.append(("이 목록은 언제 기준인가요?", f"선수마다 장비 기록 날짜가 다르며, 선수 페이지마다 확인 날짜를 적었습니다. 이 페이지의 한국 선수 {len(kr)}명 중 {len(rec)}명이 2025년 이후 기록입니다. 선수 본인이 유튜브·방송에서 더 최근 장비를 밝힌 경우는 선수 페이지 첫 화면에 그 값을 씁니다."))
     fh, fld = faq(qas)
     m1 = f" 가장 많이 쓰는 마우스는 {esc(tops[0][2])}입니다." if tops else ''
@@ -2437,7 +2480,7 @@ def recent_people(pages, n=40):
     for c in CHANGES:
         p = byt.get((c['g'], c['t']))
         if p and id(p) not in seen:
-            seen.add(id(p)); out.append((c['d'], p, f"{SLOT_KO[c['s']]}{jo(SLOT_KO[c['s']], '을')} {c['to']}{jo(c['to'], '로')} 바꿈"))
+            seen.add(id(p)); out.append((c['d'], p, f"{SLOT_KO[c['s']]}{jo(SLOT_KO[c['s']], '을')} {c['to']}{jn(c['to'], '로', '제품')} 바꿈"))
     dated = sorted([p for p in pages if re.match(r'^\d{4}-\d{2}-\d{2}$', p['date']) and p['date'] <= TODAY], key=lambda p: p['date'], reverse=True)
     for p in dated:
         if len(out) >= n: break
@@ -2977,7 +3020,7 @@ def compare_pages(ps):
         fh, fld = faq(qas)
         card = lambda n, sp: f"<div class='gc'>{img_for(n, k, 'gimg')}<div class='m'>{glink(n)}</div>{buy(n)}</div>"
         body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}compare/">장비 비교</a> / {esc(ka)} vs {esc(kb)}</div><h1>{esc(ka)} <em>vs</em> {esc(kb)}</h1>
-<p class="lead">{esc(a)}{jo(a, '와')} {esc(b)}{jo(b, '을')} 제조사 공식 스펙과 실제 프로 사용 기록으로 비교했습니다.</p></div></section>
+<p class="lead">{esc(a)}{jn(a, '와', '제품')} {esc(b)}{jn(b, '을', '제품')} 제조사 공식 스펙과 실제 프로 사용 기록으로 비교했습니다.</p></div></section>
 <main class="wrap"><section class="sec"><div class="gear">{card(a, sa)}{card(b, sb)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>한눈에 비교</h2></div></div><div class="tw"><table class="tbl"><thead><tr><th></th><th>{esc(ka)}</th><th>{esc(kb)}</th></tr></thead><tbody>{tr}</tbody></table></div></section>
 <section class="sec"><div class="sec-h"><div><h2>차이 정리</h2></div></div><div class="panel">{''.join(f'<p>{x}</p>' for x in pts)}</div></section>
