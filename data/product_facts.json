@@ -15469,5 +15469,389 @@
     "date": "확인 2026-10-26"
    }
   ]
+ },
+ "logitech-g502": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "이 페이지는 기록에 <b>'Logitech G502'까지만 적히고 세대가 없는</b> 것을 모았습니다. G502는 한 제품이 아니라 줄 이름이라, 같은 이름 아래 프로테우스 스펙트럼(옛 센서 PMW3366)·HERO·LIGHTSPEED(무선)·X 시리즈가 차례로 나왔습니다. 그래서 무게·스위치·무선 여부는 세대마다 다릅니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "로지텍 공식 비교 글이 밝힌 차이: 무게는 <b>HERO 121~139g(추 포함)·LIGHTSPEED 114~130g</b>인데 <b>X 유선 89g·X LIGHTSPEED 102g·X PLUS 106g</b>입니다. 클릭 스위치는 HERO·LIGHTSPEED가 기계식, X 시리즈가 광학+기계 혼합 LIGHTFORCE입니다. 엄지 쪽 DPI 전환 버튼은 HERO가 고정, X는 뒤집어 끼우거나 뗄 수 있습니다. 센서는 두 줄 모두 HERO 25K로 적혀 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "PCWorld(헤이든 딩먼, 2018-11-16)는 HERO 판이 나왔을 때 앞 세대 프로테우스 스펙트럼과 달라진 점을 '센서(PMW3366 → HERO)·클릭 수명(2,000만 → 5,000만 회)·더 가늘고 덜 꼬이는 케이블·저장 프로필(3 → 5개)·로고' 정도로 정리하고, 단점으로 '바뀐 것은 적은데 값은 올랐다', '꽤 무겁다', '무선판이 없다'를 꼽았습니다. 같은 리뷰는 대부분의 사람이 쓰는 400~3,500DPI에서는 두 센서의 느낌이 '거의 같을 것'이라고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "정리하면, 이름만 보고 사면 <b>89g짜리 X와 121g짜리 HERO는 무게가 30g 넘게 차이</b> 납니다. 무게를 신경 쓰는 FPS 이용자는 세대를, 추를 넣어 무겁게 쓰는 이용자는 추 칸이 있는 HERO 계열인지를 먼저 봐야 합니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "세대 없이 'G502'로만 적힌 기록은 [[AC]]명이고, 로켓 리그 [[AGC:rl]]명·에이지 오브 엠파이어 [[AGC:aoe]]명·오버워치 [[AGC:ow]]명 순입니다. FPS보다 로켓 리그·전략 게임 쪽에 많다는 점이 다른 로지텍 인기 마우스와 다릅니다. 한국 선수 기록은 오버워치 BeBe 1명입니다([[today]] 집계).",
+   "세대가 적힌 기록까지 합친 G502 계열은 전체 [[AC:~^logitechg502]]명, [[since]] 이후 [[C:~^logitechg502]]명이고, 이 가운데 <a href='/gear/logitech-g502-hero/'>G502 HERO</a> 표기가 [[C:Logitech G502 HERO]]명, X PLUS가 [[C:Logitech G502 X Plus]]명입니다. 표본이 작아 세대별 우열을 말할 수준은 아닙니다."
+  ],
+  "skip": [
+   "가벼운 마우스를 원하면: 가장 가벼운 X 유선도 89g입니다. 최근 2년 FPS 프로가 가장 많이 쓰는 <a href='/gear/logitech-g-pro-x-superlight-2/'>G PRO X 슈퍼라이트 2</a>와 무게를 비교해 보세요.",
+   "엄지 쪽 버튼이 많은 게 싫다면: G502는 버튼이 많은 모양이고, HERO는 DPI 전환 버튼을 뗄 수 없습니다.",
+   "무선이 꼭 필요하면: HERO는 유선 전용입니다. 무선은 LIGHTSPEED 또는 X LIGHTSPEED·X PLUS를 골라야 합니다."
+  ],
+  "buynote": "쿠팡에서 확인된 상품 이름은 '로지텍 G502 유선 마우스'로 <b>세대(HERO·X) 표시가 없습니다.</b> 로지텍 공식 기준 유선 HERO는 121g, 유선 X는 89g이니 상품 상세에서 모델명을 확인하세요.",
+  "src": [
+   {
+    "outlet": "Logitech G(공식)",
+    "title": "G502 HERO or G502 X: Which Logitech G502 gaming mouse should you choose?",
+    "url": "https://www.logitechg.com/en-us/discover/learn/g502-hero-vs-g502-x",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "PCWorld(Hayden Dingman)",
+    "title": "Logitech G502 Hero review: A slight improvement on an old standard",
+    "url": "https://www.pcworld.com/article/402764/logitech-g502-hero-mouse-review.html",
+    "date": "2018-11-16"
+   }
+  ]
+ },
+ "razer-deathadder": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "'Razer DeathAdder'는 2006년부터 이어진 <b>오른손 인체공학 마우스 줄 이름</b>입니다. 레이저 공식 데스애더 페이지의 연표는 2006년 12월 데스애더 1800(1,800DPI 적외선 센서)으로 시작해 2009년 3500, 2012년 11월 6,400DPI 판, 2014년 9월 크로마, 2016년 9월 엘리트, 2020년 1월 V2(첫 광학 스위치), 2020년 9월 V2 프로(첫 무선), 2022년 8월 V3 프로, 2023년 2월 V3로 이어집니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 공식 페이지는 '전 세계 2,000만 명 넘는 게이머가 선택'이라고 적었는데, 근거는 밝히지 않은 <b>제조사 주장</b>입니다. 모양은 '오른손 팜·클로 그립용'이라고 설명합니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "세대에 따라 무게 차이가 큽니다. 테크스팟(호세 빌체스, 2016-12-07, 95점)이 리뷰한 <b>엘리트는 약 105g</b>, 70달러, 16,000DPI 광학 센서·옴론 5,000만 회 스위치였고, 장점으로 '동급 최고 인체공학'·큰 버튼, 단점으로 '내장 메모리 없음·DPI 표시등 없음·소프트웨어 로그인 필요'를 꼽았습니다. 지금 공식 페이지의 <b>유선 V3는 59g</b>, Focus Pro 30K 센서, 유선으로도 최대 8,000Hz입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "그래서 세대 표시 없이 'DeathAdder'라고만 적힌 기록은 그 사람이 쓴 판을 알 수 없습니다. 기록 날짜가 최근이어도 오래 쓴 옛 판일 수 있어, 이 페이지 숫자로 특정 세대를 추천하지 않습니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "세대 없이 적힌 기록은 [[AC]]명(CS [[AGC:cs]]명·에이지 오브 엠파이어 [[AGC:aoe]]명·오버워치 [[AGC:ow]]명 등)이고, 그중 [[C]]명이 [[since]] 이후 확인됐습니다([[today]] 집계).",
+   "세대가 적힌 기록까지 합친 데스애더 계열은 전체 [[AC:~^razerdeathadder]]명으로, 이 가운데 <a href='/gear/razer-deathadder-v3-pro/'>V3 프로</a>가 [[AC:Razer DeathAdder V3 Pro]]명으로 가장 많습니다. [[since]] 이후로 좁히면 계열 [[C:~^razerdeathadder]]명 중 V3 프로 [[C:Razer DeathAdder V3 Pro]]명·<a href='/gear/razer-deathadder-v2/'>V2</a> [[C:Razer DeathAdder V2]]명·<a href='/gear/razer-deathadder-v4-pro/'>V4 프로</a> [[C:Razer DeathAdder V4 Pro]]명 순입니다."
+  ],
+  "skip": [
+   "왼손잡이라면: 공식 설명대로 오른손 모양입니다(연표에 2010년 왼손판이 있지만 지금 목록 제품은 아닙니다).",
+   "좌우 대칭 모양을 좋아하면: 같은 회사 대칭형은 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>입니다.",
+   "중고·재고로 옛 판을 싸게 사려면: 엘리트(약 105g)와 V3(59g)는 같은 이름이라도 무게가 거의 두 배 차이입니다. 상품명의 세대를 꼭 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer DeathAdder Line",
+    "url": "https://www.razer.com/pc/gaming-mice/deathadder-family",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "TechSpot(Jose Vilches)",
+    "title": "Razer DeathAdder Elite Review",
+    "url": "https://www.techspot.com/review/1290-razer-deathadder-elite/",
+    "date": "2016-12-07"
+   },
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer DeathAdder V3",
+    "url": "https://www.razer.com/gaming-mice/razer-deathadder-v3",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "razer-blackwidow": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "블랙위도우는 2010년에 나온 레이저의 첫 기계식 키보드 줄입니다. PC게이머(톰 리, 2018-03-29)는 '가장 상징적인 게이밍 키보드 다섯 개'에 넣고, 체리 MX 청축으로 만든 '게이밍 감성을 본격적으로 입힌 초기 기계식 키보드 중 하나'라고 적었습니다. 같은 글은 레이저의 성공을 데스애더 마우스와 블랙위도우 두 제품에서 찾았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "첫 판 평가는 좋지만은 않았습니다. 테크크런치(데빈 콜드웨이, 2010-12-29)는 얼티밋판 130달러·기본판 80달러로 소개하고, 타건감과 클릭 소리·미디어 키를 장점으로, <b>F키 묶음이 너무 붙어 있고 키 표시가 헷갈리며 매크로 기능이 아쉽다</b>는 점을 단점으로 꼽은 뒤 '추천하기 어렵다'고 결론 냈습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "스위치는 세대마다 바뀌었습니다. 키보드 위키 데스크쏘리티(2018-01 수정)에 따르면 2010~2013년 판은 체리 MX, 2014~2016년 판은 레이저 자체 이름의 스위치(제조사는 같은 문서 안에서 Kailh와 Kaihua·Greetech로 엇갈려 적혀 있습니다), 2016년부터 얼티밋은 다시 체리 MX 청축, 크로마 판은 레이저 스위치입니다. 2017년에는 선형 레이저 옐로 스위치가 추가됐습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "최근 판은 구성이 크게 넓어졌습니다. 구루3D(2020-10-07)가 전한 V3는 139.99달러(텐키리스 99.99달러), 레이저 그린(클릭)·옐로(선형) 중 선택, 8,000만 회 내구성(제조사 주장)이었습니다. 지금 레이저 공식 V4 목록에는 V4 프로 75%(무선·핫스왑·OLED)·V4 프로(풀배열·매크로 8키)·V4 75%·로우 프로파일 무선 2종·텐키리스 무선·V4·V4 X까지 8종이 올라 있습니다.",
+    [
+     4,
+     5
+    ]
+   ]
+  ],
+  "record": [
+   "세대 없이 'BlackWidow'로만 적힌 기록은 [[AC]]명으로 CS [[AGC:cs]]명·에이지 오브 엠파이어 [[AGC:aoe]]명·발로란트 [[AGC:val]]명 순이고, [[since]] 이후 확인은 [[C]]명뿐입니다. 한국 선수 기록은 ChiYo 1명입니다([[today]] 집계).",
+   "세대가 적힌 기록까지 합친 블랙위도우 계열은 전체 [[AC:~^razerblackwidow]]명이지만 [[since]] 이후는 [[C:~^razerblackwidow]]명이고, 이마저 V3·V4·미니·75% 등 10가지 표기로 흩어져 있어 한 모델이 두드러지지 않습니다. 같은 기간 키보드 기록 [[N]]명과 비교하면 지금 프로 사이에서는 소수 선택입니다."
+  ],
+  "skip": [
+   "프로가 많이 쓰는 래피드 트리거(작동점 조절) 키보드를 찾는다면: 위에서 본 블랙위도우 V3·V4 설명에는 작동점 조절이 없습니다. 최근 2년 키보드 순위는 <a href='/best/keyboard/'>키보드 순위</a>에서 보세요.",
+   "조용한 키보드가 필요하면: 첫 판과 그린 스위치 판은 클릭 소리가 나는 축입니다. 옐로(선형) 판인지 확인하세요.",
+   "'블랙위도우'라는 이름만 보고 사려면: 2010년 판부터 V4 X까지 크기·스위치·무선 여부가 모두 달라, 기록과 같은 모델인지 알 수 없습니다."
+  ],
+  "src": [
+   {
+    "outlet": "PC Gamer(Tom Li)",
+    "title": "The five most iconic gaming keyboards ever made",
+    "url": "https://www.pcgamer.com/the-five-most-iconic-gaming-keyboards-ever-made/",
+    "date": "2018-03-29"
+   },
+   {
+    "outlet": "TechCrunch(Devin Coldewey)",
+    "title": "Razer BlackWidow Ultimate 리뷰(주소 기준)",
+    "url": "https://techcrunch.com/2010/12/29/review-razer-blackwidow-ultimate-mechanical-keyboard/",
+    "date": "2010-12-29"
+   },
+   {
+    "outlet": "Deskthority wiki",
+    "title": "Razer BlackWidow",
+    "url": "https://deskthority.net/wiki/Razer_BlackWidow",
+    "date": "2018-01-23 수정"
+   },
+   {
+    "outlet": "Guru3D(Hilbert Hagedoorn)",
+    "title": "Razer Launches BlackWidow V3 Mechanical Gaming Keyboard",
+    "url": "https://www.guru3d.com/story/razer-launches-blackwidow-v3-mechanical-gaming-keyboard/",
+    "date": "2020-10-07"
+   },
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer BlackWidow V4 Line",
+    "url": "https://www.razer.com/mena-en/pc/gaming-keyboards/blackwidow-line",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "razer-goliathus": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "골리아투스는 레이저의 천 마우스패드 줄입니다. 테크파워업 첫 골리아투스 리뷰는 이 줄이 크기가 하나뿐이던 옛 '만티스' 패드를 대신했고, <b>스피드(Speed)와 컨트롤(Control) 두 표면</b>으로 나뉜다고 소개했습니다. 리뷰한 스피드판은 19.99달러, '아주 매끄럽고 부드러운' 표면으로 보통 천 패드보다 조금 빠르고, 레이저·적외선·일반 광학 센서 모두 문제없이 인식했다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "테크파워업의 컨트롤·스피드 비교 리뷰는 두 판 모두 마이크로 우븐 천·두께 3mm·박음질 가장자리·고무 바닥이고, 크기는 S 270×215·M 355×254·L 444×355·확장형 920×294mm, 값은 14.99~34.99달러라고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 리뷰의 차이 정리: <b>컨트롤은 더 거칠고 조금 느리며 멈추는 힘이 크고</b>, <b>스피드는 조금 빠르고 훨씬 매끄럽습니다</b>. 스피드의 촘촘한 결은 스틸시리즈 QcK 리미티드와 비슷하다고 했습니다. 마감 문제는 없었고 편집자 추천을 줬지만, 단점으로 '경쟁 제품보다 조금 비싸다'를 들었습니다. 두 리뷰 모두 페이지에 작성 날짜가 보이지 않습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "지금 레이저 공식 몰의 대표 판은 RGB 조명이 들어간 <b>골리아투스 크로마</b>(M 355×255×3mm·확장형 920×294×3mm·3XL 1200×550×3.5mm)입니다. 공식 페이지에는 스피드·컨트롤 이름이 따로 나오지 않습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "표면 표시 없이 'Goliathus'로만 적힌 기록은 [[AC]]명(CS [[AGC:cs]]명·오버워치 [[AGC:ow]]명·레인보우 식스 [[AGC:r6]]명 등)이고, 한국 선수 기록은 오버워치 Stand1입니다. [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "표면이 적힌 기록까지 합치면 골리아투스 계열은 전체 [[AC:~^razergoliathus]]명이고, 스피드 표기 [[AC:Razer Goliathus Speed]]명·컨트롤 표기 [[AC:Razer Goliathus Control]]명으로 스피드 쪽이 조금 많습니다. [[since]] 이후 계열 기록은 [[C:~^razergoliathus]]명으로, 같은 회사 <a href='/gear/razer-gigantus-v2/'>기간투스 V2</a>([[C:Razer Gigantus V2]]명)보다 적습니다."
+  ],
+  "skip": [
+   "어느 표면인지 정하지 못했다면: 멈춤이 중요하면 컨트롤, 매끄럽게 미끄러지는 쪽이 좋으면 스피드입니다(테크파워업). 이 페이지 기록은 표면을 알 수 없습니다.",
+   "두껍고 푹신한 패드를 원하면: 리뷰 기준 두께는 3mm입니다. CS 프로 기록이 많은 <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>는 더 두꺼운 패드입니다.",
+   "조명이 필요 없다면: 지금 공식 대표 판은 RGB가 들어간 크로마판이라, 조명 없는 판인지 확인하세요."
+  ],
+  "noshop": "국내 쿠팡 검색(2026-12-24)의 첫 결과가 헤드셋 같은 다른 물건이라 <b>구매 버튼을 달지 않습니다.</b> 표면(스피드·컨트롤)과 크기를 정한 뒤 판매처에서 확인하세요.",
+  "src": [
+   {
+    "outlet": "TechPowerUp",
+    "title": "Razer Goliathus Review",
+    "url": "https://www.techpowerup.com/review/razer-goliathus/",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Razer Goliathus Control & Speed Review",
+    "url": "https://www.techpowerup.com/review/razer-goliathus-control-speed/",
+    "date": "날짜 표시 없음(확인 2026-12-27)"
+   },
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer Goliathus Chroma",
+    "url": "https://www.razer.com/mena-en/gaming-mouse-mats/razer-goliathus-chroma",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "wlmouse-beast-x": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "중국 WLmouse의 <b>마그네슘 껍데기</b> 좌우 대칭 무선 마우스입니다. 엘로셰이프스 사양표는 원판 비스트 X를 122×62×37mm·<b>39g</b>, 픽사트 PAW3395 센서(최대 26,000DPI)·최대 4,000Hz·옴론 광학 스위치로 적었습니다. RTINGS는 리뷰 본문이 로그인 뒤에 있어 '마그네슘 합금 외골격·대칭 모양 초경량 무선'이라는 공개 요약만 확인했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "같은 이름 뒤에 판이 여럿 나왔습니다. 엘로셰이프스 리뷰(2025-05-03)는 <b>비스트 X 프로</b>를 원판과 같은 122×62×37mm·39g에 센서를 PAW3950HS로 바꾸고 8,000Hz 수신기를 넣은 판으로 다루며, 값 145달러, 미니 프로 116×58×35mm·34g, 맥스 126×65×39mm·42g으로 적었습니다. 흔들림·덜컹거림 없는 마감을 장점으로 꼽고 '돈이 있다면 살 가치가 있다'고 결론 냈습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "2026년 후속판 <b>비스트 X V2</b>는 무게가 늘었습니다. 테크엑스리뷰(2026-12-12, 8.8/10)는 공식 45g(±2g)·실측 47.4g, PAW3955HS 센서, 껍데기를 두껍게 하고 구멍을 줄였다고 적었고, 단점으로 무게 증가·큰 클릭과 휠 소리·코팅된 플라스틱보다 덜 끈끈한 표면을 들었습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "값은 판매처마다 차이가 큽니다. 엘로셰이프스가 연결한 프로 145달러와 달리, 뉴에그의 중국 판매자 상품(MK×WLMOUSE 비스트 X 프로)은 278.99달러였습니다. 직접 수입할 때는 판·판매처를 함께 확인해야 합니다.",
+    [
+     3,
+     5
+    ]
+   ]
+  ],
+  "record": [
+   "'비스트 X'(원판 표기) 기록은 전체 [[AC]]명(발로란트 [[AGC:val]]명·레인보우 식스 [[AGC:r6]]명 등)이고, [[since]] 이후는 [[C]]명입니다([[today]] 집계).",
+   "WLmouse 기록 전체로 넓히면 [[since]] 이후 [[C:~^wlmouse]]명이 확인됐고, 이 가운데 <a href='/gear/wlmouse-beast-x-max/'>비스트 X 맥스</a> [[C:WLMouse Beast X Max]]명·<a href='/gear/wlmouse-beast-x-mini-pro/'>미니 프로</a> [[C:WLMouse Beast X Mini Pro]]명이 원판보다 많습니다. 프로들이 원판보다 크기·센서를 바꾼 판으로 옮겨 가는 모습입니다."
+  ],
+  "skip": [
+   "국내에서 바로 사고 교환받고 싶다면: 이 마우스는 국내 쿠팡에서 같은 상품이 확인되지 않았습니다. 대칭형 초경량 무선은 <a href='/gear/razer-viper-v3-pro/'>바이퍼 V3 프로</a>처럼 국내 판매처가 있는 제품을 보세요.",
+   "손이 큰 편이라면: 원판은 길이 122mm입니다. 같은 모양 큰 판은 맥스(126mm)입니다.",
+   "8,000Hz가 필요하면: 엘로셰이프스 사양표 기준 원판은 최대 4,000Hz입니다. 8K 수신기는 프로·V2에 들어갑니다."
+  ],
+  "noshop": "국내 쿠팡 조회(2026-12-17)에서 이 마우스는 확인되지 않았고, 검색 첫 결과는 다른 회사 무선 수신기였습니다. <b>구매 버튼을 달지 않습니다.</b> 판매처는 제조사 공식 사이트에서 확인하세요.",
+  "src": [
+   {
+    "outlet": "EloShapes",
+    "title": "WLMOUSE Beast X - Mouse Comparison",
+    "url": "https://www.eloshapes.com/mouse/compare?p=wlmouse-beast-x",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "RTINGS",
+    "title": "WLmouse Beast X Review",
+    "url": "https://www.rtings.com/mouse/reviews/wlmouse/beast-x",
+    "date": "2024-02-22 수정, 요약만 확인"
+   },
+   {
+    "outlet": "EloShapes",
+    "title": "WLmouse Beast X Pro Review",
+    "url": "https://www.eloshapes.com/mouse/review/wlmouse-beast-x-pro",
+    "date": "2025-05-03"
+   },
+   {
+    "outlet": "TechXReviews(Moussa Obscur)",
+    "title": "WLMOUSE Beast X V2 Review",
+    "url": "https://techxreviews.com/wlmouse-beast-x-v2-review/",
+    "date": "2026-12-12"
+   },
+   {
+    "outlet": "Newegg(판매처)",
+    "title": "MK x WLMOUSE Beast X Pro Wireless 8K Mouse",
+    "url": "https://www.newegg.com/p/0TP-02YX-00128",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "bit-ferrous-bfkb113pbk": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "일본 비트 트레이드 원(Bit Trade One)이 2014년 10월 3일 내놓은 <b>팬터그래프(시저) 방식 멤브레인</b> 게이밍 키보드입니다. 노트북 자판처럼 키가 얕은 구조이고, 4Gamer(2014-10-02)에 따르면 일본어 113키 배열(가나 표기 없음)·숫자 키패드 포함, 키 간격 19mm, 누르는 거리 2.5mm(측정상 약 1.5mm에서 입력), 출시 예상가 약 5,400엔이었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "동시 입력은 N키 롤오버로, 10키 동시 입력을 보장하고 조합에 따라 약 30키까지 된다고 설계자가 밝혔으며 4Gamer 시험에서도 30키가 잡혔습니다. 크기는 447×141×24mm(받침 세우면 31~32mm), 무게는 케이블 포함 약 830g, 케이블은 약 1.8m USB입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "누르는 힘은 출처마다 다릅니다. 2014년 4Gamer 기사는 <b>60g±10g</b>, 2021년 재판매 사양표는 <b>60g±20g</b>로 적어 둘 다 옮깁니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "한 번 판매가 끝났다가 되살아난 제품입니다. 파미통(2021-02-24)은 2020년에 판매를 마쳤으나 이용자들의 크라우드펀딩(CAMPFIRE)이 성공해 2021년 2월 26일 다시 판다고 전했고, 예상가는 세금 별도 5,800엔이었습니다. 가격 비교 사이트 가카쿠닷컴에는 이용자 평가 16건 평균 4.49점이 있는데, 항목 중 <b>내구성이 3.62점으로 가장 낮습니다</b>.",
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록의 이 키보드 [[AC]]명은 모두 osu! 선수이고, [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "최근 2년 osu! 키보드 기록 [[GN:osu]]명 중 [[GC:osu]]명으로 [[GR:osu]]위입니다. 위로는 <a href='/gear/wooting-80he/'>우팅 80HE</a>([[GC:osu:Wooting 80HE]]명)·<a href='/gear/wooting-60he/'>우팅 60HE</a>([[GC:osu:Wooting 60HE]]명)·<a href='/gear/wooting-uwu/'>우팅 UwU</a>([[GC:osu:Wooting UwU]]명) 같은 자석(홀 이펙트) 키보드가 있고, 그 사이에 작동점을 바꿀 수 없는 값싼 멤브레인 키보드가 끼어 있다는 점이 이 기록의 특이한 부분입니다. 왜 고르는지는 기록만으로는 알 수 없습니다."
+  ],
+  "skip": [
+   "작동점·래피드 트리거를 조절하고 싶다면: 이 키보드는 멤브레인 팬터그래프 방식이라 그런 기능이 없습니다. osu!에서 더 많이 쓰는 <a href='/gear/wooting-60he/'>우팅 60HE</a>를 보세요.",
+   "한국어·영문 배열에 익숙하다면: 일본어 113키 배열이라 엔터·스페이스 주변 키 모양과 수가 다릅니다.",
+   "오래 험하게 쓸 키보드를 찾는다면: 가카쿠닷컴 이용자 평가에서 내구성 점수가 가장 낮았습니다."
+  ],
+  "noshop": "국내 쿠팡 조회(2026-12-19)에서 이 키보드는 확인되지 않았고, 검색 첫 결과는 음료 같은 다른 물건이었습니다. <b>구매 버튼을 달지 않습니다.</b> 일본 판매처에서만 확인됩니다.",
+  "src": [
+   {
+    "outlet": "4Gamer.net",
+    "title": "BFKB113PBK 발매 기사(제목 미기재)",
+    "url": "https://www.4gamer.net/games/272/G027297/20140930090/",
+    "date": "2014-10-02"
+   },
+   {
+    "outlet": "4Gamer.net",
+    "title": "ビット・トレード・ワンのパンタグラフ式ゲーマー向けキーボードが再販",
+    "url": "https://www.4gamer.net/games/272/G027297/20210219059/",
+    "date": "2021-02-19"
+   },
+   {
+    "outlet": "ファミ通.com",
+    "title": "2020年に販売が終了するもユーザーたちのクラファンにより復活したゲーミングパンタグラフキーボードが2/26販売開始",
+    "url": "https://www.famitsu.com/news/202102/23214868.html",
+    "date": "2021-02-24"
+   },
+   {
+    "outlet": "価格.com(가카쿠닷컴)",
+    "title": "ビットフェローズ BFKB113PBK レビュー・評価",
+    "url": "https://review.kakaku.com/review/K0000691126/",
+    "date": "확인 2026-12-27"
+   }
+  ]
  }
 }

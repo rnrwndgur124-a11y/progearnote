@@ -132,7 +132,8 @@ def norm(full):
     s = re.sub(r'^logitech g pro x 2$', 'logitech g pro x 2 lightspeed', s)
     s = s.replace('logitech g pro superlight', 'logitech g pro x superlight').replace('logitech pro x superlight', 'logitech g pro x superlight')
     s = re.sub(r'^logitech superlight\b', 'logitech g pro x superlight', s)   # 2026-12-26 08시: 'Logitech Superlight(2)' 표기 20건이 슈퍼라이트(2) 페이지와 따로 세이던 것
-    s = re.sub(r'^artisan (ninja fx zero|zero fx|fx zero)\b', 'artisan fx zero', s)   # 2026-12-26 08시: 아티산 공식이 'NINJA FX ZERO'를 FX 제로 줄로 안내 — 'Ninja FX Zero Soft'·'Zero FX Soft'가 'FX Zero Soft'와 따로 세이던 것
+    s = re.sub(r'^artisan (ninja fx zero|zero fx|fx zero)\b', 'artisan fx zero', s)
+    s = re.sub(r'^artisan (?:ninja fx hien|hien fx|fx hien)\b', 'artisan fx hien', s)   # 2026-12-27 19시: 제로와 같은 규칙을 히엔에도 — 'Hien FX Soft'(5)·'Ninja FX Hien'(7)이 'FX Hien Soft'·'FX Hien'과 단어 순서만 달라 페이지가 갈려 있던 것(아티산 공식 글로벌 몰 상품명 'FX HIEN', NINJA FX 줄). FX 없는 'Hien'은 판 구분이 확인 안 돼 그대로   # 2026-12-26 08시: 아티산 공식이 'NINJA FX ZERO'를 FX 제로 줄로 안내 — 'Ninja FX Zero Soft'·'Zero FX Soft'가 'FX Zero Soft'와 따로 세이던 것
     s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'^asus (?:tuf gaming |tuf )(vg2[57]9qm)$', r'asus \1', s)   # 2026-12-26 19시: 'ASUS TUF Gaming VG259QM'·'ASUS TUF VG259QM'·'Asus VG259QM'(VG279QM 도)가 같은 모니터인데 페이지가 따로 나뉘어 같은 리뷰를 두 번 적던 것(에이수스 공식 이름 = TUF Gaming VG259QM)
     s = re.sub(r'^(?:sony (?:inzone )?|inzone )m10s$', 'sony inzone m10s', s)   # 22시: 'INZONE M10S'(브랜드 없이) 2건도   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
@@ -144,7 +145,8 @@ def norm(full):
     s = re.sub(r'^logitech g715 tkl(?: mechanical wireless)?$', 'logitech g715', s)   # G715 는 87키 텐키리스 한 가지(PC 게이머 2022-08-11, logitech-g715 손글)
     s = re.sub(r'^logitech g pro tkl$', 'logitech g pro', s)   # G PRO 키보드는 원래 텐키리스(디지털 트렌드 2017-04-05, logitech-g-pro 손글). 'G PRO X TKL'은 다른 제품이라 그대로
     s = re.sub(r'^(steelseries qck heavy) \(?(?:xxl|large)\)?$', r'\1', s)   # 크기만 다른 판(공식 페이지 Medium·Large·XXL, steelseries-qck-heavy 손글)
-    s = re.sub(r'^(artisan (?:fx )?(?:zero|hien) (?:xsoft|soft|mid)) (?:xs|s|m|l|xl|xxl)$', r'\1', s)   # 아티산 패드 크기(S~XXL)만 덧붙인 표기. 색 표기는 공식이 '색에 따라 미끄럼이 다를 수 있다'고 해 합치지 않음
+    s = re.sub(r'^(artisan (?:fx )?(?:zero|hien) (?:xsoft|soft|mid)) (?:xs|s|m|l|xl|xxl)$', r'\1', s)
+    s = re.sub(r'^(artisan (?:fx )?(?:zero|hien)) (?:xs|s|m|l|xl|xxl) (xsoft|soft|mid)$', r'\1 \2', s)   # 2026-12-27 19시: 크기를 단단함 앞에 적은 표기('FX Zero XL Soft' 4건)도 같은 판(ChatGPT 권고 '크기만 다른 판은 통합, 단단함은 유지')   # 아티산 패드 크기(S~XXL)만 덧붙인 표기. 색 표기는 공식이 '색에 따라 미끄럼이 다를 수 있다'고 해 합치지 않음
     s = re.sub(r'^vaxee pa zygen$', 'vaxee pa', s)   # 2026-12-26 23시: 프로세팅스 VAXEE PA 리뷰가 '지그젠·아웃셋 무늬 판은 겉모습만 다르고 미끄러짐은 같다'고 밝힘 — 같은 패드인데 페이지가 둘(70·19명)로 갈려 있던 것. 표면이 다른 'PA Black'은 그대로
     # 2026-12-27 00시: 같은 제품이 이름만 달라 페이지가 갈린 것(이번에 연 원문으로 확인)
     s = re.sub(r'^logitech (?:g102|g203)(?: lightsync(?: rgb)?)?$', 'logitech g102', s)   # 로지텍 공식 설명서 제목이 'G102 | G203 LIGHTSYNC' 한 권이고 말레이시아 G102 판매 페이지 본문이 G203 으로 소개(아시아 이름 G102). '프로디지'(앞 세대)는 그대로 둔다
@@ -1891,7 +1893,7 @@ def slot_chips(prefix, cur):
     ok = lambda k: sh == 'best' or (sh, k) in GSP_OK
     return "<div class='chips'>" + ''.join(f"<a href='{prefix}{k}/'{' class=on' if k == cur else ''}>{l}</a>" for k, l in SLOTS if ok(k)) + "</div>"
 
-PREFER_NAME = {norm('AOC AGON AG251FZ'): 'AOC AGON AG251FZ', norm('Anne Pro 2'): 'Anne Pro 2'}   # 2026-12-27 08시: 두 표기가 16건씩 같아 먼저 나온 'AOC AG251FZ'(검색 제외 주소)로 이름이 정해지던 것 — 색인돼 있던 aoc-agon-ag251fz 주소를 지킨다
+PREFER_NAME = {norm('AOC AGON AG251FZ'): 'AOC AGON AG251FZ', norm('Anne Pro 2'): 'Anne Pro 2', norm('Artisan FX Hien'): 'Artisan FX Hien', norm('Artisan FX Hien Mid'): 'Artisan FX Hien Mid', norm('Artisan FX Zero Mid'): 'Artisan FX Zero Mid', norm('Artisan FX Zero XSoft'): 'Artisan FX Zero XSoft'}   # 2026-12-27 19시: 아티산 표기 통합 뒤 대표 이름이 'Ninja FX Hien'·'Hien FX MID'·'FX Zero Mid L'(크기 L만 붙은 표기)로 정해지던 것 → 공식 줄 이름(FX)+단단함만. 옛 주소는 표기 목록(alts)으로 자동 이동   # 2026-12-27 08시: 두 표기가 16건씩 같아 먼저 나온 'AOC AG251FZ'(검색 제외 주소)로 이름이 정해지던 것 — 색인돼 있던 aoc-agon-ag251fz 주소를 지킨다
 def build_products(all_ps):
     groups = collections.defaultdict(list)
     names = collections.defaultdict(collections.Counter)
