@@ -1590,7 +1590,7 @@
   ],
   "take": [
    "아래 장비표는 2021-07-10 기록이라 우승을 차지한 2024년이나 은퇴 직전 장비와 같은지 확인하지 못했습니다. 그래서 이 페이지에서는 구매 버튼을 달지 않았습니다.",
-   "당시 마우스 G Pro X Superlight는 에이펙스 프로 전체 기록 [[@mouse:AGN:apex]]명 중 [[@mouse:AGC:apex:Logitech G PRO X SUPERLIGHT]]명으로 [[@mouse:AGR:apex:Logitech G PRO X SUPERLIGHT]]위였고, 지금도 2024년 12월 이후 기록 [[@mouse:GN:apex]]명 중 [[@mouse:GC:apex:Logitech G PRO X SUPERLIGHT]]명(후속 SUPERLIGHT 2는 [[@mouse:GC:apex:Logitech G PRO X SUPERLIGHT 2]]명)이 씁니다. 키보드·마우스보다 헤드셋(BOB SHOCK Waycos Thinkway TONE 8D)이 더 드문 선택으로, 에이펙스 기록 [[@headset:AGN:apex]]명 중 이 선수 1명입니다. 한국 에이펙스 프로 기록 13명 중 은퇴 표시는 6명입니다(2026-12-23 집계)."
+   "당시 마우스 G Pro X Superlight는 에이펙스 프로 전체 기록 [[@mouse:AGN:apex]]명 중 [[@mouse:AGC:apex:Logitech G PRO X SUPERLIGHT]]명으로 [[@mouse:AGR:apex:Logitech G PRO X SUPERLIGHT]]위였고, 지금도 [[@mouse:since]] 이후 기록 [[@mouse:GN:apex]]명 중 [[@mouse:GC:apex:Logitech G PRO X SUPERLIGHT]]명(후속 SUPERLIGHT 2는 [[@mouse:GC:apex:Logitech G PRO X SUPERLIGHT 2]]명)이 씁니다. 키보드·마우스보다 헤드셋(BOB SHOCK Waycos Thinkway TONE 8D)이 더 드문 선택으로, 에이펙스 기록 [[@headset:AGN:apex]]명 중 이 선수 1명입니다. 한국 에이펙스 프로 기록 [[X:players:any:apex:a:.:KR]]명 중 리퀴피디아 은퇴 표시는 [[X:pstat:Retired:any:apex:a:.:KR]]명입니다."
   ],
   "src": [
    {
@@ -3294,11 +3294,11 @@
   }
  },
  "pubg:olympus": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-28",
   "facts": [],
   "take": [
-   "리퀴피디아 2024-02-16 기록에서 마우스(SHINRYU PRO WIRELESS)와 키보드(YAKSA PRO)가 둘 다 <b>LOGA</b> 제품입니다. 우리 선수 기록 7,156명 전체에서 LOGA 장비가 적힌 사람은 배틀그라운드 5명(마우스 2건·키보드 5건)뿐이고, 다섯 명 모두 태국 선수입니다(<a href=\"/pubg/masterxd/\">MasterXD</a>·<a href=\"/pubg/banana0ne/\">Banana0ne</a>·SixSackz·Eaddy 포함). YAKSA PRO 사용자 3명(MasterXD·Banana0ne·OlymPuS)은 모두 2024년 2~4월 기록이라, 같은 시기 태국 선수 기록에 몰려 있습니다.",
-   "나머지 두 가지는 배그에서 흔한 쪽입니다. 모니터 조위 XL2546K(240Hz)는 배그 모니터 기록 [[@monitor:AGN:pubg]]명 중 [[@monitor:AGC:pubg:ZOWIE XL2546K]]명으로 [[@monitor:AGR:pubg:ZOWIE XL2546K]]위이고, 헤드셋 자리에 적힌 보스 QC20은 원래 이어폰인데 [[@headset:AGN:pubg]]명 중 [[@headset:AGC:pubg:Bose QC20]]명([[@headset:AGR:pubg:Bose QC20]]위)이 같은 제품을 씁니다. 태국 배그 선수 22명 가운데 2024년 이후 기록이 있는 8명의 마우스를 보면 로지텍 슈퍼라이트 계열 3명, LOGA 2명, 로지텍 G PRO·조위 EC2-A·파이널마우스 울트라라이트X 각 1명으로 한 브랜드가 독점하지 않습니다(2026-12-24 집계, 리퀴피디아 기준)."
+   "리퀴피디아 2024-02-16 기록에서 마우스(SHINRYU PRO WIRELESS)와 키보드(YAKSA PRO)가 둘 다 <b>LOGA</b> 제품입니다. 우리 선수 기록 [[X:all]]명 전체에서 LOGA 장비가 적힌 사람은 [[X:p:any:*:a:loga]]명(마우스 [[X:n:mouse:*:a:loga]]건·키보드 [[X:n:keyboard:*:a:loga]]건)이고, 그중 배틀그라운드 선수가 [[X:p:any:pubg:a:loga]]명, 태국 선수가 [[X:cty:Thailand:any:*:a:loga]]명입니다(<a href=\"/pubg/masterxd/\">MasterXD</a>·<a href=\"/pubg/banana0ne/\">Banana0ne</a>·SixSackz·Eaddy 포함). YAKSA PRO 키보드는 MasterXD·Banana0ne·OlymPuS 세 사람의 기록이 모두 2024년 2~4월이라, 같은 시기 태국 선수 기록에 몰려 있습니다(2026-12-28 확인).",
+   "나머지 두 가지는 배그에서 흔한 쪽입니다. 모니터 조위 XL2546K(240Hz)는 배그 모니터 기록 [[@monitor:AGN:pubg]]명 중 [[@monitor:AGC:pubg:ZOWIE XL2546K]]명으로 [[@monitor:AGR:pubg:ZOWIE XL2546K]]위이고, 헤드셋 자리에 적힌 보스 QC20은 원래 이어폰인데 [[@headset:AGN:pubg]]명 중 [[@headset:AGC:pubg:Bose QC20]]명([[@headset:AGR:pubg:Bose QC20]]위)이 같은 제품을 씁니다. 태국 배그 선수 [[X:players:any:pubg:a:.:Thailand]]명 가운데 2024년 이후 마우스 기록이 있는 [[X:p:mouse:pubg:f2024:.:Thailand]]명을 보면 로지텍 슈퍼라이트 계열 [[X:p:mouse:pubg:f2024:superlight:Thailand]]명, LOGA [[X:p:mouse:pubg:f2024:loga:Thailand]]명, 로지텍 G PRO·조위 EC2-A·파이널마우스 울트라라이트X 각 1명으로 한 브랜드가 독점하지 않습니다(리퀴피디아 기준)."
   ],
   "src": [
    {
@@ -3326,11 +3326,11 @@
   ]
  },
  "warcraft:pawn": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-28",
   "facts": [],
   "take": [
-   "리퀴피디아 2026-09-26 기록의 장비가 워크래프트 3에서 보기 드문 브랜드로 채워져 있습니다. 2024년 12월 이후 워크래프트 3 기록 96명의 마우스 브랜드는 로지텍 32명·레이저 25명·스틸시리즈 10명이 대부분인데, Pawn은 마우스 VGN 드래곤플라이 F1 프로 맥스, 키보드 어택샤크 K86(블루 웨일 리니어 스위치), 헤드셋 MCHOSE V9 프로를 씁니다. VGN·어택샤크 제품을 쓰는 워크래프트 3 선수는 우리 기록에서 Pawn 한 명입니다. 패드만 흔한 스틸시리즈 QcK 헤비입니다.",
-   "MCHOSE는 예외로 워크래프트 3에 4명이 있고(키보드 G75 Pro 2명, 헤드셋 G9 Pro·V9 Pro 각 1명), 네 명 모두 러시아 선수입니다. 게임을 넓혀도 VGN·어택샤크·MCHOSE 기록 34건 가운데 12건이 러시아 선수라 나라별로 가장 많습니다. 팀 Ravens Chickens 동료 기록은 Zet Edge·레이저 데스애더 V2 프로로 서로 다르고, 모니터 기록은 없습니다(2026-12-24 집계, 리퀴피디아 기준)."
+   "리퀴피디아 2026-09-26 기록의 장비가 워크래프트 3에서 보기 드문 브랜드로 채워져 있습니다. [[@mouse:since]] 이후 워크래프트 3 마우스 기록 [[@mouse:GN:wc3]]명의 브랜드는 로지텍 [[@mouse:GC:wc3:~^logitech]]명·레이저 [[@mouse:GC:wc3:~^razer]]명·스틸시리즈 [[@mouse:GC:wc3:~^steelseries]]명이 대부분인데, Pawn은 마우스 VGN 드래곤플라이 F1 프로 맥스, 키보드 어택샤크 K86(블루 웨일 리니어 스위치), 헤드셋 MCHOSE V9 프로를 씁니다. VGN·어택샤크 제품이 적힌 워크래프트 3 선수는 우리 기록에서 Pawn 한 명입니다(2026-12-28 확인). 패드만 흔한 스틸시리즈 QcK 헤비입니다.",
+   "MCHOSE는 예외로 워크래프트 3에 [[X:p:any:wc3:a:mchose]]명이 있고(키보드 [[X:n:keyboard:wc3:a:mchose]]건, 헤드셋 [[X:n:headset:wc3:a:mchose]]건), 그중 러시아 선수가 [[X:cty:Russia:any:wc3:a:mchose]]명입니다. 게임을 넓혀도 VGN·어택샤크·MCHOSE 기록 [[X:n:any:*:a:vgn|attack ?shark|mchose]]건 가운데 [[X:ncty:Russia:any:*:a:vgn|attack ?shark|mchose]]건이 러시아 선수 기록으로, 나라별로는 러시아가 가장 많습니다(2026-12-28 확인). 팀 Ravens Chickens로 적힌 동료들의 마우스는 Zet Edge·레이저 데스애더 V2 프로·데스애더 V2·매드캐츠 S3로 서로 다릅니다(리퀴피디아 기준, 2026-12-28 확인)."
   ],
   "src": [
    {
@@ -5670,7 +5670,7 @@
   "take": [
    "이 감도 기록(2020년 5월 4일)은 쇼크가 두 번째 우승을 한 2020 시즌의 것입니다. 같은 2020년에 감도가 기록된 오버워치 프로 [[E:n:y2020]]명의 eDPI 중앙값은 [[E:med:y2020]]으로 그보다 조금 빨랐고, 2025년 이후 기록된 [[E:n:f2025]]명의 중앙값은 [[E:med:f2025]]으로 그가 쓰던 값과 같습니다.",
    "장비 가운데 지금도 많이 쓰이는 쪽은 헤드셋 로지텍 G Pro(전체 기록 [[@headset:AGN:ow]]명 중 [[@headset:AGC:ow:Logitech G PRO Headset]]명, [[@headset:AGR:ow:Logitech G PRO Headset]]위) 하나입니다. 패드는 일반 QcK+([[@pad:AGC:ow:SteelSeries QcK+]]명)와 따로 'QcK+ Limited Edition'으로 적혀 있어 일반판과 같은 제품인지는 이 기록만으로 알 수 없습니다.",
-   "주의할 점: 모든 장비가 2020년 5월 한 번의 기록이고 그 뒤 은퇴·코치 전향 소식이 있어 지금 쓰는 장비로 볼 수 없습니다. 같은 기종을 찾기 전에 지금 파는 제품인지 먼저 확인하세요. 참고로 2024년 12월 이후 장비가 확인된 오버워치 프로 82명은 로지텍 슈퍼라이트(첫 판·2 각 10명)를 가장 많이 씁니다."
+   "주의할 점: 모든 장비가 2020년 5월 한 번의 기록이고 그 뒤 은퇴·코치 전향 소식이 있어 지금 쓰는 장비로 볼 수 없습니다. 같은 기종을 찾기 전에 지금 파는 제품인지 먼저 확인하세요. 참고로 [[@mouse:since]] 이후 마우스가 확인된 오버워치 프로 [[@mouse:GN:ow]]명은 로지텍 슈퍼라이트(첫 판 [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT]]명·2 [[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT 2]]명)를 가장 많이 씁니다(1위는 2026-12-28 확인)."
   ],
   "src": [
    {

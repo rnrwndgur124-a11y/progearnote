@@ -14,6 +14,11 @@
   그 게임 그해 장비: [[@부위:GYN:ow:2021]] [[@부위:GYC:ow:2021:Name]] [[@부위:GYR:ow:2021:Name]](순위) [[@부위:GYTOP:ow:2021]](1위 수) (장비 날짜 기준,
   해는 '2018-2019'처럼 범위도 됨, Name 은 'A|B' 또는 '~정규식')
   그 게임 1위 제품 사용자 수: [[@부위:GTOP:wc3]](최근 2년) [[@부위:AGTOP:wc3]](전체 기간)
+  전체 선수 수: [[X:all]] (사이트 기준 선수 기록 수)
+  브랜드·나라 묶음 [[X:op:부위:게임:기간:정규식(:나라)]] (2026-12-28 03시: '태국 선수 22명'·'VGN·어택샤크·MCHOSE 기록 34건' 같은 손 숫자를 없애려고)
+    부위 = mouse·keyboard … 또는 'mouse+keyboard' 또는 any(모든 부위) · 게임 = GAME_SHORT 또는 * · 기간 = a(전체)·r(최근 2년, 제품 표와 같은 recent.split)·f2024(장비 날짜 그해 이후)
+    정규식 = 장비 원래 이름에 대소문자 무시로 찾음('.' 이면 그 부위가 적힌 기록 전부) · 나라 = country 값(예: Thailand), 생략하면 모든 나라
+    op: p 사람 수 · n 기록 수(부위별 건수) · cty:나라 그중 그 나라 사람 수 · ncty:나라 그 나라 기록 수 · topncty 기록이 가장 많은 나라의 기록 수 · topcty 사람 수가 가장 많은 나라의 사람 수 · players 나라 조건만 맞는 선수 수(장비 무관, 게임·기간 적용) · pstat:Retired 그중 상태가 그 값인 선수 수(장비 무관) · 나라 자리 KR = 한국 선수 표시
   (2026-12-25 15시: 선수 손글의 '마우스 221명 중 42명(1위)' 같은 장비 개수 문장 121곳을 모두 이 표시로 바꿈)
 """
 import re
@@ -107,6 +112,8 @@ def value(B, p, tok):
         F._ctx(B)
         return F.value(B, {'slot': slot, 'name': ''}, rest)
     a = tok.split(':')
+    if a[0] == 'X':
+        return _x(B, a[1:])
     if a[0] == 'F':   # 2026-12-28 01시: 모니터 주사율 — 장비 날짜 기준, 주사율이 적힌 기록(제조사 최대값 초과 오류·게임 출시 전 기록 제외). [[F:n:m2024-12]] [[F:ge:m2024-12:480]] [[F:eq:m2024-12:600]]
         win = a[2]
         def _rhz(q):
@@ -148,6 +155,59 @@ def value(B, p, tok):
     if op in ('fastpct', 'slowpct', 'lepct', 'gepct'):
         return f"{round(c[op[:-3]] / len(e) * 100)}"
     raise KeyError(tok)
+
+
+def _x(B, a):
+    """[[X:…]] 브랜드·나라 묶음 집계(설명은 맨 위)."""
+    import collections
+    if a[0] == 'all':
+        return f"{len(B.ALL_PS):,}"
+    op = a[0]
+    if op == 'pstat':   # [[X:pstat:Retired:부위:게임:기간:정규식(:나라)]] 조건이 맞는 선수 중 status 가 그 값인 사람
+        want, a = a[1], a[1:]
+    if op in ('cty', 'ncty'):
+        want, a = a[1], a[1:]
+    slots, game, win, rx = a[1], a[2], a[3], a[4]
+    cty = a[5] if len(a) > 5 else ''
+    F._ctx(B)
+    base = F._S['new'] if win == 'r' else F._S['all']
+    gm = {v: k for k, v in B.GAME_SHORT.items()}
+    if game != '*':
+        base = [q for q in base if q['game'] == gm[game]]
+    if win[:1] == 'f':
+        base = [q for q in base if (q['date'] or '')[:4] >= win[1:]]
+    if cty:
+        base = [q for q in base if (q.get('kr') if cty == 'KR' else q.get('country') == cty)]   # KR = 사이트의 한국 선수 표시(kr)
+    if op == 'players':
+        return f"{len(base):,}"
+    if op == 'pstat':
+        return f"{sum(1 for q in base if (q.get('status') or '').lower() == want.lower()):,}"
+    r = re.compile(rx, re.I)
+    hit, n = [], 0
+    for q in base:
+        ks = [k for k, g in q['gear'].items() if g.get('full') and (slots == 'any' or k in slots.split('+')) and r.search(g['full'])]
+        if ks:
+            hit.append(q); n += len(ks)
+    if op == 'p':
+        return f"{len(hit):,}"
+    if op == 'n':
+        return f"{n:,}"
+    if op == 'cty':
+        return f"{sum(1 for q in hit if q.get('country') == want):,}"
+    if op == 'ncty':   # 그 나라 선수의 기록 수(부위별 건수)
+        return f"{sum(len([k for k, g in q['gear'].items() if g.get('full') and (slots == 'any' or k in slots.split('+')) and r.search(g['full'])]) for q in hit if q.get('country') == want):,}"
+    if op in ('topncty', 'topnctyname'):   # 기록 수가 가장 많은 나라의 기록 수 / 그 나라 이름
+        c = collections.Counter()
+        for q in hit:
+            if q.get('country'):
+                c[q['country']] += len([k for k, g in q['gear'].items() if g.get('full') and (slots == 'any' or k in slots.split('+')) and r.search(g['full'])])
+        if op == 'topnctyname':
+            return c.most_common(1)[0][0] if c else ''
+        return f"{c.most_common(1)[0][1] if c else 0:,}"
+    if op == 'topcty':
+        c = collections.Counter(q.get('country') for q in hit if q.get('country'))
+        return f"{c.most_common(1)[0][1] if c else 0:,}"
+    raise KeyError(op)
 
 
 def render(B, p, text):

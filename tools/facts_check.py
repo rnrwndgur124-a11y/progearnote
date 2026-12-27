@@ -19,6 +19,10 @@ for s, v in d.items():
     for r in v.get('record', []):
         for tok in re.findall(r'\[\[([^\]]+)\]\]', r):
             a = tok.split(':'); op = a[0]
+            if op == 'X':   # 브랜드·나라 묶음(player_stats._x): 계산만 확인
+                try: F.value(B, x, tok)
+                except Exception as e: print(f'{s}: 계산 오류 [[{tok}]] {e!r}'); bad += 1
+                continue
             if op in ('since', 'today', 'N'): continue
             rest = a[3:] if op in ('GYN', 'GYC', 'GYP') else a[2:] if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'KGN', 'KGC', 'KAGN', 'KAGC', 'Y', 'YN', 'YC') else a[1:]
             if not rest: continue

@@ -63,6 +63,9 @@ def _year(B, y, slot, game=None):
 
 
 def value(B, x, tok):
+    if tok.startswith('X:'):   # 2026-12-28 03시: 브랜드·나라 묶음 표시는 선수 손글과 같은 함수(player_stats._x)
+        import player_stats
+        return player_stats._x(B, tok.split(':')[1:])
     S = _ctx(B)
     a = tok.split(':')
     op = a[0]
