@@ -7,7 +7,7 @@ SK = lambda n: re.sub(r'[^a-z0-9]', '', (n or '').lower().replace('+', 'plus')) 
 
 def _g(B, g):
     if g in _C: return _C[g]
-    L = [p for p in B.ALL_PS if p['game'] == g]; D = {'gear': {}, 'w': [], 'hz': collections.Counter(), 'team': collections.defaultdict(list)}
+    L = [p for p in B.ALL_PS if p['game'] == g and not B.prerel(p)]; D = {'gear': {}, 'w': [], 'hz': collections.Counter(), 'team': collections.defaultdict(list)}
     for k, _ in B.SLOTS:
         c = collections.Counter(B.norm(p['gear'][k]['full']) for p in L if p['gear'].get(k, {}).get('full')); D['gear'][k] = (c, sum(c.values()), {n: i for i, (n, _) in enumerate(c.most_common(), 1)})
     for p in L:
@@ -26,6 +26,9 @@ def _ro(x):   # 숫자 뒤 '로/으로'(2026-12-24: 'eDPI 1236로' → '1236으�
     return '으로' if d in '36z' else '로'
 
 def story(B, p):
+    _rel = B.RELEASED.get(p['game'])
+    if _rel and re.match(r'20\d\d-\d\d', p.get('date') or '') and p['date'] < _rel:
+        return ''   # 2026-12-27 22시: 게임이 나오기 전 날짜의 장비 기록(예: 발로란트 Zest 2018-11-17)을 그 게임 프로 전체와 견주지 않는다
     D = _g(B, p['game']); g = B.GAMES[p['game']]; me = E(p['id']); F = []
     s = p.get('set') or {}; e = s.get('edpi'); pool = B.GEDPI.get(p['game'], [])
     if e and len(pool) >= 60:

@@ -626,6 +626,11 @@ def edpi_med(g):
 
 # 게임이 나오기 전 날짜의 감도는 다른 게임(CS:GO 등)에서 쓰던 값이라 그 게임 감도로 싣지 않는다 (베타 시작일 기준)
 RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10'}
+def prerel(p):
+    """게임이 나오기 전 날짜의 장비 기록(다른 게임 시절 장비). 2026-12-27 22시 ChatGPT 권고: 그 게임 사용자 수·순위·비교에서 뺀다(기록·날짜는 그 선수 페이지에 그대로 둔다)."""
+    r = RELEASED.get(p.get('game')); d = p.get('date') or ''
+    return bool(r and re.match(r'20\d\d-\d\d', d) and d < r)
+
 def set_for(game, raw, gear_date):
     st = norm_set(raw)
     d = next((x for x in (st.get('date') or '', gear_date or '') if re.match(r'20\d\d-\d\d', x)), '')
@@ -722,6 +727,7 @@ UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
                                  'HyperX FURY S',
                                  'Razer Huntsman V3',   # 2026-12-27 20시: 판 표시 없는 기록(V3 X·8KHz·HE·Pro 구분 불가), 쿠팡 첫 결과는 2026-10 리뷰된 V3 HE TKL — 같은 판 확인 전 버튼 없음
                                  'Lethal Gaming Gear Saturn',   # 2026-12-27 17시: 일반판(스탠다드). 영국 판매점 전 크기 품절, 쿠팡 검색 첫 결과는 다른 제품(LGG 주피터 프로) — 같은 상품 확인 전 버튼 없음
+                                 'LG UltraGear',   # 2026-12-27 22시: 모델 번호 없는 줄 이름(LG 공식 '여러 게이밍 모니터 시리즈') — 같은 제품을 고를 수 없어 버튼 없음
                                  'Logitech G713')}   # 2026-12-26 21시: 쿠팡 상품명이 '무선 게이밍 키보드'(G713 은 유선, 무선판은 G715) — 같은 상품인지 확인될 때까지 보류(ChatGPT 권고)   # 2026-12-26 21시: 쿠팡 카드 97,390원('Speed Pro L' = 스피드 에디션)·78,500원(크기 표기 없음) — 리뷰의 2018년 미국 값(XL 29.99달러)의 2배가 넘고 판·크기를 확인 못 함
 DISCONTINUED |= UNVERIFIED   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 
@@ -1357,7 +1363,7 @@ def player_page(p, by_mouse, teammates):
             cnt, tot = GSTAT.get((p['game'], k), (collections.Counter(), 0))
             nk_ = norm(x['full']); n_ = cnt.get(nk_, 0)
             rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1 if n_ else 0
-            share = f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
+            share = '' if prerel(p) else f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
             cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'], k)} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full']))}</div>")
         elif k in p.get('gear_err', {}):   # 2026-12-25 22시: 다른 부위 제품이 적힌 칸 — 원래 기록은 보여 주되 표시하고 집계·구매 버튼·제품 페이지 연결에서 뺀다
             ge, why = p['gear_err'][k]
@@ -1919,6 +1925,7 @@ def build_products(all_ps):
 _RK = {}  # 부위별 전체 순위(제품 페이지마다 다시 세지 않게 보관)
 _RV = {}
 import product_story
+import hardness   # 아티산 단단함·세대별 기록 표(2026-12-27 22시)
 def rivals_html(nm, k, users, all_ps):
     """장비 페이지용: 이 장비를 가장 많이 쓰는 게임에서 최근 2년에 같이 겨루는 제품 TOP 10 + 그 게임 글"""
     l = SLOT_KO[k]
@@ -1982,7 +1989,7 @@ def product_page(x, pages_set, all_ps):
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
 <p class="lead">{lead}</p>{kr_first.gear_line(sys.modules[__name__], nm, k)}{succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div>{f"<div><b>{len(kr)}명</b>한국 선수</div>" if kr else f"<div><b>{len({p_['game'] for p_ in users})}개</b>쓰는 게임</div>"}</div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
+<main class="wrap">{pfacts_html(x)}{hardness.table(sys.modules[__name__], x, all_ps)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:12]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
@@ -2105,7 +2112,7 @@ def setup_page(all_ps):
     path = f"{ROOT}setup/"
     secs, qas = [], []
     for gk in GAMES:
-        ps = [p for p in all_ps if p['game'] == gk]
+        ps = [p for p in all_ps if p['game'] == gk and not prerel(p)]   # 출시 전 기록 제외(2026-12-27 22시)
         res = collections.Counter(p['res'] for p in ps if p['res'])
         rr = collections.Counter(p['refresh'] for p in ps if p['refresh'].isdigit())
         if not res: continue
@@ -2120,7 +2127,7 @@ def setup_page(all_ps):
         rows = ''.join(f"<tr><td class='n'>{i}</td><td>{esc(r)}</td><td>{ratio(r)}</td><td class='c'>{v}명 · {round(v / rt * 100)}%</td></tr>" for i, (r, v) in enumerate(res.most_common(8), 1))
         rrr = ' · '.join(f"{r}Hz {round(v / ft * 100)}%" for r, v in rr.most_common(5)) if ft else ''
         g = GAMES[gk]
-        secs.append(f"<section class='sec' id='{GAME_SHORT[gk]}'><div class='sec-h'><div><h2>{esc(g)} 프로 해상도·주사율</h2><p>{rt}명 기준 · 비율 " + ', '.join(f"{a} {round(v / rt * 100)}%" for a, v in rat.most_common(3)) + f"</p></div><a class='more' href='{ROOT}{GAME_SHORT[gk]}/monitor/'>{esc(g)} 프로 모니터 →</a></div>"
+        secs.append(f"<section class='sec' id='{GAME_SHORT[gk]}'><div class='sec-h'><div><h2>{esc(g)} 프로 해상도·주사율</h2><p>{rt}명 기준 · 비율 " + ', '.join(f"{a} {round(v / rt * 100)}%" for a, v in rat.most_common(3)) + f"</p></div>" + (f"<a class='more' href='{ROOT}{GAME_SHORT[gk]}/monitor/'>{esc(g)} 프로 모니터 →</a>" if gsp_ok(gk, 'monitor') else '') + "</div>"
                     f"<div class='tw'><table class='tbl'><thead><tr><th>순위</th><th>해상도</th><th>비율</th><th>선수</th></tr></thead><tbody>{rows}</tbody></table></div>{f'<p class=note style=margin-top:12px>주사율: {rrr}</p>' if rrr else ''}</section>")
         top = res.most_common(1)[0]
         qas.append((f"{g} 프로들은 해상도를 뭘 쓰나요?", f"{rt}명 중 {round(top[1] / rt * 100)}%가 {top[0]}{jo(top[0], '을')} 씁니다. 4:3 비율은 {round(rat['4:3'] / rt * 100)}%입니다."))
@@ -3381,7 +3388,7 @@ def main():
     PAGES_LIST = sorted(pages, key=lambda p: (p['game'], p['id'].lower()))
     INTRO_N.update(pages=len(pages), all=len(ps))
     for gk in GAMES:
-        gp = [p for p in ps if p['game'] == gk]
+        gp = [p for p in ps if p['game'] == gk and not prerel(p)]   # 출시 전 기록 제외(2026-12-27 22시)
         for k, _ in SLOTS:
             c = collections.Counter(norm(p['gear'][k]['full']) for p in gp if k in p['gear'] and p['gear'][k]['full'])
             GSTAT[(gk, k)] = (c, sum(c.values()))
@@ -3432,7 +3439,7 @@ def main():
             used_sl.add(sa); to = f"{ROOT}gear/{x['slug']}/"
             write(f"{ROOT}gear/{sa}/", f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>{esc(x["name"])}</title><meta name="robots" content="noindex"><link rel="canonical" href="{ORIGIN}{to}"><meta http-equiv="refresh" content="0;url={to}"></head><body><a href="{to}">{esc(x["name"])} 페이지로 이동</a></body></html>')
     extra_urls += [best_page(k, ps) for k, _ in SLOTS]
-    extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk])] if u]
+    extra_urls += [u for gk in GAMES for k, _ in SLOTS for u in [game_slot_page(gk, k, [p for p in ps if p['game'] == gk and not prerel(p)])] if u]
     extra_urls += [u for gk in GAMES for u in [game_sens_page(gk, ps)] if u]
     extra_urls += [setup_page(ps), kr_page(pages), match_page(), vs_page(), new_page(pages), chair_page(pages)] + [u for u in [lol_page(), RECENT.now_page(sys.modules[__name__], ps), trend_page(ps), mouse_size_page(ps), glossary_page(), quiz_page(pages), edpi_page(ps), pad_finder.page(sys.modules[__name__], ps), vote_page(ps), rl_camera_page(ps)] if u] + compare_pages(ps)
     _gu, GLIST = guide_pages(ps); extra_urls += _gu
