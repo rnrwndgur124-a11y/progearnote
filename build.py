@@ -156,7 +156,8 @@ def norm(full):
     s = re.sub(r'^aoc ag251fz$', 'aoc agon ag251fz', s)   # 2026-12-27 08시: 'AOC AG251FZ'(16건)와 'AOC AGON AG251FZ'(16건)가 같은 모니터인데 페이지가 갈려 있던 것 — 탐스하드웨어(2017-10-15)는 'AOC AG251FZ', 테크스팟(2017-05-10)·TFT센트럴(2017-01-06)은 'AOC Agon AG251FZ'로 같은 24.5형 240Hz 프리싱크 모니터를 리뷰. 후속 'AG251FZ2'·'AG251FG'(G-Sync)는 다른 제품이라 그대로
     s = re.sub(r'^(?:obinslab|obins) anne pro (?:2|ii)$|^anne pro ii$', 'anne pro 2', s)   # 2026-12-27 10시: 'Obinslab Anne Pro 2'(9)·'obins Anne Pro 2'(2)·'Anne Pro II'가 'Anne Pro 2'(12)와 페이지가 갈려 있던 것 — 테크파워업·스위치앤클릭이 같은 61키 60% 키보드를 'Anne Pro 2/II'로, RTINGS 가 'Obinslab Anne Pro 2'로 리뷰. 판매사가 다른 'Epomaker Anne Pro 2'는 확인 전이라 그대로
     s = re.sub(r'^logitech g pro x tkl (?:lightspeed|wireless)$', 'logitech g pro x tkl', s)   # 2026-12-27 11시: 'G PRO X TKL LIGHTSPEED'(5)·'Wireless'(1)가 'G PRO X TKL'(42) 페이지와 따로 세이던 것 — 기존 logitech-g-pro-x-tkl 손글이 이미 2023년 무선판(트러스티드리뷰·PC게임즈엔) 기준이고, 프로세팅스(2023-11-21)·LanOC 리뷰도 같은 키보드를 'G Pro X TKL'로 부름. 유선 래피드판('… TKL Rapid')은 그대로
-    s = re.sub(r'^logitech (?:g )?(?:pro )?(?:x\d? )?superstrike(?: lunar eclipse)?$', 'logitech g pro x2 superstrike', s)   # 2026-12-27 11시: 'G Pro X3 Superstrike'(4)·'G PRO X SUPERSTRIKE'(4)·'X3 Superstrike'·'G Pro Superstrike'·'… Lunar Eclipse'가 'PRO X2 SUPERSTRIKE' 페이지와 따로 세이던 것 — 로지텍 공식 블로그(2025-09-17 공개, 2026-02-10 출시)와 말레이시아 공식 상품 페이지에 슈퍼스트라이크 마우스는 'PRO X2 SUPERSTRIKE' 하나뿐이고 X3·X(2 없음) 모델은 없음, 'Lunar Eclipse'는 공식 페이지의 색 이름
+    s = re.sub(r'^logitech (?:g )?(?:pro )?(?:x2? )?superstrike(?: lunar eclipse)?$', 'logitech g pro x2 superstrike', s)
+    s = re.sub(r'^logitech (?:g )?(?:pro )?x3 superstrike$', 'logitech g pro x3 superstrike', s)   # 2026-12-28 00시: 12/27 11시 통합은 X3(2026-09-23 발표, 비교 글 /compare/…-x2-…-vs-…-x3-… 의 출처 7곳·컴퓨존 판매가)를 X2로 잘못 합쳤다. X3 기록은 모두 2026-11-03 이후라 X3 발표 뒤 것. 세대 표기 없는 'PRO X SUPERSTRIKE'·'G Pro Superstrike' 5건은 모두 X3 발표 전(2025-09~2026-08) 날짜라 X2로 둔다   # 2026-12-27 11시: 'G Pro X3 Superstrike'(4)·'G PRO X SUPERSTRIKE'(4)·'X3 Superstrike'·'G Pro Superstrike'·'… Lunar Eclipse'가 'PRO X2 SUPERSTRIKE' 페이지와 따로 세이던 것 — 로지텍 공식 블로그(2025-09-17 공개, 2026-02-10 출시)와 말레이시아 공식 상품 페이지에 슈퍼스트라이크 마우스는 'PRO X2 SUPERSTRIKE' 하나뿐이고 X3·X(2 없음) 모델은 없음, 'Lunar Eclipse'는 공식 페이지의 색 이름
     s = re.sub(r'^x-?ray ?pad aqua ?control plus$', 'x-raypad aqua control+', s)   # 2026-12-27 15시: 'Aqua Control Plus'(4)가 'Aqua Control+'(43) 페이지와 따로 세이던 것 — 맥스게이밍 미국 상품명이 'Aqua Control Plus'(제조사 번호 XPAD-AQP), 프로세팅스 리뷰 제목도 'Aqua Control Plus'로 같은 패드. 판매처가 표면이 다르다고 적은 '+ White'·'+ Black' 같은 색 표기는 그대로
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
@@ -216,6 +217,14 @@ def slug(s):
 
 def norm_date(v):
     """21-04-2018 · 8/11/2017 처럼 거꾸로 적힌 날짜를 연도가 앞에 오게(정렬·연도별 집계가 틀어지지 않게)"""
+    v = re.sub(r'\s*([-/.])\s*', r'\1', v or '')
+    if re.match(r'^\d{5}-', v): return ''   # '20204-09-01'처럼 연도 자리가 틀린 값은 어느 해인지 알 수 없어 비운다
+    # 2026-12-28 00시 데이터 오류 점검: '2026-2-6'처럼 0이 빠진 날짜는 글자 비교에서 '2026-12-23'보다 뒤로 가 '가장 최근'으로 잘못 정렬됐다 → 두 자리로 맞춘다
+    m = re.match(r'^((?:19|20)\d\d)[-/.](\d{1,2})(?:[-/.](\d{1,2}))?$', v)
+    if m:
+        y, mo, dd = m.groups()
+        if not 1 <= int(mo) <= 12 or (dd and not 1 <= int(dd) <= 31): return y
+        return f'{y}-{int(mo):02d}' + (f'-{int(dd):02d}' if dd else '')
     m = re.match(r'^(\d{1,2})[-/.](\d{1,2})[-/.](20\d\d)$', v)
     if not m: return v
     a, b, y = m.groups()
@@ -662,7 +671,7 @@ def norm_set(raw):
     if e and e > 0: out['edpi'] = round(e, 1)
     if o.get('sens') and len(re.findall(r'\d+(?:\.\d+)?', o['sens'])) >= 3: out['sraw'] = clean(o['sens'])[:40]
     for k in ('zoom', 'hz', 'win', 'date'):
-        if o.get(k) and o[k].strip().lower() not in ('none', 'n/a', '-', '?', 'unknown'): out[k] = o[k][:20]
+        if o.get(k) and o[k].strip().lower() not in ('none', 'n/a', '-', '?', 'unknown'): out[k] = (norm_date(clean(o[k])) if k == 'date' else o[k])[:20]
     return out if ('dpi' in out or 'edpi' in out) else {}
 
 def page_worthy(p):

@@ -4,7 +4,7 @@
 그래서 take·facts 문장 안의 집계 숫자는 아래 표시로 적고, 숫자는 사이트 감도 리포트와 같은 기준으로 센다.
 
 감도 표시 [[E:op:기간]] [[E:op:기간:값]] — 그 선수 게임 안에서, eDPI 가 있고 한 바퀴 8~150cm(자릿수 오류 제외, build.sens_recent 와 같음)인 기록만.
-  기간: a = 전체 기간(build.GEDPI 와 같은 기준) / m2024-12 = 감도 날짜가 2024년 12월 이후 / f2025 = 2025년 이후 / y2020 = 2020년 한 해
+  기간: 앞에 k 를 붙이면 한국 선수만(ka·km2024-12). a = 전체 기간(build.GEDPI 와 같은 기준) / m2024-12 = 감도 날짜가 2024년 12월 이후 / f2025 = 2025년 이후 / y2020 = 2020년 한 해
         (감도 날짜가 없으면 장비 날짜, build.sens_year 와 같은 규칙)
   op: n 기록 수 · med 중앙값 · slow 값보다 낮은 사람 · fast 값보다 높은 사람 · eq 같은 사람 · fastpct·slowpct 비율(%, 반올림)
       le·ge 값 이하·이상 · lepct·gepct 그 비율
@@ -34,6 +34,10 @@ def _pool(B, game, win):
     if key in F._S:
         return F._S[key]
     out = []
+    if win[:1] == 'k':   # 2026-12-28: 한국 선수(kr)만 — '한국 프로 96명 중앙값' 같은 손 숫자를 없애려고. 예: ka · km2024-12
+        out = [p for p in _pool(B, game, win[1:]) if p.get('kr')]
+        F._S[key] = out
+        return out
     if win == 'a':   # 전체 기간: 선수 페이지 '○○ 프로 N명 중' 문장과 같은 build.GEDPI 기준(날짜 없어도 포함, 중앙값의 1/6~6배만)
         L = sorted(p['set']['edpi'] for p in B.ALL_PS if p['game'] == game and p['set'].get('edpi'))
         m = L[len(L) // 2] if L else 0
