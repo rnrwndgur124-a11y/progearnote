@@ -513,6 +513,20 @@ def sens_rep(g, kr=False):
 def report_cards(gk=None, k=None):
     return ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(d['title'])}</b></a>" for d in REPORTS if (not gk or gk in d['games']) and (not k or k in d.get('slots', [d['slot']])))
 
+_CS_ROLE = None
+def cs_role(p):
+    """CS 선수 역할(리퀴피디아 역할 칸): 'AWP' | 'Rifle' | '' — AWP·라이플 리포트를 역할이 맞는 선수에게만 붙이려고(2026-12-27 13시)"""
+    global _CS_ROLE
+    if _CS_ROLE is None:
+        _CS_ROLE = {}
+        try:
+            for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'players.json'), encoding='utf-8')).get('counterstrike', []):
+                t = {x.strip().lower() for x in (r.get('role') or '').split(',')}
+                a, f = bool(t & {'awp', 'awper'}), bool(t & {'rifle', 'rifler'})
+                _CS_ROLE[r['id']] = 'AWP' if a and not f else ('Rifle' if f and not a else '')
+        except Exception: pass
+    return _CS_ROLE.get(p['id'], '')
+
 def player_guides(p):
     """선수 페이지 → 그 선수 게임·장비를 다룬 리포트 2~3개 고정 연결(허브 앤 스포크, 2026-12-19)"""
     ms = norm(p['gear'].get('mouse', {}).get('full', '') or '')
@@ -528,6 +542,7 @@ def player_guides(p):
         if 'pad' in sl and 'pad' in p['gear']: s += 1
         if d['slug'] == 'pro-mouse-polling-rate': s += 4 if str((p.get('set') or {}).get('hz', '')).strip().lower().replace('hz', '') in ('2000', '4000', '8000', '4k', '8k') else -1   # 높은 폴링을 쓰는 선수
         if d['slug'] == 'pro-gamer-mousepad-guide': s += 2   # 실제로 팔리는 마우스패드 글
+        if d['slug'] == 'cs2-awper-vs-rifler-sensitivity-gear': s += {'AWP': 4, 'Rifle': 0}.get(cs_role(p), -8)   # 역할 칸이 없는 선수에겐 붙이지 않음
         if d['slug'] == 'pro-mouse-weight-sensitivity' and p.get('set'): s += 1
         if len(sl) >= 3: s -= 1   # 여러 부위를 두루 다룬 글은 뒤로
         out.append((s, 'pad' in sl and len(sl) <= 2, d))
