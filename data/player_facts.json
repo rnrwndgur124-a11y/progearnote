@@ -337,7 +337,7 @@
   ]
  },
  "overwatch:lip": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-27",
   "facts": [
    [
     "컨텐더스 BlossoM을 거쳐 2020년 <b>상하이 드래곤즈</b>로 오버워치 리그에 데뷔한 딜러입니다. 주 영웅은 캐서디·위도우메이커·솜브라이고, 3탱 3힐(GOATS) 시기엔 자리야도 맡았습니다.",
@@ -358,6 +358,20 @@
      1,
      2
     ]
+   ],
+   [
+    "<b>2026년에도 크레이지 라쿤의 딜러</b>로 뛰고 있습니다. OWTV의 OWCS 코리아 2026 스테이지 1 미리보기(2026-03-18)는 팀 명단을 탱커 JunBin·MAX, 딜러 HeeSang·LIP·Stalk3r, 지원가 vigilante·CH0R0NG, 코치 Moon·Kong으로 적었습니다. 같은 매체의 6월 17일 기사에 따르면 오프시즌에 딜러 Stalk3r가 들어오면서 한동안 출전이 줄었지만, 스테이지 2 2주차 두 경기(RØDE ZANSIDE GAMING 3:0, Cheeseburger 3:0)에서는 모든 맵을 뛰고 그 주의 선수로 뽑혔습니다. 안란·캐서디·바스티온을 맡았고 메이도 잠깐 썼으며, 치즈버거전 피해량 30,833은 경기에 나선 열 명 중 가장 많았습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "우리가 모은 리퀴피디아 자료에는 상태가 '활동 중단'으로 들어 있었지만, 위 두 기사로 2026 시즌 출전을 확인해 이 페이지는 '현역'으로 고쳤습니다. 감도·장비 기록(2024-09-05)은 그대로이고, 2026 시즌 장비를 본인이 밝힌 자료는 찾지 못했습니다.",
+    [
+     3,
+     4
+    ]
    ]
   ],
   "take": [
@@ -377,8 +391,21 @@
     "title": "Lee \"LIP\" Jae Won",
     "url": "https://www.esportsearnings.com/players/51534-lip-lee-jae-won",
     "date": "2026-12-23 확인"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "OWCS 2026 Stage 1 Korea preview",
+    "url": "https://owtv.gg/news/owcs-2026-stage-1-korea-preview",
+    "date": "2026-03-18"
+   },
+   {
+    "outlet": "OWTV",
+    "title": "LIP returns to form. DONGHAK's streak against Falcons continues",
+    "url": "https://owtv.gg/news/lip-returns-to-form-donghaks-streak-against-falcons-continues",
+    "date": "2026-06-17"
    }
-  ]
+  ],
+  "status": "Active"
  },
  "valorant:t3xture": {
   "checked": "2026-12-24",
