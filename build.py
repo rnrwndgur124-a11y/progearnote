@@ -155,6 +155,7 @@ def norm(full):
     s = re.sub(r'^(?:obinslab|obins) anne pro (?:2|ii)$|^anne pro ii$', 'anne pro 2', s)   # 2026-12-27 10시: 'Obinslab Anne Pro 2'(9)·'obins Anne Pro 2'(2)·'Anne Pro II'가 'Anne Pro 2'(12)와 페이지가 갈려 있던 것 — 테크파워업·스위치앤클릭이 같은 61키 60% 키보드를 'Anne Pro 2/II'로, RTINGS 가 'Obinslab Anne Pro 2'로 리뷰. 판매사가 다른 'Epomaker Anne Pro 2'는 확인 전이라 그대로
     s = re.sub(r'^logitech g pro x tkl (?:lightspeed|wireless)$', 'logitech g pro x tkl', s)   # 2026-12-27 11시: 'G PRO X TKL LIGHTSPEED'(5)·'Wireless'(1)가 'G PRO X TKL'(42) 페이지와 따로 세이던 것 — 기존 logitech-g-pro-x-tkl 손글이 이미 2023년 무선판(트러스티드리뷰·PC게임즈엔) 기준이고, 프로세팅스(2023-11-21)·LanOC 리뷰도 같은 키보드를 'G Pro X TKL'로 부름. 유선 래피드판('… TKL Rapid')은 그대로
     s = re.sub(r'^logitech (?:g )?(?:pro )?(?:x\d? )?superstrike(?: lunar eclipse)?$', 'logitech g pro x2 superstrike', s)   # 2026-12-27 11시: 'G Pro X3 Superstrike'(4)·'G PRO X SUPERSTRIKE'(4)·'X3 Superstrike'·'G Pro Superstrike'·'… Lunar Eclipse'가 'PRO X2 SUPERSTRIKE' 페이지와 따로 세이던 것 — 로지텍 공식 블로그(2025-09-17 공개, 2026-02-10 출시)와 말레이시아 공식 상품 페이지에 슈퍼스트라이크 마우스는 'PRO X2 SUPERSTRIKE' 하나뿐이고 X3·X(2 없음) 모델은 없음, 'Lunar Eclipse'는 공식 페이지의 색 이름
+    s = re.sub(r'^x-?ray ?pad aqua ?control plus$', 'x-raypad aqua control+', s)   # 2026-12-27 15시: 'Aqua Control Plus'(4)가 'Aqua Control+'(43) 페이지와 따로 세이던 것 — 맥스게이밍 미국 상품명이 'Aqua Control Plus'(제조사 번호 XPAD-AQP), 프로세팅스 리뷰 제목도 'Aqua Control Plus'로 같은 패드. 판매처가 표면이 다르다고 적은 '+ White'·'+ Black' 같은 색 표기는 그대로
     s = re.sub(r'\b(wireless gaming headset|gaming headset|gaming mouse|gaming keyboard)\b', '', s)
     return re.sub(r'[^a-z0-9+]', '', s)
 
@@ -813,7 +814,7 @@ def succ_card(nm, x):
     return (f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>이 판은 쿠팡에서 같은 상품을 확인하지 못했습니다. 아래는 지금 판매 중인 <b>후속 모델 {esc(prod_ko(sc))}</b>입니다(차이는 아래 '한눈에' 참고).</p>" + buy_card(sc))
 
 PRODUCTS = {}  # norm -> {'name','slug','slot','users'}
-OLD_SLUG = {'zowie-xl2566x-monitor': norm('ZOWIE XL2566X+'), 'aoc-ag251fz': norm('AOC AGON AG251FZ'), 'obinslab-anne-pro-2': norm('Anne Pro 2')}   # 2026-12-27: 이름만 다른 같은 제품을 합쳐 없어진 주소(색인돼 있던 것)
+OLD_SLUG = {'x-raypad-aqua-control-plus': norm('X-raypad Aqua Control+'), 'zowie-xl2566x-monitor': norm('ZOWIE XL2566X+'), 'aoc-ag251fz': norm('AOC AGON AG251FZ'), 'obinslab-anne-pro-2': norm('Anne Pro 2')}   # 2026-12-27: 이름만 다른 같은 제품을 합쳐 없어진 주소(색인돼 있던 것)
 GSTAT = {}  # (game, slot) -> (Counter(norm), total)
 ALLP = []
 PAGES_LIST = []

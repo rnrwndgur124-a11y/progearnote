@@ -8437,7 +8437,7 @@
   "succ": "ZOWIE G-SR-SE Rouge II"
  },
  "x-raypad-aqua-control": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-27",
   "facts": [
    [
     "프로세팅스 리뷰(2022-09-27, <b>5/5</b>)는 '중간 속도 패드'로 분류했습니다. 처음 움직일 때 마찰은 보통, 움직이는 동안의 마찰은 '낮은 쪽'이고, 표면은 조금 까끌하며, 폼은 촘촘하고 단단하다고 적었습니다. 박음질은 '거의 흠 없고 표면과 높이가 비슷하다', 상자에서 꺼내자마자 평평했다고 합니다(리뷰용 제품은 제조사가 무료로 제공).",
@@ -8465,8 +8465,8 @@
    ]
   ],
   "record": [
-   "'Aqua Control+'로 적힌 기록은 전체 [[AC]]명으로 CS [[AGC:cs]] · 발로란트 [[AGC:val]] · 에이펙스 [[AGC:apex]] · 레식 [[AGC:r6]]명입니다. 2021년 [[YC:2021]]명 · 2022년 [[YC:2022]]명 · 2023년 [[YC:2023]]명으로 대부분이 그 세 해이고, [[since]] 이후 확인은 [[C]]명(발로란트 독일 shiio·한국 BeYN·칠레 KNZY, 에이펙스 미국 Wait I am Trash·독일 xWinkler)입니다([[today]] 집계).",
-   "따로 'Plus'로 적힌 <a href='/gear/x-raypad-aqua-control-plus/'>Aqua Control Plus</a> 기록이 [[AC:X-raypad Aqua Control Plus]]명, <a href='/gear/x-raypad-aqua-control-ii/'>Aqua Control II</a>가 [[AC:X-raypad Aqua Control II]]명 있고, 이름에 Aqua Control이 들어간 엑스레이패드 기록은 모두 [[AC:~^xraypadaquacontrol]]명입니다. 최근 2년만 보면 계열 전체 [[C:~^xraypadaquacontrol]]명으로, 한때 많이 쓰이던 것에 비해 줄었습니다."
+   "'Aqua Control+'·'Aqua Control Plus'로 적힌 기록은 전체 [[AC]]명으로 CS [[AGC:cs]] · 발로란트 [[AGC:val]] · 에이펙스 [[AGC:apex]] · 레식 [[AGC:r6]]명입니다. 2021년 [[YC:2021]]명 · 2022년 [[YC:2022]]명 · 2023년 [[YC:2023]]명으로 대부분이 그 세 해이고, [[since]] 이후 확인은 [[C]]명(발로란트 독일 shiio·한국 BeYN·칠레 KNZY, 에이펙스 미국 Wait I am Trash·독일 xWinkler)입니다([[today]] 집계).",
+   "'+'와 'Plus'는 같은 이름이라(맥스게이밍 미국 상품명 'Aqua Control Plus', 제조사 번호 XPAD-AQP) 2026-12-27부터 한 제품으로 합쳐 셉니다(옛 'Plus' 주소는 이 페이지로 넘어옵니다). 판매처가 표면이 더 부드럽고 매끄럽다고 적은 <a href='/gear/x-raypad-aqua-control-white/'>흰색 판(+ White)</a>은 따로 두어 [[AC:X-raypad Aqua Control+ White]]명, <a href='/gear/x-raypad-aqua-control-ii/'>Aqua Control II</a>는 [[AC:X-raypad Aqua Control II]]명이고, 이름에 Aqua Control이 들어간 엑스레이패드 기록은 모두 [[AC:~^xraypadaquacontrol]]명입니다. 최근 2년만 보면 계열 전체 [[C:~^xraypadaquacontrol]]명으로, 한때 많이 쓰이던 것에 비해 줄었습니다."
   ],
   "skip": [
    "매끈한 표면을 좋아하면: 리뷰가 유일하게 꼽은 단점이 조금 까끌한 표면입니다.",
@@ -14695,6 +14695,139 @@
     "title": "Sony INZONE H9 wireless gaming headset review (Zak Storey)",
     "url": "https://www.techradar.com/computing/computer-gaming-accessories/sony-inzone-h9-wireless-gaming-headset-review",
     "date": "2024-04-05"
+   }
+  ]
+ },
+ "drunkdeer-g65": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "드렁크디어 공식 사양으로는 ANSI 배열 65% <b>유선 전용</b> 자석(마그네틱) 스위치 키보드입니다. 키가 눌렸다고 보는 깊이(작동점)를 <b>0.2~3.3mm</b>에서 0.1mm 단위로 정하고, 래피드 트리거(뗄 때 바로 끊기)는 0.1~3.3mm 범위입니다. 폴링 1,000Hz, 무게 580g, 311.5×102.3×41.9mm, 아래 케이스는 ABS(플라스틱)이고 스위치 핫스왑을 지원합니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "설정은 프로그램을 깔지 않고 브라우저로 여는 웹 드라이버(DrunkDeer Antler, 윈도·맥)에서 합니다. 일본 아키바 PC 핫라인(2024-01-16)은 이 점과 함께 <b>누를 때와 뗄 때 감도를 키마다 따로</b> 정할 수 있어 의도하지 않은 입력을 줄인다고 했고, 0.0mm로 두면 그 키만 래피드 트리거를 끌 수 있다고 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 리뷰는 발매가 16,500엔(리뷰 당시 약 17,000엔, 키캡 없는 판 약 16,000엔)을 들어 '래피드 트리거 키보드 가운데 가장 싼 가격대'라고 했고, 래피드 트리거 쪽 사양만 보면 고급 게이밍 키보드에 뒤지지 않는다고 평했습니다. 발로란트에서 켜고 써 보니 맞대결 성적이 나아졌다는 것은 리뷰어 한 사람의 체감입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "아쉬운 점도 같은 리뷰에 있습니다. 케이스가 수지라 고급스럽지 않고(대신 가볍다고 함), 키 재지정에서 Ctrl+C 같은 <b>조합 입력과 매크로를 넣을 수 없으며</b> Fn·Fn2 키는 바꿀 수 없습니다. 스위치는 RAESHA 제품인데 규격이 분명하지 않다고도 적었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "출처끼리 다른 숫자가 있습니다. 작동점 최대값은 공식 3.3mm, 아키바 리뷰와 키브파인더는 3.8mm입니다. 키브파인더는 케이스를 알루미늄, 핫스왑을 '아니오'로 적어 공식(ABS·핫스왑 지원)과 다르고, 공식 몰에는 따로 PVD 알루미늄 색상 판이 있습니다. 공식 몰 표시가는 키캡 없는 검정 기본판이 50.99달러였습니다(2026-12-27 확인, 할인 행사 표시 중).",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]명 가운데 osu! [[AGC:osu]]명·발로란트 [[AGC:val]]명·퀘이크 [[AGC:qk]]명입니다. [[since]] 이후 확인은 키보드 기록 [[N]]명 중 [[C]]명(발로란트 카자흐스탄 xexxar, osu! 러시아 killer2007)으로 아직 드문 키보드입니다([[today]] 집계).",
+   "퀘이크 Klyb 기록은 우리 데이터 날짜가 2019년 12월인데, 이 키보드를 다룬 위 리뷰는 2024년 1월이라 장비 칸만 나중에 바뀐 기록일 수 있습니다(아래 연도별 표는 최근 6년만 셉니다). 같은 회사 75% 배열 <a href='/gear/drunkdeer-a75/'>A75</a>는 [[since]] 이후 [[C:DrunkDeer A75]]명으로 G65보다 많이 쓰입니다."
+  ],
+  "skip": [
+   "무선으로 쓰고 싶다면: 공식 사양이 유선 한 가지입니다.",
+   "키 하나에 매크로나 단축키 조합을 넣어야 한다면: 아키바 리뷰 기준 조합 입력·매크로를 지정할 수 없습니다.",
+   "금속 케이스의 묵직한 느낌을 원한다면: 기본판 아래 케이스는 ABS이고, 리뷰도 수지 케이스를 아쉬운 점으로 꼽았습니다."
+  ],
+  "src": [
+   {
+    "outlet": "DrunkDeer(공식 몰)",
+    "title": "DrunkDeer G65 - Wired Actuation Distance Adjustable HE Magnetic Switch Gaming Keyboard",
+    "url": "https://drunkdeer.com/products/g65",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "AKIBA PC Hotline!(임프레스 워치, 佐藤岳大)",
+    "title": "割安なラピッドトリガー対応キーボード「DrunkDeer G65」は思いのほか高性能だった",
+    "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/1559984.html",
+    "date": "2024-01-16"
+   },
+   {
+    "outlet": "Keeb Finder(사양 모음)",
+    "title": "DrunkDeer G65",
+    "url": "https://keeb-finder.com/keyboards/drunkdeer-g65",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "logitech-g240": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "로지텍 G240은 두께 <b>1mm</b>짜리 얇은 천 패드입니다. 로지텍 지원 페이지 사양은 360×240mm·49g·'열처리한 검은 천'인데, 테크파워업 리뷰와 레짓리뷰(2014-05-23)는 크기를 <b>340×280mm</b>로 적었고 레짓리뷰는 무게를 약 90g으로 적었습니다. 출처끼리 달라 둘 다 적습니다.",
+    [
+     1,
+     3,
+     4
+    ]
+   ],
+   [
+    "로지텍 G 공식 페이지는 '적당한 표면 마찰'을 내세우고 200°C에서 열처리한 천과 밀리지 않는 고무 바닥을 소개합니다. 캐나다 공식 몰에서는 19.99달러, '재고 있음'으로 지금도 파는 제품입니다(2026-12-27 확인).",
+    [
+     2
+    ]
+   ],
+   [
+    "테크파워업 결론은 표면이 '벨벳처럼 매끄럽고 고르다'며 시험한 마우스 4개 모두 문제없이 인식됐고, 꺼내자마자 평평해지고 들고 다니기 좋다고 했습니다. 단점으로는 <b>크기가 하나뿐</b>이고, 테두리 박음질이 없고, 두꺼운 패드보다 덜 튼튼할 것 같고, 표면 로고가 볼록하다는 점을 들었습니다. 하늘색 고무 바닥은 '완전히 붙박이는 아니지만 괜찮다'는 평입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "레짓리뷰는 같은 회사 하드 패드 G440과 견줘 G240이 <b>마찰이 더 크고</b> 둘둘 말아 들고 다닐 수 있다고 했고, 크기는 '대형 게이밍 패드에 흔한 크기'로 봤습니다. 이 리뷰가 옮긴 특징 목록은 '낮은 DPI 조작을 위한 적당한 마찰'인데, 지금 공식 페이지 본문은 '높은 DPI 설정에서 적당한 저항이 도움이 된다'고 적어 설명이 엇갈립니다(같은 페이지 요약 문구는 '낮은 DPI 게임에 알맞다').",
+    [
+     2,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]명으로 레인보우 식스 시즈 [[AGC:r6]]명·에이펙스 [[AGC:apex]]명·CS [[AGC:cs]]명 등 여러 게임에 흩어져 있고, 한국 선수는 에이펙스 Aurora(2022년 기록) 1명입니다. [[since]] 이후 확인은 패드 기록 [[N]]명 중 [[C]]명(오버워치 캐나다 Noxious, 시즈 JayDog)입니다([[today]] 집계).",
+   "같은 회사 천 패드 <a href='/gear/logitech-g640/'>G640</a>은 같은 기간 [[C:Logitech G640]]명, 하드 패드 <a href='/gear/logitech-g440/'>G440</a>은 [[C:Logitech G440]]명입니다."
+  ],
+  "skip": [
+   "저감도로 팔 전체를 크게 쓰는 분: 크기가 한 가지뿐입니다. 더 넓은 같은 회사 천 패드는 <a href='/gear/logitech-g640/'>G640</a>을 보세요.",
+   "테두리가 닳는 게 신경 쓰이는 분: 테두리 박음질이 없고, 1mm라 두꺼운 패드보다 덜 튼튼할 것이라는 평이 있습니다.",
+   "매끈하게 빨리 미끄러지는 패드를 원하는 분: 공식 설명부터 '적당한 마찰'이고, 레짓리뷰도 하드 패드 G440보다 마찰이 크다고 했습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Logitech 지원(공식)",
+    "title": "Logitech G240 Cloth Gaming Mouse Pad Technical Specifications",
+    "url": "https://support.logi.com/hc/en-us/articles/360023308074-Logitech-G240-Cloth-Gaming-Mouse-Pad-Technical-Specifications",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "Logitech G(공식 캐나다 몰)",
+    "title": "G240 Cloth Gaming Mouse Pad",
+    "url": "https://www.logitechg.com/en-ca/products/gaming-mouse-pads/g240-cloth-gaming-mouse-pad.943-000783.html",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Logitech G240 Mouse Pad Review — Value and Conclusion",
+    "url": "https://techpowerup.com/review/logitech-g240/5.html",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "Legit Reviews(David Yee)",
+    "title": "Logitech G502 Proteus Core Gaming Mouse and G240 Cloth Gaming Mouse Pad Review",
+    "url": "https://www.legitreviews.com/logitech-g502-proteus-core-g240-cloth-review_141537/4",
+    "date": "2014-05-23"
    }
   ]
  }
