@@ -987,7 +987,8 @@ nav.m a{font-size:13px;padding:6px 10px}
 .hx-card{display:flex;flex-direction:column}.hx-card>a:first-child{position:relative;display:block;flex:1}.hx-card img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--ln);border-radius:8px;padding:12px}.hx-card i{color:#111;position:absolute;left:10px;top:8px;font-style:normal;font-weight:800;font-size:17px}
 .hx-card b{display:block;font-size:15px;line-height:1.35;margin:10px 0 3px;word-break:keep-all}.hx-card span{font-size:13.5px;color:var(--mut)}.hx-card strong{color:var(--tx)}
 .hx-card a.buy{margin-top:9px;justify-content:center;min-height:40px;border-radius:7px;font-size:13.5px;font-weight:700}.hx-card a.buy span{color:#fff}
-.hx-note{font-size:13.5px;color:var(--mut);margin:18px 0 0}.hx-note a{color:var(--tx);font-weight:700;white-space:nowrap}
+.hx-note{font-size:13.5px;color:var(--mut);margin:18px 0 0}.hx-who{display:block;font-size:13px;color:var(--mut);line-height:1.5;margin-top:2px}.hx-who strong{color:var(--tx)}.hx-who a{color:var(--mut);text-decoration:underline;text-underline-offset:2px;display:inline}.krline{margin:12px 0;font-size:15px;color:var(--mut)}.krline b{color:var(--tx);margin-right:6px}.krline a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}#krrank td:last-child a{text-decoration:underline;text-underline-offset:2px}
+.hx-note a{color:var(--tx);font-weight:700;white-space:nowrap}
 .hx-gs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 16px}.hx-g{display:block}.hx-gp{background:#fff;border-radius:8px;height:168px;display:grid;place-items:center;overflow:hidden}.hx-gp img{height:138px;width:80%;object-fit:contain;background:#fff;border-radius:10px}.hx-g span{display:block;font-size:13px;color:var(--mut);margin:11px 0 3px}.hx-g b{font-size:17px;line-height:1.42;word-break:keep-all}.hx-g:hover b{text-decoration:underline;text-underline-offset:4px}
 .hx-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:0 24px}.hx-games a{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid var(--ln);font-size:15px}.hx-games span{color:var(--mut);font-size:13.5px;font-variant-numeric:tabular-nums}.hx-games a:hover b,.hx-tools a:hover b{text-decoration:underline;text-underline-offset:4px}
 .hx-two{display:grid;grid-template-columns:1.5fr 1fr;gap:48px}.hx-tools a{display:block;padding:14px 0;border-bottom:1px solid var(--ln);font-size:15.5px}
@@ -1177,6 +1178,9 @@ def dedupe_buy(body):
         return m.group(0)
     return _BTN_RE.sub(f, body)
 
+KR_GAME_ORDER = ['valorant', 'overwatch', 'pubg', 'apexlegends', 'rainbowsix', 'counterstrike']   # 회장님 지시(2026-12-27): 국내에서 많이 하고 한국 선수가 많은 게임부터
+def kr_games(): return sorted(GAMES, key=lambda g: KR_GAME_ORDER.index(g) if g in KR_GAME_ORDER else 99)
+
 def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=False, more=True):
     body = dedupe_buy(body)
     canon = ORIGIN + path
@@ -1185,14 +1189,14 @@ def shell(title, desc, path, body, extra_head='', ld=None, keywords='', noindex=
     disc = f'<div class="disc"><div class="wrap">{DISCLOSURE}</div></div>' if ('class="buy' in body or 'class="cpc"' in body) else ''
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title><link rel="preconnect" href="https://ads-partners.coupang.com"><link rel="preconnect" href="https://thumbnail.coupangcdn.com"><meta name="theme-color" content="#0a0b0e">{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}"><meta name="theme-color" content="#000000">
+<title>{esc(title)}</title><link rel="preconnect" href="https://ads-partners.coupang.com"><link rel="preconnect" href="https://thumbnail.coupangcdn.com"><meta name="theme-color" content="#0a0b0e">{'<meta name="robots" content="noindex,follow">' if noindex else ''}<meta name="google-adsense-account" content="{ADSENSE_PUB}"><meta name="description" content="{esc(desc)}">{f'<meta name="keywords" content="{esc(keywords)}">' if keywords else ''}<link rel="canonical" href="{esc(canon)}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(canon)}"><meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:image" content="{ORIGIN}{ROOT}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{f'<meta name="naver-site-verification" content="{NAVER_VERIFY}">' if NAVER_VERIFY else ''}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-59Q7DFRHMS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-59Q7DFRHMS');document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[rel~=sponsored]');if(!a)return;var d='';try{{d=new URL(a.href).hostname}}catch(_){{}}gtag('event','affiliate_click',{{link_domain:d,item:(a.getAttribute('data-n')||a.closest('[data-n]')&&a.closest('[data-n]').getAttribute('data-n')||a.textContent||'').trim().slice(0,90),page_type:location.pathname.split('/')[1]||'home'}})}},true);</script>
 <link rel="icon" href="{ROOT}favicon.svg"><link rel="alternate" type="application/rss+xml" title="{SITE}" href="{ROOT}rss.xml"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="{ROOT}style.css?v=17">{extra_head}{ldj}</head><body>
-<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a></nav></div></header>
-<div class="subnav"><div class="wrap"><nav class="m">{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in GAMES)}<a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a><a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
+<link rel="stylesheet" href="{ROOT}style.css?v=18">{extra_head}{ldj}</head><body>
+<header class="top"><div class="wrap"><a class="logo" href="{ROOT}"><i>{LOGO_SVG}</i>프로장비<b>노트</b></a><a class="tsearch" href="{ROOT}#q">🔍 선수·물건 검색</a></div><div class="wrap"><nav class="ft"><a href="{ROOT}"{' class="on"' if path == ROOT else ''}>추천</a><a href="{ROOT}kr/"{on(ROOT+"kr/")}>한국 프로</a><a href="{ROOT}pro/streamer/"{on(ROOT+"pro/streamer/")}>국내 스트리머</a><a href="{ROOT}best/mouse/"{on(ROOT+"best/")}>게임 장비 랭킹</a><a href="{ROOT}pro/creator/"{on(ROOT+"pro/creator/")}>유튜버 장비</a><a href="{ROOT}pro/desk/"{on(ROOT+"pro/desk/")}>데스크 셋업</a><a href="{ROOT}chair/"{on(ROOT+"chair/")}>의자·책상</a><a href="{ROOT}pro/tech/"{on(ROOT+"pro/tech/")}>AI·VR 기기</a></nav></div></header>
+<div class="subnav"><div class="wrap"><nav class="m"><a href="{ROOT}lol/"{on(ROOT+'lol/')}>롤</a>{''.join(f'<a href="{ROOT}{GAME_SHORT[g]}/"{on(ROOT+GAME_SHORT[g]+"/")}>{NAV_NAME.get(g, GAMES[g])}</a>' for g in kr_games())}<a href="{ROOT}guide/mmorpg-gear-guide/"{on(ROOT+'guide/mmorpg')}>MMORPG</a><a href="{ROOT}guide/"{on(ROOT+'guide/')}>가이드</a><a href="{ROOT}chair/"{on(ROOT+'chair/')}>의자·책상</a><a href="{ROOT}match/"{on(ROOT+'match/')}>내 장비 찾기</a><a href="{ROOT}compare/"{on(ROOT+'compare/')}>장비 비교</a><a href="{ROOT}best/mouse/"{on(ROOT+'best/')}>장비 순위</a><a href="{ROOT}now/"{on(ROOT+'now/')}>최근 2년 순위</a><a href="{ROOT}trend/"{on(ROOT+'trend/')}>트렌드</a><a href="{ROOT}kr/"{on(ROOT+'kr/')}>한국 선수</a><a href="{ROOT}setup/"{on(ROOT+'setup/')}>해상도</a><a href="{ROOT}edpi/"{on(ROOT+'edpi/')}>프로 감도</a><a href="{ROOT}sens/"{on(ROOT+'sens/')}>감도 변환기</a></nav></div></div>
 {disc}
 {body}
 {'' if noindex else intro_html(path, INTRO_N)}
@@ -1580,7 +1584,7 @@ KR_NOTE = {'pubg': f" 한국 선수는 <a href='{ROOT}report/pubg-pro-gear-list/
 KR_DESC = {'pubg': ' 헤븐·살루트·피오·이노닉스 등 한국 선수 감도 비교표 연결.'}
 def game_page(gk, ps):
     g = GAMES[gk]
-    kr = sorted([p for p in ps if p['kr']], key=lambda p: p['id'].lower())
+    kr = sorted([p for p in ps if p['kr']], key=lambda p: (p['date'], p['id'].lower()), reverse=True)
     act = sorted([p for p in ps if not p['kr'] and p['status'].lower() == 'active'], key=lambda p: p['id'].lower())
     tot = len(ps)
     # 2026-12-24 21시(판매·정확성): 순위를 옛 기록까지 섞은 '페이지 있는 선수' 대신 최근 기록으로 센다(순위 페이지와 같은 기준). 최근 기록이 적은 게임은 3년까지 넓히고, 그래도 적으면 예전처럼.
@@ -1594,12 +1598,13 @@ def game_page(gk, ps):
     rk_links = ''.join(f"<a href='{ROOT}{GAME_SHORT[gk]}/{k}/'>{esc(sh_)} 프로 {l} 순위</a>" for k, l in SLOTS if gsp_ok(gk, k))
     rk_links = f"<div class='chips' style='margin-top:14px'>{rk_links}</div>" if rk_links else ''
     buy_top = now_used_sec(gk, [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드')], f"{esc(sh_)} 장비, 하나씩만 고른다면", '부위마다 가장 많이 쓰는 것부터 봤습니다.', rps, '순위는 아래 집계와 같고') if rps is not ps else ''
+    kr_top = f"<section class='sec' id='krtop'><div class='sec-h'><div><h2>한국 {esc(sh_)} 선수 장비</h2><p>최근 확인된 순 · 전체 {len(kr)}명</p></div><a class='more' href='{ROOT}kr/'>한국 프로 전체 →</a></div><div class='grid'>{''.join(pcard(p) for p in kr[:6])}</div></section>" if len(kr) >= 3 else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
 <p class="lead">{esc(g)} 프로 선수 {n_all}명의 장비 기록을 모아 마우스·키보드·마우스패드·헤드셋·모니터 순위를 냈습니다.{f' 한국 선수 {len(kr)}명은 따로 모았습니다.' if len(kr) >= 3 else ''}{KR_NOTE.get(gk, '')}{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
-<main class="wrap">{buy_top}<section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{rnote}</p></div></div><div class="rank">{rank_panels(rps, SLOTS[:3])}</div>
+<main class="wrap">{kr_top}{buy_top}<section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{rnote}</p></div></div><div class="rank">{rank_panels(rps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(rps, SLOTS[3:])}</div>{rk_links}</section>
-{game_guides(ps)}<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in kr)}</div></section>
+{game_guides(ps)}{f'<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명 · 최근 확인된 순</p></div></div><div class="grid">' + ''.join(pcard(p) for p in kr) + '</div></section>' if 0 < len(kr) and not kr_top else ''}{f'<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수 더 보기</h2><p>전체 {len(kr)}명</p></div></div><div class="grid">' + ''.join(pcard(p) for p in kr[6:]) + '</div></section>' if kr_top and len(kr) > 6 else ''}
 <section class="sec"><div class="sec-h"><div><h2>활동 중인 해외 선수</h2><p>{len(act)}명</p></div></div><div class="grid">{''.join(pcard(p) for p in act)}</div></section></main>"""
     path = f"{ROOT}{GAME_SHORT[gk]}/"
     write(path, shell(f"{GAME_SEARCH.get(gk, g)} 프로 장비 모음 — 마우스·키보드·패드 순위와 선수별 감도 ({SITE})", f"{g} 프로게이머 {n_all}명의 마우스·키보드·마우스패드·헤드셋·모니터 기록과 가장 많이 쓰는 장비 순위." + (f" 한국 선수 {len(kr)}명." if len(kr) >= 3 else '') + KR_DESC.get(gk, ''), path, body))
@@ -1730,7 +1735,8 @@ def home_guides():
 
 def home_reports(n=6):
     """첫 화면: 프로 기록을 직접 세어 쓴 최신 리포트(2026-12-23, 두 AI 공통 권고 '자체 리포트를 첫 화면에서 보이게')"""
-    ds = sorted(REPORTS, key=lambda d: d.get('date', ''), reverse=True)[:n]
+    _kr = lambda d: bool(re.search('한국|국내|LCK|배그|오버워치', d['title']))
+    ds = sorted(REPORTS, key=lambda d: d.get('date', ''), reverse=True); ds = ([d for d in ds if _kr(d)][:4] + [d for d in ds if not _kr(d)])[:n]   # 한국 독자용 글 먼저
     if not ds: return ''
     c = ''.join(f"<a class='gpost' href='{ROOT}report/{d['slug']}/'><span class='tagx'>데이터 리포트 · {esc(d.get('date', '')[5:].replace('-', '/'))}</span><b>{esc(d['title'])}</b></a>" for d in ds)
     return (f"<section class='sec' id='hxreports'><div class='sec-h'><div><h2>직접 세어 본 데이터 리포트</h2><p>프로 기록을 세어 쓴 리포트 {len(REPORTS)}편 · 집계 방법과 한계를 본문에 함께 적었습니다</p></div>"
@@ -1746,22 +1752,25 @@ def home(all_ps, pages):
     H_GUIDES = ''.join(f"<a class='gpost' href='{ROOT}guide/{g['slug']}/'><span class='tagx'>{esc(g['cat'])}</span><b>{esc(g['title'])}</b></a>" for g in GLIST_HOME[:6])
     _mc = gear_counts(all_ps, 'mouse'); HM_NAME, HM_V = _mc.most_common(1)[0]; HM_N = max(1, round(HM_V / sum(_mc.values()) * 10))
     HM_KO = (PRODUCT_KO.get(norm(HM_NAME), '').split(',')[0].strip() + ' (' + HM_NAME + ')') if PRODUCT_KO.get(norm(HM_NAME)) else HM_NAME
+    H_KR = f"<section class='sec' id='hxkr'><div class='sec-h'><div><h2>한국 프로</h2><p>최근 확인된 순</p></div><a class='more' href='{ROOT}kr/'>한국 선수 {len(kr)}명 →</a></div><div class='grid'>{''.join(pcard(p) for p in sorted(kr, key=lambda p: p['date'], reverse=True)[:8])}</div></section>"
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
-    body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>프로가 실제로 쓰는 장비,<br>출처와 날짜까지</h1>
-<p class="lead on">프로게이머 {tot:,}명과 유튜버·개발자의 장비를 모아 직접 셌습니다. 누가 언제 쓴 기록인지 함께 보여 드려요.</p>
+    _kn = kr_first.stat(sys.modules[__name__]); _KB = sys.modules[__name__]
+    body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>한국 프로·스트리머가<br>실제로 쓰는 장비</h1>
+<p class="lead on">최근 2년 안에 확인된 한국 프로 {_kn[1]}명과 국내 스트리머·유튜버 {_kn[2]}명의 장비를 먼저 보여 드립니다. 누가 언제 쓴 것인지 출처와 날짜를 함께 적었습니다. 해외 프로까지 합친 기록은 {tot:,}명입니다.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수나 장비 이름 (예: 스큐드, 지슈라2)" autocomplete="off" aria-label="선수·장비 검색"></div><div id="res"></div>
 <div class="hx-go"><a href="{ROOT}pad-finder/">내 감도에 맞는 마우스패드</a><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
-{home_hero_card()}</div></section>
+{kr_first.hero(_KB) or home_hero_card()}</div></section>
 <main class="wrap hx-w hx">
-{home_banners()}
-<section class="sec" id="hxtop"><div class="sec-h"><div><h2>요즘 프로가 쓰는 장비</h2></div><a class="more" href="{ROOT}now/">최근 2년 순위 →</a></div>{home_top_tabs()}</section>
+{kr_first.banners(_KB)}
+<section class="sec" id="hxtop"><div class="sec-h"><div><h2>한국 프로·스트리머가 쓰는 장비</h2></div><a class="more" href="{ROOT}kr/">한국 선수 전체 →</a></div>{kr_first.tabs(_KB)}</section>
+{kr_first.streamer_sec(_KB)}
+{H_KR}
 <section class="sec"><div class="sec-h"><div><h2>사기 전에 읽는 가이드</h2><p>프로 자료와 공식 스펙으로 직접 쓴 글</p></div><a class="more" href="{ROOT}guide/">가이드 전체 →</a></div>{home_guides()}</section>
 {home_reports()}
 {home_sens(all_ps, pages)}
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
-<section class="sec"><div class="sec-h"><div><h2>한국 프로</h2><p>최근 확인된 순</p></div><a class="more" href="{ROOT}kr/">한국 선수 {len(kr)}명 →</a></div><div class="grid">{''.join(pcard(p) for p in picks[:8])}</div></section>
-<section class="sec" id="games"><div class="sec-h"><div><h2>게임별로 보기</h2></div><a class="more" href="{ROOT}vs/">선수 1:1 비교 →</a></div><div class="hx-games">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/'><b>{esc(GAMES[g])}</b><span>{gcount[g]:,}명</span></a>" for g in GAMES)}</div></section>
+<section class="sec" id="games"><div class="sec-h"><div><h2>게임별로 보기</h2></div><a class="more" href="{ROOT}vs/">선수 1:1 비교 →</a></div><div class="hx-games"><a href='{ROOT}lol/'><b>리그 오브 레전드</b><span>LCK</span></a>{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/'><b>{esc(GAMES[g])}</b><span>{gcount[g]:,}명</span></a>" for g in kr_games())}</div></section>
 {PRO_HOME}
 <section class="sec"><div class="hx-two"><div><div class="sec-h"><div><h2>최근 바뀐 장비 기록</h2></div><a class="more" href="{ROOT}new/">전체 →</a></div>{H_FEED}</div><div><div class="sec-h"><div><h2>직접 해 보기</h2></div></div><div class="hx-tools"><a href="{ROOT}match/"><b>내 장비랑 같은 프로 찾기</b></a><a href="{ROOT}compare/"><b>인기 장비 1:1 비교</b></a><a href="{ROOT}sens/"><b>게임별 감도 변환기</b></a><a href="{ROOT}trend/"><b>해마다 바뀐 1위 장비</b></a><a href="{ROOT}quiz/"><b>장비 보고 프로 맞히기</b></a><a href="{ROOT}vote/"><b>이번 주 게이머 투표</b></a></div></div></div></section></main>
 <script>
@@ -1965,7 +1974,7 @@ def product_page(x, pages_set, all_ps):
     if _short: lead += f" 연도별로 보면 {esc(_short)}입니다." if not _short.endswith('없음') else f" 연도별로 보면 {esc(_short[:-2].rstrip())}가 없습니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
-<p class="lead">{lead}</p>{succ_card(nm, x)}
+<p class="lead">{lead}</p>{kr_first.gear_line(sys.modules[__name__], nm, k)}{succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div>{f"<div><b>{len(kr)}명</b>한국 선수</div>" if kr else f"<div><b>{len({p_['game'] for p_ in users})}개</b>쓰는 게임</div>"}</div></div>{img_for(nm, k, 'himg')}</div></div></section>
 <main class="wrap">{pfacts_html(x)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
@@ -2045,14 +2054,14 @@ def best_page(k, all_ps):
     _ld = f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 프로 {_t:,}명 가운데 {_rw[0][1]}명({_rw[0][2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} 1위입니다. 2위는 {slot_pick.kname(_B, _rw[1][0])}({_rw[1][1]}명)입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead on">{esc(_ld)} 예전 기록까지 모두 더하면 {tot:,}명입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{pair_buy.pad_section(sys.modules[__name__], all_ps) if k == 'pad' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
+<main class="wrap">{kr_first.rank_sec(sys.modules[__name__], k)}{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{pair_buy.pad_section(sys.modules[__name__], all_ps) if k == 'pad' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 게이밍 {l} 추천, 1위 {_k1} ({SITE})"
     desc = f"{_ld} 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
     write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", path)])], keywords=kw(SLOT_KW[k], f"프로게이머 {l} 순위, {l} 순위 {TODAY[:4]}, 프로 {l}", [prod_ko(n) for n, _ in top])))
     return path
 
-import slot_pick, pair_buy
+import slot_pick, pair_buy, kr_first
 def game_slot_page(gk, k, ps):
     g, l = GAMES[gk], SLOT_KO[k]; gs = GAME_SEARCH.get(gk, g); path = f"{ROOT}{GAME_SHORT[gk]}/{k}/"
     c = gear_counts(ps, k); tot = sum(1 for p in ps if k in p['gear'])
@@ -2079,7 +2088,7 @@ def game_slot_page(gk, k, ps):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / {l} 순위</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(gs)} 프로 {l} 순위</h1>
 <p class="lead on">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
-<main class="wrap">{slot_pick.section(_B, ps, k, gs, l)}{pair_buy.pad_section(_B, ps, gs) if k == 'pad' else ''}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
+<main class="wrap">{kr_first.rank_sec(_B, k, gk)}{slot_pick.section(_B, ps, k, gs, l)}{pair_buy.pad_section(_B, ps, gs) if k == 'pad' else ''}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{gs} 프로 {l} 순위·추천{" " + TODAY[:4] if _fresh else ""} — 1위 {_k1}{f" {_n1[2]:.0f}%" if _n1[2] >= 10 else ""} ({SITE})"
     desc = _lead + f" 많이 쓰는 것·값싼 것·요즘 늘고 있는 것으로 나눠 가격과 함께 보여 줍니다." 
