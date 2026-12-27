@@ -321,8 +321,8 @@ def pages(shell, write, root, origin):
             rel = ''.join(f"<a href='{root}{u}'>{esc(t)}</a>" for u, t in g['links'])
             body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}trend/'>장비 트렌드</a> › 데이터 리포트</div>"
                     f"<article class='guide'><h1>{esc(g['title'])}</h1><p class='mut'>데이터 리포트 · 프로장비노트 편집팀 · {g['date']}</p>{_early_buys(g['body'], g['buys'], root)}</article>"
-                    f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{''.join(item_card(x, root) for x in g['buys'])}</div></section>"
-                    f"<section class='sec'><div class='chips'>{rel}</div></section><section class='sec'>{NOTICE}</section></main>")
+                    + (f"<section class='sec'><div class='sec-h'><div><h2>이 글에서 다룬 제품 찾아보기</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{''.join(item_card(x, root) for x in g['buys'])}</div></section>" if g['buys'] else '')
+                    + f"<section class='sec'><div class='chips'>{rel}</div></section><section class='sec'>{NOTICE}</section></main>")
             ld = [{"@context": "https://schema.org", "@type": "Article", "headline": g['title'], "description": g['desc'], "datePublished": g['date'] + "T09:00:00+09:00",
                    "author": {"@type": "Organization", "name": "프로장비노트 편집팀", "url": f"{origin}{root}about/"}, "mainEntityOfPage": origin + path, "image": origin + root + "og.png"}]
             write(path, shell(f"{g['title']} | 프로장비노트", g['desc'], path, body, ld=ld, keywords=g.get('kw', '')))
