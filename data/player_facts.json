@@ -10145,5 +10145,140 @@
     "date": "2019-08-13"
    }
   ]
+ },
+ "overwatch:anamo": {
+  "checked": "2026-12-28",
+  "facts": [
+   [
+    "<b>메인 서포트</b>로, 오버워치 리그 첫 세 시즌(2018~2020)을 <b>뉴욕 엑셀시어(NYXL)</b>에서 뛰었습니다. Upcomer는 그가 Ark가 떠난 자리를 메운 선수였고, 2시즌에는 출전이 자주 바뀌었으며 3시즌에 출전 시간이 많았다고 적었습니다. 리그 전에는 Mighty AOD·Ardeont에서 뛰었습니다(이스포츠 차트 팀 기록).",
+    [
+     2,
+     3,
+     5
+    ]
+   ],
+   [
+    "상금 기록 사이트에는 20개 대회 <b>181,047.60달러</b>가 있고, 그중 NYXL 시절이 146,010.11달러입니다. 가장 큰 것은 2019년 9월 29일 시즌 2 플레이오프 3위(50,000달러), 그다음이 2018년 6월 17일 <b>첫 시즌 정규 시즌 1위</b>(33,333.33달러)입니다. 첫 시즌 플레이오프는 3~4위였습니다. 2018년 11월 3일 <b>오버워치 월드컵 2018 우승</b>(한국 대표)도 있습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "ESTNN(2020년 11월 18일)은 NYXL이 Anamo·Libero·Saebyeolbe와 헤어진다고 전하며 '리그 첫 시즌과 월드컵 2018 우승, 2019·2020 플레이오프 3위'를 경력으로 꼽았습니다. 상금 기록으로 보면 첫 시즌의 1위는 정규 시즌이고 플레이오프 우승은 아닙니다. 같은 기사는 그의 이름이 한국어 '아무도 나를 모른다'에서 왔다고 적었습니다.",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "2020년 11월 30일 Saebyeolbe와 함께 <b>서울 다이너스티</b>에 입단했고(Upcomer), 서울은 그의 기량과 유연함이 2021 시즌 팀에 필요하다고 밝혔습니다(GGRecon). 서울이 2022년 팀을 다시 꾸리면서 빠졌고, <b>플로리다 메이헴</b>이 2022 시즌 메인 서포트로 영입했습니다(Dot Esports). 상금 기록의 마지막 대회는 2022년 11월 4일 오버워치 리그 2022 플레이오프 7~8위이고, 이스포츠 차트에는 지금 소속팀이 없습니다.",
+    [
+     2,
+     3,
+     5,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 감도 기록 날짜는 <b>2020년 9월 13일</b>로, NYXL 마지막 시즌(2020 아시아 플레이오프 3위 날)과 같은 날입니다. 서울·플로리다 시절 값은 기록에 없습니다.",
+   "DPI 1000 · 감도 5.2, eDPI 5200은 <b>화면 한 바퀴에 약 27cm</b>로 빠른 편입니다. 감도 기록이 있는 오버워치 프로 [[E:n:a]]명 중 이보다 빠른 사람은 [[E:fast:a:5200]]명, 한국 프로 [[E:n:ka]]명 중에서는 [[E:fast:ka:5200]]명입니다. <b>장점으로 볼 수 있는 점:</b> 메인 서포트는 뒤에서 아군과 적을 번갈아 봐야 해서 손목만으로 시선을 크게 돌릴 수 있는 감도가 편합니다. <b>단점으로 볼 수 있는 점:</b> 아나 저격처럼 멀리 있는 작은 대상을 맞힐 때는 손떨림이 크게 드러나므로, 지금 감도가 이보다 많이 느리다면 한 번에 따라가지 말고 조금씩 올려 보는 편이 안전합니다.",
+   "마우스 <a href='/gear/logitech-g403/'>로지텍 G403</a>은 오버워치 전체 기간 [[@mouse:AGC:ow:Logitech G403]]명, 키보드 로지텍 G610은 [[@keyboard:AGC:ow:Logitech G610]]명이 적었습니다. 이 장비 기록에는 날짜가 없어 어느 팀 시절인지 알 수 없습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ESTNN",
+    "title": "Overwatch League: NYXL Releases Three Players Out Of Four",
+    "url": "https://estnn.com/overwatch-league-nyxl-releases-three-players-out-of-four",
+    "date": "2020-11-18"
+   },
+   {
+    "outlet": "Upcomer",
+    "title": "Saebyeolbe and Anamo sign to Seoul Dynasty",
+    "url": "https://upcomer.com/saebyeolbe-and-anamo-sign-to-seoul-dynasty",
+    "date": "2020-11-30"
+   },
+   {
+    "outlet": "GGRecon",
+    "title": "Saebyeolbe And Anamo Join The Seoul Dynasty",
+    "url": "https://www.ggrecon.com/articles/saebyeolbe-and-anamo-join-the-seoul-dynasty",
+    "date": "2026-12-28 열람"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Jeong \"ANAMO\" Tae-seong - Overwatch 2 Player",
+    "url": "https://www.esportsearnings.com/players/42667-anamo-jeong-tae-seong/results-by-prize",
+    "date": "2026-12-28 열람"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Florida Mayhem signs main support Anamo",
+    "url": "https://vip-develop.dotesports.com/overwatch/news/florida-mayhem-signs-main-support-anamo",
+    "date": "2026-12-28 열람"
+   }
+  ]
+ },
+ "overwatch:lastro": {
+  "checked": "2026-12-28",
+  "facts": [
+   [
+    "<b>플렉스 서포트</b>로, 젠야타·아나로 알려졌습니다(Upcomer·Dot Esports). 한국 컨텐더스 World Game Star H2·StormQuake를 거쳐(StormQuake에서 트라이얼 통과·시즌 3위) 북미 컨텐더스 Skyfoxes에서 4강·8강을 겪은 뒤 2020년 <b>LA 발리언트</b>로 오버워치 리그에 올라왔습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "2020년 발리언트의 유일한 플렉스 서포트였고, 5월 멜레 토너먼트 4강에서 그해 우승팀 샌프란시스코 쇼크에 졌습니다. 경기 중 채팅의 부적절한 표현으로 벌금을 받은 일도 Upcomer가 적었습니다. Dot Esports는 그해 그를 '리그에서 손꼽히게 잘한 플렉스 서포트'로 평가했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "발리언트가 중국으로 옮기며 로스터를 정리할 때 빠졌고, Team CC.KR에서 잠깐 뛴 뒤 <b>2021년 2월 11일 토론토 디파이언트</b>에 입단했습니다(Upcomer). 2021년 토론토에서는 주전으로 뛰었지만 팀 성적이 나빠 시즌 뒤 거의 모든 선수가 빠졌고, 2022 시즌에는 <b>휴스턴 아웃로즈</b>에 들어갔습니다(Dot Esports).",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "이스포츠 차트는 상금 합계를 96,613달러로, 팀 기록을 휴스턴(2021-11~2022-12) 다음 LA 글래디에이터즈(2022-12~2023-07), The Great Showmen(2024-04, 20일)으로 적었고 지금 소속팀은 없다고 표시합니다. 우리 기록(리퀴피디아)은 '은퇴'로 적혀 있지만 이번에 연 기사에서는 은퇴 발표를 확인하지 못했습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "아래 감도 기록은 <b>2021년</b> 값으로, 토론토 디파이언트에서 주전으로 뛴 해입니다(그해 11월 휴스턴으로 옮겼으므로 정확히 어느 팀 시절인지는 날짜만으로 알 수 없습니다).",
+   "DPI 800 · 감도 3.5, eDPI 2800은 <b>화면 한 바퀴에 약 50cm</b>로 느린 편입니다. 감도 기록이 있는 오버워치 프로 [[E:n:a]]명 중 이보다 느린 사람은 [[E:slow:a:2800]]명, 한국 프로 [[E:n:ka]]명 중에서는 [[E:slow:ka:2800]]명입니다. <b>장점으로 볼 수 있는 점:</b> 젠야타 구슬처럼 투사체를 멀리 꾸준히 맞혀야 하는 영웅에 팔로 크게 조준하는 감도가 잘 맞습니다. <b>단점으로 볼 수 있는 점:</b> 뒤에서 달려드는 적을 돌아볼 때 패드를 넓게 써야 하므로, 이 값을 따라 하려면 큰 패드가 필요합니다.",
+   "마우스 Finalmouse Starlight-12 Ares는 우리 전체 기록에서 이 선수 한 명뿐인 드문 제품이고, 키보드 Varmilo VA87M은 전체 [[@keyboard:AC:Varmilo VA87M]]명이 적었지만 오버워치에서는 이 선수뿐입니다. 패드 <a href='/gear/logitech-g640/'>로지텍 G640</a>은 오버워치 [[@pad:AGC:ow:Logitech G640]]명, 헤드셋 젠하이저 GAME ZERO는 [[@headset:AGC:ow:Sennheiser GAME ZERO]]명이 적은 흔한 구성입니다(장비 기록은 날짜 없음)."
+  ],
+  "src": [
+   {
+    "outlet": "Upcomer",
+    "title": "Lastro the Toronto Defiant",
+    "url": "https://upcomer.com/lastro-the-toronto-defiant/",
+    "date": "2021-02-11"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Lastro joins Toronto Defiant",
+    "url": "https://vip-develop.dotesports.com/?p=358431",
+    "date": "2026-12-28 열람"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Houston Outlaws signs flex support Lastro",
+    "url": "https://vip-develop.dotesports.com/?p=486210",
+    "date": "2026-12-28 열람"
+   },
+   {
+    "outlet": "Esports Charts",
+    "title": "Lastro",
+    "url": "https://escharts.com/players/lastro",
+    "date": "2026-12-28 열람"
+   }
+  ]
  }
 }

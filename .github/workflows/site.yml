@@ -33,6 +33,9 @@ jobs:
           fi
       - name: 사이트 만들기
         run: python build.py _site
+      - name: 손글 숫자 점검(실패해도 배포는 계속, 경고만 기록)
+        continue-on-error: true   # 2026-12-28: 손글 표시 계산·새 손 숫자 회귀 검사. 결과는 Actions 기록의 경고로 남는다
+        run: python tools/facts_check.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

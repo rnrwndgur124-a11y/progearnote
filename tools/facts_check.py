@@ -1,7 +1,7 @@
 """손글 분석(data/product_facts.json) record 점검(2026-12-24 다시 씀). 사용: python3 tools/facts_check.py
 1) [[...]] 표시마다 이름이 우리 기록에 실제로 있는지(없으면 0으로 찍혀 틀린 문장이 됨) 2) 표시 없이 손으로 적은 큰 숫자(분모처럼 보이는 'N명 중')가 남았는지.
 숫자는 facts_stats.py 가 빌드 때 사이트 기준(build.gear_counts · recent.split · 10명 미만 게임 제외)으로 채운다."""
-import json, os, re, sys
+import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from facts_env import B, BY_SLUG
 import facts_stats as F
@@ -87,5 +87,18 @@ for src, d_, part in ((pf, 'player', 'take'), (d, 'product', 'record')):
 print('손 숫자 경고(표시로 옮길 후보)', len(warn))
 if '-v' in sys.argv:
     for w in warn: print('  ', w)
+# 회귀 검사(2026-12-28 04시, ChatGPT 권고 '회귀 테스트'): 기준 목록(tools/facts_warn_base.txt)에 없던 손 숫자가 새로 생기면 이름을 찍는다.
+# 손글을 새로 쓸 때 숫자를 표시 없이 적으면 여기서 바로 보인다. 기준을 다시 잡을 때만 --base 로 덮어쓴다(늘어난 걸 확인한 뒤).
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'facts_warn_base.txt')
+if '--base' in sys.argv:
+    open(BASE, 'w', encoding='utf-8').write('\n'.join(sorted(warn)) + '\n'); print('기준 저장', len(warn))
+elif os.path.exists(BASE):
+    old = collections.Counter(l for l in open(BASE, encoding='utf-8').read().splitlines() if l)
+    newc = collections.Counter(warn) - old
+    if newc:
+        print(f'::warning::새 손 숫자 {sum(newc.values())}곳(기준 {sum(old.values())}곳에 없던 것) — 표시로 바꾸거나 확인 날짜를 붙일 것')
+        for w in sorted(newc): print('   +', w)
+    else:
+        print('회귀 검사: 새 손 숫자 0곳')
 print('문제', bad)
 sys.exit(1 if bad else 0)

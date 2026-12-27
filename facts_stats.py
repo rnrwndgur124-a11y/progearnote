@@ -13,6 +13,7 @@
   [[AGN:g]] [[AGC:g]] [[AGC:g:Name]] 전체 기간 그 게임 안
   [[AR]] [[AGR:g]] [[AGP:g]]           전체 기간 순위·게임 안 비율
   [[KGN:g]] [[KGC:g:Name]]             최근 2년 그 게임 한국 선수(kr) 안에서만 — 기록 수·제품 수(2026-12-27 21시)
+  [[KN]] [[KC]] [[KC:Name]]           최근 2년 한국 선수 — 모든 게임(2026-12-28 04시)
   [[KAN]] [[KAC]] [[KAC:Name]] [[KAGN:g]] [[KAGC:g:Name]]   전체 기간 한국 선수 — 모든 게임 / 그 게임(2026-12-28 02시: '한국 선수 기록 39명' 같은 손 숫자를 없애려고)
   [[GYN:g:2024]] [[GYC:g:2024]] [[GYC:g:2024:Name]] [[GYP:g:2024]]  그 게임 그해(장비 날짜) 기록 수·제품 수·비율(%) (2026-12-28 02시)
   [[YN:2026]] [[YC:2026]]              그해 그 부위가 확인된 프로 수 · 그중 이 제품 수
@@ -86,7 +87,7 @@ def value(B, x, tok):
     elif op in ('Y', 'YN', 'YC'):
         rest = a[2:]
     else:
-        rest = a[1:] if op != 'N' else []
+        rest = a[1:] if op not in ('N', 'KN') else []
     name = ':'.join(rest) if rest else x['name']
     me = B.norm(name)
     def pick(rows):
@@ -114,9 +115,9 @@ def value(B, x, tok):
         base = [p for p in base if p.get('kr')]
     n, rows, rk = _count(B, (alltime, game, slot) + (('kr',) if kr else ()), base, slot)
     v = pick(rows)
-    if op in ('N', 'GN', 'AN', 'AGN', 'KGN', 'KAN', 'KAGN'):
+    if op in ('N', 'GN', 'AN', 'AGN', 'KN', 'KGN', 'KAN', 'KAGN'):
         return f"{n:,}"
-    if op in ('C', 'GC', 'AC', 'AGC', 'KGC', 'KAC', 'KAGC'):
+    if op in ('C', 'GC', 'AC', 'AGC', 'KC', 'KGC', 'KAC', 'KAGC'):
         return f"{v:,}"
     if op in ('P', 'GP', 'AP', 'AGP'):
         return f"{v / n * 100:.1f}" if n else '0'
