@@ -717,6 +717,7 @@ DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose Qui
 UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
                                  'ZOWIE XL2411K',   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
                                  'HyperX FURY S',
+                                 'Lethal Gaming Gear Saturn',   # 2026-12-27 17시: 일반판(스탠다드). 영국 판매점 전 크기 품절, 쿠팡 검색 첫 결과는 다른 제품(LGG 주피터 프로) — 같은 상품 확인 전 버튼 없음
                                  'Logitech G713')}   # 2026-12-26 21시: 쿠팡 상품명이 '무선 게이밍 키보드'(G713 은 유선, 무선판은 G715) — 같은 상품인지 확인될 때까지 보류(ChatGPT 권고)   # 2026-12-26 21시: 쿠팡 카드 97,390원('Speed Pro L' = 스피드 에디션)·78,500원(크기 표기 없음) — 리뷰의 2018년 미국 값(XL 29.99달러)의 2배가 넘고 판·크기를 확인 못 함
 DISCONTINUED |= UNVERIFIED   # XL2546(K 없는 원판): 조위 호주 공식 비교표 'Discontinued'·B&H 판매 종료(2026-12-23 확인)   # 단종품: 구매 버튼을 달지 않는다
 

@@ -14830,5 +14830,385 @@
     "date": "2014-05-23"
    }
   ]
+ },
+ "samsung-odyssey-g40b": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "오디세이 G40B는 삼성의 25인치 FHD <b>IPS</b> 게이밍 모니터입니다. 삼성 캐나다 공식 사양(LS25BG402ENXGO)은 최대 240Hz·1ms(GTG), FreeSync Premium과 G-Sync 호환, HDR10, 밝기 400nit·명암 1,000:1입니다. 스탠드는 높이 120mm, 틸트 -3~+22°, 좌우 회전 ±15°, 세로 회전(피벗) ±92°까지 조절됩니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "랩탑미디어 리뷰(2023-11-15)가 가장 높이 산 점은 스탠드로, '게이밍 모니터에서 본 것 중 가장 많이 조절된다'고 했습니다. 색은 기본 상태 색 오차(dE) 4.0이 리뷰어 프로필을 넣자 1.4로 줄었다며 디자인 작업에도 맞다고 봤습니다. 다만 sRGB 범위는 본문에 100%, 그림 설명에 99.4%로 같은 리뷰 안에서도 숫자가 다릅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "단점으로는 <b>할인하지 않으면 비싸다</b>(정가 349.99달러)는 점과, 윈도에서 모니터 설정을 바꾸는 앱이 없다는 점을 들었습니다. 이 리뷰에는 응답 속도 측정이 없고, 독자 댓글도 그 점을 지적했습니다. 우리가 연 자료로는 잔상·오버드라이브 품질을 말할 수 없습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "2026년 11~12월에 연 영국·캐나다 삼성 공식 몰 페이지는 둘 다 '품절(Out of Stock)'로 표시됐고, 단종이라는 말은 없었습니다. 뉴질랜드 공식 몰에는 DP 300Hz·HDMI 240Hz인 G40H가 올라와 있지만 삼성은 이를 G40B의 후속이라고 적지 않았습니다.",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 G40B 표기는 전체 [[AC]]명이고 그중 [[C]]명이 [[since]] 이후 기록입니다. 로켓 리그 [[AGC:rl]]명, 에이펙스·시즈·더 파이널스가 1명씩이며 한국 선수는 없습니다. 최근 2년 모니터가 확인된 프로 [[N]]명 가운데 [[P]]%라 아직 드문 선택입니다([[today]] 집계).",
+   "모델명 없이 'Odyssey G4'로만 적힌 기록은 <a href='/gear/samsung-odyssey-g4/'>오디세이 G4</a> 페이지에서 따로 세며 같은 기간 [[C:Samsung Odyssey G4]]명입니다. 같은 240Hz급에서 가장 많이 쓰이는 <a href='/gear/zowie-xl2546k/'>조위 XL2546K</a>는 [[C:ZOWIE XL2546K]]명입니다."
+  ],
+  "skip": [
+   "잔상(응답 속도)을 가장 따지는 분: 우리가 연 리뷰에는 응답 속도 측정이 없습니다. 측정 자료를 따로 확인하고 고르세요.",
+   "모니터 설정을 PC에서 바꾸고 싶은 분: 리뷰가 운영체제용 조절 앱이 없다는 점을 단점으로 꼽았습니다.",
+   "정가에 사려는 분: 리뷰는 할인하지 않을 때 비싸다고 봤고, 해외 공식 몰은 품절 표시였습니다. 판매처 가격과 모델명(G40B·G40H)을 먼저 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "Samsung 캐나다(공식)",
+    "title": "25\" FHD monitor with IPS panel, 240Hz refresh rate and 1ms response time G4 Odyssey (LS25BG402ENXGO)",
+    "url": "https://www.samsung.com/ca/monitors/gaming/odyssey-g4-g40b-25-inch-ls25bg402enxgo",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "LaptopMedia(Severin Kolakov)",
+    "title": "Samsung Odyssey G4 25BG400 quick review – A breath of fresh air",
+    "url": "https://laptopmedia.com/review/samsung-odyssey-g4-25bg400-quick-review-a-breath-of-fresh-air/",
+    "date": "2023-11-15"
+   },
+   {
+    "outlet": "LaptopMedia(2쪽 결론)",
+    "title": "Samsung Odyssey G4 25BG400 quick review — Verdict",
+    "url": "https://laptopmedia.com/review/samsung-odyssey-g4-25bg400-quick-review-a-breath-of-fresh-air/p2/",
+    "date": "2023-11-15"
+   },
+   {
+    "outlet": "Samsung 영국(공식)",
+    "title": "25\" G40B 240Hz Odyssey Gaming Monitor (LS25BG400EUXXU)",
+    "url": "https://www.samsung.com/uk/monitors/gaming/odyssey-g4-g40b-25-inch-ls25bg400euxxu/",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "aoc-25g3zm": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "AOC 25G3ZM은 24.5인치 FHD <b>VA 패널</b>에 240Hz를 단 보급형 게이밍 모니터입니다. AOC 영국 공식 사양은 1ms(GtG)·0.5ms(MPRT), 정적 명암 3000:1, 밝기 300cd/m², 48~240Hz 적응형 동기화(FreeSync Premium)입니다. 스탠드는 높이 130mm·틸트 -5~23°·좌우 ±30°에 세로 회전까지 되고, 보증은 3년입니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "VA라 명암이 강점입니다. 트러스티드 리뷰는 명암비를 <b>4,000:1 가까이</b>(검은색 0.08cd/m²)로 쟀고 sRGB 99.7%·색 오차 1.5로 색 정확도도 좋게 봤습니다. 그러나 단점 첫 줄은 '일부 잔상이 보인다'였고, USB 포트가 없고 더 밝았으면 좋겠고 HDMI·DP가 최신 규격이 아니라는 점도 들었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "같은 리뷰의 오버드라이브 4단계 평가는 이렇습니다. Weak는 효과가 거의 없고, Medium이 일반 게임용 추천이지만 잔상이 조금 남고, Strong은 잔상을 줄이는 대신 반대 방향 잔상(역잔상)이 생기며, Boost는 Strong보다 조금 낫지만 밝기를 크게 제한합니다. 잔상 감소 백라이트(MBR)는 20단계인데 높이면 최대 밝기가 40cd/m²까지 떨어진다고 했습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "크리에이티브 블록(2022-11-22, Ian Evenden)은 빠르고 게임 기능이 많다는 점을 좋게, 기본에 충실한 구성·HDR 없음·평범한 색 반응을 아쉽게 봤습니다. 결론은 '값에 맞는 괜찮은 모니터지만 240Hz를 쓰지 않을 거면 더 싼 걸 찾아도 된다'입니다. 출시 무렵 값은 매체마다 179~190파운드로 적혀 있고, 지금 AOC 영국 몰은 149.97파운드부터로 표시합니다.",
+    [
+     1,
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "전체 [[AC]]명 가운데 로켓 리그가 [[AGC:rl]]명, 발로란트가 [[AGC:val]]명입니다. [[since]] 이후 확인은 [[C]]명(발로란트 6clarity, CS zeak, 시즈 rxy)이고 한국 선수 기록은 없습니다. 모니터 기록 비율은 2025년 [[Y:2025]]%, 2026년 [[Y:2026]]%입니다([[today]] 집계).",
+   "같은 기간 240Hz급에서 많이 쓰이는 <a href='/gear/zowie-xl2546k/'>조위 XL2546K</a>는 [[C:ZOWIE XL2546K]]명, <a href='/gear/asus-tuf-gaming-vg259qm/'>ASUS VG259QM</a>은 [[C:ASUS VG259QM]]명이라 25G3ZM은 프로 사이에서는 소수 선택입니다."
+  ],
+  "skip": [
+   "빠른 장면의 잔상에 예민한 분: 리뷰가 단점 첫 줄로 잔상을 꼽았고, 잔상을 줄이는 Strong 단계에서는 역잔상이 생긴다고 했습니다.",
+   "밝은 방에서 잔상 감소 모드(MBR)를 쓰려는 분: MBR을 높이면 최대 밝기가 40cd/m²까지 떨어진다고 합니다.",
+   "모니터에 USB 허브가 필요한 분: USB 포트가 없습니다."
+  ],
+  "src": [
+   {
+    "outlet": "PC Monitors",
+    "title": "AOC 25G3ZM – 240Hz Full HD VA model",
+    "url": "https://pcmonitors.info/reviews/aoc-25g3zm/",
+    "date": "2022-10-18"
+   },
+   {
+    "outlet": "Trusted Reviews",
+    "title": "AOC Gaming 25G3ZM/BK Review",
+    "url": "https://www.trustedreviews.com/reviews/aoc-gaming-25g3zmbk",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "Creative Bloq(Ian Evenden)",
+    "title": "AOC Gaming 25G3ZM/BK review: gaming thrills without the frills",
+    "url": "https://www.creativebloq.com/reviews/aoc-gaming-25g3zmbk",
+    "date": "2022-11-22"
+   },
+   {
+    "outlet": "AOC 영국(공식)",
+    "title": "Monitor 25G3ZM/BK",
+    "url": "https://aoc.com/uk/gaming/products/monitors/25g3zm",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "asus-vg249qm1a": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "ASUS TUF Gaming VG249QM1A는 23.8인치 FHD <b>Fast IPS</b> 모니터입니다. ASUS 공식 페이지는 주사율을 '오버클럭 가능한 270Hz'로, 응답 속도를 1ms(GTG)로 적었고, 잔상 감소 기능 ELMB, G-SYNC 호환·FreeSync Premium, sRGB 99%를 내세웁니다. 단자는 HDMI 2.0 두 개와 DP 1.2입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2022년 6월 구루3D 소식(6월 8일)은 이 모델을 '오버클럭으로 주사율을 270Hz까지 올리는 23.8인치 모니터'로 소개했고, 밝기 350cd/m²·명암 1,000:1·무게 4.2kg을 옮겼습니다. 같은 달 PC 모니터스 글(6월 18일)은 값을 약 250달러로 적고, 1ms 응답 속도는 '주의해서 볼 숫자'라고 했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "<b>스탠드 정보가 출처마다 다릅니다.</b> ASUS 공식 페이지는 틸트 +25~-5°, 좌우 ±90°, 높이 0~120mm, 세로 회전까지 된다고 적었지만, PC 모니터스는 '틸트만' 된다고 했고 구루3D는 틸트 범위를 -5~20°로 적었습니다. 지역·판에 따라 스탠드가 다를 수 있으니 판매 페이지 사양을 꼭 보세요.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "PC 모니터스는 ELMB를 '적응형 동기화 대신 쓸 수 있는 깜빡임 백라이트 모드'로 설명해, 둘을 함께 켜는 기능으로 소개하지 않았습니다. 우리가 연 세 글은 모두 사양 소개라 잔상·오버드라이브를 실제로 잰 결과는 찾지 못했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 [[AC]]명이 발로란트·CS·시즈·로켓 리그에 1명씩 흩어져 있고, [[since]] 이후 확인은 [[C]]명(발로란트 yaggert, CS sosya, 시즈 x_kHaLiL)입니다. 한국 선수 기록은 없습니다([[today]] 집계).",
+   "이름이 비슷한 <a href='/gear/asus-tuf-gaming-vg259qm/'>VG259QM</a>은 다른 모델로, 같은 기간 [[C:ASUS VG259QM]]명이 써 훨씬 많습니다. 두 모델 기록이 섞이지 않게 따로 셉니다."
+  ],
+  "skip": [
+   "높이 조절이 꼭 필요한 분: 공식 페이지와 다른 매체의 스탠드 설명이 다릅니다. 사려는 판매 페이지에 높이 조절이 적혀 있는지 먼저 확인하세요.",
+   "실측 리뷰를 보고 고르고 싶은 분: 우리가 확인한 자료는 사양 소개뿐이라 잔상 품질은 알 수 없습니다.",
+   "24.5~25인치에 익숙한 분: 이 모델은 23.8인치라 화면이 조금 작습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ASUS(공식)",
+    "title": "TUF Gaming VG249QM1A",
+    "url": "https://asus.com/us/displays-desktops/monitors/gaming/tuf-gaming-vg249qm1a",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "PC Monitors",
+    "title": "ASUS VG249QM1A – 270Hz Full HD IPS",
+    "url": "https://pcmonitors.info/asus/asus-vg249qm1a-270hz-full-hd-ips/",
+    "date": "2022-06-18"
+   },
+   {
+    "outlet": "Guru3D(Hilbert Hagedoorn)",
+    "title": "ASUS TUF Gaming VG249QM1A is a fast IPS gaming LCD, gets a refresh rate of 270Hz",
+    "url": "https://www.guru3d.com/news-story/asus-tuf-gaming-vg249qm1a-is-a-fast-ips-gaming-lcd-gets-a-refresh-rate-of-270hz.html",
+    "date": "2022-06-08"
+   }
+  ]
+ },
+ "zowie-s2": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "조위 공식 페이지는 S2를 '대칭형 오른손용, 짧은 설계'인 S 시리즈의 작은 크기로 소개합니다. 무게 82g(케이블 제외), 3360 센서, DPI 400/800/1600/3200, 폴링 125/500/1000Hz, 고무 케이블, 16단 휠입니다. S 시리즈는 손바닥·클로·앞쪽을 든 그립을 위한 모양이라고 적혀 있습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "테크파워업 S2 Black 리뷰는 크기를 122×64×38mm로 적고 '흠잡을 데 없는 센서', 튼튼한 만듦새, 좋은 버튼 감촉, 각진 케이블 출구, 바닥 스위치로 폴링을 바꾸는 점을 장점으로 꼽았습니다. 손바닥·클로·핑거팁 모두에 맞는 '무난한 대칭'이라는 평이고, 리뷰 당시 값은 69.99달러였습니다. 조위는 '오른손용'이라 하고 리뷰는 '양손용(옆 버튼은 왼쪽만)'이라 적어 표현이 다릅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "단점은 <b>휠이 좋지 않다</b>는 것, 무게가 무거운 편이라는 것, 값이 비싼 편이라는 것입니다. 무게는 사양표 82g, 결론 본문 '약 85g'으로 같은 리뷰 안에서도 다르게 적혀 있습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "후속 S2-C는 69g으로 13g 가볍고, 고무 대신 파라코드 케이블, 16단 대신 24단 휠, 클릭 반응 Fast/Normal 선택이 들어갔습니다. 센서·DPI·폴링과 크기 분류(Small)는 같습니다. S 시리즈에는 무선판 S2-DW도 있습니다.",
+    [
+     3,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "전체 기간 [[AC]]명 가운데 CS가 [[AGC:cs]]명으로 CS에서 오래 쓰인 마우스이고, 전체 순위는 [[AR]]위입니다. 하지만 [[since]] 이후 확인은 [[C]]명(CS Gilzerra, 워크래프트 CaSpeND)뿐이고 마우스 기록 비율도 2023년 [[Y:2023]]%에서 2025년 [[Y:2025]]%로 줄었습니다. 한국 선수 기록은 없습니다([[today]] 집계).",
+   "같은 기간 <a href='/gear/zowie-s2-c/'>S2-C</a>는 [[C:ZOWIE S2-C]]명(전체 [[AC:ZOWIE S2-C]]명), 무선 S2-DW는 [[C:ZOWIE S2-DW]]명이고, 조위의 다른 대칭형 <a href='/gear/zowie-ec2-c/'>EC2-C</a>는 [[C:ZOWIE EC2-C]]명입니다."
+  ],
+  "skip": [
+   "가벼운 마우스를 원하는 분: 리뷰가 무게를 단점으로 꼽았습니다. 같은 모양에 13g 가벼운 <a href='/gear/zowie-s2-c/'>S2-C</a>를 보세요.",
+   "휠을 자주 쓰는 분: 테크파워업이 가장 먼저 꼽은 단점이 휠입니다. S2-C는 24단 휠로 바뀌었습니다.",
+   "선 없이 쓰고 싶은 분: 유선 고무 케이블입니다. 같은 줄의 무선판은 S2-DW입니다."
+  ],
+  "src": [
+   {
+    "outlet": "RTINGS",
+    "title": "BenQ ZOWIE S2 Mouse Review",
+    "url": "https://www.rtings.com/mouse/reviews/benq/zowie-s2",
+    "date": "본문은 로그인 필요(요약만 확인)"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Zowie S2 Black Review",
+    "url": "https://techpowerup.com/review/zowie-s2-black/6.html",
+    "date": "날짜 표기 없음"
+   },
+   {
+    "outlet": "ZOWIE(공식)",
+    "title": "ZOWIE S2 Mouse for Esports",
+    "url": "https://zowie.benq.com/en-ap/mouse/s2.html",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "ZOWIE(공식)",
+    "title": "S2-C",
+    "url": "https://zowie.benq.com/en-ap/mouse/s2-c.html",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "steelseries-apex-3": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "스틸시리즈 Apex 3는 기계식이 아니라 <b>멤브레인(러버돔) 키보드</b>입니다. 공식 페이지 제목은 '방수 Whisper Quiet 키보드'이고 물·먼지 저항(IP32), 자석으로 붙는 손목 받침, 금속 롤러와 미디어 키를 내세웁니다. 숫자 패드가 있는 풀사이즈에 RGB는 10구역입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "테크레이더(2020-02-28, Sam Desatoff)는 싼 값(정가 49.99달러)과 RGB를 장점으로, <b>기계식 스위치가 아니라는 점</b>과 USB 연결 포트가 없다는 점을 단점으로 들었습니다. 케이블이 잘 엉킨다는 지적도 있었지만 '기계식이 아니어도 망설임 없이 추천한다'고 결론지었습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "타건감 평가는 엇갈립니다. 왹테크(2020-09-20, 8점)는 키를 누를 때 '물컹한 느낌'이 남고 반발이 조금 느리며, 키가 높아 손목 받침 없이는 불편하고 키 아래에 먼지가 모인다고 했습니다. 반면 톰스하드웨어 TKL 리뷰(2021-11-11)는 '대부분의 멤브레인과 달리 약간의 걸림감이 있다'고 좋게 봤고 2천만 회 수명을 적었습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "TKL판은 숫자 패드를 뺀 크기에 RGB 8구역, 매크로 키 6개, 분리되지 않는 USB-A 케이블, 639g입니다. 톰스하드웨어는 에디터 추천을 주면서도 '너무 가볍다'와 키별 RGB가 없다는 점을 단점으로 꼽았습니다. 우리 기록은 풀사이즈와 TKL 표기를 따로 셉니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "전체 [[AC]]명(CS [[AGC:cs]]명·워크래프트 [[AGC:wc3]]명) 가운데 [[since]] 이후 확인은 [[C]]명입니다. 최근 3명(CS Hikomi, 워크래프트 Smurf·Glare)이 모두 폴란드 선수인 것이 특징이고, 한국 선수 기록은 없습니다([[today]] 집계).",
+   "TKL 표기는 따로 전체 [[AC:SteelSeries Apex 3 TKL]]명입니다. 같은 회사에서 프로 기록이 가장 많은 <a href='/gear/steelseries-apex-pro-tkl/'>Apex Pro TKL</a>은 같은 기간 [[C:SteelSeries Apex Pro TKL]]명이라, Apex 3는 프로 사이에서 드문 보급형 선택입니다."
+  ],
+  "skip": [
+   "기계식 키보드의 또렷한 타건감을 원하는 분: 멤브레인이고, 리뷰 한 곳은 '물컹하다'고 했습니다.",
+   "손목 받침 없이 쓰려는 분: 키가 높아 받침 없이는 불편하다는 평이 있습니다.",
+   "키보드에 USB 포트가 필요한 분: USB 연결 포트가 없습니다."
+  ],
+  "src": [
+   {
+    "outlet": "SteelSeries(공식)",
+    "title": "Apex 3 — Water Resistant Whisper Quiet Keyboard with RGB Lighting",
+    "url": "https://steelseries.com/en-au/gaming-keyboards/apex-3",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "TechRadar(Sam Desatoff)",
+    "title": "SteelSeries Apex 3 review",
+    "url": "https://www.techradar.com/reviews/steelseries-apex-3",
+    "date": "2020-02-28"
+   },
+   {
+    "outlet": "Wccftech(Chris Wray)",
+    "title": "SteelSeries Apex 3 Review – Whisper-Quietly Confident",
+    "url": "https://wccftech.com/review/steelseries-apex-3-review/",
+    "date": "2020-09-20"
+   },
+   {
+    "outlet": "Tom's Hardware(Myles Goldman)",
+    "title": "SteelSeries Apex 3 TKL Review",
+    "url": "https://www.tomshardware.com/reviews/steelseries-apex-3-tkl",
+    "date": "2021-11-11"
+   }
+  ]
+ },
+ "lethal-gaming-gear-saturn": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "새턴(일반판)은 리썰 게이밍 기어(LGG)의 '스탠다드' 줄 천 패드로, 새턴 프로와 다른 제품입니다. 영국 판매점 자크 게이밍 모즈의 제품 설명은 '컨트롤/미디엄', '대체로 매끄럽지만 결이 있는 표면으로 중간 속도의 미끄럼과 충분한 정지력'이며 정지 마찰은 컨트롤 패드 중 낮은 편이라고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "같은 페이지의 사양은 폴리에스터 표면, 일본산 고무 폼 바닥, 낮은 박음질 테두리, 두께 <b>3mm</b>입니다. 크기는 XL 490×420mm, XL 정사각 500×500mm, XXL 1000×500mm, 3XL 1200×550mm 네 가지, 색은 검정·빨강입니다. 판매점의 제품 소개이지 시험해 본 리뷰는 아닙니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2026-12-27에 연 이 페이지는 <b>모든 색·크기가 품절</b>이었고 값은 29.71~55.71파운드로 표시됐습니다. 프로세팅스의 새턴 프로 리뷰에는 일반판 평가가 없고, 댓글 답변에서 리뷰어(Lars)가 '프로가 훨씬 좋지만 예산 안에서 비슷한 미끄럼을 원하면 일반판도 고려할 만하다'고 짧게 말한 것이 전부입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "그 리뷰가 적은 새턴 프로 사양은 두께 3.5에 포론(Poron) 폼 바닥이라, 3mm·고무 폼인 일반판과 바닥 재질과 두께가 다릅니다(두 자료를 우리가 비교한 것). LGG 인수 뒤 이름이 바뀐 사정은 <a href='/gear/lethal-gaming-gear-saturn-pro/'>새턴 프로</a> 페이지에 정리했습니다.",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "전체 [[AC]]명 가운데 발로란트가 [[AGC:val]]명, CS가 [[AGC:cs]]명이고 한국 선수는 발로란트 Seoldam(2022년 기록) 1명입니다. [[since]] 이후 확인은 [[C]]명(발로란트 BreaK, 오버워치 Jae·STAS1S)입니다. 패드 기록 비율은 2023년 [[Y:2023]]%가 가장 높았고 2024년 [[Y:2024]]%, 2025년 [[Y:2025]]%입니다([[today]] 집계).",
+   "같은 기간 <a href='/gear/lethal-gaming-gear-saturn-pro/'>새턴 프로</a>는 [[C:Lethal Gaming Gear Saturn Pro]]명, 펄사 표기 새턴 프로는 [[C:Pulsar eS Saturn Pro]]명이라 프로 선수들은 일반판보다 프로판을 훨씬 많이 씁니다."
+  ],
+  "skip": [
+   "지금 바로 사려는 분: 확인한 판매점은 모든 크기가 품절이었습니다. 쿠팡에서 같은 상품을 찾지 못해 구매 버튼을 달지 않았습니다.",
+   "시험 리뷰를 보고 고르고 싶은 분: 일반판은 리뷰를 찾지 못했습니다. 리뷰가 있는 <a href='/gear/lethal-gaming-gear-saturn-pro/'>새턴 프로</a>를 보세요.",
+   "푹신한 패드를 원하는 분: 3mm 한 가지이고 판매 페이지 선택지는 크기·색뿐이었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Zerk Gaming Mods(영국 판매점)",
+    "title": "Lethal Gaming Gear - Saturn Standard",
+    "url": "https://zerkgamingmods.co.uk/product/lethal-gaming-gear-saturn-xl-xl-sq-xxl",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "ProSettings(리뷰·댓글 답변)",
+    "title": "Lethal Gaming Gear Saturn Pro Review",
+    "url": "https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review",
+    "date": "확인 2026-12-27"
+   }
+  ]
  }
 }
