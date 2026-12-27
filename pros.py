@@ -54,6 +54,7 @@ def initial(p):
 
 # 쿠팡 상품이 같은 정품인지 확인 안 된 것: 확인될 때까지 버튼·쿠팡 사진을 달지 않는다(build.py UNVERIFIED 와 같은 목록, 2026-12-23 20시)
 NOBUY = {'Wallhack SP-004'}
+BUYMARK = 'class="buy"'   # 구매 버튼이 있는 카드에만 '버튼을 누르면' 안내
 
 
 def buy_btn(q):
@@ -253,7 +254,7 @@ def pages(shell, write, root, origin):
             body = (f"<main class='wrap' style='padding-top:28px'><div class='crumb'><a href='{root}'>홈</a> › <a href='{root}pro/'>프로가 쓰는 것</a> › <a href='{root}pro/{fd}/'>{esc(f['name'])}</a></div>"
                     f"<div class='phead'><span class='nav0' style='--fc:{fc}'>{initial(p)}</span><div><h1>{esc(p['name'])}<span class='ak'>{esc(p['en'])}</span></h1><p class='mut' style='margin:4px 0 0'>{esc(p['role'])}<span class='rbadge'>{'국내' if p.get('region') == 'kr' else '해외'}</span></p></div></div>"
                     f"<p class='psum'>{esc(p['summary'])}</p>{src_badge(p['src'])}<p class='mut'>정리 · 프로장비노트 편집팀 · 출처 확인일 {esc(p.get('checked', '2026-12-15'))} · 쿠팡 링크는 같은 모델 검색 결과로 연결되며 판매 상품의 세부 사양·세대는 다를 수 있습니다.</p>"
-                    f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} 쓴 장비 {len(p['items'])}가지</h2><p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p></div></div><div class='pgrid'>{cards}</div></section>"
+                    f"<section class='sec' style='padding-top:10px'><div class='sec-h'><div><h2>{esc(p['name'])}{ga(p['name'])} 쓴 장비 {len(p['items'])}가지</h2>{'<p>버튼을 누르면 쿠팡에서 같은 모델을 찾아볼 수 있어요</p>' if BUYMARK in cards else ''}</div></div><div class='pgrid'>{cards}</div></section>"
                     + (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p.get('notes_h', '숫자로 보면'))}</h2></div></div><div class='panel'>" + ''.join(x if x.startswith('<div') else f"<p>{x}</p>" for x in p['notes']) + "</div></section>" if p.get('notes') else '')
                     + f"{guide_cards(p['slug'], root, p['items'])}<section class='sec'>{NOTICE}</section></main>")
             kind = {'streamer': '게이밍 장비', 'creator': '촬영·녹음 장비', 'desk': '책상·PC 장비', 'tech': '태블릿·전자기기'}.get(fd, '쓰는 장비')
