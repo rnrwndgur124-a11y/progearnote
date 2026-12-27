@@ -9463,5 +9463,128 @@
     "date": "2026-12-27 열람"
    }
   ]
+ },
+ "apexlegends:yukaf": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "경력은 노셉션(2021년 1월 16일) → 게임위드(2021년 12월 28일) → <b>프나틱</b>(2022년 6월 29일 입단, 그해 ALGS 챔피언십 4위) → <b>제타 디비전</b>(2026년 2월 25일) 순입니다(setup.gg). 이스포츠어닝스의 상금 기록도 프나틱 14개 대회 172,102달러, 게임위드 3개 대회, 노셉션 4개 대회로 같은 순서입니다(2022년 9월 확인 자료라 2026년 이적은 없음).",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "제타 디비전은 2022년 7월에 해체했던 에이펙스 부문을 2026년 2월 25일 다시 만들면서 YukaF·Satuki·Mike 세 명과 코치 Yamato(프나틱 시절 코치), 분석가 takuron을 발표했습니다. 첫 대회는 2월 28일~3월 2일 ALGS 2026 온라인 오픈 #1(APAC 노스)이었습니다. 이스포츠인사이더는 그가 프나틱에서 4년을 뛰었고, 제타의 이전 최고 성적은 ALGS 2022 챔피언십 18위라고 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "7월 파리 e스포츠 월드컵에서 열린 ALGS 2026 스플릿 1 플레이오프에서 제타는 결승 8게임째 50점으로 매치 포인트에 올랐지만, 마지막에 일본 팀 UNLIMIT과의 일대일 싸움에서 져 우승을 놓쳤고 최종 5위가 됐습니다. 인사이드게임즈 인터뷰(7/12)에서 그는 '우승이 눈앞에 아른거려' 마지막 판단이 무뎌졌다고 했고, 자신의 오더(IGL)는 80점 정도, 밴 제도는 어렵다고 평가했습니다. 지금 세 명은 오더를 맡은 자신에게 가장 좋은 조합이라고도 했습니다. 제타 디비전 전체는 이 대회 클럽 순위 13위·상금 45만 달러였는데, 이 상금은 모든 부문을 합친 것이라 에이펙스 몫은 나오지 않습니다(운영사 보도자료 8/31).",
+    [
+     5,
+     6
+    ]
+   ],
+   [
+    "setup.gg(2026-10-26 갱신)에는 6월 7일 APAC 노스 스플릿 1 프로 리그 1위, 9월 13일 스플릿 2 2위가 적혀 있습니다. 이 두 성적은 이번에 연 자료 중 setup.gg 한 곳에만 있습니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 우리 기록(리퀴피디아, 2026-09-02)이 <b>DPI 1600 × 0.7 = eDPI 1,120</b>, 조준(ADS) 1.0입니다. setup.gg는 프로세팅스 값이 1200 DPI·0.74(eDPI 888)라 출처끼리 다르다고 밝혀 두었습니다. 최근 2년 에이펙스 감도 기록 [[E:n:m2024-12]]명의 중앙값은 [[E:med:m2024-12]]이고, 1,120보다 느린 사람은 [[E:slowpct:m2024-12:1120]]%입니다. 888로 잡으면 더 느린 쪽이 됩니다.",
+   "장비는 두 출처가 마우스(엔드게임기어 OP1 8k V2)만 같습니다. 우리 기록은 키보드 우팅 60HE·패드 아티산 하야테 오츠 소프트·모니터 조위 XL2546K(240Hz)이고, setup.gg 목록(날짜 없음)은 우팅 60HE+·하야테 오츠 V2 소프트·소니 INZONE M10S입니다. 2025~2026년 날짜의 에이펙스 마우스 기록 [[@mouse:GYN:apex:2025-2026]]개 중 OP1 8k V2는 이 선수를 포함해 [[@mouse:GYC:apex:2025-2026:Endgame Gear OP1 8k V2]]개, 이름에 OP1이 들어간 엔드게임기어 마우스를 모두 합쳐도 [[@mouse:GYC:apex:2025-2026:~op1]]개라 에이펙스에서는 흔한 선택이 아닙니다.",
+   "따라 할 때 주의할 점: 모니터는 출처마다 240Hz TN(XL2546K)과 소니 M10S로 크게 달라 어느 쪽이 지금 것인지 정할 수 없습니다. 패드도 '소프트'인 것은 같지만 1세대와 V2가 갈립니다. 확실히 겹치는 것은 마우스 하나라, 그것부터 보는 편이 안전합니다."
+  ],
+  "src": [
+   {
+    "outlet": "SETUP.GG",
+    "title": "YukaF — player data & competitive gear",
+    "url": "https://www.setup.gg/player/yukaf/",
+    "date": "2026-10-26 갱신"
+   },
+   {
+    "outlet": "Esports Insider",
+    "title": "ZETA DIVISION returns to Apex Legends with YukaF signing",
+    "url": "https://esportsinsider.com/2026/02/zeta-division-apex-legends-yukaf-algs-2026-roster",
+    "date": "2026-02-25"
+   },
+   {
+    "outlet": "インサイド (Inside Games)",
+    "title": "ZETA DIVISION、Apex Legends部門を再始動 — YukaFがFnaticから移籍",
+    "url": "https://www.inside-games.jp/article/2026/02/25/177825.html",
+    "date": "2026-02-25"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Horie \"YukaF\" Yuga — team history",
+    "url": "https://www.esportsearnings.com/players/90557-yukaf-horie-yuga/team-history",
+    "date": "2022-09-17 확인 자료"
+   },
+   {
+    "outlet": "インサイド (Inside Games)",
+    "title": "ZETA YukaF EWC 2026 인터뷰",
+    "url": "https://www.inside-games.jp/article/2026/07/12/184425.html",
+    "date": "2026-07-12"
+   },
+   {
+    "outlet": "Game*Spark (PR TIMES, GANYMEDE)",
+    "title": "『Esports World Cup 2026』閉幕。「ZETA DIVISION」が総合13位",
+    "url": "https://www.gamespark.jp/release/prtimes/20260831/310726.html",
+    "date": "2026-08-31"
+   }
+  ]
+ },
+ "valorant:termi": {
+  "checked": "2026-12-27",
+  "oldgear": true,
+  "facts": [
+   [
+    "<b>DRX 발로란트 감독</b>입니다. 더스파이크 프로필은 그를 CS:GO 프로팀 코치 출신이고 주로 <b>MVP PK</b> 시절로 알려졌다고 소개하며, 선수 경력은 적혀 있지 않습니다. 같은 프로필에는 1986년생으로 나옵니다. DRX에 언제부터 있었는지는 이번에 연 자료에 없습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "esports.gg의 2026 시즌 명단 정리(2025-11-13)에서 DRX는 감독 termi 아래 MaKo·free1ng·HYUNMIN·BeYN·Flashback 다섯 명과 교체 선수 Flicker, 여섯 명 체제였습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "2026년 8월 28일 VCT 퍼시픽 스테이지 2 플레이오프 하위 1라운드에서 T1에 0:2로 져 7~8위로 끝났고, DRX는 2021년 이후 처음으로 발로란트 챔피언스에 나가지 못하게 됐습니다(2025 챔피언스는 3위). 더스파이크 인터뷰(페이지 표기 '01.09.2026' 갱신)에서 그는 선수 변화가 많아 '팀 안의 상황을 바로잡는 데 더 집중했다'고 했고, 2025년 오더를 맡던 MaKo 대신 2026년엔 BeYN에게 오더를 맡긴 것은 선수 의견을 존중한 결정이었다고 설명했습니다. 스테이지 2 후반에는 MaKo가 다시 오더를 맡았습니다. 어비스는 잘 맞는 맵이었다고 했고, 이제 VCT 2027을 준비한다고 했습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "이 페이지의 장비 기록은 <b>2017년 6월 10일</b> 날짜입니다: 스틸시리즈 Rival 100, 커세어 K70(체리 MX 스피드), 조위 G-SR, 젠하이저 GAME ZERO, BenQ XL2430T(144Hz), 해상도 1024×768. 발로란트가 나오기(2020년 6월) 3년 전 날짜이고 4:3 해상도라, CS:GO 코치 시절 기록으로 보는 것이 맞습니다. 감도 기록은 없습니다.",
+   "감독은 경기에 직접 나가지 않으므로, DRX 발로란트 장비가 궁금하다면 선수 페이지 <a href=\"/val/mako/\">MaKo</a>·<a href=\"/val/beyn/\">BeYN</a>·<a href=\"/val/hyunmin/\">HYUNMIN</a>을 보는 편이 맞습니다. 이 페이지의 2017년 장비는 9년 전 것이라 지금 사기 위한 기준으로 쓰지 않는 것을 권합니다."
+  ],
+  "src": [
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "termi | THESPIKE.GG (프로필)",
+    "url": "https://www.thespike.gg/es/player/termi/35564",
+    "date": "2026-12-27 열람"
+   },
+   {
+    "outlet": "esports.gg",
+    "title": "VCT 2026 roster tracker — all regions",
+    "url": "https://esports.gg/guides/valorant/vct-2026-roster-tracker-all-regions/",
+    "date": "2025-11-13"
+   },
+   {
+    "outlet": "THESPIKE.GG",
+    "title": "\"We were more focused on remedying our team\" - Inside DRX's battle against internal collapse feat. termi",
+    "url": "https://www.thespike.gg/valorant/news/we-were-more-focused-on-remedying-our-team-inside-drx-s-battle-against-internal-collapse-feat-termi/8764",
+    "date": "페이지 표기 01.09.2026 갱신"
+   }
+  ]
  }
 }

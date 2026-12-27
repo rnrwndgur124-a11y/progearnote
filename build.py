@@ -1258,8 +1258,9 @@ def popular_extra(p, st_):
     if url(p) not in GSC_KEEP or p['game'] not in YAW or not st_.get('edpi'): return ''
     g, yw, e = GAMES[p['game']], YAW[p['game']], st_['edpi']
     cm = lambda x: 360 / (yw * x) * 2.54
-    out = [f"<p>{esc(p['id'])}의 감도(eDPI {e:g})를 {esc(g)} 회전값(1카운트당 {yw:g}도)으로 계산하면, 화면을 한 바퀴(360도) 돌리는 데 마우스를 <b>약 {cm(e):.1f}cm</b> 움직입니다. "
-           + ("손목만 까딱해도 한 바퀴를 도는 빠른 감도라 작은 패드로도 충분하지만, 멀리 있는 작은 머리를 맞히는 미세 조준은 그만큼 어렵습니다." if cm(e) <= 20 else "마우스패드 가로가 45cm 안팎인 보통 크기 패드라면 한 번 쓸어서 한 바퀴를 돌 수 있는 감도입니다." if cm(e) <= 40 else "한 바퀴에 40cm 넘게 움직여야 해 팔 전체를 쓰게 되고, 가로가 넓은 큰 패드를 쓰는 편이 편합니다.") + f" <a href='{ROOT}editorial/#method'>(계산 방법)</a></p>"]
+    # 2026-12-27 14시: '감도를 회전값으로 계산하면 … 약 Ncm' 문단과 거리별 일반론 세 문장(보통 크기 패드라면… 등)은 ow 페이지마다 같은 꼴로 붙어 있었다(ow 공통 글자 2위)
+    # → 계산값은 감도 표의 한 줄로 옮기고 일반론은 뺀다(선수별 해설은 손글에만).
+    out = []
     kr = sorted([q for q in PAGES_LIST if q['game'] == p['game'] and q['kr'] and (q.get('set') or {}).get('edpi')], key=lambda q: q['set']['edpi'])
     if len(kr) >= 5:
         ks = [q['set']['edpi'] for q in kr]; md = ks[len(ks) // 2]
@@ -1270,7 +1271,7 @@ def popular_extra(p, st_):
         # 2026-12-26 21시: '한국 ○○ 프로 N명의 eDPI 중앙값은 …' 문장은 선수와 관계없이 82쪽(ow)·34쪽(cs)에 글자 하나 다르지 않게 똑같이 붙어 있었다 → 그 선수 값과의 비교만 남기고 전체 분포는 리포트·감도 표 링크로
         rep = f"{ROOT}report/overwatch-korean-pro-sensitivity/" if p['game'] == 'overwatch' and any(d['slug'] == 'overwatch-korean-pro-sensitivity' for d in REPORTS) else f"{ROOT}{GAME_SHORT[p['game']]}/sens/"
         side = f"가운데 값({md:g})보다 {'낮은' if e < md else '높은'} 쪽이고" if e != md else f"가운데 값({md:g})과 같고"
-        out.append(f"<p>{esc(p['id'])}의 eDPI({e:g})는 감도 기록이 있는 한국 선수 {len(kr)}명{per}의 {side}, {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다(<a href='{rep}'>전체 분포 보기</a>). 감도가 가까운 한국 선수 {len(near)}명:</p>")
+        out.append(f"<p>{esc(p['id'])}의 eDPI({e:g})는 감도 기록이 있는 한국 선수 {len(kr)}명{per}의 {side}, {esc(p['id'])}보다 낮은 감도를 쓰는 한국 선수는 {lo}명입니다(<a href='{rep}'>전체 분포 보기</a>). 감도가 가까운 한국 선수 {len(near)}명(<a href='{ROOT}editorial/#method'>한 바퀴 계산 방법</a>):</p>")
         out.append("<div class='tw'><table class='tbl'><thead><tr><th>선수</th><th>DPI · 감도</th><th>eDPI</th><th>한 바퀴(계산값)</th><th>마우스</th></tr></thead><tbody>"
                    + ''.join(f"<tr><td><a href='{url(q)}'>{esc(q['id'])}</a></td><td>{esc(str(q['set'].get('dpi', '-')))} · {esc(str(q['set'].get('sens', '-')))}</td><td>{q['set']['edpi']:g}</td><td>{cm(q['set']['edpi']):.1f}cm</td><td>{esc(q['gear'].get('mouse', {}).get('full', '-'))}</td></tr>" for q in near) + "</tbody></table></div>")
     ms = MSPEC.get(skey(p['gear'].get('mouse', {}).get('full', '')))
@@ -1287,6 +1288,7 @@ def popular_extra(p, st_):
             out.append(f"<h3 style='margin:18px 0 6px'>{esc(ms['name'])}{jo(ms['name'], '와')} 비슷한 모양의 대체 마우스</h3><p>{esc(ms['name'])}는 제조사 기준 {ms['g']:g}g · 길이 {ms['l']:g}mm · {esc(ms['conn'])} · {esc(ms['shape'])} 마우스입니다. 같은 {fam}형 가운데 {esc(g)} 프로가 많이 쓰는 모델을 공식 스펙으로 나란히 놓았습니다. 손에 맞는지는 <a href='{ROOT}mouse-size/'>크기 비교</a>로 먼저 확인하세요(<a href='{ROOT}editorial/#method'>표를 읽는 법</a>).</p>"
                        + "<div class='tw'><table class='tbl'><thead><tr><th>마우스</th><th>쓰는 프로</th><th>무게</th><th>길이</th><th>연결</th></tr></thead><tbody>"
                        + ''.join(f"<tr><td>{glink(x['name'])}</td><td>{n}명</td><td>{x['g']:g}g ({x['g'] - ms['g']:+.0f}g)</td><td>{x['l']:g}mm ({x['l'] - ms['l']:+.0f}mm)</td><td>{esc(x['conn'])}</td></tr>" for n, x in alts) + "</tbody></table></div>")
+    if not out: return ''
     return f"<div class='sec-h' style='margin-top:22px'><div><h3 style='margin:0'>{esc(p['id'])} 감도·마우스, 숫자로 비교하면</h3></div></div>" + ''.join(out)
 
 def change_log_html(p):
@@ -1395,7 +1397,7 @@ def player_page(p, by_mouse, teammates):
         pc_ = edpi_pct(p['game'], st_.get('edpi')); md_ = edpi_med(p['game'])
         _pb = p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens')
         if _pb: pc_ = None
-        rows_ = [('DPI', st_.get('dpi')), ('게임 감도', st_.get('sens')), ('eDPI (DPI×감도)', f"{st_['edpi']:g}" if st_.get('edpi') else None), ('줌·스코프 감도', st_.get('zoom')), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
+        rows_ = [('DPI', st_.get('dpi')), ('게임 감도', st_.get('sens')), ('eDPI (DPI×감도)', f"{st_['edpi']:g}" if st_.get('edpi') else None), ('한 바퀴 도는 데 마우스 이동(계산값)', f"약 {360 / (YAW[p['game']] * st_['edpi']) * 2.54:.1f}cm" if st_.get('edpi') and p['game'] in YAW and url(p) in GSC_KEEP else None), ('줌·스코프 감도', st_.get('zoom')), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
         if _pb:
             _cm, _8 = pubg_cm(st_['dpi'], st_['sens']), pubg_800(st_['dpi'], st_['sens'])
             rows_ = [('DPI', st_.get('dpi')), ('일반 감도', f"{st_['sens']:g}"), ('원문 감도 표기(순서대로)', ' · '.join(st_['sraw'].split()) if st_.get('sraw') else None), ('DPI 800이면 일반 감도', _8 if 1 <= _8 <= 100 else None), ('한 바퀴 도는 데 마우스 이동(계산값)', f"약 {_cm:.0f}cm"), ('폴링 레이트', st_.get('hz')), ('윈도우 감도', st_.get('win'))]
