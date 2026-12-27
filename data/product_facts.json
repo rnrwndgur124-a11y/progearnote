@@ -15853,5 +15853,248 @@
     "date": "확인 2026-12-27"
    }
   ]
+ },
+ "razer-huntsman-v3": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "'헌츠맨 V3'는 한 제품이 아니라 이름이 같은 여러 판을 묶어 부르는 말입니다. 이번에 연 자료만 봐도 <b>V3 X 텐키리스</b>(고정 작동점 광축), <b>V3 텐키리스 8KHz</b>(아날로그 광축), <b>V3 HE</b>(자석 홀 이펙트)가 서로 다른 스위치를 씁니다. 여기에 이미 따로 페이지가 있는 <a href='/gear/razer-huntsman-v3-pro/'>V3 프로</a> 계열까지 있어, 기록에 판 표시가 없으면 어느 것인지 알 수 없습니다.",
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ],
+   [
+    "<b>V3 X 텐키리스</b>: 레이저 공식 페이지는 레이저 박스 광축 두 가지(클릭 1.5mm·리니어 1.2mm 작동), 최대 1,000Hz, 스냅 탭 지원(시냅스 4), 손목 받침은 별매라고 적습니다. 구루3D(2024-05-14)는 중국에서 먼저 나왔고 값은 약 119달러, 무게 약 741g이라고 전했습니다. 스위치 수명은 공식 페이지 8,000만 회, 구루3D 1억 회로 달라 둘 다 옮깁니다.",
+    [
+     1,
+     5
+    ]
+   ],
+   [
+    "<b>V3 텐키리스 8KHz</b>: 테크레이더(2026-06-12)는 169.99달러, 2세대 아날로그 광축으로 키마다 작동점을 0.1~4mm로 바꾸고 래피드 트리거·스냅 탭이 된다고 적었습니다. 평점은 5점 만점에 3.5점으로, 조절 항목이 많고 가볍지만 튼튼하다는 점을 장점으로, 키캡이 높아 타이핑이 불편하고 키 윗부분 감촉이 거칠다는 점을 단점으로 꼽았습니다. 톰스가이드(2026-07-17, 의견 글)는 8,000Hz 폴링과 알루미늄 상판을 좋게 봤지만 값이 조금 비싸고 소리가 커 사무실용은 아니라고 했습니다.",
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    "<b>V3 HE</b>: 게임스레이더(2026-10-19)는 65% 배열 119.99달러, 텐키리스 139.99달러, 자석식 스위치 0.1~4mm, 8,000Hz, 유선 전용이라고 적었습니다. 소리가 이전 V3 프로 미니보다 훨씬 나아졌다고 평가했지만, 시험한 제품 일부에서 키가 두 번 눌리는 현상(채터링)이 있었다고 밝혔습니다(리뷰어는 불량품으로 봄).",
+    [
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 판 표시 없이 'Huntsman V3'로만 적힌 사용자는 [[AC]]명이고 그중 CS2가 [[AGC:cs]]명입니다. [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "기록이 확인된 날짜는 2024년 6월부터 2026년 8월까지입니다. 8KHz 판 리뷰(2026년 6월)와 HE 판 리뷰(2026년 10월)보다 앞서 확인된 기록이 대부분이라, 이 기록 대부분은 그 두 판이 아닐 가능성이 큽니다. 다만 V3 X인지 V3 프로인지는 기록만으로는 가릴 수 없습니다. 판 표시가 있는 <a href='/gear/razer-huntsman-v3-pro/'>V3 프로</a>는 [[AC:Razer Huntsman V3 Pro]]명, <a href='/gear/razer-huntsman-v3-pro-tkl/'>V3 프로 TKL</a>은 [[AC:Razer Huntsman V3 Pro TKL]]명입니다."
+  ],
+  "skip": [
+   "작동점을 직접 바꾸거나 래피드 트리거를 쓰고 싶다면: V3 X는 작동점이 정해진 광축이라 맞지 않습니다. 8KHz 판·HE 판이나 <a href='/gear/razer-huntsman-v3-pro-tkl/'>V3 프로 TKL</a>을 보세요.",
+   "타이핑을 많이 한다면: 테크레이더는 8KHz 판의 높은 키캡과 거친 키 감촉을 단점으로 들었습니다.",
+   "판 이름을 확인하지 않고 '헌츠맨 V3'만 보고 사려는 분: 같은 이름 아래 스위치 방식이 전혀 다른 제품이 섞여 있으니 상품명의 X·8KHz·HE·Pro 표기를 먼저 보세요."
+  ],
+  "noshop": "우리 기록에는 판 표시가 없어 어느 판인지 모르고, 쿠팡 조회(2026-12-17)에서 이 이름으로 잡힌 상품은 V3 HE 텐키리스(리뷰 2026년 10월, 239,000원)였습니다. 선수 기록과 같은 판이라고 볼 수 없어 <b>구매 버튼을 달지 않습니다.</b> 판이 정해진 <a href='/gear/razer-huntsman-v3-pro-tkl/'>V3 프로 TKL</a> 페이지를 보세요.",
+  "src": [
+   {
+    "outlet": "Razer(공식)",
+    "title": "Razer Huntsman V3 X Tenkeyless",
+    "url": "https://razer.com/mena-en/gaming-keyboards/razer-huntsman-v3-x-tenkeyless",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Razer Huntsman V3 Tenkeyless 8KHz review",
+    "url": "https://techradar.com/computing/keyboards/razer-huntsman-v3-tenkeyless-8khz-review",
+    "date": "2026-06-12"
+   },
+   {
+    "outlet": "GamesRadar+",
+    "title": "Razer Huntsman V3 HE review",
+    "url": "https://www.gamesradar.com/hardware/gaming-keyboards/razer-huntsman-v3-he-review/",
+    "date": "2026-10-19"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "The Razer Huntsman V3 just became my go-to PC gaming keyboard — here's why",
+    "url": "https://www.tomsguide.com/uk/computing/keyboards/the-razer-huntsman-v3-just-became-my-go-to-pc-gaming-keyboard-heres-why",
+    "date": "2026-07-17"
+   },
+   {
+    "outlet": "Guru3D",
+    "title": "Razer Huntsman V3 X Tenkeyless keyboard release",
+    "url": "https://www.guru3d.com/story/razer-huntsman-v3-x-tenkeyless-keyboard-release/",
+    "date": "2024-05-14"
+   }
+  ]
+ },
+ "hyperx-cloud-core-ii": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "이번에 연 판매처·리뷰 어디에도 'Cloud Core II'라는 이름의 제품은 나오지 않습니다. 이름이 가장 가까운 공식 제품은 <b>HyperX Cloud II Core Wireless</b>(모델 번호 6Y2G8AA)입니다. 선수 기록이 이 제품을 뜻하는지, 예전 유선 <a href='/gear/hyperx-cloud-core/'>Cloud Core</a>나 <a href='/gear/hyperx-cloud-ii/'>Cloud II</a>를 잘못 적은 것인지는 확인되지 않습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "HP(하이퍼엑스 모회사) 중동 공식 페이지 기준 Cloud II Core Wireless는 2.4GHz 무선(USB 어댑터 동봉), 배터리 최대 80시간, 53mm 드라이버, DTS 헤드폰:X 공간 음향, 분리형 마이크이고, 무게는 <b>282g, 마이크 포함 293g</b>입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "마이크로센터 판매 페이지도 80시간·53mm·DTS를 같게 적고, 마이크를 일렉트릿 방식 분리형 양방향 마이크로, 보증은 2년으로 적습니다. 두 페이지 모두 블루투스나 유선 연결은 적혀 있지 않습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "큐브드3 리뷰(2024-03-03)는 10점 만점에 7점을 줬습니다. 매우 가볍고 오래 써도 편하며 소리가 맑고 고르다는 점을 장점으로, 처음 연결에 PC가 필요하고 USB 수신기를 다시 짝지으려면 핀이 필요하다는 점, 버튼이 작아 손으로 찾기 어렵고 음소거 상태를 손끝으로 알 수 없다는 점, 바깥 소리 차단이 약하고 노이즈 캔슬링이 없다는 점을 단점으로 들었습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록의 'Cloud Core II' 사용자는 [[AC]]명이고 그중 CS2가 [[AGC:cs]]명입니다. [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "나머지 1명은 2018년 배그 기록인데, 위 리뷰가 2024년에 나온 무선 제품을 다룬 점을 생각하면 이 기록은 같은 제품이 아닐 가능성이 더 큽니다. 같은 회사 헤드셋 가운데 판 이름이 분명한 <a href='/gear/hyperx-cloud-ii/'>Cloud II</a>는 [[AC:HyperX Cloud II]]명이 기록돼 있습니다."
+  ],
+  "skip": [
+   "블루투스로 휴대폰·휴대용 게임기에 연결하려는 분: Cloud II Core Wireless는 2.4GHz USB 수신기 방식이고, 큐브드3도 USB 단자가 없는 기기에서는 어댑터 없이 못 쓴다고 했습니다.",
+   "시끄러운 곳에서 쓸 분: 리뷰는 바깥 소리 차단이 약하고 노이즈 캔슬링이 없다고 했습니다.",
+   "선수가 쓰는 것과 같은 제품을 사고 싶은 분: 기록의 이름이 공식 제품명과 달라 같은 제품인지 확인되지 않습니다. 판이 분명한 <a href='/gear/hyperx-cloud-ii/'>Cloud II</a>를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "HP(공식, 중동)",
+    "title": "HyperX Cloud II Core Wireless Gaming Headset (6Y2G8AA)",
+    "url": "https://hp.com/emea_middle_east-en/products/accessories/product-details/2101422557",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "Cubed3",
+    "title": "HyperX Cloud II Core Wireless Gaming Headset review",
+    "url": "https://www.cubed3.com/tech/reviews/audio/hyperx-cloud-ii-core-wireless-gaming-headset",
+    "date": "2024-03-03"
+   },
+   {
+    "outlet": "Micro Center",
+    "title": "HyperX Cloud II Core Wireless - Gaming Headset for PC",
+    "url": "https://www.microcenter.com/product/670524/Cloud_II_Core_Wireless_-_Gaming_Headset_for_PC,_DTS_HeadphoneX,_Spatial_Audio,_Memory_Foam_Ear_Pads,_Black",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "artisan-hien-soft": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "'히엔 SOFT'라는 이름은 두 세대에 다 쓰였습니다. 호주 판매점 PC케이스기어의 <b>클래식 히엔 SOFT</b>(FX 없음) 미디엄은 31.5×24.5×4mm, 아문센 폴리에스터 표면, 단일 기포 고무 폼 가운데층으로 적혀 있고 <b>'단종'</b> 표시가 붙어 있습니다(29호주달러). 지금 파는 것은 <a href='/gear/artisan-fx-hien-soft/'>FX 히엔 SOFT</a>입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "뉴질랜드 판매점 컴퓨터 라운지의 FX 히엔 SOFT XL은 490×420×4mm, 폴리에스터 100%, '단단하게 처리한 거친 천 표면'이고, 특성을 '중간 속도 · 매우 빠른 출발 · 매우 거친 질감', 단단함을 '조금 부드러움'으로 적습니다(119뉴질랜드달러). 스위스 디지텍은 같은 XL 검정을 76.90스위스프랑에 팔고 있습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "더게이밍셋업 리뷰(2023-06-08 갱신)는 FX 히엔에 10점 만점 9.5점을 줬습니다. 세 단단함 가운데 <b>XSOFT가 가장 느리고 SOFT가 중간, MID가 가장 빠르다</b>고 적었고, SOFT는 충분히 빠르지만 지나치게 빠르지는 않으며 멈추는 힘도 좋다고 했습니다. 단점은 질감이 피부에 거슬릴 수 있다는 점과 구하기 어렵다는 점입니다. 클래식 판은 가장자리 박음질이 없고 FX 판은 있다는 차이도 이 리뷰에 나옵니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 FX 표시 없이 '히엔 SOFT'로 적힌 사용자는 [[AC]]명입니다. 발로란트 [[AGC:val]]명·레식 [[AGC:r6]]명·에이펙스 [[AGC:apex]]명으로 고르게 퍼져 있고, [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "FX를 붙여 적은 <a href='/gear/artisan-fx-hien-soft/'>FX 히엔 SOFT</a> 기록은 [[AC:Artisan FX Hien Soft]]명입니다. 이 페이지 기록에는 2018~2020년 기록도 섞여 있어 일부는 단종된 클래식 판일 수 있지만, 기록만으로는 어느 쪽인지 나눌 수 없습니다. 같은 SOFT라도 더 느린 쪽을 원하면 <a href='/gear/artisan-hien-xsoft/'>히엔 XSOFT</a>([[AC:Artisan Hien XSoft]]명) 기록도 보세요."
+  ],
+  "skip": [
+   "피부가 거친 천에 예민한 분: 리뷰는 히엔의 거친 질감이 일부에게 거슬릴 수 있다고 했고, 판매점도 '매우 거친 질감'으로 적습니다.",
+   "멈추는 힘이 가장 중요한 분: 같은 회사 <a href='/gear/artisan-zero-soft/'>제로 SOFT</a>가 더 느린 쪽 제품입니다.",
+   "클래식 판과 같은 느낌을 원하는 분: 클래식 판은 단종이고, 지금 파는 FX 판은 박음질이 있는 다른 세대입니다."
+  ],
+  "buynote": "쿠팡 상품은 FX 히엔이고 상품명에 단단함이 적혀 있지 않습니다. SOFT·XSOFT·MID 가운데 SOFT 옵션인지 고를 때 확인하세요.",
+  "src": [
+   {
+    "outlet": "PC Case Gear",
+    "title": "Artisan HIEN SOFT Wine Red Medium Mouse Pad",
+    "url": "https://pccasegear.com/products/23725/artisan-hien-soft-wine-red-medium-mouse-pad",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "The Gaming Setup",
+    "title": "Artisan Hien Mousepad Review",
+    "url": "https://thegamingsetup.com/artisan-hien-review",
+    "date": "2023-06-08"
+   },
+   {
+    "outlet": "Digitec",
+    "title": "Hien Soft XL (XL)",
+    "url": "https://www.digitec.ch/en/s1/product/hien-soft-xl-xl-mousepad-59884752",
+    "date": "확인 2026-12-27"
+   },
+   {
+    "outlet": "Computer Lounge",
+    "title": "Artisan FX Hien eSports Gaming Mouse Pad - SOFT XL Black",
+    "url": "https://computerlounge.co.nz/products/artisan-fx-hien-esports-gaming-mouse-pad-soft-xl-black",
+    "date": "확인 2026-12-27"
+   }
+  ]
+ },
+ "artisan-fx-zero": {
+  "checked": "2026-12-27",
+  "facts": [
+   [
+    "FX 제로는 단단함을 <b>XSOFT·SOFT·MID</b> 세 가지 중에서 고르는 패드입니다. 판매점 맥스게이밍은 XSOFT는 쿠션이 더 있어 제어와 멈추는 힘이 좋고, MID는 더 얇고 단단해 속도가 좋아진다고 설명합니다. 같은 이름이라도 단단함에 따라 느낌이 달라, 단단함을 적지 않은 기록은 어느 것을 쓰는지 알 수 없습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "맥스게이밍(미국 국제 매장)의 FX 제로 XSOFT XXL은 500×490mm, 두께 4mm, 59.99달러이고, 확인 당시(2026-11-30) 품절이었습니다. 같은 페이지에서 XXL 크기는 SOFT만 재고가 있었고 MID·XSOFT는 품절, XSOFT XL은 재고가 있었습니다. 땀과 습기에 영향을 덜 받는다는 설명은 판매점 문구입니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "더게이밍셋업의 히엔 리뷰(2023-06-08 갱신)는 아티산 <b>클래식 패드는 가장자리 박음질이 없고 FX 패드는 있다</b>고 설명합니다. 이름 앞의 FX가 그 세대 구분이고, 박음질은 패드 표면보다 낮게 들어가 있다고 적었습니다. 단단함별 리뷰는 <a href='/gear/artisan-zero-soft/'>제로 SOFT</a> 페이지에 따로 정리했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "단단함 없이 'FX ZERO'로만 적힌 기록은 [[AC]]명이고, 그중 <b>CS2가 [[AGC:cs]]명</b>으로 가장 많습니다. [[since]] 이후 확인은 [[C]]명입니다([[today]] 집계).",
+   "단단함까지 적은 기록과 견주면 흐름이 다릅니다. <a href='/gear/artisan-fx-zero-soft/'>FX 제로 SOFT</a>는 [[AC:Artisan FX Zero Soft]]명 중 발로란트가 [[AGC:val:Artisan FX Zero Soft]]명이고 CS2는 [[AGC:cs:Artisan FX Zero Soft]]명뿐입니다. <a href='/gear/artisan-fx-zero-xsoft/'>XSOFT</a>는 [[AC:Artisan FX Zero XSoft]]명, <a href='/gear/artisan-fx-zero-mid/'>MID</a>는 [[AC:Artisan FX Zero Mid]]명입니다. CS2 기록에 단단함이 덜 적히는 것인지, CS2 선수가 고르는 단단함이 다른 것인지는 기록만으로는 알 수 없습니다."
+  ],
+  "skip": [
+   "빠르게 미끄러지는 패드를 원한다면: 판매점 설명대로 제로는 느리고 멈추는 쪽 제품입니다. 같은 회사 <a href='/gear/artisan-hien/'>히엔</a>이 더 빠른 쪽입니다.",
+   "단단함을 정하지 못했다면: 이 페이지 기록은 단단함이 없어 참고가 어렵습니다. 단단함까지 적힌 <a href='/gear/artisan-fx-zero-soft/'>FX 제로 SOFT</a> 기록이 가장 많습니다.",
+   "큰 XXL 크기가 꼭 필요한 분: 확인 당시 해외 판매점에서도 단단함에 따라 품절이 많았습니다."
+  ],
+  "buynote": "쿠팡 상품명에는 단단함(XSOFT·SOFT·MID)과 크기가 적혀 있지 않습니다. 옵션에서 단단함과 크기를 먼저 확인하세요.",
+  "src": [
+   {
+    "outlet": "MaxGaming(미국 국제 매장)",
+    "title": "Artisan Mousepad - FX Zero - XSOFT - XXL - Black",
+    "url": "https://us.maxgaming.com/us/mousepads/mousepad-fx-zero-xsoft-xxl-black",
+    "date": "확인 2026-11-30"
+   },
+   {
+    "outlet": "The Gaming Setup",
+    "title": "Artisan Hien Mousepad Review",
+    "url": "https://thegamingsetup.com/artisan-hien-review",
+    "date": "2023-06-08"
+   }
+  ]
  }
 }
