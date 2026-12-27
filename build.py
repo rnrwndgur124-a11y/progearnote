@@ -634,6 +634,24 @@ def edpi_med(g):
     return L[len(L) // 2] if len(L) >= 20 else None
 
 # 게임이 나오기 전 날짜의 감도는 다른 게임(CS:GO 등)에서 쓰던 값이라 그 게임 감도로 싣지 않는다 (베타 시작일 기준)
+# 2026-12-28 02시: 제품 발표일(손글 분석 product_facts 출처 기사 날짜로만). 이보다 90일 넘게 앞선 장비 기록은 선수 페이지에 그 사실을 적는다(지우지 않음 — 시제품일 수도 있음). 점검: tools/prerel_gear.py
+ANNOUNCED = {
+    'Logitech G PRO Wireless': ('2018-08-21', 'logitech-g-pro-wireless · PC Gamer 2018-08-21 (TechPowerUp·Engadget 같은 날)'),
+    'Logitech G PRO X SUPERLIGHT 2': ('2023-09-05', 'logitech-g-pro-x-superlight-2 · Engadget 2023-09-05'),
+    'Razer Viper V3 Pro': ('2024-04-23', 'razer-viper-v3-pro · Razer 뉴스룸 2024-04-23'),
+    'Razer DeathAdder V3 Pro': ('2022-08-16', 'razer-deathadder-v3-pro · PC Gamer 2022-08-16'),
+}
+def before_announce(p):
+    """(제품 이름, 발표일, 앞선 일수) — 마우스 기록 날짜가 발표일보다 90일 넘게 앞설 때만."""
+    import datetime as _dt
+    g = (p.get('gear') or {}).get('mouse', {}).get('full')
+    if not g: return None
+    k = next((x for x in ANNOUNCED if norm(x) == norm(g)), None)
+    if not k: return None
+    try: pd = _dt.date.fromisoformat(p.get('date') or '')
+    except Exception: return None
+    ad = _dt.date.fromisoformat(ANNOUNCED[k][0])
+    return (k, ANNOUNCED[k][0], (ad - pd).days) if (ad - pd).days > 90 else None
 RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10'}
 def prerel(p):
     """게임이 나오기 전 날짜의 장비 기록(다른 게임 시절 장비). 2026-12-27 22시 ChatGPT 권고: 그 게임 사용자 수·순위·비교에서 뺀다(기록·날짜는 그 선수 페이지에 그대로 둔다)."""
@@ -1547,7 +1565,9 @@ def player_page(p, by_mouse, teammates):
     elif st_ and (st_.get('edpi') or st_.get('dpi')):
         _sv = ' · '.join(v for v in [f"DPI {st_['dpi']}" if st_.get('dpi') else '', f"감도 {st_['sens']:g}" if st_.get('sens') else '', (f"한 바퀴 약 {pubg_cm(st_['dpi'], st_['sens']):.0f}cm" if p['game'] == 'pubg' and st_.get('dpi') and st_.get('sens') else f"eDPI {st_['edpi']:g}") if st_.get('edpi') else ''] if v)
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
-    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 {esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} · {esc(_nw['date'])} 갱신 (Liquipedia {esc(p['date'] or '날짜 미상')} 기록은 아래 사용 장비 표)</p>" if _nw else (f"출처 Liquipedia</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}</p>")))) if _qc else ''
+    _ba = before_announce(p)
+    _ba_txt = f" · 이 날짜는 {esc(_ba[0])} 발표일({_ba[1]})보다 {_ba[2]}일 앞섭니다. 시제품이었거나 날짜·모델명이 나중에 고쳐졌을 수 있어요" if _ba else ''
+    quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 {esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} · {esc(_nw['date'])} 갱신 (Liquipedia {esc(p['date'] or '날짜 미상')} 기록은 아래 사용 장비 표)</p>" if _nw else (f"출처 Liquipedia{_ba_txt}</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}{_ba_txt}</p>")))) if _qc else ''
     # 2026-12-23 14시(두 AI 공통 '선수 페이지 틀 축소'): 첫 화면 '과거 장비 기록 · 날짜 기준이라 다를 수 있음'이 이미 보이면, 같은 날짜·같은 경고를 사용 장비 칸과 출처 줄에서 다시 쓰지 않는다(정보 삭제가 아니라 같은 뜻 중복 제거).
     _top_old = bool(_oldtag and _qc)
     _mg = p['gear'].get('mouse', {}).get('full', '')

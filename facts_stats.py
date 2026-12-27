@@ -13,6 +13,8 @@
   [[AGN:g]] [[AGC:g]] [[AGC:g:Name]] 전체 기간 그 게임 안
   [[AR]] [[AGR:g]] [[AGP:g]]           전체 기간 순위·게임 안 비율
   [[KGN:g]] [[KGC:g:Name]]             최근 2년 그 게임 한국 선수(kr) 안에서만 — 기록 수·제품 수(2026-12-27 21시)
+  [[KAN]] [[KAC]] [[KAC:Name]] [[KAGN:g]] [[KAGC:g:Name]]   전체 기간 한국 선수 — 모든 게임 / 그 게임(2026-12-28 02시: '한국 선수 기록 39명' 같은 손 숫자를 없애려고)
+  [[GYN:g:2024]] [[GYC:g:2024]] [[GYC:g:2024:Name]] [[GYP:g:2024]]  그 게임 그해(장비 날짜) 기록 수·제품 수·비율(%) (2026-12-28 02시)
   [[YN:2026]] [[YC:2026]]              그해 그 부위가 확인된 프로 수 · 그중 이 제품 수
   [[Y:2024]] [[Y:2024:Name]]          그해 확인된 프로 가운데 비율(%) — 제품 페이지 '연도별 사용 비율' 표와 같은 셈법
   Name 자리에 'A|B|C' 를 쓰면 여러 표기를 합친 수, '~정규식' 을 쓰면 norm 이름이 그 식에 맞는 표기를 모두 합친 수(계열 합계).
@@ -52,10 +54,10 @@ def _rank(v, rk):
     return ('공동 ' if rk.count(v) > 1 else '') + str(r)
 
 
-def _year(B, y, slot):
-    key = ('Y', y, slot)
+def _year(B, y, slot, game=None):
+    key = ('Y', y, slot, game)
     if key not in _S:
-        sub = [p for p in _S['all'] if p['date'][:4] == y and p['gear'].get(slot, {}).get('full')]
+        sub = [p for p in _S['all'] if p['date'][:4] == y and p['gear'].get(slot, {}).get('full') and (game is None or p['game'] == game)]
         _S[key] = (len(sub), collections.Counter(B.norm(p['gear'][slot]['full']) for p in sub))
     return _S[key]
 
@@ -72,9 +74,12 @@ def value(B, x, tok):
     if op == 'N' and len(a) > 1:
         slot = a[1]
     game = None
-    if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'KGN', 'KGC'):
+    if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'KGN', 'KGC', 'KAGN', 'KAGC'):
         game = S['short'][a[1]]
         rest = a[2:]
+    elif op in ('GYN', 'GYC', 'GYP'):
+        game = S['short'][a[1]]
+        rest = a[3:]
     elif op in ('Y', 'YN', 'YC'):
         rest = a[2:]
     else:
@@ -87,22 +92,28 @@ def value(B, x, tok):
         if '|' in name:
             return sum(rows.get(B.norm(n), 0) for n in name.split('|'))
         return rows.get(me, 0)
+    if op in ('GYN', 'GYC', 'GYP'):
+        t, c = _year(B, a[2], slot, game)
+        if op == 'GYN': return f"{t:,}"
+        if op == 'GYC': return f"{pick(c):,}"
+        return f"{pick(c) / t * 100:.1f}" if t else '0'
     if op in ('Y', 'YN', 'YC'):
         t, c = _year(B, a[1], slot)
         if op == 'YN': return f"{t:,}"
         if op == 'YC': return f"{pick(c):,}"
         return f"{pick(c) / t * 100:.1f}" if t else '0'
-    base = S['all'] if op.startswith('A') else S['new']
+    alltime = op.startswith('A') or op.startswith('KA')
+    base = S['all'] if alltime else S['new']
     if game:
         base = [p for p in base if p['game'] == game]
     kr = op.startswith('K')
     if kr:
         base = [p for p in base if p.get('kr')]
-    n, rows, rk = _count(B, (op.startswith('A'), game, slot) + (('kr',) if kr else ()), base, slot)
+    n, rows, rk = _count(B, (alltime, game, slot) + (('kr',) if kr else ()), base, slot)
     v = pick(rows)
-    if op in ('N', 'GN', 'AN', 'AGN', 'KGN'):
+    if op in ('N', 'GN', 'AN', 'AGN', 'KGN', 'KAN', 'KAGN'):
         return f"{n:,}"
-    if op in ('C', 'GC', 'AC', 'AGC', 'KGC'):
+    if op in ('C', 'GC', 'AC', 'AGC', 'KGC', 'KAC', 'KAGC'):
         return f"{v:,}"
     if op in ('P', 'GP', 'AP', 'AGP'):
         return f"{v / n * 100:.1f}" if n else '0'

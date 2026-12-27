@@ -20,7 +20,7 @@ for s, v in d.items():
         for tok in re.findall(r'\[\[([^\]]+)\]\]', r):
             a = tok.split(':'); op = a[0]
             if op in ('since', 'today', 'N'): continue
-            rest = a[2:] if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'Y', 'YN', 'YC') else a[1:]
+            rest = a[3:] if op in ('GYN', 'GYC', 'GYP') else a[2:] if op in ('GN', 'GC', 'GR', 'GP', 'AGN', 'AGC', 'AGR', 'AGP', 'KGN', 'KGC', 'KAGN', 'KAGC', 'Y', 'YN', 'YC') else a[1:]
             if not rest: continue
             nm = ':'.join(rest); S = allnames.get(x['slot'], set())
             if nm.startswith('~'):
@@ -67,5 +67,21 @@ for k, v in pf.items():
             end = plain.find('.', m.end()); seg = plain[m.end(): end if end > 0 else len(plain)]
             if '확인)' in seg or '확인)' in plain[m.end():m.end() + 40]: continue
             print(f'{k}: 손으로 적은 장비 개수 {m.group(0)} — [[@부위:GN:…]]·[[@부위:GC:…]] 표시로 바꿀 것'); bad += 1
+# 경고(실패로 치지 않음, 2026-12-28 02시 ChatGPT 권고 '통계 오류 자동 검사'): 표시 없이 손으로 적은 'N명/N건'(1명·1건 제외,
+# 문장에 '… 확인)' 날짜가 붙은 것 제외). 이 숫자는 매일 데이터가 바뀌면 어긋날 수 있으니 표시로 옮길 후보다. 숫자가 늘면 새 손 숫자가 생긴 것.
+warn = []
+for src, d_, part in ((pf, 'player', 'take'), (d, 'product', 'record')):
+    for k, v in src.items():
+        if not isinstance(v, dict) or k.startswith('_'): continue
+        for t in v.get(part, []):
+            plain = re.sub(r'\[\[[^\]]+\]\]', '#', re.sub('<[^>]+>', '', t))
+            for sent in re.split(r'(?<=[.다])\s', plain):
+                if '확인)' in sent: continue
+                for m in re.finditer(r'(?<![\d.#,])(\d[\d,]*)\s?(명|건)', sent):
+                    if m.group(1) in ('1', '0'): continue
+                    warn.append(f'{k}: {m.group(0)}')
+print('손 숫자 경고(표시로 옮길 후보)', len(warn))
+if '-v' in sys.argv:
+    for w in warn: print('  ', w)
 print('문제', bad)
 sys.exit(1 if bad else 0)
