@@ -16317,5 +16317,80 @@
    }
   ],
   "buynote": "쿠팡 상품명이 'PBT 버전'입니다. 위 리뷰가 다룬 판과 키캡 재질이 다를 수 있으니 옵션을 확인하세요."
+ },
+ "artisan-zero-xsoft": {
+  "checked": "2026-12-29",
+  "buynote": "쿠팡에서 확인된 상품명은 '아티산 FX 제로 마우스패드'로 <b>단단함(XSOFT·SOFT·MID)과 크기가 이름에 적혀 있지 않습니다.</b> 주문 전에 상세 페이지에서 XSOFT인지, 크기는 맞는지 확인하세요.",
+  "facts": [
+   [
+    "XSOFT는 아티산 제로의 세 가지 밑 스펀지 가운데 <b>가장 무른 판</b>입니다. 아티산은 XSOFT를 '멈춤에 강한' 단단함으로, SOFT는 두루 쓰기, MID는 고른 미끄러짐 쪽으로 설명합니다. 옛 영문 페이지 등급표도 XSOFT의 멈춤만 'Excellent'로 적었는데, 이 등급은 아티산 패드끼리의 상대 비교라고 밝혀 둡니다(2026-12-23 확인).",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "두께는 XSOFT가 <b>4mm</b>입니다(아티산 공식, 게이밍셋업 리뷰 모두 4mm). 다른 단단함은 출처끼리 다릅니다: 공식은 SOFT 4mm·MID 3mm, 게이밍셋업은 SOFT 3.5mm·MID 3mm로 적었습니다.",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "프로세팅스 리뷰(2025-03-25, 4.5/5, 제조사가 무료로 준 제품, 시험한 단단함은 밝히지 않음)는 '아티산 XSOFT는 이름값을 한다'며 <b>조금만 눌러도 책상 바닥이 느껴진다</b>고 적었습니다. SOFT와 XSOFT의 미끄러짐 차이는 뚜렷하고, MID와 XSOFT는 거의 다른 패드처럼 느껴질 수 있다고 했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "같은 리뷰는 <b>점 모양 발판(도트 스케이트)을 쓰는 사람에게는 XSOFT를 권하지 않는다</b>고 했고, 리뷰어가 추천한 단단함은 '눈에 띄게 더 단단한' SOFT였습니다. 장점은 마감·박음질·단단함 선택, 단점은 거친 표면과 머리카락·각질이 잘 끼는 점입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "게이밍셋업 리뷰(2023-05-25 갱신, SOFT판으로 시험, 9.5/10)는 단단함에 따라 속도와 멈춤이 바뀌어 'MID가 가장 빠르고 XSOFT가 컨트롤이 가장 좋다'고 정리했습니다. XSOFT를 직접 시험한 리뷰는 아니라는 점은 감안하세요. 단점으로는 무광 책상에서 바닥이 덜 붙는 점과 먼지·털이 잘 끼는 점을 꼽았습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "이 페이지 표기('Zero Xsoft', FX 없음)는 [[AC]]명입니다. 이 표기는 박음질 없는 클래식판인지 박음질 있는 FX판인지 기록만으로는 갈리지 않아, 이름에 아티산·제로·XSOFT가 함께 들어간 기록을 모두 합쳐 보면 [[AC:~^artisan.*zero.*xsoft]]명이고 그중 발로란트가 [[AGC:val:~^artisan.*zero.*xsoft]]명으로 대부분입니다. 한국 선수 기록은 [[KAC:~^artisan.*zero.*xsoft]]건(오버워치 FiNN, 발로란트 Xross)입니다([[today]] 집계).",
+   "해마다 마우스패드 기록 가운데 XSOFT 계열 비율은 2023년 [[Y:2023:~^artisan.*zero.*xsoft]]% → 2024년 [[Y:2024:~^artisan.*zero.*xsoft]]% → 2025년 [[Y:2025:~^artisan.*zero.*xsoft]]% → 2026년 [[Y:2026:~^artisan.*zero.*xsoft]]%입니다. 최근 2년([[since]] 이후)만 보면 제로 계열 단단함 표기는 SOFT [[C:~^artisan.*zero.*(?<!x)soft]]명, MID [[C:~^artisan.*zero.*mid]]명, XSOFT [[C:~^artisan.*zero.*xsoft]]명으로, 같은 표면이라도 프로 기록은 SOFT 쪽에 더 많이 몰려 있습니다.",
+   "감도와 같이 보면 차이가 있습니다. 감도 기록이 있는 발로란트 프로 가운데 제로 XSOFT 계열 20명은 한 바퀴 거리 중앙값이 <b>64.1cm</b>, 제로 SOFT 계열 61명은 54.4cm로 XSOFT 쪽이 약 10cm 느린 감도였습니다(전체 기간, 2026-12-29 집계). 팔을 크게 쓰는 느린 감도에서 '멈춤'을 찾는 사람이 XSOFT를 고른다는 해석과 들어맞지만, 표본이 작고 기록 날짜가 제각각이라 감도 때문에 골랐다고 단정할 수는 없습니다."
+  ],
+  "skip": [
+   "점 모양 발판(도트 스케이트)을 붙여 쓴다면: 프로세팅스 리뷰가 XSOFT를 권하지 않은 경우입니다. 같은 표면에 더 단단한 <a href='/gear/artisan-zero-soft/'>제로 SOFT</a>부터 보세요.",
+   "마우스를 패드에 눌러 쓰는 편이라면: 리뷰 표현대로 조금만 눌러도 바닥이 느껴질 만큼 무릅니다. 고른 미끄러짐을 원하면 같은 표면의 MID(<a href='/gear/artisan-fx-zero-mid/'>FX 제로 MID</a>)가 반대쪽 선택입니다.",
+   "빠른 감도로 손목 위주로 조준한다면: 우리 기록에서 XSOFT를 쓰는 발로란트 프로는 느린 감도 쪽이었습니다. 멈춤보다 빠른 출발이 중요하면 같은 회사의 <a href='/gear/artisan-hien/'>히엔</a>이 더 빠른 패드입니다.",
+   "책상이 무광이라 패드가 밀리는 게 걱정이라면: 제로 SOFT 리뷰에서 바닥 고무가 무광 책상에 덜 붙는다고 했으니 큰 크기(XL 이상)를 고르거나 책상 표면을 먼저 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "ARTISAN(공식 글로벌 몰)",
+    "title": "ZERO CLASSIC",
+    "url": "https://artisan-jp.com/global/classic-zero",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ARTISAN(공식, 옛 영문 페이지)",
+    "title": "NINJA FX ZERO",
+    "url": "https://www.artisan-jp.com/fx-zero-eng.html",
+    "date": "확인 2026-12-23"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Artisan Zero Review",
+    "url": "https://prosettings.net/reviews/artisan-zero/",
+    "date": "2025-03-25"
+   },
+   {
+    "outlet": "The Gaming Setup",
+    "title": "Artisan Zero Review",
+    "url": "https://thegamingsetup.com/artisan-zero-review",
+    "date": "2023-05-25 갱신"
+   }
+  ]
  }
 }

@@ -1,4 +1,6 @@
 aoc-agon-ag251fz: 16건
+artisan-zero-xsoft: 20명
+artisan-zero-xsoft: 61명
 astro-a50: 3건
 beyerdynamic-mmx-300: 6명
 corsair-k70: 6명

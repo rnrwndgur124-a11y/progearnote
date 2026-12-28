@@ -38,13 +38,19 @@ def table(B, x, all_ps):
     fam = me[0]
     new, _ = B.RECENT.split(B, all_ps)
     ca, cn = B.gear_counts(all_ps, 'pad'), B.gear_counts(new, 'pad')
-    cell, names = {}, {}
+    # 2026-12-29 06:30: 최근 기록은 이름 대표 표기가 전체 기간과 달라질 수 있어(대소문자 등) norm 으로 맞춘다.
+    # 예전엔 cn.get(n) 이라 'Ninja FX Zero Soft' 최근 25명이 0으로 빠져 FX SOFT '최근 4'로 적혔다.
+    cnn = {}
+    for n, v in cn.items():
+        cnn[B.norm(n)] = cnn.get(B.norm(n), 0) + v
+    cell, names, used = {}, {}, set()
     for n, v in ca.items():
         q = parse(n)
         if not q or q[0] != fam:
             continue
+        k = B.norm(n); rv = 0 if k in used else cnn.get(k, 0); used.add(k)
         a, r = cell.get(q[1:], (0, 0))
-        cell[q[1:]] = (a + v, r + cn.get(n, 0))
+        cell[q[1:]] = (a + v, r + rv)
         names.setdefault(q[1:], []).append((v, n))
     gens = [g for g in ('noFX', 'FX') if any(k[0] == g for k in cell)]
     GL = {'noFX': '이름에 FX 없음', 'FX': '이름에 FX 있음'}   # FX 없이 적힌 기록이 클래식판인지는 기록만으로 알 수 없다(하야테 오츠는 FX 줄 제품)

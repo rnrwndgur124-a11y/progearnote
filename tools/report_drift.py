@@ -89,6 +89,16 @@ def r6_ads():   # tools/report_r6_ads.py 셈법(배율별 ADS 1배율 칸이 있
         if x > 0: v.append(x)
     return len(v), sum(x < 50 for x in v) / len(v) > .5
 
+def zero_xs():   # 12-29 06:30 gear/artisan-zero-xsoft 손글: 발로란트 제로 XSOFT·SOFT 계열 한 바퀴 거리 중앙값(전체 기간)
+    import re as _re
+    S, PD = _rs()
+    def hard(p):
+        n = build.norm(p['gear'].get('pad', {}).get('full', '')).lower()
+        if not _re.search(r'artisan.*zero', n): return None
+        return 'XSOFT' if 'xsoft' in n else 'SOFT' if 'soft' in n else None
+    D = {h: [S.cm(p) for p in PD.PS if p['game'] == 'valorant' and hard(p) == h and S.ok(p)] for h in ('XSOFT', 'SOFT')}
+    return len(D['XSOFT']), statistics.median(D['XSOFT']) > statistics.median(D['SOFT'])
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -116,6 +126,9 @@ CHECKS = [
     # 12-29 04:30 레식 감도·ADS 리포트
     ('rainbow-six-siege-pro-sensitivity-ads', '1배율 ADS 칸 인원', 234, lambda: r6_ads()[0], 'n'),
     ('rainbow-six-siege-pro-sensitivity-ads', '1배율 50 미만이 과반(제목 결론)', True, lambda: r6_ads()[1], 'eq'),
+    # 12-29 06:30 제품 손글 artisan-zero-xsoft 의 감도 비교 문장(손 숫자 20명·61명)
+    ('gear/artisan-zero-xsoft', '발로란트 제로 XSOFT 계열 감도 인원', 20, lambda: zero_xs()[0], 'n'),
+    ('gear/artisan-zero-xsoft', 'XSOFT 쪽이 SOFT보다 느린 감도(본문 결론)', True, lambda: zero_xs()[1], 'eq'),
 ]
 
 bad = 0
