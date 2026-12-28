@@ -74,6 +74,21 @@ def cmp_gv():
     return c('valorant', v3) > c('valorant', sl2) and c('counterstrike', sl2) > c('counterstrike', v3)
 
 # (slug, 무엇, 본문 값, 지금 값을 내는 함수, 종류: 'n' 인원(10% 넘게 다르면 알림) / 'eq' 결론(다르면 알림))
+def r6_ads():   # tools/report_r6_ads.py 셈법(배율별 ADS 1배율 칸이 있는 레식 선수, 50 미만이 과반인지)
+    import json
+    raw = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'players.json'), encoding='utf-8'))
+    tab = {}
+    for r in raw['rainbowsix']:
+        for tn, d in (r.get('set') or {}).items():
+            if 'mouse' in tn.lower(): tab[build.clean(r.get('id')) or r['t']] = {k.lower(): v for k, v in d.items()}
+    v = []
+    for p in ps:
+        if p['game'] != 'rainbowsix' or p['id'] not in tab: continue
+        try: x = float(str(tab[p['id']].get('ads1x')).strip())
+        except Exception: continue
+        if x > 0: v.append(x)
+    return len(v), sum(x < 50 for x in v) / len(v) > .5
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -98,6 +113,9 @@ CHECKS = [
     ('compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro', 'V4 프로 선수 중 4,000Hz 이상 0명', 0, lambda: sum(1 for p in mus(['Razer DeathAdder V4 Pro']) if str((p.get('set') or {}).get('hz') or '').isdigit() and int(p['set']['hz']) >= 4000), 'eq'),
     ('compare/zowie-xl2566k-vs-zowie-xl2546x', '2025년 이후 모니터 기록', 794, lambda: len(since_all('monitor')), 'n'),
     ('compare/zowie-xl2566k-vs-zowie-xl2546x', '2025년 이후 모니터 1위 XL2566K', [build.norm('ZOWIE XL2566K')], lambda: top(build.gear_counts(since_all('monitor'), 'monitor')), 'eq'),
+    # 12-29 04:30 레식 감도·ADS 리포트
+    ('rainbow-six-siege-pro-sensitivity-ads', '1배율 ADS 칸 인원', 234, lambda: r6_ads()[0], 'n'),
+    ('rainbow-six-siege-pro-sensitivity-ads', '1배율 50 미만이 과반(제목 결론)', True, lambda: r6_ads()[1], 'eq'),
 ]
 
 bad = 0
