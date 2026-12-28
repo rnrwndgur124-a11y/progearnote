@@ -198,29 +198,54 @@ def game_guides(GS, L):
         secs = ''
         names = {'mouse': '마우스', 'keyboard': '키보드', 'pad': '마우스패드', 'headset': '헤드셋', 'monitor': '모니터'}
         prods = []
+        nz = lambda x: ''.join(ch for ch in x.lower() if ch.isalnum())
+        since = f"{int(st['since'][:4])}년 {int(st['since'][5:7])}월" if st.get('since') else ''
+        def rtop(k):
+            x = st.get(k + '_r') or []
+            return x[0] if x else None
+        moved = []
         for k, ko in names.items():
             xs = st.get(k) or []
             if not xs: continue
-            prods.append(xs[0][0])
+            rx = st.get(k + '_r') or []
+            prods.append(rx[0][0] if rx else xs[0][0])
             lst = ', '.join(f"{L['g'](n)}({p}%)" for n, v, p in xs[1:4])
-            secs += f"<h2>{nm} 프로 {ko}</h2><p>{nm} 프로 {st[k + '_total']:,}명 중 가장 많이 쓰는 {J(ko, '은', '는')} {L['g'](xs[0][0])}로 {xs[0][2]}%입니다. 그다음은 {lst} 순입니다.</p>"
+            tie = [x for x in rx if x[1] == rx[0][1]] if rx else []
+            if len(tie) > 1:
+                same = any(nz(x[0]) == nz(xs[0][0]) for x in tie)
+                if not same: moved.append(ko)
+                rec = f" 최근 2년 기록 {st[k + '_rt']:,}명만 보면 {', '.join(L['g'](x[0]) for x in tie)} {len(tie)}개가 {tie[0][2]}%씩 같은 수로 공동 1위입니다."
+            elif rx and nz(rx[0][0]) == nz(xs[0][0]):
+                rec = f" 최근 2년 기록 {st[k + '_rt']:,}명만 봐도 1위는 같은 {L['g'](rx[0][0])}({rx[0][2]}%)입니다."
+            elif rx:
+                moved.append(ko)
+                rec = (f" 최근 2년 기록 {st[k + '_rt']:,}명만 보면 1위는 <b>{L['g'](rx[0][0])}</b>({rx[0][2]}%)"
+                       + (f"이고 그다음은 {', '.join(L['g'](n) + f'({p}%)' for n, v, p in rx[1:3])} 순입니다." if len(rx) > 1 else "입니다."))
+            else:
+                rec = f" 최근 2년 {ko} 기록은 {st.get(k + '_rt', 0)}명이라 따로 순위를 내지 않았습니다."
+            secs += f"<h2>{nm} 프로 {ko}</h2><p>전체 기간 {st[k + '_total']:,}명 중 가장 많이 쓰는 {J(ko, '은', '는')} {L['g'](xs[0][0])}({xs[0][2]}%)이고, 그다음은 {lst} 순입니다.{rec}</p>"
             if k == 'mouse' and st.get('mouse_vs'):
                 a, b = st['mouse_vs']
                 secs += f"<p>전체 프로 평균과 비교하면, {nm} 프로는 {L['g'](a)} 비율이 전체보다 {b}%p {'높습니다' if b > 0 else '낮습니다'}. 게임의 특성이 장비 선택에도 드러나는 부분입니다.</p>"
+        nrec = sum(1 for k in names if st.get(k + '_r'))
+        secs = (f"<p>부위별 순위는 두 가지로 셉니다. 하나는 옛 기록까지 합친 전체 기간이고, 다른 하나는 게임별 순위 페이지와 같은 최근 2년({since} 이후) 확인 기록입니다. 전체 기간에는 몇 년 전 기록이 함께 들어 있어 지금 많이 쓰는 모델과 다를 수 있으니, 지금 살 장비를 고른다면 최근 2년 쪽을 먼저 보세요."
+                + (f" {J(nm, '은', '는')} 최근 2년 기록이 30명을 넘는 {nrec}개 부위 가운데 {len(moved)}개({'·'.join(moved)})에서 두 기준의 1위가 다릅니다.</p>" if moved else (f" {J(nm, '은', '는')} 최근 2년 기록이 30명을 넘는 {nrec}개 부위 모두 두 기준의 1위가 같습니다.</p>" if nrec else f" {J(nm, '은', '는')} 최근 2년 기록이 30명을 넘는 부위가 없어 전체 기간 순위 위주로 봐야 합니다.</p>"))) + secs
         rr = st.get('refresh'); rs = st.get('res')
         if rr and rs:
-            secs += f"<h2>화면 설정</h2><p>{nm} 프로의 모니터 주사율은 {', '.join(f'{h}Hz {p}%' for h, p in rr[:3])} 순이고, 해상도는 {', '.join(f'{r} {p}%' for r, p in rs[:3])} 순입니다.</p>"
+            rq = st.get('refresh_r') or []
+            secs += (f"<h2>화면 설정</h2><p>전체 기간 기록으로 {nm} 프로의 모니터 주사율은 {', '.join(f'{h}Hz {p}%' for h, p in rr[:3])} 순이고, 해상도는 {', '.join(f'{r} {p}%' for r, p in rs[:3])} 순입니다."
+                     + (f" 최근 2년 기록 {st['refresh_rt']:,}명만 보면 주사율은 {', '.join(f'{h}Hz {p}%' for h, p in rq[:3])} 순입니다." if rq else '') + "</p>")
         kr = st.get('kr', 0)
         if kr:
-            secs += f"<h2>한국 선수들은?</h2><p>프로장비노트에 정리된 한국 {nm} 선수는 {kr}명입니다. 한국 선수들이 가장 많이 쓰는 마우스는 {L['g'](st['kr_mouse'][0])}({st['kr_mouse'][1]}명)입니다. 선수별 장비는 <a href=\"{L['root']}kr/\">한국 선수 장비 모음</a>에서 볼 수 있습니다.</p>"
+            secs += f"<h2>한국 선수들은?</h2><p>프로장비노트에 정리된 한국 {nm} 선수는 {kr}명입니다. 전체 기간 기록으로 한국 선수들이 가장 많이 쓰는 마우스는 {L['g'](st['kr_mouse'][0])}({st['kr_mouse'][1]}명)입니다. 선수별 장비는 <a href=\"{L['root']}kr/\">한국 선수 장비 모음</a>에서 볼 수 있습니다.</p>"
         secs += f"<h2>정리</h2><p>{J(nm, '을', '를')} 잘하고 싶다면 장비보다 연습이 먼저인 건 분명합니다. 다만 장비를 바꿀 계획이라면, 많은 프로가 오래 검증한 모델을 기준으로 내 손과 습관에 맞는지 비교해 보는 것이 가장 실패가 적은 방법입니다. 순위는 매일 새로 집계되니 <a href=\"{L['root']}{st['short']}/mouse/\">{nm} 프로 마우스 순위</a>에서 최신 흐름을 확인하세요.</p>"
         out.append(dict(slug=f"{st['short']}-pro-gear", cat='게임별 정리', date='2026-12-03',
             title=f"{nm} 프로게이머 장비 총정리 — 마우스·키보드·모니터 1위는?",
-            desc=f"{nm} 프로 {st['n']:,}명의 마우스·키보드·마우스패드·헤드셋·모니터와 화면 설정을 한눈에. 1위 마우스는 {top('mouse')[0] if top('mouse') else '-'}.",
+            desc=f"{nm} 프로 {st['n']:,}명의 마우스·키보드·마우스패드·헤드셋·모니터와 화면 설정을 한눈에. 최근 2년 1위 마우스는 {(rtop('mouse') or top('mouse') or ['-'])[0]}.",
             kw=f"{nm} 프로 장비, {nm} 프로게이머 마우스, {nm} 프로 세팅, {nm} 마우스 추천, {nm} 모니터",
             products=prods[:3], body=f"<p>{intro}</p><p>이 글은 Liquipedia에 장비가 기록된 {nm} 프로 {st['n']:,}명의 데이터를 프로장비노트가 직접 집계해 정리한 것입니다.</p>" + secs,
-            faq=[(f"{nm} 프로들이 가장 많이 쓰는 마우스는?", f"{top('mouse')[0]}입니다. {nm} 프로 중 {top('mouse')[2]}%가 씁니다." if top('mouse') else '자료가 부족합니다.'),
-                 (f"{nm} 프로들은 모니터 주사율을 얼마로 쓰나요?", (f"{rr[0][0]}Hz를 가장 많이 씁니다({rr[0][1]}%)." if rr else '자료가 부족합니다.')),
+            faq=[(f"{nm} 프로들이 가장 많이 쓰는 마우스는?", ((f"최근 2년 기록 기준으로는 {rtop('mouse')[0]}({rtop('mouse')[2]}%)입니다. " if rtop('mouse') else '') + f"옛 기록까지 합친 전체 기간으로는 {top('mouse')[0]}({top('mouse')[2]}%)입니다.") if top('mouse') else '자료가 부족합니다.'),
+                 (f"{nm} 프로들은 모니터 주사율을 얼마로 쓰나요?", ((f"최근 2년 기록 기준으로 {st['refresh_r'][0][0]}Hz가 가장 많습니다({st['refresh_r'][0][1]}%). " if st.get('refresh_r') else '') + f"전체 기간 기록으로는 {rr[0][0]}Hz가 {rr[0][1]}%입니다.") if rr else '자료가 부족합니다.'),
                  ("이 자료는 얼마나 자주 바뀌나요?", "프로장비노트는 매일 새벽 장비 자료를 새로 받아 순위를 다시 계산합니다. 글 속 숫자도 빌드할 때마다 최신 값으로 바뀝니다.")]))
     return out
 
@@ -334,10 +359,14 @@ def compare_guide(GS, L):
     def top(v, k):
         xs = [x for x in v.get(k) or [] if ' ' in x[0].strip()]
         return xs[0] if xs else None
+    def rtop(v, k):
+        xs = [x for x in v.get(k + '_r') or [] if ' ' in x[0].strip()]
+        return xs[0] if xs else None
     nz = lambda x: ''.join(ch for ch in x.lower() if ch.isalnum())
     tr = ''.join(
         f"<tr><td><a href='{root}{v['short']}/'>{v['name']}</a></td><td class='c'>{v['mouse_total']:,}</td>"
         f"<td>{g(top(v,'mouse')[0])} <span class='mut'>{top(v,'mouse')[2]}%</span></td>"
+        f"<td>{(g(rtop(v,'mouse')[0]) + ' <span class=mut>' + str(rtop(v,'mouse')[2]) + '% · ' + format(v['mouse_rt'], ',') + '명</span>') if rtop(v,'mouse') else ('<span class=mut>' + str(v['mouse_rt']) + '명뿐</span>' if v.get('mouse_rt') else '<span class=mut>기록 없음</span>')}</td>"
         f"<td>{(g(top(v,'keyboard')[0]) + ' <span class=mut>' + str(top(v,'keyboard')[2]) + '%</span>') if top(v,'keyboard') else '-'}</td>"
         f"<td>{(g(top(v,'monitor')[0]) + ' <span class=mut>' + str(top(v,'monitor')[2]) + '%</span>') if top(v,'monitor') else '-'}</td></tr>"
         for k, v in rows)
@@ -347,6 +376,18 @@ def compare_guide(GS, L):
     hi, lo = shares[0][1], shares[-1][1]
     diff = [v for _, v in rows if nz(top(v, 'mouse')[0]) != kk]
     dtxt = ', '.join(f"{v['name']}({g(top(v, 'mouse')[0])})" for v in diff[:6])
+    rrows = [v for _, v in rows if rtop(v, 'mouse')]
+    rf = collections.Counter(nz(rtop(v, 'mouse')[0]) for v in rrows); rcanon = {nz(rtop(v, 'mouse')[0]): rtop(v, 'mouse')[0] for v in rrows}
+    def rtie(v):
+        xs = [x for x in v.get('mouse_r') or [] if ' ' in x[0].strip()]
+        return [x for x in xs if x[1] == xs[0][1]] if xs else []
+    chg = [v for v in rrows if all(nz(x[0]) != nz(top(v, 'mouse')[0]) for x in rtie(v))]
+    since = next((f"{int(v['since'][:4])}년 {int(v['since'][5:7])}월" for _, v in rows if v.get('since')), '')
+    rtxt = ''
+    if rrows:
+        rk, rn = rf.most_common(1)[0]
+        rtxt = (f"최근 2년({since} 이후) 마우스 기록이 30명 이상인 게임은 {len(rrows)}개이고, 이 기준으로 1위인 게임이 가장 많은 마우스는 {g(rcanon[rk])}({rn}개 게임)입니다. "
+                + (f"전체 기간 1위와 최근 2년 1위가 다른 게임은 {len(chg)}개입니다: " + ', '.join(f"{v['name']}({g(top(v, 'mouse')[0])} → {'·'.join(g(x[0]) for x in rtie(v))}{' 공동' if len(rtie(v)) > 1 else ''})" for v in chg[:8]) + ". 이런 게임은 전체 기간 1위가 지금보다 오래된 모델로 나옵니다." if chg else "전체 기간 1위와 최근 2년 1위가 모두 같습니다."))
     return [dict(slug='pro-gear-by-game-comparison', cat='게임별 정리', date='2026-12-03',
         title=f'게임별 프로 장비 1위 비교 — {len(rows)}개 게임 마우스·키보드·모니터 한눈에',
         desc=f'{len(rows)}개 게임 프로 선수들이 가장 많이 쓰는 마우스·키보드·모니터를 한 표로 비교. 게임마다 장비 취향이 어떻게 다른지 매일 새 자료로 갱신.',
@@ -355,12 +396,12 @@ def compare_guide(GS, L):
         faq=[('게임마다 프로 마우스가 다른 이유는?', '게임마다 손을 쓰는 방식이 다르기 때문입니다. 한 번에 정확히 조준해야 하는 택티컬 FPS는 가볍고 대칭인 마우스가, 클릭과 키 입력이 많은 전략 게임은 손에 익은 모양이 오래 유지되는 마우스가 많이 쓰입니다. 지역 스폰서 계약도 영향을 줍니다.'),
              ('이 표는 언제 기준인가요?', '프로장비노트는 매일 새벽 공개 위키의 프로 장비 자료를 새로 받아 표를 다시 계산합니다. 페이지를 열 때마다 가장 최근 자료 기준입니다.'),
              ('선수가 적은 게임은 왜 빠졌나요?', '마우스 자료가 20명 미만인 게임은 1위가 한두 명 차이로 바뀌어 의미 있는 비교가 어렵기 때문에 표에서 뺐습니다. 해당 게임 선수들은 게임별 페이지에서 볼 수 있습니다.')],
-        body=P(f'같은 프로게이머라도 어떤 게임을 하느냐에 따라 쓰는 장비가 꽤 다릅니다. 프로장비노트가 모은 자료 중 마우스 기록이 20명 이상인 {len(rows)}개 게임을 골라, 게임마다 가장 많이 쓰는 마우스·키보드·모니터를 한 표에 모았습니다. 퍼센트는 그 게임 안에서 해당 장비를 쓰는 선수 비율입니다.') +
-        f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>마우스 자료</th><th>마우스 1위</th><th>키보드 1위</th><th>모니터 1위</th></tr></thead><tbody>{tr}</tbody></table></div>" +
+        body=P(f'같은 프로게이머라도 어떤 게임을 하느냐에 따라 쓰는 장비가 꽤 다릅니다. 프로장비노트가 모은 자료 중 마우스 기록이 20명 이상인 {len(rows)}개 게임을 골라, 게임마다 가장 많이 쓰는 마우스·키보드·모니터를 한 표에 모았습니다. 퍼센트는 그 게임 안에서 해당 장비를 쓰는 선수 비율입니다. 키보드·모니터 1위와 첫 마우스 열은 옛 기록까지 합친 전체 기간 기준이고, 둘째 마우스 열만 게임별 순위 페이지와 같은 최근 2년 기준입니다(30명 미만 게임은 비움).') +
+        f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>마우스 자료</th><th>마우스 1위(전체 기간)</th><th>마우스 1위(최근 2년)</th><th>키보드 1위</th><th>모니터 1위</th></tr></thead><tbody>{tr}</tbody></table></div>" +
         '<h2>표에서 보이는 것</h2>' + P(
-        f'{len(rows)}개 게임 가운데 마우스 1위가 {g(king)}인 게임이 {kn}개로 가장 많습니다. 장르를 가리지 않고 가장 넓게 쓰이는 마우스라는 뜻입니다.',
+        f'전체 기간 기록으로는 {len(rows)}개 게임 가운데 마우스 1위가 {g(king)}인 게임이 {kn}개로 가장 많습니다. 장르를 가리지 않고 가장 넓게 쓰이는 마우스라는 뜻입니다.',
         f'한 모델에 쏠림이 가장 심한 게임은 {hi["name"]}로, 1위 마우스를 쓰는 선수가 {top(hi, "mouse")[2]}%입니다. 반대로 {lo["name"]}는 1위 비율이 {top(lo, "mouse")[2]}%에 그쳐 선수마다 고르는 마우스가 다양합니다.',
-        (f'1위가 다른 게임도 있습니다: {dtxt}. 이런 게임은 장르 특성이나 지역 스폰서 영향이 크게 나타나는 경우가 많아, 해당 게임을 주로 한다면 게임별 페이지의 순위를 함께 보는 것이 좋습니다.' if diff else '')) +
+        rtxt, (f'전체 기간 기준으로 1위가 다른 게임도 있습니다: {dtxt}. 이런 게임은 장르 특성이나 지역 스폰서 영향이 크게 나타나는 경우가 많아, 해당 게임을 주로 한다면 게임별 페이지의 순위를 함께 보는 것이 좋습니다.' if diff else '')) +
         '<h2>내 장비를 고를 때</h2>' + P(
         f'내가 주로 하는 게임의 1위 장비가 좋은 출발점이지만, 결국 중요한 것은 내 손과 자리에 맞는지입니다. 마우스 고르는 기준은 <a href="{root}guide/gaming-mouse-guide/">게이밍 마우스 고르는 법</a>에, 손 크기와 쓰는 방식으로 장비를 추천받고 싶다면 <a href="{root}match/">내 장비 찾기</a>를 써 보세요.'))]
 
@@ -387,19 +428,20 @@ def more_guides(S, GS, L):
             '<h2>마우스패드</h2>' + P(f'마우스패드는 {bl("pad")} 순입니다. 패드는 값이 상대적으로 싸고 자주 바꾸는 소모품이라, 마우스 브랜드를 따라 같은 브랜드 패드를 쓰는 경우도 많습니다. 고르는 기준은 <a href="' + root + 'guide/mousepad-guide/">마우스패드 고르는 법</a>을 참고하세요.') + (('<h2>브랜드별 자세히 보기</h2>' + P(f'프로 장비 기록이 30건 넘는 브랜드 {len(L.get("brands", []))}곳은 브랜드마다 부위별 모델 순위, 쓰는 한국 선수, 게임별 비율을 따로 정리했습니다. 기록 수가 많은 순입니다.') + "<div class='chips'>" + ''.join(f"<a href='{u}'>{n} · {c:,}건</a>" for n, u, _, c in L['brands']) + '</div>') if L.get('brands') else '')))
     v, c = GS.get('valorant'), GS.get('counterstrike')
     def tops(st, k, n=3):
-        return ', '.join(f'{g(x[0])}({x[2]}%)' for x in [y for y in st.get(k, []) if ' ' in y[0]][:n])
+        return ', '.join(f'{g(x[0])}({x[2]}%)' for x in [y for y in (st.get(k + '_r') or st.get(k, [])) if ' ' in y[0]][:n])
     if v and c and v.get('mouse') and c.get('mouse'):
         out.append(dict(slug='valorant-vs-cs2-pro-gear', cat='게임별 정리', date='2026-12-03',
             title='발로란트 vs CS2 프로 장비 비교 — 같은 택티컬 FPS인데 뭐가 다를까',
             desc='발로란트와 CS2 프로 선수들의 마우스·키보드·모니터·해상도 차이를 자료로 비교. 두 게임을 같이 하는 사람이 장비를 고를 때 볼 점.',
             kw='발로란트 CS2 장비 차이, 발로란트 프로 마우스, CS2 프로 마우스, 발로란트 키보드, CS2 해상도, 발로란트 해상도, 택티컬 FPS 장비',
-            products=[v['mouse'][0][0], (v.get('keyboard') or [[S['keyboard'][0][0]]])[0][0], (c.get('monitor') or [[S['monitor'][0][0]]])[0][0]],
+            products=[(v.get('mouse_r') or v['mouse'])[0][0], (v.get('keyboard_r') or v.get('keyboard') or [[S['keyboard'][0][0]]])[0][0], (c.get('monitor_r') or c.get('monitor') or [[S['monitor'][0][0]]])[0][0]],
             faq=[('발로란트와 CS2를 같은 장비로 해도 되나요?', '네, 충분히 됩니다. 두 게임 모두 정확한 한 발 조준이 중요한 택티컬 FPS라 같은 장비를 쓰는 프로도 많습니다. 다만 해상도와 감도는 게임마다 따로 맞추는 것이 좋습니다. 감도는 감도 변환기로 바꾸면 손 감각을 그대로 옮길 수 있습니다.'),
                  ('왜 CS2 프로는 4:3 해상도를 많이 쓰나요?', 'CS2는 4:3 화면을 가로로 늘리면 캐릭터가 넓게 보이는 효과가 있고, 오래 이어진 대회 문화의 영향도 큽니다. 발로란트는 늘려도 캐릭터가 넓어지지 않아 대부분 1920x1080을 씁니다.'),
                  ('어느 게임 프로 장비를 참고해야 하나요?', '주로 하는 게임 쪽을 보세요. 마우스와 모니터는 두 게임이 비슷하고, 키보드와 해상도에서 차이가 납니다.')],
-            body=P(f'발로란트와 CS2는 둘 다 한 발 조준이 중요한 택티컬 FPS라 장비도 비슷할 것 같지만, 자료를 나란히 놓으면 차이가 보입니다. 프로장비노트 자료 기준 마우스 기록은 발로란트 {v["mouse_total"]:,}명, CS2 {c["mouse_total"]:,}명입니다.') +
-            '<h2>마우스: 거의 같다</h2>' + P(f'발로란트 상위 마우스는 {tops(v, "mouse")}, CS2는 {tops(c, "mouse")}입니다. 두 게임 모두 가볍고 좌우 대칭인 무선 마우스가 위에 있습니다. 한 번에 정확히 멈춰 조준하는 동작이 같기 때문입니다.') +
-            '<h2>키보드: 발로란트 쪽이 더 빠르게 바뀌었다</h2>' + P(f'발로란트 상위 키보드는 {tops(v, "keyboard")}, CS2는 {tops(c, "keyboard")}입니다. 발로란트는 움직이다 멈춰야 총이 정확해지는 게임이라, 키를 떼는 순간 바로 멈추게 해 주는 래피드 트리거 키보드가 빠르게 퍼졌습니다. CS2도 같은 흐름이 있지만 오래 쓰던 키보드를 유지하는 선수가 상대적으로 많습니다.') +
+            body=P(f'발로란트와 CS2는 둘 다 한 발 조준이 중요한 택티컬 FPS라 장비도 비슷할 것 같지만, 자료를 나란히 놓으면 차이가 보입니다. 프로장비노트 자료 기준 마우스 기록은 발로란트 {v["mouse_total"]:,}명, CS2 {c["mouse_total"]:,}명이고, 아래 순위는 지금 쓰는 장비가 보이도록 게임별 순위 페이지와 같은 최근 2년 기록(발로란트 {v.get("mouse_rt", 0):,}명, CS2 {c.get("mouse_rt", 0):,}명)으로 셌습니다.') +
+            '<h2>마우스: 거의 같다</h2>' + P(f'발로란트 상위 마우스는 {tops(v, "mouse")}, CS2는 {tops(c, "mouse")}입니다. 두 게임 모두 상위권에 가볍고 좌우 대칭인 무선 마우스가 많습니다. 한 번에 정확히 멈춰 조준하는 동작이 같기 때문입니다.') +
+            (('<h2>키보드: 발로란트 쪽이 더 빠르게 바뀌었다</h2>' if v['kb_rt_r'][0] - c['kb_rt_r'][0] >= 10 else '<h2>키보드: 두 게임 모두 자석축으로</h2>') + P(f'발로란트 상위 키보드는 {tops(v, "keyboard")}, CS2는 {tops(c, "keyboard")}입니다. 최근 2년 기록에서 키 깊이를 재는 자석·아날로그축(래피드 트리거) 키보드 비율은 발로란트 {v["kb_rt_r"][0]}%({v["kb_rt_r"][1]}명 중), CS2 {c["kb_rt_r"][0]}%({c["kb_rt_r"][1]}명 중)입니다. 발로란트는 움직이다 멈춰야 총이 정확해지는 게임이라, 키를 떼는 순간 바로 멈추게 해 주는 래피드 트리거 키보드가 빠르게 퍼졌습니다.' + (' CS2도 같은 흐름이 있지만 일반 기계식 키보드를 그대로 쓰는 선수가 아직 절반 가까이 됩니다.' if c['kb_rt_r'][0] <= 60 and v['kb_rt_r'][0] - c['kb_rt_r'][0] >= 10 else ''))
+             if v.get('kb_rt_r') and c.get('kb_rt_r') else '<h2>키보드</h2>' + P(f'발로란트 상위 키보드는 {tops(v, "keyboard")}, CS2는 {tops(c, "keyboard")}입니다.')) +
             '<h2>모니터와 해상도: 가장 큰 차이</h2>' + P(f'모니터는 발로란트 {tops(v, "monitor", 2)}, CS2 {tops(c, "monitor", 2)}로 대회용 24~25인치 고주사율 모니터가 중심입니다. 가장 큰 차이는 해상도입니다. CS2는 4:3 해상도를 쓰는 프로가 많고, 발로란트는 대부분 1920x1080입니다. 이유는 <a href="' + root + 'guide/cs2-stretched-4-3/">CS2 4:3 늘리기 가이드</a>에 정리해 두었습니다.') +
             '<h2>두 게임을 같이 한다면</h2>' + P(f'장비는 하나로 맞추고, 감도만 게임마다 바꾸면 됩니다. <a href="{root}sens/">감도 변환기</a>로 한 게임의 감도를 다른 게임 감도로 바꿀 수 있습니다. 게임별 전체 순위는 <a href="{root}val/">발로란트 프로 장비</a>와 <a href="{root}cs/">CS2 프로 장비</a>에서 볼 수 있습니다.')))
     out.append(dict(slug='desk-setup-ergonomics', cat='의자·책상', date='2026-12-03',

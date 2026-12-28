@@ -2740,7 +2740,7 @@ def guide_pages(ps):
     S['kr_mouse'] = km[0] if km else None
     S['kr_top_game'] = GAMES[collections.Counter(p['game'] for p in kr).most_common(1)[0][0]]
     allm = gear_counts(ps, 'mouse'); allt = sum(allm.values())
-    GS = {}
+    GS = {}; _GS_DISP = {}
     for g in GAMES:
         gp = [p for p in ps if p['game'] == g]
         st = {'n': len(gp), 'short': GAME_SHORT[g], 'name': NAV_NAME.get(g, GAMES[g])}
@@ -2750,6 +2750,19 @@ def guide_pages(ps):
             st[k + '_total'] = t
         if st['mouse']:
             n0 = st['mouse'][0][0]; st['mouse_vs'] = (n0, round(st['mouse'][0][2] - allm[n0] / allt * 100, 1))
+        # 2026-12-29: 전체 기간 1위는 2018~2020 기록이 섞여 옛 모델이 나옴(OW 키보드 G PRO ↔ 최근 2년 Wooting 60HE) → 순위 페이지와 같은 최근 2년 기준을 같이 셈
+        st['since'] = RECENT.cutoff(sys.modules[__name__]).isoformat(); gr = RECENT.split(sys.modules[__name__], [p for p in gp if not prerel(p)])[0]   # 게임 순위 페이지(RECENT.section)와 같은 사람 수
+        for k, _ in SLOTS:
+            c = gear_counts(gr, k); t = sum(c.values())
+            _dn = _GS_DISP.setdefault(k, {norm(n): n for n in gear_counts(ps, k)})   # 표기만 다른 이름(HyperX Cloud 2 ↔ II)을 전체 기간과 같은 이름으로
+            c = collections.Counter({_dn.get(norm(n), n): v for n, v in c.items()})
+            st[k + '_r'] = [(n, v, round(v / t * 100, 1)) for n, v in c.most_common(3)] if t >= 30 else []
+            st[k + '_rt'] = t
+        rr = collections.Counter(p['refresh'] for p in gr if p['refresh'].isdigit()); rt = sum(rr.values())
+        st['refresh_r'] = [(h, round(v / rt * 100)) for h, v in rr.most_common(3)] if rt >= 30 else []; st['refresh_rt'] = rt
+        _kb = [rtkb.is_rt(p['gear']['keyboard']['full']) for p in gr if p['gear'].get('keyboard', {}).get('full')]
+        _kn = [x for x in _kb if x is not None]
+        st['kb_rt_r'] = (round(sum(_kn) / len(_kn) * 100), len(_kn)) if len(_kn) >= 30 else None
         rr = collections.Counter(p['refresh'] for p in gp if p['refresh'].isdigit()); rt = sum(rr.values())
         rs = collections.Counter(p['res'] for p in gp if p['res']); st_ = sum(rs.values())
         st['refresh'] = [(h, round(v / rt * 100)) for h, v in rr.most_common(3)] if rt else []
