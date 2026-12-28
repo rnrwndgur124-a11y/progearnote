@@ -457,6 +457,7 @@ def skey(n):
 
 MSPEC = {}
 GW = {}
+GWR = {}   # 2024년 이후 기록 평균 마우스 무게(30명 이상) — 전체 기간 평균은 연도가 섞임(2026-12-28)
 GEDPI = {}
 try:
     for _x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'mouse_specs.json'), encoding='utf-8')):
@@ -1730,7 +1731,7 @@ def game_page(gk, ps):
     kr_top = f"<section class='sec' id='krtop'><div class='sec-h'><div><h2>한국 {esc(sh_)} 선수 장비</h2><p>최근 확인된 순 · 전체 {len(kr)}명</p></div><a class='more' href='{ROOT}kr/'>한국 프로 전체 →</a></div><div class='grid'>{''.join(pcard(p) for p in kr[:6])}</div></section>" if len(kr) >= 3 else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / {esc(g)}</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(g)} 프로 장비</h1>
-<p class="lead">{esc(g)} 프로 선수 {n_all}명의 장비 기록을 모아 마우스·키보드·마우스패드·헤드셋·모니터 순위를 냈습니다.{f' 한국 선수 {len(kr)}명은 따로 모았습니다.' if len(kr) >= 3 else ''}{KR_NOTE.get(gk, '')}{f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
+<p class="lead">{esc(g)} 프로 선수 {n_all}명의 장비 기록을 모아 마우스·키보드·마우스패드·헤드셋·모니터 순위를 냈습니다.{f' 한국 선수 {len(kr)}명은 따로 모았습니다.' if len(kr) >= 3 else ''}{KR_NOTE.get(gk, '')}{(f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 2024년 이후 기록 <b>{GWR[gk][0]}g</b>({GWR[gk][1]}명), 옛 기록까지 합친 전체 기간 {GW[gk][0]}g이고, 전체 기간 무선 비율은 {GW[gk][1]}%입니다(<a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>)." if gk in GWR else f" 공식 무게를 확인한 마우스 기준으로 {esc(g)} 프로의 평균 마우스 무게는 <b>{GW[gk][0]}g</b>, 무선 비율은 {GW[gk][1]}%입니다(기록 연도가 섞인 전체 기간 평균, <a href='{ROOT}guide/pro-mouse-weight-analysis/'>분석 보기</a>).") if gk in GW else ''}{f" <a href='{ROOT}rl/camera/'>로켓 리그 프로 카메라 설정 보기 →</a>" if gk == 'rocketleague' else ''}{f" 프로 감도(eDPI) 중앙값은 <b>{edpi_med(gk):g}</b>입니다(<a href='{ROOT}{GAME_SHORT[gk]}/sens/'>{esc(g)} 프로 감도 전체 보기</a>)." if edpi_med(gk) and len(GEDPI.get(gk) or []) >= 50 else ''}</p></div></section>
 <main class="wrap">{kr_top}{buy_top}<section class="sec"><div class="sec-h"><div><h2>가장 많이 쓰는 장비</h2><p>{rnote}</p></div></div><div class="rank">{rank_panels(rps, SLOTS[:3])}</div>
 <div class="rank" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))">{rank_panels(rps, SLOTS[3:])}</div>{rk_links}</section>
 {game_guides(ps)}{f'<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수</h2><p>{len(kr)}명 · 최근 확인된 순</p></div></div><div class="grid">' + ''.join(pcard(p) for p in kr) + '</div></section>' if 0 < len(kr) and not kr_top else ''}{f'<section class="sec" id="kr"><div class="sec-h"><div><h2>한국 선수 더 보기</h2><p>전체 {len(kr)}명</p></div></div><div class="grid">' + ''.join(pcard(p) for p in kr[6:]) + '</div></section>' if kr_top and len(kr) > 6 else ''}
@@ -2659,6 +2660,28 @@ def guide_stats(ps):
         if len(_v) >= 30: GW[_g] = (round(sum(_v) / len(_v), 1), round(wl[_g][0] / wl[_g][1] * 100), len(_v))
     S['mw_game'] = sorted([(GAMES[g], round(sum(v) / len(v), 1), len(v), round(wl[g][0] / wl[g][1] * 100)) for g, v in wg.items() if len(v) >= 30], key=lambda x: x[1])
     S['mw_year'] = [(y, round(sum(wy[y]) / len(wy[y]), 1), len(wy[y]), round(wly[y][0] / max(1, wly[y][1]) * 100)) for y in sorted(wy) if len(wy[y]) >= 30]
+    # 2026-12-28 23:30: 게임별 전체 기간 평균은 기록 연도가 섞여(R6 2022년 이전 64%, 크로스파이어 1%) '최근 기록이 많은 게임이 가볍게' 나옴 → 2024년 이후 기록 평균·2022년 이전 비율을 같이 셈
+    wr = collections.defaultdict(list); wo = collections.Counter(); wt = collections.Counter()
+    for p in ps:
+        g = p['gear'].get('mouse')
+        if not (g and g['full']): continue
+        x = MSPEC.get(skey(g['full']))
+        if not x: continue
+        y = int(p['date'][:4]) if p['date'][:4].isdigit() else 0
+        wt[p['game']] += 1
+        if y and y < 2022: wo[p['game']] += 1
+        if y >= 2024: wr[GAMES[p['game']]].append(x['g']); GWR.setdefault(p['game'], []).append(x['g'])
+    for _g in list(GWR):
+        _v = GWR.pop(_g)
+        if len(_v) >= 30: GWR[_g] = (round(sum(_v) / len(_v), 1), len(_v))
+    S['mw_recent'] = {n: (round(sum(v) / len(v), 1), len(v)) for n, v in wr.items() if len(v) >= 30}
+    S['mw_old'] = {GAMES[g]: round(wo[g] / wt[g] * 100) for g in wt if wt[g] >= 30}
+    _dg = collections.defaultdict(collections.Counter)
+    for p in ps:
+        st = p.get('set') or {}
+        if st.get('dpi') and (st.get('date') or '') >= '2025':
+            d = st['dpi']; _dg[p['game']]['400' if d <= 450 else '800' if d <= 900 else '1600' if 1400 <= d <= 1700 else 'etc'] += 1
+    S['dpi_game_recent'] = sorted([(GAMES[g], sum(v.values()), max((k for k in v if k != 'etc'), key=lambda k: v[k])) for g, v in _dg.items() if sum(v.values()) >= 50], key=lambda x: -x[1])
     yrs = collections.Counter(int(p['date'][:4]) for p in ps if p['date'][:4].isdigit())
     S['recent_share'] = round(sum(v for y, v in yrs.items() if y >= 2024) / max(1, sum(yrs.values())) * 100)
     kb = [p['gear']['keyboard']['full'].lower() for p in ps if 'keyboard' in p['gear']]

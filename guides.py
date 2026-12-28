@@ -2,7 +2,7 @@
 import collections
 
 def J(w, a, b):
-    c = w[-1]
+    c = w.rstrip('!?.')[-1] if w.rstrip('!?.') else w[-1]   # 'osu!' → 'osu' 로 읽어 조사 고름(2026-12-28)
     if '가' <= c <= '힣':
         return w + (a if (ord(c) - 0xAC00) % 28 else b)
     if c.isdigit():
@@ -465,9 +465,15 @@ def weight_guide(S, L):
     if len(G) < 4 or len(Y) < 4:
         return []
     root = L['root']
-    trg = ''.join(f"<tr><td>{n}</td><td class='c'><b>{w}g</b></td><td class='c'>{wl}%</td><td class='c'>{c:,}명</td></tr>" for n, w, c, wl in G)
+    RC, OD = S.get('mw_recent') or {}, S.get('mw_old') or {}
+    trg = ''.join(f"<tr><td>{n}</td><td class='c'><b>{w}g</b></td><td class='c'>{wl}%</td><td class='c'>{c:,}명</td><td class='c'>{OD.get(n, '-')}%</td><td class='c'>{(str(RC[n][0]) + 'g (' + str(RC[n][1]) + '명)') if n in RC else '30명 미만'}</td></tr>" for n, w, c, wl in G)
+    _o = sorted((OD[n], n) for n, *_ in G if n in OD and n in RC)
+    oldhi, oldlo = ((_o[-1][1], _o[-1][0]), (_o[0][1], _o[0][0])) if _o else (('', 0), ('', 0))
+    _r = sorted(RC.items(), key=lambda x: x[1][0])
+    rl_, rh_ = (_r[0], _r[-1]) if len(_r) >= 2 else (None, None)
     try_ = ''.join(f"<tr><td>{y}년</td><td class='c'><b>{w}g</b></td><td class='c'>{wl}%</td><td class='c'>{c:,}명</td></tr>" for y, w, c, wl in Y)
     f, l = Y[0], Y[-1]; light, heavy = G[0], G[-1]
+    mono = all(Y[i + 1][1] < Y[i][1] for i in range(len(Y) - 1))
     return [dict(slug='pro-mouse-weight-analysis', cat='데이터', date='2026-12-03',
         title=f'프로 마우스는 얼마나 가벼워졌나 — {f[0]}년 {f[1]}g에서 {l[0]}년 {l[1]}g까지, 게임별 평균 무게',
         desc=f'프로 선수 마우스 기록을 제조사 공식 무게와 연결해 분석. 평균 무게가 {f[0]}년 {f[1]}g에서 {l[0]}년 {l[1]}g으로 바뀌었고, 무선 비율은 {f[3]}%에서 {l[3]}%가 됐습니다.',
@@ -477,10 +483,10 @@ def weight_guide(S, L):
              ('이 분석은 모든 프로를 포함하나요?', f'공식 무게를 확인한 주요 마우스를 쓰는 프로만 포함합니다. 마우스 기록이 있는 프로 중 약 {S.get("mw_cov", 0)}%가 여기에 해당하며, 확인한 마우스가 늘어날수록 범위가 넓어집니다.'),
              ('무선 마우스는 반응이 느리지 않나요?', '요즘 게이밍 무선 마우스는 전용 수신기를 쓰면 유선과 체감 차이가 거의 없을 정도로 빠릅니다. 그래서 프로들 사이에서도 무선 비율이 크게 늘었습니다.')],
         body=P(f'프로장비노트가 확인한 마우스 공식 스펙(제조사 발표 무게)을 프로 선수 장비 기록과 연결해, 프로들이 실제로 얼마나 가벼운 마우스를 쓰는지 계산했습니다. 마우스 기록이 있는 프로 중 약 {S.get("mw_cov", 0)}%가 공식 무게를 확인한 마우스를 쓰고 있어, 이들을 기준으로 했습니다.') +
-        '<h2>해마다 가벼워졌다</h2>' + P(f'장비 정보가 확인된 연도별로 나누면 평균 무게는 {f[0]}년 {f[1]}g에서 {l[0]}년 {l[1]}g이 됐습니다. 같은 기간 무선 마우스 비율은 {f[3]}%에서 {l[3]}%로 바뀌었습니다. 80g대 무선 마우스에서 60g대, 다시 50g대로 내려오는 흐름이 그대로 보입니다. 다만 공식 무게를 확인한 마우스에 인기 무선 모델이 많아, 무선 비율은 전체 프로 기준보다 조금 높게 나올 수 있습니다.') +
+        ('<h2>해마다 가벼워졌다</h2>' if mono else '<h2>갈수록 가벼워졌다</h2>') + P(f'장비 정보가 확인된 연도별로 나누면 평균 무게는 {f[0]}년 {f[1]}g에서 {l[0]}년 {l[1]}g이 됐습니다. 같은 기간 무선 마우스 비율은 {f[3]}%에서 {l[3]}%로 바뀌었습니다. ' + (f'아래 표 {len(Y)}개 연도 모두 평균이 직전 해보다 가벼웠습니다. ' if mono else f'중간에 직전 해보다 무거워진 해({", ".join(str(Y[i + 1][0]) + "년" for i in range(len(Y) - 1) if Y[i + 1][1] >= Y[i][1])})도 있지만 큰 흐름은 가벼워지는 쪽입니다. ') + '다만 공식 무게를 확인한 마우스에 인기 무선 모델이 많아, 무선 비율은 전체 프로 기준보다 조금 높게 나올 수 있습니다.') +
         f"<div class='tw'><table class='tbl'><thead><tr><th>연도</th><th>평균 무게</th><th>무선 비율</th><th>대상</th></tr></thead><tbody>{try_}</tbody></table></div>" +
-        '<h2>게임별 평균 무게</h2>' + P(f'게임별로는 {light[0]}가 평균 {light[1]}g으로 가장 가볍고, {heavy[0]}가 {heavy[1]}g으로 가장 무거웠습니다. 빠른 시점 전환이 많은 FPS일수록 가벼운 마우스를 쓰는 경향이 있습니다.') +
-        f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>평균 무게</th><th>무선 비율</th><th>대상</th></tr></thead><tbody>{trg}</tbody></table></div>" +
+        '<h2>게임별 평균 무게</h2>' + P(f'전체 기간 기록으로는 {J(light[0], "이", "가")} 평균 {light[1]}g으로 가장 가볍고, {J(heavy[0], "이", "가")} {heavy[1]}g으로 가장 무거웠습니다.' + (f' 다만 이 평균에는 기록 연도가 섞여 있습니다. 2022년 이전 기록이 {J(oldhi[0], "은", "는")} {oldhi[1]}%, {J(oldlo[0], "은", "는")} {oldlo[1]}%라서, 마우스가 해마다 가벼워진 만큼 최근 기록이 많은 게임이 가볍게 나옵니다. 그래서 2024년 이후 기록만 따로 셌습니다(30명 이상인 게임만). 이렇게 보면 {J(rl_[0], "이", "가")} {rl_[1][0]}g으로 가장 가볍고 {J(rh_[0], "이", "가")} {rh_[1][0]}g으로 가장 무겁습니다.' if rl_ else '')) +
+        f"<div class='tw'><table class='tbl'><thead><tr><th>게임</th><th>평균 무게(전체 기간)</th><th>무선 비율</th><th>대상</th><th>2022년 이전 기록</th><th>2024년 이후 평균</th></tr></thead><tbody>{trg}</tbody></table></div>" +
         '<h2>내 마우스 고를 때</h2>' + P(f'가벼운 마우스가 대세인 것은 분명하지만, 무게보다 먼저 볼 것은 손에 맞는 크기와 모양입니다. <a href="{root}mouse-size/">마우스 크기·무게 비교</a>에서 손 길이를 넣어 맞는 크기를 찾고, 그 안에서 무게를 고르는 순서를 권합니다. 연도별 인기 모델 변화는 <a href="{root}trend/">장비 트렌드</a>에서 볼 수 있습니다.'))]
 
 
@@ -555,6 +561,10 @@ def dpi_guide(S, L):
     if len(Y) < 3: return []
     root = L['root']; f, l = Y[0], Y[-1]
     tr = ''.join(f"<tr><td>{y}년</td><td class='c'>{n:,}명</td><td class='c'>{d.get('400', 0)}%</td><td class='c'>{d.get('800', 0)}%</td><td class='c'><b>{d.get('1600', 0)}%</b></td><td class='c'>{h}%</td></tr>" for y, n, d, h in Y)
+    DG = S.get('dpi_game_recent') or []
+    _by = collections.defaultdict(list)
+    for n, c, k in DG: _by[k].append(n)
+    _dg_txt = (f' 2025년 이후 DPI 기록이 50건 넘는 {len(DG)}개 게임에서 가장 많은 값은 ' + ', '.join(f"{k}이 {'·'.join(_by[k])}" for k in ('1600', '800', '400') if _by[k]) + '입니다. 1600이 늘었어도 게임마다 1위 값은 아직 갈립니다.') if len(DG) >= 3 else ''
     return [dict(slug='why-pros-switch-to-1600-dpi', cat='감도·설정', date='2026-12-04',
         title=f"프로들은 왜 1600 DPI로 바꾸나 — 1600 DPI {f[2].get('1600', 0)}%→{l[2].get('1600', 0)}%, 고폴링 {f[3]}%→{l[3]}%",
         desc=f"프로 선수 마우스 설정을 연도별로 보면 1600 DPI 비율이 {f[0]}년 {f[2].get('1600', 0)}%에서 {l[0]}년 {l[2].get('1600', 0)}%로 늘었습니다. 이유와 내 DPI 고르는 법.",
@@ -566,7 +576,7 @@ def dpi_guide(S, L):
         body=P(f'프로 선수 마우스 설정에는 확인 날짜가 붙어 있어 연도별 흐름을 볼 수 있습니다. 프로장비노트가 모은 설정을 연도별로 나눠 보니, 오랫동안 400과 800이 거의 전부였던 프로 DPI에서 1600의 비율이 {f[0]}년 {f[2].get("1600", 0)}%에서 {l[0]}년 {l[2].get("1600", 0)}%로 크게 늘었습니다.') +
         f"<div class='tw'><table class='tbl'><thead><tr><th>연도</th><th>대상</th><th>400</th><th>800</th><th>1600</th><th>1000Hz 초과 폴링</th></tr></thead><tbody>{tr}</tbody></table></div>" +
         '<h2>왜 1600 DPI가 늘었나</h2>' + P('최근 게이밍 마우스 센서는 높은 DPI에서도 흔들림 없이 정확해졌습니다. 같은 감도(eDPI)를 쓰더라도 DPI가 높으면 아주 작은 손 움직임까지 더 촘촘하게 전달됩니다. 또 고폴링(4000·8000Hz) 무선 마우스가 나오면서 높은 DPI와 함께 쓰는 설정이 프로들 사이에서 퍼졌습니다.') +
-        '<h2>그래도 400·800이 많은 이유</h2>' + P('수년간 쓴 감도를 바꾸는 것은 프로에게도 부담입니다. 그리고 DPI를 바꿔도 eDPI를 맞추면 체감 감도는 같기 때문에, 굳이 바꿀 이유를 못 느끼는 선수도 많습니다. 실제로 지금도 800이 가장 많은 게임이 많습니다.') +
+        '<h2>그래도 400·800이 많은 이유</h2>' + P('수년간 쓴 감도를 바꾸는 것은 프로에게도 부담입니다. 그리고 DPI를 바꿔도 eDPI를 맞추면 체감 감도는 같기 때문에, 굳이 바꿀 이유를 못 느끼는 선수도 많습니다. ' + _dg_txt) +
         '<h2>내 DPI 고르는 법</h2>' + P(f'처음이라면 800이나 1600 중 하나를 고르고, 게임 감도로 원하는 eDPI를 맞추세요. 바꿀 때는 <b>새 감도 = 원래 eDPI ÷ 새 DPI</b>로 계산하면 됩니다. 내 감도가 프로들 사이에서 어디쯤인지는 <a href="{root}edpi/">내 감도는 프로 중 몇 %?</a>, 게임별 프로 감도는 <a href="{root}val/sens/">발로란트</a>·<a href="{root}cs/sens/">CS2</a> 감도 페이지에서 볼 수 있습니다.'))]
 
 
