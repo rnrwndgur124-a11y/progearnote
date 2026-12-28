@@ -692,7 +692,10 @@ def before_announce(p):
     except Exception: return None
     ad = _dt.date.fromisoformat(ANNOUNCED[k][0])
     return (k, ANNOUNCED[k][0], (ad - pd).days) if (ad - pd).days > 90 else None
-RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10'}
+RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10', 'deadlock': '2024-08-23'}
+# 2026-12-28 13시: 데드락은 정식 출시 전 '공식 공개일'(밸브 2024-08-23 금요일 공개 — VGC 2024-08-24 'officially announced … early development', PC Gamer 2024-08-24 'quiet Friday')을 기준으로 둔다.
+# 공개 전에도 초대제 비공개 테스트가 있었을 수 있어 '다른 게임에서 쓰던 설정'이라고 단정하지 않는 전용 문구를 쓴다(PLAN 12:30 다음 ①).
+RELEASED_NOTE = {'deadlock': '데드락이 공식 공개(2024년 8월 23일)되기 전 날짜라, 비공개 테스트 때 값인지 다른 게임에서 쓰던 값인지 기록만으로는 알 수 없어 싣지 않았습니다.'}
 def prerel(p):
     """게임이 나오기 전 날짜의 장비 기록(다른 게임 시절 장비). 2026-12-27 22시 ChatGPT 권고: 그 게임 사용자 수·순위·비교에서 뺀다(기록·날짜는 그 선수 페이지에 그대로 둔다)."""
     r = RELEASED.get(p.get('game')); d = p.get('date') or ''
@@ -1550,7 +1553,7 @@ def player_page(p, by_mouse, teammates):
     if p.get('sens_err'):
         parts.append(esc(p['sens_err'][1]))
     if p.get('set_old'):
-        parts.append(f"공개된 감도 기록은 {p['set_old']}년 값입니다. {esc(gnm)}가 나오기 전 다른 게임에서 쓰던 설정이라 싣지 않았습니다.")
+        parts.append(f"공개된 감도 기록은 {p['set_old']}년 값입니다. " + (RELEASED_NOTE[p['game']] if p['game'] in RELEASED_NOTE else f"{esc(gnm)}가 나오기 전 다른 게임에서 쓰던 설정이라 싣지 않았습니다."))
     self_html = ''
     _sgi = {x[0]: x for x in _sg['items']} if _sg else {}
     if _sg:

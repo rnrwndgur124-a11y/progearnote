@@ -100,5 +100,16 @@ elif os.path.exists(BASE):
         for w in sorted(newc): print('   +', w)
     else:
         print('회귀 검사: 새 손 숫자 0곳')
+# 감도 기록 오류 감지(build.sens_guard, 2026-12-28 12:30) 회귀 검사(2026-12-28 13시, Gemini 12:30 권고): 걸린 수가 기준보다 갑자기 늘면
+# 데이터 수집(fetch.py)이나 단위 변환이 깨졌을 수 있다 → 경고. 기준(tools/sens_err_base.json)은 --base 때만 다시 잡는다.
+SBASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sens_err_base.json')
+se = {g: n for g, n in B.SENS_ERR.items() if n}
+print('감도 기록 오류로 뺀 기록', sum(se.values()), dict(se))
+if '--base' in sys.argv:
+    json.dump(se, open(SBASE, 'w', encoding='utf-8'), ensure_ascii=False, indent=1); print('감도 오류 기준 저장', sum(se.values()))
+elif os.path.exists(SBASE):
+    sb = json.load(open(SBASE, encoding='utf-8'))
+    jump = [f'{g} {sb.get(g, 0)}→{n}' for g, n in se.items() if n > max(2 * sb.get(g, 0), sb.get(g, 0) + 5)]
+    print(f'::warning::감도 오류 감지 급증 {", ".join(jump)} — fetch.py 수집·단위를 확인할 것' if jump else '회귀 검사: 감도 오류 감지 수 정상(기준 ' + str(sum(sb.values())) + '건)')
 print('문제', bad)
 sys.exit(1 if bad else 0)
