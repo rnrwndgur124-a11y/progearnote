@@ -257,6 +257,31 @@ NO_SUCH = {('mouse', 'logitechgprox'): "로지텍 마우스 중에는 'G PRO X'�
 SPLIT_NAME = {('keyboard', 'logitechgprox'): 'Keyboard', ('mouse', 'logitechgpro'): 'Mouse', ('headset', 'logitechgpro'): 'Headset'}
 SLOT_ERR = collections.Counter()
 
+# 감도 기록 오류 자동 감지(2026-12-28 12시 30분, ChatGPT 12:30 권고 2번): 리포트 104(CS → 발로란트) 집계에서 7건이 나온 두 종류를
+# 빌드 단계에서 막는다. 걸린 기록은 감도·eDPI 를 페이지와 모든 통계에서 빼고(DPI 는 유지) 선수 페이지에 이유를 한 줄 적는다.
+# ① 한 바퀴(cm/360)가 2.5cm 미만 또는 250cm 초과 = 사람이 쓸 수 없는 값(소수점 빠짐: 발로란트 628·CS 97 등). 레인보우 식스는 배율 체계가 달라 제외.
+# ② 같은 사람(실명+아이디)의 발로란트 감도 칸이 CS 감도와 같은 숫자이고 1.0 이상 = 3.18로 나누지 않고 옮겨 적은 값.
+SENS_YAW = {'valorant': .07, 'counterstrike': .022, 'overwatch': .0066, 'apexlegends': .022}
+SENS_ERR = collections.Counter()
+def sens_guard(players):
+    def drop(p, why):
+        p['sens_err'] = (dict(p['set']), why); SENS_ERR[p['game']] += 1
+        for k in ('sens', 'edpi', 'sraw'): p['set'].pop(k, None)
+    for p in players:
+        e, y = p['set'].get('edpi'), SENS_YAW.get(p['game'])
+        if e and y:
+            cm = 360 * 2.54 / (e * y)
+            if cm < 2.5 or cm > 250:
+                drop(p, f"적힌 감도(DPI {p['set'].get('dpi', '-')} × {p['set'].get('sens', 0):g})로는 한 바퀴가 {cm:.1f}cm라 사람이 쓰기 어려운 값입니다. " + ("소수점이 빠지는 등" if cm < 2.5 else "DPI나 감도 숫자가") + " 잘못 적힌 기록으로 보고 감도는 싣지 않았습니다.")
+    cs = {}
+    for p in players:
+        if p['game'] == 'counterstrike' and p['name'] and isinstance(p['set'].get('sens'), (int, float)):
+            cs[(p['name'].strip().lower(), (p['id'] or p['title']).lower())] = p['set']['sens']
+    for p in players:
+        v = p['set'].get('sens')
+        if p['game'] == 'valorant' and p['name'] and isinstance(v, (int, float)) and v >= 1.0 and cs.get((p['name'].strip().lower(), (p['id'] or p['title']).lower())) == v:
+            drop(p, f"발로란트 감도 칸에 같은 선수의 CS 감도와 똑같은 숫자({v:g})가 적혀 있습니다. 두 게임은 감도 단위가 약 3.18배 달라, 변환하지 않고 옮겨 적은 값으로 보고 싣지 않았습니다.")
+
 def load():
     raw = json.load(open(DATA, encoding='utf-8'))
     players, seen = [], set()
@@ -312,6 +337,7 @@ def load():
                 'date': norm_date(clean(hw.get('date'))), 'set': st_ok, 'set_old': st_old, 'cam': (r.get('set') or {}).get('Camera settings table') or {}, 'ctl': (r.get('set') or {}).get('Controls settings table') or {}, 'dz': (r.get('set') or {}).get('Deadzone settings table') or {},
                 'src': f'https://liquipedia.net/{game}/' + r['t'].replace(' ', '_'),
             })
+    sens_guard(players)
     for p in players:   # 주사율 기록 오류(제조사 최대값 초과)는 표시만 하고 주사율 통계에서는 뺀다(2026-12-25 22시, ChatGPT 21:30 권고)
         e = mon_err(p)
         if e: p['hz_err'] = e; p['refresh_rec'] = p['refresh']; p['refresh'] = ''
@@ -1521,6 +1547,8 @@ def player_page(p, by_mouse, teammates):
             parts.append(f"카메라는 FOV {esc(str(cam_.get('fov', '-')))} · 높이 {esc(str(cam_.get('height', '-')))} · 각도 {esc(str(cam_.get('angle', '-')))} · 거리 {esc(str(cam_.get('distance', '-')))}로 설정해 씁니다.")
             set_html = (f"<section class='sec'><div class='sec-h'><div><h2>{esc(p['id'])} 카메라·컨트롤러 설정</h2><p>{('확인 날짜 ' + esc(cam_.get('date', ''))) if cam_.get('date') else '리퀴피디아 선수 문서 기준'}</p></div></div><div class='tw'><table class='tbl'><tbody>{tr_}</tbody></table></div>"
                         f"<div class='chips' style='margin-top:10px'><a href='{ROOT}{GAME_SHORT['rocketleague']}/camera/'>로켓 리그 프로 카메라 평균값 보기 →</a></div></section>")
+    if p.get('sens_err'):
+        parts.append(esc(p['sens_err'][1]))
     if p.get('set_old'):
         parts.append(f"공개된 감도 기록은 {p['set_old']}년 값입니다. {esc(gnm)}가 나오기 전 다른 게임에서 쓰던 설정이라 싣지 않았습니다.")
     self_html = ''
