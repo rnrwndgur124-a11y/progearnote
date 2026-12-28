@@ -10937,5 +10937,206 @@
     "date": "2019-12-09"
    }
   ]
+ },
+ "overwatch:aimgod": {
+  "checked": "2026-12-28",
+  "facts": [
+   [
+    "오버워치 리그 첫 시즌(2018)부터 <b>보스턴 업라이징</b>의 서포터였습니다. Dot Esports는 첫해 플레이오프 진출(필라델피아 퓨전에 패배)에 힘을 보탰고 2019년엔 플렉스 서포트로 핵심 역할을 했다고 썼습니다. Upcomer는 조금 다르게, 첫 시즌 후반에 들어와 Neko와 출전을 나눠 맡다가 Neko가 팀을 떠난 뒤 주전이 됐다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "주로 아나·모이라를 했고, 이름을 알린 건 젠야타였다고 Upcomer는 전합니다. 같은 기사는 2019년 메타가 그와 잘 맞지 않았다고도 썼습니다. 2019년 4월 인벤 글로벌 인터뷰에서 팀 동료 Colourhex는 고츠 조합이 통하지 않을 때 전략을 바꿀 권한이 자신·Blase·AimGod 세 사람에게 있다고 말했습니다(AimGod 본인 발언은 아님).",
+    [
+     1,
+     4
+    ]
+   ],
+   [
+    "2019년 11월, 2020 시즌을 앞두고 <b>워싱턴 저스티스</b>와 플렉스 서포트로 계약했습니다. Dot Esports 기사 시점에는 저스티스가 공식 계약한 유일한 서포터였습니다. 2020 시즌이 끝난 뒤 팀을 떠났습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "2021년 하반기에는 상하이 드래곤즈의 컨텐더스 아카데미 팀인 Team CC에서 뛰었고, 이후 필라델피아 퓨전이 2022 시즌 플렉스 서포트로 영입을 발표했습니다. 이 퓨전 기사는 성을 '김(Kim)'으로 적었지만, 다른 두 기사와 리퀴피디아는 '권(Kwon)'으로 적고 있습니다.",
+    [
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "우리 기록은 <b>2018-11-25</b>, 보스턴 시절 두 번째 시즌을 앞둔 값입니다. DPI 800 × 감도 2, eDPI 1600으로 <b>화면 한 바퀴에 약 86.6cm</b>를 움직여야 하는 아주 느린 감도입니다. 같은 2018년 기록의 오버워치 프로 중앙값은 eDPI [[E:med:y2018]]이고, 전체 기간 [[E:n:a]]명 가운데 1600 이하는 [[E:le:a:1600]]명뿐입니다. 확대 감도 30, 윈도우 감도 6도 적혀 있습니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 아나의 생체 소총이나 젠야타의 구슬처럼 멀리서 한 발씩 정확히 맞혀야 하는 영웅은 손이 조금 떨려도 조준점이 덜 흔들립니다. <b>단점으로 볼 수 있는 점:</b> 뒤로 파고든 적에게 몸을 돌리려면 팔 전체를 크게 써야 해서, 넓은 패드와 자리 잡기가 받쳐 주지 않으면 대응이 늦어지기 쉽습니다. 모이라처럼 가까이 붙은 적을 계속 따라가야 하는 영웅에서는 이 느린 감도가 오히려 부담이 될 수 있습니다.",
+   "패드는 조위 G-SR로, 우리 오버워치 기록에서 이 패드가 적힌 선수는 전체 기간 [[@pad:AGC:ow:ZOWIE G-SR]]명입니다. 키보드 ASUS ROG Claymore는 [[@keyboard:AGC:ow:ASUS ROG Claymore]]명만 적혀 있습니다. 2018년 값이라 지금 쓰는 장비와는 다를 수 있어, 따라 해 본다면 제품보다 감도 숫자를 먼저 참고하는 편이 낫습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Upcomer",
+    "title": "AimGod signs with the Washington Justice",
+    "url": "https://upcomer.com/aimgod-signs-washington-justice/",
+    "date": "2019-11-09"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Washington Justice sign Aimgod",
+    "url": "https://vip-develop.dotesports.com/?p=191166",
+    "date": "날짜 표기 없음(본문상 2019년 11월) · 2026-12-28 열람"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Philadelphia Fusion signs flex support AimGod for 2022 season",
+    "url": "https://vip-develop.dotesports.com/?p=511441",
+    "date": "날짜 표기 없음(본문상 2021년 말) · 2026-12-28 열람"
+   },
+   {
+    "outlet": "Inven Global",
+    "title": "Boston Uprising's Colourhex: \"For a DPS meta, it's up to me, Blase, and Aimgod to have the authority to change things up when GOATS isn't working.\"",
+    "url": "https://www.invenglobal.com/datalab/articles/7971/boston-uprisings-colourhex-for-a-dps-meta-its-up-to-me-blase-and-aimgod-to-have-the-authority-to-change-things-up-when-goats-isnt-working",
+    "date": "2019-04-07"
+   }
+  ],
+  "oldgear": true
+ },
+ "overwatch:janus": {
+  "checked": "2026-12-28",
+  "facts": [
+   [
+    "2018년 오버워치 리그 첫 시즌을 <b>뉴욕 엑셀시어(NYXL)</b>에서 보냈습니다. NYXL이 시즌 시작 때 데려온 LW Blue 출신 명단의 한 명으로, 윈스턴·오리사를 맡던 주전 메인 탱커 Mano의 백업이었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "NYXL은 플레이오프에서 필라델피아 퓨전에 진 뒤인 <b>2018년 8월 31일</b>, 코치 WizardHyeong과 함께 그를 내보냈습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "열흘 남짓 뒤인 2018년 9월 11일(미국 시각) 밤, 확장 팀 워싱턴 D.C.(뒤의 <b>워싱턴 저스티스</b>)가 WizardHyeong 감독과 함께 그의 영입을 발표했습니다. Dot Esports는 그가 이 팀의 첫 계약 선수였다고 썼고, 단장 Kate Mitchell은 감독과 탱커가 가장 중요한 두 자리라고 말했습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "2019 시즌에는 SanSam과 함께 저스티스의 탱커 듀오로 대부분의 경기에 나섰습니다. 시즌이 끝나고 계약이 만료되면서 SanSam·Ado·Hyeonu와 함께 팀을 떠났고, 그 자리는 LullSiSH(메인 탱커)와 ELLIVOTE(서브 탱커)가 채웠습니다.",
+    [
+     4,
+     5
+    ]
+   ]
+  ],
+  "take": [
+   "우리 기록은 <b>2018-12-18</b>, 저스티스에서 맞는 첫 시즌을 앞둔 값입니다. DPI 400 × 감도 21, eDPI 8400으로 <b>화면 한 바퀴에 약 16.5cm</b>밖에 안 되는 매우 빠른 감도입니다. 같은 2018년 기록의 오버워치 프로 중앙값(eDPI [[E:med:y2018]])의 두 배 가까이 되고, 전체 기간 [[E:n:a]]명 가운데 이보다 빠른 사람은 [[E:fast:a:8400]]명입니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 그가 NYXL에서 대기하던 윈스턴 같은 돌진 탱커는 조준보다 뛰어든 뒤 재빨리 몸을 돌려 대상을 고르는 일이 많아, 작은 손 움직임으로 크게 도는 감도가 맞을 수 있습니다. <b>단점으로 볼 수 있는 점:</b> 오리사처럼 멀리 있는 적을 발사체로 꾸준히 맞혀야 할 때는 작은 떨림도 크게 실려 정밀도가 떨어지기 쉽습니다. 일반 이용자가 따라 하기엔 무리한 값이라, 지금 감도에서 조금씩 올려 보는 편이 안전합니다.",
+   "헤드셋은 데이비드 클라크 H10-13.4로, 우리 오버워치 기록에서 이 헤드셋이 적힌 선수는 [[@headset:AGC:ow:David Clark H10-13.4]]명뿐이고, 패드 로지텍 G440도 [[@pad:AGC:ow:Logitech G PowerPlay G440]]명입니다. 마우스 G PRO Wireless는 같은 기록에서 [[@mouse:AGC:ow:Logitech G PRO Wireless]]명이 쓴 흔한 선택입니다. 은퇴한 선수의 2018년 값이라 지금 장비로 보지 않습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Upcomer",
+    "title": "New York Excelsior releases main tank Janus",
+    "url": "https://upcomer.com/new-york-excelsior-releases-janus",
+    "date": "2018-09-01"
+   },
+   {
+    "outlet": "Upcomer",
+    "title": "Washington D.C. gets WizardHyeong and Janus for Overwatch League",
+    "url": "https://upcomer.com/washington-gets-wizardhyeong-janus-overwatch/",
+    "date": "2018-09-12"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Washington, D.C. Overwatch League team signs Janus, WizardHyeong",
+    "url": "https://vip-develop.dotesports.com/?p=45526",
+    "date": "날짜 표기 없음(본문상 2018년 9월) · 2026-12-28 열람"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Washington Justice release 4 players",
+    "url": "https://dotesports.com/?p=178871",
+    "date": "날짜 표기 없음(본문상 2019년 10월) · 2026-12-28 열람"
+   },
+   {
+    "outlet": "TheGamer",
+    "title": "Washington Justice Release Four Players",
+    "url": "https://www.thegamer.com/washington-justice-release-four-players/",
+    "date": "날짜 표기 없음 · 2026-12-28 열람"
+   }
+  ],
+  "oldgear": true
+ },
+ "overwatch:ado": {
+  "checked": "2026-12-28",
+  "facts": [
+   [
+    "2018년 <b>상하이 드래곤즈</b>로 오버워치 리그 무대에 데뷔했습니다. 그해 드래곤즈는 0승 40패로 시즌을 마쳤고 Ado를 포함한 선수 대부분을 내보냈습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "2018년 말 <b>워싱턴 저스티스</b>에 합류했고, 2019년 5월 17일 플로리다 메이헴을 꺾으며 36연패 끝에 리그 첫 승을 거뒀습니다. 그해 고츠 메타 때문에 딜러인데도 브리기테를 해야 했다고 Upcomer는 썼습니다. 저스티스의 2019 시즌 순위는 ESTNN이 20팀 중 17위, Dot Esports가 공동 18위로 서로 다르게 적었습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "2019 시즌 뒤 계약이 끝나 Janus·SanSam·Hyeonu와 함께 저스티스를 떠났습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "<b>2020년 2월 13일</b> 항저우 스파크가 두 달 동안의 입단 테스트 끝에 영입을 발표했습니다. 스파크는 테스트 기간 그의 실력과 프로다운 태도가 인상적이었다고 밝혔고, 기사들은 그를 발사체 딜러(플렉스 딜러)로 소개하며 겐지를 강점으로 꼽았습니다. 같은 팀 딜러진은 Adora·GodsB·Bazzi였습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "우리 기록은 <b>2018-12-18</b>, 저스티스 합류 뒤 2019 시즌을 앞둔 값입니다. DPI 800 × 감도 6, eDPI 4800으로 화면 한 바퀴에 약 28.9cm를 움직입니다. 같은 2018년 기록의 오버워치 프로 중앙값(eDPI [[E:med:y2018]])과 비교하면 조금 빠른 쪽이고, 확대 감도는 35입니다.",
+   "<b>장점으로 볼 수 있는 점:</b> 겐지처럼 질풍참으로 들어갔다 빠지며 방향을 자주 바꾸는 영웅은 몸을 빨리 돌릴 수 있는 감도가 편합니다. 그래도 극단적인 값은 아니라 수리검을 멀리 던질 때의 정밀도도 크게 잃지 않는 중간 지점입니다. <b>단점으로 볼 수 있는 점:</b> 메타 때문에 브리기테처럼 근접 영웅을 오래 해야 했던 시즌에는 이런 조준 위주의 감도 장점이 크게 드러나지 않았을 수 있습니다.",
+   "모니터는 24.5인치 240Hz ASUS ROG SWIFT PG258Q로, 우리 오버워치 기록에서 [[@monitor:AGC:ow:ASUS ROG SWIFT PG258Q]]명이 적혀 있습니다. 헤드셋 젠하이저 Game Zero는 [[@headset:AGC:ow:Sennheiser Game Zero]]명입니다. 리퀴피디아에는 지금 역할이 코치·딜러로 적혀 있고 장비 기록은 2018년 것뿐이라, 지금 장비로 보지 않습니다."
+  ],
+  "src": [
+   {
+    "outlet": "ESTNN",
+    "title": "Overwatch: Hangzhou Spark Welcomes Ado",
+    "url": "https://estnn.com/overwatch-hangzhou-spark-welcomes-ado",
+    "date": "2020-02-13"
+   },
+   {
+    "outlet": "Upcomer",
+    "title": "Hangzhou Spark sign veteran Overwatch player Ado",
+    "url": "https://www.upcomer.com/hangzhou-spark-sign-veteran-overwatch-player-ado/",
+    "date": "2020-02-14"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Hangzhou Spark signs Ado ahead of 2020 Overwatch League week 2",
+    "url": "https://dotesports.com/?p=221989",
+    "date": "날짜 표기 없음(본문상 2020년 2월) · 2026-12-28 열람"
+   },
+   {
+    "outlet": "Dot Esports",
+    "title": "Washington Justice release 4 players",
+    "url": "https://dotesports.com/?p=178871",
+    "date": "날짜 표기 없음(본문상 2019년 10월) · 2026-12-28 열람"
+   }
+  ],
+  "oldgear": true
  }
 }
