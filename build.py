@@ -19,7 +19,8 @@ ROOT = '/'
 BASE = ORIGIN + ROOT
 NOW_ISO = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).replace(microsecond=0).isoformat().replace('+00:00', '+09:00')
 TODAY = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
-GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2', 'pubg': '배틀그라운드', 'overwatch': '오버워치 2', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈', 'starcraft2': '스타크래프트 2', 'starcraft': '스타크래프트', 'warcraft': '워크래프트 3', 'ageofempires': '에이지 오브 엠파이어', 'stormgate': '스톰게이트', 'dota2': '도타 2', 'rocketleague': '로켓 리그', 'fortnite': '포트나이트', 'callofduty': '콜 오브 듀티', 'marvelrivals': '마블 라이벌즈', 'deadlock': '데드락', 'worldofwarcraft': '월드 오브 워크래프트', 'osu': 'osu!', 'fighters': '격투 게임', 'smash': '대난투', 'trackmania': '트랙매니아', 'hearthstone': '하스스톤', 'halo': '헤일로', 'leagueoflegends': '리그 오브 레전드', 'quake': '퀘이크', 'thefinals': '더 파이널스', 'naraka': '나라카', 'crossfire': '크로스파이어', 'teamfortress': '팀 포트리스 2', 'paladins': '팔라딘스', 'smite': '스마이트', 'pubgmobile': '배그 모바일', 'mobilelegends': '모바일 레전드', 'freefire': '프리 파이어', 'wildrift': '와일드 리프트', 'easportsfc': 'EA FC', 'simracing': '심레이싱', 'splitgate': '스플릿게이트', 'heroes': '히어로즈', 'artifact': '아티팩트', 'arenaofvalor': '펜타스톰', 'brawlstars': '브롤스타즈', 'clashroyale': '클래시 로얄', 'chess': '체스'}
+GAMES = {'valorant': '발로란트', 'counterstrike': 'CS2·CS:GO', 'pubg': '배틀그라운드', 'overwatch': '오버워치', 'apexlegends': '에이펙스 레전드', 'rainbowsix': '레인보우 식스 시즈', 'starcraft2': '스타크래프트 2', 'starcraft': '스타크래프트', 'warcraft': '워크래프트 3', 'ageofempires': '에이지 오브 엠파이어', 'stormgate': '스톰게이트', 'dota2': '도타 2', 'rocketleague': '로켓 리그', 'fortnite': '포트나이트', 'callofduty': '콜 오브 듀티', 'marvelrivals': '마블 라이벌즈', 'deadlock': '데드락', 'worldofwarcraft': '월드 오브 워크래프트', 'osu': 'osu!', 'fighters': '격투 게임', 'smash': '대난투', 'trackmania': '트랙매니아', 'hearthstone': '하스스톤', 'halo': '헤일로', 'leagueoflegends': '리그 오브 레전드', 'quake': '퀘이크', 'thefinals': '더 파이널스', 'naraka': '나라카', 'crossfire': '크로스파이어', 'teamfortress': '팀 포트리스 2', 'paladins': '팔라딘스', 'smite': '스마이트', 'pubgmobile': '배그 모바일', 'mobilelegends': '모바일 레전드', 'freefire': '프리 파이어', 'wildrift': '와일드 리프트', 'easportsfc': 'EA FC', 'simracing': '심레이싱', 'splitgate': '스플릿게이트', 'heroes': '히어로즈', 'artifact': '아티팩트', 'arenaofvalor': '펜타스톰', 'brawlstars': '브롤스타즈', 'clashroyale': '클래시 로얄', 'chess': '체스'}
+# 2026-12-28 18시: 오버워치·CS 기록은 후속작(오버워치 2 2022-10-04, CS2 2023-09-27) 출시 전 것이 더 많다(오버워치 260/509, CS 1,373/2,006). 'N명 중 M명' 같은 전체 집계에 '오버워치 2'·'CS2'만 쓰면 틀려서 시리즈 이름으로 바꿈(두 AI 공통 권고). 감도 변환기는 지금 게임 기준이라 그대로.
 GAME_SHORT = {'valorant': 'val', 'counterstrike': 'cs', 'pubg': 'pubg', 'overwatch': 'ow', 'apexlegends': 'apex', 'rainbowsix': 'r6', 'starcraft2': 'sc2', 'starcraft': 'sc', 'warcraft': 'wc3', 'ageofempires': 'aoe', 'stormgate': 'sg', 'dota2': 'dota', 'rocketleague': 'rl', 'fortnite': 'fn', 'callofduty': 'cod', 'marvelrivals': 'mr', 'deadlock': 'dl', 'worldofwarcraft': 'wow', 'osu': 'osu', 'fighters': 'fgc', 'smash': 'smash', 'trackmania': 'tm', 'hearthstone': 'hs', 'halo': 'halo', 'leagueoflegends': 'lol', 'quake': 'qk', 'thefinals': 'tf', 'naraka': 'nk', 'crossfire': 'cf', 'teamfortress': 'tf2', 'paladins': 'pal', 'smite': 'smite', 'pubgmobile': 'pubgm', 'mobilelegends': 'mlbb', 'freefire': 'ff', 'wildrift': 'wr', 'easportsfc': 'fc', 'simracing': 'sim', 'splitgate': 'spg', 'heroes': 'hots', 'artifact': 'art', 'arenaofvalor': 'aov', 'brawlstars': 'bs', 'clashroyale': 'cr', 'chess': 'chess'}
 SLOTS = [('mouse', '마우스'), ('keyboard', '키보드'), ('pad', '마우스패드'), ('headset', '헤드셋'), ('monitor', '모니터')]
 SLOT_KO_ = dict(SLOTS)
@@ -692,6 +693,8 @@ def before_announce(p):
     except Exception: return None
     ad = _dt.date.fromisoformat(ANNOUNCED[k][0])
     return (k, ANNOUNCED[k][0], (ad - pd).days) if (ad - pd).days > 90 else None
+CUR_NAME = {'counterstrike': 'CS2'}   # 후속작 출시 뒤 기록만 있는 선수 소개 문장
+ERA_NAME = {'overwatch': ('2022-10-04', '오버워치'), 'counterstrike': ('2023-09-27', '카운터 스트라이크')}   # 오버워치 2 출시 2022-10-04, CS2 출시 2023-09-27(두 게임 모두 같은 시리즈 이름은 어느 시기든 맞음)
 RELEASED = {'valorant': '2020-04-07', 'apexlegends': '2019-02-04', 'marvelrivals': '2024-05-10', 'deadlock': '2024-08-23'}
 # 2026-12-28 13시: 데드락은 정식 출시 전 '공식 공개일'(밸브 2024-08-23 금요일 공개 — VGC 2024-08-24 'officially announced … early development', PC Gamer 2024-08-24 'quiet Friday')을 기준으로 둔다.
 # 공개 전에도 초대제 비공개 테스트가 있었을 수 있어 '다른 게임에서 쓰던 설정'이라고 단정하지 않는 전용 문구를 쓴다(PLAN 12:30 다음 ①).
@@ -1622,10 +1625,14 @@ def player_page(p, by_mouse, teammates):
     _stale = not index_worthy(p) and p['date'] < _months_ago(24)
     if _stale: cost_html = ''   # 2년 넘은 기록에 지금 값을 매기는 계산기는 쓸모가 없음
     _ctry = p['country'] and p['country'] not in ('xx', 'Non-representing')
+    # 2026-12-28 18시: 후속작 출시 전 날짜의 기록만 있는 선수는 소개 문장에 시리즈 이름을 쓴다(2019년 기록 선수를 '오버워치 2 선수'라고 하면 틀림, '오버워치 선수'는 어느 쪽이든 맞음). 제목·집계 이름은 그대로.
+    _era = ERA_NAME.get(p['game'])
+    if _era and re.match(r'20\d\d-\d\d', p.get('date') or '') and p['date'] < _era[0]: gi = _era[1]
+    else: gi = CUR_NAME.get(p['game'], g)
     if _ctry and '(' in jo(nm, '은'):   # 2026-12-28: 'X은(는) 러시아 출신' 병기 대신 '러시아 출신 CS2 선수 X입니다'
-        intro = f"{esc(COUNTRY_KO.get(p['country'], p['country']))} 출신 {esc(g)} 선수 {esc(nm)}입니다."
+        intro = f"{esc(COUNTRY_KO.get(p['country'], p['country']))} 출신 {esc(gi)} 선수 {esc(nm)}입니다."
     else:
-        intro = f"{esc(nm)}" + (f"{jo(nm, '은')} {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if _ctry else '') + f" {esc(g)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
+        intro = f"{esc(nm)}" + (f"{jo(nm, '은')} {esc(COUNTRY_KO.get(p['country'], p['country']))} 출신" if _ctry else '') + f" {esc(gi)} 선수입니다." + (f" 소속 {esc(p['team'])}." if p['team'] else '') + (f" 본명 {esc(p['name'])}." if p['name'] else '')
     tags = f"<span class='tag g {GAME_CLS[p['game']]}'>{esc(g)}</span>" + (f"<span class='tag'>{esc(p['team'])}</span>" if p['team'] else '') + ("<span class='tag'>한국 선수</span>" if p['kr'] else '') + (f"<span class='tag'>{esc(STATUS_KO.get(_pst, _pst))}</span>" if (_pst := ((PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('status') or p['status'])).lower() != 'active' else '')   # 2026-12-27: 손글에서 원문으로 확인한 상태(예: 리퀴피디아 '은퇴'인데 2026 현역인 Bernar)를 우선
     _qc = []
     # 첫 화면 대표 마우스 큰 카드(쿠팡 API 사진·오늘 가격이 있을 때만, 2026-12-19)
@@ -2065,7 +2072,7 @@ def rivals_html(nm, k, users, all_ps):
         if _best[0] > 0: _r1 = _best[1]; break
     if _r1 is None and _rs: _r1 = _rs[int(hashlib.md5(slug(nm).encode('utf-8')).hexdigest(), 16) % len(_rs)]
     rc = (f"<a class='gpost' href='{ROOT}report/{_r1['slug']}/'><span class='tagx'>데이터 리포트</span><b>{esc(_r1['title'])}</b></a>" if _r1 else report_cards(g, k))
-    return (f"<section class='sec'><div class='sec-h'><div><h2>요즘 {esc(GAMES[g])} 프로가 많이 쓰는 {l} TOP {len(top)}</h2><p>최근 2년에 확인된 {n}명 기준 · {note}</p></div></div><div class='tw'><table class='tbl'><tbody>{rows}</tbody></table></div>{more}{f'<div class=gposts style=margin-top:12px>{rc}</div>' if rc else ''}</section>")
+    return (f"<section class='sec'><div class='sec-h'><div><h2>요즘 {esc(CUR_NAME.get(g, GAMES[g]))} 프로가 많이 쓰는 {l} TOP {len(top)}</h2><p>최근 2년에 확인된 {n}명 기준 · {note}</p></div></div><div class='tw'><table class='tbl'><tbody>{rows}</tbody></table></div>{more}{f'<div class=gposts style=margin-top:12px>{rc}</div>' if rc else ''}</section>")
 
 def product_page(x, pages_set, all_ps):
     nm, k, users = x['name'], x['slot'], x['users']

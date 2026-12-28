@@ -179,7 +179,7 @@ def now_page(B, ps):
             else:
                 cells.append("<td class='mut'>기록 부족</td>")
         if ok >= 4:
-            rows.append((len(gp), f"<tr><td><b>{e(B.GAMES[g])}</b><div class='mut' style='font-size:12.5px'>{len(gp)}명</div></td>{''.join(cells)}</tr>"))
+            rows.append((len(gp), f"<tr><td><b>{e(B.CUR_NAME.get(g, B.GAMES[g]))}</b><div class='mut' style='font-size:12.5px'>{len(gp)}명</div></td>{''.join(cells)}</tr>"))
     rows.sort(key=lambda x: -x[0])
     gt = ("<section class='sec' id='games' style='scroll-margin-top:120px'><div class='sec-h'><div><h2>게임별 최근 2년 1위</h2><p>최근 기록이 30명 이상이고 1위를 5명 이상이 쓰는 칸만 표시</p></div></div><div class='tw'><table class='tbl'><thead><tr><th>게임</th>"
           + ''.join(f'<th>{l}</th>' for _, l in B.SLOTS) + '</tr></thead><tbody>' + ''.join(r for _, r in rows) + '</tbody></table></div></section>') if rows else ''
