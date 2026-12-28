@@ -2177,11 +2177,12 @@ def best_page(k, all_ps):
         x = p['gear'].get(k)
         if x and x['brand']: brands[re.sub(r'(?i)zowie by benq|benq zowie', 'ZOWIE', x['brand'])] += 1
     btxt = ', '.join(f"{BRAND_KO.get(b.lower(), b)} {round(v / tot * 100)}%" for b, v in brands.most_common(5))
-    qas = [(f"프로게이머가 가장 많이 쓰는 {l}는?", f"{tot:,}명 기준 1위는 {top[0][0]}({top[0][1]}명), 2위 {top[1][0]}({top[1][1]}명), 3위 {top[2][0]}({top[2][1]}명)입니다."),
-           (f"프로들이 많이 쓰는 {l} 브랜드는?", f"브랜드 비율은 {btxt} 순입니다."),
+    _B = sys.modules[__name__]; _fr, _t, _rw, _o, _p = slot_pick.picks(_B, all_ps, k); _k1 = slot_pick.kname(_B, _rw[0][0])
+    # 2026-12-29 01:30: FAQ(구조화 데이터 포함)가 전체 기간 1위(지슈라)를 답해 같은 페이지 첫 문단(최근 2년 1위 지슈라2)과 어긋났음 → 최근 2년을 먼저, 전체 기간은 따로 밝힘
+    qas = [(f"프로게이머가 가장 많이 쓰는 {l}는?", f"{RECENT.since_txt(_B)} 이후 {_t:,}명 기준 1위는 {_rw[0][0]}({_rw[0][1]}명), 2위 {_rw[1][0]}({_rw[1][1]}명)" + (f", 3위 {_rw[2][0]}({_rw[2][1]}명)" if len(_rw) > 2 else '') + f"입니다. 2018년 기록부터 모두 더한 {tot:,}명으로 세면 1위는 {top[0][0]}({top[0][1]}명)입니다."),
+           (f"프로들이 많이 쓰는 {l} 브랜드는?", f"2018년 기록부터 모두 더한 전체 기간 브랜드 비율은 {btxt} 순입니다. 최근 흐름은 위의 최근 2년 순위에서 보세요."),
            (f"게임마다 프로 {l} 순위가 다른가요?", "네. 게임별 순위는 위의 게임별 상자나 게임 페이지에서 볼 수 있습니다.")]
     fh, fld = faq(qas)
-    _B = sys.modules[__name__]; _fr, _t, _rw, _o, _p = slot_pick.picks(_B, all_ps, k); _k1 = slot_pick.kname(_B, _rw[0][0])
     _ld = f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 프로 {_t:,}명 가운데 {_rw[0][1]}명({_rw[0][2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} 1위입니다. 2위는 {slot_pick.kname(_B, _rw[1][0])}({_rw[1][1]}명)입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead on">{esc(_ld)} 예전 기록까지 모두 더하면 {tot:,}명입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
