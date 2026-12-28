@@ -1147,7 +1147,7 @@ h2{font-size:clamp(21px,2.4vw,26px);letter-spacing:-.03em;margin:0;font-weight:7
 .ri .c{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
 .ri .tr{grid-column:2/4;height:4px;border-radius:4px;background:var(--s2);overflow:hidden}
 .ri .tr i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--ac),var(--ac2))}
-.ri a.buy,.ri a.buy.sm{grid-column:2/4;justify-self:start;border:0;background:none;padding:0;min-height:0;margin-top:2px;color:var(--mut);font-weight:500}
+.ri a.buy,.ri a.buy.sm{grid-column:2/4;justify-self:start;white-space:normal;max-width:100%;min-width:0;border:0;background:none;padding:0;min-height:0;margin-top:2px;color:var(--mut);font-weight:500}
 .ri a.buy:hover{color:var(--tx);background:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .pc{display:flex;gap:13px;align-items:center;padding:14px;border-radius:var(--r);background:var(--s1);border:1px solid var(--ln);transition:.15s}
@@ -1961,13 +1961,13 @@ def static_pages():
 <h2>4. 정정</h2><p>틀린 정보는 <a href="CONTACT">문의 페이지</a>로 알려 주시면 근거를 확인해 고칩니다. 원 자료(Liquipedia)가 틀린 경우에는 원 자료에도 수정이 반영되도록 안내합니다.</p>
 <h2>5. 이미지</h2><p>선수 사진, 팀 로고, 게임 공식 이미지는 쓰지 않습니다. 제품 사진은 판매처(쿠팡)가 제휴 파트너에게 제공하는 상품 이미지를 쓰고, 없는 경우 프로장비노트가 직접 그린 그림을 씁니다.</p>"""),
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
-<h2>브라우저에 저장되는 정보</h2><p>감도 변환기 값, 내 장비 찾기에서 고른 장비, 최근 본 선수 목록은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
-<h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 방문 수 집계 서비스(hitscounter.dev)와 Google 애널리틱스에 저장되며, 이 사이트는 이름·IP 주소·기기 식별 정보를 저장하지 않습니다.</p>
+<h2>브라우저에 저장되는 정보</h2><p>감도 변환기·eDPI 계산기 값, 마우스 크기 추천에 넣은 손 길이, 내 장비 찾기에서 고른 장비, 최근 본 선수 목록, 즐겨찾기한 선수와 그 선수의 장비 이름(장비가 바뀌면 첫 화면에 알려 주는 용도)은 다음 방문 때 편하도록 이용자 브라우저(localStorage)에만 저장되며 서버로 보내지 않습니다. 브라우저 설정에서 언제든 지울 수 있습니다.</p>
+<h2>방문 통계</h2><p>방문자 수, 유입 경로(검색엔진 이름 수준), 페이지별 조회 수, 머문 시간을 개인을 알 수 없는 숫자로만 셉니다. 이 숫자는 Google 애널리틱스에 저장되며(예전에 쓰던 별도 방문 수 집계 서비스는 지금 쓰지 않습니다), 이 사이트는 이름·IP 주소·기기 식별 정보를 저장하지 않습니다.</p>
 <h2>Google 애널리틱스</h2><p>어떤 글이 도움이 되는지 알기 위해 Google 애널리틱스를 사용합니다. Google 애널리틱스는 쿠키로 방문 페이지, 머문 시간, 유입 경로, 대략적인 지역(시·도 수준), 기기·브라우저 종류, 외부 링크 클릭 같은 이용 정보를 수집하며, 이름·연락처는 수집하지 않습니다. 수집된 정보는 Google의 <a href="https://policies.google.com/privacy" rel="nofollow noopener" target="_blank">개인정보처리방침</a>에 따라 처리되며, <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google 애널리틱스 차단 부가기능</a>이나 브라우저 쿠키 설정으로 수집을 거부할 수 있습니다.</p>
 <h2>광고와 쿠키</h2><p>이 사이트는 Google 애드센스 등 제3자 광고를 게재할 수 있습니다. Google을 포함한 제3자 공급업체는 쿠키를 사용해 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 게재할 수 있습니다. Google은 광고 쿠키를 사용해 이용자에게 맞춤 광고를 보여 줄 수 있으며, 이용자는 <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google 광고 설정</a>에서 맞춤 광고를 끌 수 있습니다. 제3자 공급업체의 맞춤 광고 쿠키는 <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>에서도 끌 수 있습니다.</p>
-<h2>제휴 링크</h2><p>"쿠팡 최저가 보기" 버튼은 쿠팡 파트너스 제휴 링크입니다. 이 링크를 통해 구매가 이루어지면 프로장비노트가 일정액의 수수료를 받으며, 구매자에게 추가 비용은 없습니다. 링크를 누르면 쿠팡의 개인정보처리방침이 적용됩니다.</p>
+<h2>제휴 링크와 상품 사진</h2><p>제품 옆의 쿠팡 버튼('쿠팡에서 가격 확인', '쿠팡 가격 보기' 등)은 쿠팡 파트너스 제휴 링크입니다. 이 링크를 통해 구매가 이루어지면 프로장비노트가 일정액의 수수료를 받으며, 구매자에게 추가 비용은 없습니다. 링크를 누르면 쿠팡의 개인정보처리방침이 적용됩니다. 상품 사진은 쿠팡 서버(coupangcdn.com 등)에서 직접 불러오므로, 사진이 있는 페이지를 열면 이용자의 브라우저가 쿠팡 서버에 접속하고 쿠팡은 일반적인 접속 정보(IP 주소·브라우저 종류 등)를 받을 수 있습니다.</p>
 <h2>문의</h2><p>개인정보 관련 문의는 <a href="CONTACT">문의 페이지</a>를 이용해 주세요.</p>
-<p class="sub">시행일: 2026년 12월 3일 · 개정: 2026년 12월 15일(Google 애널리틱스 추가)</p>"""),
+<p class="sub">시행일: 2026년 12월 3일 · 개정: 2026년 12월 15일(Google 애널리틱스 추가) · 2026년 12월 28일(실제 저장 항목·버튼 이름·상품 사진 불러오기에 맞춰 고침)</p>"""),
      'terms': ('이용약관', """<p>프로장비노트는 게임사, 대회 주최사, 팀, 선수, 장비 제조사와 관계없는 비공식 팬 사이트입니다. 게임 이름과 상표는 각 권리자의 것입니다.</p>
 <h2>정보의 정확성</h2><p>선수 장비 정보는 공개 자료를 정리한 것으로, 선수가 장비를 바꿨거나 원 자료가 틀렸을 수 있습니다. 구매 결정 전 제조사 정보를 함께 확인해 주세요.</p>
 <h2>책임의 한계</h2><p>이 사이트의 정보를 이용해 생긴 손해에 대해 운영자는 법이 허용하는 범위에서 책임지지 않습니다.</p>"""),
