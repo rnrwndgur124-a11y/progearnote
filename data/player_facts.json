@@ -11507,5 +11507,161 @@
     "date": "2020-08-20"
    }
   ]
+ },
+ "valorant:athan": {
+  "checked": "2026-12-29",
+  "facts": [
+   [
+    "토크이스포츠는 그가 T1·DRX 아카데미 팀을 거쳤다고 적었고, VLR.gg 기사는 2024년 7월 <b>DRX 프로스펙츠</b>(2군)에 오기 전 챌린저스 리그 코리아 예선 팀 TEAM INDIGO·KIDZONE에서 타격대·척후대 요원을 두루 맡았다고 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "2024년 TEN 발로란트 아시아 인비테이셔널에 DRX 대체 선수로 나섰고, 팀은 4강에서 탤런에 져 3위였습니다. 발로투아시아는 이 대회에서 그가 <b>팀 최고 레이팅</b>이었다고 적었습니다. 그 뒤 2024년 10월 31일 DRX는 T1으로 떠난 BuZz 자리에 그를 올려 2025 시즌 1군을 채웠습니다(당시 18세, 같은 시즌 신인 HYUNMIN·free1ng과 함께).",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "1군 생활은 길지 않았습니다. 약 석 달 뒤인 2025년 1월 DRX는 '서로 합의해' 그를 프로스펙츠로 돌려보내고 BeYN을 1군에 다시 올렸습니다. 발로투아시아는 SOOP 발로란트 리그와 래디언트 아시아 인비테이셔널에서는 TEN 대회만큼의 경기력을 이어 가지 못했다고 평가했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2026-04-29 갱신)는 생일을 2006년 10월 30일, 소속을 DRX 아카데미로 적었습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "위 장비표는 리퀴피디아 2025-03-04 기록(레이저 바이퍼 V3 프로)입니다. 프로세팅스 이력에서는 그 뒤로도 마우스가 계속 바뀌었습니다: 2024년 11월 바이퍼 V3 프로 흰색 → 2025년 4월 바이퍼 V3 프로 페이커 에디션 → 6월 데스애더 V3 프로 흰색 → 2026년 2월 ASUS ROG 케리스 II 에이스 → <b>4월 ROG 하프 에이스 2</b>. 키보드(ROG 팔시온 에이스 75 HE)·헤드셋(ROG 델타 II)·모니터(조위 XL2566K, 360Hz)도 2026년 2~4월 기록이라, <b>위 표를 '지금 쓰는 장비'로 보고 사면 안 됩니다</b>. 바꾼 이유를 본인이 밝힌 기사는 찾지 못했습니다.",
+   "리퀴피디아에는 감도가 없고, 프로세팅스는 800 DPI × 0.27, <b>eDPI 216</b>(윈도우 6, 폴링 1,000Hz)로 적었습니다. 화면 한 바퀴에 약 60.5cm입니다. 2025년 이후 발로란트 감도 기록 [[E:n:f2025]]명 가운데 216보다 느린 사람은 [[E:slow:f2025:216]]명, 빠른 사람은 [[E:fast:f2025:216]]명이고 중앙값은 eDPI [[E:med:f2025]]입니다. 빠르지도 느리지도 않은 한가운데 값이라 감도 자체를 따라 할 이유는 크지 않고, 지금 감도가 이 근처라면 장비만 바꿔도 손에 익은 감각이 크게 흔들리지 않습니다.",
+   "이력에서 가장 오래 그대로인 장비는 패드입니다. 프로세팅스 기준 2024-12-17부터 <b>아티산 닌자 FX 제로 소프트</b>(검정)이고, 리퀴피디아 기록도 같습니다. 2024년 12월 이후 발로란트 패드 기록 [[@pad:GN:val]]명 중 이름에 아티산·제로·SOFT가 함께 들어간 기록은 [[@pad:GC:val:~^artisan.*zero.*soft]]명입니다. 마우스는 다섯 번 바뀌는 동안 패드는 한 번도 안 바뀐 셈이라, 이 선수를 따라 산다면 마우스보다 패드가 더 믿을 만한 기준입니다. 다만 쿠팡 상품명에는 단단함·크기가 빠져 있을 수 있어 주문 전에 SOFT인지 확인하세요."
+  ],
+  "src": [
+   {
+    "outlet": "TalkEsport(Sonu Banerjee)",
+    "title": "DRX Add Athan To Its Main Valorant Roster",
+    "url": "https://www.talkesport.com/news/valorant/drx-add-athan-to-its-main-valorant-roster/",
+    "date": "2024-11-02"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "DRX calls up Athan",
+    "url": "https://www.vlr.gg/418201/drx-calls-up-athan",
+    "date": "2024-10-31"
+   },
+   {
+    "outlet": "VALO2ASIA(Juandi)",
+    "title": "DRX announce BeYN's return",
+    "url": "https://valo2asia.com/news/drx-announce-beyns-return",
+    "date": "2025-01-06"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Athan VALORANT Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/athan/",
+    "date": "2026-04-29 갱신"
+   }
+  ]
+ },
+ "counterstrike:yami": {
+  "checked": "2026-12-29",
+  "facts": [
+   [
+    "몽골 CS 선수입니다. 엔시게임 소속 기록은 2021년 3월 The Black Company에서 시작해 Team NKT, Eruption(2022-12~2024-03), ATOX(2023년·2024년 두 번), IHC Esports, The Huns를 거쳐 <b>Chinggis Warriors</b>(2025-08~2026-10)로 이어집니다. The MongolZ에는 2022년 6~10월 후보 명단(사이드 로스터)으로만 이름이 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "엔시게임은 2026년 12월 1일부터 <b>100RA</b> 소속으로 적었지만, 같은 페이지의 The Audacity 기록(2026-09-29~12-16)과 기간이 겹쳐 정확한 이적 날짜는 확인되지 않습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "Esports Earnings의 상금은 26개 대회 <b>12,515.13달러</b>이고, 가장 큰 상금은 2023년 6월 18일 Perfect World Arena Premier League 시즌 4 우승(1,950.20달러, 1만 4천 위안)입니다. 엔시게임도 이 대회를 ATOX의 1위로 적었습니다. 두 곳 모두 메이저 대회 기록은 없고, Esports Earnings 목록은 2025년 1월 대회까지만 있습니다.",
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    "최근 성적(엔시게임 플레이오프 기록): Chinggis Warriors로 2025년 11월 ESL 챌린저 리그 시즌 50 아시아 컵 #4 우승, 12월 eXTREMESLAND 2025 우승, 2026년 5월 ESL 챌린저 리그 시즌 51 아시아태평양 컵 #4 3위, 10월 ESN 가을 쇼다운 우승. The Audacity로는 10월 MESA 프로 시리즈 핼러윈 컵 준우승입니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도 기록(2023-03-30)은 400 DPI × 2.1, <b>eDPI 840</b>, 화면 한 바퀴 약 49.5cm입니다. 감도가 있는 CS 프로 [[E:n:a]]명의 중앙값은 eDPI [[E:med:a]]이고, 2025년 이후로 좁히면 [[E:n:f2025]]명 중앙값 [[E:med:f2025]]입니다. 거의 한가운데 값이라 처음 CS 감도를 정할 때 출발점으로 삼기 좋습니다. 다만 장비 기록(2025-09-08)보다 2년 넘게 오래된 값이라 지금도 같은지는 알 수 없습니다.",
+   "장비는 대부분 CS에서 가장 흔한 쪽입니다. 2024년 12월 이후 CS 기록에서 마우스 로지텍 슈퍼라이트 첫 판은 [[@mouse:GN:cs]]명 중 [[@mouse:GC:cs:Logitech G PRO X SUPERLIGHT]]명([[@mouse:GR:cs:Logitech G PRO X SUPERLIGHT]]위), 헤드셋 HyperX Cloud II는 [[@headset:GN:cs]]명 중 [[@headset:GC:cs:HyperX Cloud II]]명([[@headset:GR:cs:HyperX Cloud II]]위)입니다. 남이 많이 쓰는 조합이라 고장·단종 때 대체품을 찾기 쉬운 점은 장점입니다.",
+   "모니터 조위 XL2566X+는 400Hz 제품으로, 같은 기간 CS 모니터 기록 [[@monitor:GN:cs]]명 중 [[@monitor:GC:cs:ZOWIE XL2566X+]]명이 씁니다. 400Hz는 게임이 그만큼 프레임을 꾸준히 내야 차이가 나므로, 컴퓨터 사양이 받쳐 주지 않으면 240Hz 제품보다 크게 나을 게 없습니다. 화면 비율은 1280×960(4:3)이라 해상도가 적힌 CS 기록 [[R:n:a]]건 중 [[R:res:a:1280x960]]건과 같은 흔한 설정입니다."
+  ],
+  "src": [
+   {
+    "outlet": "Ensigame",
+    "title": "yAmi (Yalalt Oyunbileg) – CS2 Player, 100RA",
+    "url": "https://ensigame.com/players/cs-2/yalalt-yami-oyunbileg",
+    "date": "날짜 표시 없음(2026-12-20 경기까지 표시)"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Yalalt \"yAmi\" Oyunbileg - Counter-Strike 2 Player",
+    "url": "https://www.esportsearnings.com/players/88873-yami-yalalt-oyunbileg/results-by-game",
+    "date": "상금 기록 정리 페이지"
+   }
+  ]
+ },
+ "valorant:tonza": {
+  "checked": "2026-12-29",
+  "facts": [
+   [
+    "Esports Charts는 본명 Anthony Nikolov, <b>불가리아</b> 국적, 2008년 10월 24일생(18세)으로 적었습니다. 더스파이크 영문 프로필은 나라를 '북미'로 적어 두 곳이 다릅니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "두 곳 모두 지금 소속을 <b>FlyQuest</b>로 적었습니다. Esports Charts의 소속 기록은 2026-03-30부터인데, 같은 페이지에 2026-03-30~08-26과 2026-11-20~현재 기록이 따로 있어 중간에 빠졌다 돌아온 것인지는 확인되지 않습니다. FlyQuest로 VALORANT Challengers 2026 북미 스테이지 3(5월 25일~7월 13일)에 나섰고, 6월 24일 Division One에 0:2로 졌습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "더스파이크 기록은 73맵 레이팅 1.02·ACS 212.5이고, 요원은 웨이레이·네온·체임버·제트가 보입니다. 상금 합계는 686.67달러입니다. 11월 21~22일 Masterclass·ENVY·counterfeit을 연달아 이겼습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "Esports Charts의 장비 목록(PRO X2 SUPERSTRIKE·Artisan Zero Soft·XL2546X·Wooting 60HE·Astro A50)은 위 리퀴피디아 기록(2026-03-31)과 같습니다. 같은 자료를 옮겼을 수 있어 서로 독립된 확인으로 보지는 않습니다.",
+   "감도는 1600 DPI × 0.15, <b>eDPI 240</b>(한 바퀴 약 54.4cm)으로 2025년 이후 발로란트 감도 기록 [[E:n:f2025]]명의 중앙값 [[E:med:f2025]]에 가깝습니다. 같은 기간 1600 DPI를 쓰는 사람은 [[E:dpi:f2025:1600]]명으로 적지 않고, 감도를 0.15로 낮춰 결과는 800 DPI × 0.3과 같습니다. DPI를 높이면 아주 작은 움직임이 더 잘게 잡히지만 윈도우 화면에서는 커서가 빨라지는 점은 감안하세요.",
+   "마우스 PRO X2 SUPERSTRIKE는 2024년 12월 이후 발로란트 마우스 기록 [[@mouse:GN:val]]명 중 [[@mouse:GC:val:Logitech PRO X2 SUPERSTRIKE]]명이 쓰는 신제품이고, 키보드 Wooting 60HE는 [[@keyboard:GN:val]]명 중 [[@keyboard:GC:val:Wooting 60HE]]명([[@keyboard:GR:val:Wooting 60HE]]위)으로 흔한 선택입니다. 헤드셋 Astro A50은 발로란트 전체 기록에서 [[@headset:AGC:val:~^astroa50]]명뿐인 드문 선택이라, 따라 산다면 마우스·키보드 쪽이 비교 자료를 찾기 쉽습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Esports Charts",
+    "title": "tonza - Anthony Nikolov - Valorant Player Profile",
+    "url": "https://escharts.com/pt/players/tonza",
+    "date": "날짜 표시 없음(2026-12-28 경기까지 표시)"
+   },
+   {
+    "outlet": "THESPIKE",
+    "title": "tonza | VALORANT",
+    "url": "https://www.thespike.gg/player/tonza/83040",
+    "date": "날짜 표시 없음(2026-11-22 경기까지 표시)"
+   }
+  ]
  }
 }
