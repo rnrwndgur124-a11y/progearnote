@@ -27,6 +27,39 @@ def hz26():
     r = [p for p in ps if p['game'] in FPS and (p.get('date') or '').startswith('2026') and p['refresh'].isdigit()]
     return len(r), sum(int(p['refresh']) >= 360 for p in r) / len(r) * 100 > 50
 
+def _rs():   # tools/report_sens.py · report_pad.py 셈법 그대로(가져올 때 출력은 버림)
+    import io, contextlib
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    with contextlib.redirect_stdout(io.StringIO()):
+        import report_sens as S, report_pad as PD
+    return S, PD
+
+def sens_val_cs():
+    S, _ = _rs()
+    P = [p for p in build.load() if p['game'] in S.YAW and S.YD.match(p['date'] or '')]
+    new = [p for p in P if S.sy(p) >= '2025' and p['set'].get('edpi')]
+    med = lambda g, y: statistics.median(S.cm(p) for p in P if p['game'] == g and S.sy(p) == y and S.ok(p))
+    return (sum(1 for p in new if p['game'] == 'valorant' and S.ok(p)),
+            med('valorant', '2026') > med('valorant', '2021') + 5 and abs(med('counterstrike', '2026') - med('counterstrike', '2021')) < 3)
+
+def polling():   # tools/report_polling.py 와 같은 셈: 2025년 이후 날짜, 1000·2000·4000·8000Hz, 선수당 최근 하나
+    import json, re
+    D = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'players.json')))
+    def hz(v):
+        v = (v or '').lower().replace('hz', '').replace(',', '').strip()
+        return {'4k': 4000, '8k': 8000}.get(v, int(v) if v.isdigit() else None)
+    R = []
+    for g, L in D.items():
+        for p in L:
+            ss = [s for s in (p.get('set') or {}).values() if re.match(r'^20\d\d-\d\d-\d\d$', s.get('date', '')) and s['date'] >= '2025-01-01' and hz(s.get('polling')) in (1000, 2000, 4000, 8000)]
+            if ss: R.append(hz(max(ss, key=lambda s: s['date'])['polling']))
+    return len(R), R.count(1000) * 2 > len(R)
+
+def valpad():
+    _, PD = _rs()
+    R = [p for p in PD.PS if p['game'] == 'valorant' and PD.yr(p) >= 2025]
+    return len(R), collections.Counter(map(PD.fam, R)).most_common(1)[0][0]
+
 # (slug, 무엇, 본문 값, 지금 값을 내는 함수, 종류: 'n' 인원(10% 넘게 다르면 알림) / 'eq' 결론(다르면 알림))
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
@@ -38,6 +71,13 @@ CHECKS = [
     ('cs2-pro-keyboard-brand-share', '브랜드 1·2위', ['logitech', 'wooting'], lambda: brand_order(sel('counterstrike', 'keyboard'), 'keyboard'), 'eq'),
     ('pro-monitor-refresh-rate-size', '2026년 주사율 인원', 189, lambda: hz26()[0], 'n'),
     ('pro-monitor-refresh-rate-size', '2026년 360Hz 이상이 절반 넘음(제목 결론)', True, lambda: hz26()[1], 'eq'),
+    # 12-28 21:30 검증 추가
+    ('pro-mouse-weight-sensitivity', '2025년 이후 발로란트 감도 인원', 174, lambda: sens_val_cs()[0], 'n'),
+    ('pro-mouse-weight-sensitivity', '발로란트 2021→2026 느려짐·CS 그대로(제목 결론)', True, lambda: sens_val_cs()[1], 'eq'),
+    ('pro-mouse-polling-rate', '2025년 이후 폴링 인원', 457, lambda: polling()[0], 'n'),
+    ('pro-mouse-polling-rate', '1,000Hz가 절반 넘음(결론)', True, lambda: polling()[1], 'eq'),
+    ('valorant-mousepad-by-sensitivity', '2025년 이후 발로란트 패드 인원', 203, lambda: valpad()[0], 'n'),
+    ('valorant-mousepad-by-sensitivity', '1위 패드', 'Artisan Zero', lambda: valpad()[1], 'eq'),
 ]
 
 bad = 0
