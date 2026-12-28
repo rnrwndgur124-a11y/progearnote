@@ -2159,12 +2159,29 @@ def mouse_pick3(all_ps):
             f"<div class='gear'>{''.join(card(*t) for t in picks)}</div>"
             f"<p class='mut' style='font-size:13px'>손 크기에 맞는지 먼저 보고 싶다면 <a href='{ROOT}mouse-size/'>마우스 크기 비교</a>, 게임별로 다르게 보고 싶다면 아래 게임별 TOP 5를 보세요.</p></section>")
 
+# 2026-12-29 02:30: 순위 페이지(/best/)와 브랜드 점유율 가이드가 브랜드를 다르게 합쳐(대소문자·ZOWIE/BenQ·Asus ROG) 같은 '전체 기간' 비율이 달랐음
+# (모니터 조위 45%+벤큐 8% ↔ 가이드 조위(벤큐) 55.4%) → 한 함수로 같이 셈. 분모는 브랜드가 적힌 기록 수.
+def brand_key(raw):
+    bn_ = (raw or '').strip().lower()
+    return 'zowie' if ('zowie' in bn_ or bn_ == 'benq') else 'asus' if bn_ in ('asus rog', 'rog') else bn_
+
+def brand_counts(L, k):
+    bb = collections.Counter()
+    for p in L:
+        x = p['gear'].get(k)
+        if x and x['brand']: bb[brand_key(x['brand'])] += 1
+    return bb
+
+def brand_ko_key(n):
+    return '조위(벤큐)' if n == 'zowie' else BRAND_KO.get(n, n.title())
+
 def best_brand_chips(brands):
-    seen, ch = set(), []
-    for b, v in brands.most_common():
+    # 2026-12-29: 대소문자만 다른 표기(Artisan/ARTISAN)는 첫 표기 인원만 세던 것 → 같은 브랜드 페이지로 가는 표기를 모두 더함
+    agg = collections.Counter()
+    for b, v in brands.items():
         k = brand_of(b)
-        if not k or k in seen: continue
-        seen.add(k); ch.append(f"<a href='{BRAND_LINK[k][1]}'>{esc(BRAND_LINK[k][0])} · {v:,}명</a>")
+        if k: agg[k] += v
+    ch = [f"<a href='{BRAND_LINK[k][1]}'>{esc(BRAND_LINK[k][0])} · {v:,}명</a>" for k, v in agg.most_common()]
     return f"<section class='sec'><div class='sec-h'><div><h2>브랜드별로 보기</h2><p>이 장비를 쓰는 프로 수 · 브랜드 페이지에서 부위별 모델 순위</p></div></div><div class='chips'>{''.join(ch[:20])}</div></section>" if ch else ''
 
 def best_page(k, all_ps):
@@ -2172,21 +2189,20 @@ def best_page(k, all_ps):
     c = gear_counts(all_ps, k); tot = sum(1 for p in all_ps if k in p['gear'])
     top = c.most_common(3)
     per = ''.join(f"<div class='panel'><h3><a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} →</a></h3>{bars(gear_counts([p for p in all_ps if p['game'] == g], k), 0, k, 5)}</div>" for g in GAMES if gsp_ok(g, k))
-    brands = collections.Counter()
-    for p in all_ps:
-        x = p['gear'].get(k)
-        if x and x['brand']: brands[re.sub(r'(?i)zowie by benq|benq zowie', 'ZOWIE', x['brand'])] += 1
-    btxt = ', '.join(f"{BRAND_KO.get(b.lower(), b)} {round(v / tot * 100)}%" for b, v in brands.most_common(5))
+    brands = brand_counts(all_ps, k); _btt = sum(brands.values())
+    btxt = ', '.join(f"{brand_ko_key(b)} {v / _btt * 100:.1f}%" for b, v in brands.most_common(5))
+    _rb = brand_counts(RECENT.split(sys.modules[__name__], [p for p in all_ps if not prerel(p)])[0], k); _rbt = sum(_rb.values())
+    rbtxt = ', '.join(f"{brand_ko_key(b)} {v / _rbt * 100:.1f}%" for b, v in _rb.most_common(3)) if _rbt >= 100 else ''
     _B = sys.modules[__name__]; _fr, _t, _rw, _o, _p = slot_pick.picks(_B, all_ps, k); _k1 = slot_pick.kname(_B, _rw[0][0])
     # 2026-12-29 01:30: FAQ(구조화 데이터 포함)가 전체 기간 1위(지슈라)를 답해 같은 페이지 첫 문단(최근 2년 1위 지슈라2)과 어긋났음 → 최근 2년을 먼저, 전체 기간은 따로 밝힘
     qas = [(f"프로게이머가 가장 많이 쓰는 {l}는?", f"{RECENT.since_txt(_B)} 이후 {_t:,}명 기준 1위는 {_rw[0][0]}({_rw[0][1]}명), 2위 {_rw[1][0]}({_rw[1][1]}명)" + (f", 3위 {_rw[2][0]}({_rw[2][1]}명)" if len(_rw) > 2 else '') + f"입니다. 2018년 기록부터 모두 더한 {tot:,}명으로 세면 1위는 {top[0][0]}({top[0][1]}명)입니다."),
-           (f"프로들이 많이 쓰는 {l} 브랜드는?", f"2018년 기록부터 모두 더한 전체 기간 브랜드 비율은 {btxt} 순입니다. 최근 흐름은 위의 최근 2년 순위에서 보세요."),
+           (f"프로들이 많이 쓰는 {l} 브랜드는?", (f"{RECENT.since_txt(sys.modules[__name__])} 이후 브랜드가 적힌 {_rbt:,}명 기준으로는 {rbtxt} 순입니다. " if rbtxt else '') + f"2018년 기록부터 모두 더한 전체 기간({_btt:,}명)으로는 {btxt} 순입니다."),
            (f"게임마다 프로 {l} 순위가 다른가요?", "네. 게임별 순위는 위의 게임별 상자나 게임 페이지에서 볼 수 있습니다.")]
     fh, fld = faq(qas)
     _ld = f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 프로 {_t:,}명 가운데 {_rw[0][1]}명({_rw[0][2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} 1위입니다. 2위는 {slot_pick.kname(_B, _rw[1][0])}({_rw[1][1]}명)입니다."
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / 프로 {l} 순위</div>
 <h1>프로게이머 {l} 순위 <em>TOP 30</em></h1><p class="lead on">{esc(_ld)} 예전 기록까지 모두 더하면 {tot:,}명입니다. 매일 새벽 자료를 다시 받아 갱신합니다({TODAY} 기준).</p>{slot_chips(ROOT + 'best/', k)}{f'<p style="margin-top:10px"><a href="{ROOT}mouse-size/">📏 프로 마우스 크기·무게 비교 · 내 손에 맞는 마우스 찾기 →</a></p>' if k == 'mouse' else ''}</div></section>
-<main class="wrap">{kr_first.rank_sec(sys.modules[__name__], k)}{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{pair_buy.pad_section(sys.modules[__name__], all_ps) if k == 'pad' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>브랜드 비율: {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(brands)}
+<main class="wrap">{kr_first.rank_sec(sys.modules[__name__], k)}{mouse_pick3(all_ps) if k == 'mouse' else slot_pick.section(sys.modules[__name__], all_ps, k, '전체', l)}{pair_buy.pad_section(sys.modules[__name__], all_ps) if k == 'pad' else ''}{RECENT.section(sys.modules[__name__], all_ps, k, '프로 ' + l)}<section class="sec"><div class="sec-h"><div><h2>전체 순위</h2><p>전체 기간 브랜드 비율(브랜드가 적힌 {_btt:,}명 기준): {esc(btxt)}</p></div></div>{rank_table(c, 30)}</section>{best_brand_chips(collections.Counter(x['brand'] for p in all_ps for x in [p['gear'].get(k)] if x and x['brand']))}
 <section class="sec"><div class="sec-h"><div><h2>게임별 프로 {l} TOP 5</h2></div></div><div class="rank">{per}</div></section>{deep_slot(k)}{report_sec(k)}{fh}</main>"""
     title = f"프로게이머 {l} 순위 TOP 30 ({TODAY[:4]}) — 게이밍 {l} 추천, 1위 {_k1} ({SITE})"
     desc = f"{_ld} 발로란트·CS2·배그·오버워치·에이펙스·레식 게임별 TOP 5."
@@ -2492,7 +2508,7 @@ if(r.length){{x.fillStyle='#eceef2';x.font='bold 38px sans-serif';x.fillText('�
 x.fillStyle='#8d93a0';x.font='30px sans-serif';x.fillText('progearnote.com/match — 너도 찾아봐',80,1290);
 c.toBlob(b=>{{const u=URL.createObjectURL(b);document.getElementById('cardOut').innerHTML='<img src="'+u+'" alt="내 세팅 카드" style="max-width:100%;width:420px;border-radius:14px;display:block"><a class="btn" style="display:inline-block;margin-top:10px" download="my-setup.png" href="'+u+'">이미지 저장</a> <button class="btn" id="cardShare">공유</button>';
 document.getElementById('cardShare').onclick=()=>{{const f=new File([b],'my-setup.png',{{type:'image/png'}});if(navigator.canShare&&navigator.canShare({{files:[f]}}))navigator.share({{files:[f],text:'내 게이밍 세팅 '+sc+'점 🎯 progearnote.com/match'}}).catch(()=>{{}});else{{navigator.clipboard&&navigator.clipboard.writeText('내 게이밍 세팅 '+sc+'점 🎯 https://progearnote.com/match/');document.getElementById('cardShare').textContent='링크 복사됨'}}}}}},'image/png')}}}})();</script>"""
-    write(path, shell(f"내 장비랑 같은 프로게이머 찾기 — 내 마우스 쓰는 프로는? ({SITE})", "내가 쓰는 마우스·키보드·마우스패드·헤드셋·모니터를 고르면 똑같은 장비를 쓰는 프로게이머를 찾아 줍니다. 발로란트·CS2·오버워치·배그 프로 2,000명 이상.", path, body,
+    write(path, shell(f"내 장비랑 같은 프로게이머 찾기 — 내 마우스 쓰는 프로는? ({SITE})", "내가 쓰는 마우스·키보드·마우스패드·헤드셋·모니터를 고르면 똑같은 장비를 쓰는 프로게이머를 찾아 줍니다. 발로란트·CS2·오버워치·배그 등 프로 " + f"{len(PAGES_LIST):,}명.", path, body,
         ld=crumbs_ld([(SITE, ROOT), ("내 장비 = 어떤 프로?", path)]), keywords="내 마우스 쓰는 프로, 같은 장비 프로게이머, 프로게이머 장비 찾기, 지슈라 쓰는 프로, 바이퍼 쓰는 프로"))
     return path
 
@@ -2712,14 +2728,7 @@ def guide_stats(ps):
         _fc = gear_counts(ps, k); _ft = sum(_fc.values())
         S[k + '_fd'] = {n: (v, round(v / _ft * 100, 1)) for n, v in _fc.items()} if _ft else {}
     def _brands(L, k):
-        bb = collections.Counter()
-        for p in L:
-            x = p['gear'].get(k)
-            if x and x['brand']:
-                bn_ = x['brand'].strip().lower()
-                bb['zowie' if ('zowie' in bn_ or bn_ == 'benq') else 'asus' if bn_ in ('asus rog', 'rog') else bn_] += 1
-        tt = sum(bb.values())
-        ko = lambda n: '조위(벤큐)' if n == 'zowie' else BRAND_KO.get(n, n.title())
+        bb = brand_counts(L, k); tt = sum(bb.values()); ko = brand_ko_key
         return ([(ko(n), round(v / tt * 100, 1)) for n, v in bb.most_common(8)] if tt else []), tt, {ko(n): round(v / tt * 100, 1) for n, v in bb.items()} if tt else {}
     S['brand_r'] = {}; S['brand_rt'] = {}; S['brand_ft'] = {}; S['brand_rall'] = {}; S['brand_fall'] = {}
     for k, _ in SLOTS:
