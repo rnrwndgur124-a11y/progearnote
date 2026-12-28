@@ -1415,7 +1415,7 @@ def player_page(p, by_mouse, teammates):
             cards.append(f"<div class='gc'>{ic}<div class='m'>{esc(ge['full'])}</div><div class=d><span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: {esc(why)} 원래 기록은 그대로 보여 주고, 이 칸은 순위·사용자 수 집계와 구매 버튼에서 뺐습니다.</span></div></div>")
         else:
             _nog.append(l)   # 2026-12-23 16시: 기록 없는 칸은 '확인 중' 빈 카드 대신 한 줄로(데이터 없는 블록 안 그리기)
-    same = [q for q in by_mouse.get(norm(mouse), []) if q is not p][:12] if mouse else []
+    same = [q for q in by_mouse.get(norm(mouse), []) if q is not p and q['id'].lower() != p['id'].lower()][:12] if mouse else []   # 2026-12-28 11시: 같은 사람의 다른 게임 페이지(termi CS2 등)는 '다른 선수'가 아님
     same_html = ''
     if same:
         same_html = f"<section class='sec'><div class='sec-h'><div><h2>{glink(mouse)} 쓰는 다른 선수</h2><p>같은 마우스를 쓰는 선수 {len(by_mouse[norm(mouse)]) - 1}명 중 일부</p></div></div><div class='grid'>" + ''.join(pcard(q, (GAMES[q['game']] + (' · ' + q['team'] if q['team'] else ''))) for q in same) + "</div></section>"
@@ -1426,7 +1426,8 @@ def player_page(p, by_mouse, teammates):
     sim = []
     if len(mine) >= 2:
         for q in PAGES_LIST:
-            if q is p: continue
+            if q is p or q['id'].lower() == p['id'].lower(): continue   # 2026-12-28 11시: 같은 사람의 다른 게임 페이지가 '비슷한 프로'로 나오던 것(termi)
+            if q['game'] == p['game'] and (prerel(p) or prerel(q)): continue   # 게임 출시 전 기록(다른 게임 시절 장비)은 같은 게임 선수와 견주지 않음(두 AI 공통 권고)
             _sm = [SLOT_KO[k] for k, v in mine.items() if k in q['gear'] and norm(q['gear'][k]['full']) == v]; m = len(_sm)
             if m >= 3 or (m == 2 and q['game'] == p['game']): sim.append((m, q['kr'] == p['kr'], q, '·'.join(_sm)))   # 다른 게임에서 2개만 같은 선수는 우연이라 뺀다
         sim.sort(key=lambda x: (-x[0], x[2]['game'] != p['game'], not x[1], x[2]['id'].lower()))
