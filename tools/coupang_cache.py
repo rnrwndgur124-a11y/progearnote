@@ -46,7 +46,9 @@ BAD = re.compile(BAD.pattern
                  + r'|한정 콜라보|랜딩 ?기어|착륙 ?다리|악세사리|브래킷|금속 클립|후크|스위치 \d+개|\d+\s?PCS|V ?어댑|잰더|젠더|변환'
                  # 2026-12-26 가격 대조: 'CORSAIR STRAFE'에 'K70 K95 … STRAFE 용 … 손목 받침대' 46,680원(공식 110달러 키보드)이 붙던 것
                  + r'|손목 ?받침|팜 ?레스트|핸드 ?레스트|palm ?rest|wrist ?rest|[A-Za-z0-9] 용 '
-                 + r'|리뉴얼 제품|renewed')   # 'Pulsar Xlite V2 … 리뉴얼 제품'(해외 'Renewed' = 재생품 표기) — 새 제품인지 확인 안 됨
+                 + r'|리뉴얼 제품|renewed'
+                 # 2026-12-28 09시 갱신 뒤 대조: 판매자가 '사용하지않음 - …'으로 표시한 상품(젠하이저 MKH416 171만 원)이 카드로 붙던 것
+                 + r'|사용하지 ?않음|판매 ?중지|단종')   # 'Pulsar Xlite V2 … 리뉴얼 제품'(해외 'Renewed' = 재생품 표기) — 새 제품인지 확인 안 됨
 # 정품일 수 없는 값의 상품은 카드로 달지 않는다(모조품 의심). 값은 국내 정품 시세를 확인하고 넉넉히 낮춰 잡는다.
 FLOOR = {'sm7b': 300000}   # 정품 71만~87만 원(다나와, 2026-12 확인)인데 95,240원 상품이 붙어 있었음
 def fair(key, price):
@@ -67,7 +69,7 @@ SKIP = {'BenQ Zowie', 'MMO 게이밍 키보드', 'Fnatic Focus 2',
         'SteelSeries Arctis Nova Pro',  # 유선판(250달러)·무선판(350달러) 이름이 같은데 '무선' 상품이 붙던 것 — 무선 키(… Wireless)는 그대로
         'beyerdynamic DT 1990 PRO'}     # 첫 판 키에 후속 'DT 1990 PRO MK II'(814,000원)가 붙던 것
 _SKIPL = {x.lower() for x in SKIP}   # 모델 없이 브랜드·종류만 있는 키: 아무 상품이나 걸려서 카드를 달지 않는다
-VAR = re.compile(r'\+|ii|iii|s|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core')
+VAR = re.compile(r'\+|ii|iii|s|se|mini|analog|hyperspeed|plus|플러스|gen|dex|ultra|pro|max|lite|x|v\d+|mk\d+|tkl|wireless|ultimate|elite|air|v|origins|fps|core|hdf|jis')   # 2026-12-28: 'GR3X HDF'(필터 넣은 다른 판)·'PCMK 2HE TKL JIS'(일본어 배열)
 SLOTW = {'mouse': '마우스|mouse', 'keyboard': '키보드|keyboard', 'headset': '헤드셋|헤드폰|이어폰|headset|headphone', 'monitor': '모니터|monitor', 'pad': '패드|pad|mat'}
 SLOT = {}
 try:
@@ -160,7 +162,10 @@ QKO = {'ARTISAN ZERO': '아티산 FX 제로 마우스패드', 'Artisan Hayate Ot
        'Lethal Gaming Gear Saturn Pro': '펄사 새턴 프로 마우스패드', 'Razer Huntsman Mini': '레이저 헌츠맨 미니 키보드', 'SteelSeries QcK+': '스틸시리즈 QcK+ 마우스패드', 'ZOWIE G-SR': '벤큐 조위 G-SR 마우스패드',
        'ZOWIE G-SR III': '벤큐 조위 G-SR III 마우스패드', 'ZOWIE G-SR II': '벤큐 조위 G-SR II 마우스패드', 'ZOWIE XL2586X': '벤큐 조위 XL2586X 모니터', 'VAXEE PA': '벡시 VAXEE PA 마우스패드',
        'SteelSeries Apex Pro': '스틸시리즈 에이펙스 프로 키보드', 'Logitech G915 TKL': '로지텍 G915 TKL 키보드', 'Razer Viper Mini': '레이저 바이퍼 미니 마우스', 'Logitech G PRO X Wireless': '로지텍 G PRO X 무선 헤드셋',
-       'Pulsar Superglide': '펄사 슈퍼글라이드 유리 마우스패드', 'Alienware AW2523HF': '에일리언웨어 AW2523HF 모니터', 'Razer Blackshark V2 X': '레이저 블랙샤크 V2 X 헤드셋'}
+       'Pulsar Superglide': '펄사 슈퍼글라이드 유리 마우스패드', 'Alienware AW2523HF': '에일리언웨어 AW2523HF 모니터', 'Razer Blackshark V2 X': '레이저 블랙샤크 V2 X 헤드셋',
+       # 2026-12-28 09시: 영문 검색 첫 결과가 레이싱휠·다른 키보드·다른 캡처보드라 맞는 상품을 못 찾고 카드가 빠진 것(12/21까지는 같은 상품 확인됨)
+       'Logitech G PRO 2 LIGHTSPEED': '로지텍 프로 2 라이트스피드 무선 게이밍 마우스', 'Corsair K70 MAX': '커세어 K70 MAX 자석축 키보드',
+       'AVerMedia GC553G2': '에버미디어 GC553G2 캡처보드', 'Final VR500': '파이널 VR500 게이밍 이어폰'}
 
 def run(limit):
     keys = list(LINKS); pos = {k: i for i, k in enumerate(keys)}
