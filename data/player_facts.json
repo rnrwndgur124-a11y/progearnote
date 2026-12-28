@@ -857,19 +857,31 @@
   }
  },
  "valorant:tenz": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-28",
   "facts": [
    [
-    "본명 타이슨 응오, 2001년 5월 5일생 캐나다 선수입니다. CS:GO로 시작해 발로란트에서 센티널스 소속으로 <b>2021년 마스터스 레이캬비크</b>(결승 MVP)와 <b>2024년 마스터스 마드리드</b>를 우승했습니다.",
+    "본명 타이슨 응오, 2001년 5월 5일생 캐나다 선수입니다(생년월일은 위키백과 기준). CS:GO로 시작해 발로란트에서 센티널스 소속으로 <b>2021년 마스터스 레이캬비크</b>와 <b>2024년 마스터스 마드리드</b>를 우승했습니다. 마드리드 결승은 젠지를 3:2로 이겼습니다.",
     [
-     1
+     1,
+     8,
+     9
     ]
    ],
    [
-    "2024년 9월 14일 은퇴를 알렸다가, 2026년 11월 <b>T1과 계약하며 선수로 돌아왔습니다.</b> 2027 시즌 VCT 퍼시픽에서 뜁니다. 그 전에는 2026년 5월부터 T1의 콘텐츠 제작자로 활동했습니다.",
+    "레이캬비크 때는 클라우드9과 콘텐츠 제작자로 계약한 채 <b>센티널스에 임대로</b> 들어가, 출전 정지된 sinatraa 자리를 메웠습니다. 센티널스는 대회 내내 맵을 하나도 내주지 않았고 결승에서 프나틱을 3:0으로 이겼습니다. '결승 MVP'는 위키백과와 고수게이머스('truly the MVP') 표현이고, 이번에 연 기사에서 공식 시상 기록은 확인하지 못했습니다.",
     [
      1,
-     2
+     6,
+     7
+    ]
+   ],
+   [
+    "2024년 9월 14일(미국 시각, 아시아 매체 날짜로는 15일) 은퇴를 알리며 '마지막 해에 어떤 식으로든 우승해서 기쁘다'는 취지로 말했고, 앞으로는 콘텐츠 제작에 집중한다고 했습니다. 그러다 2026년 11월 <b>T1과 계약하며 선수로 돌아왔습니다.</b> 2027 시즌 VCT 퍼시픽에서 뜁니다. 그 사이 2026년 5월부터 T1 콘텐츠 제작자로 활동했다는 내용은 위키백과 기준입니다.",
+    [
+     1,
+     2,
+     8,
+     9
     ]
    ],
    [
@@ -886,7 +898,7 @@
     ]
    ],
    [
-    "색각 특성(적색약) 때문에 발로란트에서 적 윤곽선을 빨강 대신 <b>노랑</b>으로 씁니다. 2025년 4월부터는 우팅 키보드 홍보대사이기도 합니다. 홍보 계약이 있는 브랜드라는 점은 감안해서 보세요.",
+    "색각 특성(적색약) 때문에 발로란트에서 적 윤곽선을 빨강 대신 <b>노랑</b>으로 쓰고, 2025년 4월부터 우팅 키보드 홍보대사라는 내용은 위키백과 기준입니다. 홍보 계약이 있는 브랜드라는 점은 감안해서 보세요.",
     [
      1
     ]
@@ -926,6 +938,30 @@
     "title": "TenZ Valorant Settings",
     "url": "https://prosettings.net/players/tenz",
     "date": "2026-12-14 갱신"
+   },
+   {
+    "outlet": "Nerd Street",
+    "title": "Sentinels prove to be best VALORANT team in the world at Masters Reykjavík (Jessica Scharnagle)",
+    "url": "https://nerdstreet.com/news/2021/5/sentinels-valorant-masters-reykjavik-iceland-champions",
+    "date": "2021-05-30"
+   },
+   {
+    "outlet": "GosuGamers",
+    "title": "Sentinels wins Masters Reykjavik",
+    "url": "https://www.gosugamers.net/valorant/news/54450-sentinels-wins-masters-reykjavik",
+    "date": "날짜 표기 없음(2021)"
+   },
+   {
+    "outlet": "ONE Esports",
+    "title": "TenZ retires from competitive VALORANT (Steven Cropley)",
+    "url": "https://www.oneesports.gg/valorant/tenz-retires-from-competitive-valorant/",
+    "date": "2024-09-15"
+   },
+   {
+    "outlet": "SPIN.ph",
+    "title": "TenZ announces retirement from the competitive VALORANT scene (Carlos Pineda)",
+    "url": "https://www.spin.ph/esports/tenz-announces-retirement-from-the-competitive-valorant-scene-a4858-20240915",
+    "date": "2024-09-15"
    }
   ],
   "now": {
@@ -1157,25 +1193,33 @@
   }
  },
  "overwatch:carpe": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "facts": [
    [
-    "본명 이재혁. 오버워치 리그 첫해인 2018년부터 2022년까지 <b>다섯 시즌을 필라델피아 퓨전</b>에서만 뛰었습니다. 2018년에는 팀이 결승에 올랐고, 한국 대표로 오버워치 월드컵 금메달도 땄습니다.",
-    [
-     1
-    ]
-   ],
-   [
-    "2020년 리그에서 <b>처음으로 단독 처치 600회</b>를 넘겼고, 이어 결정타 4,000회도 처음 기록했습니다. 올스타에는 2018·2019·2020년 세 번 뽑혔습니다. 팀은 2023년 2월 27일 그의 등번호 18번을 영구 결번했습니다.",
-    [
-     1
-    ]
-   ],
-   [
-    "2022년 시즌 뒤 T1 발로란트 팀으로 종목을 옮겼습니다. T1이 우승한 2025년 마스터스 방콕에서는 첫 경기에만 출전했습니다.",
+    "본명 이재혁. 2017년 11월 필라델피아 퓨전의 첫 선수단 12명에 들어가, 오버워치 리그 첫해인 2018년부터 2022년까지 <b>다섯 시즌을 퓨전에서만</b> 뛰었습니다. 2018년에는 팀이 결승에 올라 런던 스핏파이어에 졌고, 같은 해 한국 대표로 오버워치 월드컵 우승을 함께했습니다.",
     [
      1,
-     2
+     3,
+     4,
+     5
+    ]
+   ],
+   [
+    "핫스폰(2020-06-30)은 그가 <b>리그에서 처음으로 결정타 4,000회</b>를 넘긴 선수라고 썼습니다. 2018년엔 올스타(업커머 2018-06-23)에 뽑혔고 시즌 MVP 투표에서 3위였습니다(36점, 인벤 글로벌 2018-07-11). 2020년 단독 처치 600회 첫 돌파, 올스타 2019·2020년 선발, 2023년 2월 27일 등번호 18번 영구 결번은 위키백과 기준이고 이번에 원기사는 찾지 못했습니다.",
+    [
+     1,
+     3,
+     6,
+     7
+    ]
+   ],
+   [
+    "2022년 시즌 뒤 T1 발로란트 팀으로 종목을 옮겼습니다. 업커머가 2022-10-28 처음 보도했고(주전 5인 중 한 명), 퓨전은 11월 그를 포함한 5명과 계약을 끝냈습니다. 더스파이크는 같은 시기 그를 '여섯 번째 선수'로 적어 역할 표기가 엇갈립니다. T1이 우승한 2025년 마스터스 방콕에서는 첫 경기에만 출전했습니다.",
+    [
+     1,
+     2,
+     4,
+     5
     ]
    ],
    [
@@ -1201,6 +1245,36 @@
     "title": "T1 carpe steps down from competitive play",
     "url": "https://www.thespike.gg/valorant/news/t1-carpe-steps-down-from-competitive-play/8372",
     "date": "2026-12-23 확인"
+   },
+   {
+    "outlet": "Hotspawn",
+    "title": "Player Spotlight: Carpe, King of the Clutch (Aaron Alford)",
+    "url": "https://www.hotspawn.com/overwatch/news/player-spotlight-carpe-king-of-the-clutch",
+    "date": "2020-06-30"
+   },
+   {
+    "outlet": "Upcomer",
+    "title": "Report: Overwatch player Carpe set to join T1 VALORANT team for 2023 (Michael Czar)",
+    "url": "https://upcomer.com/report-overwatch-player-carpe-set-to-join-t1-valorant-team-for-2023",
+    "date": "2022-10-28"
+   },
+   {
+    "outlet": "Sportsnaut(필드 레벨 미디어)",
+    "title": "Fusion release five players, Carpe heading to Valorant",
+    "url": "https://sportsnaut.com/fusion-release-five-players-carpe-heading-to-valorant",
+    "date": "2022-11-12"
+   },
+   {
+    "outlet": "Inven Global(Nick D'Orazio)",
+    "title": "Jjonak wins Overwatch League MVP. Fissure placed 2nd place, Carpe placed 3rd",
+    "url": "https://www.invenglobal.com/datalab/articles/5630/jjonak-wins-overwatch-league-mvp-fissure-placed-2nd-place-carpe-placed-3rd",
+    "date": "2018-07-11"
+   },
+   {
+    "outlet": "Upcomer(Michael Czar)",
+    "title": "Overwatch League All-Star Teams announced",
+    "url": "https://upcomer.com/overwatch-league-all-stars",
+    "date": "2018-06-23"
    }
   ],
   "oldgear": true
@@ -8363,7 +8437,7 @@
   ]
  },
  "overwatch:fissure": {
-  "checked": "2026-12-26",
+  "checked": "2026-12-28",
   "oldgear": true,
   "facts": [
    [
@@ -8381,16 +8455,21 @@
     ]
    ],
    [
-    "우승 기록은 생각보다 적습니다. 런던이 2018 스테이지 1 결승에서 이겼지만 그는 그 경기에 나오지 않았고, 본인도 '그 우승은 내가 한 게 아니다'라는 뜻으로 말했다고 위키백과는 적습니다. 대신 글래디에이터즈에서 2018 시즌 MVP 투표 2위(1위 JJonak), 올스타에 뽑혔습니다. 에이펙스는 시즌 3 준우승이 가장 높은 성적입니다.",
+    "우승 기록은 생각보다 적습니다. 런던 시절엔 시즌 첫 4분의 1 동안 거의 뛰지 못했고(ESPN 2020-04-02), 런던이 2018 스테이지 1 결승에서 이긴 경기에 그가 나오지 않았다는 내용은 위키백과 기준입니다. 글래디에이터즈로 옮긴 뒤 <b>2018 올스타</b>에 뽑혔고(업커머 2018-06-23), 시즌 MVP 투표에서는 1위표 6장·58점으로 <b>2위</b>였습니다(1위 JJonak 117점·3위 Carpe 36점, 인벤 글로벌 2018-07-11). 그런데 팀은 플레이오프 1차전에서 그를 뺐고, 그는 한 경기도 뛰지 못한 채 시즌을 마쳤습니다(ESPN). 에이펙스는 시즌 3 준우승이 가장 높은 성적입니다(위키백과).",
     [
-     1
+     1,
+     5,
+     7,
+     8
     ]
    ],
    [
-    "첫 은퇴는 2019년 6월 27일 서울에서였습니다. ESPN(2019-06-27)은 팀과 합의해 계약을 끝냈고, 동기가 떨어졌다는 것이 본인 설명이라고 전했습니다. 며칠 뒤 방송에서 아직 발표 전이던 2-2-2 역할 고정을 말해 리그에서 3,000달러 벌금을 받았습니다. 넉 달 뒤 밴쿠버로 돌아왔지만(ESPN 2019-11-26) 2020년 5월 6일 선수단 전원이 방출됐고, 위키백과는 그가 합의 해지를 받아들이지 않은 유일한 선수였다고 적습니다. 상금 합계는 이스차트 기준 53,197달러입니다.",
+    "첫 은퇴는 2019년 6월 27일 서울에서였습니다. ESPN(2019-06-27)은 팀과 합의해 계약을 끝냈고, 동기가 떨어졌다는 것이 본인 설명이라고 전했습니다. 은퇴 뒤 개인 방송에서 아직 발표 전이던 2-2-2 역할 고정이 스테이지 4에 온다고 말해 리그에서 3,000달러 벌금을 받았습니다. 리그 징계 기록의 날짜는 11월 26일이고, 본인은 7월에 벌금을 받아 이미 냈다고 말했다고 블리딩 쿨은 적습니다(둘 다 적음). 다섯 달 뒤 밴쿠버로 돌아왔지만(ESPN 2019-11-26) 2020년 5월 6일 선수단 전원이 방출됐고, 위키백과는 그가 합의 해지를 받아들이지 않은 유일한 선수였다고 적습니다. 상금 합계는 이스차트 기준 53,197달러입니다.",
     [
      3,
      4,
+     6,
+     7,
      1,
      2
     ]
@@ -8425,6 +8504,30 @@
     "title": "Fissure comes out of retirement to join Vancouver Titans",
     "url": "https://www.espn.com/esports/story/_/id/28170557/fissure-comes-retirement-join-vancouver-titans",
     "date": "2019-11-26"
+   },
+   {
+    "outlet": "Inven Global(Nick D'Orazio)",
+    "title": "Jjonak wins Overwatch League MVP. Fissure placed 2nd place, Carpe placed 3rd",
+    "url": "https://www.invenglobal.com/datalab/articles/5630/jjonak-wins-overwatch-league-mvp-fissure-placed-2nd-place-carpe-placed-3rd",
+    "date": "2018-07-11"
+   },
+   {
+    "outlet": "Bleeding Cool(Gavin Sheehan)",
+    "title": "The Overwatch League Fined Fissure $3K For Information Leak",
+    "url": "https://bleedingcool.com/games/the-overwatch-league-fined-fissure-3k-for-information-leak",
+    "date": "2019-11-30"
+   },
+   {
+    "outlet": "ESPN(Tyler Erzberger)",
+    "title": "Inside the world of Fissure, the Overwatch League star anti-hero",
+    "url": "https://www.espn.com/esports/story/_/id/29025864/inside-world-fissure-overwatch-league-star-anti-hero",
+    "date": "2020-04-02"
+   },
+   {
+    "outlet": "Upcomer(Michael Czar)",
+    "title": "Overwatch League All-Star Teams announced",
+    "url": "https://upcomer.com/overwatch-league-all-stars",
+    "date": "2018-06-23"
    }
   ]
  },

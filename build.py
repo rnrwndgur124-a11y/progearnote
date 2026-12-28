@@ -55,6 +55,11 @@ def _jo_tail(w):
     w = _re_jo.sub(r'\s*\([^()]*\)$', '', w).rstrip(' .,·)]』」\'"')   # 꼬리 괄호 설명은 읽지 않음
     if not w:
         return None
+    if _re_jo.fullmatch(r'\d[\d,]*(\.\d+)?', w):   # 2026-12-28 11시: 숫자만 있는 말은 우리말로 읽는다(4800 사천팔백 → '으로', 248 이백사십팔 → '과'). 끝이 0인 정수는 십·백·천·만으로 끝나 모두 받침 있음
+        t = w.replace(',', '')
+        if '.' not in t and t.rstrip('0') != t and t.strip('0'):
+            return 'b'
+        return {'0': 'b', '1': 'l', '2': 'v', '3': 'b', '4': 'v', '5': 'v', '6': 'b', '7': 'l', '8': 'l', '9': 'v'}[t[-1]]
     c = w[-1]
     if c == '+':
         return 'v'   # 플러스
@@ -1492,9 +1497,9 @@ def player_page(p, by_mouse, teammates):
             cmp_ = (f"<p style='margin-top:10px'>배그 감도 막대는 50을 올릴 때마다 실제 속도가 10배가 되는 눈금이라, 다른 게임처럼 DPI×감도(eDPI)로 비교하면 틀립니다. 그래서 <b>마우스를 몇 cm 움직여야 한 바퀴 도는지</b>로 바꿔 비교했습니다(이용자들이 설정 파일을 분석해 찾은 공식, 기본 시야 일반 감도 기준). "
                     + (f"감도 기록이 있는 배그 프로 {len(_L)}명 중 {esc(p['id'])}보다 느린 사람은 {_slow}명입니다." if len(_L) >= 10 else '') + "</p>"
                     + ("<p class='mut' style='font-size:13px'>원문에는 감도 숫자가 이름 없이 순서대로만 적혀 있어, 첫 번째 값만 일반 감도로 읽었습니다. 나머지는 수직·조준·조준경 감도일 수 있지만 원문에 항목 이름이 없습니다.</p>" if st_.get('sraw') else ''))
-            parts.append(f"마우스 감도는 DPI {st_['dpi']} · 일반 감도 {st_['sens']:g}로, DPI 800이면 {_8}에 해당하고 한 바퀴에 마우스를 약 {_cm:.0f}cm 움직입니다(계산값).")
+            parts.append(f"마우스 감도는 DPI {st_['dpi']} · 일반 감도 {st_['sens']:g}{jo(format(st_['sens'], 'g'), '로')}, DPI 800이면 {_8}에 해당하고 한 바퀴에 마우스를 약 {_cm:.0f}cm 움직입니다(계산값).")
         if pc_ is not None and md_:
-            cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}로, {esc(p['id'])}{jn(p['id'], '은', '선수')} " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
+            cmp_ = f"<p style='margin-top:10px'>{esc(g)} 프로 {len(GEDPI[p['game']]):,}명 중 감도가 낮은 쪽에서 <b>{pc_}%</b> 위치입니다. 중앙값 eDPI는 {md_:g}{jo(format(md_, 'g'), '로')}, {esc(p['id'])}{jn(p['id'], '은', '선수')} " + ('더 낮은(느린) 감도' if st_['edpi'] < md_ else ('비슷한 감도' if st_['edpi'] == md_ else '더 높은(빠른) 감도')) + "를 씁니다.</p>"
         elif st_.get('edpi') and not _pb:
             parts.append(f"마우스 감도는 DPI {st_.get('dpi', '-')} · 게임 감도 {st_.get('sens', '-')}(eDPI {st_['edpi']:g})입니다.")
         near_ = sorted([q for q in PAGES_LIST if q is not p and q['game'] == p['game'] and (q.get('set') or {}).get('edpi')], key=lambda q: abs(q['set']['edpi'] - st_.get('edpi', 0)))[:8] if st_.get('edpi') else []
