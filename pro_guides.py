@@ -1137,7 +1137,7 @@ GUIDES += [
     dict(slug='logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro', field='game', kind='compare', date='2026-12-16', ko=('지슈라2', '바이퍼 V3 프로'), slot='mouse',
          match=['logitechgproxsuperlight2', 'logitechsuperlight2', 'razerviperv3pro'],
          title='지슈라2 vs 바이퍼 V3 프로 — 발로란트 프로는 바이퍼, CS2 프로는 지슈라2',
-         desc='최근 2년 프로 875명 기록으로 비교했습니다. 발로란트는 바이퍼 V3 프로 40명 대 지슈라2 21명, CS2는 10명 대 68명. 무게·배터리·가격 차이와 SE 모델까지 정리.',
+         desc='최근 2년 프로 920명 기록으로 비교했습니다. 발로란트는 바이퍼 V3 프로 42명 대 지슈라2 25명, CS2는 10명 대 68명. 무게·배터리·가격 차이와 SE 모델까지 정리.',
          refs=[],
          buys=[['마우스', '로지텍 PRO X SUPERLIGHT 2', '60g · DPI 버튼 없음 · 2026-12-16 쿠팡 136,840원', '로지텍 PRO X SUPERLIGHT 2', '손바닥을 얹어 잡거나 무선 충전 패드를 쓸 사람'],
                ['마우스', '레이저 바이퍼 V3 프로', '54g · 8,000Hz 수신기 포함 · 2026-12-16 쿠팡 149,000원', '레이저 바이퍼 V3 프로', '손가락을 세워 잡고 가벼운 쪽을 원하는 사람'],
@@ -1150,17 +1150,17 @@ GUIDES += [
 <tr><td>충전선을 꽂기 싫다</td><td><b>지슈라2</b></td><td>무선 충전 패드(POWERPLAY, 별매)를 지원합니다</td></tr>
 <tr><td>1,000Hz로 충분하다</td><td><b>바이퍼 V3 프로 SE</b></td><td>무게가 같고 22,350원 쌉니다</td></tr></table>
 <h2>우리 데이터: 게임마다 이기는 쪽이 다르다</h2>
-<p>전체 숫자만 보면 지슈라2가 앞섭니다. 프로장비노트가 모은 프로 기록에서 2025년 이후 확인된 마우스는 875명분이고, 이 가운데 지슈라2가 <b>151명(17.3%)</b>, 바이퍼 V3 프로가 <b>65명(7.4%)</b>입니다. 그런데 게임별로 나누면 결과가 뒤집힙니다.</p>
+<p>전체 숫자만 보면 지슈라2가 앞섭니다. 프로장비노트가 모은 프로 기록에서 2025년 이후 확인된 마우스는 920명분이고, 이 가운데 지슈라2가 <b>155명(16.8%)</b>, 바이퍼 V3 프로가 <b>71명(7.7%)</b>입니다. 그런데 게임별로 나누면 결과가 뒤집힙니다.</p>
 <table class="gtab"><tr><th>게임 (2025년 이후)</th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>
-<tr><td><b>발로란트</b> (196명)</td><td>21명 · 10.7%</td><td><b>40명 · 20.4%</b></td></tr>
-<tr><td><b>CS2</b> (195명)</td><td><b>68명 · 34.9%</b></td><td>10명 · 5.1%</td></tr>
-<tr><td><b>크로스파이어</b> (40명)</td><td><b>21명 · 52.5%</b></td><td>0명</td></tr>
-<tr><td><b>오버워치 2</b> (76명)</td><td><b>11명 · 14.5%</b></td><td>1명 · 1.3%</td></tr>
-<tr><td><b>레인보우 식스</b> (94명)</td><td><b>9명 · 9.6%</b></td><td>6명 · 6.4%</td></tr>
-<tr><td><b>에이펙스</b> (67명)</td><td><b>8명 · 11.9%</b></td><td>2명 · 3.0%</td></tr></table>
-<p>발로란트에서는 바이퍼 V3 프로가 약 두 배이고, CS2에서는 지슈라2가 약 일곱 배입니다. "프로가 많이 쓴다"는 말만 듣고 사면 내 게임과 반대로 고를 수 있습니다.</p>
+<tr><td><b>발로란트</b> (217명)</td><td>25명 · 11.5%</td><td><b>42명 · 19.4%</b></td></tr>
+<tr><td><b>CS2</b> (200명)</td><td><b>68명 · 34.0%</b></td><td>10명 · 5.0%</td></tr>
+<tr><td><b>크로스파이어</b> (41명)</td><td><b>21명 · 51.2%</b></td><td>0명</td></tr>
+<tr><td><b>오버워치 2</b> (78명)</td><td><b>11명 · 14.1%</b></td><td>1명 · 1.3%</td></tr>
+<tr><td><b>레인보우 식스</b> (94명)</td><td><b>10명 · 10.6%</b></td><td>7명 · 7.4%</td></tr>
+<tr><td><b>에이펙스</b> (68명)</td><td><b>8명 · 11.8%</b></td><td>2명 · 2.9%</td></tr></table>
+<p>발로란트에서는 바이퍼 V3 프로가 약 1.7배이고, CS2에서는 지슈라2가 약 일곱 배입니다. "프로가 많이 쓴다"는 말만 듣고 사면 내 게임과 반대로 고를 수 있습니다.</p>
 <p><b>그렇다고 게임이 마우스를 정해 주는 것은 아닙니다.</b> 감도를 보면 두 마우스 사용자가 거의 같습니다. 발로란트 eDPI(DPI×게임 감도) 중앙값은 <b>양쪽 모두 240</b>이고, CS2는 지슈라2 840, 바이퍼 V3 프로 820입니다. 팀 후원사나 동료의 영향도 섞여 있어서, 이 표는 "검증된 정도"로만 읽는 것이 안전합니다.</p>
-<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 색상·표기가 다른 같은 제품은 합치고, 모양이 다른 DEX·2c·SE는 뺐습니다. 사이트의 장비 페이지 숫자는 표기별로 따로 세어 조금 다를 수 있습니다. 감도 중앙값은 전체 기간, 발로란트 51명 대 45명, CS2 166명 대 22명 기준입니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록을 12-28에 다시 셌습니다. 색상·표기가 다른 같은 제품은 합치고, 모양이 다른 DEX·2c·SE는 뺐습니다. 사이트의 장비 페이지 숫자는 표기별로 따로 세어 조금 다를 수 있습니다. 감도 중앙값은 전체 기간, 발로란트 54명 대 42명, CS2 168명 대 22명 기준입니다.</p>
 <p>2026년 3월 나온 후속 바이퍼 V4 프로(49g·배터리 180시간)와의 차이는 <a href="/compare/razer-viper-v3-pro-vs-razer-viper-v4-pro/">바이퍼 V3 프로 vs V4 프로</a>에 정리했습니다.</p>
 <h2>스펙 비교</h2>
 <table class="gtab"><tr><th></th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>
@@ -1175,12 +1175,12 @@ GUIDES += [
 <tr><td><b>그립 테이프</b></td><td>들어 있음</td><td>들어 있음</td></tr></table>
 <p><b>크기는 거의 같습니다.</b> 길이 2.1mm, 너비 0.4mm, 높이 0.1mm 차이입니다. 손 크기 표로는 두 마우스를 가릴 수 없다는 뜻입니다. 차이는 숫자에 안 나오는 곡선에 있습니다. 지슈라2는 둥글고 완만해서 여러 방식으로 잡기 편하고, 바이퍼 V3 프로는 뒤쪽이 솟고 옆면이 평평합니다. 최근 두 제품을 비교한 더 가제티어도 바이퍼는 손가락을 세우는 쪽, 지슈라2는 손바닥을 얹는 쪽에 맞는다고 정리했습니다.</p>
 <h2>8,000Hz, 프로는 얼마나 쓸까</h2>
-<p>두 제품 모두 8,000Hz를 내세웁니다. 하지만 2025년 이후 기록에서 폴링 레이트까지 적힌 두 마우스 사용자 125명을 세어 보면 <b>1,000Hz가 64명(51%)</b>으로 가장 많고, 8,000Hz는 24명(19%)입니다. 나머지는 대부분 2,000~4,000Hz입니다.</p>
+<p>두 제품 모두 8,000Hz를 내세웁니다. 하지만 2025년 이후 기록에서 폴링 레이트까지 적힌 두 마우스 사용자 122명을 세어 보면 <b>1,000Hz가 59명(48%)</b>으로 가장 많고, 8,000Hz는 27명(22%)입니다. 나머지는 대부분 2,000~4,000Hz입니다.</p>
 <p>이유는 배터리로 짐작할 수 있습니다. 하루에 몇 시간 쓰는지 넣으면 며칠마다 충전해야 하는지 알려 줍니다.</p>
 <div class="armchk"><label>하루 사용 시간 <input id="mh" type="number" min="0.5" max="24" step="0.5" value="4" inputmode="decimal" style="width:80px"></label><div id="mr" aria-live="polite"></div></div>
 <script>(function(){var g=function(i){return document.getElementById(i)},A=[[1000,100,95],[2000,60,62],[4000,40,40],[8000,20,17]];function d(x){return x>=10?Math.round(x):Math.round(x*10)/10}function k(){var h=+g('mh').value;if(!(h>0&&h<=24)){g('mr').innerHTML='<p>1시간에서 24시간 사이로 넣어 주세요.</p>';return}g('mr').innerHTML='<table class="gtab"><tr><th>폴링 레이트</th><th>지슈라2</th><th>바이퍼 V3 프로</th></tr>'+A.map(function(a){return '<tr><td>'+a[0].toLocaleString('ko-KR')+'Hz</td><td>약 '+d(a[1]/h)+'일</td><td>약 '+d(a[2]/h)+'일</td></tr>'}).join('')+'</table>'}g('mh').addEventListener('input',k);k()})();</script>
 <p class="mut">지슈라2는 테크파워업 리뷰의 대략적인 사용 시간(100·60·40·20시간), 바이퍼 V3 프로는 레이저 공식 수치(95·62·40·17시간)를 하루 사용 시간으로 나눴습니다. 재는 방법이 달라 두 제품의 작은 차이에는 의미를 두지 마세요.</p>
-<p>하루 4시간이면 8,000Hz에서는 둘 다 <b>4~5일</b>마다, 1,000Hz에서는 <b>3주 넘게</b> 갑니다. 높은 폴링은 컴퓨터 CPU도 더 쓰기 때문에, 사양이 낮으면 프레임이 흔들릴 수 있습니다. 테크파워업이 잰 지슈라2의 클릭 지연은 1,000Hz 1.4ms, 8,000Hz 0.9ms로 <b>0.5ms 차이</b>였습니다. 먼저 1,000Hz로 쓰고, 게임 프레임이 넉넉할 때 올려 보세요. 프로 454명의 폴링 집계와 내 DPI로 계산하는 도구는 <a href="/report/pro-mouse-polling-rate/">마우스 폴링레이트 1000 vs 4000 vs 8000Hz</a>에 있습니다. 설정 순서는 <a href="/guide/wireless-mouse-tips/">무선 게이밍 마우스 잘 쓰는 법</a>에 있습니다.</p>
+<p>하루 4시간이면 8,000Hz에서는 둘 다 <b>4~5일</b>마다, 1,000Hz에서는 <b>3주 넘게</b> 갑니다. 높은 폴링은 컴퓨터 CPU도 더 쓰기 때문에, 사양이 낮으면 프레임이 흔들릴 수 있습니다. 테크파워업이 잰 지슈라2의 클릭 지연은 1,000Hz 1.4ms, 8,000Hz 0.9ms로 <b>0.5ms 차이</b>였습니다. 먼저 1,000Hz로 쓰고, 게임 프레임이 넉넉할 때 올려 보세요. 프로 457명의 폴링 집계와 내 DPI로 계산하는 도구는 <a href="/report/pro-mouse-polling-rate/">마우스 폴링레이트 1000 vs 4000 vs 8000Hz</a>에 있습니다. 설정 순서는 <a href="/guide/wireless-mouse-tips/">무선 게이밍 마우스 잘 쓰는 법</a>에 있습니다.</p>
 <h2>가격: 지금은 세 가지를 같이 보세요</h2>
 <table class="gtab"><tr><th>제품</th><th>2026-12-16 쿠팡</th><th>차이</th></tr>
 <tr><td><b>바이퍼 V3 프로 SE</b></td><td><b>126,650원</b> (쿠폰가)</td><td>1,000Hz 수신기. 8,000Hz는 수신기 별매</td></tr>
@@ -1188,8 +1188,8 @@ GUIDES += [
 <tr><td><b>바이퍼 V3 프로</b></td><td><b>149,000원</b></td><td>8,000Hz 수신기 포함</td></tr>
 <tr><td>바이퍼 V4 프로</td><td>220,570원 (회원 할인가)</td><td>49g, 1,000Hz에서 180시간</td></tr>
 <tr><td>PRO X2 SUPERSTRIKE</td><td>259,000원</td><td>61g, 클릭 방식이 다른 로지텍 상위 제품</td></tr></table>
-<p><b>SE가 눈에 띕니다.</b> 레이저 설명으로는 모양·코팅·무게가 V3 프로와 같고 기본 수신기만 1,000Hz입니다. 위에서 본 것처럼 프로도 절반은 1,000Hz로 씁니다. 나중에 8,000Hz가 궁금하면 수신기만 따로 사면 되지만, 그 값을 더하면 처음부터 V3 프로를 사는 편이 나을 수 있습니다.</p>
-<p><b>후속 제품은 기다릴 이유가 될까요?</b> 2026년에 확인된 프로 303명 가운데 SUPERSTRIKE는 35명으로 지슈라2(35명)와 벌써 같고, 바이퍼 V4 프로는 10명으로 V3 프로(16명)를 따라가는 중입니다. 다만 값이 7만~12만 원 더 비쌉니다. V4 프로는 V3 프로와 모양이 같으니, 5g과 배터리에 7만 원을 낼지만 정하면 됩니다.</p>
+<p><b>SE가 눈에 띕니다.</b> 레이저 설명으로는 모양·코팅·무게가 V3 프로와 같고 기본 수신기만 1,000Hz입니다. 위에서 본 것처럼 이 두 마우스를 쓰는 프로도 절반 가까이(48%)는 1,000Hz로 씁니다. 나중에 8,000Hz가 궁금하면 수신기만 따로 사면 되지만, 그 값을 더하면 처음부터 V3 프로를 사는 편이 나을 수 있습니다.</p>
+<p><b>후속 제품은 기다릴 이유가 될까요?</b> 2026년에 확인된 프로 342명 가운데 SUPERSTRIKE는 38명으로 지슈라2(38명)와 벌써 같고, 바이퍼 V4 프로는 14명으로 V3 프로(18명)를 따라가는 중입니다. 다만 값이 7만~12만 원 더 비쌉니다. V4 프로는 V3 프로와 모양이 같으니, 5g과 배터리에 7만 원을 낼지만 정하면 됩니다.</p>
 <h2>두 제품의 단점</h2>
 <p><b>지슈라2.</b> DPI 버튼이 없어 게임 중에 바꾸려면 다른 버튼에 기능을 넣어야 합니다. RTINGS는 마감과 바닥 피트에서 바이퍼가 조금 낫다고 봤습니다. 예전 펌웨어라면 G HUB에서 업데이트해야 44,000DPI와 높은 폴링을 쓸 수 있습니다.</p>
 <p><b>바이퍼 V3 프로.</b> 유선으로 꽂으면 1,000Hz까지만 됩니다. 본체에 저장되는 프로필이 하나라 PC방이나 대회장처럼 컴퓨터를 옮겨 다니면 불편합니다. 손바닥을 완전히 얹는 사람에게는 옆면이 허전할 수 있습니다.</p>
@@ -1200,7 +1200,7 @@ GUIDES += [
 <p><b>Q. 페이커는 어떤 마우스를 쓰나요?</b> 레이저가 페이커 이름을 붙인 바이퍼 V3 프로를 따로 팝니다. 같은 날 쿠팡 가격은 239,000원으로, 일반판보다 9만 원 비쌉니다. 롤 선수 장비는 <a href="/lol/">롤 프로 장비</a>에 출처와 함께 모았습니다.</p>
 <p><b>Q. 매장에서 무엇을 확인하면 되나요?</b> 평소 잡는 대로 쥐고 옆 버튼에 엄지가 바로 닿는지, 마우스를 들어 올릴 때 약지와 새끼손가락이 미끄러지지 않는지 두 가지만 보세요. 둘의 무게와 크기 차이보다 이쪽이 훨씬 크게 느껴집니다.</p>
 <h2>확인한 자료</h2>
-<p class="mut">사용자 수·감도·폴링: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 바이퍼 V3 프로</a>, <a href="https://www.razer.com/blog/we-built-the-razer-viper-v3-pro-se-for-a-reason-heres-why/" rel="noopener nofollow" target="_blank">레이저 블로그 V3 프로 SE(2026-01-30)</a>, <a href="https://www.razer.com/blog/razer-viper-v4-pro-same-trusted-shape-sharper-performance" rel="noopener nofollow" target="_blank">V4 프로와 V3 프로 비교(2026-05-15)</a>, <a href="https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse" rel="noopener nofollow" target="_blank">로지텍 공식</a>. 리뷰: <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/42437/59884" rel="noopener nofollow" target="_blank">RTINGS 비교와 담당자 댓글</a>, <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">테크파워업 지슈라2</a>, <a href="https://www.tomshardware.com/reviews/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">톰스하드웨어 지슈라2</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/razer-viper-v3-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어 바이퍼 V3 프로</a>, <a href="https://the-gadgeteer.com/2026/12/07/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/" rel="noopener nofollow" target="_blank">더 가제티어(2026-12-07)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+<p class="mut">사용자 수·감도·폴링: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-06 수집, 12-28 다시 셈). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/14045" rel="noopener nofollow" target="_blank">레이저 고객지원 바이퍼 V3 프로</a>, <a href="https://www.razer.com/blog/we-built-the-razer-viper-v3-pro-se-for-a-reason-heres-why/" rel="noopener nofollow" target="_blank">레이저 블로그 V3 프로 SE(2026-01-30)</a>, <a href="https://www.razer.com/blog/razer-viper-v4-pro-same-trusted-shape-sharper-performance" rel="noopener nofollow" target="_blank">V4 프로와 V3 프로 비교(2026-05-15)</a>, <a href="https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse" rel="noopener nofollow" target="_blank">로지텍 공식</a>. 리뷰: <a href="https://www.rtings.com/mouse/tools/compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/42437/59884" rel="noopener nofollow" target="_blank">RTINGS 비교와 담당자 댓글</a>, <a href="https://techpowerup.com/review/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">테크파워업 지슈라2</a>, <a href="https://www.tomshardware.com/reviews/logitech-g-pro-x-superlight-2" rel="noopener nofollow" target="_blank">톰스하드웨어 지슈라2</a>, <a href="https://www.tomshardware.com/uk/peripherals/gaming-mice/razer-viper-v3-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어 바이퍼 V3 프로</a>, <a href="https://the-gadgeteer.com/2026/12/07/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro/" rel="noopener nofollow" target="_blank">더 가제티어(2026-12-07)</a>. 가격은 2026-12-16 쿠팡 검색 화면 기준이며 매일 바뀝니다. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
     dict(slug='wooting-60he-vs-razer-huntsman-v3-pro-mini', field='game', kind='compare', date='2026-12-16', ko=('우팅 60HE', '헌츠맨 V3 프로 미니'), slot='keyboard',
          match=['wooting60he', 'wootingwooting60he', 'razerhuntsmanv3promini'],
          title='우팅 60HE vs 헌츠맨 V3 프로 미니 — 프로는 우팅, 한국에서 사기는 헌츠맨',
@@ -1272,7 +1272,7 @@ GUIDES += [
     dict(slug='zowie-xl2566k-vs-zowie-xl2546x', field='game', kind='compare', date='2026-12-16', ko=('XL2566K', 'XL2546X'), slot='monitor',
          match=['zowiexl2566k', 'zowiexl2546x', 'zowiexl2566x'],
          title='XL2566K vs XL2546X — 프로는 2566K, 지금 새로 산다면 플러스 모델',
-         desc='최근 2년 프로 기록 747건에서 XL2566K 84건, XL2546X 8건. 360Hz와 DyAc 2의 차이, 실측 밝기·응답속도, 이름은 구형인데 신형이 오는 쿠팡 판매 상황까지 정리했습니다.',
+         desc='최근 2년 프로 기록 794건에서 XL2566K 90건, XL2546X 7건. 360Hz와 DyAc 2의 차이, 실측 밝기·응답속도, 이름은 구형인데 신형이 오는 쿠팡 판매 상황까지 정리했습니다.',
          refs=[],
          buys=[['모니터', '벤큐 조위 XL2546X+', '280Hz · DyAc 2 · 2026-12-16 쿠팡 790,000원', '벤큐 조위 XL2546X+', 'XL2546X를 보던 사람. 같은 값에 40Hz 높은 후속 모델'],
                ['모니터', '벤큐 조위 XL2566X+', '400Hz · DyAc 2 · 2026-12-16 쿠팡 1,087,000원', '벤큐 조위 XL2566X+', 'XL2566K를 보던 사람. 게임 프레임이 300을 넉넉히 넘을 때'],
@@ -1284,16 +1284,16 @@ GUIDES += [
 <tr><td>새 제품, 프레임이 300을 넉넉히 넘음</td><td><b>XL2566X+</b></td><td>XL2566K의 후속. 400Hz에 DyAc 2가 들어갑니다</td></tr>
 <tr><td>중고로 싸게 사고 싶음</td><td><b>XL2566K</b></td><td>더 빠르고, 프로 사용 기록도 훨씬 많습니다</td></tr>
 <tr><td>잔상 감소 기능은 필요 없음</td><td><b>XL2540X+</b></td><td>57만 원. 280Hz만 가져갑니다</td></tr></table>
-<h2>우리 데이터: 84 대 8</h2>
-<p>프로장비노트가 모은 프로 기록 가운데 2025년 이후 확인된 모니터는 747건입니다. 이 중 XL2566K가 <b>84건(11.2%)으로 단일 모델 1위</b>이고, XL2546X는 <b>8건(1.1%)</b>입니다.</p>
+<h2>우리 데이터: 90 대 7</h2>
+<p>프로장비노트가 모은 프로 기록 가운데 2025년 이후 확인된 모니터는 794건입니다. 이 중 XL2566K가 <b>90건(11.3%)으로 단일 모델 1위</b>이고, XL2546X는 <b>7건(0.9%)</b>입니다.</p>
 <table class="gtab"><tr><th>2025년 이후 기록</th><th>XL2566K<br>(360Hz)</th><th>XL2546X<br>(240Hz)</th><th>XL2566X+<br>(400Hz)</th></tr>
-<tr><td><b>전체</b> (747건)</td><td><b>84건 · 11.2%</b></td><td>8건 · 1.1%</td><td>45건 · 6.0%</td></tr>
-<tr><td><b>CS2</b> (195건)</td><td><b>48건 · 24.6%</b></td><td>1건 · 0.5%</td><td>20건 · 10.3%</td></tr>
-<tr><td><b>발로란트</b> (170건)</td><td><b>23건 · 13.5%</b></td><td>2건 · 1.2%</td><td>15건 · 8.8%</td></tr>
-<tr><td><b>레인보우 식스</b> (72건)</td><td><b>8건 · 11.1%</b></td><td>2건 · 2.8%</td><td>4건 · 5.6%</td></tr></table>
-<p><b>XL2546X가 나빠서 8건인 것은 아닙니다.</b> 이 모델은 나온 지 약 1년 만인 2024년 11월에 후속 XL2546X+가 발표됐습니다. 같은 240Hz인 구형 XL2546K는 최근 2년에도 70건이 남아 있습니다. 240Hz를 쓰던 프로는 쓰던 것을 계속 썼고, 바꾼 사람은 360Hz 이상으로 올라갔을 가능성이 큽니다. 기록에 이유까지 적혀 있지는 않아 이 부분은 짐작입니다.</p>
-<p><b>올해는 순위가 바뀌었습니다.</b> 2026년에 확인된 276건만 세면 XL2566X+가 25건으로 XL2566K 21건을 앞섭니다. 2025년에는 20건 대 63건이었습니다.</p>
-<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 BenQ·ZOWIE처럼 상표 표기가 다른 같은 모델은 합쳤습니다. 이름이 애매하게 적힌 기록(예: 플러스가 빠진 'XL2566X' 5건)은 표에서 뺐습니다. 대회장 모니터와 후원 계약의 영향이 섞여 있을 수 있습니다.</p>
+<tr><td><b>전체</b> (794건)</td><td><b>90건 · 11.3%</b></td><td>7건 · 0.9%</td><td>59건 · 7.4%</td></tr>
+<tr><td><b>CS2</b> (198건)</td><td><b>48건 · 24.2%</b></td><td>1건 · 0.5%</td><td>23건 · 11.6%</td></tr>
+<tr><td><b>발로란트</b> (195건)</td><td><b>27건 · 13.8%</b></td><td>2건 · 1.0%</td><td>24건 · 12.3%</td></tr>
+<tr><td><b>레인보우 식스</b> (80건)</td><td><b>8건 · 10.0%</b></td><td>1건 · 1.2%</td><td>5건 · 6.2%</td></tr></table>
+<p><b>XL2546X가 나빠서 7건인 것은 아닙니다.</b> 이 모델은 나온 지 약 1년 만인 2024년 11월에 후속 XL2546X+가 발표됐습니다. 같은 240Hz인 구형 XL2546K는 최근 2년에도 68건이 남아 있습니다. 240Hz를 쓰던 프로는 쓰던 것을 계속 썼고, 바꾼 사람은 360Hz 이상으로 올라갔을 가능성이 큽니다. 기록에 이유까지 적혀 있지는 않아 이 부분은 짐작입니다.</p>
+<p><b>올해는 순위가 바뀌었습니다.</b> 2026년에 확인된 313건만 세면 XL2566X+가 37건으로 XL2566K 28건을 앞섭니다. 2025년에는 22건 대 62건이었습니다.</p>
+<p class="mut">집계 방법: 2026-12-06에 받은 공개 위키 기록에서 BenQ·ZOWIE처럼 상표 표기가 다른 같은 모델은 합쳤습니다. 플러스가 빠진 'XL2566X' 기록은 리뷰 세 곳이 모두 제품명을 XL2566X+로만 적어 XL2566X+에 합쳤습니다(12-28 다시 셈). 대회장 모니터와 후원 계약의 영향이 섞여 있을 수 있습니다.</p>
 <h2>스펙 비교: 크게 다른 것은 세 줄</h2>
 <table class="gtab"><tr><th></th><th>XL2566K</th><th>XL2546X</th></tr>
 <tr><td><b>주사율</b></td><td><b>360Hz</b></td><td>240Hz</td></tr>
@@ -1341,7 +1341,7 @@ GUIDES += [
 <h2>자주 묻는 질문</h2>
 <p><b>Q. XL2546K를 쓰는데 바꿔야 하나요?</b> XL2546X나 XL2546X+로 옮기면 주사율 차이는 0~40Hz뿐입니다. 고장이 아니라면 그대로 쓰고, 바꾼다면 360Hz 이상으로 가는 편이 차이가 분명합니다. <a href="/compare/zowie-xl2546k-vs-zowie-xl2566k/">XL2546K vs XL2566K 비교</a>를 보세요.</p>
 <p><b>Q. XL2566K를 쓰는데 XL2566X+로 갈 만한가요?</b> 그림 간격으로는 2.78ms에서 2.5ms, 0.28ms 차이입니다. 조작이 그만큼 빨라진다는 뜻이 아니라 화면이 바뀌는 간격만 본 숫자입니다. 주사율보다 DyAc 2가 궁금할 때만 의미가 있습니다. <a href="/compare/zowie-xl2566k-vs-zowie-xl2566x/">XL2566K vs XL2566X+ 비교</a>에 정리했습니다.</p>
-<p><b>Q. 600Hz XL2586X+까지 가야 하나요?</b> 400Hz에서 600Hz로 올려도 화면 간격은 0.83ms 줄고, 공식 스토어 값은 70만 원 차이입니다. 프로 기록 774건 중 XL2586X+는 12건입니다. 필요한 PC와 대회 모니터 이야기는 <a href="/compare/zowie-xl2566x-vs-zowie-xl2586x/">XL2566X+ vs XL2586X+</a>에 있습니다.</p>
+<p><b>Q. 600Hz XL2586X+까지 가야 하나요?</b> 400Hz에서 600Hz로 올려도 화면 간격은 0.83ms 줄고, 공식 스토어 값은 70만 원 차이입니다. 2025년 이후 프로 기록 794건 중 XL2586X+로 적힌 것은 12건입니다. 필요한 PC와 대회 모니터 이야기는 <a href="/compare/zowie-xl2566x-vs-zowie-xl2586x/">XL2566X+ vs XL2586X+</a>에 있습니다.</p>
 <p><b>Q. 플레이스테이션5에도 좋은가요?</b> 게임기는 두 모델 모두 FHD 120Hz까지입니다. 게임기가 주력이면 4K 모니터나 TV가 낫습니다.</p>
 <p><b>Q. 사고 나서 무엇부터 설정하나요?</b> 윈도 디스플레이 설정에서 주사율을 최대로 바꾸는 일이 먼저입니다. 순서는 <a href="/guide/gaming-monitor-setup-checklist/">새 모니터 설정 점검표</a>에 있습니다. 다른 모델은 <a href="/best/monitor/">프로 모니터 순위</a>에서 볼 수 있습니다.</p>
 <h2>확인한 자료</h2>
@@ -2685,10 +2685,10 @@ GUIDES += [
 <h2>데스에더 모양은 프로 사이에서 줄고 있다</h2>
 <p>살 때 알아 둘 흐름이 하나 있습니다. 발로란트와 CS2 프로 기록을 연도별로 세면 V3 프로의 자리를 V4 프로가 그대로 이어받지 못했습니다.</p>
 <table class="gtab"><tr><th>기록 연도 (발로란트+CS2)</th><th>V3 프로</th><th>V4 프로</th><th>바이퍼 V3 프로</th></tr>
-<tr><td>2023년 (524명)</td><td><b>40명 · 7.6%</b></td><td>-</td><td>0명</td></tr>
+<tr><td>2023년 (522명)</td><td><b>40명 · 7.7%</b></td><td>-</td><td>0명</td></tr>
 <tr><td>2024년 (510명)</td><td>33명 · 6.5%</td><td>-</td><td>32명 · 6.3%</td></tr>
-<tr><td>2025년 (275명)</td><td>8명 · 2.9%</td><td>1명 · 0.4%</td><td><b>41명 · 14.9%</b></td></tr>
-<tr><td>2026년 (135명)</td><td>1명 · 0.7%</td><td>2명 · 1.5%</td><td><b>11명 · 8.1%</b></td></tr></table>
+<tr><td>2025년 (280명)</td><td>8명 · 2.9%</td><td>1명 · 0.4%</td><td><b>41명 · 14.6%</b></td></tr>
+<tr><td>2026년 (137명)</td><td>1명 · 0.7%</td><td>2명 · 1.5%</td><td><b>11명 · 8.0%</b></td></tr></table>
 <p>같은 회사의 좌우 대칭형 바이퍼 V3 프로가 나온 뒤 순서가 바뀌었습니다. 데스에더가 나쁜 마우스가 되었다는 뜻은 아닙니다. 오른손에 맞춰 기울고 등이 높은 모양이라, <b>손바닥을 얹어 잡는 사람에게는 여전히 맞고 손가락을 세우는 사람에게는 크다</b>는 취향의 문제입니다. 둘 사이에서 고민이면 <a href="/compare/razer-viper-v3-pro-vs-razer-deathadder-v4-pro/">바이퍼 V3 프로 vs 데스애더 V4 프로 스펙 비교</a>를 보세요.</p>
 <p class="mut">집계 방법: 선수마다 마지막으로 확인된 기록 하나만 셉니다. 같은 선수를 따라가며 센 것이 아니므로 V3 프로 사용자가 무엇으로 바꿨는지는 이 표로 알 수 없습니다. 예를 들어 <a href="/cs/niko/">NiKo</a>의 기록은 2025년 4월 V3 프로에 멈춰 있지만, 레이저는 NiKo가 그 무렵 대회에서 V4 시제품을 썼다고 밝혔습니다. 기록이 실제보다 늦을 수 있다는 뜻입니다.</p>
 <h2>가격: 수신기까지 더하면 이야기가 달라진다</h2>
@@ -2717,7 +2717,7 @@ GUIDES += [
 <p><b>Q. 데스에더 V3 하이퍼스피드는 어떤가요?</b> 이름은 비슷하지만 다른 제품입니다. PC게이머는 높은 사양이 필요 없는 사람에게 V3 프로와 함께 값 대비 좋은 선택으로 꼽았습니다. 2025년 이후 기록에서도 프로 7명이 씁니다.</p>
 <p><b>Q. 매장에서 무엇을 보면 되나요?</b> 평소처럼 쥐고 새끼손가락이 바닥에 끌리지 않는지, 엄지로 옆 버튼 두 개를 따로 누를 수 있는지, 겉면이 미끄럽지 않은지 세 가지입니다. 손 크기부터 확인하려면 <a href="/mouse-size/">내 손에 맞는 마우스 찾기</a>를 쓰세요.</p>
 <h2>확인한 자료</h2>
-<p class="mut">사용자 수·설정: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/6130" rel="noopener nofollow" target="_blank">레이저 고객지원 V3 프로</a>, <a href="https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy" rel="noopener nofollow" target="_blank">레이저 V4 프로</a>. 리뷰: <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>, <a href="https://www.tomshardware.com/peripherals/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">PC게이머</a>, <a href="https://prosettings.net/reviews/razer-deathadder-v4-pro/" rel="noopener nofollow" target="_blank">프로세팅스</a>, <a href="https://heise.de/-10484147" rel="noopener nofollow" target="_blank">하이제</a>. 개발 과정: <a href="https://bbs.ruliweb.com/news/read/212847" rel="noopener nofollow" target="_blank">루리웹 미디어 브리핑 기사</a>. 가격: <a href="https://razerstore.co.kr/" rel="noopener nofollow" target="_blank">레이저 국내몰</a>, <a href="https://fallcent.com/" rel="noopener nofollow" target="_blank">폴센트</a>, <a href="https://bbs.ruliweb.com/market/board/600004/read/132132" rel="noopener nofollow" target="_blank">2026년 9월 행사</a>. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
+<p class="mut">사용자 수·설정: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계(2026-12-16, 12-28 다시 셈). 스펙: <a href="https://mysupport.razer.com/app/answers/detail/a_id/6130" rel="noopener nofollow" target="_blank">레이저 고객지원 V3 프로</a>, <a href="https://www.razer.com/latam-es/gaming-mice/razer-deathadder-v4-pro/buy" rel="noopener nofollow" target="_blank">레이저 V4 프로</a>. 리뷰: <a href="https://www.inven.co.kr/webzine/news/?news=307447&amp;site=it" rel="noopener nofollow" target="_blank">인벤</a>, <a href="https://www.tomshardware.com/peripherals/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">톰스하드웨어</a>, <a href="https://www.pcgamer.com/hardware/gaming-mice/razer-deathadder-v4-pro-review" rel="noopener nofollow" target="_blank">PC게이머</a>, <a href="https://prosettings.net/reviews/razer-deathadder-v4-pro/" rel="noopener nofollow" target="_blank">프로세팅스</a>, <a href="https://heise.de/-10484147" rel="noopener nofollow" target="_blank">하이제</a>. 개발 과정: <a href="https://bbs.ruliweb.com/news/read/212847" rel="noopener nofollow" target="_blank">루리웹 미디어 브리핑 기사</a>. 가격: <a href="https://razerstore.co.kr/" rel="noopener nofollow" target="_blank">레이저 국내몰</a>, <a href="https://fallcent.com/" rel="noopener nofollow" target="_blank">폴센트</a>, <a href="https://bbs.ruliweb.com/market/board/600004/read/132132" rel="noopener nofollow" target="_blank">2026년 9월 행사</a>. 프로장비노트가 두 제품을 직접 써 보고 쓴 글은 아닙니다.</p>'''),
     dict(slug='logitech-g-pro-x-superlight-2-vs-logitech-pro-x-superlight-2-dex', field='game', kind='compare', date='2026-12-16', ko=('지슈라2', '지슈라2 덱스'), slot='mouse',
          match=['logitechgproxsuperlight2', 'logitechproxsuperlight2', 'logitechproxsuperlight2dex', 'logitechgproxsuperlight2dex'],
          title='지슈라2 vs 덱스(DEX) 차이 — 손 크기·그립별로 고르는 법과 내 마우스 크기 비교 계산기',

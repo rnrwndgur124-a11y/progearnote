@@ -60,6 +60,19 @@ def valpad():
     R = [p for p in PD.PS if p['game'] == 'valorant' and PD.yr(p) >= 2025]
     return len(R), collections.Counter(map(PD.fam, R)).most_common(1)[0][0]
 
+def since_all(slot, y0='2025-01-01'):
+    return [p for p in ps if (p.get('date') or '') >= y0 and p['gear'].get(slot, {}).get('full')]
+
+def mus(names):
+    ks = {build.norm(x) for x in names}
+    return [p for p in ps if build.norm(p['gear'].get('mouse', {}).get('full', '')) in ks]
+
+def cmp_gv():
+    sl2 = {build.norm(x) for x in ('Logitech G Pro X Superlight 2', 'Logitech G Pro Superlight 2', 'Logitech G Pro X Superlight 2 Wireless', 'Logitech G Pro X Superlight 2 Black', 'Logitech G Pro X Superlight 2 White')}
+    v3 = {build.norm('Razer Viper V3 Pro')}
+    c = lambda g, K: sum(1 for p in sel(g, 'mouse') if build.norm(p['gear']['mouse']['full']) in K)
+    return c('valorant', v3) > c('valorant', sl2) and c('counterstrike', sl2) > c('counterstrike', v3)
+
 # (slug, 무엇, 본문 값, 지금 값을 내는 함수, 종류: 'n' 인원(10% 넘게 다르면 알림) / 'eq' 결론(다르면 알림))
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
@@ -78,6 +91,13 @@ CHECKS = [
     ('pro-mouse-polling-rate', '1,000Hz가 절반 넘음(결론)', True, lambda: polling()[1], 'eq'),
     ('valorant-mousepad-by-sensitivity', '2025년 이후 발로란트 패드 인원', 203, lambda: valpad()[0], 'n'),
     ('valorant-mousepad-by-sensitivity', '1위 패드', 'Artisan Zero', lambda: valpad()[1], 'eq'),
+    # 12-28 22:30 비교 글(검색 유입 상위 gsc_keep) 검증 추가 — compare/ 주소도 같은 방식
+    ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro', '발로란트 2025년 이후 마우스 인원', 217, lambda: len(sel('valorant', 'mouse')), 'n'),
+    ('compare/logitech-g-pro-x-superlight-2-vs-razer-viper-v3-pro', '발로란트는 바이퍼, CS2는 지슈라2(제목 결론)', True, lambda: cmp_gv(), 'eq'),
+    ('compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro', 'V4 프로 사용 선수', 6, lambda: len(mus(['Razer DeathAdder V4 Pro'])), 'n'),
+    ('compare/razer-deathadder-v3-pro-vs-razer-deathadder-v4-pro', 'V4 프로 선수 중 4,000Hz 이상 0명', 0, lambda: sum(1 for p in mus(['Razer DeathAdder V4 Pro']) if str((p.get('set') or {}).get('hz') or '').isdigit() and int(p['set']['hz']) >= 4000), 'eq'),
+    ('compare/zowie-xl2566k-vs-zowie-xl2546x', '2025년 이후 모니터 기록', 794, lambda: len(since_all('monitor')), 'n'),
+    ('compare/zowie-xl2566k-vs-zowie-xl2546x', '2025년 이후 모니터 1위 XL2566K', [build.norm('ZOWIE XL2566K')], lambda: top(build.gear_counts(since_all('monitor'), 'monitor')), 'eq'),
 ]
 
 bad = 0
