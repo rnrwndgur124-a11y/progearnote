@@ -287,7 +287,7 @@
   ]
  },
  "overwatch:profit": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-29",
   "facts": [
    [
     "<b>딜러(DPS)</b>로, OGN APEX 시즌 4에 GC 부산 소속으로 1부 첫 시즌을 치렀고 결승에서 러너웨이를 상대로 활약했습니다.",
@@ -317,6 +317,7 @@
    ]
   ],
   "take": [
+   "맨 위 목록(프로세팅스 2025-04-30 갱신)은 은퇴 뒤 장비입니다. 일반 감도 8.25와 패드 조위 G-SR은 현역 때 기록과 같고, 마우스는 슈퍼라이트 2, 키보드는 우팅 80HE로 바뀌었습니다. 은퇴 선수 목록이라 '프로가 대회에서 쓰는 장비'로 볼 근거는 없고, 같은 감도를 오래 유지했다는 점 정도가 참고할 만한 사실입니다.",
    "우리 기록(2023-06-17, 은퇴 8개월 전)의 감도는 DPI 800 · 8.25, eDPI 6600으로 <b>화면 한 바퀴에 약 21cm</b>입니다. 감도가 있는 오버워치 프로 [[E:n:a]]명 중 [[E:slowpct:a:6600]]%가 이보다 느리게 쓰고, 한국 프로 [[E:n:ka]]명 중에서 더 빠른 사람은 [[E:fast:ka:6600]]명입니다.",
    "<b>장점으로 볼 수 있는 점:</b> 손목만으로 크게 돌 수 있어 트레이서·겐지처럼 가까이 붙어 움직이는 영웅이나 뒤를 자주 돌아봐야 하는 싸움에서 반응이 빠릅니다. 공식 63g의 Logitech G PRO X SUPERLIGHT(오버워치 프로 기록 [[@mouse:AGC:ow:Logitech G Pro X Superlight]]명)는 이런 빠른 손목 조준에 부담이 적은 가벼운 무선 마우스입니다.",
    "<b>단점으로 볼 수 있는 점:</b> 위도우메이커처럼 먼 거리 한 발을 노릴 때는 작은 손떨림도 크게 번집니다. 지금 eDPI가 3000~4000이라면 6600은 거의 두 배라 바로 바꾸면 적응이 어렵습니다. 10~20%씩 올려 보는 편이 안전합니다(감도 변환기 이용). 기록이 은퇴 전 것이라는 점도 함께 보세요."
@@ -333,11 +334,54 @@
     "title": "Park \"Profit\" Joon Yeong",
     "url": "https://www.esportsearnings.com/players/37636-profit-park-joon-yeong",
     "date": "2026-12-23 확인"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Profit Overwatch Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/profit/",
+    "date": "2025-04-30 갱신"
    }
-  ]
+  ],
+  "now": {
+   "date": "2025-04-30",
+   "src": 3,
+   "items": [
+    [
+     "mouse",
+     "Logitech G Pro X Superlight 2",
+     "검정 · 2025-04-30부터 (그 전 2022-09-11부터 첫 슈퍼라이트 검정)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE",
+     "검정 · 2025-04-30부터 (그 전 로지텍 G Pro 키보드)"
+    ],
+    [
+     "pad",
+     "Zowie G-SR",
+     "2022-09-11부터"
+    ],
+    [
+     "headset",
+     "Logitech G PRO X",
+     "2022-09-11부터"
+    ],
+    [
+     "monitor",
+     "Asus PG27AQN",
+     "2023-10-30부터 · 27형 2560×1440 IPS (그 전 HP OMEN 24.5″)"
+    ]
+   ],
+   "set": {
+    "dpi": "800",
+    "sens": "8.25",
+    "hz": "1,000Hz"
+   },
+   "note": "2024년 2월 은퇴 뒤에 고친 목록이라 <b>대회에서 쓴 장비가 아닙니다</b>. 줌 감도는 51로 적혀 있어 리퀴피디아 2023-06-17 기록(38)과 다릅니다. 모니터는 사양표에 360Hz, 게임 프레임 설정에 240으로 따로 적혀 있습니다."
+  }
  },
  "overwatch:lip": {
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "facts": [
    [
     "컨텐더스 BlossoM을 거쳐 2020년 <b>상하이 드래곤즈</b>로 오버워치 리그에 데뷔한 딜러입니다. 주 영웅은 캐서디·위도우메이커·솜브라이고, 3탱 3힐(GOATS) 시기엔 자리야도 맡았습니다.",
@@ -372,6 +416,12 @@
      3,
      4
     ]
+   ],
+   [
+    "프로세팅스(2026-12-18 갱신)의 목록은 본인이 2026년 5월 영상 설명란에 적은 목록(맨 위)과 <b>마우스(슈퍼라이트 2)와 감도(800 DPI × 5.4, 줌 33)만 같습니다</b>. 키보드는 우팅 80HE(2026-05-11부터, 본인 표기는 필코 Majestouch2 NINJA TKL), 패드는 SteelSeries QcK Performance Balance(본인 표기 QcK+ Large), 헤드셋은 젠하이저 GAME ZERO(본인 표기 아스트로 A50 X, '젠하이저에서 바꿨다')로 다릅니다. 본인 표기를 우선했고, 프로세팅스 쪽 장비에는 구매 버튼을 달지 않았습니다. 프로세팅스는 소속을 '은퇴'로 적었지만 위 2026 시즌 출전 기사와 맞지 않고 은퇴 발표 원문도 찾지 못해 따르지 않았습니다.",
+    [
+     5
+    ]
    ]
   ],
   "take": [
@@ -403,6 +453,12 @@
     "title": "LIP returns to form. DONGHAK's streak against Falcons continues",
     "url": "https://owtv.gg/news/lip-returns-to-form-donghaks-streak-against-falcons-continues",
     "date": "2026-06-17"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "LIP Overwatch Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/lip/",
+    "date": "2026-12-18 갱신"
    }
   ],
   "status": "Active"
@@ -3837,7 +3893,7 @@
   }
  },
  "overwatch:shu": {
-  "checked": "2026-12-24",
+  "checked": "2026-12-29",
   "facts": [
    [
     "ZETA DIVISION의 <b>서포트</b> 선수입니다. 2026년 8월 미드시즌 챔피언십 기사에 실린 명단에는 탱커 Bernar(신세원), 같은 서포트 Viol2t(박민기)와 함께 Proper(김동현)·KNIFE(이선우)·Mealgaru(이정환)가 올라 있습니다.",
@@ -3876,6 +3932,7 @@
    ]
   ],
   "take": [
+   "맨 위 목록은 프로세팅스 2026-06-01 갱신본입니다. 두 출처가 함께 맞는 것은 <b>마우스 데스애더 V4 프로</b>와 <b>패드 하야테 오츠</b>(리퀴피디아 Soft, 프로세팅스 V2 XSoft)뿐이고, 키보드·헤드셋·감도는 엇갈립니다. 그래서 이 선수를 따라 산다면 두 출처가 일치하는 마우스·패드부터 보는 편이 안전합니다. 프로세팅스 이력에서 패드는 2025년 9월 이후 V2 Soft 검정 → 와인 레드 → V2 XSoft로 같은 모델 안에서만 단단함·색을 바꿨습니다.",
    "우리 장비 기록은 리퀴피디아 2026-03-06 판입니다. 미드시즌 우승(8월)과 월드 파이널(12월) 때도 같은 장비였는지는 이번에 연 자료에서 확인하지 못했으니 날짜를 감안해 보세요.",
    "마우스 <b>레이저 데스애더 V4 프로</b>(공식 56g, 오른손 인체공학)는 2024년 12월 이후 장비가 확인된 오버워치 프로 [[@mouse:GN:ow]]명 가운데 [[@mouse:GC:ow:Razer DeathAdder V4 Pro]]명만 씁니다. 같은 기간 가장 많은 것은 로지텍 슈퍼라이트 2([[@mouse:GC:ow:Logitech G Pro X Superlight 2]]명)와 첫 슈퍼라이트([[@mouse:GC:ow:Logitech G PRO X SUPERLIGHT]]명)라 좌우 대칭 모양이 대세인 게임에서 드문 선택입니다. 반대로 패드 <b>아티산 하야테 오츠 소프트</b>는 같은 기간 [[@pad:GN:ow]]명 중 [[@pad:GC:ow:Artisan Hayate Otsu Soft]]명으로 이 표기로는 오버워치 프로 패드 [[@pad:GR:ow:Artisan Hayate Otsu Soft]]위입니다.",
    "감도는 800 DPI × 5 = <b>eDPI 4,000</b>(한 바퀴 약 34.6cm)으로, 같은 기간 오버워치 감도 기록 [[E:n:m2024-12]]명의 중앙값 [[E:med:m2024-12]]과 정확히 같습니다([[E:fast:m2024-12:4000]]명이 더 빠르고 [[E:slow:m2024-12:4000]]명이 더 느림). 따라 하기 부담이 적은 감도라는 뜻이지만, 데스애더처럼 손바닥을 받쳐 주는 모양은 손 크기에 따라 맞고 안 맞음이 크게 갈리니 크기 비교로 먼저 재 보는 편이 안전합니다.",
@@ -3905,8 +3962,46 @@
     "title": "T1 Wins the OWCS 2026 World Finals! They Defeated ZETA DIVISION 4-3",
     "url": "https://saiganak.com/event/overwatch-owcs-2026-world-finals-results/amp/",
     "date": "2026-12-07"
+   },
+   {
+    "outlet": "ProSettings",
+    "title": "Shu Overwatch Settings, Crosshair & Config",
+    "url": "https://prosettings.net/players/shu/",
+    "date": "2026-06-01 갱신"
    }
-  ]
+  ],
+  "now": {
+   "date": "2026-06-01",
+   "src": 5,
+   "items": [
+    [
+     "mouse",
+     "Razer DeathAdder V4 Pro",
+     "검정 · 2025-09-01부터 (그 전 2024-08-05부터 데스애더 V3 프로)"
+    ],
+    [
+     "keyboard",
+     "Wooting 80HE",
+     "검정 · 2026-06-01부터 (그 전 로지텍 G Pro 키보드)"
+    ],
+    [
+     "pad",
+     "Artisan Hayate Otsu V2",
+     "XSoft 검정 · 2026-06-01부터 (4월 V2 Soft 와인 레드, 2025-09 V2 Soft 검정) · 쿠팡 상품은 단단함·크기 옵션을 확인하세요"
+    ],
+    [
+     "headset",
+     "HyperX Cloud Alpha Wireless",
+     "2024-08-05부터"
+    ],
+    [
+     "monitor",
+     "HP OMEN 24.5″",
+     "2023-01-23부터 · 1920×1080 240Hz TN"
+    ]
+   ],
+   "note": "이 목록은 리퀴피디아 2026-03-06 기록(키보드 ASUS ROG 아조스 익스트림, 헤드셋 AZLA Ares, 800 DPI × 5)과 키보드·헤드셋이 다릅니다. 프로세팅스 감도 칸은 DPI 1600 × 2.36에 eDPI 3,600으로 적혀 있는데, 곱하면 3,776이라 숫자가 맞지 않아 감도 표는 넣지 않았습니다."
+  }
  },
  "overwatch:jaewoo": {
   "checked": "2026-12-24",
