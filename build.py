@@ -2696,6 +2696,41 @@ def guide_stats(ps):
     S.update(cs_43=res('counterstrike', {'1280x960', '1024x768', '1440x1080', '1600x1200', '800x600'}), cs_1280=res('counterstrike', {'1280x960'}), cs_1080=res('counterstrike', {'1920x1080'}),
              val_1080=res('valorant', {'1920x1080'}), ow_1080=res('overwatch', {'1920x1080'}), val_240=hz('valorant', '240'), cs_240=hz('counterstrike', '240'),
              val_360=hz('valorant', '360+'), cs_360=hz('counterstrike', '360+'), pubg_144=hz('pubg', '144'))
+    # 2026-12-29 01:30: 고르는 법 가이드 7편이 2018~2026 전체 기간 집계만 써서 '지슈라2는 3위'·'모니터 1위 XL2546'·'키보드 브랜드 1위 로지텍'처럼
+    # 순위 페이지(최근 2년)와 다른 말을 함 → 순위 페이지와 같은 사람 수(RECENT.split + 공개 전 기록 제외)로 최근 2년 값을 같이 둔다.
+    gr = RECENT.split(sys.modules[__name__], [p for p in ps if not prerel(p)])[0]
+    S['since_ko'] = (lambda d: f'{d.year}년 {d.month}월')(RECENT.cutoff(sys.modules[__name__]))
+    for k, _ in SLOTS:
+        _dn = {norm(n): n for n in gear_counts(ps, k)}   # 표기만 다른 이름은 전체 기간과 같은 이름으로
+        c = collections.Counter()
+        for n, v in gear_counts(gr, k).items(): c[_dn.get(norm(n), n)] += v
+        t = sum(c.values())
+        S[k + '_r'] = [(n, v, round(v / t * 100, 1)) for n, v in c.most_common(10)] if t >= 100 else []
+        S[k + '_rt'] = t
+        S[k + '_rd'] = {n: (v, round(v / t * 100, 1)) for n, v in c.items()} if t else {}
+        _fc = gear_counts(ps, k); _ft = sum(_fc.values())
+        S[k + '_fd'] = {n: (v, round(v / _ft * 100, 1)) for n, v in _fc.items()} if _ft else {}
+    def _brands(L, k):
+        bb = collections.Counter()
+        for p in L:
+            x = p['gear'].get(k)
+            if x and x['brand']:
+                bn_ = x['brand'].strip().lower()
+                bb['zowie' if ('zowie' in bn_ or bn_ == 'benq') else 'asus' if bn_ in ('asus rog', 'rog') else bn_] += 1
+        tt = sum(bb.values())
+        ko = lambda n: '조위(벤큐)' if n == 'zowie' else BRAND_KO.get(n, n.title())
+        return ([(ko(n), round(v / tt * 100, 1)) for n, v in bb.most_common(8)] if tt else []), tt, {ko(n): round(v / tt * 100, 1) for n, v in bb.items()} if tt else {}
+    S['brand_r'] = {}; S['brand_rt'] = {}; S['brand_ft'] = {}; S['brand_rall'] = {}; S['brand_fall'] = {}
+    for k, _ in SLOTS:
+        S['brand_r'][k], S['brand_rt'][k], S['brand_rall'][k] = _brands(gr, k)
+        _f = _brands(ps, k); S['brand'][k] = _f[0][:5]; S['brand_ft'][k] = _f[1]; S['brand_fall'][k] = _f[2]
+    S['rt_n_r'] = len([p for p in gr if 'keyboard' in p['gear']])
+    kbr = [p['gear']['keyboard']['full'].lower() for p in gr if 'keyboard' in p['gear']]
+    S['rt_share_r'] = round(sum(1 for x in kbr if rtkb.is_rt(x)) / len(kbr) * 100) if len(kbr) >= 100 else None
+    def hz_r(g, h):
+        c = collections.Counter(p['refresh'] for p in gr if p['game'] == g and p['refresh'].isdigit()); t = sum(c.values())
+        return (round(sum(v for k, v in c.items() if (int(k) >= 360 if h == '360+' else k == h)) / t * 100), t) if t >= 50 else (None, t)
+    S['hz_r'] = {f'{g}_{h}': hz_r(g, h) for g in ('valorant', 'counterstrike') for h in ('240', '360+')}
     return S
 
 def guide_pick_box(names):
@@ -2733,7 +2768,7 @@ def guide_body_with_box(body, box):
 
 def guide_pages(ps):
     S = guide_stats(ps)
-    L = {'g': lambda n: glink(n), 'root': ROOT, 'brands': sorted(BRAND_LINK.values(), key=lambda v: -v[3])}
+    L = {'g': lambda n: glink(n), 'root': ROOT, 'brands': sorted(BRAND_LINK.values(), key=lambda v: -v[3]), 'spec': lambda n: MSPEC.get(skey(n)) or {}}
     kr = [p for p in ps if p['kr']]
     S['kr_n'] = len([p for p in kr if page_worthy(p)])
     km = gear_counts(kr, 'mouse').most_common(1)
