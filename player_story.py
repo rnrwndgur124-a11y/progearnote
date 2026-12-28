@@ -10,6 +10,12 @@ def _g(B, g):
     L = [p for p in B.ALL_PS if p['game'] == g and not B.prerel(p)]; D = {'gear': {}, 'w': [], 'hz': collections.Counter(), 'team': collections.defaultdict(list)}
     for k, _ in B.SLOTS:
         c = collections.Counter(B.norm(p['gear'][k]['full']) for p in L if p['gear'].get(k, {}).get('full')); D['gear'][k] = (c, sum(c.values()), {n: i for i, (n, _) in enumerate(c.most_common(), 1)})
+    # 2026-12-29 03:30: '모두 ○○ 프로 사용 1위'가 2018년부터 전체 기록 기준이라 최근 2년 1위(순위 페이지)와 다를 수 있음 → 최근 2년 1위도 같이 센다
+    LR = B.RECENT.split(B, L)[0]; D['top_r'] = {}
+    for k, _ in B.SLOTS:
+        c = collections.Counter(B.norm(p['gear'][k]['full']) for p in LR if p['gear'].get(k, {}).get('full'))
+        if sum(c.values()) >= 30:
+            mc = c.most_common(2); D['top_r'][k] = None if len(mc) > 1 and mc[0][1] == mc[1][1] else mc[0][0]
     for p in L:
         s = B.MSPEC.get(SK(p['gear'].get('mouse', {}).get('full', '')))
         if s and s.get('g'): D['w'].append(s['g'])
@@ -56,7 +62,13 @@ def story(B, p):
     if rare:
         rare.sort(key=lambda t: t[0]); v, k, f, n = rare[0]
         F.append((2.6 - v / 5, 'rare', f"<b>{B.SLOT_KO[k]}는 흔치 않은 선택입니다.</b>" .replace('셋는', '셋은').replace('스는', '스는') + f" {B.glink(f)}{B.jn(f, '을', '제품')} 쓰는 {g} 프로는 {n:,}명 중 {v}명" + ("으로, 우리 기록에서는 이 선수뿐입니다." if v == 1 else "뿐입니다.") + (f" {B.SLOT_KO[rare[1][1]]}({B.glink(rare[1][2])})도 {rare[1][0]}명만 씁니다." if len(rare) > 1 else '')))
-    if len(pop) >= 3: F.append((1.6 + len(pop) / 4, 'pop', f"<b>가장 많이 쓰는 제품을 골라 모은 구성입니다.</b> " + ', '.join(f"{B.SLOT_KO[k]} {B.glink(f)}({x:.0f}%)" for k, f, x in pop) + f"가 모두 {g} 프로 사용 1위입니다. 무난한 조합을 찾는다면 참고하기 좋습니다."))
+    if len(pop) >= 3:
+        diff = [(k, D['top_r'][k]) for k, f, x in pop if D['top_r'].get(k) and D['top_r'][k] != B.norm(f)]
+        _nm = lambda nk: B.PRODUCTS.get(nk, {}).get('name', nk)
+        tail = (" 지금 살 장비를 고른다면 " + B.RECENT.since_txt(B) + " 이후 기록 1위도 같이 보세요: " + ', '.join(f"{B.SLOT_KO[k]} {B.glink(_nm(nk))}" for k, nk in diff) + "." if diff
+                else " 최근 2년 기록으로 세어도 1위가 같아, 무난한 조합을 찾는다면 참고하기 좋습니다." if all(D['top_r'].get(k) for k, f, x in pop)
+                else " 최근 2년 기록은 부위에 따라 30명이 안 되거나 공동 1위라 따로 견주지 않았습니다.")
+        F.append((1.6 + len(pop) / 4, 'pop', f"<b>가장 많이 쓰는 제품을 골라 모은 구성입니다.</b> " + ', '.join(f"{B.SLOT_KO[k]} {B.glink(f)}({x:.0f}%)" for k, f, x in pop) + f"가 모두 2018년부터 모은 {g} 프로 전체 기록에서 사용 1위입니다." + tail))
     br = collections.Counter(x['full'].split()[0].lower() for x in p['gear'].values() if x.get('full'))
     if br and br.most_common(1)[0][1] >= 4:
         b, v = br.most_common(1)[0]; nm = next(x['full'].split()[0] for x in p['gear'].values() if x['full'].lower().startswith(b))

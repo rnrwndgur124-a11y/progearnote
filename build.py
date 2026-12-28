@@ -967,11 +967,13 @@ def gear_url(full, slot=None):
     if x and slot and x['slot'] != slot: return ''   # 2026-12-25 22시: 다른 부위 제품 페이지로 잇지 않는다
     return f"{ROOT}gear/{x['slug']}/" if x else ''
 
+BADGE_BASIS = '최근 2년 프로 사용'   # main()에서 실제 기준(최근 2년/전체 기간 섞임 없음)으로 바꿔 둔다
 def badge(full):
     r = RANK.get(norm(full))
     if not r: return ''
-    if r[0] <= 3: return "<span class='bdg hot'>🔥 HOT</span>"
-    if r[0] <= 10: return "<span class='bdg pop'>인기</span>"
+    # 2026-12-29 04시 ChatGPT 권고: 배지 기준(최근 2년)을 화면에서 바로 알 수 있게 title 로도 밝힌다
+    if r[0] <= 3: return f"<span class='bdg hot' title='{BADGE_BASIS} 부위별 1~3위'>🔥 HOT</span>"
+    if r[0] <= 10: return f"<span class='bdg pop' title='{BADGE_BASIS} 부위별 4~10위'>인기</span>"
     return ''
 
 def glink(full, slot=None):
@@ -1965,7 +1967,7 @@ def static_pages():
      'editorial': ('편집 원칙', """<p>프로장비노트가 정보를 싣고 고치는 기준입니다.</p>
 <h2>1. 확인된 사실만</h2><p>선수 장비는 공개 자료에 기록된 것과 선수 본인이 공개한 것(유튜브 영상 설명란, 방송, 본인 계정)만 싣습니다. 소문이나 확인되지 않은 정보는 추측해서 넣지 않습니다. 출처끼리 내용이 다르면 둘 다 적거나 싣지 않습니다. 그래서 자료가 없는 게임(예: 리그 오브 레전드 대부분 선수)은 일부러 비워 둡니다.</p>
 <h2>2. 출처와 날짜 표시</h2><p>선수 페이지마다 원 자료 링크와 확인 날짜를 표시합니다. 경력, 발언, 제품 사양처럼 따로 조사한 내용에는 제조사 발표, 팀·대회 공지, 독립 리뷰, 기사 링크를 번호로 답니다. 선수는 장비를 자주 바꾸므로 날짜가 오래된 정보는 현재와 다를 수 있다는 점도 함께 알립니다.</p>
-<h2>3. 순위는 숫자로만</h2><p>장비 순위와 HOT·인기 표시는 실제 프로 사용 인원으로만 정합니다. 제휴나 광고 때문에 순위나 표시를 바꾸지 않습니다. "오늘 많이 보는 페이지"도 실제 조회 기록만 씁니다. 꾸며낸 조회수나 후기는 싣지 않습니다.</p>
+<h2>3. 순위는 숫자로만</h2><p>장비 순위와 HOT(부위별 1~3위)·인기(4~10위) 표시는 실제 프로 사용 인원으로만 정합니다. 표시는 순위 페이지와 같은 최근 2년 확인 기록으로 셉니다. 제휴나 광고 때문에 순위나 표시를 바꾸지 않습니다. "오늘 많이 보는 페이지"도 실제 조회 기록만 씁니다. 꾸며낸 조회수나 후기는 싣지 않습니다.</p>
 <h2>4. 정정</h2><p>틀린 정보는 <a href="CONTACT">문의 페이지</a>로 알려 주시면 근거를 확인해 고칩니다. 원 자료(Liquipedia)가 틀린 경우에는 원 자료에도 수정이 반영되도록 안내합니다.</p>
 <h2>5. 이미지</h2><p>선수 사진, 팀 로고, 게임 공식 이미지는 쓰지 않습니다. 제품 사진은 판매처(쿠팡)가 제휴 파트너에게 제공하는 상품 이미지를 쓰고, 없는 경우 프로장비노트가 직접 그린 그림을 씁니다.</p>"""),
      'privacy': ('개인정보처리방침', """<p>프로장비노트는 회원가입을 받지 않으며 이름, 연락처 같은 개인정보를 수집하지 않습니다.</p>
@@ -2743,28 +2745,42 @@ def guide_stats(ps):
     S['hz_r'] = {f'{g}_{h}': hz_r(g, h) for g in ('valorant', 'counterstrike') for h in ('240', '360+')}
     return S
 
+PICK_KIND = {norm('Secretlab MAGNUS Pro'): '책상'}   # 프로 기록 밖 데스크 제품: 종류 표시가 기본값 '마우스'로 나오던 것(2026-12-29)
 def guide_pick_box(names):
     """판매 개선(2026-12-23 00시): 가이드 글의 상품이 글·FAQ 맨 아래에만 있었음 → 첫 소제목 앞에 '먼저 결론' 상자.
     라벨은 데이터로만 정한다: 프로 사용 인원(PRODUCTS users, 자체 집계)이 가장 많은 것, 쿠팡 조회가가 가장 낮은 것. 지어낸 평가·할인 문구 없음."""
-    items = []
-    for n in dict.fromkeys(names or []):
-        if norm(n) in DISCONTINUED: continue
+    # 2026-12-29 03:30: (1) 'G PRO Wireless'·'G Pro Wireless'처럼 대소문자만 다른 같은 제품이 카드 두 장으로 나오던 것 → norm 으로 한 번만
+    # (2) '이 글 장비 중 프로 사용 최다'를 2018년부터 전체 기간 인원으로 골라, 최근 2년엔 더 적게 쓰는 옛 모델(첫 지슈라 1,110명 vs 지슈라2 최근 2년 163명 > 101명)에
+    #     붙던 것 → 순위 페이지와 같은 최근 2년 인원(공개 전 기록 제외)으로 고르고 두 기준을 같이 적는다. 최근 2년 최다가 10명 미만이면 전체 기간 기준이라고 밝힌다.
+    items, seen = [], set()
+    for n in names or []:
+        if norm(n) in DISCONTINUED or norm(n) in seen: continue
+        seen.add(norm(n))
         pr = PRODUCTS.get(norm(n)); c = cp(n)
-        items.append((n, len(pr['users']) if pr else 0, int(float(c['p'])) if c and c.get('p') else None))
+        rc = len(RECENT.split(sys.modules[__name__], [u for u in pr['users'] if not prerel(u)])[0]) if pr else 0
+        items.append((n, len(pr['users']) if pr else 0, int(float(c['p'])) if c and c.get('p') else None, rc))
     if not items: return ''
-    most = max(items, key=lambda x: x[1]) if any(x[1] for x in items) else None
+    since = RECENT.since_txt(sys.modules[__name__])
+    use_r = max(x[3] for x in items) >= 10
+    # '최다'는 같은 종류 장비가 2개 이상일 때만(마우스 인원과 키보드 인원을 견주는 건 '무엇부터 살지'에 뜻이 없음, 카드 1장이면 비교 대상이 없음)
+    same = len(items) >= 2 and len({SLOT_OF.get(norm(x[0]), 'mouse') for x in items}) == 1
+    most = (max(items, key=lambda x: (x[3], x[1])) if use_r else max(items, key=lambda x: x[1])) if same and any(x[1] for x in items) else None
+    rcnt = {x[0]: x[3] for x in items}
     priced = [x for x in items if x[2]]
     # 토론 반영: 종류가 다른 장비(마우스 vs 패드) 가격 비교는 뜻이 없어 같은 종류끼리일 때만 '가장 낮은 조회가'
     cheap = min(priced, key=lambda x: x[2]) if len(priced) >= 2 and len({SLOT_OF.get(norm(x[0]), 'mouse') for x in priced}) == 1 else None
     cards = []
-    for n, u, p in items:
-        k = SLOT_OF.get(norm(n), 'mouse'); l = SLOT_KO.get(k, '')
+    for n, u, p, _r in items:
+        k = SLOT_OF.get(norm(n), 'mouse'); l = PICK_KIND.get(norm(n)) or SLOT_KO.get(k, '')
+        rtxt = f' · {since} 이후 {rcnt[n]:,}명' if u else ''
         if most and n == most[0] and u:
-            tag, why = f'이 글 장비 중 프로 사용 최다 · {u:,}명', '무엇을 살지 모르겠다면 프로가 가장 많이 쓰는 쪽부터 보세요.'
+            tag = (f'이 글 장비 중 {since} 이후 프로 사용 최다 · {_r:,}명(2018년부터 전체 {u:,}명)' if use_r
+                   else f'이 글 장비 중 프로 사용 최다(2018년부터 전체 기간) · {u:,}명')
+            why = '무엇을 살지 모르겠다면 지금 프로가 가장 많이 쓰는 쪽부터 보세요.' if use_r else f'{since} 이후 기록은 이 글 장비 모두 10명 미만이라 전체 기간으로 셌습니다.'
         elif cheap and n == cheap[0]:
             tag, why = f'이 글의 {SLOT_KO.get(SLOT_OF.get(norm(n), "mouse"), "")} 중 가장 낮은 쿠팡 조회가', '예산을 아끼고 싶다면 이쪽부터 비교해 보세요(구성·크기는 상품 페이지에서 확인).'
         else:
-            tag, why = (f'프로 {u:,}명 사용' if u else f'{l}'), ''
+            tag, why = (f'프로 {u:,}명 사용{rtxt}' if u else f'{l}'), ''
         cards.append(f"<div class='gc'><div class='gc-ic'>{esc(tag)}</div><div class='m'>{glink(n)} {badge(n)}</div>"
                      + (f"<p style='margin:6px 0 8px;font-size:14px'>{esc(why)}</p>" if why else '')
                      + (buy_card(n) if cp(n) else img_for(n, k, 'gimg') + buy(n)) + "</div>")
@@ -3595,8 +3611,12 @@ def main():
         CHANGES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'changes.json'), encoding='utf-8'))
     except Exception:
         CHANGES = []
+    # 2026-12-29 03:30: '🔥 HOT'(부위 1~3위)·'인기'(4~10위) 표시가 2018년부터 전체 기간 순위라 최근 2년엔 드문 옛 모델(G640 최근 2년 22명·G Pro Wireless 14명)에도
+    # 붙던 것 → 순위 페이지와 같은 최근 2년 기록(공개 전 기록 제외)으로 정한다. 그 부위 최근 기록이 100명 미만이면 전체 기간.
+    _gr = RECENT.split(sys.modules[__name__], [p for p in ps if not prerel(p)])[0]
     for k, _ in SLOTS:
-        for i, (n, v) in enumerate(gear_counts(ps, k).most_common(10), 1):
+        _c = gear_counts(_gr, k)
+        for i, (n, v) in enumerate((_c if sum(_c.values()) >= 100 else gear_counts(ps, k)).most_common(10), 1):
             RANK[norm(n)] = (i, v)
     for p in ps:
         if p['set'].get('edpi') and p['game'] not in ('osu', 'rocketleague', 'trackmania', 'simracing'): GEDPI.setdefault(p['game'], []).append(p['set']['edpi'])
