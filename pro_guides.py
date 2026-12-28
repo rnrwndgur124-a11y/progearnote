@@ -6011,3 +6011,52 @@ GUIDES += [
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 28일 집계. 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 프로필의 마우스 설정표(윈도우·raw input·가속 칸)를 직접 집계(설정표 4,177명, 윈도우 값 2,421명, 원본 입력 값 2,085명, 같은 선수는 현재 기록 하나). 검정은 맨-휘트니 U(양쪽)입니다. 숫자는 tools/report_win_sens.py 로 다시 셀 수 있습니다. 원본 입력·배율 설명은 <a href="https://steamcommunity.com/app/730/discussions/0/1651045226214182139" rel="noopener nofollow" target="_blank">스팀 카운터 스트라이크 토론 'Windows sensitivity and raw input'(2019-05-22)</a>, <a href="https://www.mouse-sensitivity.com/forums/topic/798-difference-between-windows-pointer-speed-and-in-game-sensitivity/" rel="noopener nofollow" target="_blank">mouse-sensitivity.com 포럼</a>, <a href="https://learn.microsoft.com/en-us/answers/questions/1689216/how-much-does-the-pointer-speed-setting-in-windows" rel="noopener nofollow" target="_blank">Microsoft Q&amp;A(2024-05-30)</a>, 발로란트 Raw Input Buffer는 <a href="https://www.oneesports.gg/valorant/valorant-raw-input-buffer-setting/" rel="noopener nofollow" target="_blank">ONE Esports(2024-05-08)</a>·<a href="https://www.invenglobal.com/articles/19196/what-does-raw-input-buffer-mean-in-valorant" rel="noopener nofollow" target="_blank">Inven Global(2025-01-31)</a>에서 확인했습니다. 프로장비노트가 직접 재 본 값은 아닙니다.</p>'''),
 ]
+
+# 2026-12-28 12시 30분: CS → 발로란트 같은 사람 두 게임 기록 비교(tools/report_cs_to_val.py). 설정 글이라 구매 버튼 없음.
+GUIDES += [
+    dict(slug='cs-to-valorant-pro-sensitivity', field='game', kind='report', games=['counterstrike', 'valorant'], slot='mouse', date='2026-12-28',
+         title='CS에서 발로란트로 간 프로 77명, 감도를 그대로 옮겼을까 — 중앙값은 1.00배, 10% 안으로 맞춘 사람은 47명 중 19명',
+         desc='리퀴피디아에 카운터 스트라이크와 발로란트 장비 기록이 모두 있는 같은 선수 77명을 짝지어 봤습니다. 감도를 비교할 수 있는 47명의 한 바퀴 거리 중앙값은 CS 46.2cm, 발로란트 46.7cm로 거의 같지만, 10% 안으로 그대로 옮긴 사람은 19명이고 16명은 느려졌습니다. DPI·마우스가 어떻게 바뀌었는지, 내 감도를 옮기는 계산법도 함께 정리했습니다.',
+         kw='CS2 발로란트 감도 변환, 발로란트 CS 감도, 카스 발로 감도, CS 감도 발로란트로, 3.18 감도 변환, 프로 감도 그대로, 발로란트 전향 프로, cm/360',
+         links=[['sens/', 'FPS 감도 변환기'], ['report/pro-dpi-by-game-2020-2026/', '게임별 프로 DPI 변화 2020→2026'], ['report/cs2-awper-vs-rifler-sensitivity-gear/', 'CS2 AWP vs 라이플러 감도'], ['edpi/', '내 감도는 프로 중 몇 %?'], ['report/pro-windows-pointer-speed-raw-input/', '프로 윈도우 마우스 속도 집계']],
+         buys=[],
+         body='''<h2>핵심 결론</h2>
+<p><b>카운터 스트라이크(CS)와 발로란트 기록이 모두 있는 같은 선수 47명의 감도를 짝지어 보면, 한 바퀴 거리(cm/360) 중앙값은 CS 46.2cm, 발로란트 46.7cm로 거의 같습니다.</b> 한 사람씩 '발로란트 거리 ÷ CS 거리'를 구해도 중앙값이 1.00배이고, 짝지은 비교 검정(윌콕슨) p = 0.27이라 '발로란트로 가면 감도를 낮춘다/올린다' 같은 한쪽 방향은 보이지 않습니다.</p>
+<p>그렇다고 다들 그대로 옮긴 것은 아닙니다. 차이가 10% 안인 사람은 19명(40%), 5% 안으로 사실상 똑같이 맞춘 사람은 14명입니다. 16명은 10% 넘게 느려졌고(거리가 늘어남) 12명은 10% 넘게 빨라졌습니다. 평균은 같아도 사람마다 크게 갈린다는 뜻입니다. 그리고 두 기록 사이가 1년을 넘는 사람일수록 느려진 쪽이 많습니다(아래).</p>
+<h2>무엇을 셌나</h2>
+<p>사이트에 싣는 선수 가운데 리퀴피디아 실명과 선수 아이디가 둘 다 같은 CS 페이지와 발로란트 페이지를 같은 사람으로 보고 짝지었습니다. 이렇게 짝지어진 사람이 77명입니다. 실명이 비어 있거나 아이디가 다른 사람(예: 나중에 이름을 바꾼 선수)은 빠졌기 때문에, 실제로 두 게임을 오간 선수는 이보다 많습니다. 발로란트가 나오기(2020-04-07) 전 날짜로 적힌 발로란트 기록은 뺐습니다.</p>
+<p>감도는 DPI × 게임 감도(eDPI)를 한 바퀴 거리로 바꿔 비교했습니다. 게임 감도 1에서 마우스 한 칸(카운트)당 도는 각도는 발로란트 0.07도, CS 0.022도이고, 그래서 두 게임 감도는 0.07 ÷ 0.022 = 약 3.18배 차이가 납니다(games.gg, 2026-12-10). 두 게임 모두 감도와 DPI가 적힌 54명 가운데 7명은 기록 오류로 보고 뺐습니다. 발로란트 감도 칸이 10을 넘는 3명(628·235·31처럼 소수점이 빠진 값), 한 바퀴 거리가 0.7cm·3.8cm처럼 사람이 쓸 수 없는 값으로 나오는 2명, 발로란트 감도 칸에 CS 감도와 똑같은 숫자(2.4·1.9)가 적힌 2명입니다. 마지막 두 명은 3.18로 나누지 않고 옮겨 적은 것으로 보입니다. 남은 47명을 비교했습니다.</p>
+<h2>그대로 옮긴 14명</h2>
+<p>5% 안으로 맞춘 14명은 거의 다 'CS 감도 ÷ 3.18'을 그대로 쓴 숫자입니다. 예를 들어 FNS는 CS 400 DPI × 1.75 → 발로란트 400 × 0.55, Marved는 800 × 0.975 → 800 × 0.306, Nivera는 800 × 0.55 → 800 × 0.173(한 바퀴 94.5cm로 이 묶음에서 가장 낮은 감도)입니다. Jamppi(800 × 1.0 → 0.317)·Subroza(800 × 0.875 → 0.278)·Shroud(450 × 2.4 → 0.78)도 이 묶음입니다.</p>
+<p>DPI를 바꾸면서도 거리는 지킨 사람도 있습니다. ScreaM은 발로란트 1600 × 0.196(41.7cm)과 그 뒤 CS 400 × 2.5(41.6cm)가 같은 거리이고(이 사람은 발로란트에서 CS로 돌아간 쪽), Curry는 400 × 2.4 → 1600 × 0.188, DubsteP는 400 × 3.021 → 1600 × 0.24로 발로란트에서 DPI를 네 배 올리고 게임 감도를 그만큼 낮췄습니다. 숫자는 완전히 달라 보여도 손이 움직이는 거리는 같습니다.</p>
+<h2>크게 느려진 사람, 크게 빨라진 사람</h2>
+<p>30% 넘게 느려진 사람은 12명입니다. TenZ(CS 2021-07 기록 52.0cm → 발로란트 2024-10 기록 102.1cm, 약 2배), Adrnking(40.0 → 81.6cm), JinNy(43.3 → 81.6cm), Stax(52.0 → 75.9cm), L1NK(49.5 → 69.3cm), PTC(33.6 → 54.4cm) 등입니다. CS 쪽 17.8cm(900 DPI × 2.6)라는 아주 높은 감도에서 발로란트 63.1cm로 옮겨 간 D4v41처럼 차이가 3.5배인 사람도 있습니다. 반대로 20% 넘게 빨라진 사람은 6명으로, Petra(64.9 → 45.4cm)·Nitr0(56.2 → 43.5cm)·HyPe(53.3 → 38.4cm)·LuckeRRR(53.3 → 36.3cm) 등입니다.</p>
+<p>느려진 쪽은 대부분 두 기록 사이가 몇 년입니다. TenZ·Adrnking·JinNy·PTC는 발로란트 기록이 2024~2025년이라, 게임을 바꾼 날 감도를 바꿨다기보다 발로란트를 몇 년 하면서 낮춰 간 것으로 보는 편이 맞습니다. 이 글은 두 시점의 기록만 비교하므로 언제 바꿨는지는 알 수 없습니다.</p>
+<h2>두 기록 사이가 길면 느려진 사람이 많습니다</h2>
+<table class="gtab"><tr><th>두 기록 사이</th><th>선수</th><th>10% 안(그대로)</th><th>10% 넘게 빨라짐</th><th>10% 넘게 느려짐</th><th>비율 중앙값</th></tr>
+<tr><td>1년 이내</td><td>15명</td><td>7명</td><td>5명</td><td>3명</td><td>0.99배</td></tr>
+<tr><td>1년 넘게</td><td>32명</td><td>12명</td><td>7명</td><td><b>13명</b></td><td>1.04배</td></tr></table>
+<p>두 기록이 1년 안에 적힌 15명은 그대로 둔 사람이 절반 가까이(7명)이고 빨라진 쪽(5명)이 느려진 쪽(3명)보다 조금 많습니다. 1년 넘게 떨어진 32명은 느려진 사람이 13명으로 가장 많습니다. 다만 사람 수가 적어 '시간이 지나면 느려진다'고 단정할 정도는 아닙니다.</p>
+<h2>DPI는 주로 올리는 쪽으로 바뀌었습니다</h2>
+<p>두 게임 모두 DPI가 적힌 54명 중 38명은 DPI가 같습니다. 바뀐 16명은 400 → 800이 8명, 400 → 1600과 800 → 1600이 각 3명, 800 → 400이 2명입니다. CS 기록이 먼저인 사람만 보면 올린 사람이 13명, 내린 사람이 2명입니다. 그 결과 CS 쪽에서는 400(25명)이 800(22명)보다 많았는데, 발로란트 쪽에서는 800(25명)·400(16명)·1600(10명) 순으로 바뀌었습니다. 같은 날 한꺼번에 적힌 기록(아래)을 빼도 46명 중 30명이 같은 DPI라 결과는 비슷합니다.</p>
+<h2>마우스는 대부분 바뀌었습니다</h2>
+<p>두 게임 모두 마우스가 적힌 76명 중 같은 마우스는 21명입니다. 하지만 이 가운데 12명은 두 게임 기록이 같은 날 적힌 사람이라, 한 번에 옮겨 적은 값일 수 있습니다. 같은 날 기록을 빼면 63명 중 9명(14%)만 같은 마우스입니다. CS 쪽에서 가장 많던 마우스는 로지텍 G PRO Wireless(15명)·G PRO 유선(5명)·조위 EC2-A·FK2(각 4명)였고, 발로란트 쪽은 G PRO Wireless(10명)·G PRO X SUPERLIGHT(9명)·VAXEE ZYGEN NP-01(3명)입니다. 두 기록 사이에 세대가 바뀐 것이지, 게임 때문에 마우스를 바꿨다고 보기는 어렵습니다.</p>
+<h2>어느 쪽에 남았나</h2>
+<p>77명 가운데 발로란트 페이지가 '현역'인 사람이 53명, CS 페이지가 '현역'인 사람은 17명입니다. 대부분 발로란트로 넘어가 그쪽에 남았다는 뜻입니다. 거꾸로 발로란트 기록이 먼저이고 CS 기록이 나중인 사람도 6명(ScreaM·1mpala·Mch·EmbeR·Guishorro·Dimaoneshot) 있습니다. 2020년 GGRecon 기사도 Infinite·Zellsis처럼 발로란트로 갔다가 CS로 돌아온 선수를 다뤘습니다. 나라는 미국 17명, 캐나다 10명, 영국 6명, 인도 5명 순입니다.</p>
+<h2>한국 선수는</h2>
+<p>짝지어진 한국 선수는 <a href="/val/stax/">Stax</a>와 Lakia 두 명입니다. Stax는 CS 기록(2018-11-17)이 800 × 1.0(한 바퀴 52.0cm), 발로란트 기록(2022-04-20)이 400 × 0.43(75.9cm)으로 약 1.46배 느립니다. 다만 2022-04-20에는 SicK·EmbeR 등 여러 선수의 발로란트 기록이 같은 날 적혔고, EmbeR의 값도 400 × 0.43으로 Stax와 같아 한 번에 채운 값일 수 있습니다. Lakia는 발로란트 쪽 감도가 적혀 있지 않아 감도 비교에서 빠졌습니다. 실명·아이디 표기가 서로 다른 한국 선수는 이 집계에 잡히지 않았을 수 있습니다.</p>
+<h2>내 CS 감도를 발로란트로 옮기려면</h2>
+<p>DPI를 그대로 두면 <b>발로란트 감도 = CS 감도 ÷ 3.18</b>입니다(CS 1.0 → 발로란트 약 0.314). 거꾸로는 × 3.18입니다. DPI도 바꾼다면 '옛 DPI ÷ 새 DPI'를 한 번 더 곱합니다. 예를 들어 CS 400 × 2.5를 발로란트 1600으로 옮기면 2.5 ÷ 3.18 × 400 ÷ 1600 ≈ 0.196으로, ScreaM의 숫자와 같습니다. <a href="/sens/">감도 변환기</a>에 넣으면 한 바퀴 거리까지 바로 나옵니다.</p>
+<p>프로 47명의 기록이 보여 주는 것은 '처음엔 그대로 옮기고, 몇 년 쓰면서 조금씩 조정한다'에 가깝습니다. 1년 안 기록은 15명 중 7명이 그대로였고, 크게 바뀐 사람은 대부분 몇 년 뒤 기록입니다. 처음부터 다른 숫자를 고를 이유는 프로 기록에서 찾기 어렵습니다.</p>
+<h2>읽을 때 조심할 점</h2>
+<p>감도·DPI·마우스는 리퀴피디아 이용자가 채운 값이라 늦게 반영되거나 잘못 적힐 수 있습니다. 실제로 47명을 고르는 과정에서 7명의 기록이 오류로 보여 뺐습니다. 같은 선수는 게임마다 현재 기록 하나만 봤으므로 그 사이에 몇 번 바꿨는지는 모릅니다. 발로란트 안 '스코프 감도'처럼 저격 배율 감도는 비교하지 않았습니다. 47명은 작은 표본이라 몇 명만 달라도 비율이 크게 움직입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>CS2 감도를 발로란트로 바꾸려면 몇으로 나누나요?</h3>
+<p>3.18(정확히는 0.07 ÷ 0.022 = 3.1818)로 나눕니다. DPI는 그대로일 때 기준입니다.</p>
+<h3>프로들은 발로란트로 갈 때 감도를 그대로 가져갔나요?</h3>
+<p>짝지어 비교한 47명 중 10% 안으로 맞춘 사람은 19명, 5% 안은 14명입니다. 중앙값은 1.00배라 한쪽으로 쏠리지는 않았지만, 16명은 느려지고 12명은 빨라졌습니다.</p>
+<h3>발로란트가 CS보다 감도를 낮게 써야 하나요?</h3>
+<p>프로 기록에서는 그렇지 않습니다. 같은 사람의 한 바퀴 거리 중앙값이 CS 46.2cm, 발로란트 46.7cm로 거의 같습니다.</p>
+<h2>확인한 자료</h2>
+<p class="mut">2026년 12월 28일 집계. 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 카운터 스트라이크·발로란트 선수 프로필의 마우스 설정표와 장비 기록을 직접 짝지어 집계(같은 사람 77명, 감도 비교 47명, DPI 비교 54명, 마우스 비교 76명, 게임마다 현재 기록 하나). 검정은 윌콕슨 부호 순위(양쪽)입니다. 숫자는 tools/report_cs_to_val.py 로 다시 셀 수 있습니다. 회전값과 3.1818 배율은 <a href="https://games.gg/counter-strike-2/guides/valorant-to-counter-strike-2-sens-conversion/" rel="noopener nofollow" target="_blank">games.gg 'Valorant to CS2 sens conversion'(2026-12-10)</a>, CS:GO 기준 '÷ 3.18' 계산은 <a href="https://win.gg/news/how-to-convert-your-csgo-sensitivity-to-valorant/" rel="noopener nofollow" target="_blank">WIN.gg(날짜 표시 없음)</a>에서 확인했습니다. CS에서 발로란트로 간 선수 사례는 <a href="https://dotesports.com/valorant/news/best-csgo-pros-who-made-the-switch-to-valorant" rel="noopener nofollow" target="_blank">Dot Esports(2021-05-25, 2025-12-15 갱신)</a>, 돌아온 선수 사례는 <a href="https://www.ggrecon.com/articles/not-every-counter-strike-pro-is-cut-out-for-valorant/" rel="noopener nofollow" target="_blank">GGRecon(2020-07-27)</a> 기사입니다. 프로장비노트가 직접 재 본 값은 아닙니다.</p>'''),
+]
