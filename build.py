@@ -1661,13 +1661,14 @@ def player_page(p, by_mouse, teammates):
     _nwi = {x[0]: x[1] for x in _nw['items']} if _nw else {}   # 2026-12-25 09시: now 표가 있으면 맨 위 카드도 now 값(제목·설명과 같은 값). 전에는 제목은 2026 값, 맨 위 카드는 2023 리퀴피디아 값이라 어긋났다(36쪽).
     _big = _ms_full = _sgi['mouse'][1] if 'mouse' in _sgi else (_nwi.get('mouse') or p['gear'].get('mouse', {}).get('full', ''))
     _big = buy_card(_ms_full) if _ms_full and cp(_ms_full) and norm(_ms_full) not in DISCONTINUED else ''
+    _fh = facts_html(p)   # 2026-12-29 21:50(두 AI 공통 1순위, 영구): 손글 분석이 있는 선수는 첫 화면에 구매 버튼을 두지 않고, 대표 마우스 카드는 분석 바로 아래로 내린다(버튼 수는 늘리지 않음)
     if _big:
         _big = f"<div class='bigm'><div class='mut' style='font-size:13px'>🖱 {esc(p['id'])}{'의 기록 속' if _oldtag else jn(p['id'], '이', '선수') + ' 쓰는'} 마우스 · {esc(prod_ko(_ms_full))}</div>{_big}</div>"
     for _k in ('mouse',) if p['gear'] or _sgi else ():   # 2026-12-23 16시(두 AI 1순위): 키보드·패드는 바로 아래 '사용 장비' 표 한 곳에만. 첫 화면은 대표 마우스·감도만.
         _x = {'full': _sgi[_k][1]} if _k in _sgi else ({'full': _nwi[_k]} if _nwi.get(_k) else p['gear'].get(_k))
         if _x and _x.get('full'):
             _l = dict(SLOTS).get(_k, _k)
-            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{'' if (_k == 'mouse' and _big) else buy(_x['full'], small=True)}</div>")
+            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{'' if ((_k == 'mouse' and _big) or _fh) else buy(_x['full'], small=True)}</div>")
     _ss_ = (_sg or _nw or {}).get('set') or {}
     if _ss_.get('dpi') and _ss_.get('sens'):
         _sv2 = f"DPI {_ss_['dpi']} · 감도 {_ss_['sens']}"
@@ -1677,6 +1678,8 @@ def player_page(p, by_mouse, teammates):
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
     _ba = before_announce(p)
     _ba_txt = f" · 이 날짜는 {esc(_ba[0])} 발표일({_ba[1]})보다 {_ba[2]}일 앞섭니다. 시제품이었거나 날짜·모델명이 나중에 고쳐졌을 수 있어요" if _ba else ''
+    _big_after = _big if _fh else ''
+    if _fh: _big = ''
     quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 {esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} · {esc(_nw['date'])} 갱신 (Liquipedia {esc(p['date'] or '날짜 미상')} 기록은 아래 사용 장비 표)</p>" if _nw else (f"출처 Liquipedia{_ba_txt}</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}{_ba_txt}</p>")))) if _qc else ''
     # 2026-12-23 14시(두 AI 공통 '선수 페이지 틀 축소'): 첫 화면 '과거 장비 기록 · 날짜 기준이라 다를 수 있음'이 이미 보이면, 같은 날짜·같은 경고를 사용 장비 칸과 출처 줄에서 다시 쓰지 않는다(정보 삭제가 아니라 같은 뜻 중복 제거).
     _top_old = bool(_oldtag and _qc)
@@ -1687,7 +1690,7 @@ def player_page(p, by_mouse, teammates):
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[p['game']]}/">{esc(g)}</a> / {esc(p['id'])}</div>
 <div class="ph">{avatar(p)}<div><h1>{(esc(_lead) + '<small class=ak>(' + esc(p['id']) + ')</small> 감도·장비') if (p['kr'] and _lead) else (esc(p['id']) + (f' <small class=ak>{esc(alt)}</small>' if alt else ''))}</h1></div></div>
 {quick_html}{(f"<p class='qsrc'><a href='#latest'>→ {esc(_nw['date'][:4])}년 {_nlab} 보기({esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} {esc(_nw['date'])})</a></p>") if _nw and not _qc else ''}<p class="lead" style="margin:12px 0 18px">{intro}</p><div class="tags">{tags}</div><button id="favBtn" type="button" style="margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid #ff4d5a;background:transparent;color:var(--tx);font-size:14px;cursor:pointer">☆ 즐겨찾기 · 장비 바뀌면 알려 줘요</button></div></section>
-<main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{facts_html(p)}@@NOWHTML@@{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>{'과거 장비 기록 (Liquipedia)' if _nw else '사용 장비'}</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
+<main class="wrap">{f'<section class="sec"><p class="psum">' + (('<b>' + esc(v2_first) + '</b> ') if v2_first else '') + summary + '</p></section>' if (v2_first or summary) else ''}{_fh}{f"<section class='sec' id='buy1'>{_big_after}</section>" if _big_after else ''}@@NOWHTML@@{pstory}{self_html}<section class="sec" id="gear"><div class="sec-h"><div><h2>{'과거 장비 기록 (Liquipedia)' if _nw else '사용 장비'}</h2>{'' if quick_html else f"<p>확인 날짜 {esc(p['date'] or '미상')}</p>"}</div></div>{age_note(p, _top_old)}<div class="gear">{''.join(cards)}</div>{_nog_html}
 <p class="note" style="margin-top:14px">출처: <a href="{esc(p['src'])}" rel="nofollow">Liquipedia · {esc(p['title'])}</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ko" rel="license nofollow">CC BY-SA 3.0</a>, 한국어로 옮겨 표로 정리).{'' if _top_old else ' 선수는 장비를 자주 바꿉니다.'} 틀린 정보는 <a href="{ROOT}contact/">문의</a>로 알려 주시면 고칩니다.</p></section>
 {change_log_html(p)}{set_html}{player_guides_html(p)}{cost_html}{deep_html}{chair_html}
 {sim_html}{tm_html}{faq_html}
@@ -2159,11 +2162,12 @@ def product_page(x, pages_set, all_ps):
     fh, fld = '', None   # 2026-12-23: 위 표를 되풀이하는 문답이라 뺌
     story_html, _short = product_story.story(sys.modules[__name__], x, all_ps, l)
     if _short: lead += f" 연도별로 보면 {esc(_short)}입니다." if not _short.endswith('없음') else f" 연도별로 보면 {esc(_short[:-2].rstrip())}가 없습니다."
+    _pfh = pfacts_html(x)   # 2026-12-29 21:50(두 AI 공통 1순위, 영구): 손글 분석이 있는 제품은 구매 카드를 첫 화면에서 분석 바로 아래로 내린다(버튼 수 그대로)
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}best/{k}/">프로 {l} 순위</a> / {esc(nm)}</div>
 <div class="phero"><div><span class="tag" style="margin-bottom:16px">{ICON[k].replace('<svg','<svg width=16 height=16 fill=none stroke=currentColor')}{l}</span><h1>{esc(nm)}</h1>{badge(nm).replace("class='bdg", "style='font-size:14px;vertical-align:middle' class='bdg")}
-<p class="lead">{lead}</p>{kr_first.gear_line(sys.modules[__name__], nm, k)}{succ_card(nm, x)}
+<p class="lead">{lead}</p>{kr_first.gear_line(sys.modules[__name__], nm, k)}{'' if _pfh else succ_card(nm, x)}
 <div class="stats"><div><b>{len(users)}명</b>쓰는 프로</div><div><b>{rk}위</b>프로 {l} 순위</div>{f"<div><b>{len(kr)}명</b>한국 선수</div>" if kr else f"<div><b>{len({p_['game'] for p_ in users})}개</b>쓰는 게임</div>"}</div></div>{img_for(nm, k, 'himg')}</div></div></section>
-<main class="wrap">{pfacts_html(x)}{hardness.table(sys.modules[__name__], x, all_ps)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
+<main class="wrap">{_pfh}{f"<section class='sec' id='buy1'>{_sc1}</section>" if (_pfh and (_sc1 := succ_card(nm, x))) else ''}{hardness.table(sys.modules[__name__], x, all_ps)}{story_html}{spec_html(nm) if k == 'mouse' else (mon_spec_html(nm) if k == 'monitor' else (kb_spec_html(nm) if k in ('keyboard', 'pad', 'headset') else ''))}{user_sens_html(nm, users) if k == 'mouse' else ''}{cmp_links(nm)}{pair_sec}{rivals_html(nm, k, users, all_ps)}<section class="sec"><div class="sec-h"><div><h2>게임별 사용자</h2>{'' if all(gsp_ok(g, k) for g in by_game) else '<p>' + esc(games_txt) + '</p>'}</div></div>
 <div class="chips">{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/{k}/'>{esc(GAMES[g])} 프로 {l} 순위 · {v}명</a>" for g, v in by_game.most_common() if gsp_ok(g, k))}{brand_chip(nm)}</div></section>
 <section class="sec"><div class="sec-h"><div><h2>{esc(nm)} 쓰는 프로게이머</h2><p>한국 선수 먼저 · 최근 정보 순</p></div></div>{f'<div class="grid">' + ''.join(pcard(p, GAMES[p['game']] + (' · ' + p['team'] if p['team'] else '')) for p in shown[:12]) + '</div>' if shown else "<p class='psum'>" + esc(', '.join(f"{disp(p)}({GAMES[p['game']]}{' · ' + p['team'] if p.get('team') else ''})" for p in users[:40])) + (f" 외 {len(users)-40}명" if len(users) > 40 else '') + ". 이 선수들은 아직 장비 정보가 적어 개별 페이지를 만들지 않았습니다.</p>"}
 {f"<p class='note' style='margin-top:14px'>{len(users)}명 가운데 {len(shown[:12])}명입니다. 나머지는 게임별 순위 페이지에서 볼 수 있습니다.</p>" if len(users) > 12 and shown else ''}</section>
