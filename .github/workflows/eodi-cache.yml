@@ -1,0 +1,29 @@
+name: eodi-cache
+on:
+  schedule:
+    - cron: '47 6 * * *'   # 매일 오후 3시 47분(한국 시간), 하루 한 번
+  workflow_dispatch:
+    inputs:
+      limit: {description: '이번에 받을 제품 수', required: false, default: '40'}
+permissions:
+  contents: write
+concurrency:
+  group: coupang-api
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/eodi_cache.py "${{ inputs.limit || '40' }}"
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+      - name: 저장
+        run: |
+          git config user.name "progearnote-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/eodi/api.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: 어디꺼 쿠팡 후보 상품 갱신"
+          git pull --rebase origin main && git push origin HEAD:main
