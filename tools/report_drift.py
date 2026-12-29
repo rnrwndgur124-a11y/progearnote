@@ -223,6 +223,15 @@ def streamer():   # 12-29 17:30 한국 스트리머 vs 프로: 2025년 이후 �
     a, k = o['all'], o['kr']
     return a['hs'], a['iem_pct'] < 15, a['kb'], k['people'], a['zowie_pct'] < 55
 
+def fps_res():   # 12-30 발로란트·에이펙스·레식·오버워치 해상도: 기록 수, 발로란트·에이펙스 16:9 밖 비율이 2020~21보다 2025~26에 높음, 레식 1440p 2025~26 20% 넘음(제목 결론)
+    M = _mod('fps_res')
+    def non(g, pr):
+        x = [r for r in M.ALL[g] if M.period(r['y']) == pr]; return sum(r['a'] != '16:9' for r in x) / len(x)
+    r6 = [r for r in M.ALL['rainbowsix'] if M.period(r['y']) == '2025~26']
+    return (sum(len(v) for v in M.ALL.values()),
+            non('valorant', '2025~26') > non('valorant', '2020~21') and non('apexlegends', '2025~26') > non('apexlegends', '2020~21'),
+            sum(r['res'].endswith('x1440') for r in r6) / len(r6) > 0.2)
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -300,6 +309,9 @@ CHECKS = [
     ('korean-streamer-gear-vs-pro', '2025년 이후 프로 키보드 기록', 889, lambda: streamer()[2], 'n'),
     ('korean-streamer-gear-vs-pro', '2025년 이후 한국 프로', 32, lambda: streamer()[3], 'n'),
     ('korean-streamer-gear-vs-pro', '프로 조위 모니터 스트리머(62%)보다 낮음', True, lambda: streamer()[4], 'eq'),
+    ('fps-pro-resolution-valorant-apex-r6-ow', '해상도 기록 수', 1822, lambda: fps_res()[0], 'n'),
+    ('fps-pro-resolution-valorant-apex-r6-ow', '발로란트·에이펙스 16:9 밖 비율 증가(제목 결론)', True, lambda: fps_res()[1], 'eq'),
+    ('fps-pro-resolution-valorant-apex-r6-ow', '레식 2025~26 1440p 20% 넘음(제목 결론)', True, lambda: fps_res()[2], 'eq'),
 ]
 
 bad = 0
