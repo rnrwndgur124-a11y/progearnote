@@ -86,10 +86,11 @@ def tabs(B):
         for n, v, w in L:
             seen += 1
             if v != prev: rk, prev = seen, v
-            if B.norm(n) in B.DISCONTINUED or not (B.home_img(n) or B.buy(n)): continue
-            bt = '' if has_buy else B.buy(n, True)   # 첫 화면 구매 버튼은 부위마다 1개(2026-12-29, 되돌리지 않음). 나머지는 제품 페이지에서 산다
+            # 사진·구매 링크가 없는 제품도 순위에서 빼지 않는다(빼면 1위 다음이 4위로 보임, 2026-12-29 21:30). 단종품은 표시만 하고 버튼 없음
+            dc = B.norm(n) in B.DISCONTINUED
+            bt = '' if (has_buy or dc) else B.buy(n, True)   # 첫 화면 구매 버튼은 부위마다 1개(2026-12-29, 되돌리지 않음). 나머지는 제품 페이지에서 산다
             has_buy = has_buy or bool(bt)
-            cards.append(f"<div class='hx-card'><a href='{B.gear_url(n) or w[0][1] or B.ROOT + 'kr/'}'><i>{rk}</i>{B.home_pic(n, k)}<b>{E(name(B, n))}</b></a><span class='hx-who'><strong>{v}명</strong> · {names(w, 2)}</span>{bt}</div>")
+            cards.append(f"<div class='hx-card'><a href='{B.gear_url(n) or w[0][1] or B.ROOT + 'kr/'}'><i>{rk}</i>{B.home_pic(n, k)}<b>{E(name(B, n))}{' <small>단종</small>' if dc else ''}</b></a><span class='hx-who'><strong>{v}명</strong> · {names(w, 2)}</span>{bt}</div>")
             if len(cards) == 5: break
         if len(cards) < 3: continue
         tb.append(f"<button type='button' role='tab' aria-selected='{'true' if not tb else 'false'}' data-t='{k}'>{l}</button>")

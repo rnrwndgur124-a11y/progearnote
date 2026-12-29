@@ -151,7 +151,7 @@ def norm(full):
     s = re.sub(r'^razer (viper|deathadder) pro (v\d)\b', r'razer \1 \2 pro', s)   # 2026-12-26: 'Razer Viper pro V4'·'Viper Pro V3'가 V4 Pro·V3 Pro 와 따로 세이던 것(단어 순서만 다름)
     s = re.sub(r'^asus (?:tuf gaming |tuf )(vg2[57]9qm)$', r'asus \1', s)   # 2026-12-26 19시: 'ASUS TUF Gaming VG259QM'·'ASUS TUF VG259QM'·'Asus VG259QM'(VG279QM 도)가 같은 모니터인데 페이지가 따로 나뉘어 같은 리뷰를 두 번 적던 것(에이수스 공식 이름 = TUF Gaming VG259QM)
     s = re.sub(r'^(?:sony (?:inzone )?|inzone )m10s$', 'sony inzone m10s', s)   # 22시: 'INZONE M10S'(브랜드 없이) 2건도   # 2026-12-26 19시: 'SONY M10S' = 'Sony INZONE M10S'
-    s = re.sub(r'^bose (?:qc ?20|quietcomfort ?20)$', 'bose quietcomfort 20', s)   # 2026-12-26 19시: 'BOSE QC20' = 'Bose QuietComfort 20'
+    s = re.sub(r'^(?:bose|보스) (?:qc ?20|quietcomfort ?20)$', 'bose quietcomfort 20', s)   # 2026-12-29 21:30: 스트리머 메모의 한글 '보스 QC20'도(첫 화면 헤드셋 순위에서 같은 이어폰이 두 줄로 갈렸음)   # 2026-12-26 19시: 'BOSE QC20' = 'Bose QuietComfort 20'
     s = re.sub(r'^hyperx fury ?s(?: pro)?(?: (?:- size )?(?:s|m|l|xl|large|\(extra large\)))?$', 'hyperx fury s', s)   # 2026-12-26 21시: 'FURY S Pro' 상품 번호가 HX-MPFS(= FURY S)라 같은 패드인데 페이지가 둘(88·22명)로 갈려 있던 것. 표면이 다른 'Speed Edition' 표기는 그대로 둔다
     s = re.sub(r'^logitech g713 tkl$', 'logitech g713', s)   # 2026-12-26 21시: G713 은 원래 텐키리스(87키)라 'G713 TKL' 표기는 같은 키보드
     # 2026-12-26 22시: 같은 제품이 표기만 달라 제품 페이지가 갈린 것(기존 손글 출처로 같은 제품임이 확인된 것만)
