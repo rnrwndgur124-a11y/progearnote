@@ -150,6 +150,8 @@ if __name__ == '__main__':
                 tot += 1
                 if GOT.search(i[2]): got += 1; gp.add(p['slug'])
     print('\n주요 장비 항목', tot, '받았다고 밝힌 항목', got, f'{got/tot*100:.1f}%', '그런 사람', len(gp))
+    pl = {p['slug'] for p, c in P if p.get('paid_label')}
+    print('  유튜브 유료 프로모션 표시 영상', len(pl), '그중 받은 제품 밝힌 사람', len(pl & gp), '없음', sorted(pl - gp))
     fm = [(p['slug'], c['mouse'][0][2][:40]) for p, c in P if c['mouse'] and GOT.search(c['mouse'][0][2])]
     print('  첫 마우스가 받은 것', len(fm), fm)
     for nm, v in pro_side().items():
