@@ -2261,15 +2261,21 @@ def game_slot_page(gk, k, ps):
     _lead = (f"{RECENT.since_txt(_B)} 이후 {l}{RECENT.josa(l, '이', '가')} 확인된 {_g2} 프로 {_t}명 가운데" if _fresh else f"{_g2} 프로 {_t}명 가운데") + f" {_n1[1]}명({_n1[2]:.1f}%)이 쓰는 {_k1}{RECENT.josa(_k1, '이', '가')} {'공동 ' if len(_rows) > 1 and _rows[1][1] == _n1[1] else ''}1위입니다."
     if len(_rows) > 1: _lead += f" {'공동 1위' if _rows[1][1] == _n1[1] else '2위'}는 {slot_pick.kname(_B, _rows[1][0])}({_rows[1][1]}명)입니다."
     if _fresh: _lead += f" 예전 기록까지 모두 더하면 {tot}명입니다."
+    # 2026-12-29 13시(12:30 두 AI 토론 합의 '표본이 부족하면 상위 허브로'): 서치콘솔 노출·방문이 없고, 이 부위 기록이 모두 합쳐 30명 미만이거나
+    # 1위가 2명 이하(전체 100명 미만)인 게임별 부위 순위는 게임 허브(/{게임}/)의 '가장 많이 쓰는 장비' 위 5개와 사실상 같다 → noindex,follow, 구매 버튼 없음, 허브 안내.
+    _thin = AD_SAFE and path not in GSC_KEEP and path not in GA_VISITED and (tot < 30 or (_n1[1] <= 2 and tot < 100))
+    _hub = (f"<p class='note' style='margin:0 0 14px'>{esc(g)}에서 {l}{RECENT.josa(l, '이', '가')} 적힌 프로 기록은 모두 {tot}명이고 1위가 {_n1[1]}명이라, 순위라고 부르기에는 표본이 작습니다. "
+            f"부위별 위 5개를 한 화면에 모은 <a href='{ROOT}{GAME_SHORT[gk]}/'>{esc(g)} 프로 장비</a>나, 모든 게임을 합친 <a href='{ROOT}best/{k}/'>프로 {l} 순위</a>를 보는 편이 정확합니다. "
+            f"이 페이지는 검색에 따로 올리지 않고, 기록 목록만 남겨 둡니다.</p>") if _thin else ''
     body = f"""<section class="hero"><div class="wrap"><div class="crumb"><a href="{ROOT}">홈</a> / <a href="{ROOT}{GAME_SHORT[gk]}/">{esc(g)}</a> / {l} 순위</div>
 <span class="tag g {GAME_CLS[gk]}" style="margin-bottom:16px">{esc(g)}</span><h1>{esc(gs)} 프로 {l} 순위</h1>
 <p class="lead on">{esc(_lead)}</p>{slot_chips(ROOT + GAME_SHORT[gk] + '/', k)}</div></section>
-<main class="wrap">{kr_first.rank_sec(_B, k, gk)}{slot_pick.section(_B, ps, k, gs, l)}{pair_buy.pad_section(_B, ps, gs) if k == 'pad' else ''}{_rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec else ''}{extra}{rank_table(c, 25)}</section>
+<main class="wrap">{_hub}{'' if _thin else kr_first.rank_sec(_B, k, gk)}{'' if _thin else slot_pick.section(_B, ps, k, gs, l)}{pair_buy.pad_section(_B, ps, gs) if k == 'pad' and not _thin else ''}{'' if _thin else _rec}<section class="sec">{"<div class='sec-h'><div><h2>전체 순위</h2><p>확인 날짜와 관계없이 모은 기록 전체</p></div></div>" if _rec and not _thin else ''}{extra}{rank_table(c, 25, buy_n=0 if _thin else 10)}</section>
 {f"<section class='sec'><div class='sec-h'><div><h2>한국 {esc(g)} 프로의 {l}</h2></div></div><div class='grid'>{kr_rows}</div></section>" if kr_rows else ''}{f"<section class='sec'><div class='sec-h'><div><h2>이 순위를 풀어 쓴 글</h2></div></div><div class='gposts'>{report_cards(gk, k)}</div></section>" if report_cards(gk, k) else ''}{deep_slot(k)}{fh}</main>"""
     title = f"{gs} 프로 {l} 순위·추천{" " + TODAY[:4] if _fresh else ""} — 1위 {_k1}{f" {_n1[2]:.0f}%" if _n1[2] >= 10 else ""} ({SITE})"
     desc = _lead + f" 많이 쓰는 것·값싼 것·요즘 늘고 있는 것으로 나눠 가격과 함께 보여 줍니다." 
-    write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k])))
-    return path
+    write(path, shell(title, desc, path, body, ld=[fld, crumbs_ld([(SITE, ROOT), (g, f"{ROOT}{GAME_SHORT[gk]}/"), (f"{l} 순위", path)])], keywords=kw(f"{g} 프로 {l}, {g} {l} 추천, {g} 프로게이머 {l}", [f"{a} {l}" for a in GAME_ALIAS[gk].split(', ')], SLOT_KW[k]), noindex=_thin))
+    return None if _thin else path
 
 def setup_page(all_ps):
     path = f"{ROOT}setup/"
