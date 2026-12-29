@@ -82,12 +82,14 @@ def hero(B):
 def tabs(B):
     tb, pn = [], []
     for i, (k, _) in enumerate(B.SLOTS):
-        L, tot = count(B, k); cards = []; l = LBL[k]; prev, rk, seen = None, 0, 0
+        L, tot = count(B, k); cards = []; l = LBL[k]; prev, rk, seen, has_buy = None, 0, 0, False
         for n, v, w in L:
             seen += 1
             if v != prev: rk, prev = seen, v
             if B.norm(n) in B.DISCONTINUED or not (B.home_img(n) or B.buy(n)): continue
-            cards.append(f"<div class='hx-card'><a href='{B.gear_url(n) or w[0][1] or B.ROOT + 'kr/'}'><i>{rk}</i>{B.home_pic(n, k)}<b>{E(name(B, n))}</b></a><span class='hx-who'><strong>{v}명</strong> · {names(w, 2)}</span>{B.buy(n, True)}</div>")
+            bt = '' if has_buy else B.buy(n, True)   # 첫 화면 구매 버튼은 부위마다 1개(2026-12-29, 되돌리지 않음). 나머지는 제품 페이지에서 산다
+            has_buy = has_buy or bool(bt)
+            cards.append(f"<div class='hx-card'><a href='{B.gear_url(n) or w[0][1] or B.ROOT + 'kr/'}'><i>{rk}</i>{B.home_pic(n, k)}<b>{E(name(B, n))}</b></a><span class='hx-who'><strong>{v}명</strong> · {names(w, 2)}</span>{bt}</div>")
             if len(cards) == 5: break
         if len(cards) < 3: continue
         tb.append(f"<button type='button' role='tab' aria-selected='{'true' if not tb else 'false'}' data-t='{k}'>{l}</button>")

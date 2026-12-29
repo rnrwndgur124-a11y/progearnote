@@ -1071,6 +1071,7 @@ nav.m a{font-size:13px;padding:6px 10px}
 @media(prefers-reduced-motion:reduce){.cpc .cpb,a.buy,.ri a.buy,.ri a.buy.sm,.pcard .pb .buy{animation:none}}
 /* === 홈 === */
 .wrap{max-width:1200px}
+.hx-la{display:block;padding-top:12px}.hx-la b{display:block;font-size:21px;line-height:1.4;word-break:keep-all}.hx-la p{font-size:14.5px;line-height:1.7;color:var(--mut);margin:10px 0 12px;word-break:keep-all}.hx-la span{font-size:14.5px;font-weight:700;border-bottom:1.5px solid var(--ac);padding-bottom:2px}.hx-rps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.hx-rp{display:block;padding:20px 0;border-top:1px solid var(--ln)}.hx-rp span{font-size:13px;color:var(--mut)}.hx-rp b{display:block;font-size:18px;line-height:1.45;margin:4px 0 8px;word-break:keep-all}.hx-rp p{font-size:14.5px;line-height:1.7;color:var(--mut);margin:0;word-break:keep-all}#hxeditor h3{font-size:18px;margin:22px 0 6px}#hxeditor p{line-height:1.8;max-width:46em}#hxeditor a{text-decoration:underline;text-underline-offset:3px}@media(max-width:760px){.hx-rps{grid-template-columns:minmax(0,1fr)}}
 .hx-hero{padding:34px 0 30px}.hx-hero .hx-w{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center}
 .hx-hero h1{font-size:clamp(28px,3.5vw,44px);line-height:1.22;letter-spacing:-.03em;margin:0 0 12px;word-break:keep-all}
 .hx-hero .lead{font-size:16px;color:var(--mut);max-width:34em;margin:0 0 20px;word-break:keep-all}
@@ -1899,6 +1900,32 @@ def home_reports(n=6):
     return (f"<section class='sec' id='hxreports'><div class='sec-h'><div><h2>직접 세어 본 데이터 리포트</h2><p>프로 기록을 세어 쓴 리포트 {len(REPORTS)}편 · 집계 방법과 한계를 본문에 함께 적었습니다</p></div>"
             f"<a class='more' href='{ROOT}guide/'>전체 글 →</a></div><div class='gposts'>{c}</div></section>")
 
+HOME_LEAD = ['korean-streamer-gear-vs-pro', 'korean-pro-gear-vs-world', 'overwatch-korean-pro-sensitivity', 'pro-rapid-trigger-keyboard-usage', 'pro-gear-generation-shift-2026', 'pro-mousepad-shift-2020-2026', 'cs-to-valorant-pro-sensitivity']
+def home_lead():
+    """첫 화면을 직접 조사한 글이 이끈다(2026-12-29 회장님 지시, 세 AI 합의). 요약은 리포트 본문의 desc 를 그대로 써서 숫자가 따로 놀지 않게 한다.
+    돌려주는 값: (첫 화면 오른쪽 상자, 본문 첫 구역)"""
+    by = {d['slug']: d for d in REPORTS}
+    L = [by[x] for x in HOME_LEAD if x in by] or sorted(REPORTS, key=lambda d: d.get('date', ''), reverse=True)[:7]
+    if len(L) < 3: return '', ''
+    u = lambda d: f"{ROOT}report/{d['slug']}/"
+    a = L[0]
+    box = (f"<aside class='hx-top hx-lead1'><div class='hx-k'>직접 세어 본 리포트 <em>{esc(a.get('date', ''))}</em></div><a class='hx-la' href='{u(a)}'><b>{esc(a['title'])}</b><p>{esc(a['desc'])}</p><span>집계 방법과 표 전체 읽기 →</span></a></aside>")
+    big = ''.join(f"<a class='hx-rp' href='{u(d)}'><span>{esc(d.get('date', ''))}</span><b>{esc(d['title'])}</b><p>{esc(d['desc'])}</p></a>" for d in L[1:7])
+    sec = (f"<section class='sec' id='hxlead'><div class='sec-h'><div><h2>기록을 직접 세어 알아낸 것</h2><p>데이터 리포트 {len(REPORTS)}편 · 몇 명을 어떻게 셌는지와 한계를 본문에 함께 적었습니다</p></div><a class='more' href='{ROOT}guide/'>글 전체 →</a></div><div class='hx-rps'>{big}</div></section>")
+    return box, sec
+
+def home_editor():
+    """편집팀이 직접 쓴 글. 숫자는 빌드할 때 센 값만 넣는다."""
+    B = sys.modules[__name__]; R = lambda s: f"{ROOT}report/{s}/"; G = lambda s: f"{ROOT}guide/{s}/"
+    has = lambda s: any(d['slug'] == s for d in REPORTS); link = lambda s, t: f"<a href='{R(s)}'>{t}</a>" if has(s) else t
+    M, mt = kr_first.count(B, 'mouse'); np_, npro, nst = kr_first.stat(B)
+    m1 = next((x for x in M if norm(x[0]) not in DISCONTINUED), None)
+    p1 = (f"국내에서 마우스를 밝힌 사람 {mt}명 가운데 가장 많이 겹친 제품도 {m1[1]}명입니다. 1위라고 해서 대부분이 쓰는 것은 아니라는 뜻입니다. " if m1 and mt else '')
+    return f"""<section class="sec prose" id="hxeditor"><h2>프로 장비를 그대로 따라 사기 전에</h2>
+<h3>1위 제품보다 내 감도와 손 크기가 먼저입니다</h3><p>{p1}같은 마우스를 써도 감도가 다르면 필요한 패드 크기와 재질이 달라지고, 손이 작으면 가벼운 큰 마우스보다 작은 모델이 편할 수 있습니다. 먼저 <a href="{ROOT}edpi/">내 eDPI가 프로 사이에서 어디쯤인지</a> 확인하고, <a href="{ROOT}mouse-size/">손 길이에 맞는 크기</a>를 본 다음 제품을 고르는 순서를 권합니다.</p>
+<h3>기록에는 날짜가 있습니다</h3><p>프로 장비 목록 중에는 몇 년 전 기록이 그대로 남아 있는 것도 있습니다. 선수는 팀을 옮기거나 후원사가 바뀌면 장비도 바꿉니다. 그래서 이 사이트는 선수마다 확인한 날짜를 적고, 순위는 최근 2년 기록만 따로 셉니다. 오래된 기록까지 섞으면 결론이 달라지는 사례는 {link('overwatch-pro-sensitivity-gear-by-role', '오버워치 역할별 집계')}에서 볼 수 있습니다. 탱커가 무거운 마우스를 쓰는 것처럼 보였지만, 실제로는 기록 연도가 오래된 탓이었습니다.</p>
+<h3>후원 장비와 고른 장비는 다릅니다</h3><p>대회에서 쓰는 헤드셋이나 의자는 주최 쪽이 정하기도 하고, 스트리머 장비에는 받은 물건이 섞여 있습니다. 본인이 받았다고 밝힌 제품은 {link('korean-streamer-gear-vs-pro', '스트리머 리포트')}에서 따로 세었고, 국내 순위({npro}명의 프로와 {nst}명의 스트리머·유튜버)에서는 빼고 계산했습니다. 어떤 기록을 싣고 빼는지는 <a href="{ROOT}editorial/">편집 원칙</a>에 적었습니다.</p></section>"""
+
 def home(all_ps, pages):
     tot = len(all_ps)
     kr = [p for p in pages if p['kr']]
@@ -1912,19 +1939,21 @@ def home(all_ps, pages):
     H_KR = f"<section class='sec' id='hxkr'><div class='sec-h'><div><h2>한국 프로</h2><p>최근 확인된 순</p></div><a class='more' href='{ROOT}kr/'>한국 선수 {len(kr)}명 →</a></div><div class='grid'>{''.join(pcard(p) for p in sorted(kr, key=lambda p: p['date'], reverse=True)[:8])}</div></section>"
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
     _kn = kr_first.stat(sys.modules[__name__]); _KB = sys.modules[__name__]
+    H_BOX, H_LEAD = home_lead()
     body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>한국 프로·스트리머가<br>실제로 쓰는 장비</h1>
 <p class="lead on">최근 2년 안에 확인된 한국 프로 {_kn[1]}명과 국내 스트리머·유튜버 {_kn[2]}명의 장비를 먼저 보여 드립니다. 누가 언제 쓴 것인지 출처와 날짜를 함께 적었습니다. 해외 프로까지 합친 기록은 {tot:,}명입니다.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수나 장비 이름 (예: 스큐드, 지슈라2)" autocomplete="off" aria-label="선수·장비 검색"></div><div id="res"></div>
-<div class="hx-go"><a href="{ROOT}pad-finder/">내 감도에 맞는 마우스패드</a><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
-{kr_first.hero(_KB) or home_hero_card()}</div></section>
+<div class="hx-go"><a href="#hxtop">국내에서 많이 쓰는 장비</a><a href="{ROOT}pad-finder/">내 감도에 맞는 마우스패드</a><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
+{H_BOX or kr_first.hero(_KB) or home_hero_card()}</div></section>
 <main class="wrap hx-w hx">
+{H_LEAD}
+{home_editor()}
+{home_sens(all_ps, pages)}
+<section class="sec"><div class="sec-h"><div><h2>사기 전에 읽는 가이드</h2><p>프로 자료와 공식 스펙으로 직접 쓴 글</p></div><a class="more" href="{ROOT}guide/">가이드 전체 →</a></div>{home_guides()}</section>
+<section class="sec" id="hxtop"><div class="sec-h"><div><h2>한국 프로·스트리머가 쓰는 장비</h2><p>제품을 누르면 누가 언제부터 썼는지, 스펙과 가격이 나옵니다</p></div><a class="more" href="{ROOT}kr/">한국 선수 전체 →</a></div>{kr_first.tabs(_KB)}</section>
 {kr_first.banners(_KB)}
-<section class="sec" id="hxtop"><div class="sec-h"><div><h2>한국 프로·스트리머가 쓰는 장비</h2></div><a class="more" href="{ROOT}kr/">한국 선수 전체 →</a></div>{kr_first.tabs(_KB)}</section>
 {kr_first.streamer_sec(_KB)}
 {H_KR}
-<section class="sec"><div class="sec-h"><div><h2>사기 전에 읽는 가이드</h2><p>프로 자료와 공식 스펙으로 직접 쓴 글</p></div><a class="more" href="{ROOT}guide/">가이드 전체 →</a></div>{home_guides()}</section>
-{home_reports()}
-{home_sens(all_ps, pages)}
 <section class="sec" id="favWrap" hidden><div class="sec-h"><div><h2>즐겨찾기한 선수</h2><p id="favSub">장비가 바뀌면 여기에 표시돼요</p></div></div><div class="chips" id="fav"></div></section>
 <section class="sec" id="recentWrap" hidden><div class="sec-h"><div><h2>최근 본 선수</h2></div></div><div class="chips" id="recent"></div></section>
 <section class="sec" id="games"><div class="sec-h"><div><h2>게임별로 보기</h2></div><a class="more" href="{ROOT}vs/">선수 1:1 비교 →</a></div><div class="hx-games"><a href='{ROOT}lol/'><b>리그 오브 레전드</b><span>LCK</span></a>{''.join(f"<a href='{ROOT}{GAME_SHORT[g]}/'><b>{esc(GAMES[g])}</b><span>{gcount[g]:,}명</span></a>" for g in kr_games())}</div></section>

@@ -387,9 +387,15 @@ def pages(shell, write, root, origin):
     urls.append(path)
     # 첫 화면 블록
     _hk = [x for k in ('creator', 'desk', 'tech') for x in kr_cards([y for y in kr_pairs(fields, k) if _pic(y[2]) and (_price(y[2]) or LINKS.get(_q(y[2])))], root, {'creator': 5, 'desk': 4, 'tech': 1}[k], 2 if k == 'desk' else 1, KR_LEAD[k])]
+    _hc, _nb = [], set()   # 첫 화면 구매 버튼은 분야마다 1개
+    for p, fd, it in _hk:
+        c = item_card(it, root, p, fd)
+        if fd in _nb: c = re.sub(r'<a class="buy".*?</a>', '', c, flags=re.S)
+        elif 'class="buy"' in c: _nb.add(fd)
+        _hc.append(c)
     home = (f"<section class='sec' id='krfields'><div class='sec-h'><div><h2>국내 유튜버·스트리머의 마이크·의자·책상</h2><p>본인 영상과 글에서 밝힌 것만 · 받은 물건은 뺐어요</p></div><a class='more' href='{root}pro/'>전체 분야 →</a></div>"
             f"<div class='ptabs'>{''.join(f'<a href={chr(39)}{root}pro/{f["field"]}/{chr(39)}>{esc(f["name"])}</a>' for f in fields)}</div>"
-            f"<div class='hx-grid hx-ppl'>{''.join(item_card(it, root, p, fd) for p, fd, it in _hk)}</div></section>")
+            f"<div class='hx-grid hx-ppl'>{''.join(_hc)}</div></section>")
     for fd in ARCHIVED:
         try:
             d = json.load(open(os.path.join(HERE, 'data', 'pros_archive', fd + '.json'), encoding='utf-8'))
