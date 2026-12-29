@@ -12407,5 +12407,127 @@
     "date": "날짜 표시 없음(2026-12-13 경기까지 표시)"
    }
   ]
+ },
+ "counterstrike:jelo": {
+  "checked": "2026-12-29",
+  "facts": [
+   [
+    "요엘 렌토넨(Joel Lentonen)은 <b>핀란드</b> 선수입니다. 생일은 프로세팅스만 적었고 1999년 5월 11일입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "사이버스포츠의 팀 기록은 HAVU Gaming(2024-04-03~11-11) → JANO Esports(2024-11-11~2025-05-31) → <b>Prestige Esport</b>(2026-08-07~08-09, 10-02 경기) 순입니다. 세 출처 모두 지금 소속을 Prestige로 적었지만, 언제 합류했는지 날짜를 밝힌 곳은 없습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "역할은 우리 기록(리퀴피디아)이 'IGL·라이플', 프로세팅스가 '라이플러'로 적어 조금 다릅니다. 사이버스포츠는 '선수'로만 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "EGamersWorld 경기 기록에는 11월 말 엘리사 오픈 핀란드 시즌 14 세 경기와 12월 유러피언 프로 리그 시리즈 11 경기(나비 주니어·G2 아레스 상대)가 올라 있습니다. 대회 최종 순위는 이번에 연 세 출처 어디에도 나오지 않아 적지 않습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "프로세팅스(2026-12-10 갱신)는 모든 장비를 '2026년 11월 22일부터 사용'으로 적었습니다. 마우스(G Pro X Superlight 2 DEX)·패드(아티산 닌자 FX 제로 SOFT)·모니터(ASUS ROG XG258Q, 240Hz)·헤드셋(HyperX Cloud III S)은 우리 기록과 같습니다. 다른 점은 <b>감도</b>(우리 기록 0.78, 프로세팅스 1)와 키보드 색(우리 기록 흰색 Lightspeed, 프로세팅스 검정)이고, 프로세팅스에는 이어폰 Logitech G333이 더 있습니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "DPI는 두 출처 모두 800이라 eDPI는 우리 기록 기준 <b>624</b>(한 바퀴 약 67cm), 프로세팅스 기준 <b>800</b>(약 52cm)입니다. 2025년 이후 CS2 감도 기록 [[E:n:f2025]]명의 중앙값은 eDPI [[E:med:f2025]]입니다. 624보다 낮은 사람은 [[E:slow:f2025:624]]명, 800보다 높은 사람은 [[E:fast:f2025:800]]명이라 어느 값을 믿어도 크게 튀는 감도는 아닙니다. 따라 해 본다면 더 최근에 갱신된 쪽(프로세팅스 12월)을 먼저 보고, 손에 맞지 않으면 0.78로 낮춰 보는 순서가 무난합니다.",
+   "폴링은 우리 기록 2,000Hz입니다. 2025년 이후 폴링이 적힌 CS2 기록 [[E:hzn:f2025]]명 중 2,000Hz는 [[E:hz:f2025:2000]]명뿐이라 흔한 설정이 아닙니다. 2,000Hz를 고를 수 없는 마우스라면 1,000Hz로 두어도 이 감도를 그대로 쓸 수 있습니다.",
+   "마우스는 최근 2년 CS2 리퀴피디아 기록에서 지슈라2 DEX를 쓰는 사람이 [[X:p:mouse:cs:r:superlight 2 dex]]명입니다. 줌 감도 0.75는 저격 확대 때 손 움직임을 더 크게 쓰겠다는 설정입니다. 화면은 1280×960(늘이기)으로, 2025년 이후 해상도가 적힌 [[R:n:f2025]]명 중 [[R:res:f2025:1280x960]]명이 같은 해상도입니다(늘이기 여부는 따로 세지 않았습니다)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "Jelo CS2 Settings",
+    "url": "https://prosettings.net/players/jelo/",
+    "date": "2026-12-10 갱신"
+   },
+   {
+    "outlet": "Cybersport.ru",
+    "title": "Jelo — профиль игрока CS2",
+    "url": "https://www.cybersport.ru/players/cs2/jelo",
+    "date": "날짜 표시 없음(2026-12-29 확인)"
+   },
+   {
+    "outlet": "EGamersWorld",
+    "title": "Jelo (Joel Lentonen)",
+    "url": "https://egamersworld.com/cs2/players/jelo-NyO3B9NzeIq-",
+    "date": "날짜 표시 없음(2026-12-12 경기까지 표시)"
+   }
+  ]
+ },
+ "counterstrike:nickyb": {
+  "checked": "2026-12-29",
+  "facts": [
+   [
+    "니키 브룬(Nicky Bruhn)은 <b>덴마크</b>의 라이플러입니다. 프로세팅스는 생일을 2005년 5월 31일로, EGamersWorld는 나이를 21세로 적었습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "지금 소속 <b>BBL Esports</b> 합류일은 엔시게임과 EGamersWorld 모두 2026년 8월 30일로 같습니다. 그 앞 팀 날짜는 두 곳이 다릅니다 — Echo(엔시게임 2026-06-01~08-24, EGamersWorld 06-01~08-30), Tricked(엔시게임 2025-10-20~2026-01-01과 2026-01-15~06-03 두 기간, EGamersWorld 2025-10-03~2026-06-01 한 기간), Prestige Esport(엔시게임 2025-04-21~10-09, EGamersWorld 2024-12-02~2025-10-03).",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "EGamersWorld 성적표에 따르면 <b>Tricked</b> 시절 성적이 가장 좋았습니다. 2025-12-22 United21 시즌 42 우승(엔시게임도 같은 날 1위로 적음), 2026-01-17 PLAYR 마스터스 시즌 1 우승, 03-15 Dust2.dk 리가엔 시즌 31 우승, 05-21 NODWIN 클러치 시리즈 #8 2위입니다. 그 뒤 Echo로 06-28 Super DraculaN 시즌 1 3위, BBL로 11-21 RUSH:Brno 2026 3~4위를 했습니다. 같은 표의 상금 합계는 13,373달러입니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "장비는 출처끼리 <b>마우스가 다릅니다</b>. 우리 기록(리퀴피디아 2026-05-28)은 Logitech PRO X2 SUPERSTRIKE·폴링 1,000Hz, 프로세팅스(2026-11-17 갱신)는 G Pro X Superlight 2 마젠타·4,000Hz이고 모든 장비를 '2025년 12월 12일부터'로 적었습니다. 어느 쪽이 지금 마우스인지는 확인하지 못해 둘 다 적습니다. 패드(SteelSeries QcK Heavy)·키보드(DrunkDeer A75)·헤드셋(HyperX Cloud Alpha Wireless)은 두 곳이 같고, 모니터는 우리 기록 AW2524HF, 프로세팅스 AW2524H로 모델명 끝 한 글자가 다릅니다.",
+    [
+     1
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 세 곳(우리 기록·프로세팅스·EGamersWorld)이 모두 400 DPI × 2.1, <b>eDPI 840</b>(한 바퀴 약 50cm)로 같아 이 선수 세팅에서 가장 믿을 만한 값입니다. 2025년 이후 CS2 감도 기록 [[E:n:f2025]]명의 중앙값은 eDPI [[E:med:f2025]]이고, 840보다 높은 사람은 [[E:fast:f2025:840]]명([[E:fastpct:f2025:840]]%)입니다. 400 DPI를 쓰는 사람은 [[E:dpi:f2025:400]]명입니다.",
+   "키보드 DrunkDeer A75는 최근 2년 CS2 리퀴피디아 기록에서 DrunkDeer 제품을 쓰는 사람이 [[X:p:keyboard:cs:r:drunkdeer]]명뿐인 드문 선택이고, 패드 QcK Heavy는 [[X:p:pad:cs:r:qck heavy]]명이 쓰는 흔한 쪽입니다. 마우스 판이 엇갈리는 만큼, 따라 해 본다면 마우스보다 감도·패드부터 맞추는 편이 확실합니다.",
+   "화면은 1280×960(늘이기)으로 프로세팅스와 EGamersWorld가 같게 적었습니다. 2025년 이후 해상도가 적힌 CS2 기록 [[R:n:f2025]]명 중 [[R:res:f2025:1280x960]]명이 같은 해상도입니다(늘이기 여부는 따로 세지 않았습니다)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "NickyB CS2 Settings",
+    "url": "https://prosettings.net/players/nickyb/",
+    "date": "2026-11-17 갱신"
+   },
+   {
+    "outlet": "Ensigame",
+    "title": "NickyB Nicky Bruhn",
+    "url": "https://ensigame.com/players/cs-2/nickyb",
+    "date": "날짜 표시 없음(2026-12-29 확인)"
+   },
+   {
+    "outlet": "EGamersWorld",
+    "title": "NickyB (Nicky Bruhn)",
+    "url": "https://egamersworld.com/cs2/players/nickyb-CeHVgik_-",
+    "date": "날짜 표시 없음(2026-11-21 성적까지 표시)"
+   }
+  ]
  }
 }
