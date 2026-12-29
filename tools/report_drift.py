@@ -99,6 +99,82 @@ def zero_xs():   # 12-29 06:30 gear/artisan-zero-xsoft 손글: 발로란트 제�
     D = {h: [S.cm(p) for p in PD.PS if p['game'] == 'valorant' and hard(p) == h and S.ok(p)] for h in ('XSOFT', 'SOFT')}
     return len(D['XSOFT']), statistics.median(D['XSOFT']) > statistics.median(D['SOFT'])
 
+def _mod(name):   # tools/report_<name>.py 를 출력 없이 가져온다(셈법을 그대로 쓰기 위해)
+    import io, contextlib, importlib
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    with contextlib.redirect_stdout(io.StringIO()):
+        return importlib.import_module('report_' + name)
+
+def _yr(M, ys): return [r for r in M.rows if r['y'] in ys]
+def _share(rs, key, val): return sum(1 for r in rs if r[key] == val) / len(rs) * 100 if rs else 0
+
+def brand_shift():   # 12-23 마우스 브랜드 변화: 빅3 밖 보정 비율 2020 < 20%, 2026 > 30%(제목 결론)
+    M = _mod('brand_shift')
+    o = lambda y: (1 - sum(M.adj(_yr(M, (y,)))[k] for k in M.BIG)) * 100
+    return len(M.rows), o('2020') < 20 and o('2026') > 30
+
+def brand_shift_cs():   # CS2 2025~2026 1위 브랜드
+    M = _mod('brand_shift')
+    return collections.Counter(r['b'] for r in _yr(M, ('2025', '2026')) if r['g'] == 'counterstrike').most_common(1)[0][0]
+
+def brand_shift_apex():   # 에이펙스 2025~2026 빅3 밖이 과반
+    M = _mod('brand_shift')
+    rs = [r for r in _yr(M, ('2025', '2026')) if r['g'] == 'apexlegends']
+    return sum(1 for r in rs if r['b'] not in M.BIG) / len(rs) > .5
+
+def headset_shift():   # 12-23 헤드셋 변화: 무선 보정 2020 < 10% → 2026 > 30%, 하이퍼엑스 2026 1위(제목·설명 결론)
+    M = _mod('headset_shift')
+    k20, k26 = M.adj(_yr(M, ('2020',)), 'k'), M.adj(_yr(M, ('2026',)), 'k')
+    b26 = M.adj(_yr(M, ('2026',)), 'b')
+    return len(M.rows), k20['무선'] < .10 and k26['무선'] > .30 and b26.most_common(1)[0][0] == '하이퍼엑스'
+
+def headset_iem():   # 레식·에이펙스 2025~2026 이어폰이 셋 중 한 명꼴(25% 이상)
+    M = _mod('headset_shift')
+    rs = _yr(M, ('2025', '2026'))
+    return all(_share([r for r in rs if r['g'] == g], 'k', '이어폰') >= 25 for g in ('rainbowsix', 'apexlegends'))
+
+def kb_size():   # 12-24 키보드 크기 변화: 미분류 뺀 비율로 60% 두 배 넘게 늘고 풀배열 10% 아래(제목 결론)
+    M = _mod('kb_size')
+    def sh(y, k):
+        w = M.adj(_yr(M, (y,))); return w[k] / (1 - w['미분류'])
+    return len(M.rows), sh('2026', '60%') > 2 * sh('2020', '60%') and sh('2026', '풀배열') < .10
+
+def pad_shift():   # 12-24 패드 변화: 아티산 2026 보정 1위·30% 넘음, QcK 계열 2020의 절반 아래(제목 결론)
+    M = _mod('pad_shift')
+    f20, f26 = M.adj(_yr(M, ('2020',)), 'f'), M.adj(_yr(M, ('2026',)), 'f')
+    return len(M.rows), f26['아티산'] > .30 and f26['QcK 계열'] < f20['QcK 계열'] / 2 and M.adj(_yr(M, ('2026',)), 'b').most_common(1)[0][0] == '아티산'
+
+def pad_cs():   # CS2만 QcK 계열이 2025~2026 1위
+    M = _mod('pad_shift')
+    return collections.Counter(r['f'] for r in _yr(M, ('2025', '2026')) if r['g'] == 'counterstrike').most_common(1)[0][0]
+
+def monitor_shift():   # 12-24 모니터 변화: 조위 2026 보정 50% 넘음(제목 결론)
+    M = _mod('monitor_shift')
+    return len(M.rows), M.adj(_yr(M, ('2026',)), 'b')['조위'] > .5
+
+def monitor_oled():   # 2025~2026 OLED 기록 수, 그중 CS2 0건(설명·'OLED 36건' 단락)
+    M = _mod('monitor_shift')
+    o = [r for r in _yr(M, ('2025', '2026')) if r['o']]
+    return len(o), sum(1 for r in o if r['g'] == 'counterstrike')
+
+def kr_world():   # 12-24 한국 vs 해외: 기준 인원·한국 인원, 한국 레이저 마우스 비율이 해외의 2배 넘음·한국 헤드셋 하이퍼X 0명(제목·설명 결론)
+    M = _mod('kr_vs_world')
+    def rz(L):
+        L = [p for p in L if (p['gear'].get('mouse') or {}).get('full')]
+        return sum(1 for p in L if (p['gear']['mouse'].get('brand') or p['gear']['mouse']['full']).lower().startswith('razer')) / len(L)
+    hx = sum(1 for p in M.kr if (p['gear'].get('headset') or {}).get('full', '').lower().startswith(('hyperx', 'hyper x')))
+    return len(M.new), len(M.kr), rz(M.kr) > 2 * rz(M.ot) and hx == 0
+
+def brand_set():   # 12-25 한 브랜드 세트: 세 부위 기록 인원·한 브랜드 인원, 로지텍이 가장 많음
+    M = _mod('brand_set')
+    return len(M.N), len(M.same), collections.Counter(M.br(p, 'mouse') for p in M.same).most_common(1)[0][0]
+
+def iem():   # 12-25 이어폰 순위: 헤드셋 칸 인원·이어폰 인원, 1위 계열, 레식 3명 중 1명꼴(25% 이상)
+    M = _mod('iem')
+    top1 = collections.Counter(M.fam(p['gear']['headset']['full']) for p in M.I).most_common(1)[0][0]
+    r6 = [p for p in M.H if p['game'] == 'rainbowsix']
+    return len(M.H), len(M.I), top1, sum(1 for p in r6 if p in M.I) / len(r6) >= .25
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -129,6 +205,33 @@ CHECKS = [
     # 12-29 06:30 제품 손글 artisan-zero-xsoft 의 감도 비교 문장(손 숫자 20명·61명)
     ('gear/artisan-zero-xsoft', '발로란트 제로 XSOFT 계열 감도 인원', 20, lambda: zero_xs()[0], 'n'),
     ('gear/artisan-zero-xsoft', 'XSOFT 쪽이 SOFT보다 느린 감도(본문 결론)', True, lambda: zero_xs()[1], 'eq'),
+    # 12-29 14:30 확대(ChatGPT 1번): 2020→2026 변화 리포트 5편, 각 리포트 스크립트 셈법 그대로
+    ('pro-mouse-brand-shift-2020-2026', '마우스 기록 수', 3926, lambda: brand_shift()[0], 'n'),
+    ('pro-mouse-brand-shift-2020-2026', '빅3 밖 2020 20% 미만 → 2026 30% 넘음(제목 결론)', True, lambda: brand_shift()[1], 'eq'),
+    ('pro-mouse-brand-shift-2020-2026', 'CS2 2025~2026 1위 브랜드', '로지텍', brand_shift_cs, 'eq'),
+    ('pro-mouse-brand-shift-2020-2026', '에이펙스 2025~2026 빅3 밖 과반', True, brand_shift_apex, 'eq'),
+    ('pro-headset-shift-2020-2026', '헤드셋 기록 수', 3767, lambda: headset_shift()[0], 'n'),
+    ('pro-headset-shift-2020-2026', '무선 10% 미만 → 30% 넘음·하이퍼엑스 2026 1위(제목 결론)', True, lambda: headset_shift()[1], 'eq'),
+    ('pro-headset-shift-2020-2026', '레식·에이펙스 2025~2026 이어폰 25% 이상', True, headset_iem, 'eq'),
+    ('pro-keyboard-size-shift-2020-2026', '키보드 기록 수', 3810, lambda: kb_size()[0], 'n'),
+    ('pro-keyboard-size-shift-2020-2026', '60% 두 배 넘게·풀배열 10% 미만(제목 결론)', True, lambda: kb_size()[1], 'eq'),
+    ('pro-mousepad-shift-2020-2026', '패드 기록 수', 3671, lambda: pad_shift()[0], 'n'),
+    ('pro-mousepad-shift-2020-2026', '아티산 2026 1위·30% 넘음, QcK 절반 아래(제목 결론)', True, lambda: pad_shift()[1], 'eq'),
+    ('pro-mousepad-shift-2020-2026', 'CS2 2025~2026 1위 계열', 'QcK 계열', pad_cs, 'eq'),
+    ('pro-monitor-brand-shift-2020-2026', '모니터 기록 수', 3740, lambda: monitor_shift()[0], 'n'),
+    ('pro-monitor-brand-shift-2020-2026', '조위 2026 절반 넘음(제목 결론)', True, lambda: monitor_shift()[1], 'eq'),
+    ('pro-monitor-brand-shift-2020-2026', '2025~2026 OLED 기록 수', 36, lambda: monitor_oled()[0], 'n'),
+    ('pro-monitor-brand-shift-2020-2026', '2025~2026 CS2 OLED 0건(설명 문장)', 0, lambda: monitor_oled()[1], 'eq'),
+    ('korean-pro-gear-vs-world', '2024-12 이후 기준 인원', 1032, lambda: kr_world()[0], 'n'),
+    ('korean-pro-gear-vs-world', '한국 선수 인원', 32, lambda: kr_world()[1], 'n'),
+    ('korean-pro-gear-vs-world', '한국 레이저 마우스 해외의 2배 넘음·한국 하이퍼X 헤드셋 0명(제목·설명 결론)', True, lambda: kr_world()[2], 'eq'),
+    ('pro-same-brand-gear-set', '세 부위 모두 기록 인원', 761, lambda: brand_set()[0], 'n'),
+    ('pro-same-brand-gear-set', '한 브랜드로 맞춘 인원', 74, lambda: brand_set()[1], 'n'),
+    ('pro-same-brand-gear-set', '한 브랜드 세트 1위 브랜드', 'logitech', lambda: brand_set()[2], 'eq'),
+    ('pro-gamer-earphone-iem-share', '헤드셋 칸 기록 인원', 840, lambda: iem()[0], 'n'),
+    ('pro-gamer-earphone-iem-share', '이어폰 인원', 118, lambda: iem()[1], 'n'),
+    ('pro-gamer-earphone-iem-share', '1위 이어폰 계열', 'Truthear x Crinacle Zero 계열', lambda: iem()[2], 'eq'),
+    ('pro-gamer-earphone-iem-share', '레식 이어폰 25% 이상(설명 문장)', True, lambda: iem()[3], 'eq'),
 ]
 
 bad = 0
