@@ -10,6 +10,24 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAPI = json.load(open(os.path.join(ROOT, 'data', 'coupang_api.json'), encoding='utf-8'))
 PF = json.load(open(os.path.join(ROOT, 'data', 'product_facts.json'), encoding='utf-8'))
 KRW = 1450
+import sys; sys.path.insert(0, ROOT)
+from build import DISCONTINUED, norm   # 2026-12-29 12시: 단종·확인 보류로 이미 버튼이 없는 카드는 경고에서 뺀다(QC20·XL2411K·SP-004·GMMK PRO)
+# 2026-12-29 12시 1회 전수 판정: 상품명은 같은 제품이고, 경고는 글의 달러 값이 다른 것(형제 모델·별매 부품·크기별 값·다른 나라 통화)이거나
+# 국내 판매가가 원래 낮은 경우. 판정 때 쿠팡 값의 ±25% 밖으로 바뀌면 다시 경고한다(판매 글이 바뀌었을 수 있음).
+JUDGED = {
+    'HyperX Cloud III Wireless': (127900, '상품명 일치, 국내 할인가'),
+    'Logitech G PRO 2 LIGHTSPEED': (102150, '상품명 일치(12/29 11시 복구 때 확인)'),
+    'Logitech G304': (28070, '상품명 일치, 국내 판매가가 원래 낮음'),
+    'Logitech G502 HERO': (42000, '상품명 일치, 79달러는 출시가'),
+    'Logitech G840': (37980, '상품명 일치'),
+    'Razer BlackShark V2 X': (74290, '99.99달러는 형제 모델 블랙샤크 V2 값'),
+    'Razer DeathAdder Essential': (23390, '상품명 일치'),
+    'Razer Hammerhead Pro V2': (36870, '상품명 일치, 2020년 출시 제품'),
+    'Sennheiser HD 560S': (125040, '상품명 일치'),
+    'Sennheiser IE 100 PRO': (188000, '50달러는 별매 블루투스 모듈 값'),
+    'Sony INZONE H9': (199000, '상품명 일치, 국내 할인가'),
+    'SteelSeries QcK': (20160, '글의 달러 값은 크기·판별(Heavy·XL·RGB) 값, 카드는 Large'),
+}
 
 def slug(s):
     return re.sub(r'[^0-9A-Za-z]+', '-', s).strip('-').lower()
@@ -28,6 +46,11 @@ for s, f in sorted(PF.items()):
     if not usd:
         continue
     for k, v in by.get(s, []):
+        if norm(k) in DISCONTINUED:
+            continue
+        j = JUDGED.get(k)
+        if j and 0.75 <= v['p'] / j[0] <= 1.25:
+            continue
         r = v['p'] / (max(usd) * KRW)
         if r < 0.55 or r > 1.8:
             flag += 1

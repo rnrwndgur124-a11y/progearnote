@@ -794,7 +794,8 @@ def gear_counts(ps, slot):
     return collections.Counter({(PREFER_NAME.get(k) or nm[k].most_common(1)[0][0]): v for k, v in c.items()})   # PREFER_NAME: 표기 수가 같아 대표 이름이 갈리면 제품 페이지 이름과 순위표 이름이 어긋나던 것(2026-12-27, 순위 0위로 찍힘)
 
 DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose QuietComfort20', 'ZOWIE XL2546',
-                                 'BenQ XL2411Z', 'ZOWIE XL2411Z')}   # XL2411Z: PC Case Gear 상품 페이지 'This product has been discontinued'(2026-12-27 18시 확인)
+                                 'BenQ XL2411Z', 'ZOWIE XL2411Z',
+                                 'Glorious GMMK PRO', 'Glorious GMMK Pro', 'GMMK Pro')}   # GMMK PRO(2026-12-29 12시): 베스트바이 같은 모델 번호(GLO-GMMK-P75-FOX-B) 'This item is no longer available in new condition'(2026-11-29 저장본), 글로리어스 공식 몰 같은 이름 페이지는 후속 GMMK 3 PRO 상품 — 쿠팡 135,390원 판매 글은 재고 판매일 수 있어 연결 안 함   # XL2411Z: PC Case Gear 상품 페이지 'This product has been discontinued'(2026-12-27 18시 확인)
 # 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
 UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
                                  'ZOWIE XL2411K',   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
@@ -884,7 +885,7 @@ def succ_card(nm, x):
     → 지금 파는 후속 모델의 확인된 쿠팡 카드로 바꾼다. 버튼 수는 그대로 1개, 후속 모델이라고 분명히 적는다."""
     f = PRODUCT_FACTS.get(x['slug']) or {}
     sc = f.get('succ')
-    if f.get('noshop') and (not cp(nm) or norm(nm) in UNVERIFIED):   # 2026-12-23 09시: 국내 쿠팡에서 같은 상품이 확인되지 않고 검색 링크가 엉뚱한 상품만 보여 주는 제품 → 버튼 대신 사실 안내(대체품 가격은 아래 '안 사도 되는 조건')
+    if f.get('noshop') and (not cp(nm) or norm(nm) in DISCONTINUED):   # 12/29: 단종 판정(DISCONTINUED)도 안내 문장 표시   # 2026-12-23 09시: 국내 쿠팡에서 같은 상품이 확인되지 않고 검색 링크가 엉뚱한 상품만 보여 주는 제품 → 버튼 대신 사실 안내(대체품 가격은 아래 '안 사도 되는 조건')
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['noshop']}</p>"
     if f.get('buynote') and cp(nm):   # 2026-12-23 07시: 쿠팡 상품명이 다른 판(후속 모델) 발송을 밝힌 경우, 버튼 바로 위에 그대로 알린다
         return f"<p class='mut' style='font-size:13px;margin:10px 0 6px'>{f['buynote']}</p>" + buy_card(nm)

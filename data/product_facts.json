@@ -10427,7 +10427,7 @@
   ]
  },
  "glorious-gmmk-pro": {
-  "checked": "2026-12-26",
+  "checked": "2026-12-29",
   "facts": [
    [
     "2021년 나온 75% 배열 알루미늄 키보드로, 스위치·키캡 없이 파는 <b>베어본</b>이 기본입니다. 3핀·5핀 스위치를 납땜 없이 바꿔 끼울 수 있고(핫스왑), 누를 수 있는 다이얼, 키마다 RGB와 옆면 조명, USB-C 단자가 있습니다. 정가는 베어본 169달러였고, 윈도우센트럴은 스위치·키캡을 끼운 완성품을 349달러로 적었습니다.",
@@ -10465,6 +10465,13 @@
      3,
      1
     ]
+   ],
+   [
+    "<b>판매 상태</b>: 미국 베스트바이의 완성품 페이지(모델 번호 GLO-GMMK-P75-FOX-B)는 '새 제품으로는 더 이상 판매하지 않는다'고 표시합니다(2026-11-29 저장본). 글로리어스 공식 몰에서 'GMMK PRO 75% Prebuilt'라는 제목으로 열리는 페이지도 구성품 목록이 'GMMK 3 PRO'라, 지금 공식으로 파는 것은 후속 모델입니다.",
+    [
+     4,
+     5
+    ]
    ]
   ],
   "record": [
@@ -10495,8 +10502,21 @@
     "title": "Glorious GMMK Pro review: A terrific DIY mechanical keyboard with one caveat (Harish Jonnalagadda)",
     "url": "https://www.windowscentral.com/accessories/keyboards/glorious-gmmk-pro-review",
     "date": "2023-01-12"
+   },
+   {
+    "outlet": "Best Buy",
+    "title": "Glorious - GMMK PRO Prebuilt 75% Wired Mechanical Keyboard - Black (GLO-GMMK-P75-FOX-B)",
+    "url": "https://www.bestbuy.com/product/glorious-gmmk-pro-prebuilt-75-wired-mechanical-keyboard-black/6519210",
+    "date": "2026-11-29"
+   },
+   {
+    "outlet": "Glorious",
+    "title": "GMMK PRO 75% Prebuilt Keyboard (GMMK 3 PRO Prebuilt)",
+    "url": "https://www.gloriousgaming.com/en-es/products/gmmk-3-pro-prebuilt-wireless-keyboard",
+    "date": "2026-12-29"
    }
-  ]
+  ],
+  "noshop": "해외 판매점(베스트바이)이 같은 모델 번호를 '새 제품 판매 종료'로 표시하고 공식 몰은 후속 GMMK 3 PRO를 팔고 있어 <b>구매 버튼을 달지 않습니다.</b> 국내 쿠팡에는 같은 모델 번호 판매 글(135,390원, 2026-12-27 조회)이 있지만 남은 재고 판매일 수 있어 연결하지 않았습니다. 다른 키보드는 아래 '이런 분은 안 사도 됩니다'를 보세요."
  },
  "astro-a50": {
   "checked": "2026-12-26",
