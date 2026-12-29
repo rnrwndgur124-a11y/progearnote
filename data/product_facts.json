@@ -16682,5 +16682,286 @@
    }
   ],
   "noshop": "쿠팡 공식 상품 조회(2026-12-18)에서 1세대 Arctis Nova 7과 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 첫 결과는 다른 종류의 제품). 리뷰에 적힌 해외 가격은 위 분석에 있습니다."
+ },
+ "sennheiser-hd-599": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "<b>오픈형</b>(뒤가 뚫린) 귀를 덮는 헤드폰입니다. 세 리뷰가 적은 사양은 임피던스 50Ω, 감도 106dB로 같고, 재생 주파수는 메이저하이파이가 12Hz~38.5kHz, 손비디오가 12Hz~38kHz로 조금 다르게 적었습니다. 무게 숫자를 적은 곳은 사운드가이즈(250g)뿐입니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "케이블은 떼어 낼 수 있는 두 가닥입니다. 사운드가이즈와 손비디오 모두 <b>3m(6.35mm 단자)</b>와 <b>1.2m(3.5mm 단자)</b>를 적었고, 6.35mm→3.5mm 변환 단자도 들어 있습니다. 사운드가이즈는 이 변환 단자를 '투박하다'고 단점에 넣었습니다. 리뷰들이 적은 구성품에 마이크 이야기는 없습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "평가는 한 방향이 아닙니다. 사운드가이즈(2022-08-26 게시, 2025-06-06 갱신)는 총점 6.5점에 편안함 8.3점을 주고 '집에서 오래 듣기엔 편안함을 이기기 어렵다'고 했지만, 큰 소리에서의 왜곡과 모든 음악에 맞지는 않는 주파수 특성을 단점으로 꼽았습니다. 휴대성 점수는 2.9점이고, 돌아가기는 해도 접히지는 않는다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "음장(소리가 펼쳐지는 넓이)은 엇갈립니다. 손비디오(2016-11-25)는 '아주 넓은 음장'과 오래 들어도 피곤하지 않은 점을 좋게 봤고 아쉬운 점으로 중·저중역이 도드라져 덜 중립적인 음색을 들었습니다. 메이저하이파이(2016-09-24, 2021 갱신)는 풍부한 소리를 칭찬하면서도 음장은 '그럭저럭', 고중역이 조금 눌린다고 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "세 리뷰 모두 <b>소리가 밖으로 새고 바깥 소리도 들어온다</b>고 적었습니다. 색만 다른 HD 599 SE는 사운드가이즈 기준 내부·패드·케이블이 같고, 메이저하이파이는 앞 모델 HD 598보다 '조금 더 깨끗하게' 들린다고 했습니다.",
+    [
+     1,
+     3
+    ]
+   ]
+  ],
+  "record": [
+   "우리 기록에서 이 헤드폰을 쓴 프로는 전체 [[AC]]명으로, 발로란트 [[AGC:val]]명·에이펙스 [[AGC:apex]]명·로켓 리그 [[AGC:rl]]명 등 여섯 게임에 흩어져 있습니다. 확인 연도는 2020년 [[YC:2020]]명, 2021년 [[YC:2021]]명이 대부분이고, [[since]] 이후는 [[C]]명(로켓 리그 Pindroy, 2025-12)입니다. 한국 선수 기록은 없습니다([[today]] 집계).",
+   "같은 기간 헤드셋이 확인된 프로 [[N]]명 가운데 1위는 마이크 달린 HyperX Cloud II([[C:HyperX Cloud II]]명)이고, 같은 회사 오픈형 <a href='/gear/sennheiser-hd-560s/'>HD 560S</a>는 [[C:Sennheiser HD 560S]]명입니다. 대회용이라기보다 집에서 음악·영상과 게임을 같이 하는 사람이 고르는 쪽에 가깝습니다."
+  ],
+  "skip": [
+   "게임 중 음성 대화를 해야 한다면: 리뷰에 마이크 구성이 없습니다. 따로 마이크를 둘 생각이 없으면 마이크 달린 <a href='/gear/hyperx-cloud-ii/'>HyperX Cloud II</a> 같은 헤드셋이 편합니다.",
+   "옆에 사람이 있는 방이나 밖에서 쓴다면: 오픈형이라 소리가 샌다는 점을 세 리뷰가 모두 적었습니다.",
+   "들고 다니며 쓰려면: 접히지 않고 긴 케이블 구성이라 사운드가이즈 휴대성 점수가 2.9점입니다.",
+   "프로 사용 기준으로 고르려면: 프로 기록은 몇 명뿐입니다. <a href='/best/headset/'>프로 헤드셋 순위</a>가 더 맞습니다."
+  ],
+  "src": [
+   {
+    "outlet": "SoundGuys",
+    "title": "Sennheiser HD 599 review",
+    "url": "https://www.soundguys.com/sennheiser-hd-599-review-73988",
+    "date": "2022-08-26 게시, 2025-06-06 갱신"
+   },
+   {
+    "outlet": "Son-Vidéo.com 블로그",
+    "title": "Review: Sennheiser HD 599",
+    "url": "https://blog.son-video.com/en/2016/11/review-sennheiser-hd-599",
+    "date": "2016-11-25(2019-02-26 갱신)"
+   },
+   {
+    "outlet": "Major HiFi",
+    "title": "Sennheiser HD 599 Review",
+    "url": "https://majorhifi.com/sennheiser-hd-599-review/",
+    "date": "2016-09-24(2021-04-27 갱신)"
+   }
+  ]
+ },
+ "zowie-s1": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "조위 S 시리즈의 <b>중간(M) 크기</b>입니다. 조위 유럽·호주 공식 페이지는 '대칭형 오른손용, 짧은 설계'로 소개하고, 무게 87g(케이블 제외, 작은 S2는 82g), 3360 센서, DPI 400/800/1600/3200, 보고율 125/500/1000Hz, 버튼 5개, 16단 휠, 고무 케이블(호주 페이지 2m)을 적었습니다. 드라이버 없이 꽂으면 바로 씁니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "크기 숫자는 공식 페이지에 비어 있고, 테크파워업의 분홍색 디비나 S 시리즈 리뷰가 S1 126×61×39mm, S2 122×59×38mm로 적었습니다. 같은 리뷰 기준 값은 69.99달러, 스위치는 화노(Huano)입니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "원이스포츠(2019-08-20, James Lu)는 '사도 된다(Buy this mouse)'는 결론을 냈습니다. S1은 조위 FK1보다 조금 짧지만 등의 혹이 더 높아 ZA11 쪽으로 가까운 모양이고, 옆면이 안쪽으로 좁아져 단단히 쥐어진다고 했습니다. 손 19.5×10cm인 리뷰어는 손바닥·클로 그립 모두 편했고 S2보다 S1이 더 좋았다고 적었습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "같은 리뷰의 단점은 <b>휠이 시끄럽고 약하게 느껴진다</b>는 것, 무선·RGB가 없다는 것, 오른쪽에 버튼이 없어 왼손으로는 쓰기 어렵다는 것입니다. 조위 유럽 페이지에는 품절 알림 신청 창과 '단종' 글자가 보이지만, 판매 종료를 밝힌 문장은 아니어서 판매 여부는 판매처에서 확인해야 합니다.",
+    [
+     4,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "S1로 적힌 기록은 전체 [[AC]]명이고 그중 CS가 [[AGC:cs]]명입니다. 2020년 [[YC:2020]]명, 2021년 [[YC:2021]]명에 몰려 있고, [[since]] 이후 확인은 [[C]]명(워크래프트 3 FpXy, 2025-01)뿐입니다. 한국 선수 기록은 없습니다([[today]] 집계).",
+   "같은 S 시리즈 작은 크기 <a href='/gear/zowie-s2/'>S2</a>는 전체 [[AC:ZOWIE S2]]명으로 S1보다 많이 쓰였고, 가볍게 바꾼 <a href='/gear/zowie-s2-c/'>S2-C</a>는 전체 [[AC:ZOWIE S2-C]]명입니다."
+  ],
+  "skip": [
+   "왼손잡이라면: 옆 버튼이 왼쪽에만 있어 원이스포츠도 왼손용으로는 맞지 않다고 했습니다.",
+   "휠을 자주 굴린다면: 16단 휠이 리뷰의 첫 번째 단점입니다.",
+   "80g 아래 가벼운 마우스를 원하면: 공식 87g(케이블 제외)입니다. 같은 S 시리즈를 가볍게 만든 <a href='/gear/zowie-s2-c/'>S2-C</a>는 작은 크기입니다.",
+   "선이 없는 마우스를 원하면: 고무 케이블 유선뿐입니다."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 유럽",
+    "title": "ZOWIE S1 Mouse for Esports",
+    "url": "https://zowie.benq.eu/en-eu/mouse/s1.html",
+    "date": "2026-12-30 확인"
+   },
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 호주",
+    "title": "ZOWIE S1 Mouse for Esports",
+    "url": "https://zowie.benq.com/en-au/mouse/s1.html",
+    "date": "2026-12-30 확인"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Zowie Divina S Series Review",
+    "url": "https://techpowerup.com/review/zowie-divina-s-series/single-page.html",
+    "date": "날짜 표시 없음, 2026-12-30 확인"
+   },
+   {
+    "outlet": "ONE Esports",
+    "title": "Review: The BenQ Zowie S1 and S2 offer amazing new shapes and updated sensors",
+    "url": "https://www.oneesports.gg/gaming/review-the-benq-zowie-s1-and-s2-offer-amazing-new-shapes-and-updated-sensors/",
+    "date": "2019-08-20"
+   }
+  ],
+  "noshop": "쿠팡 공식 상품 조회(2026-12-25)에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 맨 위는 다른 모양의 무선 마우스 EC3-DW). 조위 유럽 페이지의 판매 상태도 분명하지 않아, 사려면 판매처 상품명이 'S1'인지 먼저 확인하세요."
+ },
+ "zowie-ec1": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "이 페이지는 판(A·B·C) 표시 없이 'EC1'로 적힌 기록입니다. 조위 호주 공식 페이지의 판 표에는 <b>EC1</b>(고무 케이블·일반 무게·16단 휠), <b>EC1-C</b>(패러코드·가볍게·24단 휠), <b>EC1-B</b>(고무·16단·SPEEDY SKATEZ 발) 세 가지가 있고, 셋 다 큰(L) 크기·3360 센서입니다. 유럽 공식 페이지에는 EC1 하나만 있습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "공식 사양: <b>오른손 전용 비대칭</b> 모양, 무게 97g(케이블 제외, 중간 크기 EC2는 90g), DPI 400/800/1600/3200, 보고율 125/500/1000Hz, 버튼 5개, 케이블 2m입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "원이스포츠(2020-06-20, James Lu)는 판 표시 없는 EC1·EC2가 EC1-B·EC2-B 뒤를 잇는 판이고, 앞뒤의 큰 발 두 개는 EC-A에서 가져왔다고 설명했습니다. EC1 크기는 레이저 데스애더·글로리어스 모델 D와 비슷하고, 'EC1과 EC2의 차이는 크기와 무게뿐'이라고 했습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "같은 리뷰는 '지금도 가장 편한 모양 중 하나'라고 평했지만, 휠은 단단하고 시끄러워 '웹 서핑에는 꽤 별로'라고 했습니다. 어느 크기를 살지 모르겠다면 <b>대부분에게는 EC2가 낫다</b>는 조언도 붙였습니다.",
+    [
+     3
+    ]
+   ],
+   [
+    "앞 판 EC1-B의 크기는 테크파워업 표 기준 길이 128·폭 69(쥐는 곳 64)·높이 43mm이고, 무게 94g·케이블 1.8m로 적혀 있습니다. 지금 공식 EC1 사양(97g·2m)과 숫자가 달라, 판에 따라 무게와 케이블이 다를 수 있습니다.",
+    [
+     4,
+     1
+    ]
+   ]
+  ],
+  "record": [
+   "판 표시 없는 EC1 기록은 전체 [[AC]]명이고 CS가 [[AGC:cs]]명으로 대부분입니다. 2021년 [[YC:2021]]명이 가장 많았고, [[since]] 이후는 [[C]]명(크로스파이어 Jinx, 2025-03)입니다. 한국 선수 기록은 없습니다([[today]] 집계).",
+   "판을 나눠 보면 EC1-A [[AC:ZOWIE EC1-A]]명, EC1-B [[AC:ZOWIE EC1-B]]명, <a href='/gear/zowie-ec1-c/'>EC1-C</a> [[AC:ZOWIE EC1-C]]명, 무선 <a href='/gear/zowie-ec1-cw/'>EC1-CW</a> [[AC:ZOWIE EC1-CW]]명이고, 이름이 EC1로 시작하는 기록을 모두 합치면 [[AC:~^zowieec1]]명입니다. [[since]] 이후 EC1 계열은 [[C:~^zowieec1]]명, 중간 크기 <a href='/gear/zowie-ec2/'>EC2</a> 계열은 [[C:~^zowieec2]]명입니다."
+  ],
+  "skip": [
+   "손이 작거나 중간이라면: 원이스포츠도 크기를 모르겠으면 EC2를 권했습니다. EC1은 데스애더급 큰 크기입니다.",
+   "왼손잡이라면: 오른손 전용 모양입니다.",
+   "휠로 문서·웹을 자주 굴린다면: 리뷰가 휠을 가장 큰 단점으로 꼽았습니다. 24단 휠로 바뀐 판은 <a href='/gear/zowie-ec1-c/'>EC1-C</a>입니다.",
+   "선 없이 쓰고 싶다면: 같은 모양 무선판 <a href='/gear/zowie-ec1-cw/'>EC1-CW</a>를 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 호주",
+    "title": "ZOWIE EC1 Mouse for Esports",
+    "url": "https://zowie.benq.com/en-au/mouse/ec1.html",
+    "date": "2026-12-30 확인"
+   },
+   {
+    "outlet": "ZOWIE(벤큐) 공식, 유럽",
+    "title": "ZOWIE EC1 Mouse for Esports",
+    "url": "https://zowie.benq.eu/en-eu/mouse/ec1.html",
+    "date": "2026-12-30 확인"
+   },
+   {
+    "outlet": "ONE Esports",
+    "title": "BenQ Zowie EC1 and EC2 Review: BenQ finally gets everything right",
+    "url": "https://www.oneesports.gg/gaming/benq-zowie-ec1-and-ec2-review-benq-finally-gets-everything-right/",
+    "date": "2020-06-20"
+   },
+   {
+    "outlet": "TechPowerUp",
+    "title": "Zowie EC-B Series Review",
+    "url": "https://techpowerup.com/review/zowie-ec-b-series/single-page.html",
+    "date": "날짜 표시 없음, 2026-12-30 확인"
+   }
+  ],
+  "noshop": "쿠팡 공식 상품 조회(2026-12-24)에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 맨 위는 중간 크기 무선판 EC2-DW). 같은 모양의 다른 판은 아래 '이런 분은 안 사도 됩니다'의 링크에서 볼 수 있습니다."
+ },
+ "zowie-xl2546s": {
+  "checked": "2026-12-30",
+  "succ": "ZOWIE XL2546K",
+  "facts": [
+   [
+    "조위는 2020년 4월 8일 XL2546S를 <b>XL2546의 업데이트판</b>으로 발표했습니다. 발표글 기준 기능은 XL2546과 같고, 잔상 감소 기능이 DyAc에서 <b>DyAc⁺</b>로 바뀐 것만 다릅니다. 효과를 보려면 PC가 240fps 넘게 꾸준히 내야 한다고 적었습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "B&H 판매 페이지 사양: 24.5인치 TN, 1920×1080, 240Hz, 밝기 320니트, 명암비 1,000:1, HDR 없음, DVI-DL·HDMI·DisplayPort 입력, USB 3.0 허브, 높이·기울기·좌우 회전·세로 회전 조절, VESA 100mm입니다. 구성품에 S 스위치와 양옆 가림판이 들어 있습니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "응답 속도는 출처끼리 다릅니다. B&H는 0.5ms로 적었지만, 조위 고객지원 FAQ는 XL2546S·XL2546K의 응답 속도를 공식으로 공개하지 않으며 판매처의 0.5ms 같은 숫자는 벤큐의 주장이 아니라고 설명합니다. 같은 FAQ는 DyAc⁺가 DyAc를 바탕으로 패널을 다듬어 반응이 조금 빠른 것이라고 했고, <b>DyAc와 적응형 동기화(프리싱크)는 함께 켤 수 없다</b>고 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "윅프텍(2020-04-17)은 권장 그래픽 카드를 GTX 980·RX 480 이상으로 소개했고, 발표 때는 값과 출시 일정이 나오지 않았다고 적었습니다. 지금 B&H에는 '더 이상 판매하지 않음(No Longer Available)'으로 나와, 새 제품으로 사기는 어렵습니다(2026-12-30 확인).",
+    [
+     4,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "XL2546S로 적힌 기록은 전체 [[AC]]명이고, 그중 발로란트가 [[AGC:val]]명으로 CS([[AGC:cs]]명)보다 많습니다. 2020년 [[YC:2020]]명이 가장 많았고 [[since]] 이후는 [[C]]명(발로란트 Jade, 2025-12)입니다. 한국 선수 기록은 [[KAC]]명(발로란트 Rb·Moves·Moothie·JoxJo, 2021-12~2023-03)입니다([[today]] 집계).",
+   "같은 24.5인치 240Hz 줄에서 원판 <a href='/gear/zowie-xl2546/'>XL2546</a>은 전체 [[AC:ZOWIE XL2546]]명, 후속 <a href='/gear/zowie-xl2546k/'>XL2546K</a>는 전체 [[AC:ZOWIE XL2546K]]명이고, [[since]] 이후로는 XL2546K가 [[C:ZOWIE XL2546K]]명으로 S판([[C]]명)보다 훨씬 많습니다."
+  ],
+  "skip": [
+   "지금 새로 산다면: 판매처에서 판매가 끝난 판입니다. 같은 24.5인치 240Hz 후속은 <a href='/gear/zowie-xl2546k/'>XL2546K</a>입니다.",
+   "잔상 감소와 가변 주사율(프리싱크)을 동시에 쓰고 싶다면: 조위 FAQ 기준 둘은 함께 켤 수 없습니다.",
+   "240fps를 꾸준히 못 내는 PC라면: 조위 발표글이 DyAc⁺ 효과의 조건으로 240fps 이상을 들었습니다.",
+   "240Hz보다 높은 주사율을 원하면: 최근 기록이 많은 <a href='/gear/zowie-xl2566k/'>XL2566K</a>(360Hz)와 비교해 보세요."
+  ],
+  "src": [
+   {
+    "outlet": "ZOWIE(벤큐) 유럽 뉴스",
+    "title": "BenQ announces the ZOWIE XL2546S monitor",
+    "url": "https://zowie.benq.eu/en-uk/news/2020/benq-announces-the-zowie-xl2546s-monitor.html",
+    "date": "2020-04-08"
+   },
+   {
+    "outlet": "B&H Photo",
+    "title": "BenQ ZOWIE XL2546S 24.5\" 16:9 240 Hz TN Gaming Monitor",
+    "url": "https://www.bhphotovideo.com/c/product/1559356-REG/benq_zowie_xl2546s_zowie_240hz_dyac_24_5.html",
+    "date": "2026-12-30 열람"
+   },
+   {
+    "outlet": "ZOWIE(벤큐) 고객지원, 필리핀",
+    "title": "XL2546S FAQ",
+    "url": "https://zowie.benq.com/en-ph/support/products/monitor/xl2546s/faq.html",
+    "date": "2026-12-30 확인"
+   },
+   {
+    "outlet": "Wccftech",
+    "title": "BenQ Has Announced the Zowie XL2546S Monitor",
+    "url": "https://wccftech.com/benq-has-announced-the-zowie-xl2546s-monitor/",
+    "date": "2020-04-17"
+   }
+  ]
  }
 }
