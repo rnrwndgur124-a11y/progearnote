@@ -12529,5 +12529,119 @@
     "date": "날짜 표시 없음(2026-11-21 성적까지 표시)"
    }
   ]
+ },
+ "counterstrike:j0w": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "요나탄 스페로토(Jonatan Sperotto)는 <b>브라질</b> 선수입니다. 프로세팅스·setup.gg·EGamersWorld 세 곳 모두 생일을 1999년 12월 27일로 적었습니다. 역할은 출처마다 다릅니다 — EGamersWorld는 <b>IGL(오더)</b>, 프로세팅스와 setup.gg는 '라이플러'로 적었고, 우리 기록(리퀴피디아)도 IGL입니다.",
+    [
+     1,
+     2,
+     4
+    ]
+   ],
+   [
+    "가장 오래 뛴 팀은 <b>Yawara E-Sports</b>입니다. 기간은 두 곳이 다릅니다 — 엔시게임 2023-08-31~2026-10-25, EGamersWorld 2023-05-29~2026-10-26. 그 뒤 소속은 두 곳 모두 'ex-Yawara'로 적었고 시작일은 엔시게임 2026-11-01, EGamersWorld 2026-10-26입니다. 프로세팅스(2026-11-12 갱신)는 아직 'Yawara'로 적었습니다. EGamersWorld는 그 앞에 SWS 아카데미(2022-02)·SECRET·블랙 펄·플로리파 스타즈를 거쳤다고 적었습니다.",
+    [
+     3,
+     4,
+     1
+    ]
+   ],
+   [
+    "Yawara 시절 가장 큰 성적은 2026-05-30 <b>오디세이 컵 브라질 2026 우승</b>입니다(엔시게임·EGamersWorld 같음, EGamersWorld 상금 21,837.94달러). 그 밖에 엔시게임은 게이머스 클럽 리가 세리A 2024년 10월 우승·2025년 2월 2위를, EGamersWorld는 CCT 남미 2026 시리즈 #7 3~4위(2026-10-25)와 ESL 챌린저 리그 시즌 52 남미 컵들을 적었습니다. EGamersWorld의 상금 합계 표시(7,528달러)는 같은 페이지 대회별 상금을 더한 값과 맞지 않아 옮기지 않습니다.",
+    [
+     3,
+     4
+    ]
+   ],
+   [
+    "장비는 출처끼리 같습니다. 우리 기록(리퀴피디아 2026-05-10)과 프로세팅스·EGamersWorld 모두 LAMZU Paro Aurora·ZOWIE G-SR-SE·XL2566K(360Hz)·로지텍 G Pro X TKL RAPID·하이퍼엑스 Cloud III입니다. 프로세팅스는 다섯 부위 모두 '2026년 6월 6일부터'로 적었고 패드 색을 루즈(Rouge)로 밝혔습니다.",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "take": [
+   "감도는 800 DPI × 1.1, <b>eDPI 880</b>으로 우리 기록·프로세팅스·EGamersWorld가 같습니다. 2025년 이후 CS2 감도 기록 [[E:n:f2025]]명의 중앙값은 eDPI [[E:med:f2025]]이고, 880보다 높은 사람은 [[E:fast:f2025:880]]명([[E:fastpct:f2025:880]]%)입니다. 같은 800 DPI를 쓰는 사람은 [[E:dpi:f2025:800]]명, 400 DPI는 [[E:dpi:f2025:400]]명입니다.",
+   "마우스 Paro Aurora는 최근 2년 CS2 기록에서 Paro를 쓰는 사람이 [[X:p:mouse:cs:r:paro]]명뿐인 드문 선택입니다. 반면 패드 G-SR-SE([[X:p:pad:cs:r:g-sr-se]]명)와 모니터 XL2566K는 흔한 조합이라, 따라 해 본다면 마우스는 손 모양에 맞는지 먼저 보고 패드·감도부터 맞추는 편이 무난합니다.",
+   "화면은 1280×960(4:3 늘이기)로 프로세팅스와 EGamersWorld가 같게 적었습니다. 2025년 이후 해상도가 적힌 CS2 기록 [[R:n:f2025]]명 중 [[R:res:f2025:1280x960]]명이 같은 해상도입니다(늘이기 여부는 따로 세지 않았습니다)."
+  ],
+  "src": [
+   {
+    "outlet": "ProSettings",
+    "title": "j0w CS2 Settings",
+    "url": "https://prosettings.net/players/j0w/",
+    "date": "2026-11-12 갱신"
+   },
+   {
+    "outlet": "setup.gg",
+    "title": "j0w",
+    "url": "https://www.setup.gg/player/j0w/",
+    "date": "2026-06-13 갱신"
+   },
+   {
+    "outlet": "Ensigame",
+    "title": "j0w Jonatan Sperotto",
+    "url": "https://ensigame.com/players/cs-2/j0w",
+    "date": "날짜 표시 없음(2026-12-30 확인)"
+   },
+   {
+    "outlet": "EGamersWorld",
+    "title": "j0w (Jonatan Sperotto)",
+    "url": "https://egamersworld.com/cs2/players/j0w-56gsXS778b",
+    "date": "날짜 표시 없음(2026-10-25 성적까지 표시)"
+   }
+  ]
+ },
+ "counterstrike:freeze": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "루카스 헤그만(Lukas Hegmann)은 <b>독일</b> 선수입니다. 우리 기록(리퀴피디아)은 역할을 IGL(오더)로 적었고, 이번에 연 두 출처에는 역할 표시가 없습니다. 생일은 어느 출처에서도 확인하지 못했습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "엔시게임 팀 이력: PENTA Sports(2021-01-12~05-03) → REZIST(2021-09-27~11-13) → <b>ALTERNATE aTTaX</b>(2022-01-17~2025-01-15) → Reveal(2025-01-15~11-01) → BIG Academy(2025-07-02~09-17) → BIG(2025-10-14~2026-01-09) → Team AceZone(2026-03-05~). 지금 소속은 출처마다 다릅니다 — 엔시게임 'Team AceZone', 우리 기록 'Nordic Partners Gaming', 날짜 없는 swap.gg 저장본은 'ALTERNATE aTTaX'입니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "엔시게임 성적표의 <b>우승</b>: 2021 Kayzr 리그 가을(REZIST), 2023 ESL 마이스터샤프트 가을·2024 DACH 마스터스 시즌 1 파이널·2024 CCT 시즌 2 유럽 시리즈 #9(ALTERNATE aTTaX), 2025-11-09 첸나이 이스포츠 글로벌 챔피언십·2025-12-14 CCT 시즌 3 유럽 시리즈 #12(BIG). 짧았던 BIG 시절(약 3개월)에 우승 2번·드림핵 녹아웃 애틀랜타 2위가 몰려 있습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "장비·감도는 우리 기록(리퀴피디아 2026-03-05)과 swap.gg 저장본이 같습니다 — 로지텍 G PRO X SUPERLIGHT(검정), 400 DPI × 1.45 = eDPI 580, 1280×960(4:3 늘이기). 프로세팅스 페이지는 이번에 열지 못해 비교하지 못했습니다.",
+    [
+     2
+    ]
+   ]
+  ],
+  "take": [
+   "eDPI 580(한 바퀴 약 72cm)은 CS2 기준으로 느린 편입니다. 2025년 이후 CS2 감도 기록 [[E:n:f2025]]명의 중앙값은 eDPI [[E:med:f2025]]이고, 580보다 낮은 사람은 [[E:slow:f2025:580]]명([[E:slowpct:f2025:580]]%)입니다.",
+   "헤드셋 AceZone A-Spire Wireless는 최근 2년 CS2 기록에서 AceZone 제품을 쓰는 사람이 [[X:p:headset:cs:r:acezone]]명입니다. 우리 장비 기록 날짜(2026-03-05)가 엔시게임의 Team AceZone 합류일과 같은 날이라, 헤드셋은 팀 후원과 함께 바뀌었을 수 있습니다(확인된 사실은 아닙니다). 같은 기간 키보드 우팅 60HE+는 [[X:p:keyboard:cs:r:60he\\+]]명, 패드 G-SR III는 [[X:p:pad:cs:r:g-sr iii]]명이 씁니다."
+  ],
+  "src": [
+   {
+    "outlet": "Ensigame",
+    "title": "FreeZe Lukas Hegmann",
+    "url": "https://ensigame.com/players/cs-2/lukas-freeze-hegmann",
+    "date": "날짜 표시 없음(2026-12-30 확인, 2025-12-14 성적까지 표시)"
+   },
+   {
+    "outlet": "swap.gg",
+    "title": "FreeZe Stats, Settings, Achievements & Career",
+    "url": "https://swap.gg/wiki/player/freeze",
+    "date": "날짜 표시 없음(저장 시점 미상)"
+   }
+  ]
  }
 }
