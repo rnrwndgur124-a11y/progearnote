@@ -382,11 +382,24 @@ def index_worthy(p):
 THIN_PROD = set()
 # 2026-12-23 11시: 방문은 있지만 기록이 오래된 1건뿐이고 확인된 출처를 찾지 못해 보강할 수 없는 선수 페이지(753자) → 페이지는 두고 noindex,follow(두 AI 조건부 동의). 출처가 생기면 여기서 빼고 player_facts.json 으로 보강.
 PLAYER_THIN = {'/osu/reol/'}
+VARIANT_HUB = {'artisan-hien-xsoft': ('artisan-hien',), 'artisan-hien-mid': ('artisan-hien',), 'artisan-fx-hien-soft': ('artisan-hien',),
+               'artisan-zero-mid': ('artisan-zero',), 'artisan-ninja-fx': ('artisan-zero', 'artisan-hien')}
+def variant_note(x):
+    hubs = VARIANT_HUB.get(x['slug'])
+    if not hubs or prod_index_worthy(x): return ''
+    nm = {'artisan-hien': '아티산 히엔', 'artisan-zero': '아티산 제로'}
+    links = '·'.join(f"<a href='{ROOT}gear/{h}/#hard'>{nm[h]} 단단함·세대별 프로 기록</a>" for h in hubs)
+    return (f"<p class='note' style='margin:0 0 14px'>이 표기({esc(x['name'])})로 적힌 최근 2년 프로 기록은 몇 건뿐이라, 단단함(XSOFT·SOFT·MID)과 FX 세대를 한 표로 나란히 센 "
+            f"{links}에서 함께 보는 편이 정확합니다. 이 페이지는 검색에 따로 올리지 않고, 기록 목록만 남겨 둡니다.</p>")
+
 def prod_index_worthy(x):
     if not AD_SAFE: return True
     if x['slug'] in THIN_PROD: return False
     if f"{ROOT}gear/{x['slug']}/" in GA_VISITED: return True
     if x['slug'] in PRODUCT_FACTS: return True
+    # 2026-12-29 12시(두 AI 토론 합의): 단단함 표기만 다른 아티산 변형 중 방문·서치콘솔 노출이 없고 최근 2년 기록이 3명 이하인 것은
+    # 대표 페이지의 '단단함·세대별 프로 기록' 표(#hard)에서 함께 본다 → noindex,follow, 페이지 맨 위에 대표 페이지 안내(variant_note)
+    if x['slug'] in VARIANT_HUB and f"{ROOT}gear/{x['slug']}/" not in GSC_KEEP and sum(q['date'] >= _months_ago(24) for q in x['users']) <= 3: return False
     # 3차(2026-12-23): 최근 2년 안에 확인된 프로가 2명 이상 쓰는 제품만 색인(옛날 제품의 같은 틀 페이지 제외)
     return len(x['users']) >= 6 and sum(q['date'] >= _months_ago(24) for q in x['users']) >= 2
 
@@ -2137,6 +2150,8 @@ def product_page(x, pages_set, all_ps):
     if prod_index_worthy(x) and path not in GA_VISITED and _body_chars('<body>' + body + '</body>') < 900: THIN_PROD.add(x['slug'])   # 내용이 얇은 제품은 색인에서 뺀다
     if not prod_index_worthy(x):   # 색인에서 뺀 제품 페이지에는 구매 버튼을 두지 않는다(두 AI 공통 지적)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
+        _vn = variant_note(x)
+        if _vn: body = re.sub(r'(<main[^>]*>)', lambda m: m.group(1) + _vn, body, count=1) if '<main' in body else _vn + body
     write(path, shell(title, desc, path, body, ld=[crumbs_ld([(SITE, ROOT), (f"프로 {l} 순위", f"{ROOT}best/{k}/"), (nm, path)])], keywords=keys, noindex=not prod_index_worthy(x)))
     return path
 
