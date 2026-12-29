@@ -304,7 +304,9 @@ def pages(shell, write, root, origin):
         if not lowsec and _st and all(k in _gs for k, _ in _st):
             lowsec = (f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>처음 꾸린다면 이 순서로</h2><p>예산을 정하고 마이크 → 조명 → 카메라 순으로 보세요 · 각 글에 실제 판매가와 고르는 기준이 있어요</p></div></div><div class='fcards'>"
                       + ''.join(f"<a class='fcard' href='{root}pro/{fd}/{k}/' style='--fc:{fc}'><i>{t}</i><b>{esc(_gs[k]['title'].split(' — ')[0])}</b><span>{esc(_gs[k]['title'].split(' — ')[-1])}</span></a>" for k, t in _st) + "</div></section>")
-        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{krsec}{lowsec or gsec}"
+        # 2026-12-29 17:30: 이 사람들 자료를 모아 센 리포트(tools/report_streamer.py)로 가는 길
+        _rep = (f"<p class='mut'>📊 모아서 보면: <a href='{root}report/korean-streamer-gear-vs-pro/'>한국 스트리머 39명 장비 집계 — PC 스트리머 넷 중 셋은 이어폰, 프로 기록과 다른 점</a></p>") if fd == 'streamer' else ''
+        body = (f"<main class='wrap' style='padding-top:28px'>{tabs(fd)}<h1>{esc(f['title'])}</h1><p class='lead'>{esc(f['intro'])}</p>{_rep}{krsec}{lowsec or gsec}"
                 f"<section class='sec' style='padding-top:6px'><div class='sec-h'><div><h2>인물별로 보기</h2><p>국내 먼저, 해외는 그 아래</p></div></div>{people}</section>"
                 f"<section class='sec'><div class='sec-h'><div><h2>{'해외에서 쓰는 것' if krsec else '전체 물건'}</h2><p>{'해외 유튜버·개발자가 밝힌 물건' if krsec else '국내 먼저'} · 가격이 확인된 것은 낮은 순</p></div></div><div class='pgrid'>{allc}</div></section>{gsec if lowsec else ''}<section class='sec'>{NOTICE}</section></main>")
         # 목록 한 쪽에 구매 버튼이 100개 넘게 몰리던 것(스트리머 156개) → 앞쪽 40개만. 나머지는 사람 페이지에서 출처와 함께 본다(2026-12-23)

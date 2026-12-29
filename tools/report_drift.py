@@ -218,6 +218,11 @@ def shure_iem():   # 12-17 배그 모바일 글: 헤드셋·이어폰 기록, �
                 sh += 1; s215 += '215' in s
     return n, sh, s215
 
+def streamer():   # 12-29 17:30 한국 스트리머 vs 프로: 2025년 이후 프로 헤드셋 칸·이어폰 비율 15% 미만(본문 '몇 배'), 한국 프로 마우스 레이저+로지텍 비율, 조위 모니터 비율
+    M = _mod('streamer'); o = M.pro_side()
+    a, k = o['all'], o['kr']
+    return a['hs'], a['iem_pct'] < 15, a['kb'], k['people'], a['zowie_pct'] < 55
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -290,6 +295,11 @@ CHECKS = [
     ('pubg-mobile-pro-phone-earphone-settings', '헤드셋·이어폰 기록', 6025, lambda: shure_iem()[0], 'n'),
     ('pubg-mobile-pro-phone-earphone-settings', '슈어 이어폰', 56, lambda: shure_iem()[1], 'n'),
     ('pubg-mobile-pro-phone-earphone-settings', '그중 215 계열', 45, lambda: shure_iem()[2], 'n'),
+    ('korean-streamer-gear-vs-pro', '2025년 이후 프로 헤드셋 칸', 802, lambda: streamer()[0], 'n'),
+    ('korean-streamer-gear-vs-pro', '프로 이어폰 15% 미만(스트리머 77%의 몇 분의 1)', True, lambda: streamer()[1], 'eq'),
+    ('korean-streamer-gear-vs-pro', '2025년 이후 프로 키보드 기록', 889, lambda: streamer()[2], 'n'),
+    ('korean-streamer-gear-vs-pro', '2025년 이후 한국 프로', 32, lambda: streamer()[3], 'n'),
+    ('korean-streamer-gear-vs-pro', '프로 조위 모니터 스트리머(62%)보다 낮음', True, lambda: streamer()[4], 'eq'),
 ]
 
 bad = 0
