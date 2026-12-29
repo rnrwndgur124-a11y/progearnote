@@ -16963,5 +16963,212 @@
     "date": "2020-04-17"
    }
   ]
+ },
+ "zowie-xl2430": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "조위(벤큐)의 <b>24인치 144Hz TN</b> 모니터입니다. 네덜란드 판매처 쿨블루 사양표 기준 1920×1080, 응답 속도 1ms, 밝기 350니트, 명암비 1,000:1, 색은 8비트 미만(1,700만 색 미만), 무게 7kg이고, 장점 목록에 높이·기울기·좌우 회전·세로 회전이 모두 되고 받침대의 둥근 조작판(S 스위치)에 설정을 저장할 수 있다는 점을 꼽았습니다. 쿨블루가 적은 단점은 HDMI 케이블과 스피커가 없다는 것입니다.",
+    [
+     2
+    ]
+   ],
+   [
+    "입력 단자는 출처끼리 다릅니다. 모니터너즈는 DVI-DL·HDMI 2개·DisplayPort 1.2를, 쿨블루는 HDMI 1.4 2개·DisplayPort 1.2·VGA와 USB 3.0 3개를 적었습니다(쿨블루 구성품에는 DVI 케이블이 들어 있습니다).",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "모니터너즈 리뷰는 잔상 감소(백라이트 깜빡임 방식)를 켜면 밝기가 <b>약 120니트</b>로 떨어진다고 했고, 블랙 이퀄라이저·컬러 바이브런스(기본 10)·깜빡임 없는 밝기 조절·블루라이트 필터·먼지 덮개를 소개했습니다. 결론은 권장가 399달러로 비싼 편이지만 장비를 진지하게 갖춘다면 '꼭 살 만하다'입니다. 단점으로는 빠른 게임에서 잔상이 조금 보이고, 공장 기본 설정의 색 정확도가 많이 부족하며, 프리싱크 인증이 없고, 입문자에게는 권하지 않는다고 적었습니다. 같은 글 안에서 측정 응답 속도가 '약 3ms'와 '평균 10ms'로 다르게 나와 이 숫자는 쓰지 않았습니다.",
+    [
+     1
+    ]
+   ],
+   [
+    "이름 끝에 T가 붙은 <b>XL2430T</b>는 톰스하드웨어(2015-01-12, Christian Eberle)가 따로 리뷰해 '프리미엄 게이밍 모니터를 프리미엄보다 낮은 값에'라고 평했고, 400달러 미만으로 소개했습니다. 읽은 네 글 어디에도 두 이름의 차이 설명은 없어, 여기서는 기록을 합치지 않고 따로 셉니다. 쿨블루 상품 페이지는 XL2430을 '다시 판매하지 않음(Never available again)'으로 표시합니다.",
+    [
+     3,
+     2
+    ]
+   ]
+  ],
+  "record": [
+   "XL2430으로 적힌 기록은 전체 [[AC]]명입니다. CS [[AGC:cs]]명·레인보우식스 [[AGC:r6]]명·배그 [[AGC:pubg]]명으로 한 게임에 몰리지 않았고, 2019년 [[YC:2019]]명·2020년 [[YC:2020]]명이 가장 많습니다. [[since]] 이후 확인은 [[C]]명입니다. 한국 선수 기록은 [[KAC]]명(오버워치 Glister 2020-07, 레인보우식스 JungGoon 2021-08)입니다([[today]] 집계).",
+   "'BenQ XL2430T'로 따로 적힌 기록은 전체 [[AC:BenQ XL2430T]]명입니다(<a href='/gear/benq-xl2430t/'>XL2430T</a>). 같은 조위 24인치대에서 기록이 많은 모델은 144Hz <a href='/gear/zowie-xl2411p/'>XL2411P</a>(전체 [[AC:ZOWIE XL2411P]]명)와 240Hz <a href='/gear/zowie-xl2546k/'>XL2546K</a>([[since]] 이후 [[C:ZOWIE XL2546K]]명)입니다."
+  ],
+  "skip": [
+   "새 제품으로 사려면: 쿨블루는 판매가 끝난 상품으로 표시합니다. 같은 144Hz 24인치는 <a href='/gear/zowie-xl2411p/'>XL2411P</a> 페이지를 보세요.",
+   "가변 주사율(프리싱크)이 필요하면: 모니터너즈 기준 인증이 없습니다.",
+   "잔상 감소를 밝은 화면에서 쓰고 싶다면: 켜면 약 120니트로 어두워진다고 모니터너즈가 적었습니다.",
+   "공장 설정 그대로 정확한 색을 원하면: 모니터너즈가 꼽은 큰 단점입니다."
+  ],
+  "src": [
+   {
+    "outlet": "MonitorNerds",
+    "title": "BenQ Zowie XL2430 Review",
+    "url": "https://monitornerds.com/benq-zowie-xl2430-review/",
+    "date": "날짜 표시 없음, 2026-12-30 확인"
+   },
+   {
+    "outlet": "Coolblue(네덜란드 판매처)",
+    "title": "BenQ ZOWIE XL2430",
+    "url": "https://www.coolblue.nl/en/product/730005/benq-zowie-xl2430.html",
+    "date": "2026-12-30 열람, 저장본 2026-10-25"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "BenQ XL2430T 24-Inch 144Hz Gaming Monitor Review",
+    "url": "https://www.tomshardware.com/reviews/xl2430t-144hz-gaming-monitor,4006.html",
+    "date": "2015-01-12"
+   }
+  ],
+  "noshop": "쿠팡 공식 상품 조회(2026-12-25)에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 맨 위는 다른 모델). 네덜란드 판매처 쿨블루도 판매가 끝난 상품으로 표시합니다."
+ },
+ "steelseries-6gv2": {
+  "checked": "2026-12-30",
+  "succ": "SteelSeries Apex M500",
+  "facts": [
+   [
+    "스틸시리즈 7G에서 손목 받침대·USB/오디오 허브·케이블 피복을 뺀 <b>조금 줄인 판</b>입니다(킷구루, 2011-06-20, Henry Butt). 킷구루가 리뷰한 판은 체리 MX 흑축이고, 데스크토리 위키는 2011년 말 빨간 보강판을 쓴 MX 적축 판이 나왔다고 적었습니다. 백라이트가 없고, 윈도 키 자리에 스틸시리즈 기능 키가 있어 F1~F6의 미디어 기능을 이 키와 함께 누릅니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "배열이 표준과 다릅니다. 엔터가 크고 오른쪽 시프트가 짧아 그 옆에 | 키가 옵니다(PC월드·데스크토리). 데스크토리 위키 기준 무게는 1,200g이고, 동시 입력은 <b>PS/2로 연결하면 제한 없음(NKRO), USB로는 6키</b>이며 변환 젠더가 들어 있습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "평가는 시기에 따라 갈립니다. 킷구루는 영국 값 55파운드 남짓에 '드디어 비싸지 않은 기계식 키보드'라고 했고, 장점으로 '핵전쟁도 버틸 만큼 튼튼함'과 군더더기 없는 디자인을, 단점으로 전용 미디어 버튼과 매크로가 없다는 점을 들었습니다. PC월드(2014-03-20, Hayden Dingman)는 100달러 값을 기준으로 '벽돌집처럼 튼튼하지만 값에 걸맞은 성능·기능은 없다'고 했고, 기능이 거의 없고 고무 케이블이 싸 보여 닳을까 걱정되며 높이 다리도 없다고 적었습니다.",
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    "톰스하드웨어 뉴스(2016-04-11, Seth Colaner)에 따르면 스틸시리즈는 <a href='/gear/steelseries-apex-m500/'>Apex M500</a>을 6Gv2의 <b>후속</b>으로 소개했습니다. 값은 같은 100달러, 둘 다 MX 적축(6Gv2는 흑축 선택도 있음)이고, M500에는 파란 키별 LED가 들어갔습니다. 6Gv2 단종을 밝힌 공식 문장은 읽은 글에 없습니다.",
+    [
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "6Gv2로 적힌 기록은 전체 [[AC]]명이고 CS가 [[AGC:cs]]명으로 가장 많으며 오버워치 [[AGC:ow]]명·퀘이크 [[AGC:qk]]명이 뒤를 잇습니다. 2017년 [[YC:2017]]명·2020년 [[YC:2020]]명에 몰렸고, [[since]] 이후 확인은 [[C]]명(워크래프트 3 ReiGn, 2025-11)입니다. 한국 선수 기록 [[KAC]]명은 모두 CS(rindA·Timon, 2017-03)입니다([[today]] 집계).",
+   "후속으로 소개된 <a href='/gear/steelseries-apex-m500/'>Apex M500</a>은 전체 [[AC:SteelSeries Apex M500]]명입니다."
+  ],
+  "skip": [
+   "조명이 있는 키보드를 원하면: 백라이트가 없습니다. 후속 Apex M500은 파란 키별 LED가 있습니다.",
+   "USB로 연결해 동시 입력 제한 없이 쓰려면: 데스크토리 위키 기준 USB 연결은 6키까지입니다.",
+   "표준 배열 키캡으로 바꿔 끼우려면: 큰 엔터·짧은 오른쪽 시프트라 표준 배열과 다릅니다.",
+   "매크로·전용 미디어 키가 필요하면: 둘 다 없다는 것이 킷구루·PC월드의 공통 단점입니다."
+  ],
+  "src": [
+   {
+    "outlet": "PCWorld",
+    "title": "SteelSeries 6Gv2 review: A durable but ultimately boring mechanical gaming keyboard",
+    "url": "https://www.pcworld.com/article/2110101/steelseries-6gv2-review-a-durable-but-ultimately-boring-mechanical-gaming-keyboard.html",
+    "date": "2014-03-20"
+   },
+   {
+    "outlet": "KitGuru",
+    "title": "SteelSeries 6G V2 Mechanical Gaming Keyboard Review",
+    "url": "https://www.kitguru.net/peripherals/henry-butt/steelseries-6g-v2-mechanical-gaming-keyboard-review/",
+    "date": "2011-06-20"
+   },
+   {
+    "outlet": "Deskthority 위키",
+    "title": "SteelSeries 6GV2",
+    "url": "https://deskthority.net/wiki/SteelSeries_6GV2",
+    "date": "2024-04-08 수정판, 2026-12-30 확인"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "title": "SteelSeries Apex M500 Successor To 6Gv2",
+    "url": "https://www.tomshardware.com/news/steelseries-apex-m500-keyboard-available,31584.html",
+    "date": "2016-04-11"
+   }
+  ],
+  "noshop": "쿠팡 공식 상품 조회(2026-12-24)에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 맨 위는 마우스). 후속으로 소개된 Apex M500 페이지를 참고하세요."
+ },
+ "hyperx-cloud-revolver": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "하이퍼엑스 <a href='/gear/hyperx-cloud-ii/'>Cloud II</a>의 윗급으로 나온 유선 헤드셋입니다(트러스티드리뷰는 'Cloud II의 속편'). 50mm 드라이버(테크레이더는 '비스듬히 단 50mm'), 강철 띠 두 줄 아래 머리에 맞춰 저절로 늘어나는 머리띠, 메모리폼 이어컵, 떼어 낼 수 있는 마이크, 3.5mm 연결입니다. 기본 선은 약 1m이고, 볼륨·마이크 음소거 조절기가 달린 약 2m 연장선(마이크·헤드폰 단자 따로)이 들어 있습니다.",
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    "좋은 평가: 윅프텍(2018-11-06, Chris Wray)은 10점 중 8점을 주며 튼튼하고 '믿기 어려울 만큼 편하다', 보통 헤드셋보다 넓은 음장이 게임·음악 모두에 좋다고 했습니다. 톰스가이드(2016-04-20, Michael Andronico)도 '편하고 튼튼한 몸에 풍부한 소리'라고 평했습니다.",
+    [
+     3,
+     2
+    ]
+   ],
+   [
+    "아쉬운 점: 윅프텍과 톰스가이드 모두 <b>가상 7.1 서라운드가 없다</b>는 것을 꼽았고, 톰스가이드는 120달러 헤드셋치고 빠진 기능이 있다고 했습니다. 마이크는 트러스티드리뷰가 '콧소리가 난다', 윅프텍이 '기껏해야 평균, 위치를 잘 못 바꾼다'고 했고, 금속 프레임이 부딪히면 헤드셋 전체로 울린다는 지적도 두 곳(트러스티드리뷰·윅프텍)에서 나왔습니다.",
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   [
+    "트러스티드리뷰는 결론에서 '더 싼 형제(Cloud II)에 가려진 잘 갖춘 헤드셋'이라며 Cloud II와 소리가 크게 다르지 않다고 했고, 꽤 커서 들고 다니기 좋지 않다고 적었습니다. 값과 무게는 출처마다 다릅니다: 트러스티드리뷰 99.99파운드·376g, 윅프텍 권장가 100파운드, 톰스가이드·테크레이더(2016-07-01) 120달러.",
+    [
+     1,
+     3,
+     2,
+     4
+    ]
+   ]
+  ],
+  "record": [
+   "Cloud Revolver로 적힌 기록은 전체 [[AC]]명입니다. CS [[AGC:cs]]명·오버워치 [[AGC:ow]]명·로켓리그 [[AGC:rl]]명 순이고, 2017년부터 2020년까지 해마다 비슷하게 나오다(2020년 [[YC:2020]]명) 그 뒤로 줄었습니다. [[since]] 이후 확인은 [[C]]명이고 한국 선수 기록은 [[KAC]]명입니다([[today]] 집계).",
+   "'HyperX Revolver'로만 적힌 기록 [[AC:HyperX Revolver]]명은 <a href='/gear/hyperx-revolver/'>따로</a> 셉니다. 비교하면 <a href='/gear/hyperx-cloud-ii/'>Cloud II</a>는 전체 [[AC:HyperX Cloud II]]명, [[since]] 이후에도 [[C:HyperX Cloud II]]명이고, <a href='/gear/hyperx-cloud-revolver-s/'>Cloud Revolver S</a>는 전체 [[AC:HyperX Cloud Revolver S]]명입니다."
+  ],
+  "skip": [
+   "가상 7.1 서라운드가 필요하면: 이 판에는 없다는 것이 윅프텍·톰스가이드의 공통 단점입니다.",
+   "들고 다닐 헤드셋을 찾는다면: 트러스티드리뷰는 크고 접히지 않아 휴대에 맞지 않다고 했습니다.",
+   "마이크 음질이 중요하면: 트러스티드리뷰 '콧소리', 윅프텍 '기껏해야 평균'입니다.",
+   "Cloud II보다 확실히 나은 소리를 기대한다면: 트러스티드리뷰는 차이가 크지 않다고 했습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Trusted Reviews",
+    "title": "HyperX Cloud Revolver Review",
+    "url": "https://www.trustedreviews.com/hyperx-cloud-revolver-review",
+    "date": "날짜 표시 없음, 2026-12-30 확인"
+   },
+   {
+    "outlet": "Tom's Guide",
+    "title": "HyperX Cloud Revolver Review",
+    "url": "https://www.tomsguide.com/us/hyperx-cloud-revolver,review-3557.html",
+    "date": "2016-04-20"
+   },
+   {
+    "outlet": "Wccftech",
+    "title": "HyperX Cloud Revolver Headset Review",
+    "url": "https://wccftech.com/review/hyperx-cloud-revolver-headset-review/",
+    "date": "2018-11-06"
+   },
+   {
+    "outlet": "TechRadar",
+    "title": "Kingston HyperX Cloud Revolver review",
+    "url": "https://www.techradar.com/reviews/gaming/gaming-accessories/kingston-hyperx-cloud-revolver-1324268/review",
+    "date": "2016-07-01"
+   }
+  ],
+  "noshop": "쿠팡 공식 상품 조회(2026-12-24)에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다(검색 결과 맨 위는 다른 회사 이어폰)."
  }
 }
