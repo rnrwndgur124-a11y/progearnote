@@ -1668,7 +1668,7 @@ def player_page(p, by_mouse, teammates):
         _x = {'full': _sgi[_k][1]} if _k in _sgi else ({'full': _nwi[_k]} if _nwi.get(_k) else p['gear'].get(_k))
         if _x and _x.get('full'):
             _l = dict(SLOTS).get(_k, _k)
-            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b>{'' if ((_k == 'mouse' and _big) or _fh) else buy(_x['full'], small=True)}</div>")
+            _qc.append(f"<div class='qc'><span class='ql'>{ICON[_k]} {_l}</span><b>{glink(_x['full'])}</b></div>")
     _ss_ = (_sg or _nw or {}).get('set') or {}
     if _ss_.get('dpi') and _ss_.get('sens'):
         _sv2 = f"DPI {_ss_['dpi']} · 감도 {_ss_['sens']}"
@@ -1678,8 +1678,7 @@ def player_page(p, by_mouse, teammates):
         _qc.append(f"<div class='qc'><span class='ql'>🎯 감도</span><span class='qv'>{esc(_sv)}</span><a class='ql' href='#sens'>감도 자세히 ↓</a></div>")
     _ba = before_announce(p)
     _ba_txt = f" · 이 날짜는 {esc(_ba[0])} 발표일({_ba[1]})보다 {_ba[2]}일 앞섭니다. 시제품이었거나 날짜·모델명이 나중에 고쳐졌을 수 있어요" if _ba else ''
-    _big_after = _big if _fh else ''
-    if _fh: _big = ''
+    _big_after, _big = (_big if _fh else ''), ''   # 21:58: 손글 분석이 없는 선수 페이지도 첫 화면엔 장비 이름·감도만. 구매는 아래 '사용 장비' 표(분석이 있으면 분석 아래 큰 카드)
     quick_html = (f"<div class='qk'>{''.join(_qc)}</div>{_big}<p class='qsrc'>" + (f"<b>과거 장비 기록</b> · {esc(p['date'])} 기준이라 지금 쓰는 장비와 다를 수 있습니다 · " if _oldtag else '') + (f"출처 본인 {esc(_sg['src']['type'])} · {esc(_sg['date'])} (Liquipedia 기록 {esc(p['date'] or '미상')})</p>" if _sg else (f"출처 {esc(PLAYER_FACTS[_pfk]['src'][_nw['src'] - 1]['outlet'])} · {esc(_nw['date'])} 갱신 (Liquipedia {esc(p['date'] or '날짜 미상')} 기록은 아래 사용 장비 표)</p>" if _nw else (f"출처 Liquipedia{_ba_txt}</p>" if _oldtag else f"출처 Liquipedia · 기록 날짜 {esc(p['date'] or '미상')}{_ba_txt}</p>")))) if _qc else ''
     # 2026-12-23 14시(두 AI 공통 '선수 페이지 틀 축소'): 첫 화면 '과거 장비 기록 · 날짜 기준이라 다를 수 있음'이 이미 보이면, 같은 날짜·같은 경고를 사용 장비 칸과 출처 줄에서 다시 쓰지 않는다(정보 삭제가 아니라 같은 뜻 중복 제거).
     _top_old = bool(_oldtag and _qc)
