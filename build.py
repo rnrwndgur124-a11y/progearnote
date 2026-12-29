@@ -1701,7 +1701,8 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
     _hf0 = bool(PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}"))
     # 2026-12-30 01시(Gemini 3순위 '고유 정보 적은 색인 선수의 제휴 링크 정리', 영구 원칙 '선수 페이지 버튼은 방문 기록이 있거나 유명한 선수만'): 검색 노출만 있고(클릭 0) 손글 분석도 없는 쪽은 버튼을 남기지 않는다. 손글이 생기면 자동으로 돌아온다.
-    if not _stale and url(p) not in GA_VISITED and (url(p) not in GSC_DEMAND or not _hf0) and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
+    _nobtn = not _stale and url(p) not in GA_VISITED and (url(p) not in GSC_DEMAND or not _hf0) and f"{p['game']}:{p['id'].lower()}" not in FAMOUS
+    if _nobtn:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
         _nb = [0]
         def _one(m):
             _nb[0] += 1
@@ -1728,8 +1729,12 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', body, flags=re.S)
         body = re.sub(r'<div class="cpp">.*?</div>', '', body, flags=re.S)
         body = body.replace(' 쿠팡 값은 여기 적힌 판매점과 다를 수 있습니다. 쿠팡 링크로 사면 프로장비노트가 수수료를 받지만, 합계에 쓴 값과 대안은 수수료와 관계없이 골랐습니다.', '')   # 링크를 뺀 쪽에 남던 쿠팡 링크 안내
-    if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
+    # 2026-12-30 06시(두 AI 공통 '손글이 생겼다는 이유만으로 구매 버튼 복귀 금지', 영구 원칙 '선수 버튼은 방문·유명만'): 방문·검색 유입 기록이 없고 유명 선수도 아니면
+    # 'now'(최근 확인 장비) 상자의 버튼도 달지 않는다. 방문이 생기면 자동으로 돌아온다.
+    _nobtn_now = _nobtn and bool((PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}") or {}).get('nobtn'))   # 손글 항목에 nobtn: true — 우승 경력 등으로 널리 알려진 선수(donk·broky 등 FAMOUS 목록 밖 13명)는 그대로 둔다
+    if _stale or not index_worthy(p) or _nobtn_now:   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지·방문 없는 비유명 선수(nobtn)에서만 뺀다.
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
+        if 'link.coupang.com' not in now_html: now_html = now_html.replace(' 쿠팡 버튼은 쿠팡에서 같은 상품이 확인된 제품에만 달았습니다.', ' 이 페이지에는 구매 버튼을 달지 않았습니다.')
     body = body.replace('@@NOWHTML@@', now_html)
     if index_worthy(p) and (url(p) in GA_VISITED or (url(p) in GSC_DEMAND and _hf0)) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
         # 2026-12-29 09시(두 AI 토론 합의: 상자는 유지, 선수 장비가 아님을 분명히): 최근 장비가 확인됐지만 쿠팡에 같은 상품이 없는 경우와 기록이 오래된 경우를 나눠 적는다.
