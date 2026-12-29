@@ -1699,7 +1699,9 @@ var b=document.getElementById('favBtn');function ui(){{var on=!!F[P];b.textConte
 if(F[P]){{F[P].s=S;F[P].n={json.dumps(p['id'])};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}}}}
 b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:{json.dumps(GAMES[p['game']])},s:S,t:Date.now()}};try{{localStorage.setItem(K,JSON.stringify(F))}}catch(e){{}};ui()}};ui()}})()</script>
 <script>try{{var R=JSON.parse(localStorage.getItem('pg_recent')||'[]').filter(function(x){{return x[0]!=location.pathname}});R.unshift([location.pathname,{json.dumps(p['id'])},{json.dumps(GAMES[p['game']])}]);localStorage.setItem('pg_recent',JSON.stringify(R.slice(0,12)))}}catch(e){{}}</script>"""
-    if not _stale and url(p) not in GA_VISITED and url(p) not in GSC_DEMAND and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
+    _hf0 = bool(PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}"))
+    # 2026-12-30 01시(Gemini 3순위 '고유 정보 적은 색인 선수의 제휴 링크 정리', 영구 원칙 '선수 페이지 버튼은 방문 기록이 있거나 유명한 선수만'): 검색 노출만 있고(클릭 0) 손글 분석도 없는 쪽은 버튼을 남기지 않는다. 손글이 생기면 자동으로 돌아온다.
+    if not _stale and url(p) not in GA_VISITED and (url(p) not in GSC_DEMAND or not _hf0) and f"{p['game']}:{p['id'].lower()}" not in FAMOUS:   # 검색 유입 기록이 없는 선수 페이지: 구매 버튼은 대표 상품 1개만(정보가 먼저 보이게, 2026-12-23)
         _nb = [0]
         def _one(m):
             _nb[0] += 1
@@ -1729,7 +1731,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
     if _stale or not index_worthy(p):   # 'now'(출처·날짜 있는 최근 장비)의 버튼은 oldgear 여도 남긴다. 색인 제외·오래된 페이지에서만 뺀다.
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
     body = body.replace('@@NOWHTML@@', now_html)
-    if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
+    if index_worthy(p) and (url(p) in GA_VISITED or (url(p) in GSC_DEMAND and _hf0)) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
         # 2026-12-29 09시(두 AI 토론 합의: 상자는 유지, 선수 장비가 아님을 분명히): 최근 장비가 확인됐지만 쿠팡에 같은 상품이 없는 경우와 기록이 오래된 경우를 나눠 적는다.
         _nwhy = (f"{esc(p['id'])}의 최근 확인 장비는 쿠팡에서 같은 상품을 찾지 못해 구매 버튼을 달지 않았습니다." if (_sg or _nw)
                  else f"{esc(p['id'])}{jn(p['id'], '은', '선수')} {'' if (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('status') else 'Liquipedia 기준 '}{STATUS_KO.get(_pst.capitalize(), '활동 중단')} 상태라 위 장비는 활동하던 때 기록이어서 구매 버튼을 달지 않았습니다." if _left
@@ -1738,6 +1740,9 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         if _oldnohand: _nu = ''   # 2026-12-29 22시: 손글 없는 옛 기록 페이지에는 '참고' 상품 상자를 넣지 않는다(고유 정보가 적은 쪽의 제휴 상자 정리, 글자 수 채우기도 아님)
         _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
         if _nu and _i > 0: body = body[:_i + 10] + _nu + body[_i + 10:]
+    if 'link.coupang.com' not in body:   # 2026-12-30 01시: 버튼이 하나도 남지 않은 선수 페이지(색인 21쪽)에 '쿠팡 링크로 사면 수수료' 안내와 버튼 없는 쿠팡 조회가가 남아 사실과 맞지 않던 것 — 정리한다(oldgear·옛 기록 쪽과 같은 처리)
+        body = re.sub(r'<div class="cpp">.*?</div>', '', body, flags=re.S)
+        body = body.replace(' 쿠팡 값은 여기 적힌 판매점과 다를 수 있습니다. 쿠팡 링크로 사면 프로장비노트가 수수료를 받지만, 합계에 쓴 값과 대안은 수수료와 관계없이 골랐습니다.', '')
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": SITE, "item": BASE},
