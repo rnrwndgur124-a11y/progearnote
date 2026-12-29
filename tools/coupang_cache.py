@@ -130,7 +130,8 @@ ALIAS = {**{k: 'Artisan Hayate Otsu V2' for k in ('Artisan Hayate Otsu', 'Artisa
          'Artisan Ninja FX Zero Soft': 'ARTISAN ZERO', 'Artisan FX Zero Soft': 'ARTISAN ZERO', 'ARTISAN NINJA FX ZERO': 'ARTISAN ZERO',
          'ARTISAN FX ZERO': 'ARTISAN ZERO', 'Artisan Ninja FX Zero': 'ARTISAN ZERO', 'Artisan Raiden Mid': 'ARTISAN RAIDEN',
          'Artisan FX Raiden Mid': 'ARTISAN RAIDEN', 'Artisan Ninja FX Raiden Mid': 'ARTISAN RAIDEN',
-         'Razer BlackShark V2 Pro': 'Razer Blackshark V2 Pro 2023'}   # V2 Pro 첫 판(2020)은 국내 판매가 끝나 지금 파는 2023년판(이름에 2023 표시)
+         'Razer BlackShark V2 Pro': 'Razer Blackshark V2 Pro 2023',
+         'AVerMedia GC553G2': '에버미디어 GC553G2'}   # 2026-12-29 11시: 상품명 'AVerMedia Live Gamer ULTRA 2.1 GC553G2'는 브랜드와 모델 사이에 줄 이름이 끼어 match()가 못 잇고, 한글 키(에버미디어 GC553G2)만 맞는 상품으로 확인됨   # V2 Pro 첫 판(2020)은 국내 판매가 끝나 지금 파는 2023년판(이름에 2023 표시)
 
 def fill_same_model():
     """'Logitech G PRO X SUPERLIGHT 2'처럼 표기만 다른 같은 모델이 검색에서 못 찾은 경우, 이미 맞는 상품으로 확인된
