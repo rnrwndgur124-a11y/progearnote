@@ -1429,6 +1429,9 @@ def player_page(p, by_mouse, teammates):
         title, desc, v2_first = head_v2(p, _lead or kn, alt, _sg)
     keys = kw([f"{n} {w}" for n in [p['id'], nk, kn] if n for w in ('마우스', '장비', '세팅', '감도')], [f"{p['id']} {prod_ko(p['gear'][k]['full'])}" for k, _ in SLOTS if k in p['gear']][:2], f"{g} 프로 장비, {GAME_ALIAS[p['game']]}")
     cards = []; _nog = []
+    # 2026-12-29 09시(ChatGPT 08:30 1번 '출처 간 불일치 때 버튼 기준 일관성'): 본인 발표(self_gear)나 날짜 있는 최근 출처(now)가 같은 부위를 적었으면
+    # 아래 '과거 장비 기록'(Liquipedia) 칸에는 구매 버튼을 달지 않는다. 다른 제품이면 옛 장비 구매 유도, 같은 제품이면 위 버튼과 중복. 최근 목록에 없는 부위만 버튼 유지.
+    _cov = {x[0] for x in ((_sg or (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('now') or {}).get('items') or [])}
     for k, l in SLOTS:
         x = p['gear'].get(k)
         ic = f"<div class='gc-ic'><span>{ICON[k]}</span>{l}</div>"
@@ -1444,7 +1447,7 @@ def player_page(p, by_mouse, teammates):
             nk_ = norm(x['full']); n_ = cnt.get(nk_, 0)
             rk_ = sorted(cnt.values(), reverse=True).index(n_) + 1 if n_ else 0
             share = '' if prerel(p) else f"<div class='share'><i style='width:{max(3, round(n_ / tot * 100)) if tot else 0}%'></i><span>{esc(GAMES[p['game']])} 프로 {tot}명 중 <b>{n_}명</b> 사용 · {rk_}위{' · <em>희귀 장비</em>' if n_ <= 2 else (' · <em>대세 장비</em>' if rk_ <= 3 else '')}</span></div>" if tot and n_ else ''
-            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'], k)} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full']))}</div>")
+            cards.append(f"<div class='gc'>{img_for(x['full'], k, 'gimg')}{ic}<div class='m'>{glink(x['full'], k)} {badge(x['full'])}</div>{f'<div class=d>{d}</div>' if d else ''}{share}{'' if k in _cov else ('@@MBUY@@' if k == 'mouse' else ('' if _err else buy(x['full'])))}</div>")
         elif k in p.get('gear_err', {}):   # 2026-12-25 22시: 다른 부위 제품이 적힌 칸 — 원래 기록은 보여 주되 표시하고 집계·구매 버튼·제품 페이지 연결에서 뺀다
             ge, why = p['gear_err'][k]
             cards.append(f"<div class='gc'>{ic}<div class='m'>{esc(ge['full'])}</div><div class=d><span class='recerr' style='display:block;color:#b45309;font-size:12px'>⚠ 기록 오류 가능: {esc(why)} 원래 기록은 그대로 보여 주고, 이 칸은 순위·사용자 수 집계와 구매 버튼에서 뺐습니다.</span></div></div>")
@@ -1697,7 +1700,10 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
         now_html = re.sub(r'<div class="cpp">.*?</div>', '', re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", '', now_html, flags=re.S), flags=re.S)
     body = body.replace('@@NOWHTML@@', now_html)
     if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
-        _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"지금 {esc(g)} 프로가 많이 쓰는 장비", f"위 {esc(p['id'])} 장비는 지금 쓰는 장비와 다를 수 있거나 쿠팡에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다. 새로 산다면 이쪽을 참고하세요.")
+        # 2026-12-29 09시(두 AI 토론 합의: 상자는 유지, 선수 장비가 아님을 분명히): 최근 장비가 확인됐지만 쿠팡에 같은 상품이 없는 경우와 기록이 오래된 경우를 나눠 적는다.
+        _nwhy = (f"{esc(p['id'])}의 최근 확인 장비는 쿠팡에서 같은 상품을 찾지 못해 구매 버튼을 달지 않았습니다." if (_sg or _nw)
+                 else f"위 {esc(p['id'])} 장비는 기록 날짜가 지나 지금 쓰는 장비와 다를 수 있거나 쿠팡에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다.")
+        _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"참고: 최근 2년 {esc(g)} 프로가 가장 많이 쓴 장비", f"{_nwhy} 아래 제품은 {esc(p['id'])}{jn(p['id'], '이', '선수')} 쓰는 장비가 아닐 수 있습니다.")
         _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
         if _nu and _i > 0: body = body[:_i + 10] + _nu + body[_i + 10:]
     ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "dateModified": NOW_ISO, "mainEntity": {"@type": "Person", "name": p['id'], "alternateName": [x for x in dict.fromkeys([nick(p), p['ko'], p['name'], p['rom']]) if x and x != p['id']], "url": ORIGIN + url(p), "description": desc[:300], "sameAs": [p["src"]]}},
