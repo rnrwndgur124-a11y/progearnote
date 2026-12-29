@@ -232,6 +232,11 @@ def fps_res():   # 12-30 발로란트·에이펙스·레식·오버워치 해상
             non('valorant', '2025~26') > non('valorant', '2020~21') and non('apexlegends', '2025~26') > non('apexlegends', '2020~21'),
             sum(r['res'].endswith('x1440') for r in r6) / len(r6) > 0.2)
 
+def wc3():   # 12-30 워3 vs FPS: 워3 마우스 기록 수, 무게 중앙값이 FPS 다섯 게임 모두보다 무거움(제목 결론), 워3 조위 모니터 0명(제목 결론)
+    M = _mod('wc3'); S = M.stats()
+    zw = sum(1 for p in M.grp('warcraft', 'monitor') if 'zowie' in M.B.norm(p['gear']['monitor']['full']))
+    return (S['warcraft']['n'], all(S['warcraft']['med'] > S[g]['med'] + 15 for g in M.GAMES[1:]), zw == 0)
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -312,6 +317,9 @@ CHECKS = [
     ('fps-pro-resolution-valorant-apex-r6-ow', '해상도 기록 수', 1822, lambda: fps_res()[0], 'n'),
     ('fps-pro-resolution-valorant-apex-r6-ow', '발로란트·에이펙스 16:9 밖 비율 증가(제목 결론)', True, lambda: fps_res()[1], 'eq'),
     ('fps-pro-resolution-valorant-apex-r6-ow', '레식 2025~26 1440p 20% 넘음(제목 결론)', True, lambda: fps_res()[2], 'eq'),
+    ('warcraft3-pro-gear-vs-fps-pro', '워3 마우스 기록 수', 87, lambda: wc3()[0], 'n'),
+    ('warcraft3-pro-gear-vs-fps-pro', '워3 무게 중앙값이 FPS 다섯 게임보다 15g 넘게 무거움(제목 결론)', True, lambda: wc3()[1], 'eq'),
+    ('warcraft3-pro-gear-vs-fps-pro', '워3 조위 모니터 0명(제목 결론)', True, lambda: wc3()[2], 'eq'),
 ]
 
 bad = 0

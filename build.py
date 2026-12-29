@@ -3128,8 +3128,11 @@ CMP_PAIRS = [('mouse', 'Logitech G PRO X SUPERLIGHT 2', 'Razer Viper V3 Pro'), (
              ('monitor', 'ZOWIE XL2566K', 'ZOWIE XL2566X+'), ('monitor', 'ZOWIE XL2566X+', 'ZOWIE XL2586X+'),
              ('keyboard', 'Wooting 60HE', 'Logitech PRO X TKL RAPID'), ('keyboard', 'Wooting 60HE', 'Razer Huntsman V3 Pro TKL'), ('keyboard', 'Wooting 60HE', 'Wooting 80HE')]
 
-def _body_chars(h):
+def _body_chars(h, cards=False):
     b = h[h.find('<body'):]
+    # cards=True(2026-12-30 07시): 선수 페이지 '○○ 세팅 따라 하기 전에 읽어 볼 글'(다른 글 제목 카드)은 그 페이지의 글이 아니라서 800자 관문에서 세지 않는다.
+    # 워3 리포트 카드 하나가 붙자 한국 워3 선수 3쪽(포커스·소인·라비린스, 686~702자)이 800자를 넘어 새로 색인될 뻔했다. 서치콘솔 노출이 있던 주소는 예전 셈법 그대로(색인 유지).
+    if cards: b = re.sub(r"<section class='sec'><div class='sec-h'><div><h2>[^<]*읽어 볼 글</h2>.*?</section>", '', b, flags=re.S)
     for t in ('header', 'footer', 'script', 'style'):
         b = re.sub(rf'<{t}\b.*?</{t}>', '', b, flags=re.S)
     b = re.sub(r'<div class="subnav">.*?</nav></div></div>', '', b, flags=re.S)
@@ -3175,7 +3178,7 @@ def thin_player_gate(pages, limit=800):
                 h2 = re.sub(r'<a\b[^>]*coupang\.com[^>]*>.*?</a>', '', h2, flags=re.S)
                 if h2 != h: open(f, 'w', encoding='utf-8').write(h2); THIN_NOBUY.append(u)
             continue
-        if 'name="robots"' in h or _body_chars(h) >= limit: continue
+        if 'name="robots"' in h or _body_chars(h, cards=u not in GSC_KEEP) >= limit: continue
         h = h.replace('<meta name="google-adsense-account"', '<meta name="robots" content="noindex,follow" data-qg="1"><meta name="google-adsense-account"', 1)
         open(f, 'w', encoding='utf-8').write(h); out.add(u); THIN_GATE.append(u)
     print('thin_gate', len(out), sorted(out)[:10], 'thin_nobuy', THIN_NOBUY)
