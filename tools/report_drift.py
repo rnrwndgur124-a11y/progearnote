@@ -175,6 +175,49 @@ def iem():   # 12-25 이어폰 순위: 헤드셋 칸 인원·이어폰 인원, 1
     r6 = [p for p in M.H if p['game'] == 'rainbowsix']
     return len(M.H), len(M.I), top1, sum(1 for p in r6 if p in M.I) / len(r6) >= .25
 
+def pubg_recent():   # 12-16 배그 프로 장비 모음: 2024년 이후 장비 기록 선수, 240Hz 이상, 지슈라2 계열(표기 6가지), 아티산 패드
+    import re as _re
+    R = [p for p in ps if p['game'] == 'pubg' and (p.get('date') or '') >= '2024' and p['gear']]
+    hz = lambda p: int(_re.match(r'\d+', p['refresh']).group()) if _re.match(r'\d+', p['refresh'] or '') else 0
+    sl2 = lambda p: bool(_re.search(r'superlight.*2|superlight gpro2', (p['gear'].get('mouse') or {}).get('full', '').lower()))
+    art = lambda p: 'artisan' in (p['gear'].get('pad') or {}).get('full', '').lower()
+    return len(R), sum(hz(p) >= 240 for p in R), sum(map(sl2, R)), sum(map(art, R))
+
+def osu_tab():   # 12-17 osu! 태블릿: 태블릿 칸 인원, 1위 묶음, 2025~26 인원·영역 폭 중앙값, 2025~26 신용카드보다 폭·높이 모두 작은 비율 과반
+    M = _mod('osu')
+    T = M.T
+    R = [v for p, v in T if M.yr(v['date']) >= 2025]
+    A = [(M.num(v.get('width')), M.num(v.get('height'))) for v in R]; A = [a for a in A if a[0] and a[1]]
+    W = [a[0] for a in A if 10 < a[0] < 350 and 10 < a[1] < 250]
+    return (len(T), collections.Counter(M.grp(M.tab(v)) for p, v in T).most_common(1)[0][0], len(R),
+            statistics.median(W), sum(a[0] <= 85.6 and a[1] <= 54 for a in A) / len(A) > .5)
+
+def mmo_mouse():   # 12-17 MMO 마우스: 마우스 모델이 적힌 기록, 12버튼 계열(G604 뺀 것)
+    import json
+    P = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'players.json'), encoding='utf-8'))
+    n = hit = 0
+    for v in P.values():
+        for x in (v if isinstance(v, list) else v.values()):
+            h = x.get('hw', {})
+            if not h.get('mouse-model'): continue
+            n += 1; s = h.get('mouse-brand', '') + ' ' + h['mouse-model']
+            hit += any(k in s for k in ('Naga', 'G600', 'Scimitar', 'Aerox 9'))
+    return n, hit
+
+def shure_iem():   # 12-17 배그 모바일 글: 헤드셋·이어폰 기록, 슈어 이어폰, 그중 215 계열(tools/report_mobile.py 셈법)
+    import json
+    A = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'players.json'), encoding='utf-8'))
+    n = sh = s215 = 0
+    for L in A.values():
+        for p in L:
+            h = p.get('hw') or {}
+            b, s = (h.get('headset-brand') or '').strip().lower(), (h.get('headset-model') or '').strip().lower()
+            if not s: continue
+            n += 1
+            if 'shure' in b and 'srh' not in s:
+                sh += 1; s215 += '215' in s
+    return n, sh, s215
+
 CHECKS = [
     ('overwatch-korean-pro-sensitivity', '한국 OW 감도 인원', 98, lambda: ow_kr()[0], 'n'),
     ('overwatch-korean-pro-sensitivity', '한국 OW eDPI 중앙값', 4160, lambda: ow_kr()[1], 'eq'),
@@ -232,6 +275,21 @@ CHECKS = [
     ('pro-gamer-earphone-iem-share', '이어폰 인원', 118, lambda: iem()[1], 'n'),
     ('pro-gamer-earphone-iem-share', '1위 이어폰 계열', 'Truthear x Crinacle Zero 계열', lambda: iem()[2], 'eq'),
     ('pro-gamer-earphone-iem-share', '레식 이어폰 25% 이상(설명 문장)', True, lambda: iem()[3], 'eq'),
+    # 12-29 15:30 확대(14:30 '다음' ②): 데이터가 매일 바뀌는 players.json 기반 리포트 4편. lck-pro-headset-mouse(lck_gear.json 고정 표)·sf6 레버 글(GameWith 고정 표)은 데이터가 바뀌지 않아 뺌
+    ('pubg-pro-gear-list', '2024년 이후 장비 기록 선수', 19, lambda: pubg_recent()[0], 'n'),
+    ('pubg-pro-gear-list', '그중 240Hz 이상', 18, lambda: pubg_recent()[1], 'n'),
+    ('pubg-pro-gear-list', '지슈라2 계열(표기 합침)', 6, lambda: pubg_recent()[2], 'n'),
+    ('pubg-pro-gear-list', '아티산 패드', 8, lambda: pubg_recent()[3], 'n'),
+    ('osu-tablet-area-keyboard', '태블릿 칸 인원', 123, lambda: osu_tab()[0], 'n'),
+    ('osu-tablet-area-keyboard', '1위 묶음(제목·설명 결론)', '원 바이 와콤 소형 CTL-472', lambda: osu_tab()[1], 'eq'),
+    ('osu-tablet-area-keyboard', '2025~26 태블릿 인원', 51, lambda: osu_tab()[2], 'n'),
+    ('osu-tablet-area-keyboard', '2025~26 영역 폭 중앙값(mm)', 73.75, lambda: osu_tab()[3], 'n'),
+    ('osu-tablet-area-keyboard', '2025~26 절반 넘게 신용카드보다 작음(설명 결론)', True, lambda: osu_tab()[4], 'eq'),
+    ('mmo-mouse-guide', '마우스 모델 기록', 5670, lambda: mmo_mouse()[0], 'n'),
+    ('mmo-mouse-guide', '12버튼 계열', 6, lambda: mmo_mouse()[1], 'n'),
+    ('pubg-mobile-pro-phone-earphone-settings', '헤드셋·이어폰 기록', 6025, lambda: shure_iem()[0], 'n'),
+    ('pubg-mobile-pro-phone-earphone-settings', '슈어 이어폰', 56, lambda: shure_iem()[1], 'n'),
+    ('pubg-mobile-pro-phone-earphone-settings', '그중 215 계열', 45, lambda: shure_iem()[2], 'n'),
 ]
 
 bad = 0
