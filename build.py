@@ -1688,7 +1688,10 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
             return ''   # 영구 원칙(2026-12-23): 선수 페이지는 정보, 구매는 제품·순위·가이드 페이지에서. 방문·클릭이 있는 선수와 유명 선수만 버튼 유지
         body = re.sub(r"<div class='bigm'>.*?</a></div>", '', body, flags=re.S)
         body = re.sub(r"<a\b[^>]*coupang\.com[^>]*>.*?</a>", _one, body, flags=re.S)
-    if _stale or not index_worthy(p) or (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}") or {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
+    # 2026-12-29 10시(ChatGPT 09:30 2번 '은퇴 선수·과거 장비 중심 페이지의 상품 추천 정리'): 은퇴·활동 중단·작고 상태이고 본인 발표 장비(self_gear)가 없으면
+    # 표의 장비는 활동하던 때 기록이므로 oldgear 와 똑같이 버튼을 뺀다(색인 선수 13쪽, 버튼 43개). 날짜 있는 최근 출처(now)의 버튼은 아래 규칙 그대로.
+    _left = _pst.lower() in ('retired', 'inactive', 'deceased') and not _sg
+    if _stale or not index_worthy(p) or _left or (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or PLAYER_FACTS.get(f"{p['game']}:{p['id'].lower()}") or {}).get('oldgear'):   # oldgear = 지금은 다른 장비를 쓰는 것이 확인됐거나 떠난 선수   # 색인에서 뺀 페이지와 오래된 기록으로 구매를 권하지 않음: 쿠팡 버튼 대신 제품 이름 → 장비 페이지 링크만
         # 2026-12-26 15시(상위 방문 쪽 점검): 첫 화면 큰 카드가 'now'(출처·날짜 있는 최근 장비, 갱신 6개월 이내) 마우스면 지금 장비이므로 남긴다. 전에는 oldgear 라는 이유로 MaKo·Rb 처럼 2026 하반기 목록의 마우스 카드까지 지워 첫 구매 버튼이 4,000px 아래에 있었다.
         _keepbig = bool(_nw and 'mouse' in _nwi and 'mouse' not in _sgi and not _stale and index_worthy(p) and _nw['date'] >= _months_ago(6))
         _bm = re.search(r"<div class='bigm'>.*?</a></div>", body, flags=re.S) if _keepbig else None
@@ -1702,6 +1705,7 @@ b.onclick=function(){{if(F[P])delete F[P];else F[P]={{n:{json.dumps(p['id'])},g:
     if index_worthy(p) and (url(p) in GA_VISITED or url(p) in GSC_DEMAND) and 'link.coupang.com' not in body and 'rel="sponsored' not in body:
         # 2026-12-29 09시(두 AI 토론 합의: 상자는 유지, 선수 장비가 아님을 분명히): 최근 장비가 확인됐지만 쿠팡에 같은 상품이 없는 경우와 기록이 오래된 경우를 나눠 적는다.
         _nwhy = (f"{esc(p['id'])}의 최근 확인 장비는 쿠팡에서 같은 상품을 찾지 못해 구매 버튼을 달지 않았습니다." if (_sg or _nw)
+                 else f"{esc(p['id'])}{jn(p['id'], '은', '선수')} {'' if (PLAYER_FACTS.get(f"{p['game']}:{p['slug']}") or {}).get('status') else 'Liquipedia 기준 '}{STATUS_KO.get(_pst.capitalize(), '활동 중단')} 상태라 위 장비는 활동하던 때 기록이어서 구매 버튼을 달지 않았습니다." if _left
                  else f"위 {esc(p['id'])} 장비는 기록 날짜가 지나 지금 쓰는 장비와 다를 수 있거나 쿠팡에서 같은 상품을 확인하지 못해 구매 버튼을 달지 않았습니다.")
         _nu = now_used_sec(p['game'], [('mouse', '마우스'), ('pad', '마우스패드')], f"참고: 최근 2년 {esc(g)} 프로가 가장 많이 쓴 장비", f"{_nwhy} 아래 제품은 {esc(p['id'])}{jn(p['id'], '이', '선수')} 쓰는 장비가 아닐 수 있습니다.")
         _i = body.find('id="gear"'); _i = body.find('</section>', _i) if _i > 0 else -1
