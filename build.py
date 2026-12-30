@@ -750,6 +750,12 @@ def norm_set(raw):
     if o.get('sens') and len(re.findall(r'\d+(?:\.\d+)?', o['sens'])) >= 3: out['sraw'] = clean(o['sens'])[:40]
     for k in ('zoom', 'hz', 'win', 'date'):
         if o.get(k) and o[k].strip().lower() not in ('none', 'n/a', '-', '?', 'unknown'): out[k] = (norm_date(clean(o[k])) if k == 'date' else o[k])[:20]
+    # 2026-12-30: 폴링 칸에 감도 값이 잘못 들어간 원본(예: val Wolverine 'polling 0.19')이 '폴링 레이트 0.19'로 보이던 것 → 숫자 125~8000Hz 가 아니면 표시하지 않는다
+    if 'hz' in out:
+        _hzs = str(out['hz']).replace(',', '').strip().lower()
+        _hzn = _num(_hzs)
+        if _hzn and re.match(r'^\d+(\.\d+)?\s*k', _hzs): _hzn *= 1000   # '4k' = 4,000Hz
+        if not _hzn or not 125 <= _hzn <= 8000: out.pop('hz')
     return out if ('dpi' in out or 'edpi' in out) else {}
 
 def page_worthy(p):
