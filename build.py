@@ -811,6 +811,7 @@ DISCONTINUED = {norm(x) for x in ('BOSE QC20', 'Bose QuietComfort 20', 'Bose Qui
                                  'Glorious GMMK PRO', 'Glorious GMMK Pro', 'GMMK Pro')}   # GMMK PRO(2026-12-29 12시): 베스트바이 같은 모델 번호(GLO-GMMK-P75-FOX-B) 'This item is no longer available in new condition'(2026-11-29 저장본), 글로리어스 공식 몰 같은 이름 페이지는 후속 GMMK 3 PRO 상품 — 쿠팡 135,390원 판매 글은 재고 판매일 수 있어 연결 안 함   # XL2411Z: PC Case Gear 상품 페이지 'This product has been discontinued'(2026-12-27 18시 확인)
 # 쿠팡 API 상품이 같은 제품인지 확인되지 않는 것(공식가와 차이가 너무 큼 등): 확인될 때까지 구매 버튼을 달지 않는다(2026-12-23 20시, Wallhack SP-004 = 'ARCADE TWINS' 29,200원 vs 공식 119달러)
 UNVERIFIED = {norm(x) for x in ('Wallhack SP-004',
+                                 'SteelSeries Rival 600', 'Finalmouse Ultralight 2',   # 2026-12-30 09시: 쿠팡 263,320원(리뷰 당시 79.99달러의 두 배 넘음)·333,630원(한정 판매 제품) — 새 제품 정식 유통인지 확인 전 버튼 없음(product_facts noshop)
                                  'ZOWIE XL2411K',   # 2026-12-26 18시: 쿠팡 116,450원 — 출처의 다른 나라 값(뉴질랜드 약 470달러)과 차이가 크고 국내 시세를 확인 못 함(ChatGPT·Gemini 모두 '확인 전 버튼 보류')
                                  'HyperX FURY S',
                                  'Razer Huntsman V3',   # 2026-12-27 20시: 판 표시 없는 기록(V3 X·8KHz·HE·Pro 구분 불가), 쿠팡 첫 결과는 2026-10 리뷰된 V3 HE TKL — 같은 판 확인 전 버튼 없음
