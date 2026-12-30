@@ -317,8 +317,8 @@ def load():
                 elif (k, n_) in SPLIT_NAME:
                     gear[k]['model'] += ' ' + SPLIT_NAME[(k, n_)]; gear[k]['full'] += ' ' + SPLIT_NAME[(k, n_)]
             for k in gerr: SLOT_ERR[k] += 1
-            rr = clean(hw.get('refresh-rate'))
-            w, h = clean(hw.get('w')), clean(hw.get('h'))
+            rr = norm_hz(clean(hw.get('refresh-rate')))
+            w, h = norm_res(clean(hw.get('w')), clean(hw.get('h')))
             pid = clean(r.get('id')) or r['t']
             s = slug(r['t'])
             if s in ('mouse', 'keyboard', 'pad', 'headset', 'monitor'):
@@ -501,6 +501,26 @@ def kb_spec_html(nm):
     tr = ''.join(f"<tr><td class='mut'>{esc(a)}</td><td><b>{esc(b)}</b></td></tr>" for a, b in x['rows'])
     return (f"<section class='sec'><div class='sec-h'><div><h2>{'주요 스펙' if x.get('srcname') else '제조사 공식 스펙'}</h2></div></div><div class='tw'><table class='tbl'><tbody>{tr}</tbody></table></div>"
             f"<p class='mut' style='font-size:13px;margin-top:8px'>출처: <a href='{esc(x['src'])}' rel='nofollow noopener' target='_blank'>{(x['srcname'] if x.get('srcname') != '리뷰' else 'PC Gamer 리뷰') if x.get('srcname') else '제조사 페이지'} ↗</a> · 용어가 어렵다면 <a href='{ROOT}glossary/'>장비 용어 사전</a></p></section>")
+
+def norm_hz(r):
+    """2026-12-30: 모니터 주사율 칸 표기 정리. '240hz'·'360 Hz'·'360.00'·'SAMSUNG G40 240HZ' 처럼 단위·소수점이 붙은 기록은
+    숫자가 아니라서 주사율 통계에서 빠지고 화면에 '240hzHz'로 보였다 → 숫자 하나만 남긴다. 숫자를 바꾸지는 않는다(143.98 은 그대로)."""
+    r = (r or '').strip()
+    m = re.fullmatch(r'(\d{2,4})(?:\.0+)?\s*(?:hz)?', r, re.I) or re.fullmatch(r'.*?\b(\d{2,3})\s*hz', r, re.I)
+    return m.group(1) if m else r
+
+def norm_res(w, h):
+    """2026-12-30: 해상도 칸 표기 정리. '3.840'(천 단위 점) → 3840. 가로·세로가 640×480보다 작거나 가로/세로 비가 1 미만·3.6 초과인 값
+    (예: 1440x7900, 176x1224, 16x10 같은 비율 표기, 1080x1920 세로 표기)은 잘못 적혔을 수 있어 표시·통계에서 뺀다. 원천 기록은 고치지 않는다."""
+    w, h = (w or '').strip(), (h or '').strip()
+    if not (w and h): return '', ''
+    f = lambda x: x.replace('.', '') if re.fullmatch(r'\d\.\d{3}', x) else x
+    w, h = f(w), f(h)
+    mw, mh = re.match(r'\d+', w), re.match(r'\d+', h)
+    if not (mw and mh): return '', ''
+    a, b = int(mw.group()), int(mh.group())
+    if a < 640 or b < 480 or not 1.0 <= a / b <= 3.6: return '', ''
+    return w, h
 
 def mon_err(p):
     """선수 기록의 모니터 주사율이 그 모델 제조사 최대 주사율(monitor_specs.json)보다 높으면 그 최대값, 아니면 0. 원천 값은 고치지 않는다(2026-12-25)."""

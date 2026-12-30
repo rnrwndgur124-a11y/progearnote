@@ -16,7 +16,8 @@
   "name": "ZOWIE XL2546K",
   "alias": [
    "ZOWIE by BenQ XL2546K",
-   "BenQ ZOWIE XL2546K"
+   "BenQ ZOWIE XL2546K",
+   "BenQ XL2546K"
   ],
   "size": "24.5인치",
   "hz": 240,
@@ -71,7 +72,8 @@
   "alias": [
    "ZOWIE by BenQ XL2411P",
    "Zowie by BenQ XL2411P",
-   "BenQ ZOWIE XL2411P"
+   "BenQ ZOWIE XL2411P",
+   "BenQ XL2411P"
   ],
   "size": "24인치",
   "hz": 144,
@@ -141,9 +143,9 @@
   "hz": 240,
   "res": "1920×1080",
   "panel": "TN",
-  "extra": "FreeSync",
-  "src": "https://rtings.com/monitor/reviews/dell/alienware-aw2521h",
-  "srcname": "RTINGS"
+  "extra": "FreeSync(Adaptive-Sync) · DP 1.2a·HDMI 1.4",
+  "src": "https://pcmonitors.info/dell/dell-alienware-aw2518h-and-aw2518hf-240hz-tn-models/",
+  "srcname": "PC Monitors"
  },
  {
   "name": "ASUS TUF Gaming VG259QM",
@@ -183,5 +185,144 @@
   "panel": "TN",
   "extra": "G-SYNC",
   "src": "https://rog.asus.com/articles/gaming-monitors/rog-pg258q-240hz-gaming-monitor-raises-bar-speed-seamless-motion/"
+ },
+ {
+  "name": "ZOWIE XL2586X",
+  "alias": [
+   "ZOWIE by BenQ XL2586X",
+   "BenQ ZOWIE XL2586X",
+   "BenQ XL2586X"
+  ],
+  "size": "24.1인치",
+  "hz": 540,
+  "res": "1920×1080",
+  "panel": "Fast TN",
+  "extra": "DyAc 2(켜면 가변 주사율 꺼짐) · 540Hz는 HDMI 2.1·DP 1.4, 콘솔 120Hz",
+  "src": "https://zowie.benq.eu/en-uk/monitor/xl2586x.html"
+ },
+ {
+  "name": "ASUS ROG Swift Pro PG248QP",
+  "alias": [
+   "ASUS PG248QP",
+   "Asus ROG Swift PG248QP"
+  ],
+  "size": "24.1인치",
+  "hz": 540,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "G-SYNC · 같은 공식 페이지의 신호 표는 DP 510Hz·HDMI 240Hz로 적혀 있음",
+  "src": "https://rog.asus.com/us/monitors/23-to-24-5-inches/rog-swift-pro-pg248qp/spec/"
+ },
+ {
+  "name": "ASUS ROG Swift PG259QN",
+  "alias": [
+   "ASUS PG259QN",
+   "ROG Swift 360Hz PG259QN",
+   "ASUS ROG Swift 360Hz PG259QN"
+  ],
+  "size": "24.5인치",
+  "hz": 360,
+  "res": "1920×1080",
+  "panel": "Fast IPS",
+  "extra": "G-SYNC 프로세서 · 360Hz는 DP, HDMI는 240Hz까지",
+  "src": "https://rog.asus.com/nz/monitors/23-to-24-5-inches/rog-swift-360hz-pg259qn-model/spec/"
+ },
+ {
+  "name": "ASUS ROG Strix XG258Q",
+  "alias": [
+   "ASUS XG258Q",
+   "ROG Strix XG258Q"
+  ],
+  "size": "24.5인치",
+  "hz": 240,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "ELMB 잔상 감소 · HDMI 1.4 단자는 120Hz까지",
+  "src": "https://rog.asus.com/me-en/monitors/23-to-24-5-inches/rog-strix-xg258q-model/spec/"
+ },
+ {
+  "name": "Alienware AW2523HF",
+  "alias": [
+   "Dell Alienware AW2523HF",
+   "Alienware 25 AW2523HF"
+  ],
+  "size": "24.5인치",
+  "hz": 360,
+  "res": "1920×1080",
+  "panel": "Fast IPS",
+  "extra": "360Hz는 DP 1.4, HDMI 2.0은 255Hz까지 · FreeSync Premium",
+  "src": "https://www.notebookcheck.net/dell-alienware-aw2523hf-24-5-inch-ips-gaming-monitor-announced-with-a-360-hz-refresh-rate-and-0-5-ms-gtg-response-times.643250.0.html",
+  "srcname": "Notebookcheck"
+ },
+ {
+  "name": "Alienware AW2521HF",
+  "alias": [
+   "Dell Alienware AW2521HF",
+   "Alienware 25 AW2521HF",
+   "Alienware AW2521HFA"
+  ],
+  "size": "24.5인치",
+  "hz": 240,
+  "res": "1920×1080",
+  "panel": "IPS(AHVA)",
+  "extra": "FreeSync Premium · G-SYNC 호환은 DP만",
+  "src": "https://pcmonitors.info/dell/dell-alienware-aw2521hf-240hz-ips-model/",
+  "srcname": "PC Monitors"
+ },
+ {
+  "name": "Alienware AW2518H",
+  "alias": [
+   "Dell Alienware AW2518H",
+   "Alienware 25 AW2518H",
+   "Dell AW2518H"
+  ],
+  "size": "24.5인치",
+  "hz": 240,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "G-SYNC(30–240Hz) · DP 1.2a·HDMI 1.4",
+  "src": "https://pcmonitors.info/dell/dell-alienware-aw2518h-and-aw2518hf-240hz-tn-models/",
+  "srcname": "PC Monitors"
+ },
+ {
+  "name": "AOC G2460PF",
+  "alias": [
+   "AOC G2460PF 24"
+  ],
+  "size": "24인치",
+  "hz": 144,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "FreeSync Premium(30–144Hz) · 144Hz는 DVI-D·DP, HDMI 1.4는 76Hz까지",
+  "src": "https://www.aoc.com/uk/gaming/monitors/g2460pf"
+ },
+ {
+  "name": "BenQ ZOWIE XL2411",
+  "alias": [
+   "ZOWIE XL2411",
+   "BenQ XL2411",
+   "Zowie by BenQ XL2411",
+   "ZOWIE by BenQ XL2411"
+  ],
+  "size": "24인치",
+  "hz": 144,
+  "res": "1920×1080",
+  "panel": "TN",
+  "extra": "가변 주사율 없음 · VGA·DVI·HDMI(DP 없음)",
+  "src": "https://www.bhphotovideo.com/c/product/1278726-REG/benq_zowie_xl2411_24_144hz.html",
+  "srcname": "B&H(판매처)"
+ },
+ {
+  "name": "BenQ XL2430T",
+  "alias": [
+   "ZOWIE XL2430T",
+   "BenQ ZOWIE XL2430T"
+  ],
+  "size": "24인치",
+  "hz": 144,
+  "res": "1920×1080",
+  "extra": "G-SYNC 없음",
+  "src": "https://www.tomshardware.com/reviews/xl2430t-144hz-gaming-monitor,4006.html",
+  "srcname": "Tom's Hardware(2015-01-12)"
  }
 ]
