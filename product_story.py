@@ -35,6 +35,10 @@ def story(B, x, ps, l):
     elif sh[pk] >= 1.5 and rs <= sh[pk] * .5: tag = 'down'; head = f"{pk}년에 {sh[pk]:.0f}%까지 갔다가 지금은 절반 아래로 줄었습니다"
     elif pk in (last, prev) and rs > 1.3 * (sum(c[y] for y in ys[:-2]) / max(1, sum(T[y] for y in ys[:-2])) * 100): tag = 'up'; head = f"{yr2} 비중이 그 전보다 높습니다"
     else: tag = 'flat'; head = "비중이 크게 튀지 않고 꾸준히 쓰입니다"
+    # 2026-12-30 16시: 두 해를 묶은 비중은 높아도 올해만 크게 떨어진 제품(예: 지슈라2 2025 20.0% → 2026 11.1%)에 '늘어나는 중'이라 쓰던 것 → 올해 숫자를 같이 적는다.
+    dip = tag in ('up', 'new') and c[prev] >= 5 and sh[last] < sh[prev] * .75
+    if dip and tag == 'new': head = f"{first}년부터 우리 기록에 나타났고, {prev}년 {sh[prev]:.1f}%까지 늘었다가 {last}년에는 {sh[last]:.1f}%입니다"
+    elif dip: head += f". 다만 {prev}년 {sh[prev]:.1f}%에서 {last}년 {sh[last]:.1f}%로 낮아졌습니다"
     mx = max(sh.values()) or 1
     # 2026-12-23 12시: 제품이 기록에 나타나기 전 해(0.0%, 0/N명) 줄은 정보가 없어 표에서 뺀다(240쪽에 같은 줄이 반복되던 것). 남는 해가 2개 미만이면 그대로 둔다.
     show = [y for y in ys if y >= first] if len([y for y in ys if y >= first]) >= 2 else ys
@@ -78,7 +82,7 @@ def story(B, x, ps, l):
         out.append(f"<p>같이 쓰는 {B.SLOT_KO[k2]} 가운데 눈에 띄는 것은 {B.glink(n)}입니다. 이 제품 사용자 {m}명 중 {v}명({v / m * 100:.0f}%)이 함께 써서, 같은 해에 확인된 프로 평균({base * 100:.0f}%)보다 {r:.1f}배 많습니다.{' 같은 브랜드로 맞춘 사람이 많은 조합입니다.' if same else ''}</p>")
     # 2026-12-23 13시: 240쪽에 똑같이 붙던 계산 방법 3문장(자체 집계·마지막 기록 1건·판매량 순위 아님·올해는 N월까지)은 편집 원칙 8번에 한 번만 적고, 여기엔 이 제품만의 사실과 링크만 둔다(두 AI 공통 '틀 구조적 축소').
     out.append(f"<p class='note'>{f'{show[0]}년 전 확인 기록에는 이 제품이 없습니다. ' if show[0] != ys[0] else ''}<a href='{B.ROOT}editorial/#method'>자체 집계 · 계산 방법과 한계</a></p>")
-    short = {'down': f"{pk}년 {sh[pk]:.0f}% → {yr2} {rs:.0f}%로 줄어드는 중", 'up': f"{yr2} {rs:.1f}%로 늘어나는 중", 'new': f"{first}년부터 나타나 {yr2} {rs:.1f}%", 'flat': f"{yr2} {rs:.1f}%로 꾸준한 편", 'few': (f"{yr2} 확인된 사용자 {recent}명" if recent else f"{yr2} 확인된 사용자 없음")}[tag]
-    STAT[tag] += 1
+    short = {'down': f"{pk}년 {sh[pk]:.0f}% → {yr2} {rs:.0f}%로 줄어드는 중", 'up': (f"{yr2} {rs:.1f}%로 그 전보다 높고, {last}년만 보면 {sh[last]:.1f}%" if dip else f"{yr2} {rs:.1f}%로 늘어나는 중"), 'new': (f"{first}년부터 나타나 {yr2} {rs:.1f}%, {last}년만 보면 {sh[last]:.1f}%" if dip else f"{first}년부터 나타나 {yr2} {rs:.1f}%"), 'flat': f"{yr2} {rs:.1f}%로 꾸준한 편", 'few': (f"{yr2} 확인된 사용자 {recent}명" if recent else f"{yr2} 확인된 사용자 없음")}[tag]
+    STAT[tag] += 1; STAT['dip'] += dip
     return f"<section class='sec' id='story'><div class='sec-h'><div><h2>{E(x['name'])}, 지금도 많이 쓸까 — 연도별 사용 비율</h2><p>{E(short)}</p></div></div>" + ''.join(out) + "</section>", short
 STAT = collections.Counter()
