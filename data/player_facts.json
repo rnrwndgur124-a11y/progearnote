@@ -13011,5 +13011,145 @@
    }
   ],
   "nobtn": true
+ },
+ "valorant:impact": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "본명은 박성현(Park Sung-hyun), <b>한국</b> 선수입니다. 생일은 egamersworld만 <b>2005년 2월 19일</b>로 적었고, 이스포츠 어닝스는 '알 수 없음'으로 두었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "VLR.gg 팀 이력: SLT 성남(2024-02~05) → 센고쿠 게이밍(2024-10) → SHERPA(2025-06 이탈) → <b>QT DIG∞</b>(2025-09~2026-05) → <b>T1 Academy</b>(2026-05~10). egamersworld도 같은 순서로 SLT 2024-02-19~05-22, SHERPA 2025-04-18~06-26, QT DIG 2025-09-19~2026-05-08, T1 Academy 2026-05-19~10-26으로 적었습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "T1 Academy 이적은 Sheep Esports가 2026년 5월 12일 '관계자 소식'으로 먼저 전했습니다. QT DIG∞에서 빠진 뒤 Pkm(박강민) 자리를 맡을 예정이라는 내용이었고, 공식 발표를 옮긴 기사는 아니었습니다.",
+    [
+     4
+    ]
+   ],
+   [
+    "지금 팀은 정리되어 있지 않습니다. egamersworld는 'XoX'로 적었지만 자기 팀 이력 표에는 XoX가 없고, VLR.gg는 2026년 11월 25~26일 VCT 퍼시픽 킥오프 한국 오픈 예선 경기를 모두 XoX 이름으로 적었습니다(마지막 경기 11월 26일 IMCOOKIE전 0:1). 정식 계약인지 예선용 팀인지는 확인하지 못했습니다.",
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    "egamersworld 성적 표: SLT로 2024 한국 챌린저스 스플릿 1 <b>2위</b>(2024-04-19), SHERPA로 2025 한국 스테이지 2 4위(2025-05-22), QT DIG로 2026 <b>일본</b> 챌린저스 스플릿 1 3~4위(2026-04-15), T1 Academy로 2026 한국 스플릿 2 6위(2026-07-15). 상금 합계는 egamersworld 4,367달러, VLR.gg 4,233달러, 이스포츠 어닝스 1,542.86달러(1개 대회)로 세 곳이 모두 다릅니다.",
+    [
+     2,
+     1,
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "장비는 아래 '과거 장비 기록'(리퀴피디아 2024-03-22, SLT 시절) 하나뿐입니다. 로지텍 G 프로 X 슈퍼라이트 2·우팅 60HE·스틸시리즈 QcK 헤비·레이저 블랙샤크 V2 프로·조위 XL2546K(240Hz)이고, 이번에 연 세 출처(egamersworld·VLR.gg·이스포츠 어닝스)는 장비를 적지 않았습니다. 일본 팀과 T1 Academy를 거친 뒤의 장비는 확인하지 못했습니다.",
+   "감도는 800 DPI × 0.32, <b>eDPI 256</b>으로 한 바퀴에 약 51cm입니다. 2025년 이후 발로란트 감도 기록 [[E:n:f2025]]명의 중앙값은 eDPI [[E:med:f2025]]이고, 256보다 빠른 사람은 [[E:fast:f2025:256]]명([[E:fastpct:f2025:256]]%)입니다. 같은 기록에 폴링 <b>4,000Hz</b>가 적혀 있는데, 2025년 이후 폴링이 적힌 [[E:hzn:f2025]]명 가운데 4,000Hz는 [[E:hz:f2025:4000]]명입니다.",
+   "VLR.gg 요원 표(기간 표시 없음)에는 세이지 4경기(67%)·웨이레이 2경기(33%)만 있습니다. 역할을 직접 밝힌 출처는 찾지 못해 요원 표만 적었습니다."
+  ],
+  "src": [
+   {
+    "outlet": "VLR.gg",
+    "title": "Impact — VALORANT Player Profile",
+    "url": "https://www.vlr.gg/player/27442",
+    "date": "날짜 표시 없음(2026-12-30 확인, 2026-11-26 경기까지 표시)"
+   },
+   {
+    "outlet": "EGamersWorld",
+    "title": "Impact (Park Sung-hyun)",
+    "url": "https://egamersworld.com/valorant/player/impact-7Y7KSyIeA",
+    "date": "날짜 표시 없음(2026-12-30 확인)"
+   },
+   {
+    "outlet": "Esports Earnings",
+    "title": "Sung-hyun \"Impact\" Park — Team History",
+    "url": "https://www.esportsearnings.com/players/145571-impact-sung-hyun-park/team-history",
+    "date": "날짜 표시 없음(2026-12-30 확인)"
+   },
+   {
+    "outlet": "Sheep Esports",
+    "title": "Sources: Impact set to join T1 Academy in Challengers Korea",
+    "url": "https://www.sheepesports.com/pt/articles/sources-impact-set-to-join-t1-academy-in-challengers-korea/en",
+    "date": "2026-05-12"
+   }
+  ],
+  "nobtn": true
+ },
+ "valorant:sungjin": {
+  "checked": "2026-12-30",
+  "facts": [
+   [
+    "본명은 고성진(Ko Sung-jin), <b>한국</b> 선수입니다. VLR.gg는 다른 이름으로 'Jinkorea'를 함께 적었고, 이번에 연 세 곳 모두 생일은 적지 않았습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    "VLR.gg 팀 이력: CNJ Esports(2022-02 이탈) → SPEAR GAMING(2022-04) → <b>Rio Company</b>(2022-11) → <b>SLT 성남</b>(2023-03~06, 2024-05~07 두 번) → SHERPA(2025-02~06) → ONSIDE GAMING(2025-06~09). ensigame은 SHERPA를 2025-04-18부터 '지금까지', ONSIDE GAMING을 2025-08-01~2026-02-18로 적어 날짜가 몇 달씩 다르고, 지금 팀도 ensigame만 SHERPA로 적었습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "대회 성적은 2023년이 가장 좋습니다. 이스포츠 어닝스 기준 VCL 2023 한국 스플릿 1·스플릿 2 모두 <b>2위</b>(2023-02-25, 2023-06-03)이고, ensigame은 앞의 것을 Rio Company, 뒤의 것을 SLT 성적으로 적었습니다. 그 밖에 VCT 2022 한국 스테이지 2 챌린저스 5~6위(2022-06-26), VCL 2024 한국 스플릿 2 4위(2024-07-27)가 있습니다.",
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    "가장 최근 경기는 VLR.gg와 ensigame 모두 <b>2025년 8월 28일</b> ONSIDE GAMING으로 나간 2025 한국 챌린저스 '어센션 진출전' 패자조 결승, SLT 성남전 1:3입니다(ensigame 기준 대회 3위). 두 곳 모두 그 뒤 경기 기록이 없습니다.",
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    "상금 합계는 이스포츠 어닝스 6,851.12달러(4개 대회, 2022~2024년), VLR.gg 7,279달러로 다릅니다. 이스포츠 어닝스 팀별 합계에 나오는 'Starlight Gaming'(3,308.80달러)은 VLR.gg·ensigame 팀 이력에 없는 이름이라 어느 팀을 가리키는지 확인하지 못했습니다.",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "take": [
+   "장비는 아래 '과거 장비 기록'(리퀴피디아 2023-01-15, Rio Company 시절)뿐입니다. 로지텍 G 프로 X 슈퍼라이트(1세대)·바밀로 VA108M·로지텍 G640·AZLA AZEL Edition G·벤큐 XL2546K(240Hz)이고, 이번에 연 세 출처는 장비를 적지 않았습니다. 4년 가까이 된 기록이라 지금 장비로 보면 안 됩니다.",
+   "키보드 자리의 바밀로 VA108M은 숫자 키패드까지 있는 108키 풀배열입니다. 우리 발로란트 전체 기간 기록에서 바밀로 키보드를 적은 사람은 모델을 가리지 않아도 [[@keyboard:AGC:val:~varmilo]]명이고, 헤드셋 자리의 AZLA AZEL Edition G는 귀에 꽂는 이어폰입니다.",
+   "감도는 800 DPI × 0.32, <b>eDPI 256</b>으로 한 바퀴에 약 51cm입니다. 전체 기간 한국 발로란트 선수 감도 기록 [[E:n:ka]]명의 중앙값은 eDPI [[E:med:ka]]이고, 256보다 빠른 사람은 [[E:fast:ka:256]]명입니다. 2023년 이후 같은 값을 계속 쓰는지는 출처가 없어 알 수 없습니다."
+  ],
+  "src": [
+   {
+    "outlet": "Esports Earnings",
+    "title": "Ko \"SungJin\" Sung-jin — VALORANT Player",
+    "url": "https://www.esportsearnings.com/players/108227-sungjin-ko-sung-jin",
+    "date": "날짜 표시 없음(2024-07-27 대회까지 표시)"
+   },
+   {
+    "outlet": "VLR.gg",
+    "title": "SungJin — VALORANT Player Profile",
+    "url": "https://www.vlr.gg/player/20879",
+    "date": "날짜 표시 없음(2026-12-30 확인, 2025-08-28 경기까지 표시)"
+   },
+   {
+    "outlet": "ensigame",
+    "title": "SungJin (Sung-jin Ko) — Valorant player",
+    "url": "https://ensigame.com/players/valorant/sungjin",
+    "date": "날짜 표시 없음(2026-12-30 확인, bo3.gg 갱신은 2026-12-05부터 멈춤이라고 표시)"
+   }
+  ],
+  "nobtn": true
  }
 }
