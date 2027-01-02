@@ -32,7 +32,7 @@ def story(B, x, ps, l):
     first = next(y for y in ys if c[y])
     if recent < 5: tag = 'few'; head = f"{yr2}에 확인된 사용자가 {recent}명뿐이라 지금 추세는 말하기 어렵습니다" if recent else f"{yr2}에 확인된 사용자가 없어 지금 추세는 말하기 어렵습니다"
     elif first >= str(Y - 2) and rs >= sh[first]: tag = 'new'; head = f"{first}년부터 우리 기록에 나타났고, 비중이 늘고 있습니다"
-    elif sh[pk] >= 1.5 and rs <= sh[pk] * .5: tag = 'down'; head = f"{pk}년에 {sh[pk]:.0f}%까지 갔다가 지금은 절반 아래로 줄었습니다"
+    elif sh[pk] >= 1.5 and rs <= sh[pk] * .5: tag = 'down'; head = f"{pk}년에 {sh[pk]:.0f}%까지 갔다가 지금은 절반 아래로 줄었습니다" if pk != ys[0] else f"{pk}년 {sh[pk]:.0f}%에서 지금은 절반 아래로 줄었습니다"   # 2027-01-02 22시: 표 첫해가 가장 높으면 '까지 갔다가'(올랐다가)가 틀린 말(G640은 그 전부터 줄던 제품) — 연도 창이 2022년부터로 바뀌며 15쪽
     elif pk in (last, prev) and rs > 1.3 * (sum(c[y] for y in ys[:-2]) / max(1, sum(T[y] for y in ys[:-2])) * 100): tag = 'up'; head = f"{yr2} 비중이 그 전보다 높습니다"
     else: tag = 'flat'; head = "비중이 크게 튀지 않고 꾸준히 쓰입니다"
     # 2026-12-30 16시: 두 해를 묶은 비중은 높아도 올해만 크게 떨어진 제품(예: 지슈라2 2025 20.0% → 2026 11.1%)에 '늘어나는 중'이라 쓰던 것 → 올해 숫자를 같이 적는다.
