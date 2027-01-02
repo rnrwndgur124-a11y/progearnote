@@ -19,6 +19,7 @@ JUDGED = {
     'Logitech G PRO 2 LIGHTSPEED': (102150, '상품명 일치(12/29 11시 복구 때 확인)'),
     'Logitech G304': (28070, '상품명 일치, 국내 판매가가 원래 낮음'),
     'Logitech G502 HERO': (42000, '상품명 일치, 79달러는 출시가'),
+    'Logitech G440': (19420, '상품명 일치(2027-01-02), 국내 판매가가 원래 낮음'),
     'Logitech G840': (37980, '상품명 일치'),
     'Razer BlackShark V2 X': (74290, '99.99달러는 형제 모델 블랙샤크 V2 값'),
     'Razer DeathAdder Essential': (23390, '상품명 일치'),
