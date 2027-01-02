@@ -1100,6 +1100,11 @@ nav.m a{font-size:13px;padding:6px 10px}
 .wrap{max-width:1200px}
 .hx-la{display:block;padding-top:12px}.hx-la b{display:block;font-size:21px;line-height:1.4;word-break:keep-all}.hx-la p{font-size:14.5px;line-height:1.7;color:var(--mut);margin:10px 0 12px;word-break:keep-all}.hx-la span{font-size:14.5px;font-weight:700;border-bottom:1.5px solid var(--ac);padding-bottom:2px}.hx-rps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.hx-rp{display:block;padding:20px 0;border-top:1px solid var(--ln)}.hx-rp span{font-size:13px;color:var(--mut)}.hx-rp b{display:block;font-size:18px;line-height:1.45;margin:4px 0 8px;word-break:keep-all}.hx-rp p{font-size:14.5px;line-height:1.7;color:var(--mut);margin:0;word-break:keep-all}#hxeditor h3{font-size:18px;margin:22px 0 6px}#hxeditor p{line-height:1.8;max-width:46em}#hxeditor a{text-decoration:underline;text-underline-offset:3px}@media(max-width:760px){.hx-rps{grid-template-columns:minmax(0,1fr)}}
 .hx-hero{padding:34px 0 30px}.hx-hero .hx-w{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center}
+/* 2027-01-02 회장님 지시: 첫 화면 맨 위에 마우스·헤드셋·키보드를 쓰는 AI 가상 모델 사진 */
+.hx-shot{background:#050507}.hero.hx-shot:before{display:none}.hx-shot picture{position:absolute;top:0;bottom:0;right:max(0px,calc(50% - 800px));width:min(900px,68%)}.hx-shot picture img{width:100%;height:100%;object-fit:cover;object-position:60% 35%;display:block;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.hero.hx-shot .hx-w{grid-template-columns:minmax(0,560px);min-height:540px;align-content:center;gap:0}.hx-shot .lead{color:#c3c7d1!important}.hx-ai{position:absolute;right:16px;bottom:-22px;font-size:11.5px;color:#9aa0ad;text-shadow:0 1px 3px #000}.hx-under{padding-top:28px}
+@media(min-width:1601px){.hx-shot picture img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 84%,transparent)}.hx-ai{right:60px}}
+@media(max-width:860px){.hero.hx-shot{padding:0 0 24px}.hx-shot picture{position:relative;display:block;right:auto;width:100%;aspect-ratio:960/764}.hx-shot picture img{object-position:50% 30%;-webkit-mask-image:linear-gradient(180deg,#000 90%,transparent);mask-image:linear-gradient(180deg,#000 90%,transparent)}.hero.hx-shot .hx-w{min-height:0;margin-top:10px;grid-template-columns:minmax(0,1fr)}.hx-ai{position:static;display:block;margin-top:16px}}
 .hx-hero h1{font-size:clamp(28px,3.5vw,44px);line-height:1.22;letter-spacing:-.03em;margin:0 0 12px;word-break:keep-all}
 .hx-hero .lead{font-size:16px;color:var(--mut);max-width:34em;margin:0 0 20px;word-break:keep-all}
 .hx-go{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px}.hx-go a{font-size:14.5px;font-weight:700;border-bottom:1.5px solid var(--ac);padding-bottom:2px}
@@ -1989,12 +1994,13 @@ def home(all_ps, pages):
     tiles = ''.join(f"<a class='gt {GAME_CLS[g]}' href='{ROOT}{GAME_SHORT[g]}/'><i></i><b>{esc(GAMES[g])}</b><span>프로 {gcount[g]}명의 장비 →</span></a>" for g in GAMES)
     _kn = kr_first.stat(sys.modules[__name__]); _KB = sys.modules[__name__]
     H_BOX, H_LEAD = home_lead()
-    body = f"""<section class="hero hx-hero"><div class="wrap hx-w"><div class="hx-l"><h1>한국 프로·스트리머가<br>실제로 쓰는 장비</h1>
+    body = f"""<section class="hero hx-hero hx-shot"><picture><source media="(max-width:860px)" srcset="{ROOT}img/hero-gamer-m.webp" width="960" height="764"><img src="{ROOT}img/hero-gamer.webp" width="1536" height="1024" alt="헤드셋을 쓰고 마우스와 키보드로 게임하는 가상 모델" fetchpriority="high" decoding="async"></picture><div class="wrap hx-w"><div class="hx-l"><h1>한국 프로·스트리머가<br>실제로 쓰는 장비</h1>
 <p class="lead on">최근 2년 안에 확인된 한국 프로 {_kn[1]}명과 국내 스트리머·유튜버 {_kn[2]}명의 장비를 먼저 보여 드립니다. 누가 언제 쓴 것인지 출처와 날짜를 함께 적었습니다. 해외 프로까지 합친 기록은 {tot:,}명입니다.</p>
 <div class="search">{SEARCH_SVG}<input id="q" type="search" placeholder="선수나 장비 이름 (예: 스큐드, 지슈라2)" autocomplete="off" aria-label="선수·장비 검색"></div><div id="res"></div>
 <div class="hx-go"><a href="#hxtop">국내에서 많이 쓰는 장비</a><a href="{ROOT}pad-finder/">내 감도에 맞는 마우스패드</a><a href="{ROOT}guide/gaming-mouse-guide/">마우스 고르는 법</a><a href="{ROOT}edpi/">내 감도, 프로 중 몇 %?</a><a href="{ROOT}mouse-size/">손 크기로 찾기</a></div></div>
-{H_BOX or kr_first.hero(_KB) or home_hero_card()}</div></section>
+<small class="hx-ai">사진은 AI로 만든 가상 모델이며, 특정 선수나 제품이 아닙니다</small></div></section>
 <main class="wrap hx-w hx">
+<div class="hx-under">{H_BOX or kr_first.hero(_KB) or home_hero_card()}</div>
 {H_LEAD}
 {home_editor()}
 {home_sens(all_ps, pages)}
