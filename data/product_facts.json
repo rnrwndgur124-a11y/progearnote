@@ -1748,7 +1748,7 @@
   ]
  },
  "zowie-g-sr": {
-  "checked": "2026-12-23",
+  "checked": "2027-01-02",
   "facts": [
    [
     "조위 공식 페이지(영국)의 첫 G-SR 사양은 <b>470×390mm(±10mm), 두께 3.5mm</b>, 천 표면, 박음질 테두리, 고밀도 고무 바닥입니다. 공식 문구는 '<b>멈춤이 강하고 통제된 미끄러짐</b>'이고, 조위의 속도 표시는 다섯 칸 중 세 칸입니다. 메뉴에는 G-SR II·G-SR III·G-SR 4가 함께 올라 있습니다.",
@@ -1768,6 +1768,13 @@
      3,
      4
     ]
+   ],
+   [
+    "조위 공식 FAQ 'How to clean the mousepad?'는 적용 모델에 <b>G-SR·G-SR II·G-SR III</b>를 적고 '젖은 천으로 닦으라'고만 안내합니다. 조위 공식 관리 글(2025-09-26, 본문에 제품 이름은 없음)은 먼지를 털어 낸 뒤 <b>물만 묻힌 물티슈나 알코올 없는 물티슈</b>를 물이 떨어지지 않을 만큼 적셔 2~3번(매번 새것으로) 닦고, <b>그늘에서 자연 건조</b>하라고 합니다. <b>비누·세탁기·알코올은 모두 권하지 않는다</b>고 적었습니다. 이유로는 비누 속 알코올·첨가물이 섬유를 상하게 할 수 있고 솔·스펀지와 함께 쓰면 표면이 닳으며, 세탁기에 돌리면 천과 고무 바닥이 떨어질 수 있다고 들었습니다. 청소는 <b>주 1회</b>를 권합니다. 위 프로세팅스 리뷰의 '약 1.5개월 뒤 세탁'은 리뷰어의 경험이고, 조위 안내대로라면 물에 담가 빠는 대신 자주 닦아 주는 쪽입니다. 회사별 차이는 <a href='/guide/gear-cleaning-care/'>장비 청소·관리법</a>에 표로 모았습니다.",
+    [
+     5,
+     6
+    ]
    ]
   ],
   "record": [
@@ -1778,7 +1785,8 @@
    "지금 새로 산다면: 리뷰 기준으로 첫 판의 약점(습기·밀림)은 <a href='/gear/zowie-g-sr-ii/'>G-SR II</a>·<a href='/gear/zowie-g-sr-iii/'>G-SR III</a>에서 고쳐졌습니다. 판매처 상품명에 몇 번째 판인지 적혀 있는지 확인하세요.",
    "손에 땀이 많거나 습한 방이라면: 첫 판 리뷰의 단점이 '먼지·땀·기름에 민감'입니다.",
    "빠른 패드를 원하면: G-SR은 공식·리뷰 모두 컨트롤 패드로 소개합니다. 같은 회사의 다른 표면은 <a href='/gear/zowie-g-sr-se/'>G-SR-SE</a>, 중간 속도는 <a href='/gear/logitech-g640/'>로지텍 G640</a>을 보세요.",
-   "평평하게 바로 쓰고 싶다면: G-SR III 리뷰는 말아서 포장돼 접힌 자국이 펴지는 데 오래 걸린다고 적었습니다."
+   "평평하게 바로 쓰고 싶다면: G-SR III 리뷰는 말아서 포장돼 접힌 자국이 펴지는 데 오래 걸린다고 적었습니다.",
+   "패드를 물에 담가 세제로 빨아 가며 쓸 생각이면: 조위 공식 안내는 비누·세탁기를 권하지 않고 물만 묻힌 천으로 닦으라고 합니다. 스틸시리즈 블로그 기준으로 손세탁 방법이 안내된 패드로는 <a href='/gear/steelseries-qck-heavy/'>QcK Heavy</a>가 있습니다."
   ],
   "src": [
    {
@@ -1804,6 +1812,18 @@
     "title": "ZOWIE G-SR III Review",
     "url": "https://prosettings.net/reviews/zowie-g-sr-iii",
     "date": "2025-02-27"
+   },
+   {
+    "outlet": "ZOWIE(공식 FAQ)",
+    "title": "How to clean the mousepad?",
+    "url": "https://zowie.benq.com/en-ca/support/faq/product/explanation/zowiegear-faq-kn-00004.html",
+    "date": "날짜 표기 없음 · 확인 2027-01-02"
+   },
+   {
+    "outlet": "ZOWIE(공식 관리 안내)",
+    "title": "How to Clean Your ZOWIE Mousepad for a Consistent Glide",
+    "url": "https://zowie.benq.com/en-us/knowledge/mouse-pad/how-to-clean-zowie-mousepads.html",
+    "date": "2025-09-26"
    }
   ]
  },
@@ -2698,7 +2718,7 @@
   ]
  },
  "zowie-g-sr-se": {
-  "checked": "2026-12-23",
+  "checked": "2027-01-02",
   "facts": [
    [
     "프로세팅스의 역사 정리(2026-09-01)에 따르면 G-SR-SE는 커뮤니티에서 쓰던 색깔판 G-SR(이른바 'G-SR Blue')에서 시작해, <b>2016년 HLTV 특별판</b>을 거쳐 따로 나온 제품입니다. 2022년 'Rouge'에서 표면이 더 매끄러워지고 습기에 강해졌고, 지금은 'II' 판(Rouge·Bi·Blue·Orange)이 나옵니다.",
@@ -2725,6 +2745,13 @@
     [
      4
     ]
+   ],
+   [
+    "조위 공식 FAQ 'How to clean the mousepad?'는 적용 모델에 <b>G-SR-SE Bi II·Blue II·Rouge II</b>를 적고 '젖은 천으로 닦으라'고 안내합니다. 조위 공식 관리 글(2025-09-26, 본문에 제품 이름은 없음)은 먼지를 털어 낸 뒤 <b>물만 묻힌 물티슈나 알코올 없는 물티슈</b>를 물이 떨어지지 않을 만큼 적셔 2~3번(매번 새것으로) 닦고, <b>그늘에서 자연 건조</b>하라고 합니다. <b>비누·세탁기·알코올은 모두 권하지 않는다</b>고 적었습니다. 이유로는 비누 속 알코올·첨가물이 섬유를 상하게 할 수 있고 솔·스펀지와 함께 쓰면 표면이 닳으며, 세탁기에 돌리면 천과 고무 바닥이 떨어질 수 있다고 들었습니다. 청소는 <b>주 1회</b>를 권합니다. 리뷰가 좋아졌다고 한 II 판의 '습기 대응'은 땀에 관한 평가이고, 조위 안내로는 II 판도 물에 담가 빠는 제품이 아닙니다.",
+    [
+     5,
+     6
+    ]
    ]
   ],
   "record": [
@@ -2735,7 +2762,8 @@
    "빠른 패드를 원하면: 리뷰는 컨트롤 쪽(정지력 높음)으로 분류합니다. <a href='/gear/steelseries-qck-heavy/'>QcK 헤비</a>처럼 더 무난한 천 패드와 비교해 보세요.",
    "책상 전체를 덮는 크기가 필요하면: Bi II는 L(470×390mm)만 있습니다.",
    "박음질 가장자리를 원하면: 공식 사양이 박음질 없음입니다.",
-   "예전 G-SR-SE의 느낌을 그대로 원하면: II는 조금 느려지고 바닥이 바뀌었습니다."
+   "예전 G-SR-SE의 느낌을 그대로 원하면: II는 조금 느려지고 바닥이 바뀌었습니다.",
+   "패드를 세제로 빨아 가며 쓸 생각이면: 조위 공식 안내는 비누·세탁기·알코올을 모두 권하지 않습니다. 닦는 방법이 회사마다 어떻게 다른지는 <a href='/guide/gear-cleaning-care/'>장비 청소·관리법</a>의 표를 보세요."
   ],
   "src": [
    {
@@ -2761,6 +2789,18 @@
     "title": "ZOWIE G-SR-SE Rouge Review",
     "url": "https://prosettings.net/reviews/zowie-g-sr-se-rouge/",
     "date": "2022-09-29"
+   },
+   {
+    "outlet": "ZOWIE(공식 FAQ)",
+    "title": "How to clean the mousepad?",
+    "url": "https://zowie.benq.com/en-ca/support/faq/product/explanation/zowiegear-faq-kn-00004.html",
+    "date": "날짜 표기 없음 · 확인 2027-01-02"
+   },
+   {
+    "outlet": "ZOWIE(공식 관리 안내)",
+    "title": "How to Clean Your ZOWIE Mousepad for a Consistent Glide",
+    "url": "https://zowie.benq.com/en-us/knowledge/mouse-pad/how-to-clean-zowie-mousepads.html",
+    "date": "2025-09-26"
    }
   ]
  },
