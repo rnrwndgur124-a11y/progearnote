@@ -15,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}   # 줄 서 있던 실행도 가장 새 자료에서 시작하게
       - run: python3 tools/eodi_cache.py "${{ inputs.limit || '40' }}"
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
