@@ -87,7 +87,7 @@ $('pg').addEventListener('change',function(){{if(!touched)$('ps').value=S[$('pg'
         ld=[B.crumbs_ld([(B.SITE, R), ('마우스패드 찾기', path)])], keywords="마우스패드 추천, 마우스패드 크기, 감도 마우스패드, 발로란트 마우스패드, 게이밍 마우스패드 추천, 장패드 크기, 저감도 마우스패드"))
     return path
 
-ARTS = ('pro-gamer-mousepad-guide', 'valorant-mousepad-by-sensitivity', 'mousepad-by-budget', 'artisan-mousepad-guide', 'artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy', 'lgg-saturn-pro-vs-artisan-zero', 'mousepad-guide')
+ARTS = ('pro-gamer-mousepad-guide', 'valorant-mousepad-by-sensitivity', 'mousepad-by-budget', 'qck-heavy-vs-gigantus-v2-vs-g640', 'artisan-mousepad-guide', 'artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy', 'lgg-saturn-pro-vs-artisan-zero', 'mousepad-guide')
 def link_in(B, path, html):
     """패드 순위·패드 제품·패드 글 아래에 계산기로 가는 한 칸을 넣는다."""
     seg = path.strip('/').split('/')

@@ -3401,13 +3401,77 @@ GUIDES += [dict(slug='artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy', field='game',
 <p>2025년 이후 기록에서 G-SR-SE를 쓰는 한국 선수는 찾지 못했습니다. 프로 밖에서는 FPS 유튜버 <a href="/pro/streamer/rezina/">레지나</a>가 같은 스틸시리즈의 QcK Pro 밸런스를, 발로란트 유튜버 <a href="/pro/streamer/jupyung/">주평</a>이 유리 패드를 쓴다고 본인 영상에서 밝혔습니다.</p>
 <h2>자주 묻는 질문</h2>
 <h3>QcK Heavy에서 아티산 제로로 바꾸면 차이가 느껴지나요?</h3>
-<p>두께가 6mm에서 4mm로 얇아지고 처음 미는 힘이 가벼워지는 쪽이라 첫날부터 다르게 느낄 가능성이 큽니다. 감도는 그대로 두고 며칠 써 본 뒤 판단하세요. 지금 패드가 특정 자리만 미끄럽거나 뻑뻑해서 불편한 것이라면, 같은 QcK Heavy를 새로 사는 것이 돈이 덜 듭니다.</p>
+<p>두께가 6mm에서 4mm로 얇아지고 처음 미는 힘이 가벼워지는 쪽이라 첫날부터 다르게 느낄 가능성이 큽니다. 감도는 그대로 두고 며칠 써 본 뒤 판단하세요. 지금 패드가 특정 자리만 미끄럽거나 뻑뻑해서 불편한 것이라면, 같은 QcK Heavy를 새로 사는 것이 돈이 덜 듭니다. 비슷한 값의 다른 패드는 <a href="/compare/qck-heavy-vs-gigantus-v2-vs-g640/">2~3만 원대 비교</a>에 있습니다.</p>
 <h3>G-SR-SE의 루즈·비·블루·오렌지는 성능이 다른가요?</h3>
 <p>ProSettings는 오렌지 II가 블루 II·루즈 II와 성능·미끄러짐이 같고 색만 다르다고 정리했습니다. 'II'가 붙은 것끼리는 마음에 드는 색이나 싼 것을 고르면 됩니다. 이름이 비슷한 G-SR은 다른 제품입니다.</p>
 <h3>셋 중 가장 빠른 것은요?</h3>
 <p>셋 다 빠른 패드가 아닙니다. 발로란트라면 <a href="/report/valorant-mousepad-by-sensitivity/">감도별로 필요한 패드 크기</a>부터 보세요. 움직이는 적을 오래 따라가는 게임이 중심이라면 <a href="/report/pro-gamer-mousepad-guide/">게임별 프로 마우스패드 순위</a>에서 라이덴이나 유리 패드 쪽을 먼저 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2026-12-16 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있고, 팀 후원으로 쓰는 경우도 섞여 있습니다. 제품: <a href="https://artisan-jp.com/global/fx-zero" rel="noopener nofollow" target="_blank">아티산 FX 제로</a>, <a href="https://zowie.benq.com/en-in/mouse-pad/g-sr-se-bi.html" rel="noopener nofollow" target="_blank">조위 G-SR-SE</a>, <a href="https://steelseries.com/gaming-mousepads/qck-heavy" rel="noopener nofollow" target="_blank">스틸시리즈 QcK Heavy</a>, 크기는 <a href="https://ldlc.com/en/product/PB00337392.html" rel="noopener nofollow" target="_blank">QcK Heavy M(LDLC)</a>·<a href="https://www.dell.com/en-us/shop/p/APD/AD634047/" rel="noopener nofollow" target="_blank">QcK Heavy L(Dell)</a>. 리뷰: ProSettings <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">아티산 제로</a>·<a href="https://prosettings.net/reviews/zowie-g-sr-se-rouge/" rel="noopener nofollow" target="_blank">G-SR-SE 루즈</a>·<a href="https://prosettings.net/blog/the-zowie-g-sr-se-then-and-now/" rel="noopener nofollow" target="_blank">G-SR-SE 버전 정리</a>·<a href="https://prosettings.net/reviews/steelseries-qck-heavy/" rel="noopener nofollow" target="_blank">QcK Heavy</a>·<a href="https://prosettings.net/gear/lists/mousepads/" rel="noopener nofollow" target="_blank">패드 목록표</a>. 가격: <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1359337" rel="noopener nofollow" target="_blank">컴퓨존</a>, 쿠팡 2026-12-16 조회가. 우리가 세 제품을 직접 시험한 것은 아닙니다.</p>''')]
+GUIDES += [dict(slug='qck-heavy-vs-gigantus-v2-vs-g640', field='game', kind='compare', date='2027-01-02', ko=('QcK Heavy', '기간투스 V2·G640'), slot='pad', match=['steelseriesqckheavy', 'steelseriesqck+heavy', 'razergigantusv2', 'logitechg640'],
+         title='QcK Heavy vs 기간투스 V2 vs G640 차이 — 2~3만 원대 마우스패드, 두께부터 고르세요',
+         desc='2~3만 원대 천 마우스패드 3종 비교. 크기는 거의 같고 두께(6mm·3mm·3mm)와 처음 밀 때 걸리는 정도가 다릅니다. 확인한 가격, 단점, 프로 사용 기록, 내 감도로 고르는 계산기까지.',
+         kw='QcK Heavy 기간투스 V2 비교, QcK 헤비 G640 차이, 2만원대 마우스패드, 3만원대 마우스패드 추천, 가성비 게이밍 마우스패드, 기간투스 V2 G640 비교',
+         links=[['report/mousepad-by-budget/', '마우스패드 3만·5만·10만 원대 비교'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['report/valorant-mousepad-by-sensitivity/', '감도별로 필요한 패드 크기'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['guide/gear-cleaning-care/', '게이밍 장비 청소·관리법'], ['best/pad/', '프로 마우스패드 순위'], ['pad-finder/', '마우스패드 추천 계산기']],
+         buys=[['마우스패드', '레이저 기간투스 V2 L', '45×40cm · 3mm · 2026-12-29 쿠팡 22,410원', 'Razer Gigantus V2', '값을 가장 아끼고 얇은 패드가 좋은 사람'],
+               ['마우스패드', '스틸시리즈 QcK Heavy L', '45×40cm · 6mm · 값이 자주 바뀜 · L인지 확인', 'SteelSeries QcK Heavy', '두툼한 쿠션이 좋거나 책상 면이 고르지 않은 사람'],
+               ['마우스패드', '로지텍 G640', '46×40cm · 3mm · 단단함', 'Logitech G640', '너무 걸리지도 미끄럽지도 않은 중간을 원하는 사람']],
+         body='''<h2>핵심 결론</h2>
+<p><b>셋은 크기가 거의 같습니다. 그래서 두께를 먼저 고르면 반은 끝납니다.</b> 손목이 살짝 가라앉는 두툼한 느낌이 좋으면 QcK Heavy, 얇은 쪽이 좋으면 기간투스 V2나 G640입니다. 얇은 둘 중에서는 값이 싼 기간투스 V2를 먼저 보고, 처음 밀 때 걸리는 느낌이 싫다면 G640으로 가세요.</p>
+<table class="gtab"><tr><th>이런 사람</th><th>고를 것</th><th>이유</th></tr>
+<tr><td>값을 가장 아끼고 싶다</td><td><b>기간투스 V2 L</b></td><td>확인한 값이 셋 중 가장 낮고 크기는 QcK Heavy L과 같음</td></tr>
+<tr><td>책상 면이 울퉁불퉁하다</td><td><b>QcK Heavy L</b></td><td>6mm 두께가 바닥 굴곡을 덮음</td></tr>
+<tr><td>가만히 겨누는 시간이 길다</td><td>QcK Heavy L 또는 기간투스 V2 L</td><td>둘 다 처음 밀 때 저항이 높아 덜 흔들림</td></tr>
+<tr><td>조준점을 조금씩 고칠 때 걸리는 게 싫다</td><td><b>G640</b></td><td>처음 밀 때와 움직일 때 저항이 모두 중간</td></tr>
+<tr><td>책상이 미끄럽다</td><td>QcK Heavy L</td><td>기간투스 V2 L은 격한 경기 뒤 1~2cm 밀렸다는 리뷰가 있음</td></tr></table>
+<h2>한눈에 보는 차이</h2>
+<table class="gtab"><tr><th></th><th>QcK Heavy L</th><th>기간투스 V2 L</th><th>G640</th></tr>
+<tr><td><b>크기</b> (cm)</td><td>45×40</td><td>45×40</td><td>46×40</td></tr>
+<tr><td><b>두께</b></td><td><b>6mm</b></td><td>3mm</td><td>3mm</td></tr>
+<tr><td><b>정지 마찰</b> (밀기 시작)</td><td>높음</td><td>높음</td><td><b>중간</b></td></tr>
+<tr><td><b>전체 미끄러짐</b></td><td>중간</td><td>중간</td><td>중간*</td></tr>
+<tr><td><b>가장자리 박음질</b></td><td>없음</td><td>없음*</td><td>없음*</td></tr>
+<tr><td><b>더 큰 크기</b> (cm)</td><td>90×40</td><td>94×41 · 120×55</td><td>없음</td></tr>
+<tr><td><b>리뷰 점수</b> (5점)</td><td>4</td><td><b>4.5</b></td><td>3.5</td></tr></table>
+<p class="mut">마찰과 점수는 ProSettings가 자기 시험으로 매긴 것이고 측정 수치가 아닙니다. 세 리뷰는 2018~2020년에 쓴 글이라 점수를 똑같은 잣대로 보기는 어렵습니다. *G640은 분류표로는 중간이지만 써 보니 꽤 빠른 편이었다고 적혀 있습니다. 기간투스 V2와 G640은 같은 리뷰 안에서 본문은 '박음질 없음', 사양표는 '있음'으로 적혀 있습니다. 직접 써 본 사람이 쓴 본문을 따랐으니, 받는 상품의 가장자리를 확인하세요.</p>
+<h2>두께 3mm 차이가 만드는 것</h2>
+<p>QcK Heavy의 6mm는 나머지 둘의 두 배입니다. 테크파워업은 이 패드의 장점으로 책상에 잘 붙고 표면이 고른 점을 들면서, <b>무거운 마우스를 쓰거나 세게 누르는 사람은 가라앉는 느낌이 싫을 수 있다</b>고 적었습니다. ProSettings도 두꺼운 가장자리가 피부에 거슬릴 수 있다고 했습니다.</p>
+<p>고르는 법은 간단합니다. 지금 쓰는 패드가 얇은데 손목 높이에 불만이 없다면 3mm를 그대로 사는 쪽이 안전합니다. 책상에 흠집이나 이음매가 있어 마우스가 덜컥거린다면 6mm가 그 문제를 줄여 줍니다. XXL을 살 생각이라면 하나 더 확인하세요. 테크파워업 사양표에서 <b>QcK Heavy XXL의 두께는 6mm가 아니라 4mm</b>입니다.</p>
+<h2>실제 값은 얼마나 차이 날까</h2>
+<p>우리가 날짜별로 확인한 쿠팡 값입니다. 오늘 값은 상품 페이지에서 다시 보세요.</p>
+<table class="gtab"><tr><th>상품</th><th>확인한 값</th><th>넓이 100cm²당</th></tr>
+<tr><td>기간투스 V2 L</td><td>22,410원 (2026-12-29)</td><td><b>약 1,250원</b></td></tr>
+<tr><td>QcK Heavy L</td><td>29,780원 (2026-12-16) · 36,040원 (2026-12-28)</td><td>약 1,650~2,000원</td></tr>
+<tr><td>G640</td><td>34,570원 (2026-12-18)</td><td>약 1,880원</td></tr></table>
+<p><b>QcK Heavy L은 12일 사이에 6천 원 넘게 달랐습니다.</b> 3만 원 아래로 보이면 괜찮은 때이고, 3만 원대 중반이면 기간투스 V2와 1만 원 넘게 벌어집니다. 그 차이를 두께에 낼 생각이 없다면 기간투스 V2가 낫습니다. G640은 3만 원대 중반이라 셋 중 값으로 고를 물건은 아닙니다.</p>
+<p>더 아끼고 싶다면 같은 스틸시리즈의 얇은 <a href="/gear/steelseries-qck/">QcK L</a>도 있습니다. 2026년 12월 29일 쿠팡에서 20,160원이었습니다. 윈도우 센트럴은 같은 크기(45×40cm)인 QcK+를 2mm 두께로 적었습니다. 셋보다 더 얇으니 쿠션은 기대하지 마세요.</p>
+<h2>내 감도로 고르기</h2>
+<p>패드 한쪽 끝에서 반대쪽 끝까지 밀어 뒤(180도)를 볼 때 필요한 가로 폭을 계산합니다. 마우스 폭 6.5cm를 더한 최소값입니다.</p>
+<div class="armchk"><label>게임 <select id="qg" style="font-size:16px"><option value="0.07">발로란트</option><option value="0.022">CS2</option><option value="0.0066">오버워치</option><option value="0.022">에이펙스</option></select></label> <label>DPI <input id="qd" type="number" min="100" max="6400" step="50" value="800" inputmode="numeric" style="width:90px;font-size:16px"></label> <label>게임 감도 <input id="qs" type="number" min="0.01" max="100" step="0.01" value="0.3" inputmode="decimal" style="width:90px;font-size:16px"></label> <label>가장 중요한 것 <select id="qw" style="font-size:16px"><option value="g">값</option><option value="h">두툼한 쿠션</option><option value="l">걸리지 않는 시작</option></select></label><div id="qr" aria-live="polite"></div></div>
+<script>(function(){var g=function(i){return document.getElementById(i)};function k(){var y=+g('qg').value,d=+g('qd').value,s=+g('qs').value,w=g('qw').value,o=g('qr');if(!(d>=100&&d<=6400&&s>0&&s<=100)){o.innerHTML='<p>DPI는 100~6400, 감도는 0보다 크고 100 이하로 넣어 주세요.</p>';return}var c=360*2.54/(d*s*y);if(c<3||c>250){o.innerHTML='<p>한 바퀴가 '+c.toFixed(1)+'cm로 나옵니다. 게임을 잘못 골랐거나 감도 숫자가 틀린 것 같습니다.</p>';return}var f=c/2+6.5,r;if(f<=45)r=w=='g'?'기간투스 V2 L(45cm)':w=='h'?'QcK Heavy L(45cm)':'G640(46cm)';else if(f<=46)r='G640(46cm)이 딱 맞습니다. 여유를 두려면 기간투스 V2 XXL(94cm)';else r=w=='h'?'QcK Heavy XXL(90cm, 두께는 4mm)':'기간투스 V2 XXL(94cm)';if(f>46&&w=='l')r+='. G640은 이 감도에 작습니다';o.innerHTML='<p>한 바퀴 '+c.toFixed(1)+'cm, 뒤를 한 번에 보려면 가로 <b>'+Math.ceil(f)+'cm 이상</b>이 필요합니다. 볼 것: <b>'+r+'</b></p>'}['qg','qd','qs','qw'].forEach(function(i){g(i).addEventListener('input',k);g(i).addEventListener('change',k)});k()})();</script>
+<h2>프로 기록: 셋 다 전성기는 지났습니다</h2>
+<p>프로가 많이 쓴다는 말로 이 가격대 패드를 고를 필요는 없습니다. 같은 기준으로 두 시기를 세어 보면 셋의 자리가 크게 달라졌습니다.</p>
+<table class="gtab"><tr><th>패드 기록이 있는 프로</th><th>QcK Heavy</th><th>기간투스 V2</th><th>G640</th></tr>
+<tr><td>2020~21년 (1,458명)</td><td>177명 (12.1%)</td><td>19명 (1.3%)</td><td><b>236명 (16.2%)</b></td></tr>
+<tr><td>2025년 이후 (765명)</td><td><b>43명 (5.6%)</b></td><td>11명 (1.4%)</td><td>19명 (2.5%)</td></tr>
+<tr><td>2025년 이후 CS2 (190명)</td><td><b>30명 (15.8%)</b></td><td>6명 (3.2%)</td><td>9명 (4.7%)</td></tr></table>
+<p><b>QcK Heavy는 CS2에서만 여전히 강합니다.</b> 2025년 이후 QcK Heavy를 쓰는 43명 중 30명이 CS2 선수입니다. 발로란트는 211명 중 6명뿐입니다. G640은 5년 전 셋 중 1위였지만 지금은 뒤로 밀렸습니다. 기간투스 V2는 예전에도 지금도 1%대라, 프로가 아니라 값과 크기를 보고 고르는 패드에 가깝습니다.</p>
+<p>많은 프로가 옮겨 간 곳은 6만 원대 이상 <a href="/report/artisan-mousepad-guide/">아티산 패드</a>입니다. 그렇다고 이 가격대가 모자란다는 뜻은 아닙니다. 후원 계약이 바뀐 영향도 섞여 있고, 기록은 한 선수를 계속 따라간 것이 아니라 시기별로 확인된 선수를 센 숫자입니다.</p>
+<h3>한국 선수 기록</h3>
+<p>2024년 하반기 이후 셋 중 하나를 쓴 것으로 확인된 한국 선수는 네 명입니다. 오버워치 <a href="/ow/jaewoo/">재우</a>(QcK Heavy L, 2026-03-28), 발로란트 <a href="/val/t3xture/">텍스처</a>(QcK Heavy, 2026-01-09)와 <a href="/val/mako/">마코</a>(QcK Heavy, 2025-03-04), 오버워치 <a href="/ow/spectra/">스펙트라</a>(G640, 2024-12-07)입니다. 기간투스 V2를 쓰는 한국 선수는 이 기간 기록에서 찾지 못했습니다.</p>
+<h2>사기 전에 알아 둘 단점</h2>
+<ul><li><b>QcK Heavy:</b> 처음에 고무 냄새가 강하다는 리뷰가 있고, 박음질이 없어 오래 쓰면 가장자리 올이 풀릴 수 있습니다. 검색 결과에는 가로 32cm인 M도 같이 나오니 <b>L(Large)</b>인지 확인하세요.</li>
+<li><b>기간투스 V2:</b> 흔한 천 패드만큼 빠르지 않다는 평입니다. 미끄러운 책상에서 L이 1~2cm 밀렸다는 리뷰와, XXL은 전혀 움직이지 않았다는 리뷰가 있어 크기와 책상에 따라 다릅니다.</li>
+<li><b>G640:</b> 크기가 하나뿐이고, 시간이 지나면 가장자리 올이 풀린다는 평이 있습니다. '컨트롤 패드와는 거리가 멀다'고 적은 리뷰도 있으니, 강하게 멈추는 느낌을 원하면 맞지 않습니다.</li></ul>
+<h2>자주 묻는 질문</h2>
+<h3>셋 중 발로란트에 맞는 것은요?</h3>
+<p>셋 다 쓸 수 있습니다. DPI 800에 감도 0.3이면 필요한 가로 폭이 34cm쯤이라 크기는 모두 넉넉합니다. 가만히 각을 잡는 시간이 길면 처음 밀 때 저항이 높은 QcK Heavy나 기간투스 V2가 어울립니다. 감도가 0.2보다 낮다면 <a href="/report/valorant-mousepad-by-sensitivity/">감도별 패드 크기</a>부터 보세요.</p>
+<h3>돈을 더 보태서 아티산 제로를 살까요?</h3>
+<p>첫 게이밍 패드이거나 지금 패드가 작아서 바꾼다면 이 가격대로 충분합니다. 큰 패드를 이미 쓰고 있는데 멈추는 느낌까지 고르고 싶을 때 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로와 QcK Heavy의 차이</a>를 비교해 보세요.</p>
+<h3>기간투스 V2와 V2 Pro는 같은 제품인가요?</h3>
+<p>다른 제품입니다. 이 글은 이름에 Pro가 붙지 않은 V2만 다룹니다. 검색 결과에 'V2 Pro Balance' 같은 상품이 함께 나오니 이름을 끝까지 읽고 고르세요.</p>
+<h2>확인한 자료</h2>
+<p class="mut">사용 기록: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 2027-01-02 직접 집계(색·크기만 다른 표기는 합침). 제품: <a href="https://steelseries.com/gaming-mousepads/qck-heavy" rel="noopener nofollow" target="_blank">스틸시리즈 QcK Heavy</a>, <a href="https://logitech.com/en-za/shop/p/g640-cloth-gaming-mouse-pad" rel="noopener nofollow" target="_blank">로지텍 G640</a>, <a href="https://www.bhphotovideo.com/c/product/1851339-REG/razer_rz02_03330300_r3u1_gigantus_v2_gaming_mouse.html" rel="noopener nofollow" target="_blank">기간투스 V2 L(B&amp;H)</a>. 리뷰: ProSettings <a href="https://prosettings.net/reviews/steelseries-qck-heavy/" rel="noopener nofollow" target="_blank">QcK Heavy</a>·<a href="https://prosettings.net/reviews/razer-gigantus-v2/" rel="noopener nofollow" target="_blank">기간투스 V2</a>·<a href="https://prosettings.net/reviews/logitech-g640-2" rel="noopener nofollow" target="_blank">G640</a>, <a href="https://techpowerup.com/review/steelseries-qck-edge-and-heavy/5.html" rel="noopener nofollow" target="_blank">테크파워업 QcK Heavy</a>, <a href="https://www.impulsegamer.com/razer-gigantus-v2-xxl-large-mouse-pad-review/" rel="noopener nofollow" target="_blank">임펄스게이머 기간투스 V2 XXL</a>, <a href="https://www.windowscentral.com/steelseries-qck-xxl-mousepad-review" rel="noopener nofollow" target="_blank">윈도우 센트럴 QcK</a>. 가격: 쿠팡, 표에 적은 날짜. 우리가 세 제품을 직접 시험한 것은 아닙니다.</p>''')]
 GUIDES += [dict(slug='valorant-mousepad-by-sensitivity', field='game', kind='report', games=['valorant'], slot='pad', date='2026-12-17',
          title='발로란트 마우스패드 추천 — 내 감도에 맞는 크기부터 정하기',
          desc='발로란트 감도별로 필요한 마우스패드 가로 폭을 표와 계산기로 정리했습니다. 프로 203명의 패드와 165명의 감도를 직접 세어 크기, 종류, 예산 순서로 골라 드립니다.',
@@ -3507,7 +3571,7 @@ GUIDES += [dict(slug='mousepad-by-budget', field='game', kind='report', games=['
          title='마우스패드 추천 — 3만·5만·10만 원대 비교, 프로는 얼마짜리를 쓸까',
          desc='예산별 마우스패드를 실제 판매가와 넓이당 가격으로 비교했습니다. 프로 393명의 패드를 가격대로 나눠 보니 절반이 6~7만 원대, CS2는 세 명 중 한 명이 3만 원 이하였습니다.',
          kw='마우스패드 추천, 가성비 마우스패드, 게이밍 마우스패드 가격, 유리 마우스패드 단점, 3만원대 마우스패드, 레이저 기간투스 V2, 레이저 스트라이더, 레이저 아틀라스, 펄사 슈퍼글라이드3',
-         links=[['report/valorant-mousepad-by-sensitivity/', '감도별로 필요한 패드 크기'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['pro/streamer/bitnaram/', '유리 패드를 쓰는 스트리머 빛나람의 장비'], ['pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트']],
+         links=[['compare/qck-heavy-vs-gigantus-v2-vs-g640/', 'QcK Heavy vs 기간투스 V2 vs G640 (2~3만 원대)'], ['report/valorant-mousepad-by-sensitivity/', '감도별로 필요한 패드 크기'], ['compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/', '아티산 제로 vs G-SR-SE vs QcK Heavy'], ['report/pro-gamer-mousepad-guide/', '게임별 프로 마우스패드 TOP 10'], ['guide/mousepad-guide/', '마우스패드 기초: 표면·두께'], ['pro/streamer/bitnaram/', '유리 패드를 쓰는 스트리머 빛나람의 장비'], ['pro/desk/gaming-desk-1m-won-set/', '100만 원 게이밍 데스크 세트']],
          buys=[['마우스패드 · 3만 원', '레이저 기간투스 V2 L', '45×40cm · 3mm', 'Razer Gigantus V2', '첫 게이밍 패드, 크기부터 넓히고 싶은 사람'],
                ['마우스패드 · 3만 원', '스틸시리즈 QcK Heavy', '6mm · 사진 상품은 M(32×27cm)일 수 있으니 L(45×40cm) 선택', 'SteelSeries QcK Heavy', '두껍고 잘 멈추는 패드를 원하는 사람'],
                ['마우스패드 · 5만 원', '레이저 스트라이더 L', '45×40cm · 3mm · 물에 강한 표면, 박음질', 'Razer Strider', '책상에서 먹고 마시는 사람'],
@@ -4171,7 +4235,7 @@ GUIDES += [dict(slug='lgg-saturn-pro-vs-artisan-zero', field='game', kind='compa
 <h3>V2라고 적힌 것은 뭔가요?</h3>
 <p>선수 기록 몇 건에 '새턴 프로 V2'라고 적혀 있지만, 무엇이 달라졌는지 공식 설명은 찾지 못했습니다. 중고로 V2를 웃돈 주고 살 근거는 없습니다.</p>
 <h3>QcK Heavy에서 넘어가려면 어느 쪽이 좋나요?</h3>
-<p>두 제품 모두 4mm로 더 얇습니다. QcK Heavy와의 차이는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>에 자세히 적었습니다. 3만 원 안쪽에서 찾는다면 <a href="/report/mousepad-by-budget/">예산별 마우스패드 비교</a>를, 크기부터 정하려면 <a href="/report/valorant-mousepad-by-sensitivity/">발로란트 감도별 마우스패드</a>를 먼저 보세요.</p>
+<p>두 제품 모두 4mm로 더 얇습니다. QcK Heavy와의 차이는 <a href="/compare/artisan-zero-vs-zowie-g-sr-se-vs-qck-heavy/">아티산 제로 vs G-SR-SE vs QcK Heavy</a>에 자세히 적었습니다. 3만 원 안쪽에서 찾는다면 <a href="/compare/qck-heavy-vs-gigantus-v2-vs-g640/">QcK Heavy vs 기간투스 V2 vs G640</a>을, 크기부터 정하려면 <a href="/report/valorant-mousepad-by-sensitivity/">발로란트 감도별 마우스패드</a>를 먼저 보세요.</p>
 <h2>확인한 자료</h2>
 <p class="mut">2026년 12월 17일 확인. 사용 비율과 감도: 프로장비노트가 <a href="https://liquipedia.net/" rel="noopener nofollow" target="_blank">Liquipedia</a>(CC BY-SA 3.0) 선수 기록을 직접 집계. 날짜는 기록이 확인된 때라 지금 장비와 다를 수 있습니다. 인수와 이름 변경: <a href="https://www.pulsar.gg/blogs/news/pulsar-lgg-acquisition" rel="noopener nofollow" target="_blank">펄사 인수 발표(2025-07-09)</a>, <a href="https://www.pulsar.gg/blogs/news/pulsar-es-mousepad" rel="noopener nofollow" target="_blank">eS 패드 발표(2025-11-13)</a>. 사양과 값: <a href="https://pulsargg.kr/product/detail.html?product_no=1850" rel="noopener nofollow" target="_blank">펄사 한국 공식몰</a>, <a href="https://kr.pulsar.gg/collections/mouse-pad" rel="noopener nofollow" target="_blank">펄사 마우스패드 목록</a>, <a href="https://eu.pulsar.gg/products/es-saturn-pro-gaming-mousepad-firm" rel="noopener nofollow" target="_blank">펄사 유럽</a>, <a href="https://us.maxgaming.com/us/mousepads/artisan-fx-zero-soft-xl-tenz-red" rel="noopener nofollow" target="_blank">맥스게이밍(달러 값)</a>, <a href="https://www.musinsa.com/products/5728490" rel="noopener nofollow" target="_blank">무신사</a>, <a href="https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1298701" rel="noopener nofollow" target="_blank">컴퓨존</a>, <a href="https://artisan-jp.com/global/ninja-fx-zero-tenz-red" rel="noopener nofollow" target="_blank">아티산 텐즈 레드</a>, <a href="https://www.gdm.or.jp/crew/2026/0522/635551" rel="noopener nofollow" target="_blank">엘미타주 아키하바라(2026-05-22)</a>. 평가: 프로세팅스 <a href="https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review" rel="noopener nofollow" target="_blank">새턴 프로</a> · <a href="https://prosettings.net/reviews/artisan-zero/" rel="noopener nofollow" target="_blank">제로</a> · <a href="https://prosettings.net/reviews/pulsar-es-jupiter-pro/" rel="noopener nofollow" target="_blank">주피터 프로</a>. 쿠팡 값은 파트너스 공식 조회 결과(12월 16일)입니다. 직접 만져 보고 쓴 사용기가 아니라 자료를 모아 비교한 글입니다.</p>''')]
 
